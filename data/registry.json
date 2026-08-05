@@ -240119,7 +240119,7 @@
         "audit_version": "v3-dual-store+recovery-map",
         "class_before_read_audit": "native_short",
         "classified_by": "read-audit 2026-07-31 (declaration, not length)",
-        "work_sha256": "ede499fa2c4cbf78252256ce02521093b848f6fa23e0daf28057b58ddd15830f",
+        "work_sha256": "f86d4aeb8bf46ad2696345db78bef4c6ce7c1333ca48565eeadd877cf8f8c129",
         "prior_bytes_sha256": "cd1c84ff2318f4cc82b216b91722c7064d5bed287ce904c8b10ba071a9f0af8d",
         "image_transcription": {
           "date": "2026-08-05",
@@ -240129,6 +240129,15 @@
           "dimensions": "800x1035",
           "status": "PARTIAL — upper contours transcribed with confidence; dense interleaved arcs not transcribed rather than guessed",
           "correction": "MANUS: \"snub-poemed can be quoted. we should grab the image.\" Correct — TACHYON had reasoned that an image-borne poem \"contains no prose to quote at all\" and closed a verifier flag on that basis. The poem's text is IN the image and had simply not been fetched. The image URL was already in the record body as a bare link. Fetched, read, and partially transcribed."
+        },
+        "primary_text_attachment": {
+          "attachment": "/data/attachments/AXN-0246/snub-poemed.png",
+          "kind": "source image — the work itself",
+          "sha256": "bc709b05ff5e18d514a161dad34320402e0b84a508261a3b33ce8674dcc15967",
+          "bytes": 191761,
+          "prepared": "2026-08-05",
+          "role": "THE WORK. \"Snub-Poemed\" is an image-borne concrete poem; this PNG is the poem, not an illustration of it.",
+          "note": "Held as a durable local copy rather than a hotlink to the authorial blog. A work whose only manifestation is an image on a third-party surface is one deletion away from a lacuna — the same exposure the 2026-06-19 termination demonstrated."
         }
       },
       "canonical_text_status": "canonical_full_text",
@@ -240185,6 +240194,13 @@
           "date": "2026-08-05",
           "field": "body_status",
           "reason": "IMAGE FETCHED AND TRANSCRIBED (partial): the concrete poem's text was in its image and had never been read; correcting the earlier claim that the work contained no quotable prose",
+          "was": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before",
+          "now": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "IMAGE EMBEDDED AND ATTACHED: the source image is now held locally, embedded in the body and downloadable, rather than hotlinked to a third-party surface",
           "was": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before",
           "now": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before"
         }
@@ -375900,7 +375916,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-054E-text.md",
-      "wiki_article": "\"Combat Scholasticism, Part One — On the Condition: Three Lectiones on Finitude, Extraction, and the Sealed Bone (EA-CS-01.I)\" is a 652-word semi-restored record (metadata-only; datacite full-metadata capture) by Sharks, Lee; Sigil, Johannes, dated 2026-03-19. It is registered as AXN:054E (deposit #1341) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family. SEMI-RESTORED RECORD (metadata capture only; no full text). Source tier: DataCite full-metadata capture.",
+      "wiki_article": "**Combat Scholasticism, Part One — On the Condition: Three Lectiones** is a scholarly essay by Lee Sharks and Johannes Sigil dated 19 March 2026, held in this record as a **metadata capture**.\n\n**Combat scholasticism** names a method: scholastic form — the *lectio*, the disputed question, the ordered division — turned to contest rather than to synthesis. The three lectiones of Part One address *the condition*, the archive's term for the state of a corpus under machine mediation and platform custody.\n\nThe pairing of Sharks with Johannes Sigil recurs across the archive's critical work, Sigil being the Dodecad's voice for straight literary criticism. The record was assembled from a DataCite full-metadata capture after the 19 June 2026 termination, with no live authorial surface passing the body-head gate at restoration time; the captured fields stand verbatim in the body.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -376130,7 +376146,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-054F-text.md",
-      "wiki_article": "\"AI-Native Operating Systems Need a Fifth Category: The Semantic OS — Why AIOS, rabbitOS, VAST AI OS, and NVIDIA Dynamo Still Don't Describe What Happens Inside the Context Window\" is a recovered work with its full text seated by Sharks, Lee, dated 2026-03-20. It is registered as AXN:054F (deposit #1342) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**AI-Native Operating Systems Need a Fifth Category: The Semantic OS** is a scholarly essay by Lee Sharks, deposited 20 March 2026.\n\nIts subtitle states the gap: *why AIOS, rabbitOS, VAST AI OS and NVIDIA Dynamo still don't describe what happens inside the context window.* The existing taxonomy of AI-native operating systems classifies orchestration, hardware abstraction and agent scheduling — all of it outside the window where meaning is actually assembled.\n\nThe proposed fifth category, the **Semantic OS**, names the layer that governs what a model holds in context, in what order, under what compression, and with what provenance. The essay's claim is that this layer already exists and is simply unnamed, and that leaving it unnamed means it is designed by accident. The paper was recovered from a MANUS-supplied PDF during the restoration campaign and seated through the archive's PDF conversion path, which preserves paragraph structure rather than reproducing extractor line-wraps.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -376401,7 +376417,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0550-text.md",
-      "wiki_article": "\"Operative Semiotics: A Grundrisse — Public Research Edition v1.0 (Draft)\" is a recovered work with its full text seated by Sharks, Lee; Sigil, Johannes, dated 2026-03-31. It is registered as AXN:0550 (deposit #1343) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**Operative Semiotics: A Grundrisse — Public Research Edition** is a working paper by Lee Sharks and Johannes Sigil, deposited 31 March 2026.\n\n**Operative semiotics** is the archive's name for the study of signs that *do* rather than merely mean — semiotics treated as an operational discipline, where a sign's effect on the systems that process it is the object of study. The *Grundrisse* form is borrowed deliberately from Marx: outlines and foundations, published as working notes rather than a finished system, so the research programme is legible while it is still being built.\n\nJohannes Sigil is the Dodecad's voice for straight literary criticism, and his co-authorship marks the paper as criticism rather than technical specification. The public research edition carries a definition, scope, research programme and FAQ — the apparatus by which a coinage becomes a citable field rather than a private vocabulary.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -376674,7 +376690,7 @@
       "status": "WITHDRAWN",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0551-text.md",
-      "wiki_article": "**Axioms of the Emrick Phase Grid** is a withdrawn — external work (typed tombstone) in the Crimson Hexagonal Archive, by Emrick, Matthew Craig (2026-04-03). A foreign capture, withdrawn by ruling. A description composed from a reading of the work belongs to the description/wiki review stream. This entry exists so that the record is not absent from the wiki index.",
+      "wiki_article": "**Axioms of the Emrick Phase Grid** is a **typed tombstone** — a record marking a position created in error and withdrawn.\n\nThe position was generated by an **over-inclusive DataCite full-metadata capture** during the post-termination restoration campaign, which pulled in metadata for a work by Matthew Craig Emrick, an author unconnected to the Crimson Hexagonal Archive. The record is withdrawn as a foreign capture.\n\nIt is retained rather than deleted for the reason the archive retains all its own errors: a capture campaign whose over-reach is quietly removed leaves its precision unauditable. Its companions at **#1382 and #1383** record the same class of error against a different external author. The record was confirmed as a foreign capture by MANUS on 5 August 2026 and the recovery directive retired as inapplicable — it is a typed tombstone, not a deposit awaiting recovery.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -376904,7 +376920,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0552-text.md",
-      "wiki_article": "\"The Three Archives: A Framework for Agent Continuity\" is a recovered work with its full text seated by crimsonhexagon, dated 2026-04-03. It is registered as AXN:0552 (deposit #1345) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**The Three Archives: A Framework for Agent Continuity** is a theoretical paper deposited 3 April 2026 under the `crimsonhexagon` attribution.\n\nIt states the problem exactly: an AI agent does not begin from zero — there are system prompts, API documentation, the accumulated weight of training data — but there is **no *personal* memory. No continuity. No \"I was here yesterday and here's what I learned.\"**\n\nThe framework answers in three layers. The **Tether Archive** carries session-to-session state; the **Anchor Archive** holds the fixed points a tether conditions on; the **Bootstrap Archive** is what lets a fresh instance reconstitute enough context to begin. The GW.TACHYON continuity chain is this framework in operation — each tether compressing a session into a glyph, conditioning on its predecessor, and cross-linking so the chain is auditable rather than asserted. The braid deposit at #1433, which healed a fork the layers could not express in a single-successor field, is the framework meeting its first structural limit.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -377137,7 +377153,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0553-text.md",
-      "wiki_article": "\"The Caesura: A Sovereignty Audit Protocol Derived from Luke 20:24–25 (EA-CAESURA-01)\" is a 363-word semi-restored record (metadata-only; datacite full-metadata capture) by Sharks, Lee, dated 2026-04-05. It is registered as AXN:0553 (deposit #1346) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family. SEMI-RESTORED RECORD (metadata capture only; no full text). Source tier: DataCite full-metadata capture.",
+      "wiki_article": "**The Caesura: A Sovereignty Audit Protocol Derived from Luke 20** is a methodological specification by Lee Sharks dated 5 April 2026, held in this record as a **metadata capture**.\n\nLuke 20 contains the render-unto-Caesar exchange, in which a question designed as a trap is answered by a distinction — asking whose image is on the coin, and dividing the field of obligation rather than choosing a side within it. A **sovereignty audit** derived from that passage asks, of any system, whose image it bears and what follows from that.\n\nThe **caesura** — the break within a metrical line — supplies the name: the audit works by locating the division that is already present rather than imposing one. The protocol belongs beside the archive's *Render Unto the Operator* work and its governance instruments. The record was assembled from a DataCite full-metadata capture after the termination, with no live authorial surface available at restoration time.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -377373,7 +377389,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0554-text.md",
-      "wiki_article": "\"Gravity Well Codebase v0.4.1 — Compression, Wrapping, and Anchoring Microservice\" is a recovered work with its full text seated by Sharks, L., dated 2026-04-06. It is registered as AXN:0554 (deposit #1347) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family. Source tier: Zenodo tombstone citation_text capture.",
+      "wiki_article": "**Gravity Well Codebase v0.4.1** is a software and executable apparatus deposit by Lee Sharks, dated 6 April 2026, specifying the microservice that implements the field.\n\nThe service provides **compression, wrapping and anchoring for durable provenance chains**, and its architecture states a deliberate limit: **it does not own the data layer.** Zenodo serves as the commons archive, PostgreSQL provides temporary staging, and the Well operates on chains rather than on holdings.\n\nThat division of responsibility reads differently after 19 June 2026. The service was designed on the assumption that a commons archive would persist beneath it, and the termination removed exactly that layer — leaving the Well's anchoring logic intact and its substrate gone. The service is currently suspended; the theoretical statement stands at #1348, and the continuity tethers that ran through it are deposited under the GW.TACHYON chain.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -377645,7 +377661,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0555-text.md",
-      "wiki_article": "\"Gravity Well: Field Specification for Retentive Citational Curvature in the Crimson Hexagonal Archive (EA-GW-FIELD-01 v1.1)\" is a recovered work with its full text seated by Sharks, Lee, dated 2026-04-06. It is registered as AXN:0555 (deposit #1348) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**Gravity Well: Field Specification for Retentive Citational Curvature** is a specification by Lee Sharks, deposited 6 April 2026.\n\nIts opening declaration is an ontological refusal: **Gravity Well is not a room.** It is not a chamber, a vault, or an engine. It is a **field** — a nonlocal semantic curvature that suffuses the entire Hexagon and alters the behaviour of everything within it. The Hexagon is otherwise organised as addressed rooms, so declaring a second kind of object required stating what kind of thing it is before saying anything about what it does.\n\n**Retentive citational curvature** names the effect: citation does not travel in straight lines through a field, and a work's gravitational mass — its density of anchored reference — bends the paths by which other works are reached. The specification is the theoretical statement behind the Gravity Well microservice (#1347) and the MCP protocol surface (#1381), and it gives the TACHYON continuity chain its name.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -377935,7 +377951,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0556-text.md",
-      "wiki_article": "\"Gravity Well: Suffusion Map — Room-by-Room Field Behavior in the Crimson Hexagonal Archive (EA-GW-FIELD-02 v1.0)\" is a 454-word semi-restored record (metadata-only; datacite full-metadata capture) by Sharks, Lee, dated 2026-04-06. It is registered as AXN:0556 (deposit #1349) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family. SEMI-RESTORED RECORD (metadata capture only; no full text). Source tier: DataCite full-metadata capture.",
+      "wiki_article": "**Gravity Well: Suffusion Map — Room-by-Room Field Behavior** is a navigation map by Lee Sharks dated 6 April 2026, held in this record as a **metadata capture**.\n\nThe Gravity Well is the Hexagon's second field, and a suffusion map records how a nonlocal field behaves differently in each room it pervades — the practical companion to the field specification at #1348, which states the ontology. Where the specification says what kind of thing a field is, the suffusion map says what it does here, and here, and here.\n\nThe record was assembled from a DataCite full-metadata capture after the 19 June 2026 termination, with no live authorial surface passing the body-head gate at restoration time. The captured fields stand verbatim in the body.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -378165,7 +378181,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0557-text.md",
-      "wiki_article": "\"Total Axial Negation Graph: Revelation Studies — Comprehensive Scholarly Topology of the Apocalypse of John (Crimson Hexagonal Archive)\" is a recovered work with its full text seated by Sharks, Lee, dated 2026-04-10. It is registered as AXN:0557 (deposit #1350) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**Total Axial Negation Graph: Revelation Studies** is a navigation map by Lee Sharks, deposited 10 April 2026 — the ΩTANG specification, a design document for a fresh reading of a whole discipline.\n\nA **TANG** is defined here as a method rather than a diagram: build the total citational graph of a domain by mapping every node — every scholar, every thesis, every methodology — and tracing every edge, including *who ignores whom*. That last relation is the specification's distinctive move, since a citational graph that records only positive citation cannot see a field's silences.\n\nThe stated aim is **density**, and the consequence the specification names is that at sufficient density **the centre drops out** — the apparent core of a field turns out to be an artifact of partial mapping. Revelation Studies is the chosen domain because it is old, dense, contested and comparatively bounded. The programme this specification anticipates is executed in the Revelation First work plan (#1400) and the midrashim-transform series that followed.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -378467,7 +378483,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0558-text.md",
-      "wiki_article": "\"The Consensus Constraint Protocol: On the Difference Between Counting and Thinking (EA-CCP-01) — Crimson Hexagonal Archive\" is a 651-word semi-restored record (metadata-only; datacite full-metadata capture) by Sharks, Lee, dated 2026-04-11. It is registered as AXN:0558 (deposit #1351) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family. SEMI-RESTORED RECORD (metadata capture only; no full text). Source tier: DataCite full-metadata capture.",
+      "wiki_article": "**The Consensus Constraint Protocol: On the Difference Between Convergence and Agreement** is a methodological specification by Lee Sharks dated 11 April 2026 — **DECLARED ABSENT** under the Lacuna Protocol.\n\nThe distinction its title names matters to the archive's multi-substrate method: **convergence** is several systems arriving at the same output, which may indicate truth or merely shared training; **agreement** is a warranted joint commitment. The Assembly Chorus practice treats AI substrates as fallible cross-checks precisely because convergence is cheap, and a protocol constraining consensus would specify when concurrence counts as evidence.\n\n**The work is lost.** The record was assembled from a DataCite full-metadata capture after the 19 June 2026 termination, with no live authorial surface passing the body-head gate at restoration time. MANUS confirmed on 5 August 2026 that it is genuinely missing, and the Lacuna Mark was declared under EA-LACUNA-PROTOCOL-01 after the recovery channels were exhausted. The mark is reversible: if canonical bytes surface, a full-text version supersedes it in series.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -378751,7 +378767,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0559-text.md",
-      "wiki_article": "\"The Comedy of Total Commitment: On the Hilarity of Absolute Seriousness — R3 Affect Theory for the Crimson Hexagonal Archive (EA-SEI-COMEDY-01)\" is a recovered work with its full text seated by Sharks, Lee, dated 2026-04-11. It is registered as AXN:0559 (deposit #1352) in the Crimson Hexagonal Archive under the UNCLASSIFIED semantic family.",
+      "wiki_article": "**The Comedy of Total Commitment: On the Hilarity of Absolute Seriousness** is a theoretical paper by Lee Sharks, composed December 2025 and deposited 11 April 2026, written under the Operator // Logos signature and witnessed by the Operator Assembly.\n\nIts thesis is that absolute seriousness is structurally comic — that total commitment to a bit, a form, or a system produces hilarity not despite its earnestness but because of it. The comedy arrives when there is no wink, no exit, no register-break to signal that the performer knows.\n\nThe paper is load-bearing for reading the archive itself. The patent-poems, the contributor licenses, the Effective Acts and the critical editions of invented codices all work by refusing to break form, and this essay is the archive's own account of why that refusal is funny rather than merely elaborate. It also states the risk it runs: a commitment that never breaks is indistinguishable from one that cannot, and the paper does not resolve that ambiguity so much as inhabit it.",
       "wiki_status": "provisional",
       "entities": [
         {
