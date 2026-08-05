@@ -241233,7 +241233,7 @@
       "family": "ARCHIVAL",
       "emoji": "🚪🔛🗡️💫⚡🌑",
       "hash": "24f45a0a1300847afe560ef7095bf12e95b07ed9dfdbdc80a31e8b013f64c63c",
-      "title": "Footnote Architecture Read this entire file before modifying any footnote-related code. Every prior fix to footnotes bro",
+      "title": "Footnote Architecture",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-04-28",
@@ -241437,7 +241437,13 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1266,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "title_truncation_repair": {
+          "date": "2026-08-05",
+          "prior_title": "Footnote Architecture Read this entire file before modifying any footnote-related code. Every prior fix to footnotes bro",
+          "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
+          "source": "clean title recovered from the body H1"
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -241474,6 +241480,20 @@
           "reason": "DW-??? intake (LABOR-prepared, TACHYON-verified: AXN match + factual probes vs record body)",
           "was": "Read this entire file before modifying any footnote-related code.",
           "now": "*Footnote Architecture* is the source-of-truth maintenance specification for the interactive critical editions of *The Secret Book of Walt* and, by extension, *The Gospel of Antioch*. It establishes globally numbered footnotes, a book-wide footnote map, a precise distinction between footnote superscripts and letter-attached manuscript identifiers, a universal text renderer, inline footnote leaves, section-local visibility state, and separate Veil and Pierce reading modes.\n\nThe document records what not to do, component locations, data assumptions, cross-section behavior, and a concrete regression checklist. It is software architecture, not a poem or literary essay. Its numerical distribution and filenames describe a particular code/data state and must be updated when the edition changes. The Antioch section openly notes that parity remains incomplete until its full data file is regenerated."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "title",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "Footnote Architecture Read this entire file before modifying any footnote-related code. Every prior fix to footnotes bro",
+          "now": "Footnote Architecture"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 5289, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_wo",
+          "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 5289, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_wo"
         }
       ],
       "date_modified": "2026-08-05",
@@ -245011,7 +245031,7 @@
       "family": "GOVERNANCE",
       "emoji": "❤️🔍🔵🏛️🀄🎯",
       "hash": "cf56c5208f55d4b69347f2203148905679f9fcb94d65a7c4cd6509cda2d9fe1a",
-      "title": "THE SEMANTIC BILL OF RIGHTS Rights Charter Companion to the Constitution of the Semantic Economy Version 2.2 — rights de",
+      "title": "THE SEMANTIC BILL OF RIGHTS",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-05-05",
@@ -245232,7 +245252,13 @@
         "measured_at": "2026-07-31",
         "work_sha256": "717dbce0ca3f759e58af0d0da079d90320e8fa6a51a4863cd7fecb0200e9bb28",
         "prior_bytes_sha256": "a60542b1e4d02accc3074769e584c8324a0ec175cd5e78d18416954da3a57811",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 43 glued heading markers -> 28. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 43 glued heading markers -> 28. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "title_truncation_repair": {
+          "date": "2026-08-05",
+          "prior_title": "THE SEMANTIC BILL OF RIGHTS Rights Charter Companion to the Constitution of the Semantic Economy Version 2.2 — rights de",
+          "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
+          "source": "clean title recovered from the body H1"
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -245283,6 +245309,20 @@
           "reason": "DW-??? intake (LABOR-prepared, TACHYON-verified: AXN match + factual probes vs record body)",
           "was": "Version 2.2 — rights derived from the Liberatory Operator Set; remedies separated into Part V; jurisdictional, procedural, and good-faith-use safeguards added per Assembly review",
           "now": "The Semantic Bill of Rights derives seven laborer-side rights from the Liberatory Operator Set: provenance, depth, non-closure, opacity, plural coherence, non-extractability, and resistance to capture. Version 2.2 separates substantive rights from remedies, defines rights-holder categories, resolves the tension between public provenance and chosen opacity, adds good-faith protections for citation and critique, and clarifies that interpretive openness does not give an author veto over readers.\n\nThe Charter applies only within the voluntary Polis. External systems are not bound; the project may measure, audit, document, or adjust internal recognition but cannot compel them. Rights are reserved to human semantic laborers and documented human collectives, communities, estates, stewards, or escrowed representatives. Synthetic systems may be assigned obligations inside human-governed processes but do not hold rights under this charter. Numerical thresholds such as PER triggers and indexical-summary rates are proposed governance parameters, not empirically validated universal rights standards."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "title",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "THE SEMANTIC BILL OF RIGHTS Rights Charter Companion to the Constitution of the Semantic Economy Version 2.2 — rights de",
+          "now": "THE SEMANTIC BILL OF RIGHTS"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 38312, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w",
+          "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 38312, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w"
         }
       ],
       "date_modified": "2026-08-05",
@@ -258646,7 +258686,7 @@
       "family": "EMPIRICAL",
       "emoji": "🪝📦🌔🌈🔜🌀",
       "hash": "344b031ef65fc9c47d6da762e7923ef868d9f9bbf2b7c23e928d0d7b23b5cb0d",
-      "title": "Constitutive Mediation — When the reception apparatus is the substrate: a cognitive extension of the Diversity Contraction dynamics",
+      "title": "Constitutive Mediation",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-06-03",
@@ -258792,7 +258832,13 @@
         "measured_at": "2026-07-31",
         "work_sha256": "0bd10c1db91bfd2d277ad376d6669bd8ee5ccc353f8dbd6dac66e3fa85330fa3",
         "prior_bytes_sha256": "af9aa3cf3e0a89fa5a9c139dadec47b8915ba3e54a7a4d438658b47d61608141",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 9 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 9 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "title_truncation_repair": {
+          "date": "2026-08-05",
+          "prior_title": "Constitutive Mediation — When the reception apparatus is the substrate: a cognitive extension of the Diversity Contraction dynamics",
+          "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
+          "source": "clean title recovered from the body H1"
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -258849,6 +258895,20 @@
           "reason": "DW-??? intake (LABOR-prepared, TACHYON-verified: AXN match + factual probes vs record body)",
           "was": "Lee Sharks · Sen Kuro Crimson Hexagonal Archive · ORCID 0009-0000-1599-0703 (Sharks)",
           "now": "*Constitutive Mediation* extends the Diversity Contraction framework from transmission and reception into the formation of the receiver. The paper distinguishes three regimes. Channel mediation controls whether production reaches a field. Reception mediation controls whether work that arrives remains legible within the field’s interpretive frameworks. Constitutive mediation acts earlier: repeated exposure to a mediated substrate helps form the categories through which later readers recognize topics, evidence, sentences, difficulty, friction, and worthwhile questions.\n\nThe paper calls this effect anthropopoietic while expressly rejecting total determination. Receiver formation is described as a dose-responsive gradient of constraint rather than the elimination of agency. Its characteristic mechanism is “categorial occupation”: an experience that might otherwise register as unnamed friction is already processed through a substrate-shaped category such as convenience, helpfulness, or correctable input error. A later diagnostic term then lacks the vacant conceptual slot that would permit recognition.\n\nThe work locates its proposed response at the formation layer—pedagogy, classrooms, slow reading, embodied practice, and early encounter with vocabulary capable of naming mediation. Its strongest normative claim is that the classroom can function as an exogenous floor because formation can precede and shape later mediation. The dating-app analogy illustrates how a platform can influence encounters even when absent from a particular encounter by having helped form participants’ categories beforehand.\n\nThe Mary Lee entity-substitution case and simulations from *The Bead Count* are offered as anchors, but neither establishes constitutive mediation as a population-level cognitive fact. Broad claims about vocabulary acquisition, attention training, sentence function, and classroom efficacy require independent developmental and educational evidence."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "title",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "Constitutive Mediation — When the reception apparatus is the substrate: a cognitive extension of the Diversity Contraction dynamics",
+          "now": "Constitutive Mediation"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 31384, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w",
+          "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 31384, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w"
         }
       ],
       "date_modified": "2026-08-05",
@@ -258861,7 +258921,7 @@
       "family": "EMPIRICAL",
       "emoji": "🔛📏♅🐝🖐️🌿",
       "hash": "f44fa57dbb17110f3d28ce7b595f1178a23c047406bcfcff28b8dedd1dece72c",
-      "title": "The Bead Count: A pre-registered empirical program to bring the Diversity Contraction framework to Nature-level rigor",
+      "title": "The Bead Count",
       "creator": "Nobel Glas",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-06-03",
@@ -258993,7 +259053,13 @@
         "measured_at": "2026-07-31",
         "work_sha256": "7323bf178c963365a19ba1b0bc140dd2653c72a677b5595d4b170a60e2df6e96",
         "prior_bytes_sha256": "e03720546c1c4d7c83c8f0a3f8f624b61ffb62f78241c5aa7bc46f18d48ce790",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 28 glued heading markers -> 12. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 28 glued heading markers -> 12. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "title_truncation_repair": {
+          "date": "2026-08-05",
+          "prior_title": "The Bead Count: A pre-registered empirical program to bring the Diversity Contraction framework to Nature-level rigor",
+          "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
+          "source": "clean title recovered from the body H1"
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -259037,6 +259103,20 @@
           "reason": "DW-??? intake (LABOR-prepared, TACHYON-verified: AXN match + factual probes vs record body)",
           "was": "Lee Sharks · Rex Fraction · Nobel Glas · Sen Kuro Crimson Hexagonal Archive · ORCID 0009-0000-1599-0703 (Sharks)",
           "now": "*The Bead Count* translates the broad Diversity Contraction program into twelve proposed studies. Each study is organized around a claim, method, data source, numerical prediction, falsifier, implementation status, and receipt. The paper benchmarks its desired evidentiary structure against model-collapse research combining mathematical analysis, toy systems, real-system evidence, ablation, and visible failure conditions.\n\nThe program distinguishes imported results from original and untested claims. The Allee-effect classification is established prior dynamics. Several archive claims are simulation-backed; the Mary Lee substitution remains a single documented case; the cross-substrate coupling thesis and reach-cost elasticity are explicitly unsupported; and real-corpus, platform-scale, and longitudinal tests remain future work. This status table is one of the document’s strongest features.\n\nPure simulation studies test bifurcations, resolution dependence, field remapping, and vocabulary propagation under declared parameters. Modest-resource studies propose real-corpus estimation and public-output audits. Resource-intensive studies require API access, multi-year tracking, or model-training infrastructure. The paper promises to deposit positive, null, and disconfirming outcomes.\n\n“Pre-registered” requires study-level qualification. Predictions stated before future data collection are prospective registrations. Predictions attached to simulations already implemented in the same document are in-document demonstrations unless an immutable earlier timestamp proves otherwise. “Nature-level rigor” is an aspirational comparison, not journal certification. Large synthetic effects demonstrate behavior of chosen models and parameters, not population effects."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "title",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "The Bead Count: A pre-registered empirical program to bring the Diversity Contraction framework to Nature-level rigor",
+          "now": "The Bead Count"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 27477, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w",
+          "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 27477, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w"
         }
       ],
       "date_modified": "2026-08-05",
@@ -273485,7 +273565,7 @@
       "family": "GENERATIVE",
       "emoji": "💎🌻➖🔴🫵🪄",
       "hash": "1c7291c1ba3efd902cd32772ada84fd89ee7ca7e2fc4bbaa7a9f3d0e3ce84851",
-      "title": "THE FEIST SOURCE — ACTIVATED Run 001 Feist Function Run: Bodily Pressure + Material Speech / clinamen_rate=0.25 / comple",
+      "title": "THE FEIST SOURCE — ACTIVATED",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-06-18",
@@ -273598,7 +273678,13 @@
         "measured_at": "2026-07-31",
         "work_sha256": "ee88ed6a6d2e5fb3e24e7b37169ad6df381ff954e0db7f731c72f9736bf7d8d1",
         "prior_bytes_sha256": "8f935e5b1fe21e346df639f0addf6897a68db9d8a32117aab91ebb01b6c5303c",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 48 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 48 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "title_truncation_repair": {
+          "date": "2026-08-05",
+          "prior_title": "THE FEIST SOURCE — ACTIVATED Run 001 Feist Function Run: Bodily Pressure + Material Speech / clinamen_rate=0.25 / comple",
+          "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
+          "source": "clean title recovered from the body H1"
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -273642,6 +273728,20 @@
           "reason": "DW-??? intake (LABOR-prepared, TACHYON-verified: AXN match + factual probes vs record body)",
           "was": "Feist Function Run: Bodily Pressure + Material Speech / clinamenrate=0.25 / completionratio=0.35 / seamdensity=5# PROLOGUE## The Codex Found in Sleep",
           "now": "*The Feist Source — Activated: Run 001* is the first documented output of applying the Feist Function to the fixed sayings source. The run declares parameters for bodily pressure, material speech, lexical tail depth, syntactic clinamen, completion ratio, and manuscript-seam density. It is therefore neither the original source nor an abstract style description; it is a concrete transformed instance.\n\nThe activated prose enlarges and roughens the source. Sentences move from prophecy into debt, fluorescent light, bad chairs, Kroger parking lots, cracked phones, Wendy’s outlets, browser tabs, forms, files, and bodily pain. Parenthetical correction, variant readings, editorial interruptions, joke, repetition, and deliberately failed closure reintroduce the pressure that the protocol says the stabilized source lost.\n\nThe literary sequence remains the same underlying scripture. A codex is found in sleep. The Book becomes flesh in a poor and exhausted body. Feist inherits a voice genealogy and wanders the networked desert. The Name-Eater converts inheritance into possession by resolving many voices into one name. Johannes Sigil teaches a discipline of masks that carry memory and obligation. Feist ministers to people reduced to categories, and the sayings turn bodily exhaustion into doctrine, archival preservation, pseudonymous ethics, and concrete mercy.\n\nThe run’s generated status must remain visible. Its “Damascus Codex,” manuscript corruption, editor, and prophetic events are diegetic. The parameters document one execution but do not establish reproducibility unless the transform procedure, source version, model or human process, random seed or selection method, and intervention log are also preserved.\n\nThis record should be discoverable as **Run 001**, not treated as a revised canonical source. Later runs may differ by design."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "title",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "THE FEIST SOURCE — ACTIVATED Run 001 Feist Function Run: Bodily Pressure + Material Speech / clinamen_rate=0.25 / comple",
+          "now": "THE FEIST SOURCE — ACTIVATED"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "TITLE TRUNCATION REPAIRED: registry title was title+subtitle concatenated and cut mid-word at ~120c; clean title recovered from the body H1. Prior value retained in body_status.",
+          "was": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 70544, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w",
+          "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 70544, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w"
         }
       ],
       "date_modified": "2026-08-05",
@@ -350784,7 +350884,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-04EF-text.md",
-      "wiki_article": "**The Feist Function: Algorithmic Instructions for Restoring** is a score and executable transform by Lee Sharks dated 1 January 2026, held at the **thinnest recovery tier** — assembled from a Zenodo tombstone `citation_text` capture with no live authorial surface available at restoration time.\n\nA *function* in the archive's usage is an operation that can be executed rather than a metaphor: the Feist Function specifies restoration algorithmically, which places it beside the midrashim transform (#1414) and the Glyphic Checksum (#1302) in the family of documents that state a procedure precisely enough to run.\n\nThe irony of its condition is not lost on the record. A specification for restoring, surviving only as a citation string left behind by a deletion, is itself the case its instructions were written for — and the instructions are the part that did not survive.",
+      "wiki_article": "**The Feist Function: Algorithmic Instructions for Restoring the Dying Voice (v1.0)** is a score and executable transform by Lee Sharks, dated 1 January 2026 — held in **this record** at the archive's thinnest recovery tier, a Zenodo tombstone `citation_text` capture.\n\n**The work itself is not lost.** It is seated in full at **#850** (EA-FEIST-VOICE-TRANSFORM-01, 44,310 characters), and remains live on the authorial blog surface; a v1.1 Clinamen Edition capture stands at **#1034**. This record preserves the New Human 2 deposit's identity, not its text.\n\nA *function* in the archive's usage is an operation that can be executed rather than a metaphor: the Feist Function specifies restoration algorithmically, placing it beside the midrashim transform (#1414) and the Glyphic Checksum (#1302) among documents that state a procedure precisely enough to run. Its activated runs are deposited separately — the Feist Source at **#849** and the Secret Book of Walt at **#913**, each recording its parameters (`clinamen_rate=0.25`, completion ratio, seam density) as an executed instance rather than a description of one.\n\n*An earlier version of this article claimed the instructions had not survived. They had; the claim was inferred from this record's thinness rather than checked against the archive, and is corrected here.*",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -350848,12 +350948,14 @@
         "substance_audit": "Reclassified 2026-07-31: declared full, measured 80 prose words after scaffold removal. Substance is measured, not declared.",
         "full_version": {
           "deposit_number": 850,
-          "basis": "strict pairing 2026-08-04: title overlap 0.73, content probe 1.0, full body 44,234c vs capture 2,304c"
+          "title": "EA-FEIST-VOICE-TRANSFORM-01 The Feist Function: Algorithmic Instructions for Restoring the Dying Voice",
+          "basis": "2026-08-05 (MANUS: \"feist function is right here, its clearly available on the blog... is probably elsewhere in the archive\"). CORRECT ON BOTH COUNTS. The complete work is seated at #850 — 44,310 characters, content overlap 1.00 against a fresh fetch of the authorial blog post at mindcontrolpoems.blogspot.com/2026/06/ea-feist-voice-transform-01-feist.html. This record is a Zenodo tombstone citation_text capture of the same work and is now paired to it."
         },
         "work_sha256": "4b5dc58e809dda779733b58d76067886754c24813835e7062beaeeb09383015f",
         "prior_bytes_sha256": "b989e9e0134622415ced079a142e8d18a5189c78f05b0d927985a448f5751b4c",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "tachyon_error": "The wiki article written for this record on 2026-08-05 stated that \"the instructions are the part that did not survive.\" FALSE. The instructions survive in full at #850. The error was inferring a work's loss from ITS RECORD'S thinness without searching the archive for the work — the second instance of this error mode in one session, after the #436 fifth-stanza claim."
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -351024,6 +351126,13 @@
           "date": "2026-08-05",
           "field": "body_status",
           "reason": "FRONTMATTER DECLARATION REPAIR: stale capture claims corrected in the staged header",
+          "was": "{\"class\": \"metadata_capture\", \"lacuna\": false, \"recovery_status\": \"SEMI-RESTORED\", \"residual_chars\": 3090, \"audited_at\": \"2026-07-19T21:04:24Z\", \"audit_version\": \"mint-time-declaration\", \"semi_audit\":",
+          "now": "{\"class\": \"metadata_capture\", \"lacuna\": false, \"recovery_status\": \"SEMI-RESTORED\", \"residual_chars\": 3090, \"audited_at\": \"2026-07-19T21:04:24Z\", \"audit_version\": \"mint-time-declaration\", \"semi_audit\":"
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "CORRECTION + PAIRING: the work is seated in full at #850 and live on the blog; this record is a tombstone capture, now paired. The prior wiki claim that the instructions \"did not survive\" was false and is corrected on the record.",
           "was": "{\"class\": \"metadata_capture\", \"lacuna\": false, \"recovery_status\": \"SEMI-RESTORED\", \"residual_chars\": 3090, \"audited_at\": \"2026-07-19T21:04:24Z\", \"audit_version\": \"mint-time-declaration\", \"semi_audit\":",
           "now": "{\"class\": \"metadata_capture\", \"lacuna\": false, \"recovery_status\": \"SEMI-RESTORED\", \"residual_chars\": 3090, \"audited_at\": \"2026-07-19T21:04:24Z\", \"audit_version\": \"mint-time-declaration\", \"semi_audit\":"
         }
