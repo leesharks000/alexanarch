@@ -240072,7 +240072,7 @@
       ],
       "full_text_path": "/data/texts/AXN-0246-text.md",
       "full_text_chars": 244,
-      "wiki_article": "**“Snub-Poemed”** is a concrete poem associated with Jack Feist and preserved in the Crimson Hexagonal Archive as an image-borne work.\n\nThe poem uses scattered letters and changes in density to construct a face of Socrates. Its title joins “snub-nosed,” a traditional physical description of Socrates, with the condition of being made into a poem. According to the companion article *The Gate Was Never Limbo*, the philosopher emerges gradually from apparent typographic noise, making recognition an act of sustained reading.\n\nThe work’s visual arrangement is constitutive; a plain transcription would not preserve it. At the frozen repository commit, however, the text file contains only a link to an externally hosted image. Long-term preservation therefore depends on capturing the image itself and supplying a stable local or archival derivative.",
+      "wiki_article": "**\"Snub-Poemed\"** is an image-borne concrete poem by Lee Sharks, deposited 27 April 2026.\n\nThe poem is written *as* a face. Letters are scattered along contour lines describing a bearded, snub-nosed head — the traditional iconography of Socrates — so the text can be read only by following the curves that draw the portrait. Density varies across the field, crowding where the drawing needs shadow and thinning where it needs light, which sets legibility and likeness in competition for the same marks.\n\nIts title fuses **\"snub-nosed\"**, the traditional physical description of Socrates in the ancient sources, with the condition of being *poemed*. The legible upper contours carry an interrogative in the Socratic form — *do they know beauty's depths and heights, do they know its tender residencies* — asked from inside a portrait of the questioner, while the lower field runs to **scruff-weariness**, setting the philosopher's physical shabbiness against the abstraction of his questions. **sophia** recurs across the beard, and **philosophia** can be traced in it.\n\nThe source image was fetched and partially transcribed on 5 August 2026, correcting a prior reading of this record which held that an image-borne poem contained no quotable text: the text was in the image and had not been read.",
       "entities": [
         {
           "subject": "\"Snub-Poemed\"",
@@ -240118,7 +240118,18 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "class_before_read_audit": "native_short",
-        "classified_by": "read-audit 2026-07-31 (declaration, not length)"
+        "classified_by": "read-audit 2026-07-31 (declaration, not length)",
+        "work_sha256": "ede499fa2c4cbf78252256ce02521093b848f6fa23e0daf28057b58ddd15830f",
+        "prior_bytes_sha256": "cd1c84ff2318f4cc82b216b91722c7064d5bed287ce904c8b10ba071a9f0af8d",
+        "image_transcription": {
+          "date": "2026-08-05",
+          "source_url": "https://blogger.googleusercontent.com/img/a/AVvXsEh2UJ-b_8WbL6CfCGTRKBHIcOik53RHYrRqZq0HjndXEX-02N3s8RYRTQ_9Wyt5nFQ9cSm8Kiy0L5fN_tBOyAprJlscJZxVjTHjK0b0Bqbqb5_oI8sGUrKBx8pB7nnT6-UWGCeiOolRMqcmuhUuKbMw0AKDg5Cr5JRhV_Thz0KRAeJpabYyxResCClEofHx",
+          "image_sha256": "bc709b05ff5e18d514a161dad34320402e0b84a508261a3b33ce8674dcc15967",
+          "image_bytes": 191761,
+          "dimensions": "800x1035",
+          "status": "PARTIAL — upper contours transcribed with confidence; dense interleaved arcs not transcribed rather than guessed",
+          "correction": "MANUS: \"snub-poemed can be quoted. we should grab the image.\" Correct — TACHYON had reasoned that an image-borne poem \"contains no prose to quote at all\" and closed a verifier flag on that basis. The poem's text is IN the image and had simply not been fetched. The image URL was already in the record body as a bare link. Fetched, read, and partially transcribed."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -240169,6 +240180,13 @@
           "reason": "DW-039 intake #701 (manual verification: \"snub-nosed,\" is the traditional description of Socrates cited as external fact, not a body quotation — the work is an image-borne poem containing no prose)",
           "was": "\"Snub-Poemed\"",
           "now": "“Snub-Poemed” is an image-borne concrete poem in which letters form the face of Socrates, with the philosopher’s characteristic snub nose emerging from uneven typographic density. The companion study describes the face as initially appearing to be scattered textual noise and becoming visible through sustained attention. Language supplies not a caption but the material body of the figure.\n\nThe deposited Markdown body does not contain the visual poem’s bytes. It contains only an empty image link to a remote Blogger-hosted asset. The record is therefore complete as an image-bearing reference only while that external asset remains available; it is not self-preserving. The work must be locally archived with image bytes, format, dimensions, checksum, accessible description, and creator attribution. A zero-word count is irrelevant to completeness but does reveal the absence of a textual representation."
+        },
+        {
+          "date": "2026-08-05",
+          "field": "body_status",
+          "reason": "IMAGE FETCHED AND TRANSCRIBED (partial): the concrete poem's text was in its image and had never been read; correcting the earlier claim that the work contained no quotable prose",
+          "was": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before",
+          "now": "{\"class\": \"image_borne\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 10, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"class_before"
         }
       ],
       "date_modified": "2026-08-05",
