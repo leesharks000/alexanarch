@@ -383089,7 +383089,7 @@
       "body_status": {
         "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "SEATED",
         "residual_chars": 6521,
         "audited_at": "2026-07-19T21:18:41Z",
         "audit_version": "mint-time-declaration",
@@ -383111,7 +383111,14 @@
         },
         "work_sha256": "183473a1c6359a70af38fe5f10cbec6c82f233be6d7096ed6e95b8386d564b09",
         "source_recovery": "2026-08-04 AUDIT DIRECTIVE SATISFIED (\"Recover and seat the paper\"): canonical PDF supplied by MANUS (AI_Native_Operating_Systems_Need_a_Fifth.pdf); converted via scripts/pdf_to_markdown.py (prose reflow, heading detection, verse preserved).",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "recovery_status_superseded": {
+          "was": "PASS_COMPLETE_TEXT_NOT_SEATED",
+          "residual_chars_was": 6521,
+          "measured_prose_words_was": 86,
+          "corrected": "2026-08-07",
+          "why": "These fields measured the record BEFORE the canonical PDF was supplied and seated on 2026-08-04. They were left describing a state the record had already left, so the record declared its own text unseated while displaying it. Retained rather than deleted: the measurements were true when taken."
+        }
       },
       "references_concepts": [
         "Companion to",
@@ -383266,7 +383273,19 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "canonical_text",
+          "note": "TABLE REPAIR: the 2026-08-04 PDF conversion flattened two comparison tables into space-aligned columns with blank lines between rows, so they rendered as run-together prose — and carried a page-break header repeat mid-table plus a cell wrapped across three lines. Converted to markdown tables, which the record renderer already supported. This is repair toward fidelity: the source PDF has tables and the conversion lost them. A corpus scan found 110 other bodies with space-aligned column residue and NONE with both PDF provenance and a table header — the rest are deliberate spatial composition (poetry, the Space Ark ASCII transforms) and were not touched."
+        },
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "STALE AUDIT FIELDS: recovery_status still read PASS_COMPLETE_TEXT_NOT_SEATED after the text was seated on 2026-08-04, alongside residual_chars and measured_prose_words from the metadata-only state. The record was declaring its own text unseated while displaying it. Corrected to SEATED; prior values retained under recovery_status_superseded."
+        }
+      ]
     },
     {
       "deposit_number": 1343,
