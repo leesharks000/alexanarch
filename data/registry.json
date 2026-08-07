@@ -364577,7 +364577,7 @@
       "title": "Crimson Hexagon Employee Directory Export (2017-10-23)",
       "creator": "Sharks, Lee; Sigil, Johannes; Cranes, Rebekah; Feist, Jack",
       "date": "2026-01-28",
-      "description": "DOI(s): 10.5281/zenodo.18365297, 10.5281/zenodo.18365298. Zenodo removal forensics: removal_date 2026-06-19T11:35:56.281214+00:00, removal_reason out-of-scope, removed_by user 1060945. HRIS export from Crimson Hexagon Research Division dated October 23, 2017, recovered from legacy Workday mirror. Contains 42 personnel records across Executive, Research, Operations, Finance, HR, Security, Engineering, Data Acquisition, Customer Success, Marketing, and Facilities departments. Notable features include a three-tier attestation system (FIC/FORENSIC/FIC+FORENSIC) distinguishing synthetic records from those appearing in recovered artifacts. Anomalous records include SHARKS-001 (phone_ext = \"7B\", employment_type = \"FT?\", status = MONITORED), a service account that accessed the CTO m json; if canonical bytes surface, a full-text version supersedes this record per the versioning protocol.",
+      "description": "HRIS export from Crimson Hexagon Research Division dated October 23, 2017, recovered from a legacy Workday mirror. 42 personnel records across Executive, Research, Operations, Finance, HR, Security, Engineering, Data Acquisition, Customer Success, Marketing and Facilities. A three-tier attestation system (FIC / FORENSIC / FIC+FORENSIC) distinguishes synthetic records from those appearing in recovered artifacts. Anomalous entries include SHARKS-001 (phone_ext \"7B\", employment_type \"FT?\", status MONITORED), a service account that accessed the CTO memo post-acquisition, and a fully redacted employee maintained as structural negative space. Email domains use .invalid per RFC 2606. Part of the Crimson Hexagon Afterlife Archive — a literary project inhabiting the digital remains of the defunct social-media analytics firm following its 2018 merger with Brandwatch. This is forensically styled literature, not an authentic breach.",
       "content_type": "Creative prose",
       "license": "CC-BY-4.0",
       "substrate": "Human-only original; metadata capture assembled and framed by TACHYON in-session (transport D, No-Double-Draw).",
@@ -364598,7 +364598,7 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0512-text.md",
-      "wiki_article": "**Crimson Hexagon Employee Directory Export (2017-10-23)** is a work of creative prose by Lee Sharks, **Johannes Sigil**, **Rebekah Cranes** and **Jack Feist**, deposited 28 January 2026 — an HRIS export from the Research Division, recovered from a legacy Workday mirror.\n\nIt contains **42 personnel records** across Executive, Research, Operations, Finance, HR, Security, Engineering, Data Acquisition, Customer Success, Marketing and Facilities. The completeness of the departmental spread is the artifact's argument: an institution is populated, and a directory is the document in which its population becomes countable.\n\nThe export belongs to the Afterlife Archive, specified as data-breach-as-genre at #1286. The record's creator field carried **\"Cranes, Rebelah\"** until 5 August 2026, when the misspelling was corrected — a heteronym's name is an identity rather than a label, and a typo fragments the voice across the corpus and breaks creator-facet grouping. It was the sole instance corpus-wide.",
+      "wiki_article": "**Crimson Hexagon Employee Directory Export (2017-10-23)** is a work of creative prose by Lee Sharks, **Johannes Sigil**, **Rebekah Cranes** and **Jack Feist**, deposited 28 January 2026 — an HRIS export from the Research Division, recovered from a legacy Workday mirror.\n\nIt contains **42 personnel records** across Executive, Research, Operations, Finance, HR, Security, Engineering, Data Acquisition, Customer Success, Marketing and Facilities. The completeness of the departmental spread is the artifact's argument: an institution is populated, and a directory is the document in which its population becomes countable.\n\nThe export belongs to the Afterlife Archive, specified as data-breach-as-genre at #1286. The record's creator field carried **\"Cranes, Rebelah\"** until 5 August 2026, when the misspelling was corrected — a heteronym's name is an identity rather than a label, and a typo fragments the voice across the corpus and breaks creator-facet grouping. It was the sole instance corpus-wide. The record held only a DataCite metadata capture until 7 August 2026, when the canonical bytes were recovered from the authorial blog surface where they had been all along; the directory's 42 rows are now seated as the body.",
       "wiki_status": "provisional",
       "entities": [
         {
@@ -364655,9 +364655,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "SEATED",
         "residual_chars": 4986,
         "audited_at": "2026-07-19T21:17:11Z",
         "audit_version": "mint-time-declaration",
@@ -364684,7 +364684,13 @@
         },
         "work_sha256": "10bfdd6213e8516e1231a2c7d5895916a099540b3b63e2a126acfa3dadf698cf",
         "prior_bytes_sha256": "70a36bce766b3abef5dafa98a964c2858f1816e1c2d1f981c4ce215951c03e9c",
-        "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched."
+        "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
+        "source_recovery": "2026-08-07: canonical bytes recovered from the authorial blog surface https://mindcontrolpoems.blogspot.com/2025/12/employeedirectory2017-10-23csv.html — the work was on the blog throughout. Verified by presence of every anomaly the captured description names: SHARKS-001, phone_ext 7B, status MONITORED, the FIC/FORENSIC attestation tiers, and the RFC 2606 .invalid domains.",
+        "prior_state": {
+          "was": "metadata capture only",
+          "captured_chars": 2915,
+          "seated_chars": 13166
+        }
       },
       "references_concepts": [
         "Crimson Hexagon Archive",
@@ -364753,7 +364759,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "SEATED",
       "modifications": [
         {
           "date": "2026-07-30",
@@ -364875,7 +364881,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "New Human Press"
+      "publisher": "New Human Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "canonical_text",
+          "note": "SOURCE SEATED: the record stood as a metadata capture declaring the complete work unrestored while the work was published on the authorial blog. Recovered 13,166 characters and verified against the anomalies the captured description itself names. Repair carried to every level rather than the body alone: body_status class and recovery_status, the public description (capture boilerplate replaced with the work's own account), the wiki article's capture claim, and canonical_text_status."
+        }
+      ]
     },
     {
       "deposit_number": 1282,
