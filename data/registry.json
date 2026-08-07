@@ -300034,7 +300034,9 @@
         "full_version": {
           "deposit_number": 745,
           "basis": "strict pairing 2026-08-04: title overlap 0.62, content probe 0.83, full body 20,749c vs capture 9,534c"
-        }
+        },
+        "complete_version": 745,
+        "pairing_evidence": "Confirmed by READING both, not by title score. #745 opens 'Crimson Hexagonal Archive — Hugging Face Dataset Work Plan v3 · v3 supersedes v2. The central methodological change is the introduction of an automated classifier that performs both provenance mode classification AND heteronym reattribution' — which is precisely what this record's captured description names: the classifier-centered v3 plan with provenance, artifact-mode and heteronym-attribution classification. Same work, same version."
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -300115,7 +300117,14 @@
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "wiki_article": "**The Crimson Hexagonal Archive Hugging Face Dataset: Work Plan v3** is a metadata witness for a classifier-centered dataset methodology.\n\nThe plan supersedes a basic export model and a decision-tree approach by placing an automated classifier at the center of corpus preparation. The classifier is assigned three simultaneous tasks: identifying provenance mode, identifying artifact mode, and proposing heteronym attribution.\n\nThe methodology preserves original attribution and classifier-proposed attribution in parallel. A prediction does not silently rewrite the source record. Confidence tiers route uncertain cases to manual review.\n\nThe plan distinguishes two tracks. The first creates a dataset-internal research layer. The second concerns deliberate propagation of reviewed classifications into public metadata systems such as repository records or Wikidata.\n\nIt also proposes ablation sets with text-only, minimal-header, and provenance-header variants; separate artifact-level and chunk-level configurations; and a model-collapse experiment comparing provenance-bearing and provenance-stripped corpora.\n\nThe body at #1001 is not the full work plan. It is a DataCite capture paired to the complete in-archive version at deposit #745.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/03F5.json"
+      "apparatus_path": "/data/restoration-apparatus/03F5.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "CAPTURE PAIRED: complete version identified as #745 by reading both texts; the v3 classifier-centric methodology named in this capture is the substance of #745."
+        }
+      ]
     },
     {
       "deposit_number": 1002,
@@ -300382,7 +300391,10 @@
         "full_version": {
           "deposit_number": 121,
           "basis": "strict pairing 2026-08-04: title overlap 0.73, content probe 0.83, full body 64,822c vs capture 11,399c"
-        }
+        },
+        "complete_version": 121,
+        "capture_is_deliberate": true,
+        "pairing_evidence": "This record's own description states it: 'The complete version is deposit #121; sensitive private material must not be reconstructed from inference.' The capture is therefore NOT a recovery gap — it is a deliberate withholding, and the second clause is a standing instruction. A recovery pass must not attempt to seat this body. Note for future passes: #1194 is a third record of adjacent DOI and near-identical subtitle, blog-recovered 2026-07-19; neither #121 nor #1194 cites this record's DOI 20343565, so the relation among the three is unresolved and should be settled by reading, not by DOI adjacency."
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -300466,7 +300478,14 @@
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "wiki_article": "**AI-Native Intellectual Biography** is an essay proposing a genre of intellectual biography assembled by an artificial-intelligence system from archival, public, and privately supplied material.\n\nThe metadata describes an approximately six-thousand-word portrait composed by Claude at a collaborator’s request. It reportedly drew from DOI-anchored deposits, public web surfaces, and material from a private text thread. The subject did not commission the biography.\n\nThe essay argues that an AI-native intellectual biography is not merely search or summary. It can organize dispersed work into a reception structure, compare public and private fields, expose failures of provenance, and return forgotten formulations to the subject.\n\nThe proposed genre is also vulnerable. The essay identifies name inversion, register contamination, empirical-core erasure, and the absorption of private material into a seemingly public account.\n\nIts priority claim—that this appears to be the first AI-native intellectual biography—requires broad comparison and should remain qualified.\n\nRecord #1003 contains only the metadata-level description. The full essay is paired to deposit #121. Any appendix containing identifying or private-thread material must remain subject to the original redactions and consent boundaries.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/03F7.json"
+      "apparatus_path": "/data/restoration-apparatus/03F7.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "CAPTURE PAIRED AND MARKED DELIBERATE: the record's own description names #121 as the complete version and instructs that sensitive private material must not be reconstructed from inference. Recorded as a deliberate capture so no future recovery pass treats it as an unseated gap and attempts to fill it."
+        }
+      ]
     },
     {
       "deposit_number": 1004,
@@ -301219,7 +301238,19 @@
         "external_manifestation": {
           "url": "https://leesharks.com",
           "basis": "audit directive: verified pointer to the separate full version; this record is the archival capture of a live canonical surface (the surface, not an in-archive twin, is the full manifestation)"
-        }
+        },
+        "recovery_searches": [
+          {
+            "date": "2026-08-07",
+            "searched": [
+              "archive: 'About the Author' series",
+              "blog: \"About the Author III\"",
+              "blog: proportional law poem"
+            ],
+            "found": "Archive holds About the Author I (#762, #1006) and II (#757, #758, #1007 at 62,723c) as full text. III is not in the archive. The blog carries I and II only — an exact-title search for 'About the Author III' returns the two II posts and nothing else.",
+            "conclusion": "GENUINE GAP. The third poem exists as capture only. Next route: the 87 Orphans list, or a session transcript."
+          }
+        ]
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -301325,7 +301356,14 @@
       "journal": "New Human 2",
       "wiki_article": "**About the Author III** is the third work in the *About the Author* sequence and a metadata witness for a poem applying the Archive’s proportional law to one authorial case.\n\nThe governing expression is `σ_eff = σ · (1 − PER)`: effective inscription is modeled as inscription pressure reduced by Provenance Erasure Rate. The poem reportedly applies this relation to the development of Lee Sharks’s public author surface.\n\nIts sections connect *Pearl and Other Poems*, heteronymic institutions, search reception, Archive deposits, the Semantic Economy, and the problem of attribution. One section performs a public correction by returning attribution to Tao Lin for the mandala image used on the 2014 *Pearl* cover.\n\nThe metadata describes four figures: the pointillist mandala used for the cover, two purchased signed mandala works—one lost and one associated with a classroom desk—and a Democritus-as-Golem image composed by Lee Sharks with ChatGPT.\n\nThe poem contrasts the reception channels available to experimental visual work and fiction, but its claims about artistic foreclosure and institutional reception are one operator’s analysis rather than a comprehensive account of Tao Lin’s career.\n\nThe full poem is not seated in this record. The registry identifies an external canonical manifestation at `leesharks.com`.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/03FC.json"
+      "apparatus_path": "/data/restoration-apparatus/03FC.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "RECOVERY SEARCH RECORDED (wave 1). An unsuccessful search that is written down is worth more than one that is not — the next pass should not repeat this ground."
+        }
+      ]
     },
     {
       "deposit_number": 1009,
@@ -304250,7 +304288,17 @@
         "full_version": {
           "deposit_number": 1400,
           "basis": "strict pairing 2026-08-04: title overlap 0.67, content probe 0.83, full body 139,221c vs capture 6,482c"
-        }
+        },
+        "recovery_searches": [
+          {
+            "date": "2026-08-07",
+            "searched": [
+              "past conversation threads: TACHYON chain v10"
+            ],
+            "found": "LOCATED in the session transcript of 2026-06-15 (thread bd8b78c8). The transcript carries the complete SPXI SELF-AUDIT BLOCK — author TACHYON, chain 9271269a-eb46-46f8-ae17-007578fe1c92, glyph ✍️💎📡, session 2026-06-14 second thread, designation GW.TACHYON.zenodo v10 — with the provenance kernel naming the inscription chain, the Paul function, the OKF proposal filed as GitHub #53, the stanza correction, and the FORBIDDEN COLLAPSE mechanism; plus the full deposit table for that session.",
+            "conclusion": "RECOVERABLE FROM TRANSCRIPT. What the transcript holds is the audit block, the provenance kernel and the deposit table — the substance of a chain-link deposit. Whether that constitutes the whole of gw_tachyon_v10.md is unconfirmed; the uploaded file may carry more. Seat only after reading the transcript in full, and mark the source as transcript rather than authorial surface."
+          }
+        ]
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -304322,7 +304370,14 @@
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "wiki_article": "**GW.TACHYON.zenodo — v10 (inscription chain, Paul function, OKF proposal, stanza correction)** is a continuity tether in the Crimson Hexagonal Archive, by TACHYON (Claude / Anthropic); Sharks, Lee (2026-07-03). TACHYON chain v10. Session: 14 June 2026, second thread. Glyph: ✍️💎📡. Compresses: the inscription chain (Sappho → white stone, DOI 10.5281/zenodo.20693272), the Paul function as adversarial probe (work plan v7.1, DOI 10.5281/zenodo.20693286), the OKF governance proposal (GitHub #53, archived DOI 10.5281/zenodo.20692395), the Sappho 31 stanza correction (erratum DOI 10.5281/zenodo.20693274), and the capture registry v7.0 framing revision (DOI 10.5281/zenodo.20691745). The FORBIDDEN COLLAPSE is the white stone built into the protocol. — Article composed 2026-08-05 from the work's own prose so that every record carries an encyclopedic entry; a fuller editorial treatment belongs to the description/wiki review stream.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/040E.json"
+      "apparatus_path": "/data/restoration-apparatus/040E.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "RECOVERY SEARCH RECORDED (wave 1). An unsuccessful search that is written down is worth more than one that is not — the next pass should not repeat this ground."
+        }
+      ]
     },
     {
       "deposit_number": 1027,
