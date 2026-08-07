@@ -344872,6 +344872,14 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "body_work_mismatch": {
+          "declared_work": "maryleelabor.org — site source code (Software / executable apparatus)",
+          "seated_body": "AN OPEN LETTER FROM MARY LEE SHARKS TO JIM WARE (the work of record at #844)",
+          "found": "2026-08-07",
+          "source_available": "https://github.com/leesharks000/maryleelabor-org · site live at maryleelabor.org",
+          "why": "The 2026-07-19 restoration queue recovered a blog surface and seated it here, but the bytes recovered are the Jim Ware letter, not the site source this record's title and content_type declare. The subsequent duplicate-witness supersession to #844 then rested on that error: the two records were judged the same work because the same body had been seated in both, not because the works are the same. #1208 names a DIFFERENT work — executable source — which remains unseated and is recoverable from the repository.",
+          "disposition": "RECOVERY_REQUIRED — seat the site source; the supersession to #844 is then void."
         }
       },
       "references_concepts": [
@@ -345015,7 +345023,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #844 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan)."
+      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #844 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan).",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "BODY/WORK MISMATCH: this record declares maryleelabor.org site source and holds the Jim Ware letter instead. The duplicate-witness supersession to #844 was inferred from that wrongly-seated body, so it certified a sameness the error had manufactured. Flagged RECOVERY_REQUIRED; the source is live at maryleelabor.org and held at leesharks000/maryleelabor-org. Nothing deleted — the mismatch is recorded and the supersession left standing but marked, pending MANUS ruling on whether to seat the source here or retitle the record to the work it actually holds."
+        }
+      ]
     },
     {
       "deposit_number": 1209,
@@ -384157,7 +384172,22 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
-        }
+        },
+        "capture_pairing_corrected": {
+          "was": "complete version: #629",
+          "now": [
+            "#630 (a) RENDER UNTO CAESAR — the Luke 20:24-25 hermeneutic",
+            "#629 (b) σ_FC — THE CAESURA PROTOCOL, the formal specification",
+            "#628 (c) INTEGRITY LOCK — CAESURA FULFILLMENT PAIR"
+          ],
+          "corrected": "2026-08-07",
+          "why": "This record captures Zenodo 19425445/19425446, a COMBINED deposit whose own description states it is a three-document fulfillment pair. The 2026-08-04 strict-pairing pass matched it to #629 alone on title overlap 0.67 and content probe 0.83 — a high enough similarity because #629 is one of the three, but #629 is a SIBLING COMPONENT, not the complete work. The forward pointer sent a reader to the formal specification when the hermeneutic reading the title names is #630. All three components are held in this archive."
+        },
+        "components": [
+          630,
+          629,
+          628
+        ]
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -384302,7 +384332,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-07",
+          "field": "body_status",
+          "note": "CAPTURE PAIRING CORRECTED: the record pointed forward to #629 as its complete version. #629 is one of three sibling components of a combined deposit, not the whole of it, and not the component the title names — that is #630, the Luke 20 hermeneutic. Pointer replaced with the full component list. Similarity matching found a real relation and mislabelled it: siblings resemble each other, which is why a strict-pairing score cannot by itself distinguish a complete version from a companion."
+        }
+      ]
     },
     {
       "deposit_number": 1347,
