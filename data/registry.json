@@ -394875,7 +394875,14 @@
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "d8387ff330bd62d1d9779241c925112c0662b713b068c22c225d81a544f22298",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "apparatus_in_machine_layer": {
+          "found": "2026-08-08",
+          "defect": "The JSON-LD articleBody opens with 'Methodology / Assembled from DataCite full-metadata capture; no live authorial surface passed the body-head gate' — restoration apparatus published to machines as the work's text, on a record that declares class=full and was restored from the deployed surface on 2026-07-31.",
+          "cause": "The apparatus sits in a block headed 'Appendix — metadata-capture body (superseded 2026-07-31, retained per non-destruction)'. scripts/separate_apparatus.py matches '## Appendix — metadata-capture body'; this heading carries no ## prefix, so the tool did not see it.",
+          "not_repaired_because": "The retained appendix is LARGER than the work standing above it, so lifting it would take the remaining body below the separator's own 30% floor — the guard that exists precisely to stop a detector from gutting a record it has misread. The guard is right to fire here and the situation needs a ruling rather than a script: either the work is elsewhere and this text file is a stub, or the appendix should be lifted and the floor waived for a case where the appendix is known apparatus. Flagged, not forced.",
+          "generalisation": "The separator's markers do not cover every apparatus shape in the corpus. Two shapes are known: the '**Restoration status:**' head it does match, and the 'Methodology / Falsification Conditions' head it does not, which round 2 found on #1309 and #1310 and lifted by hand."
+        }
       },
       "references_concepts": [
         "Architecture-Aware Literary Traversal",
@@ -395141,7 +395148,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "FLAGGED, NOT REPAIRED: restoration apparatus is published as the work's text in this record's JSON-LD. The lift is blocked by the separator's 30% floor because the retained appendix is larger than the work above it. Needs a MANUS ruling."
+        }
+      ]
     },
     {
       "deposit_number": 1385,
