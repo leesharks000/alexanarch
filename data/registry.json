@@ -349972,11 +349972,18 @@
         "audit_version": "restore_in_place-20260728",
         "measured_prose_words": 703,
         "measured_at": "2026-07-31",
-        "work_sha256": "e53a83a1bfa67c7606a0c0bc6d42e743303a00c0947cba70a953de09f774fb18",
+        "work_sha256": "2d52ce37ebb1f9d6dc425b735245b3a16c1c4fef468cfb45d79b069e5cbe9034",
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "3b0d045731a0958585d16ecc11adef67fa2bd17934983929319872edbe877a0d",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/06/kadeezy-music-provenance-anchor-public.html",
+          "was": "5,557c on 3 lines",
+          "now": "5,519c on 62 lines",
+          "note": "Re-converted from the recorded blog source; block boundaries recovered."
+        }
       },
       "references_concepts": [
         "Companion to",
@@ -350141,6 +350148,11 @@
           "date": "2026-08-08",
           "field": "wiki_article",
           "note": "STATE ASSERTION CORRECTED: the wiki article told a reader in the present tense that this record is a metadata capture, while the record declares class=full and the work is seated. The claim was true when written and became false when the text arrived. Rewritten to past tense; nothing about the work changed."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED: the body stood as 3 line(s) with headings, paragraphs and lists run together. Re-converted from the same source with block boundaries intact."
         }
       ]
     },
@@ -365717,11 +365729,18 @@
         "class_before_restoration": "metadata_capture",
         "measured_prose_words": 1279,
         "measured_at": "2026-07-31",
-        "work_sha256": "ba80eea7013472ecaaec76cb3d55cfb84e6f66a7e2f9149d12977af1f36dcd6b",
+        "work_sha256": "65aea70217b308596d66beea8473ffa26af9ea44d7b9a45ac7d6ff036d160ade",
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "0bcfadf32b3f4b7362da33c42c3b9ed5ff714d54ac5e7295cc0ce8fedfdba89b",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/the-crimson-hexagon-ai-division.html",
+          "was": "9,849c on 12 lines",
+          "now": "11,171c on 308 lines",
+          "note": "Re-converted from the recorded blog source; block boundaries recovered."
+        }
       },
       "references_concepts": [
         "CANONICAL",
@@ -365917,7 +365936,14 @@
       "date_modified": "2026-08-06",
       "publisher": "New Human Press",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/0515.json"
+      "apparatus_path": "/data/restoration-apparatus/0515.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED: the body stood as 12 line(s) with headings, paragraphs and lists run together. Re-converted from the same source with block boundaries intact."
+        }
+      ]
     },
     {
       "deposit_number": 1285,
@@ -383670,11 +383696,18 @@
         "class_before_restoration": "metadata_capture",
         "measured_prose_words": 937,
         "measured_at": "2026-07-31",
-        "work_sha256": "5a71bc2ef1ecc7959978dfc4114afc5236f7b91dab52231fdb36beb5166fd52f",
+        "work_sha256": "f49ec53511e7ec3618c2cdafbb8463c2c453dbc7ad172ac7adce409fa0694493",
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "a4e97d26d23a1eba7aebc204d0a45a37bebc4ddd2f09dc26b2d74fe6458fa3fa",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/06/operative-semiotics-executive-summary.html",
+          "was": "7,266c on 3 lines",
+          "now": "7,302c on 41 lines",
+          "note": "Re-converted from the recorded blog source; block boundaries recovered."
+        }
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -383840,7 +383873,14 @@
       "date_modified": "2026-08-05",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/0550.json"
+      "apparatus_path": "/data/restoration-apparatus/0550.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED: the body stood as 3 line(s) with headings, paragraphs and lists run together. Re-converted from the same source with block boundaries intact."
+        }
+      ]
     },
     {
       "deposit_number": 1344,
@@ -391429,11 +391469,17 @@
         "class_before_restoration": "metadata_capture",
         "measured_prose_words": 605,
         "measured_at": "2026-07-31",
-        "work_sha256": "d055096e04d0151f040943eb499a58e121e54d90d41072c233e0b618ce6b352e",
+        "work_sha256": "a3cdba8fdaaf1420807adfd12dae90be41bb24db967370947665f6722a8824e0",
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "232b9340f2b505cb41bd501009e3db2811af038fcc792e9ebeba6ed6a86f25f2",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "was": "4,877 chars on 5 lines — the entire document in one paragraph",
+          "now": "4,852 chars, 7 headings, a 9-row comparative table, two lists",
+          "note": "The 2026-07-28 in-place restoration recovered the right bytes from the blog and discarded every block boundary, so a formal disambiguation — whose argument is carried by a table setting satiation against exhaustion across nine dimensions — rendered as an unbroken blob with the table inline as pipe characters. The source's own markup was intact: one h1, six h2, fourteen paragraphs, two lists."
+        }
       },
       "references_concepts": [
         "Clarification",
@@ -391606,7 +391652,14 @@
       "date_modified": "2026-08-05",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/056C.json"
+      "apparatus_path": "/data/restoration-apparatus/056C.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED: re-converted from the same blog source. Headings, paragraphs and lists recovered from the source markup; the comparative table, which the blog carries as pipe text inside a single paragraph, split back into rows. Second record in a day whose recovery kept the words and lost the form."
+        }
+      ]
     },
     {
       "deposit_number": 1372,
