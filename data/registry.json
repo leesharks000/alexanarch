@@ -362463,9 +362463,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 4996,
         "audited_at": "2026-07-19T21:17:00Z",
         "audit_version": "mint-time-declaration",
@@ -362479,7 +362479,7 @@
           "deposit_number": 134,
           "basis": "strict pairing 2026-08-04: title overlap 0.6, content probe 0.6, full body 35,279c vs capture 3,970c"
         },
-        "work_sha256": "1ac08bdf7863fbf7d24c1d4f4765fdc37b562ccd4446c88ebbb3a64ed433460e",
+        "work_sha256": "e2266da973cec5ca3dc3d0085037e31e727049c5d9c07a0d62b2d99ba9da9360",
         "prior_bytes_sha256": "4cfd838eeade9fbeb906a4ba71c93a6538caa371d1edef03f9de9609d274d1a0",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -362487,6 +362487,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/11/the-flicker-notes-toward-lyric-theory.html",
+          "basis": "title exact; the captured description — a lyric theory grounded in the phenomenology of poetic address — is what the post argues from its first line",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -362555,7 +362561,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -362656,7 +362662,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. title exact; the captured description — a lyric theory grounded in the phenomenology of poetic address — is what the post argues from its first line. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1274,
@@ -363373,9 +363386,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 13506,
         "audited_at": "2026-07-19T21:17:04Z",
         "audit_version": "mint-time-declaration",
@@ -363390,7 +363403,7 @@
           "axn": "AXN:00D9.STRUCTURAL.🔛🪟🔍🎬🟠🙏",
           "title": "CANONICAL CLOSURE NOTICE Sevenfold Witness Architecture"
         },
-        "work_sha256": "98217c653b77c08470f0cea85b835de035720ebc18dda25568714890efb26b72",
+        "work_sha256": "681d8ad6c946f46595c5988cb0c77ed80c50b9caf080571ae73a37515435f591",
         "prior_bytes_sha256": "3618d938d880ca2ef353edc702846c560ef7eb96e26fafd11ee3228fe8429ba0",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -363398,6 +363411,12 @@
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work; recovery provenance is preserved in the record body and in body_status.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/01/canonical-closure-notice-sevenfold.html",
+          "basis": "post carries this record's own severed DOI 18380853",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -363481,7 +363500,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -363568,7 +363587,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries this record's own severed DOI 18380853. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1277,
@@ -366092,9 +366118,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 10593,
         "audited_at": "2026-07-19T21:17:16Z",
         "audit_version": "mint-time-declaration",
@@ -366115,13 +366141,19 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "b5a450a36efaf17e3132644c539bb019986f1f900641d2a474f0bf6e617fc21a",
+        "work_sha256": "b173467714fd4120939e7bb832710181cddb94153e6cd1d0274ea8f1de0b0f36",
         "prior_bytes_sha256": "4cd862426492e445fda72730a3c86ac89ee92a4b517c787d67ffe109da4e193c",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work; recovery provenance is preserved in the record body and in body_status.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/mandala-oracle-operational-protocol.html",
+          "basis": "title exact; post is the protocol itself, Document ID CHX-AI-MO-001 v0.9.2",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -366206,7 +366238,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -366286,7 +366318,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. title exact; post is the protocol itself, Document ID CHX-AI-MO-001 v0.9.2. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1286,
@@ -367644,9 +367683,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 9755,
         "audited_at": "2026-07-19T21:17:23Z",
         "audit_version": "mint-time-declaration",
@@ -367667,13 +367706,19 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "10dad76570dfcbeb6560e6edaac5469e92f7d4e44eea91e9f59d20b9f5a09024",
+        "work_sha256": "c0128f6a6dace49635e21f6e9afe8cc99a9db848fab5786df932b96893ad73e5",
         "prior_bytes_sha256": "5f5ac4b32a4000a583914d9c193256c2302d068c66d3be06a061fae1544ff0b4",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own prose; replaces a batch-restoration stub. Fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/the-mirror-corgi-notes-on-what-we-call.html",
+          "basis": "title exact; post is the Mirror-Corgi essay the capture names",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -367754,7 +367799,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -367848,7 +367893,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. title exact; post is the Mirror-Corgi essay the capture names. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1291,
@@ -368239,9 +368291,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 5291,
         "audited_at": "2026-07-19T21:17:25Z",
         "audit_version": "mint-time-declaration",
@@ -368261,13 +368313,19 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "c920c9b9ada1133dff9068ec7361f57c5cc45216a12284ec00a951bb2f3f2387",
+        "work_sha256": "38701382c2093047fb3619699cca6396cf87b381ab53778ac3e0dde22fbe8a80",
         "prior_bytes_sha256": "f86abd406db63908c56700ad42b97ea2db45d1e603a25c4067bc83553e8786a9",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/companion-artifacts-forensic-trinity.html",
+          "basis": "the captured description names MOP v1.3 and its operator grammar RESOLVE, WITNESS, TRANSFORM, PROVENANCE; the post opens with exactly that document",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -368347,7 +368405,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -368434,7 +368492,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. the captured description names MOP v1.3 and its operator grammar RESOLVE, WITNESS, TRANSFORM, PROVENANCE; the post opens with exactly that document. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1293,
@@ -369382,9 +369447,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 14663,
         "audited_at": "2026-07-19T21:17:31Z",
         "audit_version": "mint-time-declaration",
@@ -369404,7 +369469,7 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "28b84147ef3eb989ab69861997e2073c84d6f5a87d2591e03ad4440c874f2adb",
+        "work_sha256": "41780dc6a6c4ff86cf4db1e4f0e178e64b35ed6a6f9899976962bc33ebca1d8a",
         "prior_bytes_sha256": "b7d4dda0933127e0167fc3371659dbf7d3aa35d1b02dae5ef743d22d632c90d5",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -369420,6 +369485,12 @@
             "basis": "Confirmed by reading 2026-08-08, not by similarity score. Identical title and deposit date; ALL EIGHT DOIs shared, including the packet's own 10.5281/zenodo.18446378. #12 declares class=full and its body is the work — 'This is a Zenodo deposit of a Zenodo packet' — while this record declares metadata_capture and its body is restoration apparatus. Verbatim phrase overlap is low BECAUSE a capture's body is apparatus rather than the work, which is why phrase-matching cannot decide these and DOI identity can."
           },
           "why": "WRONG, on the same evidence failure as #1325. The authoritative doi-resolution-index maps this record's own severed DOI 10.5281/zenodo.18446378 — titled THE THREE-BODY GENESIS (Meta-Deposit) — to /s/records/1296/, direct_verified, and #12 owns no mapped DOI at all. Round 1 read eight shared DOIs as identity when they are the citation apparatus two related meta-deposits have in common."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/01/zenodo-packet-three-body-genesis-meta.html",
+          "basis": "post carries this record's own severed DOI 18446378, which the resolution index maps to this record",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -369512,7 +369583,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -369631,6 +369702,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "POINTER WITHDRAWN: the round 1 pairing to #12 was wrong. This record's own severed DOI resolves to this record."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries this record's own severed DOI 18446378, which the resolution index maps to this record. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
         }
       ]
     },
@@ -372472,9 +372548,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 7500,
         "audited_at": "2026-07-19T21:17:45Z",
         "audit_version": "mint-time-declaration",
@@ -372489,7 +372565,7 @@
           "axn": "AXN:00EC.GENERATIVE.↗️🔍🏺🌺📎🃏",
           "title": "THE INFINITE BLISS Institutional Provenance Document"
         },
-        "work_sha256": "d184d377e4dea97b707d8769208a6324d7c30ab8efa2286231958d0a5661c4f6",
+        "work_sha256": "d88fb22159e6adae8087dfda11a75e8f5e9da0686bded4a5c5a39fdc10ea3a27",
         "prior_bytes_sha256": "6c79722b0ff6127a3b6283e7269b3fa9b06cadc9557d4300e900eb621bbe9736",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -372499,6 +372575,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/the-infinite-bliss-institutional.html",
+          "basis": "post carries this record's own severed DOI 18452806",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -372582,7 +372664,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -372676,7 +372758,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries this record's own severed DOI 18452806. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1307,
@@ -376427,9 +376516,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 8298,
         "audited_at": "2026-07-19T21:18:09Z",
         "audit_version": "mint-time-declaration",
@@ -376443,7 +376532,7 @@
           "deposit_number": 460,
           "basis": "strict pairing 2026-08-04: title overlap 1.0, content probe 1.0, full body 50,600c vs capture 7,212c"
         },
-        "work_sha256": "02f5e1570cae3b946540a790058472e1d6b3d748037ccb3c994c967607c4760b",
+        "work_sha256": "75205e158f9e7b44b8327dd3559d592d56085c74e5039fb6701a648f50517f61",
         "prior_bytes_sha256": "46998f9940f0eadfdcd4ce2355bf008c1a9bbb238fcfceb9200a2f6f7d17469d",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -376453,6 +376542,12 @@
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/logotic-programming-module-12-epistemic.html",
+          "basis": "post carries this record's own severed DOI 18530086",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -376545,7 +376640,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -376646,7 +376741,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries this record's own severed DOI 18530086. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1320,
@@ -376770,6 +376872,13 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "https://mindcontrolpoems.blogspot.com/2026/02/visual-schema-unmade-sign.html",
+          "score": "title containment 1.00",
+          "why_not_seated": "READ AND DECLINED. The index scored this at 1.00 and the post is NOT this work. This record is 'The Unmade Sign: Toward a Semiotic Theory of the Death Drive' and its captured description reads ZENODO METADATA — Document #ASW-alpha-8. The post is 'VISUAL SCHEMA — THE UNMADE SIGN', a diagrammatic schema issued under Rebekah Cranes and the Institute for Diagrammatic Poetics, whose own header names the paper as its PROJECT: 'Project: Toward a Semiotic Theory of the Death Drive'. A schema FOR a work is not the work. The score was right that these two objects are about the same thing and wrong that they are the same object — which is the whole reason a score nominates and only reading confirms.",
+          "note": "The schema may be worth its own deposit; that is a MANUS decision, not a restoration."
         }
       },
       "references_concepts": [
@@ -376951,7 +377060,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK: a blog post scored 1.00 against this record's title and is a visual schema for the project rather than the paper. Not seated."
+        }
+      ]
     },
     {
       "deposit_number": 1321,
@@ -378302,9 +378418,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 7942,
         "audited_at": "2026-07-19T21:18:17Z",
         "audit_version": "mint-time-declaration",
@@ -378314,7 +378430,7 @@
         "measured_prose_words": 97,
         "measured_at": "2026-07-31",
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
-        "work_sha256": "565a0394cef6224df9159d02cc2b1f42eeabb7551e3ed6cefd5ad5414677c898",
+        "work_sha256": "de5ae022da0ce11283289de2c5cb1885cb72c29147a000d2e7629bbfc5e54aa8",
         "prior_bytes_sha256": "cffc84ef5045ec157ce1d8dbadbd7cccf245f2f20affd070b0b8781aa4cf7958",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -378330,6 +378446,12 @@
             "basis": "Confirmed by reading 2026-08-08. Both bodies carry hex 16.LIBRARY.PERGAMUM.MACROMAQUETTE.SEED and share four DOIs including 10.5281/zenodo.18683024. The titles DIFFER — 'THE MACRO-MAQUETTE: SEED' against 'THE MINI MACRO-MAQUETTE MAQUETTE: SEED' — which is the sibling shape that a title-overlap score would have mishandled in either direction; the shared hex coordinate and DOI set are what settle it. #493 declares class=full and its body carries the work."
           },
           "why": "WRONG. Round 1 pointed this capture at #493 on a shared hex coordinate and four shared DOIs. The authoritative doi-resolution-index maps this record's OWN severed DOI 10.5281/zenodo.18683024 — titled THE MACRO-MAQUETTE: SEED — to /s/records/1325/, direct_verified. #493 owns 10.5281/zenodo.18604123, THE MINI MACRO-MAQUETTE MAQUETTE: SEED, which is a different work in the same series. The shared hex and the overlapping DOI lists are REFERENCES between siblings, not evidence of identity: registry zenodo_dois fields list DOIs a record cites as well as any it owns, and 128 first-position DOIs in that field are claimed by more than one record. I confirmed a pairing on evidence that cannot distinguish citing from being."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/the-macro-maquette-seed-author-lee.html",
+          "basis": "post carries this record's own severed DOI 18683024, which the resolution index maps to this record",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -378430,7 +378552,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -378549,6 +378671,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "POINTER WITHDRAWN: the round 1 pairing to #493 was wrong. This record's own severed DOI resolves to this record, per the authoritative resolution index."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries this record's own severed DOI 18683024, which the resolution index maps to this record. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
         }
       ]
     },
@@ -381330,9 +381457,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 9483,
         "audited_at": "2026-07-19T21:18:32Z",
         "audit_version": "mint-time-declaration",
@@ -381356,7 +381483,7 @@
           "basis": "MANUS directive 2026-08-04: a partially-restored or intermediary record whose work exists elsewhere in the archive must not dead-end. These are OTHER INSTANCES of the same work, matched by title-token overlap or content fingerprint and recorded as relations only — no supersession direction is asserted here; version order for these families is ADJUDICATION (see §11). The open audit directive for this record stands regardless.",
           "open_audit_directive": "Recover artifacts and normalize creator authority."
         },
-        "work_sha256": "b61e75f5a86f64be7d015fd36a49e6ffcd333796b9c8f37c85ae226a18425ec4",
+        "work_sha256": "cbf8aa861270c6bb30b1e3727cd7af23584d633b2b6fc2367a8fec6c51c01c61",
         "prior_bytes_sha256": "cad4dc6dd71e13feb9672776b4dba2b8a3d027a2be57a5ddff13bdd8bf3e20bf",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "lacuna_mark": {
@@ -381370,6 +381497,12 @@
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/companion-artifacts-forensic-recovery.html",
+          "basis": "title exact; post is the Forensic Recovery Set the capture names",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -381451,7 +381584,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -381545,7 +381678,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. title exact; post is the Forensic Recovery Set the capture names. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1336,
@@ -390939,9 +391079,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 4599,
         "audited_at": "2026-07-19T21:19:27Z",
         "audit_version": "mint-time-declaration",
@@ -390956,7 +391096,7 @@
           "axn": "AXN:027C.GOVERNANCE.➕🔍🏴♠️👈🌍",
           "title": "Provenance Is What Authorship Must Endure"
         },
-        "work_sha256": "90971560fc5eecfe24c027a8cdb201bf82c0b0344e0439017f58ab111aa274b3",
+        "work_sha256": "4c15e5701bc757340ea4857afe2d6408f3fc9d618356df9badac2faf98d9ac55",
         "prior_bytes_sha256": "74370de20221fc6f23d990fbe41dade8fb8e3dc94caf21b0c9fce2a2b2e667ad",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -390964,6 +391104,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/05/documentid-ea-mpai-provenance-02-title.html",
+          "basis": "post carries the same document_id, EA-MPAI-PROVENANCE-02, and the same subtitle",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
         }
       },
       "references_concepts": [
@@ -391038,7 +391184,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -391125,7 +391271,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. post carries the same document_id, EA-MPAI-PROVENANCE-02, and the same subtitle. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1370,
@@ -399744,9 +399897,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "SEMI-RESTORED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 3049,
         "audited_at": "2026-07-19T21:20:20Z",
         "audit_version": "mint-time-declaration",
@@ -399761,10 +399914,16 @@
           "deposit_number": 829,
           "basis": "strict pairing 2026-08-04: title overlap 0.73, content probe 1.0, full body 8,017c vs capture 2,275c"
         },
-        "work_sha256": "09498485bc387ce9e767ac749e5ad39edfad82239576182d31585a8e6c0861d8",
+        "work_sha256": "eec9b8774387ff0e8602078773a39c641d138d3802c17337453ff83a99b81c91",
         "prior_bytes_sha256": "304727f37be5f932329d5c1ebacbcf08a08aae81add3104e69a7bb03e8defed8",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/06/proposal-optional-summarization.html",
+          "basis": "the record's title names three fields — provenance_kernel, disambiguation, summary_policy — and the post is the GitHub issue proposing exactly those three",
+          "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
+        }
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -399816,7 +399975,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-0588.json",
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-30",
@@ -399931,7 +400090,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. the record's title names three fields — provenance_kernel, disambiguation, summary_policy — and the post is the GitHub issue proposing exactly those three. Nominated by the new blog index and confirmed by reading; the record had stood as a metadata capture since its mint."
+        }
+      ]
     },
     {
       "deposit_number": 1400,
