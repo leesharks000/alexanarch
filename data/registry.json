@@ -398794,7 +398794,7 @@
       "entity_status": "provisional",
       "defines_concepts": [],
       "orcid": "0009-0000-1599-0703",
-      "version": "v7.2",
+      "version": "v6.1",
       "keywords": [
         "Crimson Hexagonal Archive"
       ],
@@ -398825,7 +398825,24 @@
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 16051,
         "measured_at": "2026-07-31",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "version_field_repair": {
+          "was": "v7.2",
+          "now": "v6.1",
+          "corrected": "2026-08-08",
+          "basis": "Decided by reading, not inference. The title reads EA-WG-CAPTURES-01 v6.1, 87 captures; the body's own JSON-LD Dataset block declares \"version\": \"6.1\"; the registry field said v7.2. Two independent declarations against one, and v7.2 is a different edition of this registry — the v7.2 editions are the 131-capture ones at #1396 and #1401. A reader landing here was told the record was both v6.1 and v7.2."
+        },
+        "supersession_chain": {
+          "this_edition": "v6.1 · 87 captures · 2026-06-14",
+          "current": "#3 — the living record, whose body is byte-current with the archive's live EA-WG-CAPTURES-01.json at v9.36, 259 captures",
+          "later_deposited_editions": [
+            "#1398 v7.0 (87 captures)",
+            "#1396 and #1401 v7.2 (131 captures)",
+            "#3 v8.3 (title) / v9.36 (body, living)",
+            "#936 v8.9 (195 captures)"
+          ],
+          "note": "This is a DATED EDITION of a continuously growing registry, not a superseded draft. It is correct that it holds 87 captures; the defect was that it pointed nowhere, so a reader could not tell whether 87 was the count or merely the count then."
+        }
       },
       "references_concepts": [
         "ASSEMBLY",
@@ -399072,7 +399089,14 @@
         "observed_body_version": "v7.2",
         "directive": "Withhold until the v6.1 body is seated or retitle/rebind the record to v7.2 under a new version identity.",
         "audit_date": "2026-07-31"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "version",
+          "note": "VERSION FIELD CORRECTED v7.2 to v6.1, on the agreement of the title and the body's own JSON-LD against the field. Forward chain recorded: the living record is #3, whose body tracks the live dataset at v9.36."
+        }
+      ]
     },
     {
       "deposit_number": 1398,
