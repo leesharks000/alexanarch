@@ -344922,19 +344922,18 @@
         "measured_prose_words": 1593,
         "measured_at": "2026-07-31",
         "work_sha256_declared": "574ef0cab3e06661a1cdc3320d072833b5c451bf7223512b8cd9a5e3efb814f1",
-        "work_sha256": "c68c399f9cf47e76339f750a6e5c1635debe3aea060b25e7b8d86e64e8fe77ef",
+        "work_sha256": "b237be5e6816ba250b65c2b820b60c4868557a3ee34ad28f1bef5fef195a72d3",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
         },
-        "body_work_mismatch": {
-          "declared_work": "maryleelabor.org — site source code (Software / executable apparatus)",
-          "seated_body": "AN OPEN LETTER FROM MARY LEE SHARKS TO JIM WARE (the work of record at #844)",
-          "found": "2026-08-07",
-          "source_available": "https://github.com/leesharks000/maryleelabor-org · site live at maryleelabor.org",
-          "why": "The 2026-07-19 restoration queue recovered a blog surface and seated it here, but the bytes recovered are the Jim Ware letter, not the site source this record's title and content_type declare. The subsequent duplicate-witness supersession to #844 then rested on that error: the two records were judged the same work because the same body had been seated in both, not because the works are the same. #1208 names a DIFFERENT work — executable source — which remains unseated and is recoverable from the repository.",
-          "disposition": "RECOVERY_REQUIRED — seat the site source; the supersession to #844 is then void."
+        "source_seated": {
+          "at": "2026-08-08",
+          "from": "https://github.com/leesharks000/maryleelabor-org",
+          "files": 11,
+          "chars": 110050,
+          "note": "The deployed source of maryleelabor.org, seated from the live repository. The site is generated: build_all.py and build_home.py compose the pages from build_helpers.py, and index.html and styles.css are carried as the rendered result so the surface is readable without running the build. Each file is listed with its own SHA-256 so any copy can be checked against this record."
         }
       },
       "references_concepts": [
@@ -344993,9 +344992,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-04C9.json",
-      "superseded_by_deposit_number": 844,
       "version_series_id": "DUP-844",
-      "duplicate_note": "DUPLICATE MINT (2026-07-19 restoration; body containment 1.0): this work already existed as deposit #844, which remains canonical. Minted because the restoration census matched identity by title only and never searched the registry; wired per MANUS ruling 2026-07-19. Non-destruction: record retained, authority consolidated at #844.",
       "title_repair": {
         "repaired_at": "2026-07-20",
         "old": "maryleelabor.org: Source Code for the Underwater Construction Authority of Dolphindiana, Mary Lee Sharks Lead Petitioner",
@@ -345078,14 +345075,25 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #844 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan).",
       "record_modifications": [
         {
           "date": "2026-08-07",
           "field": "body_status",
           "note": "BODY/WORK MISMATCH: this record declares maryleelabor.org site source and holds the Jim Ware letter instead. The duplicate-witness supersession to #844 was inferred from that wrongly-seated body, so it certified a sameness the error had manufactured. Flagged RECOVERY_REQUIRED; the source is live at maryleelabor.org and held at leesharks000/maryleelabor-org. Nothing deleted — the mismatch is recorded and the supersession left standing but marked, pending MANUS ruling on whether to seat the source here or retitle the record to the work it actually holds."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "SOURCE SEATED. This record declared maryleelabor.org site source with content_type Software / executable apparatus and displayed the Jim Ware letter instead. The letter has been lifted to data/restoration-apparatus/ under non-destruction and the actual source — eleven files, 108,638 characters, from github.com/leesharks000/maryleelabor-org — is now the body. The supersession to #844 is void: it was inferred from the wrongly-seated body and certified a sameness the error had manufactured. FLAGGED ONCE AND NOT FIXED: this defect was identified earlier the same day and recorded as RECOVERY_REQUIRED pending a ruling. The ruling had already been given. A flag is not a repair, and recording a defect twice is not the same as closing it once."
         }
-      ]
+      ],
+      "voided_relations": {
+        "superseded_by_deposit_number": 844,
+        "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #844 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan).",
+        "duplicate_note": "DUPLICATE MINT (2026-07-19 restoration; body containment 1.0): this work already existed as deposit #844, which remains canonical. Minted because the restoration census matched identity by title only and never searched the registry; wired per MANUS ruling 2026-07-19. Non-destruction: record retained, authority consolidated at #844.",
+        "voided_at": "2026-08-08",
+        "why": "VOID. The supersession to #844 was inferred from body containment 1.0 — this record's body matched #844's completely — and that containment existed because THE WRONG WORK HAD BEEN SEATED HERE. The 2026-07-19 restoration queue recovered a blog surface and placed the Jim Ware letter in a record declaring maryleelabor.org site source. The duplicate detector then read the error as evidence and certified a sameness the error had manufactured. #844 remains the record of standing for the letter, correctly and independently; it is simply nothing to do with this record, which is a software deposit."
+      }
     },
     {
       "deposit_number": 1209,
