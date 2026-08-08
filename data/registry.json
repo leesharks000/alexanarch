@@ -384342,7 +384342,7 @@
       "body_status": {
         "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 3998,
         "audited_at": "2026-07-19T21:18:47Z",
         "audit_version": "mint-time-declaration",
@@ -384351,7 +384351,7 @@
         "reclassified_at": "2026-07-28T17:49:24.757128+00:00",
         "measured_prose_words": 68,
         "measured_at": "2026-07-31",
-        "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
+        "recovery_status_note": "Text seated 2026-08-08 from the authorial blog surface. The prior status PASS_COMPLETE_TEXT_NOT_SEATED was accurate until then and drove the JSON-LD to declare creativeWorkStatus metadata_only and conditionsOfAccess 'the canonical full text of this work is not held by this archive' — which would have gone on telling machines the work was absent while a reader saw it on the page.",
         "work_sha256": "85d746d745e36e09e577742ec9c7c58bec9750f44308ce2a00176fcc5dcf8203",
         "prior_bytes_sha256": "37928e90a280160afbc73a9b5bd8e370148f362c0974a038adbbf8ed20477255",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
@@ -384413,7 +384413,8 @@
           "deposit_number": 630,
           "work": "EA-CAESURA-01a — RENDER UNTO CAESAR",
           "note": "Both records hold document (a). #630 was seated from the release; #1346 was minted from a DataCite capture of the severed combined deposit and restored to the same work on 2026-08-08. Declared rather than resolved: which record is of standing is a MANUS ruling, and both now carry the complete text from the authorial surface."
-        }
+        },
+        "recovery_status_prior": "PASS_COMPLETE_TEXT_NOT_SEATED"
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -384464,7 +384465,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-0553.json",
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -384574,12 +384575,23 @@
           "date": "2026-08-08",
           "field": "description, wiki_article",
           "note": "Both described the combined three-document release and called this record a metadata capture. Rewritten to document (a), which it holds. Prior description retained."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status.recovery_status",
+          "note": "Cleared PASS_COMPLETE_TEXT_NOT_SEATED after seating the text. The stale status was driving the machine layer to declare the work unheld while the human layer displayed it — the two surfaces disagreeing about whether the archive has the document."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text_status",
+          "note": "Corrected metadata_only to recovered_full_text. This field drives creativeWorkStatus and conditionsOfAccess in the record's JSON-LD, so while the page displayed the restored work the structured data went on telling crawlers 'the canonical full text of this work is not held by this archive'. Human and machine layers disagreeing about whether the archive HAS a document is the sharpest form of the availability defect the T6 status enum exists to prevent — and the enum was right, the value was stale."
         }
       ],
       "superseded_fields": {
         "title_wrong_work": "The Caesura: A Sovereignty Audit Protocol Derived from Luke 20:24–25 (EA-CAESURA-01)",
         "description_combined_release": "Three-document fulfillment pair: (a) hermeneutic reading of Luke 20:24–25 as a sovereignty audit protocol, (b) formal σ_FC specification implemented in Gravity Well v0.6.0, (c) integrity lock certifying mutual fulfillment φ(A,B)=TRUE ∧ φ(B,A)=TRUE. The Caesura parses sovereignty claims on commons substrates, isolates them to auditable headers, and prevents claim-substrate collapse. Render recognition to Caesar; render substrate away from him."
-      }
+      },
+      "canonical_text_status_prior": "metadata_only"
     },
     {
       "deposit_number": 1347,
