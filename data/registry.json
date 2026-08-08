@@ -369205,9 +369205,13 @@
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
         },
-        "full_version": {
-          "deposit_number": 12,
-          "basis": "Confirmed by reading 2026-08-08, not by similarity score. Identical title and deposit date; ALL EIGHT DOIs shared, including the packet's own 10.5281/zenodo.18446378. #12 declares class=full and its body is the work — 'This is a Zenodo deposit of a Zenodo packet' — while this record declares metadata_capture and its body is restoration apparatus. Verbatim phrase overlap is low BECAUSE a capture's body is apparatus rather than the work, which is why phrase-matching cannot decide these and DOI identity can."
+        "full_version_withdrawn": {
+          "withdrawn": "2026-08-08",
+          "was": {
+            "deposit_number": 12,
+            "basis": "Confirmed by reading 2026-08-08, not by similarity score. Identical title and deposit date; ALL EIGHT DOIs shared, including the packet's own 10.5281/zenodo.18446378. #12 declares class=full and its body is the work — 'This is a Zenodo deposit of a Zenodo packet' — while this record declares metadata_capture and its body is restoration apparatus. Verbatim phrase overlap is low BECAUSE a capture's body is apparatus rather than the work, which is why phrase-matching cannot decide these and DOI identity can."
+          },
+          "why": "WRONG, on the same evidence failure as #1325. The authoritative doi-resolution-index maps this record's own severed DOI 10.5281/zenodo.18446378 — titled THE THREE-BODY GENESIS (Meta-Deposit) — to /s/records/1296/, direct_verified, and #12 owns no mapped DOI at all. Round 1 read eight shared DOIs as identity when they are the citation apparatus two related meta-deposits have in common."
         }
       },
       "references_concepts": [
@@ -369414,6 +369418,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "DUPLICATE CONFIRMED: the complete work is held at #12. Round 1 of the restoration-state pass, confirmed by reading rather than by pairing score."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "POINTER WITHDRAWN: the round 1 pairing to #12 was wrong. This record's own severed DOI resolves to this record."
         }
       ]
     },
@@ -378090,9 +378099,13 @@
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
         },
-        "full_version": {
-          "deposit_number": 493,
-          "basis": "Confirmed by reading 2026-08-08. Both bodies carry hex 16.LIBRARY.PERGAMUM.MACROMAQUETTE.SEED and share four DOIs including 10.5281/zenodo.18683024. The titles DIFFER — 'THE MACRO-MAQUETTE: SEED' against 'THE MINI MACRO-MAQUETTE MAQUETTE: SEED' — which is the sibling shape that a title-overlap score would have mishandled in either direction; the shared hex coordinate and DOI set are what settle it. #493 declares class=full and its body carries the work."
+        "full_version_withdrawn": {
+          "withdrawn": "2026-08-08",
+          "was": {
+            "deposit_number": 493,
+            "basis": "Confirmed by reading 2026-08-08. Both bodies carry hex 16.LIBRARY.PERGAMUM.MACROMAQUETTE.SEED and share four DOIs including 10.5281/zenodo.18683024. The titles DIFFER — 'THE MACRO-MAQUETTE: SEED' against 'THE MINI MACRO-MAQUETTE MAQUETTE: SEED' — which is the sibling shape that a title-overlap score would have mishandled in either direction; the shared hex coordinate and DOI set are what settle it. #493 declares class=full and its body carries the work."
+          },
+          "why": "WRONG. Round 1 pointed this capture at #493 on a shared hex coordinate and four shared DOIs. The authoritative doi-resolution-index maps this record's OWN severed DOI 10.5281/zenodo.18683024 — titled THE MACRO-MAQUETTE: SEED — to /s/records/1325/, direct_verified. #493 owns 10.5281/zenodo.18604123, THE MINI MACRO-MAQUETTE MAQUETTE: SEED, which is a different work in the same series. The shared hex and the overlapping DOI lists are REFERENCES between siblings, not evidence of identity: registry zenodo_dois fields list DOIs a record cites as well as any it owns, and 128 first-position DOIs in that field are claimed by more than one record. I confirmed a pairing on evidence that cannot distinguish citing from being."
         }
       },
       "references_concepts": [
@@ -378307,6 +378320,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "DUPLICATE CONFIRMED: the complete work is held at #493, established by shared hex coordinate and DOI set rather than by title similarity, which differs."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "POINTER WITHDRAWN: the round 1 pairing to #493 was wrong. This record's own severed DOI resolves to this record, per the authoritative resolution index."
         }
       ]
     },
