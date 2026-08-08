@@ -369197,6 +369197,10 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "full_version": {
+          "deposit_number": 12,
+          "basis": "Confirmed by reading 2026-08-08, not by similarity score. Identical title and deposit date; ALL EIGHT DOIs shared, including the packet's own 10.5281/zenodo.18446378. #12 declares class=full and its body is the work — 'This is a Zenodo deposit of a Zenodo packet' — while this record declares metadata_capture and its body is restoration apparatus. Verbatim phrase overlap is low BECAUSE a capture's body is apparatus rather than the work, which is why phrase-matching cannot decide these and DOI identity can."
         }
       },
       "references_concepts": [
@@ -369397,7 +369401,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Record supersession: the record of standing for this work is #12. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row."
+      "superseded_reason": "Record supersession: the record of standing for this work is #12. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row.",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "DUPLICATE CONFIRMED: the complete work is held at #12. Round 1 of the restoration-state pass, confirmed by reading rather than by pairing score."
+        }
+      ]
     },
     {
       "deposit_number": 1297,
@@ -378057,6 +378068,10 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "full_version": {
+          "deposit_number": 493,
+          "basis": "Confirmed by reading 2026-08-08. Both bodies carry hex 16.LIBRARY.PERGAMUM.MACROMAQUETTE.SEED and share four DOIs including 10.5281/zenodo.18683024. The titles DIFFER — 'THE MACRO-MAQUETTE: SEED' against 'THE MINI MACRO-MAQUETTE MAQUETTE: SEED' — which is the sibling shape that a title-overlap score would have mishandled in either direction; the shared hex coordinate and DOI set are what settle it. #493 declares class=full and its body carries the work."
         }
       },
       "references_concepts": [
@@ -378265,7 +378280,14 @@
       "date_modified": "2026-08-06",
       "publisher": "New Human Press",
       "journal": "New Human 2",
-      "superseded_reason": "Record supersession: the record of standing for this work is #493. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row."
+      "superseded_reason": "Record supersession: the record of standing for this work is #493. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row.",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "DUPLICATE CONFIRMED: the complete work is held at #493, established by shared hex coordinate and DOI set rather than by title similarity, which differs."
+        }
+      ]
     },
     {
       "deposit_number": 1326,
@@ -389174,7 +389196,13 @@
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 2806,
         "measured_at": "2026-07-31",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "state_declaration_defect": {
+          "found": "2026-08-08",
+          "declared": "renders a metadata-capture banner",
+          "actual": "class=full; the body is EA-THREE-SIXTY-01 v2.0 in full, with the operator protocol",
+          "why": "This record was nominated as a capture and is not one. It declares class=full and holds the complete v2.0 document, while rendering a capture banner it has outgrown. The actual capture of this work is #1363, which declares metadata_capture and shares DOI 10.5281/zenodo.19885859 with it. A pairing script reading the banner would have pointed the full text at its own fragment — the relation inverted. Flagged for a MANUS ruling rather than silently reclassified, because clearing a banner is a state assertion."
+        }
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -389331,7 +389359,14 @@
         "observed_body_version": "v2.0",
         "directive": "No material correction.",
         "audit_date": "2026-07-31"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "STATE DECLARATION DEFECT: renders a capture banner while declaring class=full and holding the complete work. The capture of this work is #1363. Flagged, not cleared."
+        }
+      ]
     },
     {
       "deposit_number": 1365,
