@@ -362126,9 +362126,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 6228,
         "audited_at": "2026-07-19T21:16:59Z",
         "audit_version": "mint-time-declaration",
@@ -362143,7 +362143,7 @@
           "axn": "AXN:006C.GOVERNANCE.☿📝📝🌋🍄⛩️",
           "title": "INTEGRITY-COHERENCE AUDIT (ICA): Installation Protocol for Summarizer Systems — A Poem for Machine Readers"
         },
-        "work_sha256": "750dbe637a5a15139266ec71d95c0309d38d7f7ce907dcb220da3f35caa05111",
+        "work_sha256": "3b9b806e886fe6632a648e4d7c646a36a4ae412dc0b82402c861b76261d439a6",
         "prior_bytes_sha256": "695b88775594b62c2529aee52ade61727e935b1bdd41ad6fd1a3858f3220ad75",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
@@ -362151,6 +362151,25 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "why_the_passes_missed_it": {
+          "the_url_was_in_the_queue": "candidate_blog_urls held the correct post throughout",
+          "what_was_scored": "six OTHER urls, none of them the one in candidate_blog_urls",
+          "gate": "head_containment 0.67 against a 0.75 threshold",
+          "absent_tokens": [
+            "crimson",
+            "hexagon",
+            "archive"
+          ],
+          "cause": "The queue's truth title ends '— Crimson Hexagon Archive', a PUBLICATION SURFACE suffix that this archive's own W11 title-hygiene rule, ratified 2026-08-04, declares is not part of a work title. The gate scored the author's page against an imprint line the author never wrote at the top of it. Strip the suffix and containment is 1.00. The blog post's own headline ends '— A Poem for Machine Readers' instead.",
+          "same_root_as": 1287,
+          "root_cause": "THE GATE MEASURED THE DEPOSIT'S METADATA AGAINST THE WORK. On #1287 the noise was a DOI the source predates and cannot cite; here it is an imprint line. Neither is what the author put at the head of the page."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/01/integrity-coherence-audit-ica.html",
+          "blog_title": "INTEGRITY-COHERENCE AUDIT (ICA): Installation Protocol for Summarizer Systems — A Poem for Machine Readers",
+          "found_by": "MANUS by hand; now also by scripts/index_blog.py at title containment 1.00"
         }
       },
       "references_concepts": [
@@ -362229,7 +362248,7 @@
           "verified_by": "standalone heading in body + stripped title in body opening"
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -362337,7 +362356,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED. The correct URL was in the queue's candidate_blog_urls field the whole time while the matcher scored six others, and the gate would have rejected it anyway at 0.67 because the truth title carries a publication-surface suffix this archive has ruled is not part of a title."
+        }
+      ]
     },
     {
       "deposit_number": 1273,
