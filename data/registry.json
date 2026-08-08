@@ -364807,7 +364807,7 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "10bfdd6213e8516e1231a2c7d5895916a099540b3b63e2a126acfa3dadf698cf",
+        "work_sha256": "f0173d630e45b48aa1d1c5900872b4f0d983f19792f685604f9fd067fa7a1eb1",
         "prior_bytes_sha256": "70a36bce766b3abef5dafa98a964c2858f1816e1c2d1f981c4ce215951c03e9c",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "source_recovery": "2026-08-07: canonical bytes recovered from the authorial blog surface https://mindcontrolpoems.blogspot.com/2025/12/employeedirectory2017-10-23csv.html — the work was on the blog throughout. Verified by presence of every anomaly the captured description names: SHARKS-001, phone_ext 7B, status MONITORED, the FIC/FORENSIC attestation tiers, and the RFC 2606 .invalid domains.",
@@ -364815,6 +364815,12 @@
           "was": "metadata capture only",
           "captured_chars": 2915,
           "seated_chars": 13166
+        },
+        "structure_repair": {
+          "at": "2026-08-08",
+          "was": "13,225 chars, 0 code fences, 0 tables",
+          "now": "13,484 chars, 1 fenced CSV block (language-csv), 3 tables",
+          "note": "The 2026-08-07 recovery seated the right bytes and lost their shape. The work is an HRIS CSV export: 42 comma-delimited rows that must hold their columns, plus three reference tables — Field Definitions, Attestation Categories, Anomalous Records. All four structures had been flattened into running prose, so the CSV wrapped as sentences and each table became a bare stream of alternating headers and values. A directory whose argument is that a population becomes COUNTABLE cannot make it in prose."
         }
       },
       "references_concepts": [
@@ -365012,6 +365018,11 @@
           "date": "2026-08-07",
           "field": "canonical_text",
           "note": "SOURCE SEATED: the record stood as a metadata capture declaring the complete work unrestored while the work was published on the authorial blog. Recovered 13,166 characters and verified against the anomalies the captured description itself names. Repair carried to every level rather than the body alone: body_status class and recovery_status, the public description (capture boilerplate replaced with the work's own account), the wiki article's capture claim, and canonical_text_status."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED: re-converted from the same blog source with tables, fenced code and the source's own language-csv hint preserved. The bytes were already correct; only their shape was lost, which for a machine-readable export is most of the work."
         }
       ]
     },
