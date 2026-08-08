@@ -366304,6 +366304,15 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05, composed from the work's own opening prose; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "gate_rejection_recorded": {
+          "found": "2026-08-08",
+          "candidate": "https://mindcontrolpoems.blogspot.com/…/mra-incident-reports-expanded-packet-v11.html",
+          "head_containment": 0.44,
+          "body_containment": 0.44,
+          "verdict": "partial",
+          "same_cause_as": 1287,
+          "note": "A blog candidate was fetched and rejected by the same gate that blocked #1287: the queue's truth title carries the work's DOI, whose tokens the blog source cannot hold if it predates the deposit. Recorded, NOT restored — #1287 was confirmed by MANUS identifying the post; these two have only a score, and a score is what caused the problem. They need a human to open the URL and say whether it is the work."
         }
       },
       "references_concepts": [
@@ -366485,7 +366494,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "Flagged: a fetched blog candidate exists and was gate-rejected on the #1287 pattern. Awaiting a reading, not a rerun."
+        }
+      ]
     },
     {
       "deposit_number": 1287,
@@ -366586,9 +366602,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 10005,
         "audited_at": "2026-07-19T21:17:19Z",
         "audit_version": "mint-time-declaration",
@@ -366609,13 +366625,36 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "187a43ad70fa1adfacc6da5ea945e5eaec1aa1108bd8c8bc32427da3d6d0a5f8",
+        "work_sha256": "312205540593b3845d9748eaee09dfcf7fdad8c289936dd305e42b1fa5cee51a",
         "prior_bytes_sha256": "4089d99dd4e2d2311a99b0cd96658823432a5898c27837a6d2764bda904096be",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own prose; replaces a batch-restoration stub. Fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "why_the_passes_missed_it": {
+          "found": "The correct post WAS found, scored, and rejected. It is recorded in the restoration queue as potential_blog_matches[0] with verdict 'partial'.",
+          "url": "https://mindcontrolpoems.blogspot.com/2025/12/incident-report-llm-2025-1222-hallu.html",
+          "recorded_scores": {
+            "slug_score": 3,
+            "head_containment": 0.43,
+            "body_containment": 0.57,
+            "doi_in_post": false,
+            "verdict": "partial"
+          },
+          "gate": "restore_from_blog.py body_gate: mint only if head_containment >= 0.75",
+          "cause": "THE TRUTH TITLE CONTAINED THE DOI. The queue's title for this work is 'LLM Hallucination Incident Report — LLM-2025-1222-HALLU ├── DOI: 10.5281/zenodo.18368527 — Crimson Hexagon Archive', which tokenises to include 18368527, 5281 and zenodo. Those three tokens CANNOT APPEAR in the blog post, because the blog post predates the Zenodo deposit by five weeks — it was published 2025-12-22 and deposited 2026-01-28. The gate therefore required the source to cite an identifier that did not exist when the source was written. Recomputed now: head_containment 0.67 against a 0.75 threshold; strip the three impossible tokens and it is 0.89, comfortably over. The post also opens INCIDENT REPORT — LLM-2025-1222-HALLU while the deposit title opens LLM Hallucination Incident Report, so the shared tokens sit later in the head and the 800-character window weakened further.",
+          "second_cause": "doi_in_post was False for the same reason, which cost the fallback route: the 'strong' verdict also accepts doi_in_post AND body_containment >= 0.5, and body_containment was 0.57. A post that could not possibly contain its own future DOI failed both the primary gate and its alternate.",
+          "class": "This is not a one-record miss. Any work whose queue title carries its DOI, and whose blog original predates the deposit, is scored against tokens the source cannot hold. The gate was built to stop fuzzy matches seating wrong text — it is a good gate, and it was measuring the deposit's metadata rather than the work."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2025/12/incident-report-llm-2025-1222-hallu.html",
+          "blog_title": "INCIDENT REPORT — LLM-2025-1222-HALLU",
+          "published": "2025-12-22",
+          "deposited": "2026-01-28",
+          "found_by": "MANUS, on the first try"
         }
       },
       "references_concepts": [
@@ -366699,7 +366738,7 @@
           "basis": "Title field carried the document frontmatter block concatenated after the title and truncated at a 120- or 200-character ceiling. Cut at the first metadata marker. Read and confirmed by inspection, not pattern-matched."
         }
       ],
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -366814,7 +366853,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "New Human Press",
-      "journal": "New Human 2"
+      "journal": "New Human 2",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED. The record declared metadata capture only and had done so since 2026-07-19. The blog original was located by MANUS on a first attempt; the automated passes had already found the same URL and rejected it at head_containment 0.43 against a 0.75 gate, because the truth title carried the work's DOI and the blog post predates the deposit by five weeks and so cannot cite it."
+        }
+      ]
     },
     {
       "deposit_number": 1288,
@@ -372033,6 +372079,15 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "gate_rejection_recorded": {
+          "found": "2026-08-08",
+          "candidate": "https://mindcontrolpoems.blogspot.com/…/space-ark-glyphic-checksum-emoji.html",
+          "head_containment": 0.27,
+          "body_containment": 0.73,
+          "verdict": "partial",
+          "same_cause_as": 1287,
+          "note": "A blog candidate was fetched and rejected by the same gate that blocked #1287: the queue's truth title carries the work's DOI, whose tokens the blog source cannot hold if it predates the deposit. Recorded, NOT restored — #1287 was confirmed by MANUS identifying the post; these two have only a score, and a score is what caused the problem. They need a human to open the URL and say whether it is the work."
         }
       },
       "references_concepts": [
@@ -372223,7 +372278,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "Flagged: a fetched blog candidate exists and was gate-rejected on the #1287 pattern. Awaiting a reading, not a rerun."
+        }
+      ]
     },
     {
       "deposit_number": 1306,
