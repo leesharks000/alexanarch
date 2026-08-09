@@ -365585,6 +365585,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own prose; replaces a batch-restoration stub. Fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "the 44,124-character CRIMSON HEXAGON / NH-OS DOI REGISTRY v5.0",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "A registry that lists hundreds of DOIs cites this record's DOI; it does not contain the work. Same false-positive class as #4, the resolution index."
         }
       },
       "references_concepts": [
@@ -365770,7 +365776,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "New Human Press"
+      "publisher": "New Human Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1283,
@@ -369327,6 +369340,12 @@
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "the same DOI registry",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "As above: cited, not contained."
         }
       },
       "references_concepts": [
@@ -369494,7 +369513,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1295,
@@ -372700,6 +372726,12 @@
           "verdict": "partial",
           "same_cause_as": 1287,
           "note": "A blog candidate was fetched and rejected by the same gate that blocked #1287: the queue's truth title carries the work's DOI, whose tokens the blog source cannot hold if it predates the deposit. Recorded, NOT restored — #1287 was confirmed by MANUS identifying the post; these two have only a score, and a score is what caused the problem. They need a human to open the URL and say whether it is the work."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "14.CHAMBER.THOUSANDWORLDS — Aorist Intervention Site",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "The chamber specification cites DOI 18452597; this record is the Glyphic Checksum description-field content. Different works, one citation."
         }
       },
       "references_concepts": [
@@ -372896,6 +372928,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "Flagged: a fetched blog candidate exists and was gate-rejected on the #1287 pattern. Awaiting a reading, not a rerun."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
         }
       ]
     },
@@ -380963,9 +381000,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "SEMI-RESTORED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 2926,
         "audited_at": "2026-07-19T21:18:26Z",
         "audit_version": "mint-time-declaration",
@@ -380980,10 +381017,16 @@
           "deposit_number": 540,
           "basis": "strict pairing 2026-08-04: title overlap 0.6, content probe 1.0, full body 24,918c vs capture 2,145c"
         },
-        "work_sha256": "4533a1dc2f83aaa8b0f37cd96cc84926133afa87c9ea627b722e923030196890",
+        "work_sha256": "2406d5d37e5c47c17076ea7d0778b9b46d2f5a8e194a38dde0373fac14c654a3",
         "prior_bytes_sha256": "61bbb2aac89d6a839e6d9e2de365af2d4abceac3d456678bd3d2a4babd252952",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/03/lunar-arm-operator-shadow-space-arks.html",
+          "basis": "The post's header prints DOI 10.5281/zenodo.18931224 — this record's own severed DOI — with the same title and the same hex, 00.ROOM.SPACEARK.",
+          "found_by": "searching blog post BODIES for the severed DOI, after title matching gave this record no candidate at all"
+        }
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -381034,7 +381077,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-0544.json",
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-30",
@@ -381149,7 +381192,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog, found by DOI-in-body search after title matching returned nothing."
+        }
+      ]
     },
     {
       "deposit_number": 1332,
@@ -381271,6 +381321,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "THE SPACE ARK — What the Mathematical and Formal Symbolic Compression Hides",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "The post carries DOI 18932538; this record's severed DOI is 18931223. Adjacent deposits in one series, not the same object."
         }
       },
       "references_concepts": [
@@ -381437,7 +381493,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Record supersession: the record of standing for this work is #1331. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row."
+      "superseded_reason": "Record supersession: the record of standing for this work is #1331. Reason populated by the SAMEVER wave 2026-08-04 (pointer predates the reason discipline); basis preserved in the inscribing wave's decisions row.",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1333,
@@ -383987,6 +384050,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own prose; replaces a batch-restoration stub. Fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "COMBAT SCHOLASTICISM Part Three — On the Engines",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "This record is PART ONE, severed DOI 19113821; the post is Part Three and prints 19113822. Sibling chunks of one commentary, off by one in the DOI sequence and by two in the argument."
         }
       },
       "references_concepts": [
@@ -384125,7 +384194,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1342,
@@ -386782,6 +386858,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own prose; replaces a batch-restoration stub. Fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "The Anthropological Limit — Semantic Exhaustion and the Enclosure",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "Cites this record's DOI in passing. This record is the Consensus Constraint Protocol, EA-CCP-01."
         }
       },
       "references_concepts": [
@@ -386956,7 +387038,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1352,
@@ -396501,6 +396590,12 @@
           "date": "2026-08-05",
           "note": "— Description restored 2026-08-05 from the work's own Zenodo description as preserved in the DataCite capture; it replaces a batch-restoration stub that described the recovery event rather than the work. A fuller editorial treatment belongs to the description/wiki review stream.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "AI-Native Intellectual Biography",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "Cites this record's DOI. This record is Alice Thornburgh's The Heart of the Colossus, 06.LAL.THORNBURGH.01."
         }
       },
       "references_concepts": [
@@ -396669,7 +396764,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "New Human Press",
-      "journal": "New Human 2"
+      "journal": "New Human 2",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1386,
@@ -397366,7 +397468,13 @@
         },
         "work_sha256": "2f6862bb19fb6873be6d1a02ce4937e3f51b8c5c6a2529c5177ea406d2cd939b",
         "prior_bytes_sha256": "38014117aa1ebb3c6d29a03b7ea99fa6cf4061bfe9de93b7c2b14a183469c89d",
-        "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched."
+        "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
+        "candidate_held_back": {
+          "at": "2026-08-08",
+          "candidate": "The Meaning Caste — EA-SEI-CRITIQUE-EO-01 v3",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "A LATER VERSION, and it says so: the post declares itself v3 and states that it supersedes v1 at DOI 10.5281/zenodo.20527808, which is this record. Seating it would replace a deposited version with its successor under the name of restoration."
+        }
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -397542,7 +397650,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
+        }
+      ]
     },
     {
       "deposit_number": 1389,
@@ -400407,8 +400522,9 @@
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
         "candidate_held_back": {
           "at": "2026-08-08",
-          "candidate": "https://mindcontrolpoems.blogspot.com/2026/06/the-summarizer-as-horizon-of-reception.html",
-          "why_not_seated": "Not the work. This record is an edition of the AI Overview Capture Registry; the post is 'The Summarizer as Horizon of Reception', the PAPER about that registry, held at #833. A paper about a dataset is not the dataset."
+          "candidate": "OKF GitHub Dossier — Orientation for Fresh Instances",
+          "found_by": "DOI-in-body search",
+          "why_not_seated": "Cites this record's DOI. This record is an edition of the AI Overview Capture Registry."
         }
       },
       "references_concepts": [
@@ -400567,6 +400683,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "CANDIDATE HELD BACK after reading; the post is a different object."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "CANDIDATE HELD BACK after reading: a blog post prints this record's DOI but is not this record's work."
         }
       ]
     },
