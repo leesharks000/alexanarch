@@ -373887,10 +373887,17 @@
         "measured_at": "2026-07-31",
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
         "corrected_at": "2026-08-04",
-        "work_sha256": "0705581df227cdf2709dad6ebc4b8c7adc54679437692ddffdeebdec584aaec2",
+        "work_sha256": "c14a40ee48db50fdc494adcd24de7b1562f3a309deae7274b6088f94d450763d",
         "prior_bytes_sha256": "4016fffd12c4ff1625e381b8fe60461913d5c31b3fb85ba7942d8e6397da2565",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "lineation_restored": {
+          "at": "2026-08-08",
+          "what": "the Greek text",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/apzpz-c-sappho-31-with-reconstructed.html",
+          "method": "The authorial post sets this poem with <br/> line breaks and an indented fourth line — the adonean of the Sapphic stanza. Those breaks were applied to THIS record's own words; not one word was taken from the post. Word-sequence identity was verified before writing: 140 in, 140 out for the translation; 102 in, 102 out for the Greek.",
+          "textual_variant_preserved": null
+        }
       },
       "references_concepts": [
         "COMPLETE",
@@ -374077,6 +374084,11 @@
           "date": "2026-08-08",
           "field": "canonical_text",
           "note": "APPARATUS LIFTED: the body opened with Methodology and Falsification Conditions declaring the record assembled from a DataCite capture with no live authorial surface — while the record declares class=full and the work is seated below. The JSON-LD articleBody carried that apparatus as the work's text, so a machine reading this record was told the restoration method was the poem. Lifted to data/restoration-apparatus/, not deleted."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "LINEATION RESTORED to the Greek text. The capture had rendered five Sapphic stanzas as five prose paragraphs, dissolving the verse form of a poem whose subject is a body failing line by line. Line breaks and the indented adonean were taken from the authorial post at #436's source and applied to this record's own words, with word-sequence identity verified before writing. MANUS directed this repair more than once before it was made."
         }
       ]
     },
@@ -374190,10 +374202,17 @@
         "measured_at": "2026-07-31",
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
         "corrected_at": "2026-08-04",
-        "work_sha256": "f9dfdc38c38d588c2d0f88e1c3dd60c89fcca5e0fa839611e58d8528b4b598eb",
+        "work_sha256": "06a1f646f748e534bb19976b2e5ac17c7618bd6beb2674dceaae4d75e7df8efd",
         "prior_bytes_sha256": "002789c1d5db847971b25de077ab1ac80296cb5b21589e90642f6c4a09cf5fb4",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "lineation_restored": {
+          "at": "2026-08-08",
+          "what": "Cranes' English translation",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/apzpz-c-sappho-31-with-reconstructed.html",
+          "method": "The authorial post sets this poem with <br/> line breaks and an indented fourth line — the adonean of the Sapphic stanza. Those breaks were applied to THIS record's own words; not one word was taken from the post. Word-sequence identity was verified before writing: 140 in, 140 out for the translation; 102 in, 102 out for the Greek.",
+          "textual_variant_preserved": "APZPZ C reads 'but all must be dared'; this deposit reads 'but all can be dared'. The deposit's reading stands. Lineation was borrowed; wording was not."
+        }
       },
       "references_concepts": [
         "COMPLETE",
@@ -374380,6 +374399,11 @@
           "date": "2026-08-08",
           "field": "canonical_text",
           "note": "APPARATUS LIFTED: the body opened with Methodology and Falsification Conditions declaring the record assembled from a DataCite capture with no live authorial surface — while the record declares class=full and the work is seated below. The JSON-LD articleBody carried that apparatus as the work's text, so a machine reading this record was told the restoration method was the poem. Lifted to data/restoration-apparatus/, not deleted."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "LINEATION RESTORED to Cranes' English translation. The capture had rendered five Sapphic stanzas as five prose paragraphs, dissolving the verse form of a poem whose subject is a body failing line by line. Line breaks and the indented adonean were taken from the authorial post at #436's source and applied to this record's own words, with word-sequence identity verified before writing. MANUS directed this repair more than once before it was made."
         }
       ]
     },
