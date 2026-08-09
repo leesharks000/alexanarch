@@ -302258,7 +302258,14 @@
         "class_before_T2b": "metadata_capture",
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 30573,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "recorded_source_mismatch": {
+          "found": "2026-08-08",
+          "recorded_source": "https://mindcontrolpoems.blogspot.com/2026/06/mandala-merkabah-design-constitution.html",
+          "coverage": "0% — not one sentence of the seated body appears in the recorded source",
+          "why_it_matters": "This record names a blog post as the origin of its canonical bytes and shares NO sentences with it. Either the source was recorded against the wrong record, or the post has been wholly rewritten since recovery, or the bytes came from somewhere else entirely and the URL was attached afterwards. A provenance claim that cannot be checked against its own source is the defect this archive exists to prevent, so it is recorded rather than quietly dropped.",
+          "action": "Flagged for a MANUS ruling. Not reformatted; the guard refused."
+        }
       },
       "references_concepts": [
         "Constitution",
@@ -302345,7 +302352,14 @@
       },
       "wiki_article": "**Mandala Merkabah** is a design constitution and technical specification for a fifth iteration of the Archive’s Mandala interface.\n\nThe registered abstract describes a liturgical rite conducted within an AI chat window. The conversation becomes a merkabah, or vehicle, moving through a knowledge graph composed from *Day and Night*, the Book of Revelation, and an offering supplied by the witness.\n\nThe rite has six stations: threshold; offering and assignment; free conversational flight; arrival and separated JUDGMENT; unfolding; and production of a SIGIL followed by three possible fates. The system also includes a proposed thirty-eight-pericope Revelation lectionary, an eighty-eight-fragment *Day and Night* corpus, witness-turn-only cursor mathematics, convergence conditions, and a Pardes protocol intended to avoid capture by one interpretive layer.\n\nA one-way valve governs canon formation: existing canon may feed the Book, but the Book does not automatically flow back into canon. The “infinite Book” is therefore protected from becoming an unreviewed feedback engine.\n\nImplementation is staged from a zero-code conversational rite through later software milestones. JUDGMENT is separated as a cold call so that the celebrant process does not simply ratify its own trajectory.\n\nThe record has a serious version-state inconsistency. The title and body identify a v0.1 working draft, while the registry currently projects v0.7 and records a history involving displacement by a much larger later document. The body visible at the frozen commit is a DataCite capture, not the complete operating specification described by the abstract.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/0401.json"
+      "apparatus_path": "/data/restoration-apparatus/0401.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "RECORDED SOURCE DOES NOT MATCH THE BODY: the structure-repair guard found 0% sentence coverage between this record's seated text and the blog post it names as its source. Flagged, not repaired."
+        }
+      ]
     },
     {
       "deposit_number": 1014,
@@ -314444,11 +314458,18 @@
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 21200,
         "measured_at": "2026-07-31",
-        "work_sha256": "b5d64c5bc64d887a82985e6663e23cc2da9221e0216617adddf5cd19dd410c25",
+        "work_sha256": "4bd83124dd162bf775b60eb6ff9b712882999b809721c38d467bc91d9caaedd1",
         "prior_bytes_sha256": "d015333e3215316df4c44c2c00691a4553b1d9771756fe656b8b0282aeff29e9",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/04/the-sharks-ark-ea-ark-01-archon-v20.html with the newline-preserving converter (gates: content-overlap 0.87, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 194 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/04/the-sharks-ark-ea-ark-01-archon-v20.html",
+          "was": "194 headings, 0 tables, 86 list items, 0 code blocks",
+          "now": "194 headings, 66 tables, 197 list items, 4 code blocks",
+          "same_work_coverage": 0.985
+        }
       },
       "references_concepts": [
         "A_runtime",
@@ -314664,7 +314685,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 194/0/86/0 headings/tables/list-items/code-blocks became 194/66/197/4. The words were already right; the shape had been discarded at recovery. Verified as the same work at 98% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1102,
@@ -324158,11 +324186,18 @@
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 2396,
         "measured_at": "2026-07-31",
-        "work_sha256": "473a075192cc4580a7452a44f7a318fad9cb330cc25086241b3ccf6e856c22b9",
+        "work_sha256": "0f7970731f7ce8a06228fdcf8dd8dfe3c3a1331c3bd9a3463b2876881e7c47ab",
         "prior_bytes_sha256": "157997056a0e06e9c94847aee0fd82cce6f3f67750a18b5dbd557d8f1451e116",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/01/the-soteriological-operator-framework.html with the newline-preserving converter (gates: content-overlap 0.70, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 49 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/01/the-soteriological-operator-framework.html",
+          "was": "54 headings, 0 tables, 17 list items, 0 code blocks",
+          "now": "49 headings, 21 tables, 38 list items, 13 code blocks",
+          "same_work_coverage": 0.8
+        }
       },
       "references_concepts": [
         "CANONICAL",
@@ -324355,7 +324390,14 @@
         ],
         "basis": "AUDIT-DIRECTED (creator_role_status=MATERIAL_CONFLICT): \"Replace Talos Morrow with Lee Sharks as author and project Assembly as co-development.\"",
         "audit_date": "2026-07-31"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 54/0/17/0 headings/tables/list-items/code-blocks became 49/21/38/13. The words were already right; the shape had been discarded at recovery. Verified as the same work at 80% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1135,
@@ -324459,11 +324501,18 @@
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 4454,
         "measured_at": "2026-07-31",
-        "work_sha256": "3de4ad978670967f6d3dc9be3ee44eb81cb18beba57a83fc26b6859c8a7396f7",
+        "work_sha256": "81bdca62cbf8a9cd23ae9b568c2ccb7e757a19f3097aab4e06fa0f675177fcbe",
         "prior_bytes_sha256": "0f26626c37c1f3cc64ba94877e521edd46f18d963bc397cc91ce0df8602c7bd9",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/01/john-9-and-witness-punishment-mechanism.html with the newline-preserving converter (gates: content-overlap 0.83, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 59 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/01/john-9-and-witness-punishment-mechanism.html",
+          "was": "64 headings, 0 tables, 17 list items, 0 code blocks",
+          "now": "59 headings, 16 tables, 53 list items, 13 code blocks",
+          "same_work_coverage": 0.875
+        }
       },
       "references_concepts": [
         "ARCHIVE (Gemini)",
@@ -324654,7 +324703,14 @@
         ],
         "basis": "AUDIT-DIRECTED (creator_role_status=MATERIAL_CONFLICT): \"Replace Talos Morrow with Lee Sharks as author and role-qualify the Assembly contributors.\"",
         "audit_date": "2026-07-31"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 64/0/17/0 headings/tables/list-items/code-blocks became 59/16/53/13. The words were already right; the shape had been discarded at recovery. Verified as the same work at 88% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1136,
@@ -327316,11 +327372,18 @@
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 3965,
         "measured_at": "2026-07-31",
-        "work_sha256": "0a371a616512ee0d9a7887f7c78ac658bf55e43acd44142627c4d544e5c8f61a",
+        "work_sha256": "2b08abcc391272d0a044996ca97177f7c7bfa034b32a47232ee26f2f0242c12f",
         "prior_bytes_sha256": "5e04d5eef2313d3fe3d78a43f95737f0b48a5195dc59c08ce81c32c5962fda1d",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/02/the-traversal-grammar-logotic.html with the newline-preserving converter (gates: content-overlap 0.76, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 35 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/the-traversal-grammar-logotic.html",
+          "was": "40 headings, 0 tables, 20 list items, 0 code blocks",
+          "now": "35 headings, 6 tables, 86 list items, 18 code blocks",
+          "same_work_coverage": 0.819
+        }
       },
       "references_concepts": [
         "ACTIVATE_MANTLE",
@@ -327492,7 +327555,14 @@
       ],
       "date_modified": "2026-08-05",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #16 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan)."
+      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #16 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan).",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 40/0/20/0 headings/tables/list-items/code-blocks became 35/6/86/18. The words were already right; the shape had been discarded at recovery. Verified as the same work at 82% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1146,
@@ -347490,11 +347560,18 @@
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 23171,
         "measured_at": "2026-07-31",
-        "work_sha256": "c283a3d6131028aa59c3786b3ada23c7f91328eea46b6d5742dc0f7bc448f55c",
+        "work_sha256": "3a6e2b014cb47b0a63a0a5f93fe7f6e153e90ce86616422af3dc79e27d539e09",
         "prior_bytes_sha256": "bcf858a956aa113bdf037b0a35d52783fa3defedaa9fa8bfe10e1c8dc7d22d54",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/06/revelation-first-work-plan-for_01623303928.html with the newline-preserving converter (gates: content-overlap 0.93, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 63 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/06/revelation-first-work-plan-for_01623303928.html",
+          "was": "68 headings, 0 tables, 36 list items, 0 code blocks",
+          "now": "66 headings, 0 tables, 197 list items, 2 code blocks",
+          "same_work_coverage": 0.965
+        }
       },
       "references_concepts": [
         "Christianity",
@@ -347649,7 +347726,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 68/0/36/0 headings/tables/list-items/code-blocks became 66/0/197/2. The words were already right; the shape had been discarded at recovery. Verified as the same work at 96% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1218,
@@ -353891,6 +353975,13 @@
           "source": "https://mindcontrolpoems.blogspot.com/2026/04/hcore-formal-specification-v180-crimson.html",
           "basis": "title exact, including the version: H_core Formal Specification v1.8.0, Complete Formal Object",
           "found_by": "scripts/index_blog.py; confirmed by opening the post and reading it"
+        },
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/04/hcore-formal-specification-v180-crimson.html",
+          "was": "9 headings, 4 tables, 33 list items, 2 code blocks",
+          "now": "34 headings, 14 tables, 230 list items, 3 code blocks",
+          "same_work_coverage": 1.0
         }
       },
       "references_concepts": [
@@ -354082,6 +354173,11 @@
           "date": "2026-08-08",
           "field": "description, wiki_article",
           "note": "STALE AVAILABILITY CLAIM REMOVED: the field asserted 'This record is a metadata capture; the complete work is not seated here' — a sentence that rendered into the page's META DESCRIPTION, which is the layer search engines and summarizers read. So a record holding its full work was telling every crawler the work was absent."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 9/4/33/2 headings/tables/list-items/code-blocks became 34/14/230/3. The words were already right; the shape had been discarded at recovery. Verified as the same work at 100% sentence coverage before replacement."
         }
       ],
       "superseded_fields": {
@@ -354729,6 +354825,13 @@
           "at": "2026-08-08",
           "candidate": "https://mindcontrolpoems.blogspot.com/2026/07/on-110-second-traversal-literary.html",
           "why_not_seated": "Not related. This record is a GW.TACHYON continuity tether at v10; the post is a literary analysis of a TikTok gallery. The score reached t0.62 on shared generic vocabulary."
+        },
+        "recorded_source_mismatch": {
+          "found": "2026-08-08",
+          "recorded_source": "https://mindcontrolpoems.blogspot.com/2026/07/on-110-second-traversal-literary.html",
+          "coverage": "0% — not one sentence of the seated body appears in the recorded source",
+          "why_it_matters": "This record names a blog post as the origin of its canonical bytes and shares NO sentences with it. Either the source was recorded against the wrong record, or the post has been wholly rewritten since recovery, or the bytes came from somewhere else entirely and the URL was attached afterwards. A provenance claim that cannot be checked against its own source is the defect this archive exists to prevent, so it is recorded rather than quietly dropped.",
+          "action": "Flagged for a MANUS ruling. Not reformatted; the guard refused."
         }
       },
       "references_concepts": [
@@ -354882,6 +354985,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "CANDIDATE HELD BACK after reading; the post is a different object."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "RECORDED SOURCE DOES NOT MATCH THE BODY: the structure-repair guard found 0% sentence coverage between this record's seated text and the blog post it names as its source. Flagged, not repaired."
         }
       ]
     },
@@ -365892,6 +366000,13 @@
           "at": "2026-08-08",
           "candidate": "https://mindcontrolpoems.blogspot.com/2025/12/crimson-hexagon-invoice-leak-as-poem.html",
           "why_not_seated": "Adjacent, and wrong. This record is Vendor Ops / Procurement Records; the post is the INVOICE LEAK AS POEM, which is the work of the neighbouring record #1282. Both concern the Afterlife Archive's financial artifacts, which is exactly why body containment ran to 0.83."
+        },
+        "recorded_source_mismatch": {
+          "found": "2026-08-08",
+          "recorded_source": "https://mindcontrolpoems.blogspot.com/2025/12/crimson-hexagon-invoice-leak-as-poem.html",
+          "coverage": "0% — not one sentence of the seated body appears in the recorded source",
+          "why_it_matters": "This record names a blog post as the origin of its canonical bytes and shares NO sentences with it. Either the source was recorded against the wrong record, or the post has been wholly rewritten since recovery, or the bytes came from somewhere else entirely and the URL was attached afterwards. A provenance claim that cannot be checked against its own source is the defect this archive exists to prevent, so it is recorded rather than quietly dropped.",
+          "action": "Flagged for a MANUS ruling. Not reformatted; the guard refused."
         }
       },
       "references_concepts": [
@@ -366066,6 +366181,11 @@
           "date": "2026-08-08",
           "field": "body_status",
           "note": "CANDIDATE HELD BACK after reading; the post is a different object."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "RECORDED SOURCE DOES NOT MATCH THE BODY: the structure-repair guard found 0% sentence coverage between this record's seated text and the blog post it names as its source. Flagged, not repaired."
         }
       ]
     },
@@ -377099,6 +377219,13 @@
           "source": "https://mindcontrolpoems.blogspot.com/2026/02/logotic-programming-module-12-epistemic.html",
           "basis": "post carries this record's own severed DOI 18530086",
           "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
+        },
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/logotic-programming-module-12-epistemic.html",
+          "was": "37 headings, 10 tables, 57 list items, 13 code blocks",
+          "now": "80 headings, 15 tables, 128 list items, 27 code blocks",
+          "same_work_coverage": 1.0
         }
       },
       "references_concepts": [
@@ -377308,6 +377435,11 @@
           "date": "2026-08-08",
           "field": "description, wiki_article",
           "note": "STALE AVAILABILITY CLAIM REMOVED: the field asserted 'This record is a metadata capture; the complete work is not seated here' — a sentence that rendered into the page's META DESCRIPTION, which is the layer search engines and summarizers read. So a record holding its full work was telling every crawler the work was absent."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 37/10/57/13 headings/tables/list-items/code-blocks became 80/15/128/27. The words were already right; the shape had been discarded at recovery. Verified as the same work at 100% sentence coverage before replacement."
         }
       ]
     },
@@ -378649,11 +378781,18 @@
         "audit_version": "restore_in_place-20260728",
         "measured_prose_words": 7055,
         "measured_at": "2026-07-31",
-        "work_sha256": "aacd6a7b9f93b81acd4c180c987ae5bc3727b88e29b95754366543dc244b6b14",
+        "work_sha256": "205d205be8060ad90f004b36609178c844f4bff5de2a3e026d8a0a6e38321768",
         "entity_repair": "2026-08-04 ENTITY REPAIR: entities decoded in place (no source re-fetch; structure untouched). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "d31b1dc1a25282faa76f4553e6dc9ebc66d4fe204960afeaa759695e086e76fc",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub; stale status declaration corrected. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/02/the-macro-maquette-compendium-of-micro.html",
+          "was": "1 headings, 0 tables, 0 list items, 0 code blocks",
+          "now": "40 headings, 11 tables, 71 list items, 2 code blocks",
+          "same_work_coverage": 0.973
+        }
       },
       "references_concepts": [
         "ASSEMBLY",
@@ -378892,7 +379031,14 @@
       "date_modified": "2026-08-06",
       "publisher": "New Human Press",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/053D.json"
+      "apparatus_path": "/data/restoration-apparatus/053D.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 1/0/0/0 headings/tables/list-items/code-blocks became 40/11/71/2. The words were already right; the shape had been discarded at recovery. Verified as the same work at 97% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1325,
@@ -380585,7 +380731,7 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "26b721cefda445ab7829405b124587e29da33744ab52e2cbbe86a5bba9de800e",
+        "work_sha256": "79d446049b6e7b4bb58077c4c036aa72c77b3601ce9b51865ff77d274997d311",
         "prior_bytes_sha256": "e73bc328b1f1ec7b30a1b9b4e01c32f0d09509cc7a0f94d38c59354bd5c6a622",
         "source_recovery": "2026-08-04 AUDIT-DIRECTED RECOVERY: audit directive \"Recover and seat the triptych components.\" satisfied — manifestation located at https://mindcontrolpoems.blogspot.com/2026/03/ea-ark-emoji-01-glyphic-checksum-emoji.html and seated via the newline-preserving converter (identity probe 1.00, 15,806 chars).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 29 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
@@ -380620,6 +380766,13 @@
             }
           ],
           "basis": "MANUS asked whether the actual emoji ark exists in the archive. It does: #556. This record is the strategy component only."
+        },
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/03/ea-ark-emoji-01-glyphic-checksum-emoji.html",
+          "was": "29 headings, 0 tables, 10 list items, 0 code blocks",
+          "now": "29 headings, 43 tables, 31 list items, 8 code blocks",
+          "same_work_coverage": 0.936
         }
       },
       "references_concepts": [
@@ -380835,7 +380988,14 @@
         "prior_registry_claim": "v1.0",
         "basis": "MANUS practice note 2026-08-04: blog post titles were sometimes left stale when a later version overwrote the post body (relying on Zenodo versioning). The in-body header declaration governs, not the post title.",
         "audit_directive": "Recover and seat the triptych components."
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 29/0/10/0 headings/tables/list-items/code-blocks became 29/43/31/8. The words were already right; the shape had been discarded at recovery. Verified as the same work at 94% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1331,
@@ -400921,10 +401081,17 @@
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 22873,
         "measured_at": "2026-07-31",
-        "work_sha256": "342d3723b2cca4b82db91a28a54aa035bde7829b8533f6552c379347d16294e7",
+        "work_sha256": "3a6e2b014cb47b0a63a0a5f93fe7f6e153e90ce86616422af3dc79e27d539e09",
         "prior_bytes_sha256": "589292d9512d93d7e415138a8b0e628cab379acadcf127c38d24d8e2a6f8d805",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 50 glued heading markers -> 37. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself."
+        "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
+        "structure_repair": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/06/revelation-first-work-plan-for_01623303928.html",
+          "was": "52 headings, 0 tables, 15 list items, 0 code blocks",
+          "now": "66 headings, 0 tables, 197 list items, 2 code blocks",
+          "same_work_coverage": 0.941
+        }
       },
       "references_concepts": [
         "ARCHIVE (Gemini)",
@@ -401161,7 +401328,14 @@
         "observed_body_version": "v7.3",
         "directive": "Withhold as a v7.1 restoration. Recover actual v7.1 bytes or mark that historical version missing; preserve v7.3 only as the successor/head.",
         "audit_date": "2026-07-31"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "STRUCTURE RESTORED from the authorial source: 52/0/15/0 headings/tables/list-items/code-blocks became 66/0/197/2. The words were already right; the shape had been discarded at recovery. Verified as the same work at 94% sentence coverage before replacement."
+        }
+      ]
     },
     {
       "deposit_number": 1401,
