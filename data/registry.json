@@ -250204,7 +250204,13 @@
         "work_sha256": "b4329003a16db299d26f73075c7e8fc4125890516523ccf558a2ea480547a236",
         "prior_bytes_sha256": "6d39804033fd01cfba204bb3185a213c4156266095fff875ed8b95a85f4bb1d2",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "same_work_also_at": {
+          "deposit_number": 1259,
+          "work": "Narrative-Field Semantic Deviation: Experimental Design for a Bounded Literary Test Bed (EA-GLAS-03)",
+          "found": "2026-08-08 series audit",
+          "note": "Both records hold this work, both dated 2026-05-18. #1259 owns DOIs 20275443 and 20275444, which the resolution index maps to it; #739 owns no DOI of its own and cites #109, #110 and #1376. #1259 carries the EA-GLAS-03 v1.0 designation in its own heading and #739 does not. Declared rather than resolved: which is of standing is a MANUS ruling."
+        }
       },
       "title_repair_log": [
         {
@@ -250267,7 +250273,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Pergamon Press"
+      "publisher": "Pergamon Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "SERIES AUDIT: the same work is held at #1259. Declared, not resolved."
+        }
+      ]
     },
     {
       "axn": "AXN:0290.EMPIRICAL.🗂️♣️📌△🔚🔒",
@@ -358981,6 +358994,12 @@
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work; recovery provenance is preserved in the record body and in body_status.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "same_work_also_at": {
+          "deposit_number": 739,
+          "work": "Narrative-Field Semantic Deviation: Experimental Design for a Bounded Literary Test Bed (EA-GLAS-03)",
+          "found": "2026-08-08 series audit",
+          "note": "Both records hold this work, both dated 2026-05-18. #1259 owns DOIs 20275443 and 20275444, which the resolution index maps to it; #739 owns no DOI of its own and cites #109, #110 and #1376. #1259 carries the EA-GLAS-03 v1.0 designation in its own heading and #739 does not. Declared rather than resolved: which is of standing is a MANUS ruling."
         }
       },
       "references_concepts": [
@@ -359113,7 +359132,14 @@
       ],
       "date_modified": "2026-08-06",
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
-      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #739 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan)."
+      "superseded_reason": "Duplicate witness of the same work: this record preserves the blog-recovered byte witness (restoration queue 2026-07-19, html2text conversion of the authorial blog surface); the record of standing is #739 (original deposit lineage). Byte forms differ by conversion path, not by established revision; content-level revision comparison is queued (SAMEVER follow-up scan).",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "body_status",
+          "note": "SERIES AUDIT: the same work is held at #739. Declared, not resolved."
+        }
+      ]
     },
     {
       "deposit_number": 1260,
@@ -393086,20 +393112,33 @@
       "body_status": {
         "class": "full",
         "lacuna": false,
-        "recovery_status": "RESTORED-20260728",
-        "recovered_from": "https://mindcontrolpoems.blogspot.com/2026/05/audited-claims-for-semantic-deviation.html",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
+        "recovered_from": "https://mindcontrolpoems.blogspot.com/2026/05/the-semantic-deviation-principle-v02.html",
         "residual_chars": 68812,
         "audited_at": "2026-07-28T20:27:09.368381+00:00",
         "audit_version": "restore_in_place-20260728",
         "class_before_restoration": "metadata_capture",
         "measured_prose_words": 8012,
         "measured_at": "2026-07-31",
-        "work_sha256": "75f390a33cb58de7d046705dc611c626c689a288e10a0a739fa3d4ef2d128a5e",
+        "work_sha256": "2acdaa828f8579e31313a8761354db71ff134405c74e718c6bd9e49888f684cf",
         "entity_repair": "2026-08-04 ENTITY REPAIR: reconverted from https://mindcontrolpoems.blogspot.com/2026/05/audited-claims-for-semantic-deviation.html (coverage 0.95). Raw HTML entities in canonical text are a conversion defect, not authorial content.",
         "prior_bytes_sha256": "5288a3258207f907027043dbe8d909ef5a400ab07e647b974893063569b966ef",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "wrong_work_corrected": {
+          "at": "2026-08-08",
+          "was_holding": "Audited Claims for the Semantic Deviation Research Program (EA-GLAS-01), by Nobel Glas",
+          "that_work_is_correctly_held_at": 107,
+          "verified": "#107 holds 60,993 characters opening with the same title and byline; nothing was lost by removing the copy from here",
+          "wrong_source": "https://mindcontrolpoems.blogspot.com/2026/05/audited-claims-for-semantic-deviation.html",
+          "correct_source": "https://mindcontrolpoems.blogspot.com/2026/05/the-semantic-deviation-principle-v02.html",
+          "doi_evidence": "The authoritative resolution index maps 20250735 and 20252584 to this record and 20250736 to #109 — three DOIs, two deposits, cleanly separated. The mis-seating was never a DOI confusion; the restoration simply fetched the wrong post."
+        },
+        "same_text_as_by_design": {
+          "deposit_number": 109,
+          "note": "This edition and #109 carry the SAME TEXT by design, and the record says so: the v2.0 re-edition is 'the Semantic Deviation Principle as Lee Sharks formulated and deposited it on May 17, 2026 (v0.2 Final, founding formulation, text unchanged), now presented within the Framework 15 architecture'. The principle remains Sharks's work; the re-edition is operated by Nobel Glas to make the operating-on relation legible at the source. Two deposits, two DOI sets, one text — not a duplicate to be resolved."
+        }
       },
       "references_concepts": [
         "Adversarial Topologist",
@@ -393309,7 +393348,14 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "WRONG WORK REPLACED. This record declared the Semantic Deviation Principle v2.0 and held the Glas Function's Audited Claims paper, fetched from the wrong blog post by the 2026-07-28 restoration. That paper is correctly held at #107 and nothing was lost. The v0.2 Final text, which this edition carries unchanged by design, is now seated from the authorial post."
+        }
+      ]
     },
     {
       "deposit_number": 1374,
