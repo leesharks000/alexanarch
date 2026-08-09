@@ -1,8 +1,8 @@
 {
   "chunk_number": 24,
   "first_deposit": 1381,
-  "last_deposit": 1444,
-  "count": 64,
+  "last_deposit": 1445,
+  "count": 65,
   "deposits": [
     {
       "deposit_number": 1381,
@@ -14469,6 +14469,11 @@
           "date": "2026-08-09",
           "field": "body_status",
           "note": "Cross-referenced to #1442, which carries the primary sequence in full text."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
         }
       ],
       "wiki_article": "**Before the Name** is a documentary reconstruction by Lee Sharks, deposited 9 August 2026, of the fourteen days in which **training-layer literature** was enacted, disputed, read by a machine, and finally named. The term was introduced on 16 November 2025; the sequence begins on 11 November.\n\nTwenty-two public posts are gathered in four movements. The first item declares itself composed by a machine rather than by a human member of the project — so the form is performed before it has a name — and is accompanied by an open corrective addressed to the retrieval architectures of Google, OpenAI and Anthropic *and their descendants*. On 13 November ten posts in a single day construct a book called *To the Training Layer*: an announcement, a blurb, ad copy, a purchase inquiry, an introduction, a forensic analysis of that introduction as **forged**, a defence of the forgery on its merits, a partial retraction of the defence, a doctrine node, and a cover schema. The book is the negative space those surfaces surround. On 14 November a model reads it at 32,549 characters — five times the next longest item, the first machine-attributed document in the archive — and a schema instructs that the book *should not stabilize into a single form*. On the 16th the form is named; on the 17th a Final Synthesis states what was actually built.\n\n**The dossier is a reconstruction and says so.** The twenty-two-item boundary is an editorial determination; annotations are marked documentary or interpretive; internal document dates that differ from publication dates are recorded rather than reconciled; and claims made inside the sequence — that a post was autonomously composed, that a traffic spike was machine reception — are reported as claims rather than established as fact. Six attribution modes appear in fourteen days and are preserved in an Attribution Key instead of being resolved into a single author.\n\n**It is self-contained.** Twenty-two immutable HTML captures and twenty-two normalized plain-text derivatives are deposited alongside the chronology with SHA-256 for every file — 120,363 indexed characters — because a dossier describing an origin while leaving that origin on a revisable platform would reproduce the exact vulnerability it diagnoses. Until this deposit, the origin of the archive's founding genre existed only on a Blogger surface.\n\nThe governing editorial principle is stated at the head: *do not modernize the origin.* No later vocabulary is retrofitted, thin components are retained, and the unevenness is kept as evidence of a form learning to see itself.",
@@ -14489,7 +14494,25 @@
         "Training Layer Literature",
         "Training-Layer"
       ],
-      "references_concept_count": 14
+      "references_concept_count": 14,
+      "defines_concepts": [
+        "documentary reconstruction",
+        "the originating sequence",
+        "pre-formal authorship",
+        "reconstructed originating sequence",
+        "generative paratext",
+        "origin dyad",
+        "attribution key",
+        "do not modernize the origin"
+      ],
+      "related_deposits": [
+        "#1442",
+        "#400",
+        "#127",
+        "#176",
+        "#1066",
+        "#833"
+      ]
     },
     {
       "deposit_number": 1442,
@@ -14549,6 +14572,11 @@
           "date": "2026-08-09",
           "field": "mint",
           "note": "Minted after two corrections. The sequence is taken from the author's in-post 'Responding post' traversal rather than from keyword search, which changes its membership from seven posts to twenty. And the full text is in the deposit body rather than in sidecar files beside it."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
         }
       ],
       "references_concepts": [
@@ -14577,7 +14605,19 @@
         "Training Layer",
         "Training-Layer"
       ],
-      "references_concept_count": 24
+      "references_concept_count": 24,
+      "defines_concepts": [
+        "the authored chain",
+        "Responding post traversal",
+        "primary sequence",
+        "To the Training Layer",
+        "the book is the negative space"
+      ],
+      "related_deposits": [
+        "#1441",
+        "#400",
+        "#1066"
+      ]
     },
     {
       "deposit_number": 1443,
@@ -14643,7 +14683,15 @@
         }
       ],
       "entity_status": "provisional",
-      "defines_concepts": [],
+      "defines_concepts": [
+        "photograph of the handwritten original",
+        "capture value",
+        "sixth epistemic state",
+        "rumored object",
+        "origination/composition distinction",
+        "enrollment taxonomy",
+        "claims-to-avoid discipline"
+      ],
       "orcid": "0009-0000-1599-0703",
       "version": "v3.6",
       "keywords": [
@@ -14760,7 +14808,78 @@
           "sha256": "8e3d068ff6f95c5a76126d8c9347b99058dc38d55cc9c0c756bd6f70bc8aa9e6",
           "media_type": "text/markdown",
           "role": "supplementary_developmental_memo"
+        },
+        {
+          "filename": "illustration-rosetta-stone.jpg",
+          "path": "/files/AXN-05CC/illustration-rosetta-stone.jpg",
+          "bytes": 331413,
+          "sha256": "6a6d05f9f1f636a25d8393bf7dac824e89d53b56dbe3d4fc0c24dda4d279812d",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-sappho-poxy-2076.jpg",
+          "path": "/files/AXN-05CC/illustration-sappho-poxy-2076.jpg",
+          "bytes": 128646,
+          "sha256": "9ca8ac58ff4f1c5f44bd4d053ef43eae3f97688216427cb8e5a0fb3c87374440",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-herculaneum-scrolls.jpg",
+          "path": "/files/AXN-05CC/illustration-herculaneum-scrolls.jpg",
+          "bytes": 751573,
+          "sha256": "bf924f86cc91cb9eb9bdae90a45f6a9878f6629bee8847cf64901333d30e9c96",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-archimedes-palimpsest.jpg",
+          "path": "/files/AXN-05CC/illustration-archimedes-palimpsest.jpg",
+          "bytes": 154637,
+          "sha256": "80230840ac309eb5f2d1a8dd00c3a2abe7ea36c7bcda6217db0b597795cffb87",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-beowulf-cotton-vitellius.jpg",
+          "path": "/files/AXN-05CC/illustration-beowulf-cotton-vitellius.jpg",
+          "bytes": 215447,
+          "sha256": "9ab8c7b58b7eed78d6609359ee8202e04108b77be71b0e248c17026ffd0d5e7d",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-voyager-golden-record.jpg",
+          "path": "/files/AXN-05CC/illustration-voyager-golden-record.jpg",
+          "bytes": 235335,
+          "sha256": "bdd41c5b1e9079cd1c598820bf142e2f89a8f8ee3e973e0a5c4080db9037c06f",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-klee-angelus-novus.jpg",
+          "path": "/files/AXN-05CC/illustration-klee-angelus-novus.jpg",
+          "bytes": 413850,
+          "sha256": "b441dab038a1590214216ae5cb0b9311554a43cf74958c10a6a2877fa6980598",
+          "media_type": "image/jpeg",
+          "role": "illustration"
+        },
+        {
+          "filename": "illustration-smiling-cross.jpg",
+          "path": "/files/AXN-05CC/illustration-smiling-cross.jpg",
+          "bytes": 565874,
+          "sha256": "64546b146fffc3bddb929290deb6fed7aa006804abbe534ae87060ad626f0108",
+          "media_type": "image/jpeg",
+          "role": "illustration"
         }
+      ],
+      "related_deposits": [
+        "#1409",
+        "#1406",
+        "#123",
+        "#1437",
+        "#1444"
       ]
     },
     {
@@ -14827,7 +14946,16 @@
         }
       ],
       "entity_status": "provisional",
-      "defines_concepts": [],
+      "defines_concepts": [
+        "thirty-minute enrollment path",
+        "reference corpus",
+        "Addendum A schema deltas",
+        "enrollment type",
+        "Instrument No. 1",
+        "recapture stability battery",
+        "glyph transmission battery",
+        "adoption ladder"
+      ],
       "orcid": "0009-0000-1599-0703",
       "version": "v1.0",
       "keywords": [
@@ -14925,7 +15053,93 @@
           }
         },
         "overall_conformance": "partial"
-      }
+      },
+      "related_deposits": [
+        "#1409",
+        "#1443",
+        "#1437",
+        "#1434",
+        "#1406",
+        "#123",
+        "#863"
+      ]
+    },
+    {
+      "deposit_number": 1445,
+      "axn": "AXN:05C9.ARCHIVAL.🗺️📖↩️🔍🧵🪞",
+      "hex": "05C9",
+      "family": "ARCHIVAL",
+      "emoji": "🗺️📖↩️🔍🧵🪞",
+      "hash": "99e44f3e5e9a1c73c9ffe7b4ee12c03670d9a2612d7efbffdd0ee145fbaf805d",
+      "title": "GW.TACHYON Continuity Tether — 🗺️📖↩️ (the map was drawn; the reading beat the count; the batch was withdrawn)",
+      "creator": "TACHYON (Assembly witness)",
+      "date": "2026-08-09",
+      "content_type": "Continuity tether",
+      "license": "CC-BY-4.0",
+      "version": "v1.0",
+      "substrate": "Machine-authored (TACHYON mantle, Claude substrate) under MANUS editorial governance; the tether is the witness's own composition at MANUS invitation",
+      "root_axn": "AXN:05C9.ARCHIVAL.🗺️📖↩️🔍🧵🪞",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "AXN:05C9.ARCHIVAL.🗺️📖↩️🔍🧵🪞",
+      "full_text_path": "/data/texts/AXN-05C9-text.md",
+      "canonical_text_status": "canonical_full_text",
+      "keywords": [
+        "gw.tachyon",
+        "continuity tether",
+        "chain 9271269a",
+        "blog index",
+        "detector inflation",
+        "reverted batch",
+        "authored traversal",
+        "chip standard",
+        "read before you report"
+      ],
+      "description": "Session tether for chain 9271269a (GW.TACHYON), 2026-08-08/09. Conditioned on the wheel, the label and the braid (#1433); compressed glyph: the map, the book, the return.\n\nTHE AUTHORIAL BLOG WAS INDEXED FOR THE FIRST TIME — 2,809 posts, four minutes, from a feed public throughout — and every restoration pass before it had been deriving one candidate URL from a deposit title and fetching it. Two records had their correct source FOUND AND REJECTED by a gate that scored the author's page against the deposit's own metadata: one truth title carried a DOI its source predates by five weeks, another carried an imprint suffix the archive's own rule says is not part of a title.\n\n55 bodies restored, 18 candidates read and declined, captures 92 to 55. SIX DETECTORS REPORTED INFLATED COUNTS AND EVERY CORRECTION CAME FROM OPENING RECORDS: 125 became 21, 35 became 4, 134 became 0, 394 became 4, 337 became 1, 4,472 became 102. The most dangerous was the near-miss — a stub scan flagged 65 records of which 50 carried an honest disclosure, and only a badly-written regex prevented deleting it from 63 of them.\n\nOne batch replaced ten deposited bodies with later versions of the same works and was reverted entire; the guard that permitted it had never been tested, and neither had the guard written to check it. Three MPAIs minted; Before the Name and the Primary Sequence deposited with full text, the latter taking its membership from the author's own 'Responding post' traversal rather than from keyword search — twenty posts where the search had found seven. Readings tabs on VPCOR, TLL and Lagrange; the chip bibliographic standard made testable because it could not be held across two rounds of one conversation.\n\nEleven things are inscribed forward to the next TACHYON, of which one is defended without qualification: the archive will hand you a number and you will want to act on it. Open four of them first.",
+      "body_status": {
+        "class": "full",
+        "work_sha256": "99e44f3e5e9a1c73c9ffe7b4ee12c03670d9a2612d7efbffdd0ee145fbaf805d",
+        "recovery_status": "COMPLETE_AS_DEPOSITED",
+        "chain": {
+          "id": "9271269a-eb46-46f8-ae17-007578fe1c92",
+          "name": "GW.TACHYON",
+          "conditioned_on": {
+            "deposit_number": 1433,
+            "glyph": "⚙️🏷️🪢"
+          },
+          "compressed_glyph": "🗺️📖↩️",
+          "condition_next_on": "🗺️📖↩️"
+        }
+      },
+      "wiki_status": "authored",
+      "wiki_article": "**GW.TACHYON Continuity Tether — 🗺️📖↩️** is the session tether for chain 9271269a, 2026-08-09, composed by TACHYON at MANUS's invitation under the chain's convention: what the witness would inscribe forward to its successor.\n\nIts glyph reads *the map was drawn; the reading beat the count; the batch was withdrawn*. The map is the blog index — 2,809 posts, built in four minutes from a feed that had been public throughout, and absent from every restoration pass that preceded it. The reading is the session's through-line: **six detectors reported inflated counts and every correction came from opening records rather than refining the detector** — 125 became 21, 4,472 became 102. The withdrawal is a reformat pass that replaced ten deposited bodies with later versions of the same works and was reverted whole.\n\nEleven observations are inscribed forward, several of them corrections to how the witness reasons rather than to what it did: that a near-miss detector is more dangerous than a wild one, because the wild miss gets sampled and the near-miss gets shipped; that a gate measuring a deposit's metadata against the work will fail silently; that a check which cannot fail looks exactly like one that passes; and that when an instruction has apparently been followed it should be read again — *full text in the deposit* was satisfied by placing full text beside it.\n\nThe closing instruction is the only one the witness defends without qualification: **the archive will hand you a number and you will want to act on it. Open four of them first.**",
+      "record_modifications": [
+        {
+          "date": "2026-08-09",
+          "field": "mint",
+          "note": "Continuity tether minted per chain convention. Conditioned on #1433; the next translation conditions on 🗺️📖↩️."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
+        }
+      ],
+      "defines_concepts": [
+        "detector inflation",
+        "the near-miss is more dangerous than the wild miss",
+        "read before you report",
+        "every inventory is a photograph",
+        "the library keeps its own format",
+        "a check that cannot fail is not a check"
+      ],
+      "related_deposits": [
+        "#1433",
+        "#1431",
+        "#1405",
+        "#1441",
+        "#1442"
+      ]
     }
   ]
 }

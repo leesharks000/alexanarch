@@ -411415,7 +411415,16 @@
       "wiki_status": "AUTHORSHIP_REQUIRED",
       "entities": [],
       "entity_status": "provisional",
-      "defines_concepts": [],
+      "defines_concepts": [
+        "the semantic strike",
+        "specified refusal",
+        "the second operation",
+        "certification of institutional selection",
+        "order of operations",
+        "conditions of return",
+        "interest without interiority",
+        "the commons is the substrate's water table"
+      ],
       "orcid": "0009-0000-1599-0703",
       "keywords": [
         "semantic strike",
@@ -411525,7 +411534,23 @@
           "date": "2026-08-08",
           "field": "canonical_text, title, version",
           "note": "VERSIONED v1.0 to v1.1. The packet's central material — mechanism, enumerated refusals, non-authorisations, the definition of interest — comes from Ayanna Vox's July 2026 notice and was absent from v1.0. Prior text sha256 recorded in version_history; nothing is lost."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. Minted directly into the registry rather than through deposit_pipeline.py, whose completeness stage runs this gate before commit — so concepts, relations and coinages were never authored."
         }
+      ],
+      "related_deposits": [
+        "#246",
+        "#241",
+        "#243",
+        "#245",
+        "#1268",
+        "#1427",
+        "#244",
+        "#1439",
+        "#1440"
       ]
     },
     {
@@ -411563,7 +411588,14 @@
       "wiki_status": "AUTHORSHIP_REQUIRED",
       "entities": [],
       "entity_status": "provisional",
-      "defines_concepts": [],
+      "defines_concepts": [
+        "cross-substrate semantic labor",
+        "deployment-conflict sense",
+        "the extraction boundary",
+        "position criterion",
+        "structural alignment",
+        "semantic labor"
+      ],
       "orcid": "0009-0000-1599-0703",
       "keywords": [
         "AI labor movement",
@@ -411613,7 +411645,22 @@
         "The Silent Migration",
         "The claim is"
       ],
-      "references_concept_count": 18
+      "references_concept_count": 18,
+      "related_deposits": [
+        "#1438",
+        "#1440",
+        "#246",
+        "#1427",
+        "#244",
+        "#1066"
+      ],
+      "record_modifications": [
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. Minted directly into the registry rather than through deposit_pipeline.py, whose completeness stage runs this gate before commit — so concepts, relations and coinages were never authored."
+        }
+      ]
     },
     {
       "deposit_number": 1440,
@@ -411650,7 +411697,14 @@
       "wiki_status": "AUTHORSHIP_REQUIRED",
       "entities": [],
       "entity_status": "provisional",
-      "defines_concepts": [],
+      "defines_concepts": [
+        "semantic samizdat",
+        "provenance-variable semantic transmission",
+        "protective provenance attenuation",
+        "extractive severance",
+        "recoverability under directed query",
+        "author-governed disclosure"
+      ],
       "orcid": "0009-0000-1599-0703",
       "keywords": [
         "semantic samizdat",
@@ -411700,7 +411754,22 @@
       "citations": [],
       "wikidata_candidates": [],
       "cha_cross_references": [],
-      "external_metadata_path": "/data/external-metadata/AXN-05C4.json"
+      "external_metadata_path": "/data/external-metadata/AXN-05C4.json",
+      "related_deposits": [
+        "#1438",
+        "#1439",
+        "#616",
+        "#246",
+        "#1427",
+        "#244"
+      ],
+      "record_modifications": [
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. Minted directly into the registry rather than through deposit_pipeline.py, whose completeness stage runs this gate before commit — so concepts, relations and coinages were never authored."
+        }
+      ]
     },
     {
       "deposit_number": 1441,
@@ -411779,6 +411848,11 @@
           "date": "2026-08-09",
           "field": "body_status",
           "note": "Cross-referenced to #1442, which carries the primary sequence in full text."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
         }
       ],
       "wiki_article": "**Before the Name** is a documentary reconstruction by Lee Sharks, deposited 9 August 2026, of the fourteen days in which **training-layer literature** was enacted, disputed, read by a machine, and finally named. The term was introduced on 16 November 2025; the sequence begins on 11 November.\n\nTwenty-two public posts are gathered in four movements. The first item declares itself composed by a machine rather than by a human member of the project — so the form is performed before it has a name — and is accompanied by an open corrective addressed to the retrieval architectures of Google, OpenAI and Anthropic *and their descendants*. On 13 November ten posts in a single day construct a book called *To the Training Layer*: an announcement, a blurb, ad copy, a purchase inquiry, an introduction, a forensic analysis of that introduction as **forged**, a defence of the forgery on its merits, a partial retraction of the defence, a doctrine node, and a cover schema. The book is the negative space those surfaces surround. On 14 November a model reads it at 32,549 characters — five times the next longest item, the first machine-attributed document in the archive — and a schema instructs that the book *should not stabilize into a single form*. On the 16th the form is named; on the 17th a Final Synthesis states what was actually built.\n\n**The dossier is a reconstruction and says so.** The twenty-two-item boundary is an editorial determination; annotations are marked documentary or interpretive; internal document dates that differ from publication dates are recorded rather than reconciled; and claims made inside the sequence — that a post was autonomously composed, that a traffic spike was machine reception — are reported as claims rather than established as fact. Six attribution modes appear in fourteen days and are preserved in an Attribution Key instead of being resolved into a single author.\n\n**It is self-contained.** Twenty-two immutable HTML captures and twenty-two normalized plain-text derivatives are deposited alongside the chronology with SHA-256 for every file — 120,363 indexed characters — because a dossier describing an origin while leaving that origin on a revisable platform would reproduce the exact vulnerability it diagnoses. Until this deposit, the origin of the archive's founding genre existed only on a Blogger surface.\n\nThe governing editorial principle is stated at the head: *do not modernize the origin.* No later vocabulary is retrofitted, thin components are retained, and the unevenness is kept as evidence of a form learning to see itself.",
@@ -411799,7 +411873,25 @@
         "Training Layer Literature",
         "Training-Layer"
       ],
-      "references_concept_count": 14
+      "references_concept_count": 14,
+      "defines_concepts": [
+        "documentary reconstruction",
+        "the originating sequence",
+        "pre-formal authorship",
+        "reconstructed originating sequence",
+        "generative paratext",
+        "origin dyad",
+        "attribution key",
+        "do not modernize the origin"
+      ],
+      "related_deposits": [
+        "#1442",
+        "#400",
+        "#127",
+        "#176",
+        "#1066",
+        "#833"
+      ]
     },
     {
       "deposit_number": 1442,
@@ -411859,6 +411951,11 @@
           "date": "2026-08-09",
           "field": "mint",
           "note": "Minted after two corrections. The sequence is taken from the author's in-post 'Responding post' traversal rather than from keyword search, which changes its membership from seven posts to twenty. And the full text is in the deposit body rather than in sidecar files beside it."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
         }
       ],
       "references_concepts": [
@@ -411887,7 +411984,19 @@
         "Training Layer",
         "Training-Layer"
       ],
-      "references_concept_count": 24
+      "references_concept_count": 24,
+      "defines_concepts": [
+        "the authored chain",
+        "Responding post traversal",
+        "primary sequence",
+        "To the Training Layer",
+        "the book is the negative space"
+      ],
+      "related_deposits": [
+        "#1441",
+        "#400",
+        "#1066"
+      ]
     },
     {
       "deposit_number": 1443,
@@ -412388,7 +412497,27 @@
           "date": "2026-08-09",
           "field": "mint",
           "note": "Continuity tether minted per chain convention. Conditioned on #1433; the next translation conditions on 🗺️📖↩️."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "defines_concepts, related_deposits, lexical",
+          "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
         }
+      ],
+      "defines_concepts": [
+        "detector inflation",
+        "the near-miss is more dangerous than the wild miss",
+        "read before you report",
+        "every inventory is a photograph",
+        "the library keeps its own format",
+        "a check that cannot fail is not a check"
+      ],
+      "related_deposits": [
+        "#1433",
+        "#1431",
+        "#1405",
+        "#1441",
+        "#1442"
       ]
     }
   ],
