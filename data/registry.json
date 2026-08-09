@@ -380233,7 +380233,7 @@
       "creator": "Sharks, Lee; Sigil, Johannes",
       "date": "2026-03-05",
       "description": "\"★\" — Crimson Hexagon Archive — Poetry in the Crimson Hexagonal Archive. The deposited body is structured data rather than prose; a description composed from a reading of the work belongs to the description/wiki review stream.",
-      "content_type": "Poetry",
+      "content_type": "Essay",
       "license": "CC-BY-4.0",
       "substrate": "Human-only original; metadata capture assembled and framed by TACHYON in-session (transport D, No-Double-Draw).",
       "root_axn": "AXN:0542.UNCLASSIFIED",
@@ -380253,8 +380253,8 @@
       "status": "ACTIVE",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-0542-text.md",
-      "wiki_article": "**\"★\"** is a poem by Lee Sharks and Johannes Sigil dated 5 March 2026, held in this record as a **metadata capture**.\n\nIts title is a single character — a star — which places it among the archive's minimal-title works alongside \"⏳❌\" at #446. A one-glyph title is a deliberate stress test of the archive's own infrastructure: titles are used for search, for disambiguation, for citation, and a title that is a single symbol exercises every one of those systems at its limit. The title-hygiene wave of 4 August 2026 explicitly excluded such titles from its minimum-length gate for that reason.\n\nThe record was assembled from a DataCite full-metadata capture after the 19 June 2026 termination, with no live authorial surface passing the body-head gate at restoration time. The captured fields stand verbatim in the body; the poem itself is not seated here.",
-      "wiki_status": "provisional",
+      "wiki_article": "**\"★\"** is a critical essay by Lee Sharks with Johannes Sigil (Operative Semiotics) and the Assembly Chorus, dated 6 March 2026 and published in *Provenance: Journal of Forensic Semiotics* as EA-SEMANTIC-03. It is Deposit A of the **Star Triptych** — three documents that together constitute the star (★, U+2605) as **Canon 01** of the New Human Operating System.\n\nThe essay takes a single dated act as its object: on **3 November 2015, Twitter replaced the star icon — the \"favorite\" button — with a heart, the \"like\" button.** Nine numbered sections move from the event to its political economy, to what the substitution destroyed, and to a formal reclamation. The argument is that the star was a *user-governed* mark, capable of bookmarking, of irony, of acknowledgement without endorsement, and that the heart is not its synonym but its enclosure: an affective demand that converts a reader's discretion into legible approval. Section V, *Personal Grief as Structural Analysis*, is the essay's method stated in its title — the loss is argued from the inside, and the argument is not weakened by that. It closes with an Effective Act, **★ (Star Seal Reclaimed)**, and a coda.\n\nIts companions are Document B, the Star Protocol, and Document C; the essay states that it cannot be fully understood without them but carries enough of each to reconstruct the whole — a holographic-kernel claim made in passing about its own triptych.\n\n**The record's own history is instructive about the archive's search.** From its mint on 19 July 2026 until 8 August it stood as a metadata capture declaring the work unheld, while the essay sat on the authorial blog under the slug `/2026/03/blog-post.html` — Blogger's fallback for a post whose title yields no usable slug, because **the title is a single character**. Every restoration pass derived its candidate URL from the deposit title, and a one-glyph title derives nothing; the archive's later blog index scores titles the same way, so the star normalises to zero tokens and cannot be reached from either direction. The work was findable throughout by searching the post *body*, which no pass did. A record whose subject is a symbol destroyed by substitution was itself lost to a system that could not read symbols.",
+      "wiki_status": "authored",
       "entities": [
         {
           "subject": "\"★\" — Crimson Hexagon Archive",
@@ -380316,9 +380316,9 @@
         "minted_via": "self_serve_validated_pr"
       },
       "body_status": {
-        "class": "metadata_capture",
+        "class": "full",
         "lacuna": false,
-        "recovery_status": "PASS_COMPLETE_TEXT_NOT_SEATED",
+        "recovery_status": "COMPLETE_TEXT_SEATED",
         "residual_chars": 5841,
         "audited_at": "2026-07-19T21:18:23Z",
         "audit_version": "mint-time-declaration",
@@ -380338,13 +380338,19 @@
           "repair_priority": "R1",
           "audit_date": "2026-07-31"
         },
-        "work_sha256": "d65d49068600d6d5419af142db81bf1fb3dfcdc5f1911fb2f692d90b4415800f",
+        "work_sha256": "465286961c77b7a3cd6b2294b142afdfbd318ec3ec13f8b7d5bf3a8cebd91af7",
         "prior_bytes_sha256": "5681fdbea0d61d879185b27658e0fe881d125c00665cab8602cb1e334226e692",
         "body_declaration_repair": "2026-08-04 MANUS: \"the description is not part of the body text, unless it was originally so, and definitely not if it is a batch-produced stub.\" removed batch-produced Description stub. Only batch-produced stubs were removed (matched on SEMI-RESTORED / DOI(s): / ZENODO-PACKET openers); authorial prose untouched.",
         "description_provenance": {
           "date": "2026-08-05",
           "note": "This replaces a batch-restoration stub that described the recovery event rather than the work.",
           "moved": "2026-08-06 — relocated out of the public description field. An editorial note about how a description was produced is apparatus, not description; publishing it to the reader is the same class of defect as the guidance-to-writer articles found in the wiki campaign."
+        },
+        "restored_from_authorial_surface": {
+          "at": "2026-08-08",
+          "source": "https://mindcontrolpoems.blogspot.com/2026/03/blog-post.html",
+          "basis": "The post's own header prints DOI 10.5281/zenodo.18882915, which is this record's severed DOI; the authoritative resolution index maps BOTH 18882914 and 18882915 to /s/records/1329/. The post also carries EA-SEMANTIC-03 and hex 00.NHOS.CANON01.A, which the capture never held.",
+          "why_it_was_missed": "The blog slug is /2026/03/blog-post.html — Blogger's fallback when a title yields no usable slug, because THE TITLE IS A SINGLE CHARACTER, the star. Every restoration pass derived a candidate URL from the deposit title, and a title of one glyph derives nothing. The blog index scores it the same way: the star normalises to zero tokens, so title matching cannot reach it in either direction. It was findable the whole time by searching the post BODY, which no pass did."
         }
       },
       "references_concepts": [
@@ -380405,7 +380411,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-0542.json",
-      "canonical_text_status": "metadata_only",
+      "canonical_text_status": "recovered_full_text",
       "modifications": [
         {
           "date": "2026-07-31",
@@ -380499,7 +380505,23 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "New Human Press"
+      "publisher": "New Human Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-08",
+          "field": "canonical_text",
+          "note": "RESTORED from the authorial blog. The post prints this record's own severed DOI in its header. Missed by every prior pass because the work's title is a single character and the blog slug is Blogger's untitled fallback, so no title-derived search could reach it."
+        },
+        {
+          "date": "2026-08-08",
+          "field": "content_type, wiki_article",
+          "note": "GENRE AND ARTICLE CORRECTED AGAINST THE RECOVERED WORK. Both had been written from the capture, which held no body: the record was typed Poetry and the article opened 'is a poem', apparently inferred from a one-character title. The work is a nine-section critical essay in Provenance: Journal of Forensic Semiotics, EA-SEMANTIC-03, Deposit A of the Star Triptych. The article also asserted that the poem itself is not seated here, which the recovery made false. Prior values retained under superseded_fields."
+        }
+      ],
+      "superseded_fields": {
+        "content_type_from_capture": "Poetry",
+        "wiki_article_from_capture": "**\"★\"** is a poem by Lee Sharks and Johannes Sigil dated 5 March 2026, held in this record as a **metadata capture**.\n\nIts title is a single character — a star — which places it among the archive's minimal-title works alongside \"⏳❌\" at #446. A one-glyph title is a deliberate stress test of the archive's own infrastructure: titles are used for search, for disambiguation, for citation, and a title that is a single symbol exercises every one of those systems at its limit. The title-hygiene wave of 4 August 2026 explicitly excluded such titles from its minimum-length gate for that reason.\n\nThe record was assembled from a DataCite full-metadata capture after the 19 June 2026 termination, with no live authorial surface passing the body-head gate at restoration time. The captured fields stand verbatim in the body; the poem itself is not seated here."
+      }
     },
     {
       "deposit_number": 1330,
