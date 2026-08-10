@@ -292167,7 +292167,7 @@
       "family": "ARCHIVAL",
       "axn": "AXN:03C2.ARCHIVAL.🎲🍂🐝👇🌗📦",
       "emoji": "🎲🍂🐝👇🌗📦",
-      "hash": "8d787db7064be9f1b1b50b5869cbdc2127b99cd0d7b505bd8e4da119844c47f0",
+      "hash": "8d8b76e9d725b1b528fcb4c3dce99626bf51987182c270a045615925fb4b1469",
       "axn_canonical": "8d787db7064be9f1b1b50b5869cbdc2127b99cd0d7b505bd8e4da119844c47f0",
       "clusters": [
         "Symbolic",
@@ -292233,7 +292233,7 @@
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 185881,
         "measured_at": "2026-07-31",
-        "work_sha256": "42b266bf90c21e089b7b870b1e78d36fed1dff3799fdd9ceb40244fd7ff15c0d",
+        "work_sha256": "8d8b76e9d725b1b528fcb4c3dce99626bf51987182c270a045615925fb4b1469",
         "prior_bytes_sha256": "8d787db7064be9f1b1b50b5869cbdc2127b99cd0d7b505bd8e4da119844c47f0",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 334 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
         "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
@@ -292517,7 +292517,22 @@
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "wiki_article": "**Operative Semiotics: A Grundrisse** is a large composite corpus preserving the planning documents, algorithms, diagnostic maps, and architectural specifications through which the Archive’s operative-semiotic system was assembled.\n\nThe collection is working infrastructure rather than one linear monograph. Its documents map how poems, institutions, retrieval systems, metadata, operator stacks, and social platforms can be treated as executable or semi-executable arrangements whose effects are measured through provenance, compression, bearing cost, and circulation.\n\nMajor components include methods for prosodic re-engineering of book-length texts; Muse and liberatory operator formalisms; the Back Matter Machine; the Capital Operator Stack; Wound Gauge and Classifier Taxonomic Injury instruments; TANG and O-CHAIN mappings; quality gates; Hesperus and ghost-phrase tests; citational, platform, and retrieval diagnostics; and planning structures for the Space Ark, journals, institutions, and distributed canon.\n\nThe corpus repeatedly distinguishes naming from description. A name, caption, relation, metadata field, or platform category may operate on what can be retrieved and acted upon. The documents therefore treat bibliography, navigation, and metadata as compositional materials rather than post-production accessories.\n\nThe restored body also records developmental seams, duplicated formulations, abandoned alternatives, and practical workplans. Those seams are part of its value: the Grundrisse shows the system being constructed, corrected, tested, and recursively applied to itself.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/03C2.json"
+      "apparatus_path": "/data/restoration-apparatus/03C2.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "canonical_text",
+          "note": "Encoding repair: 22 literal backslash-n sequences converted to newlines, with LaTeX command heads (\\\\neq, \\\\nabla, \\\\nu) excluded by pattern. #503 and #731 trip the same check and were NOT repaired — their escapes are the mathematics, including the archive's own seal written as $\\\\oint \\\\neq 1$."
+        }
+      ],
+      "version_history": [
+        {
+          "version": "v0.2-restored",
+          "date": "2026-08-10",
+          "prior_sha256": "0477b630cfa13ef5b15e4cba2d503954debed590dd222c6042bbb6f6585d0f77",
+          "change": "Encoding repair: 22 escaped newlines."
+        }
+      ]
     },
     {
       "deposit_number": 951,
@@ -297588,7 +297603,7 @@
       "family": "ARCHIVAL",
       "axn": "AXN:03DE.ARCHIVAL.▲♅🌈➕🪟🔴",
       "emoji": "▲♅🌈➕🪟🔴",
-      "hash": "9fa51e9025c1c0914fd457827820244d73e55a982aaaf71c2d243c9f8c9d9d6c",
+      "hash": "68f61b19a3f7ebd3f0409ead2558267af6b1f6db1c381dee3cac97777dc69fbc",
       "axn_canonical": "9fa51e9025c1c0914fd457827820244d73e55a982aaaf71c2d243c9f8c9d9d6c",
       "clusters": [
         "Mathematical",
@@ -297653,7 +297668,8 @@
         "class_before_T2b": "metadata_capture",
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 5084,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "work_sha256": "68f61b19a3f7ebd3f0409ead2558267af6b1f6db1c381dee3cac97777dc69fbc"
       },
       "references_concepts": [
         "Christianity",
@@ -297739,7 +297755,22 @@
       "publisher": "Alexanarch — the Crimson Hexagonal Archive",
       "wiki_article": "**Counterfeit Orthodoxies: The Workshop Inside the Canon** is a recomposition of an earlier critique of canon formation.\n\nThe earlier sequence opposed canonical texts to suppressed alternatives and thereby repeated the orthodoxy/heresy binary it intended to dissolve. The recomposition turns the critique inward. Its corrected thesis is that canonical works may themselves preserve the workshop’s most successful acts of composition.\n\nJohn 1 becomes the central example. The Logos prologue is read not merely as doctrinal statement but as a declaration that language composes worlds. Canon, codex, commentary, scribal reuse, and theological settlement become stages in a productive workshop rather than a simple contest between authentic margins and counterfeit center.\n\nThe essay moves through Jewish scribal traditions, Memra and Logos discourse, Qumran plurality, early Christian canon lists, Sapphic and Catullan transmission, Josephus-related hypotheses, and the definite article as a mechanism of retrospective closure.\n\nIts method is immanent critique: it asks whether the canon contains the operative plurality that later orthodoxy claims to suppress. The answer does not absolve institutions of exclusion. It complicates the location of resistance.\n\nSeveral major claims—especially the Josephus reconstruction, the role of the Shroud, and particular transmission chains—belong to the Archive’s disputed research program rather than settled scholarship.",
       "apparatus_separated": true,
-      "apparatus_path": "/data/restoration-apparatus/03DE.json"
+      "apparatus_path": "/data/restoration-apparatus/03DE.json",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "canonical_text",
+          "note": "Encoding repair: 4 literal backslash-n sequences converted to newlines, with LaTeX command heads (\\\\neq, \\\\nabla, \\\\nu) excluded by pattern. #503 and #731 trip the same check and were NOT repaired — their escapes are the mathematics, including the archive's own seal written as $\\\\oint \\\\neq 1$."
+        }
+      ],
+      "version_history": [
+        {
+          "version": "v0.2-restored",
+          "date": "2026-08-10",
+          "prior_sha256": "b9a26998c0fc02ae7060573fa029b513d1a4b46e1ab416364dff8ca8ead29b3a",
+          "change": "Encoding repair: 4 escaped newlines."
+        }
+      ]
     },
     {
       "deposit_number": 979,
