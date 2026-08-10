@@ -1902,7 +1902,14 @@
         "work_sha256": "4ac13470b58f99be001c0f72de6665be213299236182af97e5927046a5220fec",
         "prior_bytes_sha256": "a3f8aa2100bc1d5c7416855d57eb3d134e3613117c37f84b15a1e0375af42605",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 20 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1119
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -4625,7 +4632,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1408,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1296
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -4997,7 +5011,14 @@
         "work_sha256": "78ca66ff24050a51c61088645b2798ef15de90ba4fef5b2d1f67cf9e63e7d0cd",
         "prior_bytes_sha256": "28a4901b4b267cccde39fa7ea082d318c4c9beb50c18883883918080b4f1ff17",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 19 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1142
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -5366,7 +5387,14 @@
         "work_sha256": "bed713a32a6071d62615fc020eead0e18134e4138db5438bae9fdb2b0c5d159f",
         "prior_bytes_sha256": "540f7c56c5874db090b92c4ae1c2dd0e8e1d365473362d1bd8f7d4200aa5ef46",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 16 glued heading markers -> 9. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1144
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -6261,7 +6289,14 @@
         "work_sha256": "141cc39425055df0cd3024eb80f21c53dd790da45e164962ea57cd2c8283af5c",
         "prior_bytes_sha256": "e09ec22b0ae5c0e5dc330f849e305c18181a351cc58b29e58179e6513ea3d430",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 23 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1145
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -9487,7 +9522,15 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 2920,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1157,
+            1172
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -10776,7 +10819,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 40356,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1162
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "version_series_id": "SERIES-BODYMATCH-28",
       "canonical_text_status": "canonical_full_text",
@@ -21863,7 +21913,14 @@
         "work_sha256": "0aa1c643e0164aaacf647166cf728c3581186665962f79814d3c04d553a4e045",
         "prior_bytes_sha256": "71db7ce3470ed9edbfe941afb5acd95e238388a21a2ebca2b460582d61cacb37",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 92 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1175
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "version_series_id": "SERIES-BODYMATCH-50",
       "title_repair_log": [
@@ -26075,7 +26132,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1946,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1179
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -27649,7 +27713,14 @@
         "work_sha256": "8ac5bb13551e95475bcaf95b26b604e66d91035606e08a6187ab61c5545a37bf",
         "prior_bytes_sha256": "0e94d4f631e52a16b695d61a68735accbafd1d7acd0d77fad56abedf3ed7fe48",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1256
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -28793,7 +28864,15 @@
         "work_sha256": "32a091356214b4c17b4b6fe9f5677ddbebe66e62c4a0cc16001e0815c29ca8f1",
         "prior_bytes_sha256": "9f224800f9b5f71747ba47af20fe844fdd15bfea117d7e164dc71f74fcedb67b",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 32 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1181,
+            1182
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -29636,7 +29715,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3131,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1183
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -31557,7 +31643,14 @@
         "work_sha256": "3d6e5d20ec8c8099e7d246b01a0a4aba23a588cbf6004ac3a32358a301346088",
         "prior_bytes_sha256": "395d5612ccf424c682c3104b429df704e1403b6b39b1486fd6fa687ea8efd5b6",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 52 glued heading markers -> 9. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1185
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -34658,7 +34751,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 9535,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1186
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -37394,7 +37494,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 7607,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1187
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -38782,7 +38889,14 @@
         "work_sha256": "182d35db3fae0710b8e95b2a138566f0caf36717a5a38d862c78211a8692075f",
         "prior_bytes_sha256": "2df2219d0c507d65386d8b3648c30e139d0469c45a573d74ad2be284365cac23",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 68 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1127
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -42372,7 +42486,14 @@
         "work_sha256": "ca71d301f4693ca35298bae05fdecd0c9f1bb736f02f5a81f745f2c4c4c166cd",
         "prior_bytes_sha256": "286703c401f5992964a325117c46a6838d1d9f146a49d41e9ba333911915cd68",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 31 glued heading markers -> 20. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1188
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -43716,7 +43837,14 @@
         "work_sha256": "9435b1f4cccd405667e0e7c8826f94470a84c4c97146a9125c46e1f45711d353",
         "prior_bytes_sha256": "7bff48d5402241114a32c54016132a56b1efebcc27997936d894d70f3419babd",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1258
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -47905,7 +48033,14 @@
         "prior_bytes_sha256": "25f416e7aec57332bdb5a8f74acdda0197ab4ed5cd18e2fa6c00247e40b60539",
         "source_reconversion": "2026-08-04 W13-T2 residue pass: source located by blog title-search (https://mindcontrolpoems.blogspot.com/2026/05/the-provenance-of-jack-feist-provenance.html); gates: overlap 0.96.",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1193
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -51191,7 +51326,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "b3ada90a4cbf3a94361fc2a09f1bfc3df7186a661a03b0ee6fdd7de0284d3cf3",
         "prior_bytes_sha256": "619ee4626a107d03886d46b7776a25f946bee2ffe3201fe563fe1f5ca3761a81",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 15 glued heading markers -> 1. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 15 glued heading markers -> 1. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            904
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -52283,7 +52425,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 8370,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1194
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -57190,7 +57339,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "1829059b54c6b45c66063a0e15032c9f36fa14772de230e2375d35552a2905a4",
         "prior_bytes_sha256": "d817e6488296f740689a6d6b48bcbd28df523cf22a24b399dc282b6dec2a06d1",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 18 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 18 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1261
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -57509,7 +57665,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "3035732f107e4fd39e92c1b8c9a5f0160bb54ea8c19c9afef2b97cd92851f809",
         "prior_bytes_sha256": "127fb1d7c1319af42eceb72619805c3f16b396f1fb5e91ce83c4d903a6750f83",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 3. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 3. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1260
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -64266,7 +64429,15 @@
         "measured_at": "2026-07-31",
         "work_sha256": "c45922d034007cb4c22a76491d72911a6845d7f8d2aa302e8cd91ea7e19109fe",
         "prior_bytes_sha256": "9006c44165b19fc02c436871759f9f81a171c6ba036ade2779fca1b4b4c974ab",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 11 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 11 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1196,
+            1201
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -64891,7 +65062,14 @@
         "work_sha256": "cdf9968d721bf7aa1eb4cce7d120f5fac79cf44addde1031119f0f71964f345a",
         "prior_bytes_sha256": "84375cd3094154171bd4e9778b47133b7c62345c7ab8c2e47ecd462156b720f6",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 27 glued heading markers -> 19. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1202
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -70986,7 +71164,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 421,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1019
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -71189,7 +71374,14 @@
         "measured_prose_words": 359,
         "measured_at": "2026-07-31",
         "class_before_read_audit": "native_short",
-        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice."
+        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice.",
+        "version_history_plate": {
+          "witnesses": [
+            1018
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -71379,7 +71571,15 @@
         "substance_audit": "Reclassified 2026-07-31: declared full, measured 389 prose words after scaffold removal. Substance is measured, not declared.",
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
         "class_before_read_audit": "metadata_capture",
-        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice."
+        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice.",
+        "version_history_plate": {
+          "witnesses": [
+            1014,
+            1015
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -72024,7 +72224,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "7961bd3898194f97119239cb070de7cddeed2694f9647eaa9c88cfce5a5356fe",
         "prior_bytes_sha256": "a674242185c353cdc182c020042990ba0f987bc66f5a390ec3b276578a2a96fc",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 11 glued heading markers -> 6. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 11 glued heading markers -> 6. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1250
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -73219,7 +73426,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "7003ee7f572f2f56185da8774c57b4b5523dc0a13b9323876e9851fdf5575cb7",
         "prior_bytes_sha256": "13568bdea339294218d568927174619c1a8a681ab4ae11efc9c04058b715dd28",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 33 glued heading markers -> 18. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 33 glued heading markers -> 18. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1205
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -73772,7 +73986,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "01c6cb7dc021b1a648e05e347752c15b99c1709622706243987ef5bea924a0b7",
         "prior_bytes_sha256": "1b998cf1655038835d19f58015c122f65d167aca4104a76325d8db4d21f0599d",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 4 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 4 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1207
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -75015,7 +75236,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "ba11830d6a9acf728f26e2413113cff58e47f7161d304992659034e9fb8c4424",
         "prior_bytes_sha256": "93b0f91659eec4cc29c667c657b7b17b9aace0ed80fb5a7ae3df1fe3355a9dcb",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 13 glued heading markers -> 1. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 13 glued heading markers -> 1. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1209
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -77875,7 +78103,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "55e5e27b360dac267d8506120c8e73937892f27bcbc2b2d5f7340f16a6381bad",
         "prior_bytes_sha256": "31c2c430d2df02f0f734f00df837249a9f23347fb8135f55b8d0edf10bcf05b7",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 16 glued heading markers -> 6. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 16 glued heading markers -> 6. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1213
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "version_series_id": "SERIES-BODYMATCH-203",
       "title_repair_log": [
@@ -94989,7 +95224,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1446,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1108
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -105625,7 +105867,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "e7673cc07d6fc28ec2c65ca3f6cee5349d06f419b8e7c7eb377e570f51795eda",
         "prior_bytes_sha256": "37f80e5f4b32d860a277d34a691597b0b14d412b17ef51d751e668af58ee50ec",
-        "source_recovery": "2026-08-04: body re-seated from the authorial typographic source (day_and_night__1_.docx, supplied by MANUS in-session; stored at data/attachments/AXN-0055-source-day-and-night.docx). Lineation, indentation clusters (w:ind, up to 2in staggered arrangements incl. Sappho 94 call-and-response and Hipponax letter sign-offs), stanza/fragment/section grouping (reconstructed from w:before spacing hierarchy: ~270 twips=stanza, ~500=fragment, >=900=section), and folio pagination lines preserved. Prior bytes (line-broken, whitespace-collapsed witness) sha retained above; blog byte witness remains at #1167. Includes the Brief Preface, previously absent from this record."
+        "source_recovery": "2026-08-04: body re-seated from the authorial typographic source (day_and_night__1_.docx, supplied by MANUS in-session; stored at data/attachments/AXN-0055-source-day-and-night.docx). Lineation, indentation clusters (w:ind, up to 2in staggered arrangements incl. Sappho 94 call-and-response and Hipponax letter sign-offs), stanza/fragment/section grouping (reconstructed from w:before spacing hierarchy: ~270 twips=stanza, ~500=fragment, >=900=section), and folio pagination lines preserved. Prior bytes (line-broken, whitespace-collapsed witness) sha retained above; blog byte witness remains at #1167. Includes the Brief Preface, previously absent from this record.",
+        "version_history_plate": {
+          "witnesses": [
+            1167
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -108087,7 +108336,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 5351,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1102
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -113112,7 +113368,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1417,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1109
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -116440,7 +116703,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 2055,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1103
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -117294,7 +117564,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 562,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1122
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -117741,7 +118018,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 8936,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1114
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -118899,7 +119183,14 @@
         "work_sha256": "c9cf273c7d674e6d68cce69f95c82bb517384e6b2f4f1c4668ee669840ae2220",
         "prior_bytes_sha256": "d64abebbafd25da9878271c251167894fdf123950d22c0600fc468d888597c00",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 15 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1112
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "legacy_doi": "10.5281/zenodo.18284776",
       "canonical_text_status": "canonical_full_text",
@@ -121600,7 +121891,14 @@
         "work_sha256": "15a869f41bba3cc39a10504e9d91bf4e18e25813e33aad03a8af95314a826467",
         "prior_bytes_sha256": "a4c1f00ccaf0f65640084a7d1ef66c99d5a9ee4ee689ed04e4a608f0beb5eae6",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 27 glued heading markers -> 4. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1120
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -122276,7 +122574,14 @@
         "work_sha256": "69607ef2a969b7bf0bdb0a5d50cb8d6cdfc73ecf0d84397b6d986e6411bc0787",
         "prior_bytes_sha256": "0ad085e6aa082b4ad8c8b092742f990553cef6bd55cc06abd9832c2f5637e323",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 13 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1118
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -122578,7 +122883,14 @@
         "work_sha256": "d3c868846513448efc536af6c0ec5bfc7359a9c69958f498684064de3eea676a",
         "prior_bytes_sha256": "d646e12aea8b9d736fbefcd8976d5ab11eca62dd53c2e521d1c6ff3fcc1d3664",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 11 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1117
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -122834,7 +123146,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 902,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1115
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -125761,7 +126080,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1775,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1124
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -125990,7 +126316,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1047,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1123
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -131666,7 +131999,14 @@
         "work_sha256": "beb68a3fb60ddef86f8f112932a305370b28b97e0f88fd7348fbf6a5a937e9ff",
         "prior_bytes_sha256": "6e4ac7dce31bde498473e6eebe812bec06c746df1f2f502d2511042bfe57fe8a",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 24 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1126
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -131959,7 +132299,14 @@
         "work_sha256": "4ee98b3fd5fa3197f3e38f3284ea43ee9b80b7eebf45efe7bd90ba0410dd466d",
         "prior_bytes_sha256": "955cd6e16687839039059868df075773879d97b8f89a9a17f24fcdfc5409fdcd",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 18 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1125
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -133209,7 +133556,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 4872,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1129
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -136205,7 +136559,14 @@
         "work_sha256": "f6b7b8e2b35e7f6a0f274fe06806f4994a6f4f6787c2d2da1ebf9488b6340f58",
         "prior_bytes_sha256": "c3ba2e05a19922973b0554c9f9109481cb6b218fbec7e0235b99c8742242bdb2",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1131
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -136473,7 +136834,14 @@
         "work_sha256": "615684641d3e0a6666461fc1688b1dd3dbeb6b390fa7189d6f57ef7704ad8889",
         "prior_bytes_sha256": "d0d6b7e88a585cd8af026b2e8eeefb4db8005ab70aa921159f6cc530582c2d47",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 19 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1104
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -138549,7 +138917,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1183,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1133
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -139216,7 +139591,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 4936,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1105
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -144005,7 +144387,14 @@
         "work_sha256": "a47337a9b5cec6b20ee68e19cb4e72cae38541feead339d180c7710f7b767be8",
         "prior_bytes_sha256": "7696a27c4d7c3facb6cfd73b6e84b1ad7caf86a24a14aae506c93188b37e04da",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 42 glued heading markers -> 5. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1135
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -144279,7 +144668,14 @@
         "work_sha256": "8f42ed570fed14b3047202de13a87577fc85980e4f88d1c75085654b20d58131",
         "prior_bytes_sha256": "687b0fa44ea6bcabcf8c52cabb5aed430f6a1555f3e9f71b33996c69e58aa7e6",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 35 glued heading markers -> 13. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1134
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -144597,7 +144993,14 @@
         "work_sha256": "99aeec890d9ce52d32162968ed2cb6d76f787440861fe8c09a3e27ab13f013dc",
         "prior_bytes_sha256": "acb13ba539b036fe13b1def8e31ab97801d1305078070329aac4dab78dfa74a7",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 25 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1139
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -145527,7 +145930,14 @@
           "open_audit_directive": "Seat Damascus Dancings as author, preserve composition and canonization as separate dates, and type the work as a foundational epistle / see"
         },
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1138
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -146681,7 +147091,14 @@
         "work_sha256": "5166371be07b9f54e8283d5a77fb4c7ce983ed0b8ddbe8ae16147f44b9b883ae",
         "prior_bytes_sha256": "ad03e6a1ef49ddf2a3ffb074eb45c4e0e41d9983fc4d8d173304833f5616138d",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 15 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1278
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -147928,7 +148345,14 @@
         "work_sha256": "63326164383cd046a62699967b5c1030741ab2696411a0acc84ae4c83eecd3e6",
         "prior_bytes_sha256": "8f03568bb60aa29db35384249a319d59401144b6a720135dbf8b12cb9038d7d1",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 20 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1137
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -148337,7 +148761,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3096,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1136
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -149725,7 +150156,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3838,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1140
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -150633,7 +151071,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1638,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1141
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -152273,7 +152718,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 473,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1143
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -155485,7 +155937,14 @@
         "work_sha256": "9ef06ab3f285f17b79ac89d916740ff77c7b536640654bd9f1acc036ed0cf3b6",
         "prior_bytes_sha256": "26181edb1d5c890180cad4d5e4e6f4984484aa2ddd858ad3f6e9dd342ed849e4",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 19 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1169
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -163250,7 +163709,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1226,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1146
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -167005,7 +167471,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 10133,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1106
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -170867,7 +171340,14 @@
         "work_sha256": "1dd6e9b2dee3757be648eaa1dbe776b3dfa044d5cdfe9874ed0c6bed54dc33c9",
         "prior_bytes_sha256": "7e768103ef77f8ad06214c1be96b73242b526a7e9caad4b3e319ef51ad77e51b",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 23 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1147
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -175765,7 +176245,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 6663,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1320
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -176266,7 +176753,14 @@
         "work_sha256": "5039f16ff03217a9c83b82d61c75caa40d5d9b385b2e0be2acbe09f2645aa9ed",
         "prior_bytes_sha256": "274c95ab9749da09d325a5840d98e9ffc3f800cf1e227303c85520c1bc19bca9",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 18 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1149
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -177016,7 +177510,14 @@
         "work_sha256": "f62545114b31cb5d41b6682bb32a02eb5f7191b19ddbee2344bf23b5fce69263",
         "prior_bytes_sha256": "770c711e6263de802c222a4c87ee50aac40c3a4494d717cd0c205ad7908ef23b",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 20 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1148
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -178134,7 +178635,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 519,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1325
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -178774,7 +179282,14 @@
         "work_sha256": "e32ebfbb5f3506d725b1882bd88c762a6ccc165ff90b080813f5b8de1e97d886",
         "prior_bytes_sha256": "1d5cf0c374d167278df6f62d2a610cc2952f64bc803e11c2f554e022dfbf1277",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 29 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1324
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -179269,7 +179784,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 9519,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1150
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -179708,6 +180230,13 @@
           "deposit_number": 499,
           "axn": "AXN:013E.GOVERNANCE.🏠🌺⚓⚓⚪🌄",
           "title": "AUTONOMOUS SEMANTIC WARFARE A Field Manual for Meaning in the Age of Platform Capture"
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1107
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "canonical_text_status": "canonical_full_text",
@@ -183052,7 +183581,15 @@
         "audit_version": "v3-dual-store+recovery-map",
         "note": "v2 misclassified as stub (single-store read); v3 dual-store found full text; stale recovery-map override removed",
         "measured_prose_words": 2950,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1151,
+            1152
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -184526,7 +185063,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3689,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1153
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -188406,7 +188950,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 5789,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1155
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -189515,7 +190066,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3502,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1156
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -192269,6 +192827,13 @@
           ],
           "basis": "MANUS directive 2026-08-04: a partially-restored or intermediary record whose work exists elsewhere in the archive must not dead-end. These are OTHER INSTANCES of the same work, matched by title-token overlap or content fingerprint and recorded as relations only — no supersession direction is asserted here; version order for these families is ADJUDICATION (see §11). The open audit directive for this record stands regardless.",
           "open_audit_directive": "Split the generic date into composition/creation, first publication, deposit, and modification dates rather than silently choosing one."
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1159
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "canonical_text_status": "canonical_full_text",
@@ -192535,7 +193100,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1227,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1158
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -194444,7 +195016,14 @@
         "work_sha256": "d935a4eec7c44c93657626372d751262b531bd5ef6fdd0daf1f6c3a0f599e162",
         "prior_bytes_sha256": "7f9c219e15bf57c9c7fdf8b6f7a2fe2f675be3fd9f25fefec555e5dc218d5f38",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 44 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1160
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -200002,7 +200581,14 @@
         "work_sha256": "98397d2f725fc8f3ab569565a85372563b575676eb1bbffe04ab390c06fc0de0",
         "prior_bytes_sha256": "c6610f20e01f54adf8ac2603d39d581ff441f7dfefc5e9fe68207349c578b18d",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 24 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1161
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -200192,7 +200778,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1595,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1166
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -201303,7 +201896,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 4494,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1164
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -201492,7 +202092,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 2782,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1163
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -204911,7 +205518,15 @@
         "work_sha256": "61fa886f9e08455dc13a09044a22c1d28fae0fc791004ccae9f3f23e19308016",
         "prior_bytes_sha256": "bd93ce2616d12a90125f2bf011527262c3b07bc2149dd1ba1424469c5a3b3e0d",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 35 glued heading markers -> 3. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1110,
+            1177
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "version_series_id": "SERIES-BODYMATCH-578",
       "canonical_text_status": "canonical_full_text",
@@ -212078,7 +212693,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3691,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1173
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -218796,7 +219418,14 @@
         "work_sha256": "b154447588104d4451eaaeee025e748c256da16e36d185bd6bc595f5641c78ab",
         "prior_bytes_sha256": "197c78a1de1fb5b03a00781498a0786a77a3f147c84e15e45071d68195aaf699",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 32 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1176
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -225891,7 +226520,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1928,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1178
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -228273,7 +228909,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 633,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1180
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -230534,7 +231177,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 4695,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1257
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -235663,7 +236313,14 @@
         "work_sha256": "3a701c2080d87d9a54e412939a7c2eefbee9f7f197c5db86a13be69e8c939c37",
         "prior_bytes_sha256": "a1dc31cf94f29d6c01f4e559bf92e71485a12ada4510902dc4bcd3143565ac8f",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 86 glued heading markers -> 45. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1184
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -240844,7 +241501,14 @@
         "work_sha256": "d93e6bca7a696cfb807743af5d9d2046cb748656a95adacbc0869d81de2278a2",
         "prior_bytes_sha256": "4889b07acc89548d4ea095d0d71574c9f114f8e13b793eacb230951cb503f1ce",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 28 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1203
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -250286,7 +250950,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 3586,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1000
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -250459,6 +251130,13 @@
           "work": "Narrative-Field Semantic Deviation: Experimental Design for a Bounded Literary Test Bed (EA-GLAS-03)",
           "found": "2026-08-08 series audit",
           "note": "Both records hold this work, both dated 2026-05-18. #1259 owns DOIs 20275443 and 20275444, which the resolution index maps to it; #739 owns no DOI of its own and cites #109, #110 and #1376. #1259 carries the EA-GLAS-03 v1.0 designation in its own heading and #739 does not. Declared rather than resolved: which is of standing is a MANUS ruling."
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1259
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "title_repair_log": [
@@ -255540,7 +256218,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "886792b92a160bcc35b172447cf2e2226d3b6cfc572e9c1b10a39d23cbba1c32",
         "prior_bytes_sha256": "7977f9e3b9d45be803a04bc8daa9d3d28733ea03a63c13cb332f67daf63a2319",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 44 glued heading markers -> 31. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 44 glued heading markers -> 31. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1198
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -259317,6 +260002,13 @@
           "prior_title": "Constitutive Mediation — When the reception apparatus is the substrate: a cognitive extension of the Diversity Contraction dynamics",
           "defect": "The registry title was the work's title CONCATENATED with its subtitle or opening line, then TRUNCATED MID-WORD at ~120 characters by an import-length limit — e.g. \"…clinamen_rate=0.25 / comp\". Two defects compounded: a projection concatenation and a hard truncation.",
           "source": "clean title recovered from the body H1"
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1200
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "title_repair": {
@@ -260016,7 +260708,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 5145,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1199
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -264216,7 +264915,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 422,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1020
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -264594,7 +265300,15 @@
         "substance_audit": "Reclassified 2026-07-31: declared full, measured 370 prose words after scaffold removal. Substance is measured, not declared.",
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
         "class_before_read_audit": "metadata_capture",
-        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice."
+        "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice.",
+        "version_history_plate": {
+          "witnesses": [
+            1016,
+            1017
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -267338,7 +268052,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "7bd89b4b5169193fb58e0d561a17f63af5d971436da229bdd0a300aac5026bb5",
         "prior_bytes_sha256": "b46142972663768915c5c1302221916dceb9cd4e0d6d0b58d38c1266df601069",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 7 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 7 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1262
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -267763,7 +268484,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 913,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1263
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -269692,7 +270420,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "6c6a95a028f47f2c551ebe369c63b5a3fdab48f33e982af6d8571b87ed92bbb8",
         "prior_bytes_sha256": "1111f1d6350ba0013868f6a393d487fcf566c9b66539c04da753a2acddb8052f",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 6 glued heading markers -> 5. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 6 glued heading markers -> 5. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1212
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -271269,7 +272004,14 @@
         "work_sha256": "a653f1e7b9e8c7c6094e46eff1eb3e628fd7697cffb0087769aee88f60dc3695",
         "prior_bytes_sha256": "80ea3086bcf929be7137bdde8fa9145a1efca4981b4faa52c9f065adda77ab9b",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1215
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -271475,7 +272217,14 @@
         "work_sha256": "d124849fa50bc54d05cdb6c5f9dac10bd140e1cdf478e65bd14970599597f767",
         "prior_bytes_sha256": "67b30336a17998b5a7018b3889af15d821be863e46e38bef6ea4dc1e7d9127cc",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1214
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "version_series_id": "SERIES-BODYMATCH-836",
       "title_repair_log": [
@@ -276124,7 +276873,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "b87ad0c445c91ef606223106cad92578cf7813e54a87b162d16e33b8b46b22ae",
         "prior_bytes_sha256": "ab0c967d59d953bd56dd5bd422bf2862bd4c96c8b49ca08cb375ed882ef45843",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 13. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 14 glued heading markers -> 13. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1219
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair_log": [
         {
@@ -276375,7 +277131,14 @@
         "measured_at": "2026-07-31",
         "work_sha256": "c1b05e573c1b5d05ef76cbf77650058e9f47e58bf6655de46d2a3c462fab6eb3",
         "prior_bytes_sha256": "2c4f04fe32944f6e500dd9a88fc3bca7ca129097637f778c6d60e8cac2782a87",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 20 glued heading markers -> 7. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 20 glued heading markers -> 7. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "version_history_plate": {
+          "witnesses": [
+            1218
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -280939,7 +281702,15 @@
         "work_sha256": "7fd449b29199cc734f0b290bb5d59b245ba0c92174175396a9299b394ea66790",
         "prior_bytes_sha256": "226b5920ccde9ac330810f6b2c02356ca1dd5a63abfbd6f89fe995abddcca08e",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 46 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            880,
+            882
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -286610,7 +287381,15 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1925,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            871,
+            885
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -290568,7 +291347,14 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 4239,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            941
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "title_repair": {
         "repaired_at": "2026-07-20",
@@ -304888,7 +305674,17 @@
         "class_before_T2b": "metadata_capture",
         "note_T2b": "Genuine inversion: body carries restored full text under stale semi-restored content_type; typing axes now govern.",
         "measured_prose_words": 1110,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            964,
+            1238,
+            1242,
+            1243
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -309490,7 +310286,15 @@
         "work_sha256": "f1095857c2471c64f4a21b05f90ae4057e2fd76ba62f2ea6b281db03947abcef",
         "prior_bytes_sha256": "83d753d87114ea8cced6b4ffeb50aec1b5627e24efb7fdc2ec9421077385b9cc",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 10 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1064,
+            1065
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [],
       "references_concept_count": 0,
@@ -313799,7 +314603,17 @@
         "work_sha256": "f44d933f707eb51dc345ad03607df4f581cd2a9fbadfa8e20f48c140ce5869ab",
         "prior_bytes_sha256": "dab6bbda4fde100be149a79cb2a532de6dd04741f86b9171f9b9f19a3bce8a3b",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 4 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1072,
+            1083,
+            1089,
+            1092
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "Assembly Chorus",
@@ -315399,7 +316213,17 @@
         "prior_bytes_sha256": "d015333e3215316df4c44c2c00691a4553b1d9771756fe656b8b0282aeff29e9",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/04/the-sharks-ark-ea-ark-01-archon-v20.html with the newline-preserving converter (gates: content-overlap 0.87, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 194 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            56,
+            969,
+            970,
+            971
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "A_runtime",
@@ -349192,7 +350016,18 @@
         "prior_bytes_sha256": "bcf858a956aa113bdf037b0a35d52783fa3defedaa9fa8bfe10e1c8dc7d22d54",
         "source_reconversion": "2026-08-04 W13-T2 BLOG-60 batch: re-converted from https://mindcontrolpoems.blogspot.com/2026/06/revelation-first-work-plan-for_01623303928.html with the newline-preserving converter (gates: content-overlap 0.93, title-match, length). Blog source ceiling: lineation yes, indentation no (flattened at publication).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 63 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            832,
+            1211,
+            1216,
+            1400,
+            1403
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "Christianity",
@@ -353157,6 +353992,13 @@
           "source": "https://mindcontrolpoems.blogspot.com/2026/06/semantique-potentielle-revelation-first.html",
           "basis": "the captured description names Release 2 and its new seed category; the post is that release",
           "found_by": "scripts/index_blog.py; confirmed by opening the post and reading it"
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1249
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "references_concepts": [
@@ -384047,6 +384889,13 @@
           "source": "https://mindcontrolpoems.blogspot.com/2026/03/lunar-arm-operator-shadow-space-arks.html",
           "basis": "The post's header prints DOI 10.5281/zenodo.18931224 — this record's own severed DOI — with the same title and the same hex, 00.ROOM.SPACEARK.",
           "found_by": "searching blog post BODIES for the severed DOI, after title matching gave this record no candidate at all"
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1332
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "references_concepts": [
@@ -402187,7 +403036,14 @@
         "source_recovery": "2026-08-04 AUDIT-DIRECTED RECOVERY: audit directive \"Recover and seat the patent-poem.\" satisfied — manifestation located at https://mindcontrolpoems.blogspot.com/2026/04/united-states-patent-application_36.html and seated via the newline-preserving converter (identity probe 1.00, 20,851 chars).",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 15 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
         "frontmatter_repair": "2026-08-04: the staged file's FRONTMATTER still declared \"Semi-restored record (metadata-only)\" after the record was restored. Frontmatter is a staging header, not the work; its stale claims were corrected to match the record. Found by extending the state-conformance gate to the canonical text — the gate had checked pages and OAI but not the file itself.",
-        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
+        "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
+        "version_history_plate": {
+          "witnesses": [
+            1391
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "Crimson Hexagonal Archive",
@@ -404424,6 +405280,13 @@
             "#936 v8.9 (195 captures)"
           ],
           "note": "This is a DATED EDITION of a continuously growing registry, not a superseded draft. It is correct that it holds 87 captures; the defect was that it pointed nowhere, so a reader could not tell whether 87 was the count or merely the count then."
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1398
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "references_concepts": [
@@ -405088,6 +405951,13 @@
           "source": "https://mindcontrolpoems.blogspot.com/2026/06/proposal-optional-summarization.html",
           "basis": "the record's title names three fields — provenance_kernel, disambiguation, summary_policy — and the post is the GitHub issue proposing exactly those three",
           "found_by": "scripts/index_blog.py, against a complete index of all 2,809 blog posts. Confirmed by opening the post and reading it, not by the score that nominated it."
+        },
+        "version_history_plate": {
+          "witnesses": [
+            1402
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
         }
       },
       "references_concepts": [
@@ -407033,7 +407903,15 @@
         "audited_at": "2026-07-20T03:43:54Z",
         "audit_version": "mint-time-declaration",
         "measured_prose_words": 738,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "version_history_plate": {
+          "witnesses": [
+            1116,
+            1220
+          ],
+          "declared": "2026-08-10",
+          "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        }
       },
       "references_concepts": [
         "CANONICAL",
