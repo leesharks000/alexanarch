@@ -57402,7 +57402,7 @@
       "hex": "02C7",
       "family": "GOVERNANCE",
       "emoji": "🍄🟠🟡∞↖️📐",
-      "hash": "79c2c3ffdd4e62e4b757ab809cc2a75fb7514d6a27f07c9cb1d752252253c919",
+      "hash": "53371fd0eb3dff631798343697b5a94101bf82333162cbb626c12c8aa77c598b",
       "title": "The Semantic Commodity Form — An Extension of Marx Into the Region He Did Not Live to See",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
@@ -57663,7 +57663,7 @@
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 8597,
         "measured_at": "2026-07-31",
-        "work_sha256": "3035732f107e4fd39e92c1b8c9a5f0160bb54ea8c19c9afef2b97cd92851f809",
+        "work_sha256": "53371fd0eb3dff631798343697b5a94101bf82333162cbb626c12c8aa77c598b",
         "prior_bytes_sha256": "127fb1d7c1319af42eceb72619805c3f16b396f1fb5e91ce83c4d903a6750f83",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 17 glued heading markers -> 3. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
         "version_history_plate": {
@@ -57714,7 +57714,22 @@
         }
       ],
       "date_modified": "2026-08-05",
-      "publisher": "Pergamon Press"
+      "publisher": "Pergamon Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "canonical_text",
+          "note": "Presentation repair: 3742 bytes of HTML head-matter removed — an HTML comment and a raw JSON-LD block carried in when the deposit was made from a rendered page. They displayed as visible markup and JSON before the work began. The work is unchanged; the renderer already generates the structured data they duplicated."
+        }
+      ],
+      "version_history": [
+        {
+          "version": "v1.0",
+          "date": "2026-08-10",
+          "prior_sha256": "3035732f107e4fd39e92c1b8c9a5f0160bb54ea8c19c9afef2b97cd92851f809",
+          "change": "Presentation repair: 3742 bytes of head-matter removed."
+        }
+      ]
     },
     {
       "axn": "AXN:02C8.GOVERNANCE.🗼🔽🧲🫶♍🪸",
@@ -314716,7 +314731,7 @@
       "hex": "0457",
       "family": "EMPIRICAL",
       "emoji": "▶️🤲👈👈🔼🧡",
-      "hash": "d3b1b8b8d4cef9338a7cb45ac2e10633582c360e26c6e37e16687b8df2d0baa7",
+      "hash": "85814a87c67ff9056a93dcd492cd9bdb8f81e918a52fc2993b959fe8c41d17e7",
       "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (Developmental Version v4, Assembly-Reviewed)",
       "creator": "Lee Sharks (with Johannes Sigil and Rex Fraction; Assembly Chorus consultation preserved in provenance)",
       "date": "",
@@ -314799,7 +314814,7 @@
         "recovery_status_note": "The 2026-07 restoration pass ran to completion for this record and did not recover canonical bytes. 'COMPLETE' previously denoted pass completion and was read as text completeness; renamed 2026-07-31 so the two claims cannot be confused.",
         "class_before_read_audit": "metadata_capture",
         "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice.",
-        "work_sha256": "815c90dab69830ca06f9c8b356ce02dcdf7326bc610f616fe77601e7f2455af8",
+        "work_sha256": "85814a87c67ff9056a93dcd492cd9bdb8f81e918a52fc2993b959fe8c41d17e7",
         "prior_bytes_sha256": "d3b1b8b8d4cef9338a7cb45ac2e10633582c360e26c6e37e16687b8df2d0baa7",
         "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 50 glued heading markers -> 25. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
         "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
@@ -314910,7 +314925,22 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Alexanarch — the Crimson Hexagonal Archive"
+      "publisher": "Alexanarch — the Crimson Hexagonal Archive",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "canonical_text",
+          "note": "Encoding repair: 451 literal backslash-n sequences converted to newlines. The body was JSON-escaped when deposited, so paragraph breaks rendered as visible escapes and the 172KB work displayed as one block. The escapes also corrupted word boundaries — 'work\\\\nAbstract' read as the token 'nAbstract' — so this repair restores tokenization as well as layout."
+        }
+      ],
+      "version_history": [
+        {
+          "version": "v1.0",
+          "date": "2026-08-10",
+          "prior_sha256": "360aef5ff044d0c6c25080704ba0acbf6a04c8f93a320a8e57570c134e3a60bd",
+          "change": "Encoding repair: 451 escaped newlines restored."
+        }
+      ]
     },
     {
       "deposit_number": 1095,
