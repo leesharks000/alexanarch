@@ -412113,7 +412113,7 @@
       "hex": "05CC",
       "family": "GENERATIVE",
       "emoji": "♻️💛🕚⏪⭕🏗️",
-      "hash": "fecd6cd7ee2158e6a2eb147832e58c86c14f318f7478ac26d92c380192d59bd0",
+      "hash": "09abdb1ef8b48efe6117fab84e7e06c74d30a5166fb873d4084c7f5f1007fa55",
       "title": "The Photograph of the Handwritten Original: A Field Survey and Problem Statement for Machine-Eligible Handwritten Artifacts (v3.6, deposit edition)",
       "creator": "Sharks, Lee",
       "date": "2026-08-09",
@@ -412226,7 +412226,7 @@
         "residual_chars": 103932,
         "audited_at": "2026-08-09T17:07:33Z",
         "audit_version": "mint-time-declaration",
-        "work_sha256": "fecd6cd7ee2158e6a2eb147832e58c86c14f318f7478ac26d92c380192d59bd0"
+        "work_sha256": "09abdb1ef8b48efe6117fab84e7e06c74d30a5166fb873d4084c7f5f1007fa55"
       },
       "references_concepts": [
         "Antioch: A Volume of Poems",
@@ -412375,6 +412375,11 @@
           "date": "2026-08-09",
           "field": "canonical_text",
           "note": "REVERTED. An automated unwrap pass altered this body on 2026-08-09 — 958 lines removed from #1443 — after MANUS had already fixed its line breaks BY HAND. The heuristic could not tell a hand-set break from a wrap artifact and overwrote deliberate work. Body restored byte-for-byte to the state it held at mint (7b09250c); hash reset to match."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "canonical_text",
+          "note": "LINE BREAKS FIXED BY READING. All 229 multi-line blocks were surveyed and the 212 prose candidates read in five passes before any was joined. 210 wrapped prose paragraphs joined; frontmatter, headings, blockquotes, tables, the one list, and two fenced code blocks left exactly as written. No heuristic decided any block. Word content verified identical."
         }
       ]
     },
@@ -412384,7 +412389,7 @@
       "hex": "05CE",
       "family": "OPERATIVE",
       "emoji": "🔔∞🌟🌹◇↙️",
-      "hash": "2eff09739adc3645a04abf26d441c363f85c649ac44637a7e1b0a544810b99b2",
+      "hash": "61c02dbd3b9c7a4ca8107d923c0d55ae7ef44bdb3ca8b02fbdbed7f5a8782e56",
       "title": "The Analog Advance: Operations Paper — Taking the Handwritten Niche (v1.0)",
       "creator": "Sharks, Lee",
       "date": "2026-08-09",
@@ -412492,7 +412497,7 @@
         "residual_chars": 17780,
         "audited_at": "2026-08-09T17:15:03Z",
         "audit_version": "mint-time-declaration",
-        "work_sha256": "2eff09739adc3645a04abf26d441c363f85c649ac44637a7e1b0a544810b99b2"
+        "work_sha256": "61c02dbd3b9c7a4ca8107d923c0d55ae7ef44bdb3ca8b02fbdbed7f5a8782e56"
       },
       "references_concepts": [
         "Composition layer",
@@ -412565,6 +412570,11 @@
           "date": "2026-08-09",
           "field": "canonical_text",
           "note": "REVERTED. An automated unwrap pass altered this body on 2026-08-09 — 958 lines removed from #1443 — after MANUS had already fixed its line breaks BY HAND. The heuristic could not tell a hand-set break from a wrap artifact and overwrote deliberate work. Body restored byte-for-byte to the state it held at mint (7b09250c); hash reset to match."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "canonical_text",
+          "note": "LINE BREAKS FIXED BY READING. All 28 multi-line blocks were read and classified by hand: 17 wrapped prose paragraphs joined; frontmatter, the two-line heading, the byline block, and eight numbered or bulleted lists with hanging indentation left exactly as written. No heuristic was used to decide any block. Word content verified identical. A second pass folded the wrapped continuation lines inside numbered and bulleted items: the indentation was real markdown structure but the prose within each item had been wrapped at a column. Each item is now one logical line; the markers and the list itself are untouched."
         }
       ]
     },
