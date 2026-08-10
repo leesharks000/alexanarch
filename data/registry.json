@@ -165246,7 +165246,7 @@
       "hex": "0117",
       "family": "GOVERNANCE",
       "emoji": "📚💫🔒🧪🧊⚫",
-      "hash": "490af9391dc8ca78b88be504140ffabe9b3fbc326ef9dd5399e5eb495bca048d",
+      "hash": "6658c47aebf9b35debd32589278fbbfb78abfce9b1132809b97cae897113cf38",
       "title": "LOGOTIC PROGRAMMING MODULE 1.1 The Implementation Bridge",
       "creator": "Johannes Sigil",
       "orcid": "0009-0000-1599-0703",
@@ -165684,7 +165684,8 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 5603,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "work_sha256": "6658c47aebf9b35debd32589278fbbfb78abfce9b1132809b97cae897113cf38"
       },
       "title_repair_log": [
         {
@@ -165746,6 +165747,19 @@
           "date": "2026-08-09",
           "field": "attribution_note",
           "note": "ATTRIBUTION FLAGGED, NOT CHANGED. Building the Restored Academy readings page placed Logotic Programming under Johannes Sigil on the strength of this creator field. MANUS: it belongs to Talos Morrow, Sigil is secondary — and #358 says so in the archive's own words. The page is corrected; the creator field is left for a ruling."
+        },
+        {
+          "date": "2026-08-10",
+          "field": "canonical_text",
+          "note": "Structural repair: the EBNF grammar block opened with a fence at PART IV and NEVER CLOSED, so the remaining 1,127 lines of the document — the whole of the compatibility notes, the implementation bridge and the closing apparatus — rendered as verbatim code. 102 emphasis markers and every heading after that point were displayed raw. The closing fence is inserted where the grammar ends and prose resumes. No word content added or removed."
+        }
+      ],
+      "version_history": [
+        {
+          "version": "v1.0",
+          "date": "2026-08-10",
+          "prior_sha256": "1304fab5bb50125dd5c914a32861d1a5b5fcc99f525355f368751f7f0a0b33f8",
+          "change": "Structural repair: unclosed EBNF code fence closed."
         }
       ]
     },
