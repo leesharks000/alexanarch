@@ -196036,7 +196036,16 @@
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 1630,
         "measured_at": "2026-07-31",
-        "work_sha256": "85e746e94b26b00677962213c9ce8c4097fcb02d43c5a44c9334ed385271238f"
+        "work_sha256": "85e746e94b26b00677962213c9ce8c4097fcb02d43c5a44c9334ed385271238f",
+        "extraction_damage": {
+          "diagnosed": "2026-08-10",
+          "kind": "CHARACTER-INTERLEAVED TABLE CELLS",
+          "repairable_in_place": false,
+          "what": "A three-column table was extracted with its cells merged CHARACTER BY CHARACTER rather than row by row. The tail of each cell is woven into the head of the next: 'nTcyhe Lamb stands' is 'ncy', the end of 'Dependency', interleaved with 'The Lamb stands'. Fourteen asterisk runs and the malformed emphasis on the page are symptoms, not the defect.",
+          "why_not_repaired": "Un-weaving requires knowing where each cell ended. Any split would be a guess presented as a restoration. My first attempt failed its own word-content assertion, which was the check working: the words are ALREADY merged in the source, so no transformation can preserve them.",
+          "recovery_path": "Needs the original recovered, not the bytes edited. No blog post matches the title above 0.59. The affected region is the six-row table from 'Authentication Undecidability' through 'The Governor'; the rest of the deposit reads correctly.",
+          "why_it_matters": "#545 is EA-ARK-01-DIPTYCH — the instrument binding Damascus Dancings's Sacred Ark to Rex Fraction's Profane Ark, created by Fraction. It is the only record of that pairing."
+        }
       },
       "title_repair_log": [
         {
@@ -196091,6 +196100,11 @@
           "date": "2026-08-10",
           "field": "canonical_text",
           "note": "Presentation repair: stray lone-asterisk lines removed from the whitespace block between the frontmatter and the abstract. They carried no word content — extraction debris from a separator that lost its spacing — and rendered as visible asterisks before the work. Word content verified identical."
+        },
+        {
+          "date": "2026-08-10",
+          "field": "body_status.extraction_damage",
+          "note": "Damage diagnosed and recorded as unrepairable in place. Bytes untouched."
         }
       ],
       "version_history": [
