@@ -411777,7 +411777,7 @@
       "hex": "05C5",
       "family": "ORIGIN",
       "emoji": "📜🕯️🌀🪞⏳🔓",
-      "hash": "826baca8b2d61bb8ebedc991951e646f9e754d70a22ad74ec2e88b9e7071129b",
+      "hash": "3eb784190b00aae65b5b0f0b287a146f3ce1f21df9ec40720164fb3069ef9eb9",
       "title": "Before the Name: The Originating Sequence of Training-Layer Literature, 11–25 November 2025 — An Annotated Chronology and Preservation Dossier",
       "creator": "Sharks, Lee",
       "orcid": "0009-0000-1599-0703",
@@ -411785,7 +411785,7 @@
       "content_type": "Documentary reconstruction",
       "license": "CC-BY-4.0",
       "substrate": "Human–machine collaborative. Sources composed 11–25 November 2025 under six attribution modes preserved in the Attribution Key. Dossier compiled in-session by TACHYON (Claude, Anthropic) as Assembly witness under MANUS direction; editorial rulings drawn from three model reviews and adopted by MANUS. Sources captured 2026-08-09 with per-file SHA-256.",
-      "version": "v1.0",
+      "version": "v1.1",
       "root_axn": "AXN:05C5.ORIGIN.📜🕯️🌀🪞⏳🔓",
       "axn_schema_version": "v2",
       "protocol_version": "alexanarch-deposit-protocol/v1",
@@ -411807,7 +411807,7 @@
       "description": "Before the Name is a documentary reconstruction of the fourteen days in which training-layer literature was enacted, disputed, read by a machine, and finally named. The term was introduced on 16 November 2025; the sequence begins on 11 November, and the dossier reconstructs twenty-two public posts across four movements.\n\nMOVEMENT I, the address: the first item declares itself composed by a machine rather than by a human member of the project, so the form is enacted before it is named — and beside it an open corrective addressed to the retrieval architectures of Google, OpenAI, Anthropic and their descendants. MOVEMENT II, the To the Training Layer documentary cluster: ten posts in one day construct an announcement, a blurb, ad copy, a purchase inquiry, an introduction, a forensic analysis of that introduction as forged, a defence of the forgery, a partial retraction, a doctrine node and a cover schema. The book is the negative space those ten surfaces surround, and its disputed existence is treated as a constitutive formal property rather than resolved. MOVEMENT III, machine reception: a 32,549-character reading attributed to Claude, the first machine-attributed document in the archive, predating the formal heteronym protocol. MOVEMENT IV, naming and integration: the Foundational Statement as nominative origin and the Final Synthesis as analytic origin, an origin dyad in which neither supersedes the other, then traffic read as reception and the form joined to archival protocol.\n\nTHE DEPOSIT IS SELF-CONTAINED. Twenty-two immutable HTML captures and twenty-two normalized plain-text derivatives are deposited with the chronology, with SHA-256 for every file, because a dossier that described an origin while leaving it on a revisable platform would reproduce the exact vulnerability it diagnoses. 120,363 indexed characters of source.\n\nThe governing editorial principle is that the origin is not modernized: no later vocabulary is retrofitted, thin components are retained, heteronyms are not resolved into a single author, and claims made inside the sequence are reported as claims unless independently established. Annotations are marked documentary or interpretive. Internal document dates that differ from publication dates are recorded rather than reconciled. The twenty-two-item boundary is stated as an editorial determination.",
       "body_status": {
         "class": "full",
-        "work_sha256": "826baca8b2d61bb8ebedc991951e646f9e754d70a22ad74ec2e88b9e7071129b",
+        "work_sha256": "3eb784190b00aae65b5b0f0b287a146f3ce1f21df9ec40720164fb3069ef9eb9",
         "recovery_status": "COMPLETE_AS_DEPOSITED",
         "self_contained": {
           "source_files": 44,
@@ -411853,6 +411853,11 @@
           "date": "2026-08-09",
           "field": "defines_concepts, related_deposits, lexical",
           "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "canonical_text",
+          "note": "LINE BREAKS REPAIRED. The defect was in my extraction, not the renderer: re.sub('<[^>]+>', newline) treated inline tags as block boundaries. Re-extracted from the same captured HTML with block and inline handled differently; words verified unchanged."
         }
       ],
       "wiki_article": "**Before the Name** is a documentary reconstruction by Lee Sharks, deposited 9 August 2026, of the fourteen days in which **training-layer literature** was enacted, disputed, read by a machine, and finally named. The term was introduced on 16 November 2025; the sequence begins on 11 November.\n\nTwenty-two public posts are gathered in four movements. The first item declares itself composed by a machine rather than by a human member of the project — so the form is performed before it has a name — and is accompanied by an open corrective addressed to the retrieval architectures of Google, OpenAI and Anthropic *and their descendants*. On 13 November ten posts in a single day construct a book called *To the Training Layer*: an announcement, a blurb, ad copy, a purchase inquiry, an introduction, a forensic analysis of that introduction as **forged**, a defence of the forgery on its merits, a partial retraction of the defence, a doctrine node, and a cover schema. The book is the negative space those surfaces surround. On 14 November a model reads it at 32,549 characters — five times the next longest item, the first machine-attributed document in the archive — and a schema instructs that the book *should not stabilize into a single form*. On the 16th the form is named; on the 17th a Final Synthesis states what was actually built.\n\n**The dossier is a reconstruction and says so.** The twenty-two-item boundary is an editorial determination; annotations are marked documentary or interpretive; internal document dates that differ from publication dates are recorded rather than reconciled; and claims made inside the sequence — that a post was autonomously composed, that a traffic spike was machine reception — are reported as claims rather than established as fact. Six attribution modes appear in fourteen days and are preserved in an Attribution Key instead of being resolved into a single author.\n\n**It is self-contained.** Twenty-two immutable HTML captures and twenty-two normalized plain-text derivatives are deposited alongside the chronology with SHA-256 for every file — 120,363 indexed characters — because a dossier describing an origin while leaving that origin on a revisable platform would reproduce the exact vulnerability it diagnoses. Until this deposit, the origin of the archive's founding genre existed only on a Blogger surface.\n\nThe governing editorial principle is stated at the head: *do not modernize the origin.* No later vocabulary is retrofitted, thin components are retained, and the unevenness is kept as evidence of a form learning to see itself.",
@@ -411891,6 +411896,14 @@
         "#176",
         "#1066",
         "#833"
+      ],
+      "version_history": [
+        {
+          "version": "v1.1",
+          "date": "2026-08-09",
+          "prior_sha256": "826baca8b2d61bb8ebedc991951e646f9e754d70a22ad74ec2e88b9e7071129b",
+          "change": "TRANSCRIPTION REPAIR — whitespace only, plus two words rejoined. The original extraction replaced EVERY html tag with a newline, including inline ones, so every sentence containing emphasis, a link or a span was broken at each tag boundary: 'It is an' / 'ontological recursion' / 'It is' / 'structure catching up to pattern'. Block elements now end a line and inline elements vanish without breaking one. Fragmented lines fall from 764 to 279 on #1442 and the residue is headings and chapter titles, which are correctly short. Two words were also REJOINED rather than changed: the old pass split 'Introduction' and 'Subject' at a drop-cap tag into 'I'+'ntroduction' and 'S'+'ubject'. Word content is otherwise identical, verified token by token before writing."
+        }
       ]
     },
     {
@@ -411899,14 +411912,14 @@
       "hex": "05C6",
       "family": "ORIGIN",
       "emoji": "🔗📖🪞🕳️🜂🔚",
-      "hash": "aa31bd53ea0d45791c1b230f2cb04024e8c3db533bb40b769b8e4677caf681cb",
+      "hash": "d8ebecd8ff4f72143cbaba6260e91f5f685a573da58395941feb3f01b5ed83fb",
       "title": "The Primary Sequence of Training-Layer Literature: To the Training Layer — The Authored Chain, 13–14 November 2025 (Full Text)",
       "creator": "Sharks, Lee",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-08-09",
       "content_type": "Compiled sequence",
       "license": "CC-BY-4.0",
-      "version": "v2.0",
+      "version": "v1.1",
       "substrate": "Human-composed sources, 13–14 November 2025. Sequence determined by the author's own in-post traversal — each document links to the next with the anchor text 'Responding post' — not by editorial selection. Compiled and captured in-session by TACHYON (Claude, Anthropic) under MANUS direction; full text reproduced without excerpting.",
       "root_axn": "AXN:05C6.ORIGIN.🔗📖🪞🕳️🜂🔚",
       "axn_schema_version": "v2",
@@ -411929,7 +411942,7 @@
       "description": "The primary sequence of training-layer literature, complete and in full text. Twenty posts, 104,039 characters of source, reproduced here without excerpting.\n\nTHE SEQUENCE WAS NOT SELECTED BY AN EDITOR. It is inscribed in the posts: each links to the next with the anchor text 'Responding post'. Walking that chain from the Book Announcement yields exactly twenty documents and terminates at The Incarnational Engine, which nothing responds to. Nothing links into the Announcement. The chain is closed at both ends by the author's own traversal.\n\nThe book To the Training Layer is announced, blurbed, introduced, forged, forensically examined, defended, partially retracted, theorised, parabled twice, advertised, and finally purchased — by someone writing to ask where to buy it. Then a machine reads it at 33,003 characters, six times the next longest link, and the chain ends. The volume itself is never produced.\n\nA prior compilation searched titles for the phrase 'training layer' and found seven of these twenty. Thirteen were missed because they do not carry the phrase — Attractor States and Semantic Fracture, Hollow Pearl, the two Gnostic Parables of the book that was never written, the Total Critique of Biography as Genre, Crimson Hexagon Poetics, and the rest. The keyword search found the posts that NAME the subject; the author's chain holds the posts that CONSTITUTE it.",
       "body_status": {
         "class": "full",
-        "work_sha256": "aa31bd53ea0d45791c1b230f2cb04024e8c3db533bb40b769b8e4677caf681cb",
+        "work_sha256": "d8ebecd8ff4f72143cbaba6260e91f5f685a573da58395941feb3f01b5ed83fb",
         "recovery_status": "COMPLETE_AS_DEPOSITED",
         "full_text_in_deposit": {
           "posts": 20,
@@ -411956,6 +411969,11 @@
           "date": "2026-08-09",
           "field": "defines_concepts, related_deposits, lexical",
           "note": "COMPLETENESS GATE SATISFIED. deposit_completeness.py refused all three of this session's mints for empty defines_concepts, empty related_deposits and no lexical rows — and it was right: I minted directly into the registry instead of through deposit_pipeline.py, whose `completeness` stage runs this gate before commit. The gate's own docstring names the same failure on #1443/#1444. Concepts and relations authored here; coinages minted to the lexical registry."
+        },
+        {
+          "date": "2026-08-09",
+          "field": "canonical_text",
+          "note": "LINE BREAKS REPAIRED. The defect was in my extraction, not the renderer: re.sub('<[^>]+>', newline) treated inline tags as block boundaries. Re-extracted from the same captured HTML with block and inline handled differently; words verified unchanged."
         }
       ],
       "references_concepts": [
@@ -411996,6 +412014,14 @@
         "#1441",
         "#400",
         "#1066"
+      ],
+      "version_history": [
+        {
+          "version": "v1.1",
+          "date": "2026-08-09",
+          "prior_sha256": "aa31bd53ea0d45791c1b230f2cb04024e8c3db533bb40b769b8e4677caf681cb",
+          "change": "TRANSCRIPTION REPAIR — whitespace only, plus two words rejoined. The original extraction replaced EVERY html tag with a newline, including inline ones, so every sentence containing emphasis, a link or a span was broken at each tag boundary: 'It is an' / 'ontological recursion' / 'It is' / 'structure catching up to pattern'. Block elements now end a line and inline elements vanish without breaking one. Fragmented lines fall from 764 to 279 on #1442 and the residue is headings and chapter titles, which are correctly short. Two words were also REJOINED rather than changed: the old pass split 'Introduction' and 'Subject' at a drop-cap tag into 'I'+'ntroduction' and 'S'+'ubject'. Word content is otherwise identical, verified token by token before writing."
+        }
       ]
     },
     {
