@@ -121669,7 +121669,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "Pergamon Press"
+      "publisher": "Pergamon Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "FLAG — page count",
+          "note": "MANUS 2026-08-10: the 84-page figure is WRONG. It appears in #1121 and #329 as 'an 84-page poetry collection' and in the Physical Specifications block, and the figure propagated from there. NOT CORRECTED HERE because the true count has not been given and inventing one would replace a wrong number with a guessed one. The canonical text is untouched; this flag records that the figure is known-bad. Page 74 as the claiming site is a SEPARATE fact and is not in question."
+        }
+      ]
     },
     {
       "axn": "AXN:0085.GENERATIVE.🔆🔙□🔍🔃➕",
@@ -122081,7 +122088,14 @@
         ],
         "basis": "AUDIT-DIRECTED (creator_role_status=CONFLICT): \"Project Rebekah Cranes and Claude as authors and classify the record as an IDP navigation map / semantic interface companion.\"",
         "audit_date": "2026-08-02"
-      }
+      },
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "FLAG — page count",
+          "note": "MANUS 2026-08-10: the 84-page figure is WRONG. It appears in #1121 and #329 as 'an 84-page poetry collection' and in the Physical Specifications block, and the figure propagated from there. NOT CORRECTED HERE because the true count has not been given and inventing one would replace a wrong number with a guessed one. The canonical text is untouched; this flag records that the figure is known-bad. Page 74 as the claiming site is a SEPARATE fact and is not in question."
+        }
+      ]
     },
     {
       "axn": "AXN:0086.GOVERNANCE.💫□🗂️🟣🌲🌪️",
@@ -322938,7 +322952,14 @@
         }
       ],
       "date_modified": "2026-08-06",
-      "publisher": "New Human Press"
+      "publisher": "New Human Press",
+      "record_modifications": [
+        {
+          "date": "2026-08-10",
+          "field": "FLAG — page count",
+          "note": "MANUS 2026-08-10: the 84-page figure is WRONG. It appears in #1121 and #329 as 'an 84-page poetry collection' and in the Physical Specifications block, and the figure propagated from there. NOT CORRECTED HERE because the true count has not been given and inventing one would replace a wrong number with a guessed one. The canonical text is untouched; this flag records that the figure is known-bad. Page 74 as the claiming site is a SEPARATE fact and is not in question."
+        }
+      ]
     },
     {
       "deposit_number": 1122,
@@ -416532,6 +416553,19 @@
           "distinct_work": true
         }
       }
+    }
+  },
+  "known_issues": {
+    "pearl_page_count": {
+      "declared": "2026-08-10",
+      "status": "OPEN",
+      "records": [
+        1121,
+        329,
+        330
+      ],
+      "what": "The 84-page figure for Pearl and Other Poems is wrong per MANUS.",
+      "action": "Awaiting the true count. Surfaces should omit the figure rather than repeat it."
     }
   }
 }
