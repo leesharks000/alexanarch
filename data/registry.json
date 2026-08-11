@@ -600,7 +600,12 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 10789,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "Inline <!-- CONCEPT: --> markers are deliberate semantic annotation, not stray markup."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -33687,7 +33692,12 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 11265,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "The deposit IS the captured HTML source of surfacemap.org. Its 32 comments are part of the captured artifact. Same class as #1002 (restoredacademy.com) and #974."
+        }
       },
       "canonical_text_status": "canonical_full_text",
       "modifications": [
@@ -50963,7 +50973,12 @@
         "measured_at": "2026-07-31",
         "work_sha256": "04332e00e97677f236d67f5997d1fe76e3868129ff8f3bfb98bef3da5ef18f23",
         "prior_bytes_sha256": "832a5a66febf515b14bacb199c695e7d0a0f82bbeea403bd399b82e1701f555c",
-        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 9 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads."
+        "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 9 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "The <!-- SIM Tag Block (v1.0) --> is the specification's own pasteable example."
+        }
       },
       "title_repair_log": [
         {
@@ -146119,6 +146134,11 @@
           ],
           "declared": "2026-08-10",
           "rule": "Backward navigation lives only on the current record. A superseded record links forward and nowhere else."
+        },
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "HOLOGRAPHIC KERNEL — canonical provenance, carrying the explicit warning that any extraction stripping it produces a ghost document. Renders raw only because _kernel_split does not yet see past a leading horizontal rule; the bytes are correct."
         }
       },
       "title_repair_log": [
@@ -154653,7 +154673,12 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 842,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "LaTeX display math. Correct notation."
+        }
       },
       "title_repair_log": [
         {
@@ -196073,6 +196098,11 @@
           "why_not_repaired": "Un-weaving requires knowing where each cell ended. Any split would be a guess presented as a restoration. My first attempt failed its own word-content assertion, which was the check working: the words are ALREADY merged in the source, so no transformation can preserve them.",
           "recovery_path": "Needs the original recovered, not the bytes edited. No blog post matches the title above 0.59. The affected region is the six-row table from 'Authentication Undecidability' through 'The Governor'; the rest of the deposit reads correctly.",
           "why_it_matters": "#545 is EA-ARK-01-DIPTYCH — the instrument binding Damascus Dancings's Sacred Ark to Rex Fraction's Profane Ark, created by Fraction. It is the only record of that pairing."
+        },
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "DAMAGE",
+          "note": "REAL DAMAGE, unrepaired. Character-interleaved table cells from an HTML extraction. See body_status.extraction_damage. Needs the original recovered, not the bytes edited."
         }
       },
       "title_repair_log": [
@@ -272851,7 +272881,12 @@
         "audited_at": "2026-07-17T04:49:17.789813Z",
         "audit_version": "v3-dual-store+recovery-map",
         "measured_prose_words": 2691,
-        "measured_at": "2026-07-31"
+        "measured_at": "2026-07-31",
+        "render_audit": {
+          "date": "2026-08-10",
+          "verdict": "CONTENT",
+          "note": "The JSON-LD block is a deliberate inline demonstration — the sentence before it reads 'training pipeline strips metadata but preserves body text'."
+        }
       },
       "title_repair_log": [
         {
@@ -416566,6 +416601,39 @@
       ],
       "what": "The 84-page figure for Pearl and Other Poems is wrong per MANUS.",
       "action": "Awaiting the true count. Surfaces should omit the figure rather than repeat it."
+    }
+  },
+  "audits": {
+    "surface_render_audit_2026_08_10": {
+      "scope": "Every record linked from any of the twelve heteronym /who/ surfaces plus two site pages.",
+      "records": 382,
+      "rendered_lines": 222639,
+      "method": "Each record page regenerated, then read end to end as RENDERED text.",
+      "stubs": 0,
+      "superseded": 0,
+      "retired": 0,
+      "formatting_flags": 7,
+      "content_rulings": 6,
+      "real_damage": [
+        545
+      ],
+      "non_head_versions": [
+        297,
+        319,
+        326,
+        356,
+        364,
+        384,
+        415,
+        541,
+        549,
+        552,
+        557,
+        569,
+        1275,
+        1331
+      ],
+      "note": "Non-head versions are LABELLED on their surfaces with the series head named, not removed: each is cited for its own content. MANUS asked for this audit after records were added to pages subsequent to their original read — those additions had never been checked."
     }
   }
 }
