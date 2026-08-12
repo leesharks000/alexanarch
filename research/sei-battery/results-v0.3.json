@@ -6057,197 +6057,6 @@
     }
    }
   },
-  "T10_sampler_sweep": {
-   "eta=0.01,sigma=0.01": {
-    "eta": 0.01,
-    "sigma": 0.01,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.784,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.7449
-    },
-    "auc_Q_on_P": {
-     "mean": 0.3651
-    },
-    "D_A@0.01": {
-     "mean": -0.0186
-    }
-   },
-   "eta=0.01,sigma=0.05": {
-    "eta": 0.01,
-    "sigma": 0.05,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.693,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.748
-    },
-    "auc_Q_on_P": {
-     "mean": 0.4325
-    },
-    "D_A@0.01": {
-     "mean": -0.02
-    }
-   },
-   "eta=0.01,sigma=0.2": {
-    "eta": 0.01,
-    "sigma": 0.2,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 2.056,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.6311
-    },
-    "auc_Q_on_P": {
-     "mean": 0.6144
-    },
-    "D_A@0.01": {
-     "mean": 0.0353
-    }
-   },
-   "eta=0.05,sigma=0.01": {
-    "eta": 0.05,
-    "sigma": 0.01,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.562,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.7765
-    },
-    "auc_Q_on_P": {
-     "mean": 0.2969
-    },
-    "D_A@0.01": {
-     "mean": -0.0382
-    }
-   },
-   "eta=0.05,sigma=0.05": {
-    "eta": 0.05,
-    "sigma": 0.05,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.482,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.7817
-    },
-    "auc_Q_on_P": {
-     "mean": 0.2843
-    },
-    "D_A@0.01": {
-     "mean": -0.0371
-    }
-   },
-   "eta=0.05,sigma=0.2": {
-    "eta": 0.05,
-    "sigma": 0.2,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 1.404,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.7327
-    },
-    "auc_Q_on_P": {
-     "mean": 0.432
-    },
-    "D_A@0.01": {
-     "mean": 0.0223
-    }
-   },
-   "eta=0.2,sigma=0.01": {
-    "eta": 0.2,
-    "sigma": 0.01,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.292,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.812
-    },
-    "auc_Q_on_P": {
-     "mean": 0.2906
-    },
-    "D_A@0.01": {
-     "mean": -0.0256
-    }
-   },
-   "eta=0.2,sigma=0.05": {
-    "eta": 0.2,
-    "sigma": 0.05,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 0.268,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.832
-    },
-    "auc_Q_on_P": {
-     "mean": 0.2683
-    },
-    "D_A@0.01": {
-     "mean": -0.0224
-    }
-   },
-   "eta=0.2,sigma=0.2": {
-    "eta": 0.2,
-    "sigma": 0.2,
-    "K": 20,
-    "seeds": [
-     0,
-     1,
-     2
-    ],
-    "energy_ratio_mean": 1.2,
-    "in_band": false,
-    "auc_P_on_Q": {
-     "mean": 0.7838
-    },
-    "auc_Q_on_P": {
-     "mean": 0.4727
-    },
-    "D_A@0.01": {
-     "mean": 0.013
-    }
-   }
-  },
   "T10_sampler_geometry": {
    "eta0.2_sig0.05": {
     "eta": 0.2,
@@ -6644,7 +6453,8 @@
       -0.0027
      ]
     }
-   }
+   },
+   "duplicate_record_resolved": "The grid was recorded twice under two key formats (T10_sampler_geometry and T10_sampler_sweep) from two executions of the same design with the same seeds. All nine cells agree to within 0.000 in energy ratio, so the second record is an incidental internal REPLICATION, not a second test. The records are collapsed to one and the test counts ONCE. The duplicate arose from re-running the grid after the concurrent-writer incident (deviation V3-D16) and is recorded here rather than silently deleted."
   }
  },
  "deviations": [
@@ -6743,6 +6553,12 @@
    "item": "concurrent-writer near-miss",
    "detail": "two jobs wrote results-v0.3.json simultaneously and truncated it; an hours-old job holding a pre-correction snapshot would have overwritten the full verdict and deviation ledger had it finished. Recovered from the repository copy. save() now MERGES into the on-disk state and writes atomically, and only one job runs at a time. The PCD-approximation constituent cell was killed rather than allowed to finish, since T8 supersedes it.",
    "severity": "infrastructure \u2014 repaired"
+  },
+  {
+   "id": "V3-D17",
+   "item": "T10 recorded twice and double-counted",
+   "detail": "The same 3x3 grid was written under two key formats from two executions, and the standing tally listed it as both a confirmation and a miss. Cells agree to within 0.000 in energy ratio, so the second execution is an internal replication. Records collapsed; tally corrected to one miss. Caught during pre-deposit review.",
+   "severity": "accounting \u2014 corrected before deposit"
   }
  ],
  "status": {
@@ -6853,17 +6669,6 @@
    "what_the_ladder_did_establish": "The failure is not chain length. Ratios cluster at 0.4-0.5 across a fourfold range of K, so the negatives sit persistently at half the data energy no matter how long the chain runs. That points at the construction on this representation \u2014 step size, noise scale, buffer initialisation, or the on-manifold decode itself in 120 dimensions \u2014 rather than at insufficient mixing. A step-size and noise-scale sweep is the next diagnostic, not a longer chain.",
    "incidental": "AUC Q on P stayed near 0.28 across all three rungs and D_A shrank steadily (-0.037, -0.028, -0.020) as K grew, but none of that can be read as evidence about the remedy while the sampler is out of band."
   },
-  "T10_sampler_sweep": {
-   "design": "constituent pair, K fixed at 20 per T9, 3x3 grid over Langevin step size and noise scale, three seeds",
-   "prediction_1": "at least one cell reaches the 0.85-1.15 energy-ratio band",
-   "outcome_1": "MISSED \u2014 no cell lands in band. The grid BRACKETS it: eight cells sit below (0.268 to 0.784) and the sigma=0.2 column overshoots (2.056, 1.404, 1.200). The closest is eta=0.2, sigma=0.2 at 1.200, just outside.",
-   "prediction_2": "the ratio increases with sigma at fixed step size",
-   "outcome_2": "CONFIRMED in every row \u2014 0.784->2.056, 0.562->1.404, 0.292->1.200. Injected noise is the controlling variable, exactly as the sampler diagnosis predicted; step size moves the ratio the other way (raising eta LOWERS it, 0.784->0.292 at fixed sigma).",
-   "prediction_3": "in any in-band cell the constituent inversion persists",
-   "outcome_3": "NOT TESTABLE \u2014 no in-band cell exists. But the trend is visible and recorded as incidental: AUC Q on P rises with sigma (0.365->0.614 at eta=0.01; 0.291->0.473 at eta=0.2) and approaches but does not cross 0.5 in the overshooting cells.",
-   "what_this_settles": "The construction is NOT broken on 120-dim constituents, which was the outcome condition for a stronger null and is now excluded. The band is reachable in principle: the grid brackets it tightly between sigma=0.05 (0.48) and sigma=0.2 (1.40) at eta=0.05, and between 0.268 and 1.200 at eta=0.2. A finer sweep over sigma in {0.08, 0.10, 0.12, 0.15} at eta in {0.05, 0.2} should land in band. That is a bisection, not an open question.",
-   "what_remains_deferred": "Whether the published remedy prevents the constituent inversion. The incidental trend \u2014 AUC Q on P climbing toward 0.5 precisely as the sampler approaches the band \u2014 is suggestive in the direction OPPOSITE to my registered prediction 3, and is exactly why it must not be read before an in-band cell exists. If a bisected cell lands in band with AUC Q on P at or above 0.5, prediction 3 fails and the inversion claims in this program become bounded to non-normalized scores."
-  },
   "T10_sampler_geometry": {
    "design": "3x3 sweep of Langevin step size and noise scale on the constituent pair, K fixed at the registered 20, three seeds",
    "prediction_1": "at least one of nine cells reaches the 0.85-1.15 band, and larger step size is what does it with noise mattering less",
@@ -6872,7 +6677,8 @@
    "outcome_2": "NOT TESTABLE \u2014 no cell converged. But the grid produced the strongest indirect evidence in the battery AGAINST that prediction: across nine cells the energy ratio and AUC Q on P correlate at 0.942. As the sampler approaches equilibrium the inversion weakens monotonically \u2014 0.268 at ratio 0.27, 0.284 at 0.48, 0.432 at 0.69, 0.473 at 1.20, 0.614 at 2.06. Extrapolating to a ratio of 1.0 puts AUC Q on P near or above 0.5. That is an extrapolation from an out-of-band grid, not a measurement, and it is recorded as such \u2014 but it points AWAY from my registered prediction that the inversion would persist.",
    "ratio_auc_correlation": 0.942,
    "registered_outcome": "Per the condition set in advance: no cell reached the band, so the constituent representation is recorded as one where THIS IMPLEMENTATION of the published construction does not equilibrate under any tested geometry. The question of whether the published remedy prevents inversion on high-dimensional constituents is CLOSED FOR THIS BATTERY and handed on. A null about our implementation, stated as such.",
-   "what_to_hand_on": "The handoff is specific rather than a shrug: the ratio is governed by noise scale, the grid brackets the target band between sigma 0.05 and 0.2, and the ratio-inversion correlation of 0.942 means a converged run is expected to land near the inversion boundary. Anyone with collaboration-scale compute can settle this with a finer noise sweep between those bounds \u2014 and the answer matters, because if a converged NAE reaches AUC 0.5 the inversion claims in this program are bounded to non-normalized scores."
+   "what_to_hand_on": "The handoff is specific rather than a shrug: the ratio is governed by noise scale, the grid brackets the target band between sigma 0.05 and 0.2, and the ratio-inversion correlation of 0.942 means a converged run is expected to land near the inversion boundary. Anyone with collaboration-scale compute can settle this with a finer noise sweep between those bounds \u2014 and the answer matters, because if a converged NAE reaches AUC 0.5 the inversion claims in this program are bounded to non-normalized scores.",
+   "replication_note": "The grid was recorded twice under two key formats (T10_sampler_geometry and T10_sampler_sweep) from two executions of the same design with the same seeds. All nine cells agree to within 0.000 in energy ratio, so the second record is an incidental internal REPLICATION, not a second test. The records are collapsed to one and the test counts ONCE. The duplicate arose from re-running the grid after the concurrent-writer incident (deviation V3-D16) and is recorded here rather than silently deleted."
   }
  },
  "audit_v03": {
@@ -6905,8 +6711,7 @@
   "note": "The earlier \"three confirmed, three missed\" was too neat. Corrected accounting:",
   "confirmed": [
    "T5 score ablation (with the claim restated: with model weights fixed, changing the score function is sufficient to reverse the directional ordering)",
-   "T3 hierarchical uncertainty (post-results implementation, logged)",
-   "T10 prediction 2 (noise scale is the controlling variable)"
+   "T3 hierarchical uncertainty (post-results implementation, logged)"
   ],
   "partially_confirmed": [
    "T4 (prediction referenced an architecture absent from the implemented set; empirical spread verified)",
@@ -6918,8 +6723,7 @@
    "PCD-NAE approximation on L1/L2",
    "T7 same-pair two-encoding test (AE~VAE phi unchanged across encodings)",
    "T9 chain-length ladder (prediction 1: ratio did not rise or reach band)",
-   "T10 prediction 1 (no cell in band)",
-   "T10 sampler-geometry sweep (no cell in band; driver was noise scale, not step size, and in the opposite direction)"
+   "T10 sampler-geometry sweep \u2014 prediction 1 missed on both counts (no cell in band; noise scale is the controlling variable, not step size, and step size acts in the opposite direction to the one registered); prediction 2 not testable, with the ratio-AUC correlation of 0.94 pointing AWAY from it"
   ],
   "not_run": [
    "T2 registered distance-matched panel",
@@ -6932,6 +6736,7 @@
   "deferred": [
    "constituent-cell interpretability: band is bracketed, not unreachable \u2014 bisect sigma in {0.08, 0.10, 0.12, 0.15} at eta in {0.05, 0.2}",
    "whether the published NAE prevents constituent inversion \u2014 CLOSED FOR THIS BATTERY with a specific handoff: sweep noise scale between 0.05 and 0.2; ratio-vs-inversion correlation 0.94 predicts a converged run lands near the inversion boundary"
-  ]
+  ],
+  "tally_correction_note": "An earlier tally counted the T10 grid twice \u2014 once as a confirmation (noise scale controlling) and once as a miss. Noise scale being the controlling variable is part of HOW prediction 1 failed, not a separate confirmed prediction. One experiment, one entry, counted as a miss."
  }
 }
