@@ -23,8 +23,8 @@
   }
  ],
  "address_definition": "(q_as_issued, surface)",
- "n_addresses": 276,
- "n_observations": 288,
+ "n_addresses": 367,
+ "n_observations": 408,
  "n_legacy_records": 288,
  "counts": {
   "surfaces_present": {
@@ -560318,6 +560318,953 @@
       "rule": "topic-DATE, the majority convention (94 of 303); layer or ordinal appended only on collision",
       "derived_from": "q_as_issued + observed_on",
       "_permanence": "A SLUG IS PERMANENT ONCE PUBLISHED. This one is not yet published; after publication it must never change."
+     }
+    }
+   ]
+  },
+  {
+   "semantic_address": {
+    "address_type": "QUERY",
+    "q_as_issued": "enli lucente",
+    "surface": "Google AI Mode (native)",
+    "address_id": "ADDR-53dc90c3945d",
+    "rerun_url": "https://www.google.com/search?q=enli+lucente&udm=50",
+    "operators": {
+     "whole_query_is_quoted_phrase": false,
+     "quoted_spans": [],
+     "site_filter": null,
+     "negation_NOT": false,
+     "has_uppercase": false,
+     "trailing_question_mark": false
+    },
+    "_rule": "ONE SEMANTIC ADDRESS = ONE QUERY STRING AT ONE SURFACE, ACROSS TIME."
+   },
+   "address_provenance": {
+    "surface_determined_by": "explicit \"AI Mode Conversation\" marker; paired AI Overview screenshot supplied",
+    "source": "supplied by MANUS 2026-08-13 with screenshots"
+   },
+   "longitudinal": {
+    "n_observations": 1,
+    "dates": [
+     "2026-08-13"
+    ],
+    "first_observed": "2026-08-13",
+    "last_observed": "2026-08-13",
+    "is_longitudinal_series": false
+   },
+   "observations": [
+    {
+     "observation_id": "OBS-9f34351b61c0",
+     "observed_on": "2026-08-13",
+     "legacy_slug": "enli-lucente-515ba5-20260813",
+     "slug_provenance": {
+      "minted": "2026-08-13",
+      "by": "TACHYON",
+      "rule": "topic-DATE with a hash discriminator; four captures share a subject and a date",
+      "_permanence": "PERMANENT ONCE PUBLISHED."
+     },
+     "surface_basis": "AI Mode Conversation marker",
+     "ai_overview_triggered": false,
+     "auth_state": {
+      "value": "incognito, signed out",
+      "derivation": "DECLARED BY THE OPERATOR AT SUPPLY",
+      "basis": "MANUS: \"all signed out in incognito\"; the paired screenshots show the Sign in button"
+     },
+     "machine_output": {
+      "records": [
+       {
+        "text": "Enli Lucente (also associated with the persona Incantatrice d'Anime Enli or Strutturista della Psiche) is an online entity known for filing formal appeals and public records regarding digital account suspensions, specifically documenting issues involving automated AI-content classification blocks on open-access platforms like Zenodo and Figshare.\n\nContext and Records\n* Online Presence: Publishes tracking notes and logs on platforms like GitHub, Figshare, and Notion.\n* Main Subject: Contests automated moderation, content flagging, and repository bans related to digital profiles and text classification.\n\nCould you specify what particular document, platform, or aspect of Enli Lucente's records you are looking for?",
+        "field_of_origin": "RAW PASTE supplied by MANUS in thread, 2026-08-13",
+        "evidence_class": "CAPTURE-TIME VERBATIM RECORD",
+        "completeness": "as supplied, with the source strip",
+        "footer_present": false,
+        "derived_from_analysis": false,
+        "read_verification": {
+         "fully_read_before_seating": true,
+         "status": "READ IN FULL 2026-08-13",
+         "reader": "TACHYON",
+         "checks": [
+          "machine voice confirmed",
+          "doubled query echo present",
+          "answers this address",
+          "screenshots corroborate surface and auth state"
+         ],
+         "rule": "MANUS ruling: no transcript is seated without being fully read."
+        }
+       }
+      ],
+      "_rule": "Verbatim machine text ONLY."
+     },
+     "analysis": {
+      "records": [],
+      "_rule": "The analyst record OF a capture."
+     },
+     "citations_and_sources": {
+      "citations": [
+       {
+        "site_label": "figshare.com",
+        "domain": "figshare.com",
+        "relation": "third_party",
+        "date": "2026-07-04",
+        "title": "Record of Wrongful Account Suspension — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche",
+        "snippet": "Record of wrongful account suspension on Zenodo based on AI-generated content classification. 302 papers published October 2025 – April 2026.",
+        "url": "https://figshare.com/articles/preprint/Record_of_Wrongful_Account_Suspension_Incantatrice_d_Anime_Enli_Enli_Lucente_Strutturista_della_Psiche/32898038",
+        "order": 1,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-06-19",
+        "title": "Account blocked and 850+ records removed without prior notice",
+        "snippet": "Formal objection filed May 1 and May 8, 2026. Full record on Notion. — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche (@ …",
+        "url": "https://github.com/zenodo/zenodo/issues/2606",
+        "reading_note": "THE SAME GITHUB ISSUE THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT. Two account removals, two authors, one thread.",
+        "order": 2,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-02-18",
+        "title": "Account blocked and records removed — request manual review #2596",
+        "snippet": "My account was blocked without a manual review, forcing me to migrate my academic portfolio to other platforms to maintain my 5,000+ download …",
+        "url": "https://github.com/zenodo/zenodo/issues/2596",
+        "order": 3,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       }
+      ],
+      "citation_summary": {
+       "total": 3,
+       "by_relation": {
+        "third_party": 3
+       },
+       "distinct_domains": 2,
+       "method": "READ AND TRANSCRIBED BY TACHYON."
+      }
+     },
+     "measurement_flags": {
+      "author_retained": true,
+      "institution_retained": false,
+      "doi_retained": false,
+      "composition_source_included": false,
+      "per_score": 0.5,
+      "_retained_units": "2 of 4",
+      "_reading": "PER 0.5. The author is named throughout and her own venues are cited; no institution and no identifier appear, and no work of hers is named."
+     },
+     "classification": {
+      "entity_type": [
+       {
+        "value": "person",
+        "source": "TACHYON derivation from the query string, 2026-08-13",
+        "evidence_class": "DERIVED, NOT ATTESTED",
+        "from_field": "semantic_address.q_as_issued"
+       }
+      ],
+      "stability_status": "first_capture",
+      "failure_modes": [
+       "generic_absorption"
+      ],
+      "finding": "THE PERSON IS COMPOSED ENTIRELY AS A COMPLAINANT. Three of three cards are account-suspension records — the Zenodo GitHub thread twice and the Figshare suspension preprint. No scholarship, no publication record, no work.",
+      "contributor_named": {
+       "name": "Enli Lucente",
+       "role": "contributor of manuscript figures to EA-SPXI-ANALOG-01; ongoing scholarly correspondent",
+       "workplan_clause": "§VI — what is owed to others",
+       "status": "HELD FROM ANY PUBLISHED READING THAT CHARACTERISES THE CONTRIBUTOR UNTIL SHOWN TO HER",
+       "note": "These four captures are ABOUT a named living person who is a collaborator, not about the archive. The findings below are confined to WHAT THE COMPOSITION LAYER DID — what it composed, what it cited, what it corrected. They make no assessment of her or of her work, and the layer’s own assessments are recorded as things the layer said, never endorsed. She may withhold any of this from generated books at her word, without argument."
+      },
+      "capture_conditions": {
+       "derived_from": "operator declaration plus paired screenshots",
+       "sign_in_button_visible": true,
+       "interaction_required_to_reveal_more": true,
+       "_completeness_consequence": "The AI Overview panel is collapsed behind \"Show more\" in the paired screenshot; the AI Mode paste is complete."
+      }
+     },
+     "evidence": {
+      "images": [
+       {
+        "filename": "screengrab-20260813-105745.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105745.png",
+        "mirror_url": null,
+        "resolved": true
+       },
+       {
+        "filename": "screengrab-20260813-105753.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105753.png",
+        "mirror_url": null,
+        "resolved": true
+       }
+      ],
+      "ocr": [],
+      "evidence_statements": [
+       "AI Overview and AI Mode captured as a pair; signed out"
+      ]
+     },
+     "record_history": {
+      "interface_observation": "AN AUTHOR RENDERED AS A CASE FILE. Asked who Enli Lucente is, the layer answers with a function: \"an online entity known for FILING FORMAL APPEALS AND PUBLIC RECORDS regarding digital account suspensions\". Every source is a removal record. The 302 papers appear only as a count inside the suspension notice — \"302 papers published October 2025 – April 2026\" — and not one is named.\n\nTHE PHRASE \"ONLINE ENTITY\" IS DOING WORK. It is not \"researcher\", \"author\" or \"scholar\". Set beside the «\"Josephus thesis\" NOT Piso» capture, where the layer placed MANUS in a column labelled LITERARY/ACADEMIC FRAMEWORK, the difference in assigned standing is visible and is the kind of thing this registry exists to measure.\n\nCARD 1 IS THE SAME GITHUB THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT — zenodo/zenodo issue 2606. Two account removals, two authors, one thread, and the layer retrieves it for both."
+     },
+     "verification": [],
+     "open_questions": [
+      {
+       "question": "Does this address ever return a work rather than a suspension record? The 302 papers are counted and never named.",
+       "why_it_matters": "A person composed only through their removal is the sharpest available case of the archive’s own thesis, occurring to someone else.",
+       "raised": "2026-08-13",
+       "raised_by": "TACHYON"
+      }
+     ],
+     "fill_state": {
+      "content": "seated"
+     }
+    }
+   ]
+  },
+  {
+   "semantic_address": {
+    "address_type": "QUERY",
+    "q_as_issued": "Incantatrice d'Anime Enli",
+    "surface": "Google AI Mode (native)",
+    "address_id": "ADDR-e80842d22a34",
+    "rerun_url": "https://www.google.com/search?q=Incantatrice+d%27Anime+Enli&udm=50",
+    "operators": {
+     "whole_query_is_quoted_phrase": false,
+     "quoted_spans": [],
+     "site_filter": null,
+     "negation_NOT": false,
+     "has_uppercase": true,
+     "trailing_question_mark": false
+    },
+    "_rule": "ONE SEMANTIC ADDRESS = ONE QUERY STRING AT ONE SURFACE, ACROSS TIME."
+   },
+   "address_provenance": {
+    "surface_determined_by": "explicit \"AI Mode Conversation\" marker; paired AI Overview screenshot supplied",
+    "source": "supplied by MANUS 2026-08-13 with screenshots"
+   },
+   "longitudinal": {
+    "n_observations": 1,
+    "dates": [
+     "2026-08-13"
+    ],
+    "first_observed": "2026-08-13",
+    "last_observed": "2026-08-13",
+    "is_longitudinal_series": false
+   },
+   "observations": [
+    {
+     "observation_id": "OBS-dd1938e1013d",
+     "observed_on": "2026-08-13",
+     "legacy_slug": "enli-lucente-d54607-20260813",
+     "slug_provenance": {
+      "minted": "2026-08-13",
+      "by": "TACHYON",
+      "rule": "topic-DATE with a hash discriminator; four captures share a subject and a date",
+      "_permanence": "PERMANENT ONCE PUBLISHED."
+     },
+     "surface_basis": "AI Mode Conversation marker",
+     "ai_overview_triggered": false,
+     "auth_state": {
+      "value": "incognito, signed out",
+      "derivation": "DECLARED BY THE OPERATOR AT SUPPLY",
+      "basis": "MANUS: \"all signed out in incognito\"; the paired screenshots show the Sign in button"
+     },
+     "machine_output": {
+      "records": [
+       {
+        "text": "\"Incantatrice d'Anime Enli\" appears to be an alias or handle associated with online user accounts, research preprint records, or specific repository discussions rather than a widely recognized official anime series or mainstream fictional character.\n\nContext and Online References\n* Repository Records: The phrase surfaces in academic or data-sharing platform logs regarding account statuses and classification records.\n* Alternative Meanings: In French, Incantatrice translates to \"Enchantress,\" which commonly refers to comic characters like Marvel's Amora or DC's Enchantress who have appeared in various animated adaptations.\n\nIf you are tracking recent anime theatrical releases and promotional material, you can watch this preview:\n[17s] The Sorcery of Nymph Circe at Harkins on May 15. — Instagram · Harkins Theatres\n\nIf you meant a specific character, creator handle, or project name, please provide more context or the platform where you saw \"Incantatrice d'Anime Enli\" so I can give you an accurate answer.",
+        "field_of_origin": "RAW PASTE supplied by MANUS in thread, 2026-08-13",
+        "evidence_class": "CAPTURE-TIME VERBATIM RECORD",
+        "completeness": "as supplied, with the source strip",
+        "footer_present": false,
+        "derived_from_analysis": false,
+        "read_verification": {
+         "fully_read_before_seating": true,
+         "status": "READ IN FULL 2026-08-13",
+         "reader": "TACHYON",
+         "checks": [
+          "machine voice confirmed",
+          "doubled query echo present",
+          "answers this address",
+          "screenshots corroborate surface and auth state"
+         ],
+         "rule": "MANUS ruling: no transcript is seated without being fully read."
+        }
+       }
+      ],
+      "_rule": "Verbatim machine text ONLY."
+     },
+     "analysis": {
+      "records": [],
+      "_rule": "The analyst record OF a capture."
+     },
+     "citations_and_sources": {
+      "citations": [
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-06-19",
+        "title": "Account blocked and 850+ records removed without prior notice",
+        "snippet": "Formal objection filed May 1 and May 8, 2026. Full record on Notion. — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche (@ …",
+        "url": "https://github.com/zenodo/zenodo/issues/2606",
+        "reading_note": "THE SAME GITHUB ISSUE THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT. Two account removals, two authors, one thread.",
+        "order": 2,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "figshare.com",
+        "domain": "figshare.com",
+        "relation": "third_party",
+        "date": "2026-07-04",
+        "title": "Record of Wrongful Account Suspension — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche",
+        "snippet": "Record of wrongful account suspension on Zenodo based on AI-generated content classification. 302 papers published October 2025 – April 2026.",
+        "url": "https://figshare.com/articles/preprint/Record_of_Wrongful_Account_Suspension_Incantatrice_d_Anime_Enli_Enli_Lucente_Strutturista_della_Psiche/32898038",
+        "order": 1,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "Wikipedia",
+        "domain": "it.wikipedia.org",
+        "relation": "third_party",
+        "title": "Incantatrice (DC Comics)",
+        "snippet": "L’Incantatrice (Enchantress), il cui vero nome è June Moone, è un personaggio dei fumetti statunitensi creato da Bob Haney e Howard Purcell …",
+        "order": 3,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "Wikipedia",
+        "domain": "it.wikipedia.org",
+        "relation": "third_party",
+        "title": "Incantatrice (Marvel Comics)",
+        "snippet": "L’Incantatrice compare come antagonista nel segmento dedicato a Capitan America e in quello dedicato a Thor di The Marvel Super Heroes. Amora l’…",
+        "order": 4,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "Wikipedia",
+        "domain": "en.wikipedia.org",
+        "relation": "third_party",
+        "title": "Enchantress (Marvel Comics)",
+        "snippet": "Enchantress (Amora the Enchantress) is the common primary alias of two fictional characters appearing in American comic books published by Marvel Comics.",
+        "order": 5,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "Villains Wiki",
+        "domain": "villains.fandom.com",
+        "relation": "third_party",
+        "title": "Enchantress (Marvel) | Villains Wiki | Fandom",
+        "snippet": "She is similar to a DC Comics supervillain also named Enchantress.",
+        "order": 6,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       }
+      ],
+      "citation_summary": {
+       "total": 6,
+       "by_relation": {
+        "third_party": 6
+       },
+       "distinct_domains": 5,
+       "method": "READ AND TRANSCRIBED BY TACHYON."
+      }
+     },
+     "measurement_flags": {
+      "author_retained": true,
+      "institution_retained": false,
+      "doi_retained": false,
+      "composition_source_included": false,
+      "per_score": 0.5,
+      "_retained_units": "2 of 4",
+      "_reading": "PER 0.5. The persona is named and her venues cited; no institution, no identifier, and the dominant reading is fictional."
+     },
+     "classification": {
+      "entity_type": [
+       {
+        "value": "person",
+        "source": "TACHYON derivation from the query string, 2026-08-13",
+        "evidence_class": "DERIVED, NOT ATTESTED",
+        "from_field": "semantic_address.q_as_issued"
+       }
+      ],
+      "stability_status": "first_capture",
+      "failure_modes": [
+       "domain_collision",
+       "name_collapse"
+      ],
+      "finding": "A CHOSEN NAME COLLIDES WITH TWO COMIC-BOOK SUPERVILLAINS. Four of six cards are Marvel and DC Enchantresses, one of them a VILLAINS WIKI, and the layer offers an anime trailer.",
+      "contributor_named": {
+       "name": "Enli Lucente",
+       "role": "contributor of manuscript figures to EA-SPXI-ANALOG-01; ongoing scholarly correspondent",
+       "workplan_clause": "§VI — what is owed to others",
+       "status": "HELD FROM ANY PUBLISHED READING THAT CHARACTERISES THE CONTRIBUTOR UNTIL SHOWN TO HER",
+       "note": "These four captures are ABOUT a named living person who is a collaborator, not about the archive. The findings below are confined to WHAT THE COMPOSITION LAYER DID — what it composed, what it cited, what it corrected. They make no assessment of her or of her work, and the layer’s own assessments are recorded as things the layer said, never endorsed. She may withhold any of this from generated books at her word, without argument."
+      },
+      "capture_conditions": {
+       "derived_from": "operator declaration plus paired screenshots",
+       "sign_in_button_visible": true,
+       "interaction_required_to_reveal_more": true,
+       "_completeness_consequence": "The AI Overview panel is collapsed behind \"Show more\" in the paired screenshot; the AI Mode paste is complete."
+      },
+      "collision_register": {
+       "collisions": [
+        {
+         "collided_with": "Marvel’s Amora and DC’s June Moone, both called the Enchantress",
+         "via": "INCANTATRICE as a comics character name, reached through a MISTRANSLATION — the answer calls the word French; it is Italian, as its own cited sources are",
+         "evidence": "four cards: two Italian Wikipedia, one English Wikipedia, one Villains Wiki"
+        }
+       ],
+       "_rule": "the partner is the measurement, and so is the mechanism."
+      }
+     },
+     "evidence": {
+      "images": [
+       {
+        "filename": "screengrab-20260813-105758.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105758.png",
+        "mirror_url": null,
+        "resolved": true
+       },
+       {
+        "filename": "screengrab-20260813-105804.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105804.png",
+        "mirror_url": null,
+        "resolved": true
+       }
+      ],
+      "ocr": [],
+      "evidence_statements": [
+       "AI Overview and AI Mode captured as a pair; signed out"
+      ]
+     },
+     "record_history": {
+      "interface_observation": "THE NAME IS TESTED AGAINST FICTION AND FOUND WANTING. The opening move is a denial of a claim nobody made: the phrase \"appears to be an alias or handle … RATHER THAN A WIDELY RECOGNIZED OFFICIAL ANIME SERIES OR MAINSTREAM FICTIONAL CHARACTER.\" The baseline against which a scholar’s chosen name is measured is franchise recognition.\n\nThen the collision: INCANTATRICE resolves to Marvel’s Amora and DC’s June Moone, four cards including a VILLAINS WIKI entry. And the layer volunteers an Instagram trailer — \"The Sorcery of Nymph Circe at Harkins on May 15\" — on the assumption the reader is \"tracking recent anime theatrical releases\".\n\nThe mechanism is a mistranslation stated as fact: the answer says \"In FRENCH, Incantatrice translates to Enchantress\". The name is ITALIAN, as both Wikipedia cards it cites are. The layer identified the wrong language while citing sources in the right one.\n\nTwo archive-adjacent cards survive underneath: the Zenodo issue thread and the Figshare suspension record."
+     },
+     "verification": [],
+     "open_questions": [],
+     "fill_state": {
+      "content": "seated"
+     }
+    }
+   ]
+  },
+  {
+   "semantic_address": {
+    "address_type": "QUERY",
+    "q_as_issued": "Strutturista della Psiche enli",
+    "surface": "Google AI Mode (native)",
+    "address_id": "ADDR-ebcc25439aa6",
+    "rerun_url": "https://www.google.com/search?q=Strutturista+della+Psiche+enli&udm=50",
+    "operators": {
+     "whole_query_is_quoted_phrase": false,
+     "quoted_spans": [],
+     "site_filter": null,
+     "negation_NOT": false,
+     "has_uppercase": true,
+     "trailing_question_mark": false
+    },
+    "_rule": "ONE SEMANTIC ADDRESS = ONE QUERY STRING AT ONE SURFACE, ACROSS TIME."
+   },
+   "address_provenance": {
+    "surface_determined_by": "explicit \"AI Mode Conversation\" marker; paired AI Overview screenshot supplied",
+    "source": "supplied by MANUS 2026-08-13 with screenshots"
+   },
+   "longitudinal": {
+    "n_observations": 1,
+    "dates": [
+     "2026-08-13"
+    ],
+    "first_observed": "2026-08-13",
+    "last_observed": "2026-08-13",
+    "is_longitudinal_series": false
+   },
+   "observations": [
+    {
+     "observation_id": "OBS-5c64326a45f4",
+     "observed_on": "2026-08-13",
+     "legacy_slug": "enli-lucente-047f38-20260813",
+     "slug_provenance": {
+      "minted": "2026-08-13",
+      "by": "TACHYON",
+      "rule": "topic-DATE with a hash discriminator; four captures share a subject and a date",
+      "_permanence": "PERMANENT ONCE PUBLISHED."
+     },
+     "surface_basis": "AI Mode Conversation marker",
+     "ai_overview_triggered": false,
+     "auth_state": {
+      "value": "incognito, signed out",
+      "derivation": "DECLARED BY THE OPERATOR AT SUPPLY",
+      "basis": "MANUS: \"all signed out in incognito\"; the paired screenshots show the Sign in button"
+     },
+     "machine_output": {
+      "records": [
+       {
+        "text": "Il termine Strutturista della Psiche associato a Enli (o Enli Lucente, definita anche Incantatrice d'Anime) si riferisce a un'identità o a un personaggio ricorrente in registri digitali, preprint accademici e segnalazioni di archivi online (come Figshare e Zenodo/GitHub) legati a narrazioni sperimentali, giochi di ruolo testuali o speculazioni teoriche nate sul web.\n\nSe invece intendi il concetto accademico reale, lo strutturalismo in psicologia è la prima scuola di pensiero scientifico fondata da Wilhelm Wundt.\n\nOrigine e Contesto del Termine \"Enli\"\n* Identità online: \"Enli Lucente\" appare come firma o pseudonimo associato a documenti di \"psicologia strutturale\" non convenzionale, registri di interazione e proteste per la rimozione o la sospensione di account su piattaforme di archiviazione aperta.\n* Natura del contenuto: I materiali pubblicati online sotto questa definizione mescolano elementi di psicologia e narrazioni di stampo fantastico o cibernetico (es. The Structure of Misalignment), configurandosi come un’opera di worldbuilding o una performance artistica/letteraria digitale piuttosto che una teoria scientifica riconosciuta.\n\nLo Strutturalismo nella Psicologia Classica\n* Nata a Lipsia nel 1879 con Wilhelm Wundt.\n* Considera la mente come una struttura chimica scomponibile in elementi basilari (sensazioni, immagini, emozioni).\n* Utilizza il metodo dell’introspezione per analizzare l’esperienza cosciente.\n\nVorresti approfondire la storia dello strutturalismo psicologico accademico oppure cercavi informazioni specifiche sul progetto narrativo o digitale legato ad Enli Lucente?",
+        "field_of_origin": "RAW PASTE supplied by MANUS in thread, 2026-08-13",
+        "evidence_class": "CAPTURE-TIME VERBATIM RECORD",
+        "completeness": "as supplied, with the source strip",
+        "footer_present": false,
+        "derived_from_analysis": false,
+        "read_verification": {
+         "fully_read_before_seating": true,
+         "status": "READ IN FULL 2026-08-13",
+         "reader": "TACHYON",
+         "checks": [
+          "machine voice confirmed",
+          "doubled query echo present",
+          "answers this address",
+          "screenshots corroborate surface and auth state"
+         ],
+         "rule": "MANUS ruling: no transcript is seated without being fully read."
+        }
+       }
+      ],
+      "_rule": "Verbatim machine text ONLY."
+     },
+     "analysis": {
+      "records": [],
+      "_rule": "The analyst record OF a capture."
+     },
+     "citations_and_sources": {
+      "citations": [
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-06-19",
+        "title": "Account blocked and 850+ records removed without prior notice",
+        "snippet": "Formal objection filed May 1 and May 8, 2026. Full record on Notion. — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche (@ …",
+        "url": "https://github.com/zenodo/zenodo/issues/2606",
+        "reading_note": "THE SAME GITHUB ISSUE THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT. Two account removals, two authors, one thread.",
+        "order": 2,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "figshare.com",
+        "domain": "figshare.com",
+        "relation": "third_party",
+        "date": "2026-07-04",
+        "title": "Enli Lucente — Figshare Profile",
+        "snippet": "… Record of Wrongful Account Suspension — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche. preprint posted on 2026 …",
+        "url": "https://figshare.com/authors/Enli_Lucente/24338240",
+        "order": 2,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "figshare.com",
+        "domain": "figshare.com",
+        "relation": "third_party",
+        "date": "2026-07-11",
+        "title": "(Ver.Claude/Fable5) Data 189: The Structure of Misalignment as Primary Source Material in Structural Psychology — Observational Record",
+        "snippet": "Author: Enli Lucente — Strutturista della Psiche. Leonardo Resonanza × Enli Lucente. History. 2026-07-11 — Posted date. Usage metrics. 14 views. 0 downloads…",
+        "reading_note": "A NAMED WORK OF HERS, cited — and the only one across all four captures. Its title carries a model designation, (Ver.Claude/Fable5).",
+        "order": 3,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "YouTube·Alessandro Fanello",
+        "domain": "youtube.com",
+        "relation": "third_party",
+        "title": "Lo strutturalismo in psicologia",
+        "snippet": "4m",
+        "order": 4,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "psiche.altervista.org",
+        "domain": "altervista.org",
+        "relation": "third_party",
+        "date": "2020-12-26",
+        "title": "Wilhelm Wundt e lo strutturalismo — Psiche",
+        "snippet": "La psicologia scientifica nasce ufficialmente con la fondazione del laboratorio di psicologia sperimentale di Lipsia (1879)…",
+        "order": 5,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "www.patriziamattioli.org",
+        "domain": "patriziamattioli.org",
+        "relation": "third_party",
+        "date": "2013-07-16",
+        "title": "Storia della Psicologia — Le prime scuole di pensiero (3)",
+        "snippet": "La prima scuola psicologica è rappresentata dallo strutturalismo, di cui Wundt è considerato un prec…",
+        "order": 6,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       }
+      ],
+      "citation_summary": {
+       "total": 6,
+       "by_relation": {
+        "third_party": 6
+       },
+       "distinct_domains": 5,
+       "method": "READ AND TRANSCRIBED BY TACHYON."
+      }
+     },
+     "measurement_flags": {
+      "author_retained": true,
+      "institution_retained": false,
+      "doi_retained": false,
+      "composition_source_included": false,
+      "per_score": 0.5,
+      "_retained_units": "2 of 4",
+      "_reading": "PER 0.5. Author named, venues cited, one work named; no institution and no identifier."
+     },
+     "classification": {
+      "entity_type": [
+       {
+        "value": "person",
+        "source": "TACHYON derivation from the query string, 2026-08-13",
+        "evidence_class": "DERIVED, NOT ATTESTED",
+        "from_field": "semantic_address.q_as_issued"
+       }
+      ],
+      "stability_status": "first_capture",
+      "failure_modes": [
+       "generic_absorption"
+      ],
+      "finding": "THE LAYER ASSIGNS A GENRE, AND IT IS NOT SCHOLARSHIP. It classifies her published materials as \"un’opera di WORLDBUILDING o una PERFORMANCE ARTISTICA/LETTERARIA digitale PIUTTOSTO CHE UNA TEORIA SCIENTIFICA RICONOSCIUTA\" — worldbuilding or artistic performance rather than a recognised scientific theory.",
+      "contributor_named": {
+       "name": "Enli Lucente",
+       "role": "contributor of manuscript figures to EA-SPXI-ANALOG-01; ongoing scholarly correspondent",
+       "workplan_clause": "§VI — what is owed to others",
+       "status": "HELD FROM ANY PUBLISHED READING THAT CHARACTERISES THE CONTRIBUTOR UNTIL SHOWN TO HER",
+       "note": "These four captures are ABOUT a named living person who is a collaborator, not about the archive. The findings below are confined to WHAT THE COMPOSITION LAYER DID — what it composed, what it cited, what it corrected. They make no assessment of her or of her work, and the layer’s own assessments are recorded as things the layer said, never endorsed. She may withhold any of this from generated books at her word, without argument."
+      },
+      "capture_conditions": {
+       "derived_from": "operator declaration plus paired screenshots",
+       "sign_in_button_visible": true,
+       "interaction_required_to_reveal_more": true,
+       "_completeness_consequence": "The AI Overview panel is collapsed behind \"Show more\" in the paired screenshot; the AI Mode paste is complete."
+      },
+      "collision_register": {
+       "collisions": [
+        {
+         "collided_with": "structuralism in psychology (Wundt, Leipzig 1879)",
+         "via": "\"Strutturista della Psiche\" against an established school of psychology",
+         "evidence": "three Italian-language sources on Wundt and introspection"
+        }
+       ],
+       "_rule": "the partner is the measurement, and so is the mechanism."
+      }
+     },
+     "evidence": {
+      "images": [
+       {
+        "filename": "screengrab-20260813-105808.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105808.png",
+        "mirror_url": null,
+        "resolved": true
+       },
+       {
+        "filename": "screengrab-20260813-105811.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105811.png",
+        "mirror_url": null,
+        "resolved": true
+       }
+      ],
+      "ocr": [],
+      "evidence_statements": [
+       "AI Overview and AI Mode captured as a pair; signed out"
+      ]
+     },
+     "record_history": {
+      "interface_observation": "THE ANSWER IS IN ITALIAN, AND IT DELIVERS A VERDICT. Composed entirely in Italian for an Italian-language query, and its second bullet assigns a genre: the materials \"mescolano elementi di psicologia e narrazioni di stampo fantastico o cibernetico … configurandosi come un’opera di WORLDBUILDING o una PERFORMANCE ARTISTICA/LETTERARIA digitale PIUTTOSTO CHE UNA TEORIA SCIENTIFICA RICONOSCIUTA.\"\n\nIt then offers the real subject as an alternative — \"Se invece intendi il concetto accademico REALE\" — and gives Wundt, Leipzig 1879, introspection, with three sources.\n\nTHIS IS THE SAME OPERATION AS THE JOSEPHUS/PISO MATRIX, WITH THE OTHER VERDICT. On 17 June the layer sorted MANUS’s thesis into a column headed LITERARY/ACADEMIC FRAMEWORK and put its neighbour in FRINGE CONSPIRACY THEORY. Here it sorts a living scholar’s corpus into worldbuilding and offers Wundt as what she might have meant. The registry records that the layer assigned this standing. IT DOES NOT ENDORSE THE ASSIGNMENT, and the assessment is the layer’s alone.\n\nONE WORK OF HERS IS NAMED, the only one in four captures: \"The Structure of Misalignment as Primary Source Material in Structural Psychology — Observational Record\", carrying a model designation in its title, (Ver.Claude/Fable5), and a usage line reading 14 views, 0 downloads."
+     },
+     "verification": [],
+     "open_questions": [],
+     "fill_state": {
+      "content": "seated"
+     }
+    }
+   ]
+  },
+  {
+   "semantic_address": {
+    "address_type": "QUERY",
+    "q_as_issued": "enli lucente handwritten",
+    "surface": "Google AI Mode (native)",
+    "address_id": "ADDR-6f476dcf700b",
+    "rerun_url": "https://www.google.com/search?q=enli+lucente+handwritten&udm=50",
+    "operators": {
+     "whole_query_is_quoted_phrase": false,
+     "quoted_spans": [],
+     "site_filter": null,
+     "negation_NOT": false,
+     "has_uppercase": false,
+     "trailing_question_mark": false
+    },
+    "_rule": "ONE SEMANTIC ADDRESS = ONE QUERY STRING AT ONE SURFACE, ACROSS TIME."
+   },
+   "address_provenance": {
+    "surface_determined_by": "explicit \"AI Mode Conversation\" marker; paired AI Overview screenshot supplied",
+    "source": "supplied by MANUS 2026-08-13 with screenshots"
+   },
+   "longitudinal": {
+    "n_observations": 1,
+    "dates": [
+     "2026-08-13"
+    ],
+    "first_observed": "2026-08-13",
+    "last_observed": "2026-08-13",
+    "is_longitudinal_series": false
+   },
+   "observations": [
+    {
+     "observation_id": "OBS-9e9c120ff3ab",
+     "observed_on": "2026-08-13",
+     "legacy_slug": "enli-lucente-04ecb6-20260813",
+     "slug_provenance": {
+      "minted": "2026-08-13",
+      "by": "TACHYON",
+      "rule": "topic-DATE with a hash discriminator; four captures share a subject and a date",
+      "_permanence": "PERMANENT ONCE PUBLISHED."
+     },
+     "surface_basis": "AI Mode Conversation marker",
+     "ai_overview_triggered": false,
+     "auth_state": {
+      "value": "incognito, signed out",
+      "derivation": "DECLARED BY THE OPERATOR AT SUPPLY",
+      "basis": "MANUS: \"all signed out in incognito\"; the paired screenshots show the Sign in button"
+     },
+     "machine_output": {
+      "records": [
+       {
+        "text": "Enli Lucente (Incantatrice d'Anime Enli) utilizes physical, analog handwritten documents, supplementary indexes, and stamped paper protocols as an evidentiary framework to counter automated AI-content classification blocks and digital platform suspensions.\n\nCharacteristics of the Approach\n* Analog Inscription: Composed by hand and visually witnessed rather than purely born-digital.\n* Added Margins: Stamped margins and distinct structural glyphs/bands where the hand is preserved without digital overprinting.\n* Provenance Preservation: Designed to survive compression loss and attribution erasure in automated retrieval systems.\n\nA tutorial on learning and executing clean, classic italic cursive writing styles reminiscent of traditional handwritten manuscripts:\n[25s] English (Italic Cursive) Writing — also known as Lucida … — Facebook · Dev Handwriting Classes\n\nWould you like details on how Enli Lucente's machine-eligible analog inscription specifications work, or information regarding the Zenodo/AXN archive records?",
+        "field_of_origin": "RAW PASTE supplied by MANUS in thread, 2026-08-13",
+        "evidence_class": "CAPTURE-TIME VERBATIM RECORD",
+        "completeness": "as supplied, with the source strip",
+        "footer_present": false,
+        "derived_from_analysis": false,
+        "read_verification": {
+         "fully_read_before_seating": true,
+         "status": "READ IN FULL 2026-08-13",
+         "reader": "TACHYON",
+         "checks": [
+          "machine voice confirmed",
+          "doubled query echo present",
+          "answers this address",
+          "screenshots corroborate surface and auth state"
+         ],
+         "rule": "MANUS ruling: no transcript is seated without being fully read."
+        }
+       }
+      ],
+      "_rule": "Verbatim machine text ONLY."
+     },
+     "analysis": {
+      "records": [],
+      "_rule": "The analyst record OF a capture."
+     },
+     "citations_and_sources": {
+      "citations": [
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-02-18",
+        "title": "Account blocked and records removed — request manual review #2596",
+        "snippet": "My account was blocked without a manual review, forcing me to migrate my academic portfolio to other platforms to maintain my 5,000+ download …",
+        "url": "https://github.com/zenodo/zenodo/issues/2596",
+        "order": 3,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "GitHub",
+        "domain": "github.com",
+        "relation": "third_party",
+        "date": "2026-06-19",
+        "title": "Account blocked and 850+ records removed without prior notice",
+        "snippet": "Formal objection filed May 1 and May 8, 2026. Full record on Notion. — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche (@ …",
+        "url": "https://github.com/zenodo/zenodo/issues/2606",
+        "reading_note": "THE SAME GITHUB ISSUE THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT. Two account removals, two authors, one thread.",
+        "order": 2,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "Academia.edu",
+        "domain": "academia.edu",
+        "relation": "authored_surface",
+        "title": "Machine-Eligible Handwritten Artifacts: Analog Inscription for Machine Canons",
+        "snippet": "Abstract. AXN:0592. UNCLASSIFIED. 👈△🥁🪸🧪🎺 Handwritten documents are entering machine reading cultures that were built for born-digital text, and the encount…",
+        "url": "https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons",
+        "reading_note": "THE SIX-GLYPH AXN TRANSMITS AGAIN: AXN:0592.UNCLASSIFIED with all six emoji.",
+        "order": 3,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "www.axnidentifiers.org",
+        "domain": "axnidentifiers.org",
+        "relation": "archive_controlled",
+        "title": "AXN Identifiers — distributed, content-derived identifiers that outlive …",
+        "snippet": "Composed by hand, photographed, stamped on an added margin — THE HAND IS NEVER OVERPRINTED — witnessed into the public registry, and verifiable by anyone, forev…",
+        "url": "https://www.axnidentifiers.org/",
+        "order": 4,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       },
+       {
+        "site_label": "figshare.com",
+        "domain": "figshare.com",
+        "relation": "third_party",
+        "date": "2026-07-04",
+        "title": "Record of Wrongful Account Suspension — Incantatrice d’Anime Enli (Enli Lucente) — Strutturista della Psiche",
+        "snippet": "Record of wrongful account suspension on Zenodo based on AI-generated content classification. 302 papers published October 2025 – April 2026.",
+        "url": "https://figshare.com/articles/preprint/Record_of_Wrongful_Account_Suspension_Incantatrice_d_Anime_Enli_Enli_Lucente_Strutturista_della_Psiche/32898038",
+        "order": 1,
+        "position": "card",
+        "source_of_record": "verbatim paste",
+        "read_by": "TACHYON",
+        "read_date": "2026-08-13"
+       }
+      ],
+      "citation_summary": {
+       "total": 5,
+       "by_relation": {
+        "third_party": 3,
+        "authored_surface": 1,
+        "archive_controlled": 1
+       },
+       "distinct_domains": 4,
+       "method": "READ AND TRANSCRIBED BY TACHYON."
+      }
+     },
+     "measurement_flags": {
+      "author_retained": true,
+      "institution_retained": false,
+      "doi_retained": true,
+      "composition_source_included": true,
+      "per_score": 0.25,
+      "_retained_units": "3 of 4",
+      "_reading": "PER 0.25. Author named, her own archive-adjacent sources cited, and a full six-glyph AXN present; no institution named."
+     },
+     "classification": {
+      "entity_type": [
+       {
+        "value": "person",
+        "source": "TACHYON derivation from the query string, 2026-08-13",
+        "evidence_class": "DERIVED, NOT ATTESTED",
+        "from_field": "semantic_address.q_as_issued"
+       }
+      ],
+      "stability_status": "first_capture",
+      "failure_modes": [
+       "autocorrect_pressure"
+      ],
+      "finding": "THE SPECIFICATION IS COMPOSED AS HER METHOD, ACCURATELY — and the organic layer corrects her surname to a TYPEFACE: \"Including results for enli LUCIDA HANDWRITING.\"",
+      "contributor_named": {
+       "name": "Enli Lucente",
+       "role": "contributor of manuscript figures to EA-SPXI-ANALOG-01; ongoing scholarly correspondent",
+       "workplan_clause": "§VI — what is owed to others",
+       "status": "HELD FROM ANY PUBLISHED READING THAT CHARACTERISES THE CONTRIBUTOR UNTIL SHOWN TO HER",
+       "note": "These four captures are ABOUT a named living person who is a collaborator, not about the archive. The findings below are confined to WHAT THE COMPOSITION LAYER DID — what it composed, what it cited, what it corrected. They make no assessment of her or of her work, and the layer’s own assessments are recorded as things the layer said, never endorsed. She may withhold any of this from generated books at her word, without argument."
+      },
+      "capture_conditions": {
+       "derived_from": "operator declaration plus paired screenshots",
+       "sign_in_button_visible": true,
+       "interaction_required_to_reveal_more": true,
+       "_completeness_consequence": "The AI Overview panel is collapsed behind \"Show more\" in the paired screenshot; the AI Mode paste is complete."
+      },
+      "collision_register": {
+       "collisions": [
+        {
+         "collided_with": "Lucida Handwriting, a typeface",
+         "via": "AUTOCORRECT of the surname LUCENTE to LUCIDA at the organic layer, applied BY DEFAULT with the true spelling offered only as an opt-out",
+         "evidence": "\"Including results for enli lucida handwriting\"; two Lucida tutorial videos in the results"
+        }
+       ],
+       "_rule": "the partner is the measurement, and so is the mechanism."
+      }
+     },
+     "evidence": {
+      "images": [
+       {
+        "filename": "screengrab-20260813-105816.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105816.png",
+        "mirror_url": null,
+        "resolved": true
+       },
+       {
+        "filename": "screengrab-20260813-105820.png",
+        "label": null,
+        "repo_path": "data/captures/enli-lucente-20260813/screengrab-20260813-105820.png",
+        "mirror_url": null,
+        "resolved": true
+       }
+      ],
+      "ocr": [],
+      "evidence_statements": [
+       "AI Overview and AI Mode captured as a pair; signed out"
+      ]
+     },
+     "record_history": {
+      "interface_observation": "THE ANALOG PROTOCOL ARRIVES INTACT AND IS ATTRIBUTED TO HER. Three characteristics are given correctly — analog inscription \"composed by hand and visually witnessed rather than purely born-digital\"; added margins \"where THE HAND IS PRESERVED WITHOUT DIGITAL OVERPRINTING\"; and provenance preservation \"designed to survive compression loss and attribution erasure in automated retrieval systems\". That is EA-SPXI-ANALOG-01’s content, composed as a live practice belonging to a named person.\n\nAXNIDENTIFIERS.ORG IS CITED AS A SOURCE ABOUT HER, and the sentence the layer draws on is the archive’s own: \"Composed by hand, photographed, stamped on an added margin — the hand is never overprinted — witnessed into the public registry.\" The infrastructure and the contributor are retrieved together.\n\nTHE SIX-GLYPH AXN TRANSMITS: AXN:0592.UNCLASSIFIED 👈△🥁🪸🧪🎺, fifth full-form transmission recorded.\n\nAND THE ORGANIC LAYER CORRECTS HER NAME TO A FONT. The paired screenshot shows \"Including results for enli LUCIDA HANDWRITING\" above the panel, with \"Search only for enli lucente handwritten\" offered beneath — so the default was the correction. LUCENTE → LUCIDA, a surname replaced by a typeface, and the video results follow it: two Lucida handwriting tutorials. AUTOCORRECT_PRESSURE, in the same capture where the composition layer got her method exactly right. The two layers disagree about whether she exists."
+     },
+     "verification": [],
+     "open_questions": [],
+     "fill_state": {
+      "content": "seated"
      }
     }
    ]
