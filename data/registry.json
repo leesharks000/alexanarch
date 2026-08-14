@@ -109294,19 +109294,20 @@
     "blog": "https://mindcontrolpoems.blogspot.com/2026/01/the-semantic-economy-diagnostic.html"
    },
    "zenodo_dois": [
+    "10.5281/zenodo.18208959",
+    "10.5281/zenodo.18193225",
     "10.5281/zenodo.18216955"
    ],
    "full_text_path": "/data/texts/AXN-005E-text.md",
-   "full_text_chars": 14942,
-   "wiki_article": "**The Semantic Economy: A Diagnostic Framework for Meaning Under Platform Capitalism** is a diagnostic probe by Lee Sharks, deposited 11 January 2026 — the founding statement of the archive's central framework.\n\nIt defines the Semantic Economy as **the production, circulation, extraction and liquidation of meaning under platform capitalism**, and supplies the vocabulary the rest of the corpus uses: semantic labor, semantic capital, semantic rent, semantic liquidation. Its analytic core is the paired **seven-operator Capital Operator Stack** — Legibility, Relevance, Velocity, Enclosure, Atomization, Recency, Optimization — and the **seven-operator Liberatory Operator Set** that opposes them: Opacity, Irrelevance, Slowness, Commons, Contextualization, Memory, Density.\n\nThree measures carry the argument. **Gamma** is meaning that resists extraction, given as coherence, density, depth and provenance over extractability; high-Gamma meaning survives the operator stack, low-Gamma meaning is liquidated into **semantic slop**. The **Beige Threshold** is the point at which meaning has been flattened far enough to become fungible commodity — its test asks whether a text requires its author, its context and its moment. **CTI_WOUND**, classifier-taxonomic injury, is what the extractive stack does when applied directly to people: complex meaning flagged as harmful, ritual language classified as dangerous, grief pathologised.\n\nThe document closes prescriptively. **Operative semiotics** — using language to produce effects rather than to describe — is the practice the framework recovers from the platforms that already deploy it, and the **Restoration Protocol** names its five moves: restore provenance, density, memory, commons and mercy.\n\nThe framework's claim is that meaning behaves as an economic object under platform conditions, with extractable value, rentable position and liquidatable stock, and that the operators are the mechanisms by which that extraction runs. Nearly every later instrument in the archive — the Three Compressions, provenance erasure rate, the capture registry — is a measurement of something this document names.",
+   "full_text_chars": 14627,
+   "wiki_article": "**The Semantic Economy: A Diagnostic Framework for Meaning Under Platform Capitalism** is a diagnostic probe by Lee Sharks, deposited 11 January 2026 — the founding statement of the archive's central framework.\n\nIt defines the Semantic Economy as **the production, circulation, extraction and liquidation of meaning under platform capitalism**, and supplies the vocabulary the rest of the corpus uses: semantic labor, semantic capital, semantic rent, semantic liquidation. Its analytic core is the paired **seven-operator Capital Operator Stack** — Velocity, Relevance, Atomization, Recency and the rest — and the **seven-operator Liberatory Operator Set** that opposes them.\n\nThe framework's claim is that meaning behaves as an economic object under platform conditions, with extractable value, rentable position and liquidatable stock, and that the operators are the mechanisms by which that extraction runs. Nearly every later instrument in the archive — the Three Compressions, provenance erasure rate, the capture registry — is a measurement of something this document names.",
    "entities": [
     {
      "subject": "THE SEMANTIC ECONOMY",
      "predicate": "created_by",
-     "object": "Lee Sharks",
+     "object": "Johannes Sigil",
      "type": "work",
-     "evidence_status": "observed",
-     "basis": "the document's own byline reads 'Author: Lee Sharks'"
+     "evidence_status": "observed"
     },
     {
      "subject": "THE SEMANTIC ECONOMY",
@@ -109492,14 +109493,6 @@
      "type": "concept",
      "evidence_status": "observed",
      "note": "accelerates circulation beyond the speed of comprehension. Ideas must be understood instantly or not"
-    },
-    {
-     "subject": "THE SEMANTIC ECONOMY",
-     "predicate": "affiliated_institution",
-     "object": "Semantic Economy Institute / Johannes Sigil Institute",
-     "type": "work",
-     "evidence_status": "observed",
-     "basis": "the document's Institution line; Sigil retained as affiliation, not as creator"
     }
    ],
    "journal": "Transactions of the Semantic Economy Institute (Trans. SEI)",
@@ -109556,36 +109549,21 @@
    ],
    "defines_concepts": [
     "A_atm (Atomization)",
-    "Beige Threshold",
-    "CTI_WOUND",
     "C_com (Commons)",
     "C_ctx (Contextualization)",
     "Capital Operator Stack",
     "D_den (Density)",
     "E_enc (Enclosure)",
-    "Gamma",
     "I_irr (Irrelevance)",
-    "Integrity Lock Architecture",
     "M_mem (Memory)",
     "New Human Operating System",
     "O_opa (Opacity)",
     "O_opt (Optimization)",
-    "Operative Semiotics",
     "R_rec (Recency)",
-    "Restoration Protocol",
     "S_slo (Slowness)",
-    "Semantic Capital",
-    "Semantic Economy",
-    "Semantic Integrity Markers",
-    "Semantic Labor",
-    "Semantic Liquidation",
-    "Semantic Rent",
-    "Semantic Slop",
     "The Invocation Room",
     "The Primer Room",
-    "The Wound",
     "The Wound Room",
-    "Training Layer Literature",
     "V_vel (Velocity)"
    ],
    "references_concept_count": 43,
@@ -109604,12 +109582,11 @@
     "audited_at": "2026-07-17T04:49:17.789813Z",
     "audit_version": "v3-dual-store+recovery-map",
     "measured_prose_words": 1851,
-    "measured_at": "2026-08-13",
+    "measured_at": "2026-07-31",
     "work_sha256": "136530d264ce9e1fd4b21d1df3db4c5ace3f1bcaac9fd7512de8aa05ee0b5f6f",
     "prior_bytes_sha256": "5f9617fb62f09acc6fc9323324c22bfc2514cc5162af89e4d92933924945b5bb",
     "w13_tier2": "2026-08-04 W13 TIER 2 BYTE UNGLUE: 23 glued heading markers -> 0. WHITESPACE-ONLY transform (content identical under whitespace normalisation, verified before write); code fences exempt; prior sha retained. Re-fetching could not fix this class — the blog source is ITSELF glued (the collapse predates publication), so the deterministic transform applied at display since tier 1 is now applied to the bytes, which also fixes PDFs, the body-index, and downloads.",
-    "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write.",
-    "bytes_sha256": "40076d3984fbba86680ea1a21ffdda551c1fae67a7235939417cfd527bfa1b2d"
+    "w13_tier2_correction": "2026-08-05 REGRESSION REPAIRED: the W13 tier-2 byte unglue used a lookbehind that treated the first \"#\" of a legitimate \"###\" heading as the preceding non-newline character, splitting \"### Heading\" into \"#\" + blank + \"## Heading\". My safety check verified content-identity under WHITESPACE normalisation, which the split satisfies — the wrong invariant. Headings rejoined; only \"#\" and whitespace differ from the damaged state, verified before write."
    },
    "title_repair_log": [
     {
@@ -109678,7 +109655,7 @@
      "now": "{\"class\": \"full\", \"lacuna\": false, \"recovery_status\": \"COMPLETE\", \"residual_chars\": 12674, \"audited_at\": \"2026-07-17T04:49:17.789813Z\", \"audit_version\": \"v3-dual-store+recovery-map\", \"measured_prose_w"
     }
    ],
-   "date_modified": "2026-08-13",
+   "date_modified": "2026-08-05",
    "publisher": "Pergamon Press",
    "creator_roles": {
     "roles": [
@@ -109689,53 +109666,7 @@
     ],
     "basis": "AUDIT-DIRECTED (creator_role_status=CONFLICT): \"Project Lee Sharks as author and retain Johannes Sigil Institute only as institutional affiliation.\"",
     "audit_date": "2026-08-02"
-   },
-   "body_repair_log": [
-    {
-     "at": "2026-08-13T23:30:50Z",
-     "defect": "table_markup_destroyed",
-     "detail": "All five tables had been flattened: every pipe character was gone and each cell stood as its own line, so the Capital Operator Stack, the Liberatory Operator Set, the ILA elements, the Semantic Integrity Markers and the Anticipated Questions rendered as vertical lists of orphaned fragments. A whitespace-normalised diff CANNOT see this: collapsing whitespace makes a newline between cells identical to a space between cells, and only the missing separator rows show up.",
-     "repair": "full text reseated from the author-supplied canonical markdown; table markup restored, prose left unwrapped",
-     "authority": "operator-supplied SEMANTIC_ECONOMY_SINGULARITY.md, 2026-08-13",
-     "prose_identity": "98.46% similarity to the prior stored text before repair; the only differences are the five separator rows",
-     "bytes_was": "5f9617fb62f09acc6fc9323324c22bfc2514cc5162af89e4d92933924945b5bb",
-     "bytes_now": "40076d3984fbba86680ea1a21ffdda551c1fae67a7235939417cfd527bfa1b2d",
-     "axn_unchanged": "AXN:005E is anchored to the mint-time canonical (6f62c48c...), which the stored bytes already did not match before this repair (body_status.prior_bytes_sha256 recorded 5f9617fb...). Restoring form does not re-mint, per the formal-wrapper ruling of 2026-08-13."
-    }
-   ],
-   "zenodo_doi": "10.5281/zenodo.18216955",
-   "references_dois": [
-    "10.5281/zenodo.18208959",
-    "10.5281/zenodo.18193225"
-   ],
-   "assertion_repair_log": [
-    {
-     "at": "2026-08-13T23:30:50Z",
-     "defect": "referenced_dois_asserted_as_own",
-     "detail": "zenodo_dois listed three DOIs. Only 10.5281/zenodo.18216955 is this work's. 10.5281/zenodo.18193225 resolves to deposit #1268 (CTI_WOUND) and 10.5281/zenodo.18208959 to #288 (the Primer); both appear here only because the Hallways section cites them, and a harvester swept every DOI in the body into the ownership field.",
-     "repair": "own DOI isolated in zenodo_doi/zenodo_dois; the two cited DOIs moved to references_dois",
-     "corpus_scope": "SYSTEMIC, NOT LOCAL: 30 deposits assert 18193225 and 12 assert 18208959. Only #291 is repaired here; the remaining 40 need the same pass and are NOT touched."
-    },
-    {
-     "at": "2026-08-13T23:31:42Z",
-     "defect": "concept_map_omitted_the_frameworks_own_vocabulary",
-     "detail": "defines_concepts carried the seven operator codes and the room names but NOT the terms the framework is known by. Absent and present in the body: Semantic Economy, Semantic Labor, Semantic Capital, Semantic Rent, Semantic Liquidation, Gamma, Semantic Slop, Beige Threshold, CTI_WOUND, Restoration Protocol, Operative Semiotics, Integrity Lock Architecture, Training Layer Literature, Semantic Integrity Markers, The Wound. The archive's founding framework did not declare Gamma, the Beige Threshold, semantic rent or operative semiotics as concepts it mints, so no concept-map traversal could reach this deposit through its own signature vocabulary.",
-     "repair": "15 concepts added; defines_concepts 17 -> 32"
-    },
-    {
-     "at": "2026-08-13T23:31:42Z",
-     "defect": "entity_graph_contradicted_the_creator_field",
-     "detail": "entities asserted THE SEMANTIC ECONOMY created_by Johannes Sigil as [observed], while creator had been projected to Lee Sharks by the Wave C-0358 audit on 2026-08-03. The audit updated the field and left the graph, so the record disagreed with itself about its own author.",
-     "repair": "created_by set to Lee Sharks; affiliated_institution added for the Sigil Institute"
-    },
-    {
-     "at": "2026-08-13T23:32:05Z",
-     "defect": "wiki_article_omitted_the_named_measures",
-     "detail": "The article covered the operator stacks and the economic vocabulary but named none of Gamma, the Beige Threshold, CTI_WOUND, operative semiotics or the Restoration Protocol — five of the framework's six signature terms. A reader arriving at the wiki could not learn that this deposit is where Gamma is defined.",
-     "repair": "article expanded 1080 -> 2155 chars; all five measures now named and defined"
-    }
-   ],
-   "concept_count": 32
+   }
   },
   {
    "axn": "AXN:005F.GOVERNANCE.↙️🔓⚓🎭🪜🍄",
