@@ -419616,7 +419616,25 @@
      "relation": "corrected_by"
     }
    ],
-   "version": "v0.1 DRAFT"
+   "version": "v0.1 DRAFT",
+   "claim_state_ledger": [
+    {
+     "previous_state": "observed",
+     "new_state": "corrected",
+     "effective_date": "2026-08-14",
+     "claim": "that the composition acknowledged at source level only and named no institution",
+     "reason": "The full-stack computation (#1470) found the Semantic Economy Institute named in the first pass. The correct shape is PER-M 1.00 with PER-C 0.67 — the organisation named, the persons withheld.",
+     "evidence": "captures/#spxi-protocol-chatgpt-rent-20260814, verbatim transcript turn 2",
+     "responsible_operator": "TACHYON, chain 9271269a",
+     "prior_text_hash": "edca89daa84b9d92e6282d1bed3213c31fdbb80253dd649e47604f2f933e1776",
+     "replacement_text_hash": "5eb3fcaa8d57803f2407b0763a14a272a9d63b2b0e88c29ce8bc522bd9af2f54",
+     "obelus": "÷",
+     "earlier_state_remains_addressable": true,
+     "axn_unchanged": "The AXN is an IMMUTABLE VERSION RELATION and is NOT re-derived. The hash field records byte identity of the current file; the identifier names the edition that was minted. Recorded per api/axn-protocol.json identity_semantics."
+    }
+   ],
+   "hash_current_file": "5eb3fcaa8d57803f2407b0763a14a272a9d63b2b0e88c29ce8bc522bd9af2f54",
+   "hash_note": "hash records the bytes minted; hash_current_file records the amended file. The AXN does not move on amendment."
   },
   {
    "deposit_number": 1463,
