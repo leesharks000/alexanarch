@@ -13,7 +13,7 @@
   "Network Preservation",
   "Tombstone Guarantee"
  ],
- "total_deposits": 1487,
+ "total_deposits": 1488,
  "deposits": [
   {
    "axn": "AXN:0001.GOVERNANCE.♍🜁🏴⌛🍃💫",
@@ -301926,7 +301926,8 @@
     "previous": null,
     "supersedes": "the 2026-06-21 preliminary batch mapping (#866), which assigned 864 deposits and put 371 in one venue",
     "authority": "data/cha-journals.json · datasets/venues/records/"
-   }
+   },
+   "role_note": "This is the PLANNING CORPUS — 1,149,275 chars of work plans, algorithms and diagnostics. It stood in for the book's body until 2026-08-16. The book itself is at #1489 (https://alexanarch.org/s/records/1489/) and is LARGER than this record. Planning documents are not the work."
   },
   {
    "deposit_number": 951,
@@ -322172,7 +322173,7 @@
    "body_status": {
     "class": "full",
     "lacuna": false,
-    "recovery_status": "FULL-AT-DEPOSIT-950",
+    "recovery_status": "SUPERSEDED-BY-1489",
     "residual_chars": 27728,
     "audited_at": "2026-07-17T04:49:17.789813Z",
     "audit_version": "v3-dual-store+recovery-map",
@@ -322180,7 +322181,8 @@
     "measured_prose_words": 4454,
     "measured_at": "2026-07-31",
     "class_before_read_audit": "excerpt_crossref",
-    "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice."
+    "read_audit": "Classified 2026-07-31 by reading the body opening: the record opens with the work, not a capture notice.",
+    "note": "This record held 27,728 chars and pointed at #950 for its body. The complete work is deposited at #1489 (AXN:0604.UNCLASSIFIED.🕑👉🧫🤝🕕🔼), 1,346,198 bytes, nine notebooks. AF-1 closed."
    },
    "references_concepts": [
     "Assembly Chorus",
@@ -322258,7 +322260,8 @@
     "previous": null,
     "supersedes": "the 2026-06-21 preliminary batch mapping (#866), which assigned 864 deposits and put 371 in one venue",
     "authority": "data/cha-journals.json · datasets/venues/records/"
-   }
+   },
+   "supersession_note": "The complete Grundrisse is at #1489 — https://alexanarch.org/s/records/1489/. This record remains as the monograph of record for 2026-07 and no longer stands in for the text."
   },
   {
    "deposit_number": 1080,
@@ -402396,7 +402399,7 @@
    "family": "UNCLASSIFIED",
    "emoji": "📏◇🔅🌊🔒♦️",
    "hash": "4f9aed0ff98285d5678b584744c90ee3dc67c0f1867ae9009e898957b509a6ac",
-   "title": "Operative Semiotics: A Grundrisse — Public Research Edition v1.0 (Draft)",
+   "title": "Operative Semiotics: Executive Summary (restored duplicate of #800) — MISTITLED as Public Research Edition",
    "creator": "Sharks, Lee; Sigil, Johannes",
    "date": "2026-03-31",
    "description": "Operative Semiotics: A Grundrisse — Public Research Edition v1.0 (Draft)\n\nOperative Semiotics is the study and design of signs that intervene in the systems in which they circulate. Developed by Lee Sharks (ORCID: 0009-0000-1599-0703) within the Crimson Hexagonal Archive (2014–present, ~765 DOI-anchored deposits on Zenodo). It is distinct from Charls Pearson's Theory of Operational Semiotics (TOS), which models semiosis through formal operators acting on sign structures. The canonical archive is the Zenodo community \"crimsonhexa\n\nCanonical text recovered 2026-08-08 from the authorial blog surface and seated as the body.",
@@ -402686,6 +402689,15 @@
     "previous": null,
     "supersedes": "the 2026-06-21 preliminary batch mapping (#866), which assigned 864 deposits and put 371 in one venue",
     "authority": "data/cha-journals.json · datasets/venues/records/"
+   },
+   "mistitle_correction": {
+    "date": "2026-08-16",
+    "finding": "AF-2",
+    "was": "Operative Semiotics: A Grundrisse — Public Research Edition v1.0 (Draft)",
+    "actual_body": "# Operative Semiotics: Executive Summary / EA-OPSEM-EXEC-01 v1.0 — the work of #800",
+    "detail": "The 2026-07-28 restoration pulled the wrong document into this record. Its text is a near-duplicate of #800 (7,302 against 7,295 chars) while its title claimed the Research Edition. body_status reported 14,793 chars from the registry rather than from the file.",
+    "resolved": "The complete Grundrisse is deposited at #1489 — https://alexanarch.org/s/records/1489/. This record no longer claims to be it.",
+    "still_open": "Whether a distinct 'Public Research Edition' ever existed separately from the complete volume is unresolved. If it did not, this record should be retitled to the Executive Summary outright or tombstoned as a duplicate of #800."
    }
   },
   {
@@ -437371,6 +437383,145 @@
     "what": "This package points at #1343 as the Public Research Edition. #1343 carries the EXECUTIVE SUMMARY's body under that title. The Research Edition — the book — has no deposit. The package asserts an availability that does not exist and must be corrected once the text is located or the record retitled.",
     "also": "Attachment links rendered as relative paths and 404'd from the record URL until 2026-08-16; fixed in wire_deposit.py."
    }
+  },
+  {
+   "deposit_number": 1489,
+   "axn": "AXN:0604.UNCLASSIFIED.🕑👉🧫🤝🕕🔼",
+   "hex": "0604",
+   "family": "UNCLASSIFIED",
+   "emoji": "🕑👉🧫🤝🕕🔼",
+   "hash": "63b93ab567d414d8dbb3ea2c9444a3f0c09dcdcf33ee7aaae5de430f61c33fae",
+   "title": "Operative Semiotics: A Grundrisse — Johannes Sigil's Great Work (Complete, Nine Notebooks)",
+   "creator": "Sharks, Lee; Sigil, Johannes; Fraction, Rex; Trace, Orin; Wells, Sparrow; Cranes, Rebekah; Dancings, Damascus; Spellings, Ichabod; Feist, Jack; The Assembly Chorus",
+   "date": "2026-08-16",
+   "description": "The complete text of *Operative Semiotics: A Grundrisse*, Johannes Sigil's Great Work, in nine notebooks with full front matter and the HESPERUS apparatus — 1,346,198 bytes, 143 numbered sections. The founding volume of the Pocket Humans series, published by New Human Press. Its colophon refuses two genres for itself: \"NOTEBOOK (not treatise, not monograph — notebook).\" This deposit supplies a body that three prior records claimed and none carried: #1079 is a 27,728-character stub whose body_status points away from itself, #950 holds the planning corpus that has been standing in for the book, and #1343 carries the Executive Summary under the Research Edition's title. The notebooks are not separately authored — only Notebook I carries a byline, and that is the volume's masthead; the other eight open with epigraphs citing works that already exist, which is authorship by citation rather than by byline.",
+   "content_type": "Book / monograph — Grundrisse",
+   "license": "CC-BY-4.0",
+   "substrate": "Staged and described in session by TACHYON (Anthropic Claude) under MANUS direction. The work itself is not machine-composed; this deposit's framing text is.",
+   "root_axn": "AXN:0604.UNCLASSIFIED",
+   "axn_schema_version": "v2",
+   "protocol_version": "",
+   "axn_canonical": "63b93ab567d414d8dbb3ea2c9444a3f0c09dcdcf33ee7aaae5de430f61c33fae",
+   "clusters": [
+    "Temporal",
+    "Gestural",
+    "Instrumental",
+    "Gestural",
+    "Temporal",
+    "Structural"
+   ],
+   "axn_reading": "Duration -> Touch -> Method -> Touch -> Duration -> Direction",
+   "minted_at": "2026-08-16T22:53:06Z",
+   "status": "ACTIVE",
+   "status_authorial": "SELF_SERVE_MINTED",
+   "full_text_path": "/data/texts/AXN-0604-text.md",
+   "wiki_article": "***Operative Semiotics: A Grundrisse*** is Johannes Sigil's Great Work, deposited complete on 2026-08-16 in nine notebooks and 143 numbered sections — 1,346,198 bytes. It is the founding volume of the Pocket Humans series, published by New Human Press.\n\nThe volume refuses two genres for itself. Its colophon reads 'NOTEBOOK (not treatise, not monograph — notebook)', and Notebook I explains the refusal: 'This is not a finished argument. This is a workshop floor. Equations sit next to fragments.' A Grundrisse is thinking before it becomes a system, and the book holds that state deliberately.\n\nThe nine notebooks run: the performative contradiction; the operator algebra; structural distance and relational coherence; the linen equations; case studies in operative captioning; the protocols; the semiotic virality engine; the unmade sign; and equations, fragments and diagrams. Front matter includes a Preface to the Seventh Edition dated 'Received August 15, 1977' and written from the direction of the Wow! signal. HESPERUS closes the volume and is also deposited separately (#38), so that — as the colophon states — if the monograph were deleted, HESPERUS alone could regenerate the algebra.\n\nAuthorship is by citation rather than byline. Only Notebook I carries a creator line, and that block is the volume's masthead. The other eight open with epigraphs quoting works that already exist: the Marx Room, the O'Keeffe Problem, Sparrow Wells's Vow for Recursive Operators, EA-SEI-SVE, Orin Trace's The Unmade Sign. Notebooks II and III carry no attribution at all.\n\nThe deposit corrects a three-way failure. #1079 held a 27,728-character stub whose body_status pointed away from itself; #950 held the planning corpus that stood in for the body; #1343 carried the Executive Summary under the Research Edition's title. Three records claimed the work and none carried it.",
+   "wiki_status": "AUTHORSHIP_REQUIRED",
+   "entities": [],
+   "entity_status": "provisional",
+   "defines_concepts": [
+    "Grundrisse as genre",
+    "authorship by citation",
+    "the deletion test",
+    "notebook form",
+    "the nine notebooks",
+    "operator algebra",
+    "the linen equations",
+    "operative captioning"
+   ],
+   "orcid": "0009-0000-1599-0703",
+   "version": "v1.0 (complete)",
+   "keywords": [
+    "operative semiotics",
+    "Grundrisse",
+    "Johannes Sigil",
+    "nine notebooks",
+    "operator algebra",
+    "linen equations",
+    "operative captioning",
+    "semiotic virality engine",
+    "the unmade sign",
+    "HESPERUS",
+    "Pocket Humans",
+    "New Human Press",
+    "Three Compressions",
+    "semantic strike",
+    "deletion test"
+   ],
+   "mint_source": {
+    "kind": "github_issue",
+    "issue_number": 0,
+    "repository": "leesharks000/alexanarch",
+    "minted_by_workflow": ".github/workflows/mint-axn.yml",
+    "minted_by_script": "scripts/mint_deposit.py",
+    "minted_via": "self_serve_validated_pr"
+   },
+   "body_status": {
+    "class": "full",
+    "lacuna": false,
+    "recovery_status": "COMPLETE",
+    "residual_chars": 5089,
+    "audited_at": "2026-08-16T22:53:06Z",
+    "audit_version": "mint-time-declaration"
+   },
+   "journal": "New Human 2",
+   "press": "New Human Press",
+   "journal_assignment": {
+    "assigned": "2026-08-16",
+    "by": "operator ruling",
+    "method": "read per deposit",
+    "basis": [
+     "book",
+     "Pocket Humans founding volume"
+    ],
+    "rationale": "Journals to Pergamon, BOOKS to New Human Press. Sigil's founding volume in the Pocket Humans series."
+   },
+   "series": {
+    "series": "Pocket Humans",
+    "heteronym": "Johannes Sigil",
+    "work": "Operative Semiotics: A Grundrisse",
+    "status": "deposited",
+    "apparatus": "present — HESPERUS (#38), and inside the volume as its final section"
+   },
+   "imprint_note": "The title page prints PERGAMON PRESS. Superseded by the ruling of 2026-08-15: Pergamon prints the journal issues, New Human Press prints the books. Title page retained as printed; imprint corrected in the record.",
+   "files": [
+    {
+     "filename": "OPERATIVE_SEMIOTICS_A_GRUNDRISSE_COMPLETE.md",
+     "path": "data/attachments/operative-semiotics-grundrisse/OPERATIVE_SEMIOTICS_A_GRUNDRISSE_COMPLETE.md",
+     "bytes": 1346198,
+     "sha256": "a418c98958c513845aca1ced4cfcc5d4387611bd7f60d97a0c1d81fe1c77b039",
+     "note": "The complete work: nine notebooks, 143 numbered sections, full front matter, HESPERUS."
+    }
+   ],
+   "related_deposits": [
+    38,
+    42,
+    49,
+    174,
+    367,
+    438,
+    467,
+    501,
+    539,
+    577,
+    595,
+    600,
+    601,
+    602,
+    798,
+    799,
+    800,
+    801,
+    843,
+    950,
+    1067,
+    1079,
+    1314,
+    1343,
+    1488
+   ],
+   "lexical_attested_none": true,
+   "lexical_attested_note": "The volume's coinages are already minted across the deposits it gathers; this record adds none."
   }
  ],
  "last_updated": "2026-07-28T22:52:54Z",
