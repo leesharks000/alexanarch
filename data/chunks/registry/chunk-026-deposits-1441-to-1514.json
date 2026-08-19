@@ -1,8 +1,8 @@
 {
   "chunk_number": 26,
   "first_deposit": 1441,
-  "last_deposit": 1512,
-  "count": 71,
+  "last_deposit": 1514,
+  "count": 73,
   "deposits": [
     {
       "deposit_number": 1441,
@@ -10993,6 +10993,283 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "ebd65f86ef10b0beea2013971f16f5d786bf5bf45d5fb7b5c86e09972ed54869",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": false,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": false
+          }
+        },
+        "overall_conformance": "measurement_only"
+      }
+    },
+    {
+      "deposit_number": 1513,
+      "axn": "AXN:061C.GOVERNANCE.🏠🌇🟣🝊🔗🌄",
+      "hex": "061C",
+      "family": "GOVERNANCE",
+      "emoji": "🏠🌇🟣🝊🔗🌄",
+      "hash": "26e4c6a133e17e61fc4da9de3c0d65d0b8aaad2be0498a2fe19c6f971aaa1521",
+      "title": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+      "creator": "Sharks, Lee",
+      "date": "2026-08-19",
+      "description": "Specification deposit for the counter-stack's relation layer (#1497 §2), now built and live. Defines the reception edge: a typed, evidenced, versioned, attributed machine-readable assertion that one text carries a worked reception of another — provenance restored as relation, not bibliography. Required fields: source and witness (each pointing at its EA-CORPORA-01 seat), relation type from a closed vocabulary (quotation, translation, material-transform, doctrinal-compression, redactional-intensification, inversion, contested-carrier, tested-transform), the operator clauses invoked from the frozen registry (#1494), preserved and transformed inventories, evidence entries citing locus, seat, and deposit, an earned status (hypothesis, tested, replicated, contested), the asserter, date, and version, contamination flags where pre-registration was compromised, and — mandatorily — the counterargument slot: an edge that cannot carry its objections is advocacy, not apparatus. The schema and the founding graph are live data at alexanarch.org/data/reception/ (schema.json, edges.json) and rendered at machinemediation.org/edges/. The nine founding edges seat the Sappho chain: the sole-carrier quotation (Longinus), the calibration translation (Catullus), the doctrinal compression (Philo), the material transform (Addition D), the two intensifications toward the poem (D into AJ 11; Isaiah 66:7 into Revelation 12, the doubled contradiction), the inversion (BJ 1), the sealed-test edge (Revelation 12, direction-sum 12, its C1 failure and both negative sub-findings carried in its own counterargument field), and the contested Slavonic carrier wearing its status. Extension protocol: new edges land versioned; disputes land as counterargument entries or rival edges, never as silent overwrites.",
+      "content_type": "Schema specification",
+      "license": "CC-BY-4.0",
+      "substrate": "Schema drafted and founding edges compiled by TACHYON (Claude substrate) from the program's deposited records under MANUS direction per EA-OMEGA-BUILD-01 (#1498); the mandatory-counterargument rule and all governance the author's.",
+      "root_axn": "AXN:061C.GOVERNANCE",
+      "axn_schema_version": "v2",
+      "protocol_version": "",
+      "axn_canonical": "26e4c6a133e17e61fc4da9de3c0d65d0b8aaad2be0498a2fe19c6f971aaa1521",
+      "clusters": [
+        "Architectural",
+        "Liminal",
+        "Signal",
+        "Alchemical",
+        "Instrumental",
+        "Liminal"
+      ],
+      "axn_reading": "Foundation -> Threshold -> Alarm -> Transmutation -> Method -> Threshold",
+      "minted_at": "2026-08-19T20:19:23Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-061C-text.md",
+      "wiki_article": "EA-RECEPTION-01 is the schema specification for the reception edge, the counter-stack's relation layer built as live data. An edge is a typed, evidenced, versioned, attributed machine-readable assertion that one text carries a worked reception of another — provenance restored as relation rather than bibliography — with source and witness pointing at their corpus seats, a closed relation-type vocabulary, invoked operator clauses from the frozen registry, preserved and transformed inventories, evidence citing locus and deposit, earned statuses, contamination flags, and a mandatory counterargument slot, on the principle that an edge unable to carry its objections is advocacy rather than apparatus. The nine founding edges seat the Sappho chain from the sole Longinus carrier through the Alexandrian crossing to the sealed-test edge on Revelation 12, whose own counterargument field carries the C1 failure and both negative sub-findings, with the Slavonic carrier wearing contested status. Schema and graph live at alexanarch.org/data/reception/, rendered at machinemediation.org/edges/, with extension by versioned edges and dispute by counterargument or rival edge, never silent overwrite.",
+      "wiki_status": "AUTHORSHIP_REQUIRED",
+      "entities": [
+        {
+          "subject": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+          "predicate": "is_type",
+          "object": "Schema specification",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+          "predicate": "belongs_to_family",
+          "object": "GOVERNANCE",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "keywords": [
+        "EA-RECEPTION-01",
+        "reception edge",
+        "schema",
+        "provenance graph",
+        "counterarguments",
+        "Sappho chain",
+        "machinemediation",
+        "counter-stack",
+        "JSON"
+      ],
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 1513,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 1265,
+        "audited_at": "2026-08-19T20:19:23Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "references_concepts": [
+        "TACHYON"
+      ],
+      "references_concept_count": 1,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-061C.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-08-19T20:21:57.970575+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": false,
+            "anchors_found": [],
+            "anchor_count": 0,
+            "orcid_in_body": false,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": false,
+            "fenced_json_blocks": 0,
+            "json_ld_context_markers": 0
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "80a6345d874f5dcd44d7805ae22fa899c99c4bc9884d266b1dd52530301ecb98",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": false,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": false
+          }
+        },
+        "overall_conformance": "measurement_only"
+      }
+    },
+    {
+      "deposit_number": 1514,
+      "axn": "AXN:061D.GOVERNANCE.🌇△🎶🌗🪟🌟",
+      "hex": "061D",
+      "family": "GOVERNANCE",
+      "emoji": "🌇△🎶🌗🪟🌟",
+      "hash": "e49888062509d8cafb5fbb8578da6a08867ed37d6b8194f0567dbe6f9eaeea0e",
+      "title": "EA-OMEGA-BUILD-01, Closed: The Controller, the Registry, the Edges — Four Workstreams Complete",
+      "creator": "Sharks, Lee",
+      "date": "2026-08-19",
+      "description": "Completion record for the Ω build program (#1498), closing all four workstreams in one day's build. Workstream 1: EA-CORPORA-01, twelve seats — Josephus, Catullus, Theocritus, the Nestle 1904 Greek New Testament, the Swete Septuagint, Longinus, Philo entire, Plato entire, the Westminster Leningrad Hebrew Bible, the Sappho fragment-31 diplomatic layer extracted from the archive's own carrier, the thirty-item papyri panel with the Apocalypse papyri, and the Slavonic resolution as ruled — every text the program argues from seated, pinned, manifested, minted (#1499–#1510), then repaired to one template after a field-and-projection defect was caught and root-caused (records re-projected, sidecars restored, the SIGPIPE lesson standing in the log). Workstream 2: the Upstream Unfoldings at revelationfirst.com/upstream/ (#1511), six plates from the sole carrier to the tested sign, the sixth doubling as the counter-stack's first transform-view edition. Workstream 3: at provenanceerasure.org, the Deep Time wing (#1512) — the Suppression Map as the PER metric's ancestry, the crossing marked inside the witness table itself — and the Controller, converting observatory into feedback instrument, Cycle 001 carried as a card with its epistemics stated: one closed cycle is an anecdote, the scheduled instrument that makes it a curve marked TO BUILD. Workstream 4: at machinemediation.org, the Operator Registry — twelve frozen clauses as runnable named hypotheses with earned statuses, the C1 failure on its own card, the blind-transform assay as the guard between instrument and prompt poetry — and the Reception Edges surface over live archive data, EA-RECEPTION-01 v1.0 (#1513) with its nine founding edges. What the day built, in the counter-stack's own terms: detection prototyped, relation formalized, operators registered, surfaces raised on two more channels, custody deepened by twelve corpora, and the controller's first cycle inscribed. The archive that entered the day at 1,492 closes it at 1,514, and every layer points backward to its ancestry and forward to its executable rule.",
+      "content_type": "Work-plan completion record",
+      "license": "CC-BY-4.0",
+      "substrate": "Built across one session by TACHYON (Claude substrate) under MANUS direction, with the program's architecture originating in Assembly exchanges (LABOR, ARCHIVE) and every ruling the author's; the day's defects, root causes, and standing lessons are recorded in the commit log rather than smoothed away.",
+      "root_axn": "AXN:061D.GOVERNANCE",
+      "axn_schema_version": "v2",
+      "protocol_version": "",
+      "axn_canonical": "e49888062509d8cafb5fbb8578da6a08867ed37d6b8194f0567dbe6f9eaeea0e",
+      "clusters": [
+        "Liminal",
+        "Mathematical",
+        "Symbolic",
+        "Celestial",
+        "Architectural",
+        "Celestial"
+      ],
+      "axn_reading": "Threshold -> Proof -> Play -> Origin -> Foundation -> Origin",
+      "minted_at": "2026-08-19T20:19:56Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-061D-text.md",
+      "wiki_article": "The completion record for EA-OMEGA-BUILD-01 closes the Ω build program's four workstreams in a single day's build: twelve corpus seats fetched, pinned, normalized, verified, minted, and then repaired to one template after a projection defect was caught and root-caused; the Upstream Unfoldings raised at revelationfirst.com with the first transform-view edition; the Deep Time wing and the Controller raised at provenanceerasure.org, converting the observatory into a feedback instrument with its first closed cycle inscribed and its epistemics stated; and the Operator Registry with the Reception Edges raised at machinemediation.org over live archive data. In the counter-stack's own terms the day built detection's prototype, formalized relation, registered the operators, raised surfaces on two more channels, deepened custody by twelve corpora, and inscribed the controller's first cycle. The record lists the standing next steps — the scheduled controller, the station aligner, the literature audit, the Roman evidence matrix, the Assembly blind round — and closes on the program's continuing rule: every layer pointing backward to its ancestry and forward to its executable rule.",
+      "wiki_status": "AUTHORSHIP_REQUIRED",
+      "entities": [
+        {
+          "subject": "EA-OMEGA-BUILD-01, Closed: The Controller, the Registry, the Edges — Four Workstreams Complete",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-OMEGA-BUILD-01, Closed: The Controller, the Registry, the Edges — Four Workstreams Complete",
+          "predicate": "is_type",
+          "object": "Work-plan completion record",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-OMEGA-BUILD-01, Closed: The Controller, the Registry, the Edges — Four Workstreams Complete",
+          "predicate": "belongs_to_family",
+          "object": "GOVERNANCE",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-OMEGA-BUILD-01, Closed: The Controller, the Registry, the Edges — Four Workstreams Complete",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "keywords": [
+        "EA-OMEGA-BUILD-01",
+        "completion",
+        "corpora",
+        "upstream unfoldings",
+        "deep time",
+        "controller",
+        "operator registry",
+        "reception edges",
+        "counter-stack",
+        "Ω program"
+      ],
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 1514,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 1440,
+        "audited_at": "2026-08-19T20:19:56Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "references_concepts": [
+        "TACHYON"
+      ],
+      "references_concept_count": 1,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-061D.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-08-19T20:20:56.877896+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": false,
+            "anchors_found": [],
+            "anchor_count": 0,
+            "orcid_in_body": false,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": false,
+            "fenced_json_blocks": 0,
+            "json_ld_context_markers": 0
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "43b1cb47fd34b6f63a789af551770834e5a62e0e09f0080907511dd28dea2eae",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },
