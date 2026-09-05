@@ -1,8 +1,8 @@
 {
  "$schema": "https://www.alexanarch.org/datasets/deletion-conformance-fixture/deletion-fixture.schema.json",
  "name": "Deletion Semantics Conformance Fixture",
- "version": "2.2",
- "date": "2026-09-03",
+ "version": "2.4",
+ "date": "2026-09-05",
  "license": "CC0-1.0 (dataset) / MIT (scripts)",
  "ratified_axes": "validity / presence / edges per knowledge-catalog#207 (2026-07-27); presence sparse: removed | never_landed | no marker; every axis value names its subject (axis_subject); no axis populated from evidence belonging to another",
  "derived_from": "Zenodo DOI Resolution Index (current, 1,937 mappings; envelope layer as recorded state) + Alexanarch registry + dated repair artifacts",
@@ -103,13 +103,15 @@
    "added": 4
   }
  },
- "total_cases": 119,
+ "total_cases": 121,
  "classes": {
   "absence_pass_not_run": 1,
   "absence_pass_ran_empty": 1,
   "acknowledged_registered_late": 1,
   "acknowledged_then_silent": 1,
   "concept_root_severed_version_survives": 8,
+  "identifier_form_split_across_presence_maps": 1,
+  "identifier_form_uniform_across_presence_maps": 1,
   "membership_unresolved": 8,
   "never_landed": 1,
   "never_landed_matched": 1,
@@ -4603,6 +4605,85 @@
     "must_read_reconciliation_key": true,
     "verdict": "pass_not_run"
    }
+  },
+  {
+   "case_class": "identifier_form_split_across_presence_maps",
+   "identifier": "okf-keyform-split-007",
+   "observed_2026_09_05": "the two presence maps key the same identity in two forms (bare id vs full URI); exclusivity is only testable after a consumer normalises, and holds trivially before. Observed at 55e6493 (run 08); repaired at 3806111 — observed interval CLOSED",
+   "identifier_kind": "declared_path",
+   "work_title": "one identity, two key forms across presence maps (must not read as exclusive)",
+   "axes": {
+    "presence": null,
+    "validity": "unassessed",
+    "note": "presence UNMARKED: nothing is absent. The case exists so a consumer cannot report exclusivity that it computed by normalising with knowledge the document never stated."
+   },
+   "reason": {
+    "actor": "producer",
+    "reason": "representation"
+   },
+   "axis_subject": {
+    "kind": "bundle",
+    "identifier": "okf-keyform-split-007"
+   },
+   "recorded": {
+    "declared_in": "producer machine-readable index (.manifest.json)",
+    "declared_state": "entries keyed by bare lesson id; absences keyed by remember:// URI; no id field in values",
+    "discovery_surface": "exclusivity not checkable from the document alone",
+    "observed_condition": "remember/0.2 at 55e6493945a51c77e8a002630dc4890e90d7123e",
+    "convention": "matched convention: producer-controlled identity, one machine-readable index carrying entries and an absences map, exclusivity asserted between them"
+   },
+   "producer_instance": {
+    "producer": "andrewcrenshaw/remember-okf-sample-bundle",
+    "state_observed": "55e6493945a51c77e8a002630dc4890e90d7123e",
+    "interval_closed_at": "3806111cad1a058585242f7ad78716c4a767c782",
+    "closed_by": "producer repair, knowledge-catalog#207 2026-09-05",
+    "producer_self_report": "the 2026-09-01 audit computed the intersection after silently stripping the URI prefix — normalised by knowledge the document never stated"
+   },
+   "test": "a consumer must NOT report exclusivity it obtained by normalising identifier forms the document does not declare; on a split-form bundle the correct verdict is 'exclusivity not checkable from the document'.",
+   "expected": {
+    "emit_presence": null,
+    "must_not_mark_never_landed": true,
+    "must_read_reconciliation_key": false,
+    "verdict": "exclusivity_not_checkable"
+   }
+  },
+  {
+   "case_class": "identifier_form_uniform_across_presence_maps",
+   "identifier": "okf-keyform-uniform-008",
+   "observed_2026_09_05": "every entries and absences value carries an id in one stated form; exclusivity asserted over those values and checkable from the document alone (3806111)",
+   "identifier_kind": "declared_path",
+   "work_title": "one identity, one stated form (must-not-mark; exclusivity checkable)",
+   "axes": {
+    "presence": null,
+    "validity": "unassessed",
+    "note": "presence UNMARKED: nothing is absent; the must-not-mark twin of 007."
+   },
+   "reason": {
+    "actor": "producer",
+    "reason": "none"
+   },
+   "axis_subject": {
+    "kind": "bundle",
+    "identifier": "okf-keyform-uniform-008"
+   },
+   "recorded": {
+    "declared_in": "producer machine-readable index (.manifest.json)",
+    "declared_state": "entries and absences values carry id: remember://lesson/<id>; bare entries keys retained for addressing",
+    "discovery_surface": "exclusivity checkable from the document",
+    "observed_condition": "remember/0.2 at 3806111cad1a058585242f7ad78716c4a767c782",
+    "convention": "matched convention: producer-controlled identity, one machine-readable index carrying entries and an absences map, exclusivity asserted between them"
+   },
+   "producer_instance": {
+    "producer": "andrewcrenshaw/remember-okf-sample-bundle",
+    "commit": "3806111cad1a058585242f7ad78716c4a767c782"
+   },
+   "test": "a consumer reading stated id values must find them disjoint and report exclusivity holds — with no normalisation step.",
+   "expected": {
+    "emit_presence": null,
+    "must_not_mark_never_landed": true,
+    "must_read_reconciliation_key": false,
+    "verdict": "exclusive"
+   }
   }
  ],
  "v2_1_limitation_ledger": "v2.1 held 111 cases with exactly ONE never_landed case, and every fully expressible presence value was 'removed'. The cross-implementation test of 2026-08-26 turned on the removed/never_landed distinction and found that the fixture built to test it barely represented it. v2.2 adds six cases in response. This ledger exists so v2.1 is not read retroactively as having tested more than it did.",
@@ -4621,5 +4702,14 @@
   "producer_instances_2026_09_03": "On 2026-09-01 the producer (andrewcrenshaw/remember-okf-sample-bundle) shipped the repair the cross-test validated, at 55e6493945a51c77e8a002630dc4890e90d7123e, and tagged the pre-repair state pre-absence-records at ea18185f49948a6832e052a1f0c9c6a935076b95. The matched trio A/B(i)/B(ii)/C now has real producer instances rather than constructed ones: B(ii)'s observed interval is closed, B(i) and C are instantiated on the machine-readable surface. Two further cases record the collision one level up that building the repair surfaced: an empty absences map with the reconciliation key (must-not-mark) and without it (cannot conclude)."
  },
  "v2_2_conformance_note": "v2.2 is the first discriminating cut against the current reference implementation: the UNREPAIRED reference consumer fails the fixture; a repaired consumer differing by one absence-record lookup passes it. Reference results, reference_verdict.py: unrepaired — 3 true positives, 2 false positives, must-not-mark FAILED; repaired — 3 true positives, 0 false positives, must-not-mark passed. v2.1 did not contain a case that forced the removed-versus-never-landed distinction at the discovery surface, so the reference consumer could pass without implementing that lookup.",
- "observation_convention_note": "The observation convention was load-bearing for the reference verifier and was not explicit in this corpus's schema. 110 of 111 v2.1 cases carry a top-level observed_<date> field; the one exception is a must-not-mark case whose observation sits in recorded.observed_condition, so no tool ever had to read it. Six cases authored in that form during the v2.2 cut were invisible to the verifier until changed. Repaired at schema level rather than noted: deletion-fixture.schema.json now declares observation_convention — canonical location, permitted alternate, and a MUST that conforming tooling normalize both. reference_verdict.py implements the rule."
+ "observation_convention_note": "The observation convention was load-bearing for the reference verifier and was not explicit in this corpus's schema. 110 of 111 v2.1 cases carry a top-level observed_<date> field; the one exception is a must-not-mark case whose observation sits in recorded.observed_condition, so no tool ever had to read it. Six cases authored in that form during the v2.2 cut were invisible to the verifier until changed. Repaired at schema level rather than noted: deletion-fixture.schema.json now declares observation_convention — canonical location, permitted alternate, and a MUST that conforming tooling normalize both. reference_verdict.py implements the rule.",
+ "v2_4_additions": {
+  "cases": [
+   "okf-keyform-split-007",
+   "okf-keyform-uniform-008"
+  ],
+  "from": "cross-test run 08 finding, repaired by the producer at 3806111 (run 09)",
+  "note": "cases.json had been committed labelled 2.2 while carrying the 119-case v2.3 content; corrected here",
+  "total_cases": 121
+ }
 }
