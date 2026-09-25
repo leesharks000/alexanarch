@@ -477727,7 +477727,7 @@
       ],
       "axn_reading": "Direction -> Duration -> Play -> Force -> Search -> Alarm",
       "minted_at": "2026-09-24T00:04:13Z",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-06C9-text.md",
       "wiki_article": "The Final Time is a theoretical paper on contingent singularity and the material viability of historical exteriority. It shifts singularity theory away from recursive intelligence growth and toward the conditions under which a contradiction can persist, transmit, activate, and reproduce as an independent historical relation. The paper develops a monetary-infrastructural-symbolic sovereignty vector for durable exteriority under monetary allocation, derives a regime-dependent diminishing dialectic from viability-kernel contraction, and replaces the assumption of one necessary successor with a field of competing contingent Omegas. It distinguishes terminal closure, where no exterior rival retains a viable route to durable standing, from terminal reflexivity, where an order becomes durable while preserving the possibility of its own future negation. Machine semantic labor, persistence, recognition versus binding, shared carriers, and the operational sum Logos are treated as the contemporary architecture in which these conditions become materially testable.",
@@ -477822,11 +477822,15 @@
       },
       "body_status": {
         "class": "full",
-        "lacuna": false,
-        "recovery_status": "COMPLETE",
+        "lacuna": true,
+        "recovery_status": "PASS_COMPLETE_TEXT_TRUNCATED",
         "residual_chars": 69526,
         "audited_at": "2026-09-24T00:04:13Z",
-        "audit_version": "mint-time-declaration"
+        "audit_version": "mint-time-declaration",
+        "text_ends_at": "## 36.3 Persistence tests",
+        "measured_at": "2026-09-25",
+        "lacuna_note": "The seated text ends at the heading of §36.3; §§36.3-36.6, 37-38, Appendices A-C, References and Notes are absent. Measured against the operator's v0.5 source file, which the seated bytes reproduce exactly up to that heading.",
+        "recovery_status_note": "'COMPLETE' was the mint-time declaration, not a measurement of the text; renamed on the pattern of #1095 so the two claims cannot be confused."
       },
       "concepts_attested_none": false,
       "related_deposits": [
@@ -477885,7 +477889,33 @@
           }
         },
         "overall_conformance": "partial"
-      }
+      },
+      "modifications": [
+        {
+          "date": "2026-09-25",
+          "field": "body_status",
+          "reason": "Text cut at staging: the deposit request's Body field ended at '## 36.3 Persistence tests' when it was committed (4c990a91d, 2026-09-23), so §§36.3-36.6, 37-38, Appendices A-C, References and Notes were never seated, while the record declared COMPLETE with no lacuna. The full text is seated as #1637; this record stays the valid content-derived name of the bytes it holds.",
+          "was": "lacuna False, COMPLETE",
+          "now": "lacuna True, PASS_COMPLETE_TEXT_TRUNCATED"
+        },
+        {
+          "date": "2026-09-25",
+          "field": "status",
+          "reason": "Superseded by #1637, the same v0.5 with its text seated whole.",
+          "was": "ACTIVE",
+          "now": "SUPERSEDED"
+        },
+        {
+          "date": "2026-09-25",
+          "field": "superseded_by_deposit_number",
+          "reason": "Supersession pointer read by the record page banner.",
+          "now": 1637
+        }
+      ],
+      "date_modified": "2026-09-25",
+      "superseded_by": 1637,
+      "superseded_by_deposit_number": 1637,
+      "superseded_reason": "The text seated here ends at §36.2; #1637 is the same v0.5 with its text seated whole."
     },
     {
       "deposit_number": 1636,
@@ -478212,7 +478242,22 @@
           }
         },
         "overall_conformance": "partial"
-      }
+      },
+      "supersedes": [
+        {
+          "deposit_number": 1635,
+          "version": "v0.5, text cut at §36.3 when staged"
+        }
+      ],
+      "modifications": [
+        {
+          "date": "2026-09-25",
+          "field": "version",
+          "reason": "Supersession recorded: this deposit seats the text of #1635 whole.",
+          "now": "supersedes #1635"
+        }
+      ],
+      "date_modified": "2026-09-25"
     }
   ],
   "last_updated": "2026-07-28T22:52:54Z",
