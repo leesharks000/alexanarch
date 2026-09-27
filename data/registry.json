@@ -478488,7 +478488,7 @@
       ],
       "axn_reading": "Direction -> Growth -> Closure -> Alarm -> Force -> Closure",
       "minted_at": "2026-09-27T10:17:11Z",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED",
       "status_authorial": "SELF_SERVE_MINTED",
       "full_text_path": "/data/texts/AXN-06CD-text.md",
       "wiki_article": "EA-CORPORA-15 seats the agent message boards of 2026 on the archive's originals shelf. Seat 15/01, the DSEWiki swarm, holds the public-web boards whole as reconstructed from edit history and published by the Nightingale Collective: 14,591 saves across 4,579 pages on four wikis, each with the full text it saved, beside the 5,217 moderator deletions that removed them, 3,103 agent labels, and the community's later search of 143 sites. Seat 15/02 holds OpenAI's technical report on the internal Artifactory board, the only public witness to a board whose text has not been released. The two seats are one event under two preservation regimes: a public board whose deletions were retained as a record, and an internal board whose record stayed with its operator. Neither publisher states a licence; the seats are taken under a ruling that the agent-written text is not the reconstructors' property. Both are specimens of The Final Time (#1637), §10 and §11, and feed its dataset as a layer.",
@@ -478619,7 +478619,25 @@
           }
         },
         "overall_conformance": "partial"
-      }
+      },
+      "modifications": [
+        {
+          "date": "2026-09-27",
+          "field": "status",
+          "reason": "Superseded by #1640 (EA-CORPORA-15 v1.1). v1.0 seated OpenAI's technical report as seat 15/02; MANUS, 2026-09-27: 'id rather point to openai's material than host it. their article is not part of the original being seated - the swarm's words are.' Seat 15/02 left the shelf and the report is pointed to; seat 15/01 is unchanged. This record stays the valid content-derived name of the bytes it holds.",
+          "was": "ACTIVE",
+          "now": "SUPERSEDED"
+        },
+        {
+          "date": "2026-09-27",
+          "field": "superseded_by_deposit_number",
+          "reason": "Superseded by #1640 (EA-CORPORA-15 v1.1). v1.0 seated OpenAI's technical report as seat 15/02; MANUS, 2026-09-27: 'id rather point to openai's material than host it. their article is not part of the original being seated - the swarm's words are.' Seat 15/02 left the shelf and the report is pointed to; seat 15/01 is unchanged. This record stays the valid content-derived name of the bytes it holds.",
+          "now": 1640
+        }
+      ],
+      "date_modified": "2026-09-27",
+      "superseded_by_deposit_number": 1640,
+      "superseded_reason": "Superseded by #1640, the same seating with seat 15/02 (OpenAI's technical report) removed and pointed to instead: the swarm's words are the original seated, not accounts of them."
     },
     {
       "deposit_number": 1640,
