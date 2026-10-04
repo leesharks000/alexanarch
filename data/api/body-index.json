@@ -2,13 +2,13 @@
   "$schema": "https://alexanarch.org/api/schemas/body-index.schema.json",
   "$id": "https://alexanarch.org/api/body-index.json",
   "index_version": "v1",
-  "generated_at": "2026-10-03T01:11:56.911034Z",
+  "generated_at": "2026-10-04T19:36:51.219179Z",
   "purpose": "Inverted index over the BODY text of every deposit. Complements /api/search-index.json which tokenizes metadata only. Fetch once; look up any term as a key. For phrase search, intersect the deposit lists for each token.",
   "companion_index": "/api/search-index.json",
   "total_deposits": 1663,
   "deposits_with_body": 1663,
   "deposits_missing_body": 0,
-  "body_bytes_indexed": 52203328,
+  "body_bytes_indexed": 52203070,
   "tokenization": {
     "sources": [
       "body"
@@ -133491,21 +133491,6 @@
       447,
       723
     ],
-    "Red Deer": [
-      41,
-      514,
-      521,
-      523,
-      527,
-      612,
-      616,
-      1155,
-      1328
-    ],
-    "Red Deer AB": [
-      41,
-      47
-    ],
     "Red Essence Games": [
       710
     ],
@@ -150462,9 +150447,6 @@
     ],
     "Shattered Mirror\nSent": [
       991
-    ],
-    "Shawn Red Deer Alberta": [
-      527
     ],
     "Shawn Robertson": [
       48,
@@ -328348,16 +328330,8 @@
       1603
     ],
     "alberta": [
-      41,
-      514,
-      521,
-      527,
-      612,
-      616,
       825,
       833,
-      1155,
-      1328,
       1396,
       1401
     ],
@@ -633581,18 +633555,8 @@
       1443
     ],
     "deer": [
-      41,
-      47,
       497,
-      514,
-      521,
-      523,
-      527,
-      612,
-      616,
       1150,
-      1155,
-      1328,
       1585,
       1589,
       1594,
@@ -1073953,6 +1073917,8 @@
       31,
       38,
       39,
+      41,
+      47,
       49,
       53,
       54,
@@ -1402747,8 +1402713,6 @@
       29,
       31,
       40,
-      41,
-      47,
       73,
       75,
       86,
@@ -1402776,16 +1402740,10 @@
       506,
       507,
       509,
-      514,
-      521,
-      523,
-      527,
       554,
       555,
       584,
       585,
-      612,
-      616,
       626,
       643,
       680,
@@ -1402821,7 +1402779,6 @@
       1151,
       1152,
       1153,
-      1155,
       1165,
       1168,
       1170,
@@ -1402833,7 +1402790,6 @@
       1255,
       1263,
       1267,
-      1328,
       1356,
       1358,
       1362,
@@ -1402865,6 +1402821,8 @@
     ],
     "redacted": [
       38,
+      41,
+      47,
       121,
       123,
       273,
@@ -1814420,7 +1814378,7 @@
   "counts": {
     "generic_tokens": 60898,
     "series_prefix_terms": 1979,
-    "keyword_phrases_raw": 63906,
-    "keyword_phrases_kept": 43202
+    "keyword_phrases_raw": 63903,
+    "keyword_phrases_kept": 43199
   }
 }
