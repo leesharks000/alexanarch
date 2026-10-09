@@ -52,7 +52,7 @@ v1.0
 
 ### Methodology
 
-The publisher's repository fetched over git at commit fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb (2026-10-07 22:20 -0700). Every file of the commit hashed (original/SOURCE-TREE.sha256, SHA-256, 133,955 files) and its publisher object id recorded (original/GIT-TREE.txt). The seated paths (11,496 files, 643 MB) carried into original/ by scripts/seat_openai_math.py, which refuses any file whose git object id or SHA-256 differs from these records and then verifies the seat's MANIFEST.sha256 entry by entry; the run was rehearsed in session against a full clone (11,496/11,496; 11,538/11,538). The three withdrawn manuscripts fetched at adc7f1241b42e322a6451854ab7e4b4c146bf78a, the revision each notice names, and verified against that revision's object ids (37/37). The finding aid text/manuscripts.tsv derived from the 749 manuscript READMEs and CONTENTS.md. The record of authorship assembled by reading the READMEs, the LaTeX \author fields and the sources' acknowledgments; every quotation located in the seated bytes. The whole commit mirrored to Hugging Face as a git-archive tarball, its member list checked against GIT-TREE.txt before upload.
+The publisher's repository fetched over git at commit fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb (2026-10-07 22:20 -0700). Every file of the commit hashed (original/SOURCE-TREE.sha256, SHA-256, 133,955 files) and its publisher object id recorded (original/GIT-TREE.txt). The seated paths (11,496 files, 643 MB) carried into original/ by scripts/seat_openai_math.py, which refuses any file whose git object id or SHA-256 differs from these records and then verifies the seat's MANIFEST.sha256 entry by entry; the run was rehearsed in session against a full clone (11,496/11,496; 11,538/11,538). The three withdrawn manuscripts fetched at adc7f1241b42e322a6451854ab7e4b4c146bf78a, the revision each notice names, and verified against that revision's object ids (37/37). The finding aid text/manuscripts.tsv derived from the 749 manuscript READMEs and CONTENTS.md. The record of authorship assembled by reading the READMEs, the author fields of the LaTeX sources and the sources' acknowledgments; every quotation located in the seated bytes. The whole commit mirrored to Hugging Face as a git-archive tarball, its member list checked against GIT-TREE.txt before upload.
 
 ### Falsification Conditions
 
@@ -80,7 +80,7 @@ MANUS, 9 October 2026: "this seems to me to be provenance-erased work. openai's 
 
 What the release itself records, read from the seated bytes:
 
-- All 749 manuscript READMEs carry the author line "OpenAI". All 751 \author fields in the LaTeX sources read OpenAI. No manuscript names a person.
+- All 749 manuscript READMEs carry the author line "OpenAI". All 751 author fields in the LaTeX sources read OpenAI. No manuscript names a person.
 - No LaTeX source has an acknowledgments section of its own.
 - The procedure is stated for "the vast majority of results". Two exceptions are named, the zeta zero-free region and Hodge for CM abelian varieties, and their procedure is not described. One human edit is stated, "for readability", and its editor is not named.
 - The approximately 4,000 problems posed are not published, nor the prompts. Reasoning summaries are published for 10 of 372 families, abridged.
