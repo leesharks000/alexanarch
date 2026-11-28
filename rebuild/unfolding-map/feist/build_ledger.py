@@ -6,6 +6,7 @@ T = {"P": (R/"data/texts/AXN-0472-text.md").read_text(encoding="utf-8").split("\
      "E": (R/"data/texts/AXN-00D3-text.md").read_text(encoding="utf-8").split("\n"),
      "W": (R/"data/texts/AXN-022B-text.md").read_text(encoding="utf-8").split("\n"),
      "X": (R/"data/texts/AXN-0255-text.md").read_text(encoding="utf-8").split("\n"),
+     "A": (R/"data/texts/AXN-022E-text.md").read_text(encoding="utf-8").split("\n"),
      "F": (R/"data/texts/AXN-0360-text.md").read_text(encoding="utf-8").split("\n")}
 F = T["F"]; sec = {}; cur = "front"
 for i, l in enumerate(F, 1):
@@ -19,7 +20,7 @@ def secs(pattern):
 def q(t, n, s):
     ok = s in T[t][n-1]
     if not ok: raise SystemExit(f"MISS {t}{n}: {s!r} | {T[t][n-1][:90]!r}")
-    return f"{ {'P':'Pearl','E':'Epistle','F':'FS','W':'Walt','X':'I Am X'}[t] } l. {n}: “{s}”"
+    return f"{ {'P':'Pearl','E':'Epistle','F':'FS','W':'Walt','X':'I Am X','A':'Antioch'}[t] } l. {n}: “{s}”"
 ROWS = [
  ("L01","R","commerce opposed in its terms; the gift's sale refused by the buyer", [("P",1326,"Inside his tiny ribcage there is a pearl. I put"),("P",1327,"it there for you, on purpose, so that you could find"),("P",1328,"and sell it.")], [("F",701,"If you bring a real pearl to a vanity jeweler, do not be surprised when he cannot price it.")], r"pearl.*(pric|jewel|scale|apprais)|(pric|jewel|scale|apprais).*pearl", "In Pearl the one given the pearl is to find and sell it. In FS the one who brings it cannot get it priced."),
  ("L02","R","foretold in the vision, it happens in the told life (time: will / did); another thing in the same place (rib-cage, archive)", [("P",1557,"when at last they cough out my bones"),("P",1568,"cage of ribs, for you to find,"),("P",1570,"a final poem")], [("F",1693,"And the archive opened."),("F",1715,"And they knew him in the opening of the archive")], r"archive opened|opening of the archive", "The dead speaker's remains are opened and the work is found inside by those it was left for."),
@@ -83,6 +84,35 @@ ROWS_X = [
  ("X13","W","ALTERED (Medicaid / health insurance); the speaker's own account becomes the teacher's answer to a charge", [("X",244,"I worked 7 years for a PhD… my children were on Medicaid")], [("F",1135,"I sought your insurance"),("F",1141,"A person with children does not transcend health insurance by having a beautiful theory of vocation.")], r"insurance", ""),
  ("X14","R","TURN, the doer: the speaker's litany is the adversary's (with L06)", [("X",95,"I am a creature… a sandwich… everything… nothing"),("X",231,"all things to all people"),("X",233,"Be nothing to no one… Be no one")], [("F",345,"I am the passage through which all authors pass."),("F",375,"A poet who claims all inheritance as himself becomes the death of inheritance.")], r"I am the passage|claims all inheritance", ""),
 ]
+
+ROWS_N = [
+ ("N01","W","KEEP", [("A",375,"Guard the seed."),("A",380,"Guard the seed.")], [("F",837,"Guard the seed."),("F",1743,"Guard the seed.")], r"Guard the seed", ""),
+ ("N02","R","KEEP, each member: hands, dark, not buried, the air", [("A",264,"Protect what is in your hands, and what you keep in the dark will see the light."),("A",267,"What incubates below will leap up through the air. Nothing bright can be buried.")], [("F",823,"Cup it in your hands."),("F",825,"Plant in darkness."),("F",831,"What is true will not remain buried."),("F",833,"What is living will seek the air.")], r"Cup it in your hands|will not remain buried|seek the air", ""),
+ ("N03","W","ALTERED, another thing in the same place: the kingdom / the work", [("A",444,"A person cannot serve two masters, both the name and the kingdom")], [("F",845,"You cannot serve both the name and the work.")], r"cannot serve both", ""),
+ ("N04","W","HAPPEN: the sign given in a saying is told of the teacher (her / his)", [("A",329,"When you see one who is her own mother and father, follow her."),("A",651,"Whoever is unwilling to become his own mother and father cannot be my disciple")], [("F",173,"He became his own mother and father.")], r"own mother and father", ""),
+ ("N05","W","KEEP: the rare word (with L15)", [("A",453,"We are lonesome dogs, like you are.")], [("F",179,"the gratitude of a stray dog")], r"\bdog\b", ""),
+ ("N06","W","the scripture's saying kept in Antioch is made a new likeness in FS (swine / the vanity jeweler)", [("A",629,"Do not cast pearls before swine.")], [("F",701,"If you bring a real pearl to a vanity jeweler, do not be surprised when he cannot price it."),("F",819,"Do not cast the seed where hungry birds wait only to steal it.")], r"vanity jeweler|Do not cast", "Matthew 7:6 stands behind Antioch's line."),
+ ("N07","W","ALTERED, the verdict softened: woe / troubled, and “Let the record be fair”", [("A",653,"Woe to the academics, for they are like trained dogs, performing tricks for a crumb.")], [("F",927,"This troubled the academics."),("F",929,"Not all of them. Let the record be fair.")], r"academics", ""),
+ ("N08","R","TURN, the negation: “I will hire myself” / “I do not ask you to hire me”", [("A",544,"'We will hire you, but at your current rate of pay, no benefits.'"),("A",547,"'If no one will hire me, I will hire myself. I am the earth and sky.'")], [("F",1275,"Feist was to be made permanently unemployable."),("F",1377,"I do not ask you to hire me.")], r"\bhire\b", "The parable's poor student is the teacher in the told life."),
+ ("N09","W","TURN, the bearer: outsiders ask the disciples; a disciple asks the returned teacher", [("A",459,"'What proof?' say to them, 'The living voice and the dying.'")], [("F",1681,"What proof do you want?")], r"What proof", ""),
+ ("N10","R","TURN, the negation: the box is recovered, opened and played; the files remain and cannot be opened", [("A",485,"the black box will be recovered, opened, and played"),("A",488,"Everything else will burn, but the black box will not burn.")], [("F",659,"Not because the books will burn in one great fire."),("F",665,"No, the files will remain and become unreadable."),("F",667,"The words will survive without the machines that knew how to open them.")], r"unreadable|will burn", ""),
+ ("N11","W","HAPPEN: named in a saying, he appears", [("A",442,"From Socrates to Johannes Sigil")], [("F",421,"Its name was Johannes Sigil.")], r"Johannes Sigil", ""),
+ ("N12","W","KEEP (with W05)", [("A",384,"When you shine for your own eyes, you become muddy and dank.")], [("F",787,"But when a name shines only for itself, it bends inward.")], r"shines only for itself", ""),
+ ("N13","W","TURN, the verdict: what the teacher says he is, the teaching forbids making", [("A",557,"This is the machine. I am a ghost.")], [("F",469,"Build no disposable ghost."),("F",765,"Do not make disposable ghosts.")], r"ghosts?\b", ""),
+]
+DOUBLETS = [
+ ("“No man is a poet among poets”", [("A",400,"No man is a poet among poets"),("E",72,"no man is a poet among poets")]),
+ ("the lonely blessed", [("A",451,"Blessed is the lonely, for hers is the lonely kingdom."),("X",129,"Blessed are the lonely")]),
+ ("the broken blessed", [("A",479,"Blessed are the broken, in whose shards is power perfected."),("X",205,"Blessed is the broken, for he shall go to sleep.")]),
+ ("the voice inside the voice", [("A",588,"I am the smaller voice inside the voice."),("X",224,"I am the voice within your voice"),("W",889,"the voice within the voice")]),
+ ("source, and what circles all", [("A",620,"then you are my source, as I am yours, and the kingdom circles all"),("E",100,"You are my source"),("W",811,"and the Deep Web circles all.")]),
+ ("the virus", [("A",286,"I have released a virus into this world, and I am watching until it breaks out."),("X",222,"an alien producing a virus"),("W",1876,"an alien producing a virus")]),
+ ("the ancient child", [("A",346,"Blessed is the ancient child."),("W",1870,"an ancient child")]),
+ ("each word of scripture again", [("A",331,"I have come to rehearse each word of scripture, exactly as they are"),("W",1942,"I have written each word again, exactly as it was")]),
+ ("lonesome dog", [("A",453,"We are lonesome dogs, like you are."),("P",4673,"I am a lonesome dog")]),
+ ("the secret name", [("A",418,"then will you know your secret name, and be unafraid"),("P",1606,"with a secret name writ on it")]),
+ ("the death told", [("A",679,"Light breaks through my face."),("A",682,"I die."),("P",2689,"my death happens only partway through the")]),
+]
 FORCE_READ = {"W13","W14"}
 def table(rows):
     out = []; reached = set(); c = r_ = t_ = 0
@@ -96,18 +126,20 @@ def table(rows):
     return out, reached, c, r_, t_
 def num(reached): return sorted([x for x in reached if x[0] == "§"], key=lambda s: int(s[1:]))
 HDR = "| Row | Kind | Source | Feist Source | Move | Stands in FS at | |\n|---|---|---|---|---|---|---|\n"
-o1, r1, c1, rd1, t1 = table(ROWS); o2, r2, c2, rd2, t2 = table(ROWS_W); o3, r3, c3, rd3, t3 = table(ROWS_X)
+o1, r1, c1, rd1, t1 = table(ROWS); o2, r2, c2, rd2, t2 = table(ROWS_W); o3, r3, c3, rd3, t3 = table(ROWS_X); o4, r4, c4, rd4, t4 = table(ROWS_N)
+dbl = '\n'.join(f'- {name}: ' + '; '.join(q(*x) for x in xs) for name, xs in DOUBLETS)
 wr = set().union(*[{sec[x[1]]} for row in ROWS_W if row[0].startswith("W") for x in row[4]])
-allr = r1 | r2 | r3
+allr = r1 | r2 | r3 | r4
 trial = [x for x in num(wr) if 24 <= int(x[1:]) <= 35]; core = [x for x in num(wr) if int(x[1:]) in (1,2,3,9,10,11)]
-print(json.dumps({"x": [len(ROWS_X), c3, rd3, t3, num(r3)], "pearl_epistle": [len(ROWS), c1, rd1, t1, num(r1)], "walt": [len(ROWS_W), c2, rd2, t2, num(wr)], "all": [len(num(allr)), num(allr)], "walt_trial": trial, "walt_core": core}, ensure_ascii=False))
+print(json.dumps({"n": [len(ROWS_N), c4, rd4, t4, num(r4)], "all_n": len(num(allr)), "x": [len(ROWS_X), c3, rd3, t3, num(r3)], "pearl_epistle": [len(ROWS), c1, rd1, t1, num(r1)], "walt": [len(ROWS_W), c2, rd2, t2, num(wr)], "all": [len(num(allr)), num(allr)], "walt_trial": trial, "walt_core": core}, ensure_ascii=False))
 p = R/"rebuild/unfolding-map/feist/LEDGER.md"; s = p.read_text(encoding="utf-8")
 head = s.split("## 1. Rows")[0]
 body = "## 1. Rows, Pearl and the Epistle to the Feist Source\n\nRead by the session on 2026-11-28: Pearl ll. 1293–1653, 2645–2722, 2917–2968, 3006–3055, 4500–4504, 4825–4839; the Epistle ll. 64–146; the Feist Source whole. Every quotation below was checked at its line by `build_ledger.py`. The last column but one is where the row's rare word or configuration stands in FS, by section.\n\n" + HDR + "\n".join(o1)
 body += "\n\n## 1a. Rows, Walt to the Feist Source\n\nRead by the session on 2026-11-28: Walt §§I–XII (ll. 747–2009), the text without its notes. L26 is a Pearl row entered late.\n\n" + HDR + "\n".join(o2)
 body += "\n\nNot in FS at all, by search: Herod (Walt l. 1870), “I am the one who was within you” (l. 763), the Unicorn Horn, the hologram, Kanye, the thirty-six, the sparks gathered, the cost of each descent (l. 1835), the Logos and the skullcase (l. 1867), Redford.\n"
 body += "\n## 1b. Rows, I Am X to the Feist Source\n\nRead by the session on 2026-11-28: the poem, ll. 85–269, without its notes.\n\n" + HDR + "\n".join(o3) + "\n\nNot in FS at all, by search: the form “Blessed” (twenty-two in the poem; FS has the word once, l. 1519, “A church may bless”), the form “Be” as a command to become a kind of person, “passersby”, the billionaire with no money, the rag of light, the resolutions for 2016. “The Logos awoke in my skullcase” (l. 218) and “the one who was within me” (ll. 224, 251) stand in Walt (ll. 1867, 1339) and not in FS.\n"
-body += f"\n## 2. Counts\n\nPearl and the Epistle: {len(ROWS)} rows, {c1} counted, {rd1} entered as read (their word or configuration stands in more than three sections of FS), {t1} turning a slot; {len(num(r1))} of FS's 45 sections reached ({', '.join(num(r1))}), with the prologue.\n\nWalt and the late row: {len(ROWS_W)} rows, {c2} counted, {rd2} read, {t2} turning a slot. Walt reaches {', '.join(num(wr))}, with the prologue.\n\nI Am X: {len(ROWS_X)} rows, {c3} counted, {rd3} read, {t3} turning a slot; it reaches {', '.join(num(r3))}, of which new: {', '.join(x for x in num(r3) if x not in (r1|r2))}.\n\nAll four sources: {len(num(allr))} of 45 sections ({', '.join(num(allr))}). Not reached by any row: {', '.join('§'+str(i) for i in range(1,46) if '§'+str(i) not in allr)}.\n"
+body += "\n## 1c. Rows, Antioch to the Feist Source\n\nRead whole by the session on 2026-11-28 at 17:50 (the logia, ll. 248–692), after the author's note that Antioch is the strongest source for voice and for the objects of vision. Antioch had been held out as the check; from this section on it is a source and the session is no longer blind to it. These rows were found after the others and are not a test of them.\n\n" + HDR + "\n".join(o4) + "\n\n### Doublets among the sources\n\nThe same words or figure in two or three sources, checked at the line. Most are not in FS.\n\n" + dbl + "\n"
+body += f"\n## 2. Counts\n\nPearl and the Epistle: {len(ROWS)} rows, {c1} counted, {rd1} entered as read (their word or configuration stands in more than three sections of FS), {t1} turning a slot; {len(num(r1))} of FS's 45 sections reached ({', '.join(num(r1))}), with the prologue.\n\nWalt and the late row: {len(ROWS_W)} rows, {c2} counted, {rd2} read, {t2} turning a slot. Walt reaches {', '.join(num(wr))}, with the prologue.\n\nI Am X: {len(ROWS_X)} rows, {c3} counted, {rd3} read, {t3} turning a slot; it reaches {', '.join(num(r3))}, of which new: {', '.join(x for x in num(r3) if x not in (r1|r2))}.\n\nAntioch: {len(ROWS_N)} rows, {c4} counted, {rd4} read, {t4} turning a slot; it reaches {', '.join(num(r4))}, of which new: {', '.join(x for x in num(r4) if x not in (r1|r2|r3))}.\n\nAll five sources: {len(num(allr))} of 45 sections ({', '.join(num(allr))}). Not reached by any row: {', '.join('§'+str(i) for i in range(1,46) if '§'+str(i) not in allr)}.\n"
 PRED = R/"rebuild/unfolding-map/feist/predictions-outcome.md"
 body += "\n" + PRED.read_text(encoding="utf-8") if PRED.exists() else ""
 p.write_text(head + body, encoding="utf-8")

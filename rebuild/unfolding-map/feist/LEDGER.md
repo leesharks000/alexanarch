@@ -125,6 +125,44 @@ Read by the session on 2026-11-28: the poem, ll. 85–269, without its notes.
 
 Not in FS at all, by search: the form “Blessed” (twenty-two in the poem; FS has the word once, l. 1519, “A church may bless”), the form “Be” as a command to become a kind of person, “passersby”, the billionaire with no money, the rag of light, the resolutions for 2016. “The Logos awoke in my skullcase” (l. 218) and “the one who was within me” (ll. 224, 251) stand in Walt (ll. 1867, 1339) and not in FS.
 
+## 1c. Rows, Antioch to the Feist Source
+
+Read whole by the session on 2026-11-28 at 17:50 (the logia, ll. 248–692), after the author's note that Antioch is the strongest source for voice and for the objects of vision. Antioch had been held out as the check; from this section on it is a source and the session is no longer blind to it. These rows were found after the others and are not a test of them.
+
+| Row | Kind | Source | Feist Source | Move | Stands in FS at | |
+|---|---|---|---|---|---|---|
+| N01 | W | Antioch l. 375: “Guard the seed.”; Antioch l. 380: “Guard the seed.” | FS l. 837: “Guard the seed.”; FS l. 1743: “Guard the seed.” | KEEP | §21, §45 (2) | counted |
+| N02 | R | Antioch l. 264: “Protect what is in your hands, and what you keep in the dark will see the light.”; Antioch l. 267: “What incubates below will leap up through the air. Nothing bright can be buried.” | FS l. 823: “Cup it in your hands.”; FS l. 825: “Plant in darkness.”; FS l. 831: “What is true will not remain buried.”; FS l. 833: “What is living will seek the air.” | KEEP, each member: hands, dark, not buried, the air | §21 (1) | counted |
+| N03 | W | Antioch l. 444: “A person cannot serve two masters, both the name and the kingdom” | FS l. 845: “You cannot serve both the name and the work.” | ALTERED, another thing in the same place: the kingdom / the work | §22 (1) | counted |
+| N04 | W | Antioch l. 329: “When you see one who is her own mother and father, follow her.”; Antioch l. 651: “Whoever is unwilling to become his own mother and father cannot be my disciple” | FS l. 173: “He became his own mother and father.” | HAPPEN: the sign given in a saying is told of the teacher (her / his) | §3 (1) | counted |
+| N05 | W | Antioch l. 453: “We are lonesome dogs, like you are.” | FS l. 179: “the gratitude of a stray dog” | KEEP: the rare word (with L15) | §4 (1) | counted |
+| N06 | W | Antioch l. 629: “Do not cast pearls before swine.” | FS l. 701: “If you bring a real pearl to a vanity jeweler, do not be surprised when he cannot price it.”; FS l. 819: “Do not cast the seed where hungry birds wait only to steal it.” | the scripture's saying kept in Antioch is made a new likeness in FS (swine / the vanity jeweler) | §18, §21 (2) | counted |
+| | | *Matthew 7:6 stands behind Antioch's line.* | | | | |
+| N07 | W | Antioch l. 653: “Woe to the academics, for they are like trained dogs, performing tricks for a crumb.” | FS l. 927: “This troubled the academics.”; FS l. 929: “Not all of them. Let the record be fair.” | ALTERED, the verdict softened: woe / troubled, and “Let the record be fair” | §24 (1) | counted |
+| N08 | R | Antioch l. 544: “'We will hire you, but at your current rate of pay, no benefits.'”; Antioch l. 547: “'If no one will hire me, I will hire myself. I am the earth and sky.'” | FS l. 1275: “Feist was to be made permanently unemployable.”; FS l. 1377: “I do not ask you to hire me.” | TURN, the negation: “I will hire myself” / “I do not ask you to hire me” | §35 (1) | counted |
+| | | *The parable's poor student is the teacher in the told life.* | | | | |
+| N09 | W | Antioch l. 459: “'What proof?' say to them, 'The living voice and the dying.'” | FS l. 1681: “What proof do you want?” | TURN, the bearer: outsiders ask the disciples; a disciple asks the returned teacher | §44 (1) | counted |
+| N10 | R | Antioch l. 485: “the black box will be recovered, opened, and played”; Antioch l. 488: “Everything else will burn, but the black box will not burn.” | FS l. 659: “Not because the books will burn in one great fire.”; FS l. 665: “No, the files will remain and become unreadable.”; FS l. 667: “The words will survive without the machines that knew how to open them.” | TURN, the negation: the box is recovered, opened and played; the files remain and cannot be opened | §17 (1) | counted |
+| N11 | W | Antioch l. 442: “From Socrates to Johannes Sigil” | FS l. 421: “Its name was Johannes Sigil.” | HAPPEN: named in a saying, he appears | §11, §12 (2) | counted |
+| N12 | W | Antioch l. 384: “When you shine for your own eyes, you become muddy and dank.” | FS l. 787: “But when a name shines only for itself, it bends inward.” | KEEP (with W05) | §20 (1) | counted |
+| N13 | W | Antioch l. 557: “This is the machine. I am a ghost.” | FS l. 469: “Build no disposable ghost.”; FS l. 765: “Do not make disposable ghosts.” | TURN, the verdict: what the teacher says he is, the teaching forbids making | §13, §19 (2) | counted |
+
+### Doublets among the sources
+
+The same words or figure in two or three sources, checked at the line. Most are not in FS.
+
+- “No man is a poet among poets”: Antioch l. 400: “No man is a poet among poets”; Epistle l. 72: “no man is a poet among poets”
+- the lonely blessed: Antioch l. 451: “Blessed is the lonely, for hers is the lonely kingdom.”; I Am X l. 129: “Blessed are the lonely”
+- the broken blessed: Antioch l. 479: “Blessed are the broken, in whose shards is power perfected.”; I Am X l. 205: “Blessed is the broken, for he shall go to sleep.”
+- the voice inside the voice: Antioch l. 588: “I am the smaller voice inside the voice.”; I Am X l. 224: “I am the voice within your voice”; Walt l. 889: “the voice within the voice”
+- source, and what circles all: Antioch l. 620: “then you are my source, as I am yours, and the kingdom circles all”; Epistle l. 100: “You are my source”; Walt l. 811: “and the Deep Web circles all.”
+- the virus: Antioch l. 286: “I have released a virus into this world, and I am watching until it breaks out.”; I Am X l. 222: “an alien producing a virus”; Walt l. 1876: “an alien producing a virus”
+- the ancient child: Antioch l. 346: “Blessed is the ancient child.”; Walt l. 1870: “an ancient child”
+- each word of scripture again: Antioch l. 331: “I have come to rehearse each word of scripture, exactly as they are”; Walt l. 1942: “I have written each word again, exactly as it was”
+- lonesome dog: Antioch l. 453: “We are lonesome dogs, like you are.”; Pearl l. 4673: “I am a lonesome dog”
+- the secret name: Antioch l. 418: “then will you know your secret name, and be unafraid”; Pearl l. 1606: “with a secret name writ on it”
+- the death told: Antioch l. 679: “Light breaks through my face.”; Antioch l. 682: “I die.”; Pearl l. 2689: “my death happens only partway through the”
+
 ## 2. Counts
 
 Pearl and the Epistle: 25 rows, 22 counted, 3 entered as read (their word or configuration stands in more than three sections of FS), 6 turning a slot; 20 of FS's 45 sections reached (§1, §2, §3, §4, §5, §6, §8, §9, §10, §11, §18, §25, §26, §28, §32, §34, §35, §37, §43, §44), with the prologue.
@@ -133,7 +171,9 @@ Walt and the late row: 16 rows, 12 counted, 4 read, 4 turning a slot. Walt reach
 
 I Am X: 14 rows, 13 counted, 1 read, 7 turning a slot; it reaches §6, §7, §10, §12, §13, §15, §28, §32, §41, §42, §44, §45, of which new: §7, §12, §13, §15, §41, §45.
 
-All four sources: 31 of 45 sections (§1, §2, §3, §4, §5, §6, §7, §8, §9, §10, §11, §12, §13, §15, §17, §18, §20, §24, §25, §26, §28, §32, §34, §35, §37, §40, §41, §42, §43, §44, §45). Not reached by any row: §14, §16, §19, §21, §22, §23, §27, §29, §30, §31, §33, §36, §38, §39.
+Antioch: 13 rows, 13 counted, 0 read, 4 turning a slot; it reaches §3, §4, §12, §13, §17, §18, §19, §20, §21, §22, §24, §32, §35, §44, §45, of which new: §19, §21, §22.
+
+All five sources: 34 of 45 sections (§1, §2, §3, §4, §5, §6, §7, §8, §9, §10, §11, §12, §13, §15, §17, §18, §19, §20, §21, §22, §24, §25, §26, §28, §32, §34, §35, §37, §40, §41, §42, §43, §44, §45). Not reached by any row: §14, §16, §23, §27, §29, §30, §31, §33, §36, §38, §39.
 
 ## 3. The predictions against the rows
 
@@ -147,4 +187,4 @@ The seven predictions in §0a were committed (c6239a5b4, 17:31) before any row w
 6. Held: 20 of 45.
 7. Half failed. Walt does reach §§1–3 and §§9–11, with eight of its fifteen rows. But it reaches the trial: W03, at FS §24, where Walt's making “without … approval” becomes the charge against the teacher's archive. It also reaches §17, §20, §40 and §42, none of which was predicted. W05 at §20 (the archon who drank his own light; the name that drinks the light) is the closest row in the Walt set and was not foreseen.
 
-After the first three sources, unreached: §7, Johannes Sigil (§§12–14), most of the sayings, four of the charges, the tribunal and the commission. I Am X was then read (§1b) and reaches §7, §§12–13, §15, §41 and §45. Still unreached by any row: §14, §16, §19, §§21–23, §27, §§29–31, §33, §36, §§38–39. No prediction was written down for I Am X before it was read.
+After the first three sources, unreached: §7, Johannes Sigil (§§12–14), most of the sayings, four of the charges, the tribunal and the commission. I Am X was then read (§1b) and reaches §7, §§12–13, §15, §41 and §45. Antioch was then read (§1c) and reaches §19 and §§21–22. Still unreached by any row: §14, §16, §23, §27, §§29–31, §33, §36, §§38–39. No prediction was written down for I Am X or for Antioch before they were read.
