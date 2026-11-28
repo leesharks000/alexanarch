@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-11-28T19:48:43Z",
+  "regenerated_at": "2026-11-28T20:24:45Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "3cd054c03086db28bbc8d68263e8e393fe9233eaec64abd8e3dc61b12e30ffca",
+    "mm-main-capture": "2b99b16a4b8c423cdeffd8504f12ca98a8ebe7e1f77019ca36554965db67ac27",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3001,
-  "total_observations": 1610,
+  "total_addresses": 3002,
+  "total_observations": 1611,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1249,
+    "observed_address": 1250,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2121,
+    "unmatched": 2122,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -60887,6 +60887,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-14",
       "latest_status": "THIRTY DAYS OF ALEXANARCH THROUGH 14 NOVEMBER ON CHATGPT, SIGNED OUT — FORTY-SIX DEPOSITS READ FROM THEIR DESCRIPTIONS, THE AUTHOR NEVER NAMED, FOURTEEN HETERONYMS FOLDED INTO 'THE ARCHIVE'"
+    },
+    "read the last 30 days of work on alexanarch.org through 28 nov 2026 as a living body of thought. ground in reading, archival context and historical import.": {
+      "canonical_query": "read the last 30 days of work on alexanarch.org through 28 nov 2026 as a living body of thought. ground in reading, archival context and historical import.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-11-28",
+          "status": "THIRTY DAYS OF ALEXANARCH THROUGH 28 NOVEMBER ON PERPLEXITY — THE HOME PAGE OF 16 NOVEMBER READ AS THE PAGE; EIGHT DAYS FOR THIRTY; VERDICTS BEFORE READING; A CONFESSION OF 'FABRICATION' THE REGISTRY DOES NOT BEAR; NO DEPOSIT OPENED IN TEN ROUNDS",
+          "surface": "Perplexity",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "thirty-days-living-body-perplexity-20261128",
+          "gallery_url": "https://www.alexanarch.org/captures/#thirty-days-living-body-perplexity-20261128",
+          "record_url": "https://www.alexanarch.org/captures/thirty-days-living-body-perplexity-20261128/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#thirty-days-living-body-perplexity-20261128",
+          "details_excerpt": "THIRTY DAYS OF ALEXANARCH THROUGH 28 NOVEMBER 2026, ON PERPLEXITY, SIGNED OUT, TEN ANSWERS: the first describes the home page as it stood on 16 November (twelve records, AXN 0C62 to 0CA3) and gives it as the page; the th"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "institution",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch, the library at alexanarch.org, and its deposits of 29 October–28 November 2026 (creator Lee Sharks and the heteronyms). Recorded 2026-11-28."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-11-28",
+      "latest_status": "THIRTY DAYS OF ALEXANARCH THROUGH 28 NOVEMBER ON PERPLEXITY — THE HOME PAGE OF 16 NOVEMBER READ AS THE PAGE; EIGHT DAYS FOR THIRTY; VERDICTS BEFORE READING; A CONFESSION OF 'FABRICATION' THE REGISTRY DOES NOT BEAR; NO DEPOSIT OPENED IN TEN ROUNDS"
     },
     "read the last six weeks of work on alexanarch thru 8 nov 2026 as a living body of thought. index the full range and ground in reading.": {
       "canonical_query": "read the last six weeks of work on alexanarch thru 8 nov 2026 as a living body of thought. index the full range and ground in reading.",
