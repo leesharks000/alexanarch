@@ -58,7 +58,12 @@ for n in list(WORKS):  # a title that is also an entity's name (the archive, a f
 
 def first_segment(t):
     i = [m.start() for m in re.finditer(r"You said:", t)]
-    return t[: i[1]] if len(i) > 1 else t
+    if len(i) > 1:
+        return t[: i[1]]
+    # 2026-11-28: transcripts seated with [QUERENT]/[SYSTEM] turn marks had no second "You said:", so the whole thread was read as the
+    # first answer and a token found in a later round counted for the first (#1694 §3.4: "The first answer at the address is the score").
+    j = [m.start() for m in re.finditer(r"^\[QUERENT\]", t, re.M)]
+    return t[: j[1]] if len(j) > 1 else t
 
 
 def norm(s):

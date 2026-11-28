@@ -7,7 +7,8 @@ A draft (or a seated entry) carries per_reading:
     {"target": 1810 | "TGT-…" | "ENT-…",            a deposit number resolves to the set whose records name it; a set is built if none exists
      "reached": {"kind": "same", "span": "…", "basis": "…"},      kinds as per_backlog: same | substitute | proximal_substitute | generic | refused
      "atoms": {"purpose": "<verbatim span>", "commitments": null, …},     a span = present; null = read and absent
-     "src": true, "inversions": [], "standing_substitutions": [], "notes": "…"}
+     "src": true, "inversions": [], "standing_substitutions": [], "notes": "…",
+     "after_challenge": {"turn": "<the operator's challenge>", "reached": {"kind": "same"}, "atoms": {every atom: span or null}, "inversions": [], "standing_substitutions": []}}
 Token atoms the reader leaves out (title, date, framework, corpus) are looked for by their tokens in the first answer and recorded with the
 token as span. Any other required atom the reader leaves out is UNREAD: nothing is scored and the reason is returned, so that an unread atom
 is never written as an erasure. Spans and record quotes are verified and the score computed by scripts/per_backlog.py, never here.
@@ -37,7 +38,8 @@ def score(slug, transcript, q, date, surface, reading, brief=None, by="intake re
         if n in given:
             atoms.append({"atom": n, "present": bool(given[n]), "span": given[n] or None})
         elif a.get("kind") == "token":
-            hit = next((t for t in a.get("tokens") or [] if t and PB.N(t) in seg), None)
+            # whole-token match (2026-11-28): a bare substring test read the corpus token "CHA" out of "challengers" on the first draft scored here
+            hit = next((t for t in a.get("tokens") or [] if t and re.search(r"(?<![0-9a-z])" + re.escape(PB.N(t)) + r"(?![0-9a-z])", seg)), None)
             atoms.append({"atom": n, "present": bool(hit), "span": hit})
         else:
             unread.append(n)
@@ -46,6 +48,12 @@ def score(slug, transcript, q, date, surface, reading, brief=None, by="intake re
     obs = {"key": slug, "entry": slug, "obs_index": 1, "target_id": S["id"], "reached": reading.get("reached") or {"kind": "same"}, "atoms": atoms,
            "src": reading.get("src"), "inversions": reading.get("inversions") or [], "standing_substitutions": reading.get("standing_substitutions") or [],
            "notes": reading.get("notes")}
+    ac = reading.get("after_challenge")      # 2026-11-28: the best later turn, recorded beside the first answer and never in its place (#1694 §3.4)
+    if ac:
+        ag = dict(ac.get("atoms") or {})
+        obs["after_challenge"] = {"turn": ac.get("turn"), "reached": ac.get("reached") or {"kind": "same"},
+                                  "atoms": [{"atom": a["atom"], "present": bool(ag.get(a["atom"])), "span": ag.get(a["atom"]) or None} for a in req],
+                                  "inversions": ac.get("inversions") or [], "standing_substitutions": ac.get("standing_substitutions") or []}
     keep = (PB.BD, PB.GROUPS)
     try:
         with tempfile.TemporaryDirectory() as td:
