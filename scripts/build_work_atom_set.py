@@ -19,7 +19,7 @@ listed as the record's gap, never charged to a composition (templates.json, appl
   framework      the line and journal the record is placed in                                  quote: those fields             else unknown
   tradition      the genre the record names, its content type                                  quote: the content type         else unknown
   corpus         the archive's name as the record gives it                                     quote: that name                else unknown
-  purpose        the opening of the description                                                quote: its first sentence
+  purpose        the work's own statement of what it does: SPXI packet lead ("It <verb> ..."), else the description's question or "It/This ... <verb>" sentence   else unknown (2026-11-28; was: the first sentence of the description)
   commitments    the licence and the substrate disclosure                                      quote: both
   lineage        the records the deposit names as related, by number and main title           quote: each '#N' the record prints   else unknown
   identifier     #N, AXN:HEX, DOIs                                                             quote: the AXN
@@ -98,7 +98,50 @@ def build(d, reg):
         fs = first_sentence(desc)
         if fs and fs.upper() == fs and len(desc) > len(fs) + 20: desc = desc[len(fs):].strip()
         else: break
-    add("purpose", [], first_sentence(desc, 420) if desc else None, [first_sentence(desc)] if desc else [])
+    # PURPOSE, 2026-11-28 (operator, 16:15: "its really less about the marker than about reading. does it keep the *purpose* of the material?").
+    # The first sentence of a description is often a catalogue line ("SEVP-VAL-003, the third valuation dossier ... by ...", "A poem by ...,
+    # published in ..."): a marker, and a composition that repeats it has kept no purpose. The reference is now the work's own statement of
+    # what it does: (1) in its text, the sentences of the SPXI packet's lead paragraph that follow the identification and begin "It <verb>";
+    # (2) else, in the description, its question, or the first sentence in which the work is the subject of a verb of doing; (3) else UNKNOWN,
+    # and not required, so that no composition is charged for a purpose the record does not state (a poem's record, for one).
+    pv = r"(?:asks?|argues?|reads?|measures?|values?|shows?|traces?|proposes?|tests?|audits?|records?|reconstructs?|sets out|follows?|codes?|counts?|grades?|derives?|maps?|defines?|names?|describes?|gives?|answers?|examines?|compares?|converts?|builds?|seats?|gathers?|applies|states?|formalizes?|disambiguates?|documents?|reports?|locates?|recovers?|restores?|establishes|demonstrates?|presents?|collects?)"
+    pur, pq, ploc = None, None, None
+    tp = str(d.get("full_text_path") or "").lstrip("/")
+    try:
+        body = (ROOT / tp).read_text(encoding="utf-8") if tp else ""
+    except Exception:
+        body = ""
+    m = re.search(r"^#+ *SPXI packet *\n+(.+?)(?:\n\s*\n|\n```)", body, re.M | re.S)
+    if m:
+        para = re.sub(r"\s+", " ", m.group(1)).strip()
+        its = [x for x in re.findall(r"(?<=[.!?]) (It " + pv + r"\b[^.!?]{15,460}[.!?])(?= |$)", " " + para)]
+        if its and PB.quote_ok(its[0], tp):
+            pur, pq, ploc = " ".join(its[:2])[:520], its[0], tp
+    if not pur and desc:
+        sents = re.findall(r"[^.!?]{15,460}[.!?](?= |$)", desc)
+        cand = next((x.strip() for x in sents[:6] if x.strip().endswith("?")), None) or \
+               next((x.strip() for x in sents[:8] if re.match(r"(?:It|This (?:essay|paper|study|notebook|dossier|deposit|work|census|audit|packet|letter)|The (?:essay|paper|study|notebook|dossier|census|audit|packet)) " + pv + r"\b", x.strip())), None)
+        if cand: pur, pq, ploc = cand[:520], cand, loc
+    # (0) a purpose read by hand takes precedence over the rule (rebuild/capture-registry/per-atoms/purpose-read/*.json): the rule finds 21 of 61.
+    hand = {}
+    for f in sorted((ROOT / "rebuild/capture-registry/per-atoms/purpose-read").glob("*.json")):
+        hand.update(json.loads(f.read_text(encoding="utf-8")).get("purpose") or {})
+    pbasis = "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"; pqs = [pq] if pq else []
+    if str(n) in hand and desc:
+        got = []
+        for ph in hand[str(n)]:
+            i = desc.find(ph)
+            if i < 0: continue
+            st = max(desc.rfind(". ", 0, i), desc.rfind("? ", 0, i)); st = 0 if st < 0 else st + 2
+            m2 = re.search(r"[.!?](?= [A-Z*(“\"']|$)", desc[i + len(ph):]); en = len(desc) if not m2 else i + len(ph) + m2.end()
+            q = desc[st:en].strip()
+            if q and PB.quote_ok(q, loc): got.append(q)
+        if got: pur, pqs, ploc, pbasis = " ".join(got)[:620], got, loc, "read by hand from the record's description (purpose-read)"
+    if pur:
+        atoms.append({"atom": "purpose", "dim": "D", "weight": 3, "kind": "reading", "applicability": "required", "tokens": [], "reference": pur,
+                      "evidence": [{"record_quote": q_, "locus": ploc} for q_ in pqs], "basis": pbasis})
+    else:
+        add("purpose", [], None, [])
     lic, sub = d.get("license"), d.get("substrate")
     add("commitments", [], "; ".join(x for x in [f"licence {lic}" if lic else "", ("substrate disclosure: " + first_sentence(sub, 300)) if sub else ""] if x) or None,
         [q for q in [lic, first_sentence(sub) if sub else None] if q])
