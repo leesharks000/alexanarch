@@ -306,6 +306,10 @@ def seat_flat(draft, registry, schema):
         else:
             draft["per_dim_pending"] = dict(draft.get("per_dim_pending") or {}, reason="per_reading supplied and not scored: " + _why)
             print("   PER-DIM    per_reading supplied and not scored: " + _why)
+    # per_reading is the intake's input and is consumed here: its spans stand in per_dim (atoms, inversions, standing substitutions,
+    # after_challenge, read.brief). Left on the draft it was refused below as a field outside the schema, so the hook could score a draft
+    # and never seat it (found at the first draft sent through it end to end, 2026-11-28).
+    draft.pop("per_reading", None)
     if not draft.get("per_dim"):
         import datetime as _dt0
         _pend = dict(draft.get("per_dim_pending") or {})

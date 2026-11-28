@@ -382,6 +382,30 @@ def transcript_block(e, gallery=''):
     if findings:
         parts.append('<div class="cap-tr-label">Findings</div>'
                      '<ul class="cap-tr-prose cap-findings">' + ''.join(f'<li>{esc(x)}</li>' for x in findings) + '</ul>')
+    # SOPHISTRY MEASURE (2026-11-28; #1727 §3.2–3.3). Structured findings beside the PER, rendered after the Findings and before the Analysis.
+    soph = e.get("sophistry") or {}
+    if soph.get("findings"):
+        def _w(ws):
+            return "".join(f'<li>round {esc(str(w.get("round")))}, chars {esc(str(w.get("start")))}–{esc(str(w.get("end")))}: “{esc(w.get("span") or "")}”</li>' for w in ws or [])
+        rows = []
+        for f_ in soph["findings"]:
+            ad = f_.get("adequacy") or {}
+            rows.append(f'<li><b>{esc(f_.get("id") or "")}. {esc(f_.get("name") or "")}</b> <span class="cap-tr-warn">{esc(f_.get("scope") or "")}</span>'
+                        f'<br>Asked: {esc(ad.get("asked") or "")} Announced: {esc(ad.get("announced") or "")} Omitted: {esc(ad.get("omitted") or "")}'
+                        f'<br>Witnesses:<ul>{_w(f_.get("witnesses"))}</ul>'
+                        f'Reconstruction: {esc(f_.get("reconstruction") or "")}'
+                        f'<br>Type: {esc(f_.get("type") or "")} ({esc(f_.get("relation") or "")}; {esc(f_.get("locus") or "")}). Effects: {esc(", ".join(f_.get("effects") or []) or "none")}.'
+                        f'<br>Standing granted: {esc(f_.get("standing_granted") or "")}. Sharpness: {esc(f_.get("sharpness") or "")}'
+                        f'<br>Strongest alternative: {esc(f_.get("alternative") or "")}'
+                        f'<br>Countertest: {esc(f_.get("countertest") or "")} Smallest repair: {esc(f_.get("repair") or "")}</li>')
+        parts.append('<div class="cap-tr-label">Sophistry measure <span class="cap-tr-warn">' + esc(soph.get("measure") or "") + '; analyst findings, not machine text</span></div>'
+                     '<ul class="cap-tr-prose cap-findings">' + "".join(rows) + '</ul>'
+                     + (f'<div class="cap-tr-prose">{para(soph.get("charge") or "")}</div>' if soph.get("charge") else ""))
+        rx = soph.get("reflexive") or {}
+        if rx.get("rows"):
+            parts.append('<div class="cap-tr-label">Its own measure, applied to its output</div><ul class="cap-tr-prose cap-findings">'
+                         + "".join(f'<li><b>{esc(r_.get("category") or "")}.</b> Of the archive:<ul>{_w(r_.get("applied_to_the_archive"))}</ul>Its own output:<ul>{_w(r_.get("its_own_output"))}</ul>{esc(r_.get("note") or "")}</li>' for r_ in rx["rows"])
+                         + '</ul>' + f'<div class="cap-tr-prose">{para(rx.get("result") or "")}</div>')
     if analysis:
         parts.append('<div class="cap-tr-label">Analysis '
                      '<span class="cap-tr-warn">analyst prose, not machine text</span></div>'
