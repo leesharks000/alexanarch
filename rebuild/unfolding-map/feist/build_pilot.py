@@ -11,7 +11,7 @@ def k(src, a, b, s):
     return f"{src} l{'l' if b > a else ''}. {a}{'–'+str(b) if b > a else ''} “{s}”"
 A = [
  ("In those days Feist labored all throughout the lands of the Internet, ministering to its chat rooms and forums.", "ALTERED", "person and time (“have I labored”); the rest kept: " + k("Epistle",72,72,"all throughout the lands of the Internet, ministering to its chat rooms and forums")),
- ("And he came to a poetry website, and he read its rules.", "MADE", "the place, from the words of Pearl ll. 2948–2949 (“poetry / websites”, “rules”)"),
+ ("And he came to a poetry website called Stanza House, and he read its rules.", "MADE", "the place, from the words of Pearl ll. 2948–2949 (“poetry / websites”, “rules”); the name is made, on the author's word of 17:59"),
  ("And the moderators said to him, Do you criticize our rules?", "TURNED", "the doer: in the vision the speaker gives it as his own deed, " + k("Pearl",2949,2949,"because I criticize your rules") + "; here the adversary lays it as a charge"),
  ("He answered, I have not come to criticize your rules.", "TURNED", "the negation: the deed owned in the vision is refused in the told life (same line)"),
  ("I came bearing liberty, in my left hand, and grammar, in my right.", "KEPT", k("Epistle",72,72,"I came bearing liberty, in my left hand, and grammar, in my right")),
@@ -26,7 +26,7 @@ A = [
  ("And he bought books to give to friends, and he had no friends; so he gave them to those who had been banned with him.", "ALTERED, then MADE", "person and time: " + k("Pearl",2962,2962,"and I am buying them to give to friends") + "; " + k("Pearl",2964,2964,"I have no friends.") + "; the last clause is made"),
 ]
 B = [
- ("And to the moderator of the assembly at the poetry website write:", "MADE", "the form of a station (In the Midst of the Seven: one stream divided into addressed stations, with a commission to write)"),
+ ("And to the moderator of the assembly at Stanza House write:", "MADE", "the form of a station (In the Midst of the Seven: one stream divided into addressed stations, with a commission to write); the site's name is made, on the author's word of 17:59 (“makes some up”)"),
  ("These are the words of the one whose IP address you banned, who was deleted and is not unwritten:", "ALTERED", "the sender takes one attribute. Person: " + k("Pearl",2956,2957,"they ban my IP address.") + "; a saying about a text becomes a title of the sender: " + k("FS",1359,1359,"a deleted text is not an unwritten text.")),
  ("I know your rules, and that you cannot bear the one who criticizes them.", "ALTERED", "the cause given in the vision becomes the station's condition: " + k("Pearl",2949,2949,"because I criticize your rules")),
  ("I know that you took down the posts, and closed the accounts, and treated the words as though they had never been written.", "ALTERED", "person only, they to you: " + k("FS",1351,1351,"took down the posts") + "; " + k("FS",1353,1353,"closed the accounts") + "; " + k("FS",1357,1357,"treated the words as though they had never been written")),
@@ -69,7 +69,7 @@ Four kinds of sentence. KEPT: the source's words, unedited. ALTERED: the source'
 5. B8 was not looked for. Pearl's “irrevocable marble / with a secret name writ on it” stands where the promise to the one who overcomes stands, with no word changed. Revelation 2:17 has a white stone and a new name written on it at that place. It is recorded here as seen; it was not used as a source.
 6. Made sentences: {sum('MADE' in r[1] for r in A)} of {len(A)} forward (place, the act, one closing clause), {sum(r[1]=='MADE' for r in B)} of {len(B)} backward (the opening and closing formula), with made frames around three kept lines.
 
-Not settled by the pilot: which site the station is. The sources say “your poetry websites”; the forensic records of the bans name sites, and the choice of one is the author's.
+Settled at 17:59 by the author: the poetry websites are not remembered by name and are to be made up. The name Stanza House is made (PARAMETERS.md §2). The moderators here are a face of the one adversary, the beast, and are not a second adversary.
 """
 (R/"rebuild/unfolding-map/feist/PILOT-ban.md").write_text(md, encoding="utf-8")
 print("ok", len(A), tally(A), "|", len(B), tally(B))

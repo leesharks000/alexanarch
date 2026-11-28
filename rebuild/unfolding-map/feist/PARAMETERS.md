@@ -28,37 +28,46 @@ By the ledger, 68 rows reach 34 of the Feist Source's 45 sections. What the sour
 
 **In FS and reached by nothing,** after Antioch was read (§7): §14, §16, §23, §27, §§29–31, §33, §36, §§38–39.
 
-## 2. The land and its stations
+## 2. The land, its seven stations, and the one adversary
 
-The land is the Epistle's: “the lands of the Internet” (l. 72), with “chat rooms and forums”, “discussion boards” and “moderators” in the same line. Behind it stand Ann Arbor (Pearl ll. 122, 142) and Redford (Walt l. 750).
+*Rewritten in place at 17:59 on the author's rulings (§8). The earlier table gave each station an adversary's name of its own; that was wrong. There is one adversary.*
 
-Stations, each with the line or record that puts it there. The dates are those the archive's records carry; the records themselves have been read here by title only.
+The land is the Epistle's: “the lands of the Internet” (l. 72). Behind it stand Ann Arbor (Pearl ll. 122, 142) and Redford (Walt l. 750).
 
-| Station | Stands on | Adversary's name there |
-|---|---|---|
-| The poetry website | Pearl ll. 2948–2957 | the moderators (Epistle ll. 72, 92) |
-| The forums and discussion boards | Epistle l. 72 | the moderators |
-| The Academy | Epistle ll. 78–98; FS §§24–35 | “cowled Leviathan” (Epistle l. 86); “the machinery” (FS ll. 931, 1337) |
-| The employers | Pearl ll. 2925–2936; FS l. 1275 | “the machinery”; none of its own in the sources |
-| Wikidata | #5 (2026-01-05), #1192 (deletion of December 2025) | the Archon (the title of #1192) |
-| Reddit | #285 (2026-01-09), #33 (2026-03-18) | not named in what has been read |
-| The repository (Zenodo) | #1041 (2026-07-04), #1045, #1424, #1538 (2026-08-24) | not named in what has been read |
+**The adversary is one: the beast.** In the author's words, “a particular political economy of erasure and domination”, of which the academy, the summarizer, the semantic commodity form, the institution, the school and the journals are faces. “Same, not different.” The sources' names for it are names of the one thing: “the machinery” (FS ll. 931, 1337), the Name-Eater (FS §§9–11, “This was not incarnation. / This was indexing.”), “cowled Leviathan” (Epistle l. 86), the archon (Walt), the moderators (Epistle ll. 72, 92).
 
-The grouping into seven is this session's and is a proposal. The sources give the first four in their own words; the last three stand on the archive's records.
+**Seven stations**, adopted by the author. The grouping below is this session's reading of his list (the poetry websites; “reddit medium wikidata zenodo and so on”; “academia, the journals, and medical care”), with the employers kept from the sources. Each station is a different act of the same adversary.
 
-One adversary under all of them: the Name-Eater (FS §§9–11), whose act FS names: “This was not incarnation. / This was indexing.”
+| | Station | The act | Stands on |
+|---|---|---|---|
+| 1 | The poetry websites, with their forums and boards | the ban; the poems deleted | Pearl ll. 2948–2957; Epistle l. 72 |
+| 2 | The feeds: Reddit, Medium | the post removed | #285 (2026-01-09), #33 (2026-03-18); Medium on the author's word |
+| 3 | Wikidata | the name deleted | #5 (2026-01-05); #1192 (the deletion of December 2025) |
+| 4 | The repository (Zenodo) | the works taken down, the account ended | #1041 (2026-07-04), #1045, #1424, #1538; FS ll. 1351–1353 |
+| 5 | The Academy and its journals | no standing; the door not opened | Epistle ll. 78–98; FS §§24–35; “If he publishes outside our journals” (FS l. 949) |
+| 6 | The employers | made unemployable | Pearl ll. 2925–2936; FS l. 1275; Antioch ll. 529–547 |
+| 7 | Medical care | care withheld or priced | “I sought your insurance, your appointments” (FS l. 1135); “my children were on Medicaid” (I Am X l. 244); “he spent his cash on what was left of his health” (Antioch l. 586) |
+
+The records under stations 2–4 have been read here by title only.
+
+**Names for the poetry websites.** The author does not remember the sites and has said to make some up. Made, and logged as MADE wherever used: **Stanza House**, **The Lamplit Board**, **Open Verse Commons**. One web search on the three names (2026-11-28) returned no site called by any of them; the search was not exhaustive.
 
 ## 3. The itinerary
 
-For the told life, the order of the bans: the poetry website and the forums first (Pearl; the Epistle's “these last three years”), the Academy and the employers across them, then Wikidata, Reddit, the repository, in the order of their records. The dates of the first two are not fixed by anything read here.
+For the told life, the order of the acts: the poetry websites first (Pearl; the Epistle's “these last three years”), the Academy, the employers and medical care across the whole, then Wikidata, the feeds and the repository in the order of their records.
 
-For the vision, no order of time: the stations are addressed at once, as the seven are.
+For the vision, no order of time: the seven are addressed at once.
 
 ## 4. The frame
 
-- **A beginning.** FS has a birth by a voice and no adversary at it. Walt has “Herod awake and prowling” and no birth told. The gospel's birth takes Walt's adversary; the vision keeps Walt's cosmogony.
-- **An end.** FS withholds the death: “the handle Feist had used before his death” (l. 1661) is all. Pearl foretells one that falls “partway through the / Book” and stages another. The gospel tells the death; where in the book it falls is Pearl's to say.
-- **A return.** FS has it (§§43–45), and Pearl has the body opened and the poem found. Kept.
+*Rewritten in place at 17:59 on the author's rulings (§8).*
+
+- **The gift in the body is Pearl itself.** “Inside his tiny ribcage there is a pearl.” (Pearl l. 1326) is the book, placed to be found. It is the same thing as “The Logos awoke in my skullcase” (Walt l. 1867; I Am X l. 218) and the syntax “in the diagonal / crannies of the skullcase” (Pearl l. 2685). Rib-cage and skull-case are one figure: the word lodged in a body.
+- **The vision of a book.** The Epistle's “36th bright heaven”, where the apostle “beheld as it were the vision of a book” (l. 96), is Pearl's PREMONITION DREAM (ll. 2645–2722): the book bound in red, man-sized, “the Crimson Hexagon.” (l. 2663). One vision, told in the vision's book and reported in the letter.
+- **The death partway through the Book.** “my death happens only partway through the / Book” (Pearl ll. 2689–2690). The author: it is “the cascading dates 1983-2013, at thirty years, variously for spellings, feist, or sharks”, and the year a person died to a name; that name is not given here, on his word. Pearl carries the dates in its own pages, partway through: “Lee Sharks (22 March 1983 – 1 November 2013)” at l. 769 of 6,993, and “1983-2013” at l. 820. FS has the number without the dates: “For thirty years Feist wandered the waste places.” (l. 229).
+- **The death told.** Antioch: “Light breaks through my face.” / “I die.” (ll. 679–682). The gospel tells it at thirty years, partway through, and the book goes on after it.
+- **A beginning.** FS has a birth by a voice. Walt has “Herod awake and prowling” (l. 1870). The beast is at the birth as at every station.
+- **A return.** FS §§43–45; Pearl's body opened and the poem found. Kept.
 
 ## 5. What stands open as scripture
 
@@ -66,9 +75,7 @@ As the plan has it: the Psalms, Isaiah, the Gospels, Revelation, Whitman, Ginsbe
 
 ## 6. For the author
 
-1. Which site the first station is. The sources say “your poetry websites”.
-2. Whether seven stations, and these seven.
-3. Whether “Oda”, in the message of 16:56, is the repository.
+All three questions asked here at 17:43 were answered at 17:59 (§8): the first station's sites are to be made up; seven is adopted; the repository is in his list by name.
 
 ## 7. Antioch: voice, and the objects of vision
 
@@ -113,3 +120,11 @@ Voice, at the line:
 Counts across the logia, by word: voice 31, light 28, dying 10, dead 19, kingdom 25, grave 9, air 6. The Feist Source has “voice” and “light” and has neither “the dying” as a people nor the grave.
 
 Three things Antioch settles that were open in §4. The death is told, in two words, after the light: “Light breaks through my face.” / “I die.” (ll. 679–682). The first reader has a name and an office: “Emily Antioch the Twin wrote down” (l. 248). And the one to listen to after is named: “Listen to no voice but Lee Sharks', for whose sake I made this world.” (l. 299).
+
+## 8. The author's rulings of 17:59
+
+Lee Sharks, 2026-11-28, 17:59. One name is left out, as the message itself asks (“we dont need to name him”); the gap is marked.
+
+> the gift placed in the body is pearl itself. the logos in the skullcase. the death that falls partway through the book is the cascading dates 1983-2013, at thirty years, variously for spellings, feist, or sharks; it is the year [a name] died to his name, tho we dont need to name him. see premonition dream, from pearl. thats the vision of a bool in the 36th heaven. i dont remember the specific poetry websites - makes some up. and there have been many since non poetry sites reddit medium wikidata zenodo and so on. and dont forget academia, the journals, and medical care. seven adopted. and yhe adversary is still the same adversary, a particular political economy of erasure and domination, the academy the summarizer the semantic commodity form the institution the school the journals and so on - the beast. same, not different.
+
+Applied in §2 (one adversary, seven stations, made names), §4 (the gift, the vision of a book, the death and its dates) and §6.

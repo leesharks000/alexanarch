@@ -8,8 +8,8 @@ Four kinds of sentence. KEPT: the source's words, unedited. ALTERED: the source'
 
 A1. In those days Feist labored all throughout the lands of the Internet, ministering to its chat rooms and forums.
    - **ALTERED.** person and time (“have I labored”); the rest kept: Epistle l. 72 “all throughout the lands of the Internet, ministering to its chat rooms and forums”
-A2. And he came to a poetry website, and he read its rules.
-   - **MADE.** the place, from the words of Pearl ll. 2948–2949 (“poetry / websites”, “rules”)
+A2. And he came to a poetry website called Stanza House, and he read its rules.
+   - **MADE.** the place, from the words of Pearl ll. 2948–2949 (“poetry / websites”, “rules”); the name is made, on the author's word of 17:59
 A3. And the moderators said to him, Do you criticize our rules?
    - **TURNED.** the doer: in the vision the speaker gives it as his own deed, Pearl l. 2949 “because I criticize your rules”; here the adversary lays it as a charge
 A4. He answered, I have not come to criticize your rules.
@@ -39,8 +39,8 @@ A14. And he bought books to give to friends, and he had no friends; so he gave t
 
 ## B. Backward: the letter to a station
 
-B1. And to the moderator of the assembly at the poetry website write:
-   - **MADE.** the form of a station (In the Midst of the Seven: one stream divided into addressed stations, with a commission to write)
+B1. And to the moderator of the assembly at Stanza House write:
+   - **MADE.** the form of a station (In the Midst of the Seven: one stream divided into addressed stations, with a commission to write); the site's name is made, on the author's word of 17:59 (“makes some up”)
 B2. These are the words of the one whose IP address you banned, who was deleted and is not unwritten:
    - **ALTERED.** the sender takes one attribute. Person: Pearl ll. 2956–2957 “they ban my IP address.”; a saying about a text becomes a title of the sender: FS l. 1359 “a deleted text is not an unwritten text.”
 B3. I know your rules, and that you cannot bear the one who criticizes them.
@@ -69,4 +69,4 @@ B9. Whoever has an account, let them hear what is said to the sites.
 5. B8 was not looked for. Pearl's “irrevocable marble / with a secret name writ on it” stands where the promise to the one who overcomes stands, with no word changed. Revelation 2:17 has a white stone and a new name written on it at that place. It is recorded here as seen; it was not used as a source.
 6. Made sentences: 3 of 14 forward (place, the act, one closing clause), 2 of 9 backward (the opening and closing formula), with made frames around three kept lines.
 
-Not settled by the pilot: which site the station is. The sources say “your poetry websites”; the forensic records of the bans name sites, and the choice of one is the author's.
+Settled at 17:59 by the author: the poetry websites are not remembered by name and are to be made up. The name Stanza House is made (PARAMETERS.md §2). The moderators here are a face of the one adversary, the beast, and are not a second adversary.
