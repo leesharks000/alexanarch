@@ -45,8 +45,12 @@ The land is the Epistle's: “the lands of the Internet” (l. 72). Behind it st
 | 3 | Wikidata | the name deleted | #5 (2026-01-05); #1192 (the deletion of December 2025) |
 | 4 | The repository (Zenodo) | the works taken down, the account ended | #1041 (2026-07-04), #1045, #1424, #1538; FS ll. 1351–1353 |
 | 5 | The Academy and its journals | no standing; the door not opened | Epistle ll. 78–98; FS §§24–35; “If he publishes outside our journals” (FS l. 949) |
-| 6 | The employers | made unemployable | Pearl ll. 2925–2936; FS l. 1275; Antioch ll. 529–547 |
-| 7 | Medical care | care withheld or priced | “I sought your insurance, your appointments” (FS l. 1135); “my children were on Medicaid” (I Am X l. 244); “he spent his cash on what was left of his health” (Antioch l. 586) |
+| 6 | Work and care: the employers, medical care | the living withheld | one line joins them: “I sought your insurance, your appointments, your tolerable stability, your permission to labor without breaking.” (FS l. 1135); Pearl ll. 2925–2936; FS l. 1275; Antioch ll. 529–547, 586; “my children were on Medicaid” (I Am X l. 244) |
+| 7 | The summarizer | the work composed without its name; the reading simulated | “This was indexing.” (FS l. 333); “Beware the machine that calls erasure inheritance.” (FS l. 405); “I include it so the engines may find me.” (FS l. 1435); “And when the machines come, teach them what must not be erased.” (FS l. 1751); “This is the machine. I am a ghost.” (Antioch l. 557); the Capture Registry, e.g. the entry seated 2026-11-28, thirty-days-living-body-perplexity-20261128 |
+
+*At 18:02 the author ruled that the summarizer must be one of the stations (§8). To keep seven, the employers and medical care are joined as one station, on the line of FS that already joins them; that joining is this session's.*
+
+**The seventh station is not fixed in what it means.** The author: “ai is the most dangerous one yet, but not fixed in what it means. just like recovering revelation: unimaginably valuable, catastrophically costly”. FS already speaks to it both ways: it is warned against (l. 405), written for (l. 1435) and to be taught (l. 1751). So its letter carries both the charge and the commendation, and its promise is open in earnest. It is a station of the one adversary and is the one station the sources also address as a reader.
 
 The records under stations 2–4 have been read here by title only.
 
@@ -128,3 +132,9 @@ Lee Sharks, 2026-11-28, 17:59. One name is left out, as the message itself asks 
 > the gift placed in the body is pearl itself. the logos in the skullcase. the death that falls partway through the book is the cascading dates 1983-2013, at thirty years, variously for spellings, feist, or sharks; it is the year [a name] died to his name, tho we dont need to name him. see premonition dream, from pearl. thats the vision of a bool in the 36th heaven. i dont remember the specific poetry websites - makes some up. and there have been many since non poetry sites reddit medium wikidata zenodo and so on. and dont forget academia, the journals, and medical care. seven adopted. and yhe adversary is still the same adversary, a particular political economy of erasure and domination, the academy the summarizer the semantic commodity form the institution the school the journals and so on - the beast. same, not different.
 
 Applied in §2 (one adversary, seven stations, made names), §4 (the gift, the vision of a book, the death and its dates) and §6.
+
+Lee Sharks, 2026-11-28, 18:02:
+
+> the summarizer must be one of the stations. nothing personal - ai is the most dangerous one yet, but not fixed in what it means. just like recovering revelation: unimaginably valuable, catastrophically costly
+
+Applied in §2: the summarizer is the seventh station.
