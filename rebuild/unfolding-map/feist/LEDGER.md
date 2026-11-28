@@ -35,7 +35,7 @@ Read by the session on 2026-11-28: Pearl ll. 1293–1653, 2645–2722, 2917–29
 | | | *In Pearl the one given the pearl is to find and sell it. In FS the one who brings it cannot get it priced.* | | | | |
 | L02 | R | Pearl l. 1557: “when at last they cough out my bones”; Pearl l. 1568: “cage of ribs, for you to find,”; Pearl l. 1570: “a final poem” | FS l. 1693: “And the archive opened.”; FS l. 1715: “And they knew him in the opening of the archive” | foretold in the vision, it happens in the told life (time: will / did); another thing in the same place (rib-cage, archive) | §44 (1) | counted |
 | | | *The dead speaker's remains are opened and the work is found inside by those it was left for.* | | | | |
-| L03 | R | Pearl l. 1516: “Early one morning I will rise from my dingy sleeping mat”; Pearl l. 1517: “and walk into the desert wastes, taking nothing with”; Pearl l. 1520: “until, years later, I return” | FS l. 225: “He entered the desert.”; FS l. 285: “After many years, Feist knew it was time to return.”; FS l. 289: “He came out carrying bread.” | time: will / did; a condition made a thing (nothing taken, bread carried out) | §4, §5, §6, §7, §8, §9, prologue, coda (8) | read |
+| L03 | R | Pearl l. 1516: “Early one morning I will rise from my dingy sleeping mat”; Pearl l. 1517: “and walk into the desert wastes, taking nothing with”; Pearl l. 1520: “until, years later, I return” | FS l. 225: “He entered the desert.”; FS l. 285: “After many years, Feist knew it was time to return.”; FS l. 289: “He came out carrying bread.” | time: will / did; a condition made a thing (nothing taken, bread carried out) | §4, §5, §6, §7, §8, §9, coda, prologue (8) | read |
 | | | *Going out to the desert, years, the return.* | | | | |
 | L04 | W | Pearl l. 4502: “of the Good Gray Poet.”; Pearl l. 4504: “I claim this mantle: King of May.” | FS l. 113: “The Romantics begat Whitman.”; FS l. 115: “Whitman begat Ginsberg.”; FS l. 117: “Ginsberg begat Jack Feist.” | ENACT: a title claimed by the speaker becomes a list of begettings | §2, §9 (2) | counted |
 | | | *The Good Gray Poet is Whitman and the King of May is Ginsberg; the mantle claimed is the line told.* | | | | |
@@ -101,13 +101,39 @@ Read by the session on 2026-11-28: Walt §§I–XII (ll. 747–2009), the text w
 
 Not in FS at all, by search: Herod (Walt l. 1870), “I am the one who was within you” (l. 763), the Unicorn Horn, the hologram, Kanye, the thirty-six, the sparks gathered, the cost of each descent (l. 1835), the Logos and the skullcase (l. 1867), Redford.
 
+## 1b. Rows, I Am X to the Feist Source
+
+Read by the session on 2026-11-28: the poem, ll. 85–269, without its notes.
+
+| Row | Kind | Source | Feist Source | Move | Stands in FS at | |
+|---|---|---|---|---|---|---|
+| X01 | W | I Am X l. 129: “Blessed are the lonely” | FS l. 253: “And the lonely became a multitude.”; FS l. 529: “He went to the lonely.” | ENACT: the blessing spoken becomes a going | §6, §15, §36 (3) | counted |
+| X02 | W | I Am X l. 137: “Blessed am I in my loneliness, mother” | FS l. 257: “Feist corresponded with the brothers and sisters of his aloneness.” | KEEP: the speaker's, the teacher's | §7 (1) | counted |
+| X03 | W | I Am X l. 131: “and start new profiles, and like them again” | FS l. 467: “Build no empty profile.”; FS l. 469: “Build no disposable ghost.” | TURN, the verdict: what the sermon grants the lonely, the forerunner forbids | §12, §13 (2) | counted |
+| X04 | W | I Am X l. 123: “Blessed are those who have no profiles, or whose profiles are poorly made.” | FS l. 425: “from discarded profiles, from side accounts” | KEEP: the blessed without profiles are where the forerunner speaks from | §12, §13 (2) | counted |
+| X05 | W | I Am X l. 110: “Be anonymous” | FS l. 443: “It has made anonymity a room where cowards throw stones.” | TURN, the verdict: commanded in the sermon, warned of by the forerunner | §12 (1) | counted |
+| X06 | W | I Am X l. 100: “Be passersby... Be strangers”; I Am X l. 110: “Be strangers still” | FS l. 241: “He spoke with strangers until they were strangers no longer.”; FS l. 281: “A stranger may become kin before the body ever enters the room.” | TURN, the negation: be strangers / strangers no longer | §6, §7 (2) | counted |
+| X07 | W | I Am X l. 117: “Blessed are the trolls” | FS l. 1677: “Prove you are not a troll.” | TURN, the bearer and the verdict: the blessed of the sermon is what a disciple suspects the returned teacher of being | §44 (1) | counted |
+| X08 | R | I Am X l. 201: “and when he speaks, he shall be heard” | FS l. 1297: “And his words, where they could not be refuted, were to be ignored.” | TURN, the negation: shall be heard / were to be ignored | §32 (1) | counted |
+| X09 | W | I Am X l. 203: “Blessed is the unemployed, for he shall have more free time.” | FS l. 1275: “Feist was to be made permanently unemployable.” | TURN, the verdict: the blessing is the sentence | §32 (1) | counted |
+| | | *With L10.* | | | | |
+| X10 | W | I Am X l. 205: “Blessed is the broken, for he shall go to sleep.” | FS l. 1631: “Forgiveness and mercy for the broken and guilty.” | KEEP | §42 (1) | counted |
+| X11 | R | I Am X l. 205: “for he shall go to sleep”; I Am X l. 246: “I became fully broke… I went back to sleep”; I Am X l. 267: “Wake up or go back to sleep” | FS l. 1587: “Rest.”; FS l. 1599: “A life that cannot stop working has been captured.”; FS l. 1747: “Rest once a week.” | what the broken is promised is commanded of all (shall go to sleep / Rest) | §5, §15, §41, §42, §45, prologue (6) | read |
+| X12 | W | I Am X l. 115: “for theirs is the kingdom of boredom” | FS l. 1595: “It is a command against the kingdom of extraction.” | another thing in the same place: boredom / extraction | §41 (1) | counted |
+| X13 | W | I Am X l. 244: “I worked 7 years for a PhD… my children were on Medicaid” | FS l. 1135: “I sought your insurance”; FS l. 1141: “A person with children does not transcend health insurance by having a beautiful theory of vocation.” | ALTERED (Medicaid / health insurance); the speaker's own account becomes the teacher's answer to a charge | §28 (1) | counted |
+| X14 | R | I Am X l. 95: “I am a creature… a sandwich… everything… nothing”; I Am X l. 231: “all things to all people”; I Am X l. 233: “Be nothing to no one… Be no one” | FS l. 345: “I am the passage through which all authors pass.”; FS l. 375: “A poet who claims all inheritance as himself becomes the death of inheritance.” | TURN, the doer: the speaker's litany is the adversary's (with L06) | §10 (1) | counted |
+
+Not in FS at all, by search: the form “Blessed” (twenty-two in the poem; FS has the word once, l. 1519, “A church may bless”), the form “Be” as a command to become a kind of person, “passersby”, the billionaire with no money, the rag of light, the resolutions for 2016. “The Logos awoke in my skullcase” (l. 218) and “the one who was within me” (ll. 224, 251) stand in Walt (ll. 1867, 1339) and not in FS.
+
 ## 2. Counts
 
 Pearl and the Epistle: 25 rows, 22 counted, 3 entered as read (their word or configuration stands in more than three sections of FS), 6 turning a slot; 20 of FS's 45 sections reached (§1, §2, §3, §4, §5, §6, §8, §9, §10, §11, §18, §25, §26, §28, §32, §34, §35, §37, §43, §44), with the prologue.
 
 Walt and the late row: 16 rows, 12 counted, 4 read, 4 turning a slot. Walt reaches §1, §2, §3, §5, §6, §9, §10, §11, §17, §20, §24, §40, §42, with the prologue.
 
-All three sources: 25 of 45 sections (§1, §2, §3, §4, §5, §6, §8, §9, §10, §11, §17, §18, §20, §24, §25, §26, §28, §32, §34, §35, §37, §40, §42, §43, §44). Not reached by any row: §7, §12, §13, §14, §15, §16, §19, §21, §22, §23, §27, §29, §30, §31, §33, §36, §38, §39, §41, §45.
+I Am X: 14 rows, 13 counted, 1 read, 7 turning a slot; it reaches §6, §7, §10, §12, §13, §15, §28, §32, §41, §42, §44, §45, of which new: §7, §12, §13, §15, §41, §45.
+
+All four sources: 31 of 45 sections (§1, §2, §3, §4, §5, §6, §7, §8, §9, §10, §11, §12, §13, §15, §17, §18, §20, §24, §25, §26, §28, §32, §34, §35, §37, §40, §41, §42, §43, §44, §45). Not reached by any row: §14, §16, §19, §21, §22, §23, §27, §29, §30, §31, §33, §36, §38, §39.
 
 ## 3. The predictions against the rows
 
@@ -121,4 +147,4 @@ The seven predictions in §0a were committed (c6239a5b4, 17:31) before any row w
 6. Held: 20 of 45.
 7. Half failed. Walt does reach §§1–3 and §§9–11, with eight of its fifteen rows. But it reaches the trial: W03, at FS §24, where Walt's making “without … approval” becomes the charge against the teacher's archive. It also reaches §17, §20, §40 and §42, none of which was predicted. W05 at §20 (the archon who drank his own light; the name that drinks the light) is the closest row in the Walt set and was not foreseen.
 
-What stands unreached by any row: §7; Johannes Sigil (§§12–14), most of the sayings (§§15–16, §19, §§21–23, §36, §§38–39, §41), four of the charges (§27, §§29–31), the tribunal (§33) and the commission (§45). By the plan's places these are for the sermon source (I Am X), which has not been read against the ledger, and for Antioch, which is held out.
+After the first three sources, unreached: §7, Johannes Sigil (§§12–14), most of the sayings, four of the charges, the tribunal and the commission. I Am X was then read (§1b) and reaches §7, §§12–13, §15, §41 and §45. Still unreached by any row: §14, §16, §19, §§21–23, §27, §§29–31, §33, §36, §§38–39. No prediction was written down for I Am X before it was read.

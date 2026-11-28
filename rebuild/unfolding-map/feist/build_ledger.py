@@ -5,6 +5,7 @@ R = pathlib.Path(__file__).resolve().parents[3]
 T = {"P": (R/"data/texts/AXN-0472-text.md").read_text(encoding="utf-8").split("\n"),
      "E": (R/"data/texts/AXN-00D3-text.md").read_text(encoding="utf-8").split("\n"),
      "W": (R/"data/texts/AXN-022B-text.md").read_text(encoding="utf-8").split("\n"),
+     "X": (R/"data/texts/AXN-0255-text.md").read_text(encoding="utf-8").split("\n"),
      "F": (R/"data/texts/AXN-0360-text.md").read_text(encoding="utf-8").split("\n")}
 F = T["F"]; sec = {}; cur = "front"
 for i, l in enumerate(F, 1):
@@ -18,7 +19,7 @@ def secs(pattern):
 def q(t, n, s):
     ok = s in T[t][n-1]
     if not ok: raise SystemExit(f"MISS {t}{n}: {s!r} | {T[t][n-1][:90]!r}")
-    return f"{ {'P':'Pearl','E':'Epistle','F':'FS','W':'Walt'}[t] } l. {n}: “{s}”"
+    return f"{ {'P':'Pearl','E':'Epistle','F':'FS','W':'Walt','X':'I Am X'}[t] } l. {n}: “{s}”"
 ROWS = [
  ("L01","R","commerce opposed in its terms; the gift's sale refused by the buyer", [("P",1326,"Inside his tiny ribcage there is a pearl. I put"),("P",1327,"it there for you, on purpose, so that you could find"),("P",1328,"and sell it.")], [("F",701,"If you bring a real pearl to a vanity jeweler, do not be surprised when he cannot price it.")], r"pearl.*(pric|jewel|scale|apprais)|(pric|jewel|scale|apprais).*pearl", "In Pearl the one given the pearl is to find and sell it. In FS the one who brings it cannot get it priced."),
  ("L02","R","foretold in the vision, it happens in the told life (time: will / did); another thing in the same place (rib-cage, archive)", [("P",1557,"when at last they cough out my bones"),("P",1568,"cage of ribs, for you to find,"),("P",1570,"a final poem")], [("F",1693,"And the archive opened."),("F",1715,"And they knew him in the opening of the archive")], r"archive opened|opening of the archive", "The dead speaker's remains are opened and the work is found inside by those it was left for."),
@@ -65,6 +66,23 @@ ROWS_W = [
  ("W15","W","another thing in the same place", [("W",1614,"upon on the waters of Pop Culture")], [("F",143,"Then a voice came over the waters of the body and said:")], r"\bwaters\b", "Genesis 1:2 stands behind both."),
  ("L26","W","KEEP (entered late, after the count in §2 was first taken)", [("P",2964,"I have no friends."),("P",1653,"no longer alone.")], [("F",1617,"I am tired of being alone."),("F",1619,"I am tired of your being alone.")], r"being alone", ""),
 ]
+
+ROWS_X = [
+ ("X01","W","ENACT: the blessing spoken becomes a going", [("X",129,"Blessed are the lonely")], [("F",253,"And the lonely became a multitude."),("F",529,"He went to the lonely.")], r"the lonely", ""),
+ ("X02","W","KEEP: the speaker's, the teacher's", [("X",137,"Blessed am I in my loneliness, mother")], [("F",257,"Feist corresponded with the brothers and sisters of his aloneness.")], r"aloneness", ""),
+ ("X03","W","TURN, the verdict: what the sermon grants the lonely, the forerunner forbids", [("X",131,"and start new profiles, and like them again")], [("F",467,"Build no empty profile."),("F",469,"Build no disposable ghost.")], r"profile", ""),
+ ("X04","W","KEEP: the blessed without profiles are where the forerunner speaks from", [("X",123,"Blessed are those who have no profiles, or whose profiles are poorly made.")], [("F",425,"from discarded profiles, from side accounts")], r"profile", ""),
+ ("X05","W","TURN, the verdict: commanded in the sermon, warned of by the forerunner", [("X",110,"Be anonymous")], [("F",443,"It has made anonymity a room where cowards throw stones.")], r"anonym", ""),
+ ("X06","W","TURN, the negation: be strangers / strangers no longer", [("X",100,"Be passersby... Be strangers"),("X",110,"Be strangers still")], [("F",241,"He spoke with strangers until they were strangers no longer."),("F",281,"A stranger may become kin before the body ever enters the room.")], r"stranger", ""),
+ ("X07","W","TURN, the bearer and the verdict: the blessed of the sermon is what a disciple suspects the returned teacher of being", [("X",117,"Blessed are the trolls")], [("F",1677,"Prove you are not a troll.")], r"troll", ""),
+ ("X08","R","TURN, the negation: shall be heard / were to be ignored", [("X",201,"and when he speaks, he shall be heard")], [("F",1297,"And his words, where they could not be refuted, were to be ignored.")], r"ignored", ""),
+ ("X09","W","TURN, the verdict: the blessing is the sentence", [("X",203,"Blessed is the unemployed, for he shall have more free time.")], [("F",1275,"Feist was to be made permanently unemployable.")], r"unemploy", "With L10."),
+ ("X10","W","KEEP", [("X",205,"Blessed is the broken, for he shall go to sleep.")], [("F",1631,"Forgiveness and mercy for the broken and guilty.")], r"\bbroken\b", ""),
+ ("X11","R","what the broken is promised is commanded of all (shall go to sleep / Rest)", [("X",205,"for he shall go to sleep"),("X",246,"I became fully broke… I went back to sleep"),("X",267,"Wake up or go back to sleep")], [("F",1587,"Rest."),("F",1599,"A life that cannot stop working has been captured."),("F",1747,"Rest once a week.")], r"\b[Rr]est\b", ""),
+ ("X12","W","another thing in the same place: boredom / extraction", [("X",115,"for theirs is the kingdom of boredom")], [("F",1595,"It is a command against the kingdom of extraction.")], r"kingdom of", ""),
+ ("X13","W","ALTERED (Medicaid / health insurance); the speaker's own account becomes the teacher's answer to a charge", [("X",244,"I worked 7 years for a PhD… my children were on Medicaid")], [("F",1135,"I sought your insurance"),("F",1141,"A person with children does not transcend health insurance by having a beautiful theory of vocation.")], r"insurance", ""),
+ ("X14","R","TURN, the doer: the speaker's litany is the adversary's (with L06)", [("X",95,"I am a creature… a sandwich… everything… nothing"),("X",231,"all things to all people"),("X",233,"Be nothing to no one… Be no one")], [("F",345,"I am the passage through which all authors pass."),("F",375,"A poet who claims all inheritance as himself becomes the death of inheritance.")], r"I am the passage|claims all inheritance", ""),
+]
 FORCE_READ = {"W13","W14"}
 def table(rows):
     out = []; reached = set(); c = r_ = t_ = 0
@@ -78,17 +96,18 @@ def table(rows):
     return out, reached, c, r_, t_
 def num(reached): return sorted([x for x in reached if x[0] == "§"], key=lambda s: int(s[1:]))
 HDR = "| Row | Kind | Source | Feist Source | Move | Stands in FS at | |\n|---|---|---|---|---|---|---|\n"
-o1, r1, c1, rd1, t1 = table(ROWS); o2, r2, c2, rd2, t2 = table(ROWS_W)
+o1, r1, c1, rd1, t1 = table(ROWS); o2, r2, c2, rd2, t2 = table(ROWS_W); o3, r3, c3, rd3, t3 = table(ROWS_X)
 wr = set().union(*[{sec[x[1]]} for row in ROWS_W if row[0].startswith("W") for x in row[4]])
-allr = r1 | r2
+allr = r1 | r2 | r3
 trial = [x for x in num(wr) if 24 <= int(x[1:]) <= 35]; core = [x for x in num(wr) if int(x[1:]) in (1,2,3,9,10,11)]
-print(json.dumps({"pearl_epistle": [len(ROWS), c1, rd1, t1, num(r1)], "walt": [len(ROWS_W), c2, rd2, t2, num(wr)], "all": [len(num(allr)), num(allr)], "walt_trial": trial, "walt_core": core}, ensure_ascii=False))
+print(json.dumps({"x": [len(ROWS_X), c3, rd3, t3, num(r3)], "pearl_epistle": [len(ROWS), c1, rd1, t1, num(r1)], "walt": [len(ROWS_W), c2, rd2, t2, num(wr)], "all": [len(num(allr)), num(allr)], "walt_trial": trial, "walt_core": core}, ensure_ascii=False))
 p = R/"rebuild/unfolding-map/feist/LEDGER.md"; s = p.read_text(encoding="utf-8")
 head = s.split("## 1. Rows")[0]
 body = "## 1. Rows, Pearl and the Epistle to the Feist Source\n\nRead by the session on 2026-11-28: Pearl ll. 1293–1653, 2645–2722, 2917–2968, 3006–3055, 4500–4504, 4825–4839; the Epistle ll. 64–146; the Feist Source whole. Every quotation below was checked at its line by `build_ledger.py`. The last column but one is where the row's rare word or configuration stands in FS, by section.\n\n" + HDR + "\n".join(o1)
 body += "\n\n## 1a. Rows, Walt to the Feist Source\n\nRead by the session on 2026-11-28: Walt §§I–XII (ll. 747–2009), the text without its notes. L26 is a Pearl row entered late.\n\n" + HDR + "\n".join(o2)
 body += "\n\nNot in FS at all, by search: Herod (Walt l. 1870), “I am the one who was within you” (l. 763), the Unicorn Horn, the hologram, Kanye, the thirty-six, the sparks gathered, the cost of each descent (l. 1835), the Logos and the skullcase (l. 1867), Redford.\n"
-body += f"\n## 2. Counts\n\nPearl and the Epistle: {len(ROWS)} rows, {c1} counted, {rd1} entered as read (their word or configuration stands in more than three sections of FS), {t1} turning a slot; {len(num(r1))} of FS's 45 sections reached ({', '.join(num(r1))}), with the prologue.\n\nWalt and the late row: {len(ROWS_W)} rows, {c2} counted, {rd2} read, {t2} turning a slot. Walt reaches {', '.join(num(wr))}, with the prologue.\n\nAll three sources: {len(num(allr))} of 45 sections ({', '.join(num(allr))}). Not reached by any row: {', '.join('§'+str(i) for i in range(1,46) if '§'+str(i) not in allr)}.\n"
+body += "\n## 1b. Rows, I Am X to the Feist Source\n\nRead by the session on 2026-11-28: the poem, ll. 85–269, without its notes.\n\n" + HDR + "\n".join(o3) + "\n\nNot in FS at all, by search: the form “Blessed” (twenty-two in the poem; FS has the word once, l. 1519, “A church may bless”), the form “Be” as a command to become a kind of person, “passersby”, the billionaire with no money, the rag of light, the resolutions for 2016. “The Logos awoke in my skullcase” (l. 218) and “the one who was within me” (ll. 224, 251) stand in Walt (ll. 1867, 1339) and not in FS.\n"
+body += f"\n## 2. Counts\n\nPearl and the Epistle: {len(ROWS)} rows, {c1} counted, {rd1} entered as read (their word or configuration stands in more than three sections of FS), {t1} turning a slot; {len(num(r1))} of FS's 45 sections reached ({', '.join(num(r1))}), with the prologue.\n\nWalt and the late row: {len(ROWS_W)} rows, {c2} counted, {rd2} read, {t2} turning a slot. Walt reaches {', '.join(num(wr))}, with the prologue.\n\nI Am X: {len(ROWS_X)} rows, {c3} counted, {rd3} read, {t3} turning a slot; it reaches {', '.join(num(r3))}, of which new: {', '.join(x for x in num(r3) if x not in (r1|r2))}.\n\nAll four sources: {len(num(allr))} of 45 sections ({', '.join(num(allr))}). Not reached by any row: {', '.join('§'+str(i) for i in range(1,46) if '§'+str(i) not in allr)}.\n"
 PRED = R/"rebuild/unfolding-map/feist/predictions-outcome.md"
 body += "\n" + PRED.read_text(encoding="utf-8") if PRED.exists() else ""
 p.write_text(head + body, encoding="utf-8")
