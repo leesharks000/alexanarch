@@ -16,7 +16,7 @@ Bearing on the files. The ledger and the sentence log (KEPT, ALTERED, TURNED, MA
 
 ## 1. The second residue: what no row uses
 
-By the ledger, 55 rows reach 31 of the Feist Source's 45 sections. What the sources hold that the Feist Source does not take:
+By the ledger, 68 rows reach 34 of the Feist Source's 45 sections. What the sources hold that the Feist Source does not take:
 
 **Pearl.** The website in heaven and its members (ll. 1299–1337). The gift placed in the body to be found (ll. 1326–1330, 1557–1570): FS has a pearl that cannot be priced and an archive that opens, and no body. The death that “happens only partway through the / Book” (l. 2689). The book “bound in / sumptuous red leather”, the tree of life, the light to type by (ll. 2659–2722). The staged death and the comeback (ll. 4833–4839). Ann Arbor.
 
@@ -26,7 +26,7 @@ By the ledger, 55 rows reach 31 of the Feist Source's 45 sections. What the sour
 
 **I Am X.** Its three forms entire: twenty-two “Blessed”, thirty “Be”, forty-two “I am”. FS has none of the three as a form. The rows from I Am X are fourteen and seven of them turn: the sermon and the told life disagree about the profile, the anonymous, the troll, the stranger, and whether the malcontent is heard.
 
-**In FS and reached by nothing:** §14, §16, §19, §§21–23, §27, §§29–31, §33, §36, §§38–39. These are FS's own, or Antioch's; Antioch stays shut until the run is checked.
+**In FS and reached by nothing,** after Antioch was read (§7): §14, §16, §23, §27, §§29–31, §33, §36, §§38–39.
 
 ## 2. The land and its stations
 
@@ -69,3 +69,47 @@ As the plan has it: the Psalms, Isaiah, the Gospels, Revelation, Whitman, Ginsbe
 1. Which site the first station is. The sources say “your poetry websites”.
 2. Whether seven stations, and these seven.
 3. Whether “Oda”, in the message of 16:56, is the repository.
+
+## 7. Antioch: voice, and the objects of vision
+
+Lee Sharks, 2026-11-28, 17:50:
+
+> note that for voice and vision objects, antioch is the strongest, least campy source
+
+Antioch was read whole by the session on this note (the logia, ll. 248–692). What follows from it, as the session takes it:
+
+1. **Antioch is a source, and no longer the check.** The plan held it out, in the place of Thomas, to be opened only after the run. It is open now. Nothing in this session can stand as a blind check on the run after this; the ledger says where the rows from it begin (§1c).
+2. **The objects of the vision come from Antioch.** Walt keeps its place for structure: the cosmogony, the adversary's making, the descents, the final promise. Its furniture (the thirty-six, the planets, the Unicorn Horn) is let go, as How to Write Matthew has it of furniture; its rare words are kept.
+3. **Voice is set from Antioch first.** The Feist Function still runs last, and its parameters are to be read off Antioch's logia; they are not taken from the function's defaults.
+
+Objects, each at its line:
+
+- “sees a vast shape on the horizon” (l. 279)
+- “then burning moons would rain down and crush you” (l. 322)
+- “The kingdom is like a microorganism.” (l. 357)
+- “They have raised a structure of moths.” (l. 424)
+- “light from dead stars, skittering Milky Ways” (l. 413)
+- “Who could see an empty grave and not fill it up with light?” (l. 483)
+- “The kingdom of literature is like the black box on a plane.” (l. 485)
+- “They searched the whole house for the killer while he crouched in the rafters.” (l. 581)
+- “keep wilted violets in their mouths, and degrees caged in their teeth” (l. 590)
+- “the smaller words inside them are written in pure light” (l. 603)
+- “The kingdom is like a bicycle embedded in a tree.” (l. 635)
+- “I will tear apart this dollar, and no one will be able to save it.” (l. 567)
+- “You are the doorway to the future. I am the miracle pounce.” (l. 394)
+- “For there is a single voice in the grave: it sings with a thousand whispers.” (l. 352)
+- “Light breaks through my face.” (l. 679)
+
+Voice, at the line:
+
+- “These are the secret words the living Jack Feist spoke and Emily Antioch the Twin wrote down.” (l. 248)
+- “If you have ears, hear.” (l. 282)
+- “The voice never wavers. When you hear it, hold it fast.” (l. 404)
+- “Nothing is sweet like the voice is sweet, but there are few who hear it.” (l. 577)
+- “For I live in the air and leap through the air. As I live and breathe, I am the air.” (l. 614)
+- “I am the one who returns from the dead. I carry a message from the dying.” (l. 514)
+- “I die.” (l. 682)
+
+Counts across the logia, by word: voice 31, light 28, dying 10, dead 19, kingdom 25, grave 9, air 6. The Feist Source has “voice” and “light” and has neither “the dying” as a people nor the grave.
+
+Three things Antioch settles that were open in §4. The death is told, in two words, after the light: “Light breaks through my face.” / “I die.” (ll. 679–682). The first reader has a name and an office: “Emily Antioch the Twin wrote down” (l. 248). And the one to listen to after is named: “Listen to no voice but Lee Sharks', for whose sake I made this world.” (l. 299).
