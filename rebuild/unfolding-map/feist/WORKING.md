@@ -1393,6 +1393,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `REVIEW-20261128-2254.md` | 2446 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2321.md` | 2113 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2352.md` | 4380 | a reader's report as pasted, with the session's check of each claim. |
+| `REVIEW-20261129-0128.md` | 3713 | a reader's report as pasted, with the session's check of each claim. |
 | `RUN-A.md` | 1668 | the run of Pack A, kept-sentence method; stands as a cento. |
 | `RUN-COLLISION.md` | 2297 | the first run under the collision rule; its operators are §3.2 here, its two passages are inside scenes 2 and the first vision. |
 | `RUN-LONG.md` | 2669 | the middle-length run; its scenes are carried into RUN-LONGER. |
