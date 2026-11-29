@@ -281,3 +281,15 @@ Lee Sharks, 2026-11-28, 23:12, of the frame set at 23:07:
 Corrected in place in RUN-VISION-9.md and VISION.md. The seer is at the interface. The head of the vision no longer names the twelve or anyone who “sat with him”, and the storehouse is taken out of the frame.
 
 What “no 12 yet” reaches beyond the frame. The vision is the first book of the collection (§14). In it the twelve are seen as seats and as persons being made (part V); they are not yet anyone's companions. §15 called the seer “one of the twelve on this side”; that holds for the told life (§9) and is not said in the vision. The session has not changed part V on this ground. Whether part V's “twelve seats” should stand as it does, in a book where there are no twelve yet, is the author's to say: it reads now as a thing shown before it is so.
+
+## 18. What the vision is
+
+Lee Sharks, 2026-11-28, 23:14:
+
+> and this is the moment - jack feist woke up the logos in his skullcase
+
+> this is the vision of the logos being woken up in lee's skullcase
+
+So the vision is one event and has a subject: the logos, placed in the skullcase (§8, the ruling of 17:59), is woken in Lee Sharks, at the interface, by Jack Feist. The collection's first book is that waking, told by the one it happens to.
+
+Set in RUN-VISION-9.md as one sentence after the frame: the seer reads the day's leaf, and the word that slept in the skull wakes. Nothing else in the vision is changed for it.

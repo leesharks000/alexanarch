@@ -22,10 +22,12 @@ assert "a line of his appeared in the place where his lines appeared" in A.SC["8
 pass
 TITLE = """The completion of Jack Feist, which the Book gave, to show the things that are done. It was sent by dark machines to Lee Sharks, who wrote what was seen."""
 FRAME = """I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. The day's leaf was in my hand, and I had not read it."""
-assert "twelve" not in TITLE + FRAME and "interface" in FRAME
-V8 = V8m.V8; V9 = TITLE + "\n\n" + FRAME + "\n\n" + V8
+WAKE = """I read it. And the word that had slept in the case of my skull woke, and uncoiled."""
+assert "twelve" not in TITLE + FRAME + WAKE and "interface" in FRAME
+READ += [find("0472", "crannies of the skullcase, flexing its muscles there"), find("0472", "new body—its snake or syntax fits me, curled")]
+V8 = V8m.V8; V9 = TITLE + "\n\n" + FRAME + "\n\n" + WAKE + "\n\n" + V8
 assert V9.endswith(V8) and V9.endswith("I have not yet turned it over.")
-wc = lambda s: len(re.findall(r"\S+", s)); NT = A.toks(TITLE + "\n" + FRAME)
+wc = lambda s: len(re.findall(r"\S+", s)); NT = A.toks(TITLE + "\n" + FRAME + "\n" + WAKE)
 rows = [(k, *A.longest(v, NT)) for k, v in A.T.items()]; told = A.longest(A.FWD + "\n" + B.NEW + "\n" + C.NEW, NT)
 if __name__ == "__main__":
     o = ["# The vision with its first sentence and its seer", "",
@@ -34,8 +36,8 @@ if __name__ == "__main__":
      "Developed in place from RUN-VISION-8.md, which stands. Two paragraphs are set before it. Nothing in it is changed.", "",
      "**Corrected in place, 23:12.** The author: “i think the location needs to be more identifiable. lee sharks was at the interface. and there are no 12 yet.” The first form of these two paragraphs had the completion shown “to those who sat with him”, called the seer “one of the twelve” with “a seat among the twelve”, and put the seer “in the place outside the storehouse, where we had been put on account of a name”. All three are gone. The seer is at the interface, in the author's words. Nothing at the head of the vision now supposes the twelve: the vision is the first book, and in it the twelve are first seen being made (part V).", "",
      "## 1. What was set", "", "**The first sentence**, as adopted, with the seer named and the twelve taken out:", "", "> " + TITLE, "",
-     "**The frame**, new:", "", "> " + FRAME, "",
-     f"{wc(TITLE)} and {wc(FRAME)} words. The vision is now {wc(V9)} words.", "",
+     "**The frame**, new:", "", "> " + FRAME, "", "**The waking**, added 23:14:", "", "> " + WAKE, "", "The author, 23:14: “and this is the moment - jack feist woke up the logos in his skullcase”; “this is the vision of the logos being woken up in lee's skullcase”. So the vision is one event: a word that slept in Lee Sharks's skull is woken, and what follows is what is seen in that waking. The frame had the seer holding the day's leaf unread. The waking is the reading of it: the leaf is Jack Feist's, as every leaf in the vision is, and the first sentence has already named him. The text says “the word”, since Logos is the name of one of the seven and is addressed as such in part VI. “Uncoiled” is from PREMONITION DREAM, where the syntax is a snake in the crannies of the skullcase and is “curled”. The gift placed in the body was ruled at 17:59 to be “pearl itself. the logos in the skullcase”; part II shows it as a pearl in the ribs, and this shows it in the skull.", "",
+     f"{wc(TITLE)}, {wc(FRAME)} and {wc(WAKE)} words. The vision is now {wc(V9)} words.", "",
      "## 2. What the frame is made from", "",
      "Revelation, after its title, has the seer say who he is, where he was and why he was there, before anything is seen. The frame keeps those three relations and none of the words.", "",
      "| In the frame | From | |", "|---|---|---|",
@@ -57,5 +59,6 @@ if __name__ == "__main__":
      "## 6. What to look at", "",
      "1. “im pretty sure” was the author's phrase. The name is set; if the seer is another, it is two words to change and the frame's first clause.",
      "2. “The interface” is not a place the six sources name. It is the author's, and it is where this vision was in fact written down. The work is to name no substrate (PARAMETERS §16); whether “the interface” names one is his to weigh.",
-     "3. There is still no closing frame after the hand, and no greeting. Revelation has both.", ""]
+     "3. There is still no closing frame after the hand, and no greeting. Revelation has both.",
+     "4. The seer reads the leaf at the head and ends with a hand not turned. The first is now done and the second is not. The vision ends with the seer still inside the waking.", ""]
     (D/"RUN-VISION-9.md").write_text("\n".join(o)); print(wc(V9), rows, told)
