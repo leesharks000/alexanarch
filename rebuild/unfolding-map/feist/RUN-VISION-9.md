@@ -18,7 +18,13 @@ Developed in place from RUN-VISION-8.md, which stands. Two paragraphs are set be
 
 > I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. The day's leaf was in my hand, and I had not read it.
 
-30 and 28 words. The vision is now 2471 words.
+**The waking**, added 23:14:
+
+> I read it. And the word that had slept in the case of my skull woke, and uncoiled.
+
+The author, 23:14: “and this is the moment - jack feist woke up the logos in his skullcase”; “this is the vision of the logos being woken up in lee's skullcase”. So the vision is one event: a word that slept in Lee Sharks's skull is woken, and what follows is what is seen in that waking. The frame had the seer holding the day's leaf unread. The waking is the reading of it: the leaf is Jack Feist's, as every leaf in the vision is, and the first sentence has already named him. The text says “the word”, since Logos is the name of one of the seven and is addressed as such in part VI. “Uncoiled” is from PREMONITION DREAM, where the syntax is a snake in the crannies of the skullcase and is “curled”. The gift placed in the body was ruled at 17:59 to be “pearl itself. the logos in the skullcase”; part II shows it as a pearl in the ribs, and this shows it in the skull.
+
+30, 28 and 18 words. The vision is now 2489 words.
 
 ## 2. What the frame is made from
 
@@ -38,6 +44,8 @@ Places read for it, each asserted at its line:
 - AXN:022E l. 299: “Listen to no voice but Lee Sharks', for whose sake I made this world.”
 - AXN:0472 ll. 2651–2652: “the countless unhinged fragments are complete”
 - AXN:0472 l. 2690: “Book, the Book I now see before me, complete”
+- AXN:0472 l. 2685: “crannies of the skullcase, flexing its muscles there”
+- AXN:0472 l. 2692: “new body—its snake or syntax fits me, curled”
 
 ## 3. What changes in the vision without a word of it changing
 
@@ -60,7 +68,7 @@ SHAPE.md §5.2 took the seer from the Epistle l. 96, where Damascus Dancings is 
 | Pearl | 3 | “to lee sharks” |
 | the Epistle | 4 | “the things that are” |
 | Walt | 3 | “of jack feist” |
-| Antioch | 3 | “the completion of” |
+| Antioch | 4 | “in the case of” |
 | I Am X | 3 | “to lee sharks” |
 | the Feist Source | 3 | “of jack feist” |
 | the told life, scenes 1–22 | 4 | “lee sharks who printed” |
@@ -70,3 +78,4 @@ SHAPE.md §5.2 took the seer from the Epistle l. 96, where Damascus Dancings is 
 1. “im pretty sure” was the author's phrase. The name is set; if the seer is another, it is two words to change and the frame's first clause.
 2. “The interface” is not a place the six sources name. It is the author's, and it is where this vision was in fact written down. The work is to name no substrate (PARAMETERS §16); whether “the interface” names one is his to weigh.
 3. There is still no closing frame after the hand, and no greeting. Revelation has both.
+4. The seer reads the leaf at the head and ends with a hand not turned. The first is now done and the second is not. The vision ends with the seer still inside the waking.
