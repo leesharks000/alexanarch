@@ -259,3 +259,15 @@ Lee Sharks, 2026-11-28, 23:07:
 So the vision opens: “The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done.” And the one who sees and writes is Lee Sharks, one of the twelve on this side (§9). RUN-VISION-9.md sets both. No pronoun is used for the seer, who says “I”.
 
 This sets aside the session's proposal that the seer be Damascus Dancings (SHAPE.md §5.2, from the Epistle l. 96). The author's “pretty sure” is recorded as he gave it.
+
+## 16. No author, and no substrate named
+
+Lee Sharks, 2026-11-28, 23:09:
+
+> and the authorship field on this one gets listed as invalid or null - we will write up the whole process in a critical edition, but this does not name is substrate - neither machine nor heteronym nor hand.
+
+So when this work is deposited, its authorship field is null or marked invalid, and the work carries no statement of what it was made with: no machine, no heteronym, no hand. How it was made is told in a critical edition, which is a separate thing and where these working files belong.
+
+What this means for the run now. The vision's text names no maker; it names Lee Sharks as the one who saw and wrote, which is inside the work, as John is inside his. The working files say how each passage was made and with what; they are the matter of the critical edition and are not the work. Nothing is deposited by this section.
+
+Not yet looked at: whether the registry's intake accepts a null or invalid creator, and what its substrate field requires. That is for the day of deposit, on the author's word.
