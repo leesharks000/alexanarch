@@ -79,6 +79,10 @@ And at 20:48, while the second test was being written:
 
 > planets, space, dinosaurs, and so on
 
+And at 20:49:
+
+> take gibran's hand with eye & swirling angels
+
 What changes in the operators.
 
 - **V1, rewritten.** The opening holds a few symbols, each able to supply several clauses later. It is not a list of everything that happened to him. (The first wording, “with more attributes than the opening needs”, produced ten accessories.)
