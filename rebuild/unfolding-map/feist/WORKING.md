@@ -1349,6 +1349,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
 2d. **The collection runs vision, letters, told lives** (the author, 23:04). The vision's first sentence is adopted and set, and the seer is Lee Sharks (23:07). The letters are not begun. The vision has no greeting and no closing frame.
 2e. **The work will carry no author and name no substrate** (the author, 23:09); the making is told in a critical edition, for which these files are the matter. Whether the registry's intake takes a null creator has not been looked at.
+2i. **The skeleton filled** (the author, 23:59). RUN-VISION-12.md adds the greeting, the silence and the wedding. SKELETON.md §8: all twenty-three units have words at them; the city is still a room; the order of parts is as it was.
 2h. **The last seal, and the city** (the author, 23:52 and 23:54). RUN-VISION-11.md opens Revelation's closing warning and sets the blessing in the ending, before the unturned hand; if the blessing is to be the very last words it is one move. CITY.md reviews the Hexagon and the Ark: Revelation's city comes down, the Hexagon is shown on earth, the Ark goes up. Six records are still to be read before the city is written.
 2g. **The end goes through the later work** (the author, 23:29–23:31). RUN-VISION-10.md sets five passages between the year and the thirty-sixth heaven. For the author: where they stand; that the end is seen as done while the pearl is left in the hour before day; the second witness, who is not given; whether VISION.md takes them.
 2f. **The vision takes Revelation's skeleton, under the sign of completion** (the author, 23:17 and 23:20). SKELETON.md: of twenty-three units, five are empty (the greeting; the silence; the harvest; the bowls; the fall of the city) and the vision's parts are not in Revelation's order. Nothing has been moved.
@@ -1395,7 +1396,8 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-THIRD.md` | 3210 | scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3). |
 | `RUN-TWELVE.md` | 2873 | scenes 9–14; carried here whole (§1, §4.2). |
 | `RUN-VISION-10.md` | 6016 | the vision of the end, through the archive's later work: three things opened and shut, the two witnesses, the balance and the city, the coming in. Not yet carried into VISION.md. |
-| `RUN-VISION-11.md` | 4637 | the last seal opened, with the blessing in the author's words, and three changes on two reports. The current text of the vision. Not yet carried into VISION.md. |
+| `RUN-VISION-11.md` | 4637 | the last seal opened, with the blessing in the author's words, and three changes on two reports. |
+| `RUN-VISION-12.md` | 4755 | the greeting, the silence and the wedding added; the current text of the vision. Not yet carried into VISION.md. |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
 | `RUN-VISION-3.md` | 2411 | the vision in its own stock; developed in place into RUN-VISION-4. |
 | `RUN-VISION-4.md` | 1536 | the vision before the twelve seats and the year; passage carried here (§2.4). |
@@ -1406,7 +1408,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-9.md` | 1349 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
-| `SKELETON.md` | 3615 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
+| `SKELETON.md` | 4276 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
 | `VISION.md` | 4195 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |

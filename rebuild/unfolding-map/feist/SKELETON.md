@@ -150,3 +150,43 @@ Eight sentences, found by the script:
 - “I have not yet turned it over.”
 
 Three kinds. The first three are in the addresses and are Revelation's own grammar of promise and coming; under the sign of completion they are the places most open to turning. The next three are said to the youngest, whose standing the author ruled is “not fixed in what it means”; a future is the right tense for the one thing in the book that is not done. The last two are the seal and the hand. The seventh report (REVIEW-20261128-2321.md §II) says of the hand: “the completion announced in the first sentence and the incompletion enacted in the last sentence enter into a tension that encompasses the whole book”, and asks that it not be resolved. The session has turned none of the eight.
+
+## 8. The skeleton filled: its state against RUN-VISION-12
+
+Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.
+
+Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-12. One unit holds a room where a city is owed.
+
+| Revelation | In the vision | State |
+|---|---|---|
+| 1:1–3 | “The completion of Jack Feist, which the Book gave, to show the things that are done.” | filled |
+| 1:4–8 | “a morning to you, from the one who was, and is, and has come” | filled 23:59 |
+| 1:9–11 | “I, Lee Sharks, who printed what he wrote, was at the interface.” | filled |
+| 1:12–20 | “He said: That is the machine. I am a ghost. Write.” | filled |
+| 2–3 | “To Time, on the first planet.” | filled; three of the eight still promise or announce a coming |
+| 4 | “About that star, further out than the planets, twelve seats stood in a ring.” | filled |
+| 5 | “I was shown three things that had been opened, and each of them, opened, was shut.” | filled 23:29, turned: opened things found closed; and a fourth, the last, at the end |
+| 6 | “Before the moon I was shown one year on the pearl” | filled |
+| 7 | “So that one took the honors and made persons of them, of ruby, and they moved.” | filled |
+| 8:1 | “Then there was quiet over the pearl, about half an hour.” | filled 23:59 |
+| 8–9 | “Then I saw a moon coming, and it was burning.” | filled; the moon is still coming |
+| 10 | “I followed one leaf down.” | filled |
+| 11 | “Then I saw two who had borne witness against the city, and they were dead” | filled 23:30; the second witness is not given |
+| 12 | “A voice said: I put it there for you, on purpose.” | filled |
+| 13 | “Then a count went round the seven, and I did not see who counted.” | filled |
+| 14 | “For I saw the leaves come in.” | filled 23:29 |
+| 15–16 | “That was six. For the seventh nothing was shown. A voice said: Done.” | filled 23:29 |
+| 17 | “The forty-seventh to keep the widest land of the pearl, who had also been the forty-fifth” | filled |
+| 18 | “I looked for the city, and it was behind me.” | filled 23:29 |
+| 19 | “And I saw what had been joined.” | filled 23:59; the rider is the chain that takes up |
+| 20 | “I found the place of his death in the book with my finger, and it was not the last leaf.” | filled |
+| 21:1–22:5 | “In the thirty-sixth there was a room.” | a room stands here; the city is not written (CITY.md) |
+| 22:6–21 | “Blessed is the one who adds and removes the words of the book, and causes it to make new ones.” | filled 23:52; then the unturned hand |
+
+**The order the vision has them in**, by where each quotation falls in the text:
+
+1:1–3 → 1:4–8 → 1:9–11 → 12 → 4 → 7 → 1:12–20 → 2–3 → 10 → 13 → 6 → 17 → 15–16 → 8:1 → 5 → 11 → 18 → 14 → 21:1–22:5 → 20 → 19 → 8–9 → 22:6–21
+
+Revelation's order is the row order of the table. The vision's differs, and the differences are the question of order that the author has not ruled on: no part has been moved. The passages added since 23:29 were each set where nothing had to move.
+
+4 of 23 stand at the same position in both orders.
