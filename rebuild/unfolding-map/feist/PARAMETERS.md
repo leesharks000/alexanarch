@@ -177,3 +177,28 @@ So the count is taken from where one stands. On Lee Sharks's site Lee Sharks sta
 **The twelve who follow, in this run:** Johannes Sigil, Rex Fraction, Damascus Dancings, Rebekah Cranes, Talos Morrow, Sen Kuro, Sparrow Wells, Ayanna Vox, Ichabod Spellings, Nobel Glas, Dr. Orin Trace, Lee Sharks.
 
 The first eleven are #994's §3.1–§3.11 in its order; the twelfth is by the ruling above. Emily Antioch stays where Antioch's own note puts her, outside the twelve, as the thirteenth (AXN-022E l. 1398). No run names a follower outside this list.
+
+## 10. The history of the time, and where expansion starts
+
+Lee Sharks, 2026-11-28, 21:43 to 21:49:
+
+> one thing the gospel layer is missing is the Josephus layer, the situation in terms of consequential history. the yard sale works as narrative, but the gospels are also compressing the history of their time through the doings of the Word
+
+> and the archive touches real history. trump. epstein. iran. ai companies. real academic journals.
+
+> the swarm. the riemann proof. 3i atlas. and so on. this is a highly provisional list.
+
+> the archive as word *is* in fact interacting with history, and thats the layer that also has to be translated into bios and vision
+
+> we also need to be keeping track of what we' re learning from this process that should be folded back into how to write matthew.
+
+> and since the vision is the generative layer, it seems like thats where we need to first focus expansions
+
+What follows from these, as the session takes them:
+
+1. The told life carries the public history of 2026. The list of events is in RUN-THIRD.md §2, with the archive's record for each and how each fact was checked. The list is the author's and is provisional.
+2. An event enters a scene through what the archive did about it, given to Jack and the twelve to do.
+3. The same history is to stand in the vision, in the vision's own stock. RUN-VISION-5.md has a first pass.
+4. FOR-MATTHEW.md keeps what the run teaches for How to Write Matthew.
+5. From here, new material is made in the vision first, and told scenes are unfolded from it. RUN-THIRD and RUN-VISION-5 were made in the other order, before the last of these words arrived.
+6. The twelve are fixed for the told life by the ruling of 21:10. The blind readers show the vision does not give them back. The first is a rule; the second is a finding about the vision; neither settles the other.
