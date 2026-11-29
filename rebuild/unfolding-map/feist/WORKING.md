@@ -1377,10 +1377,10 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
 | `CITY.md` | 2578 | a review of the archive's Hexagon and Ark records against Revelation's city; a map, with what is still to be read. |
-| `FOR-MATTHEW.md` | 1394 | what the run teaches for How to Write Matthew; carried here whole (§8). |
+| `FOR-MATTHEW.md` | 1503 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 5746 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 6457 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1448,6 +1448,7 @@ Working file, not a deposit, and not a paper. Begun 2026-11-28 at the author's w
 | 14 | The same history stands under figures in the vision and under names in the told life. | The author, 22:54: “not nero but 666 in the vision, tho we know its nero.” RUN-VISION-8 gives a ruler by count (“the forty-seventh … who had also been the forty-fifth”) and RUN-THIRD names him. | Made today as a rule of composition. For the two ancient books it is a thing that could be counted and has not been here: the rulers, offices and places Matthew names, set against the same history in Revelation given by number and count. If the relation holds it is a mark that tells the two kinds of book apart, and it says nothing by itself about which was written first. |
 | 15 | Revelation says in its first words what kind of book it is, and that kind is a first showing of its figure. Placing it last leaves the title with nothing to unveil. | The author, 22:59: “the *entire book* is structured around the *unveiling* of jesus christ - thats an *introduction*”. The paper quotes Revelation 1:1 once, in a table (AXN:0D8B l. 328), and a search of its text finds no argument from the title. | His reading, stated today. The received reading takes the genitive as the giver (a revelation from Jesus Christ of what must soon take place). Not counted or tested here. In the run it bore fruit at once: a collection that starts with the vision needs the vision to say what it is, and this one did not. |
 | 16 | A vision can take its matter from one stratum of a tradition and its language from an older one. | The author, 23:29: “incorporate that later history without losing the earlier material as source language”. RUN-VISION-10: the end is made of the archive's work of 2025–2026 and worded in the stock of its books of 2014–2015. | Made once today. For Revelation the like question is already an old one: its matter is its own decades and its language is Daniel, Ezekiel and Exodus. The run gives a made case of how that is done, and what it costs: one new stock word had to come in (“the city”). |
+| 17 | A vision puts two faces on a figure at the point where it is not decided, and the charge is there. | The author, 00:36–00:37: “this kind of doubleness is all over in revelation”; “at the point of indeterminacy - it gives it the symbolic charge”. PARAMETERS §27 lists seven such places in Revelation and thirteen in the vision. | Stated today as a rule of composition. For the paper it is a thing to look for in the other direction: whether a told life takes each doubled figure and gives it to two persons, or to two times. That has not been looked at. |
 
 ---
 
