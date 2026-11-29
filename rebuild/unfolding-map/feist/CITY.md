@@ -1,6 +1,6 @@
 # The city: a review before writing
 
-Working file, not a deposit. 2026-11-28. A map. Nothing in it is written into the vision.
+Working file, not a deposit. 2026-11-28. A map, made before the city was written. The city is in RUN-VISION-13.md (00:08), which also records what was read after this map and what was not.
 
 Lee Sharks, 23:52: “it needs a visionary sequence to rival the new jerusalem... the crimson hexagon is the architecture, obviously, and the space ark..well need to review that material.”
 

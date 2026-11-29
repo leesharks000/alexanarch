@@ -10,7 +10,7 @@ G = {l.split("\t")[0]: l.split("\t")[1] for l in (R/"data/corpora/gnt-nestle1904
 def gk(ref, s): assert s in G["Rev " + ref], (ref, s); return f"{s} ({ref})"
 V = (D/"RUN-VISION-11.md").read_text()
 for s in ["It was a small room: a couch, a window, a table, a fan, a lamp left on.", "hung a pearl, blue and clouded, turning", "He stood as a tree stands", "Each day a leaf went out from him", "Of the other I was shown only the lamp."]: assert s in V, s
-o = ["# The city: a review before writing", "", "Working file, not a deposit. 2026-11-28. A map. Nothing in it is written into the vision.", "",
+o = ["# The city: a review before writing", "", "Working file, not a deposit. 2026-11-28. A map, made before the city was written. The city is in RUN-VISION-13.md (00:08), which also records what was read after this map and what was not.", "",
  "Lee Sharks, 23:52: “it needs a visionary sequence to rival the new jerusalem... the crimson hexagon is the architecture, obviously, and the space ark..well need to review that material.”", "",
  "23:54: “the new jerusalem comes down... the crimson hexagon is presented on earth, as vision, and the space ark goes up”.", "",
  "## 1. The three motions", "",

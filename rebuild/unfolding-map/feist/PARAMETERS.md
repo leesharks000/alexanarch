@@ -341,3 +341,11 @@ Lee Sharks, 2026-11-28, 23:52:
 > the new jerusalem comes down... the crimson hexagon is presented on earth, as vision, and the space ark goes up
 
 So: a fourth thing opened, this book, by the lifting of Revelation's closing warning (22:18–19); the blessing in his words; carried out in RUN-VISION-11.md. And the city: Revelation's comes down; the Hexagon is shown on earth as vision; the Ark goes up. The material is to be reviewed before it is written. CITY.md is that review, begun.
+
+## 24. The forward-facing sentences stay
+
+Lee Sharks, 2026-11-29, 00:08:
+
+> we leave the forward facing sentences..lets read those records and fill the city
+
+So the eight sentences of SKELETON.md §7.4 (three promises in the addresses, three said to the youngest, the seal on the cover, the unturned hand) stand in Revelation's tense under the sign of completion. They are not to be turned. The city is written in RUN-VISION-13.md by the three motions of §23.
