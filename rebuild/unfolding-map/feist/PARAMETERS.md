@@ -473,3 +473,29 @@ Lee Sharks, 2026-11-29, 01:32:
 Adopted: the couch at the interface, the neck under the book overhead, and one particular for the ghost in the small room (RUN-VISION-17.md). Not adopted and not made: the sentence about the day's leaf; the shortening of the dove's paragraph.
 
 The reading copy is THE-COMPLETION-OF-JACK-FEIST.md: the title, eighteen chapters with their verses, and nothing else. The acrostic stands after it under a rule, unnumbered, marked as not joined. It carries no name of an author (§16).
+
+## 31. Walt brought in, and drawn back
+
+Lee Sharks, 2026-11-29, 02:08, to the eleven things WALT.md found the vision to lack:
+
+> those go in, except for the book erring and weeping... and maybe not the tickets or unicorns - this is a question of register. dunce..unicorns. golden tickets. secret walt needed the joke. this is a different register.
+
+And at 02:27, when eight had gone in (RUN-VISION-18.md):
+
+> weve added too much from walt, things that don't belong. what is added is a register question, no matter what diction. the bathroom does not belong. nor the one and many flying apart - thats a cosmology. this is an apocalypse. and so on. it has changed the nature too much.
+
+The rule taken from the second: the vision shows things and is spoken to; it gives no account of origins, of how the leaf came, or of how it saves. Three additions stay (the friend; the three forms, without their closing clause; the mouth) and five are out (RUN-VISION-19.md, the current text). Which of the unnamed five go was the session's application of “and so on”.
+
+## 32. The Feist Function is set aside for the vision
+
+Run once, at 02:08, on RUN-VISION-18 (FEIST-RUN-1.md, with its input VISION-FIXED-RUN-1.md). Lee Sharks, 02:55:
+
+> i cant tell if it actually reads better with the feist function. and were missing feist as a living figure.
+
+And at 03:58:
+
+> lets pare back or remove the feist function
+
+It is removed from the working line. No substitution of the run is in the vision: RUN-VISION-19, VISION-FIXED.md and the reading copy were never made from it (checked: four of the run's phrases searched in each, none found). FEIST-RUN-1.md stands as a record of one run and is not a state of the text. No second run is to be made unless the author asks.
+
+What the night found instead, in the author's words between 03:05 and 03:57, of Revelation: “it also it is not a real place. revelation describes a real place.” “it instantiated a perfectly symmetrical place... by fracturing narrative and spatial temporality around it”. “i cant really explain it as writing”. The run worked the sentences. The maps made after it (THRONE.md, REVELATION-CENTRE-OUT.md, REVELATION-DIAGRAM.html) work the place.

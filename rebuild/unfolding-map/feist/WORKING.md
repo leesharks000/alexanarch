@@ -1378,14 +1378,14 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
 | `CITY.md` | 2578 | a review of the archive's Hexagon and Ark records against Revelation's city; a map, with what is still to be read. |
-| `FEIST-RUN-1.md` | 9369 | the Feist Function run on the fixed vision as a field of local settings: the review of the specification and of the suggested settings, the run, and its ledger. |
+| `FEIST-RUN-1.md` | 9409 | the Feist Function run on the fixed vision as a field of local settings: the review of the specification and of the suggested settings, the run, and its ledger. |
 | `FOR-MATTHEW.md` | 1503 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 7126 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 7501 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
-| `REVELATION-CENTRE-OUT.md` | 4779 | Revelation rearranged from the centre outward with its images compressed: the line, then the same opened out with verses. |
+| `REVELATION-CENTRE-OUT.md` | 5486 | Revelation rearranged from the centre outward with its images compressed: the line, then the same opened out with verses. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2011.md` | 2117 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2029.md` | 2514 | a reader's report as pasted, with the session's check of each claim. |
