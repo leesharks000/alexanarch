@@ -422,3 +422,11 @@ Places that are single, set down so they can be seen. They are not faults; the a
 - “There was no cage in it.”
 
 The third is where TACHYONICA's Cube presses (CITY.md §7).
+
+## 28. The second witness's lamp; and chapter and verse
+
+Lee Sharks, 2026-11-29, 01:05, to the sentence proposed for the second witness: “yup. sentence in. whats left of the skeleton?” 01:06: “and leta give it chapter and verse numberings”.
+
+The sentence is in RUN-VISION-16.md: the lamp is “older than the leaf” and “lit that morning”, and the second witness is not named. The told life will need a name there or will carry both faces.
+
+The vision is numbered in VISION-NUMBERED.md: eighteen chapters, 342 verses. A chapter begins where a new thing is shown; a verse is a sentence. No word is changed. What is left of the skeleton is in SKELETON.md §9.

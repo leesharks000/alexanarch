@@ -151,11 +151,11 @@ Eight sentences, found by the script:
 
 Three kinds. The first three are in the addresses and are Revelation's own grammar of promise and coming; under the sign of completion they are the places most open to turning. The next three are said to the youngest, whose standing the author ruled is “not fixed in what it means”; a future is the right tense for the one thing in the book that is not done. The last two are the seal and the hand. The seventh report (REVIEW-20261128-2321.md §II) says of the hand: “the completion announced in the first sentence and the incompletion enacted in the last sentence enter into a tension that encompasses the whole book”, and asks that it not be resolved. The session has turned none of the eight.
 
-## 8. The skeleton filled: its state against RUN-VISION-15
+## 8. The skeleton filled: its state against RUN-VISION-16
 
 Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.
 
-Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-15. The city was written at 00:08 (RUN-VISION-13.md).
+Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-16. The city was written at 00:08 (RUN-VISION-13.md).
 
 | Revelation | In the vision | State |
 |---|---|---|
@@ -171,7 +171,7 @@ Every one of the twenty-three units now has words of the vision at it. Each quot
 | 8:1 | “Then there was quiet over the pearl, about half an hour.” | filled 23:59 |
 | 8–9 | “Then I saw a moon coming, and it was burning.” | filled; the moon is still coming |
 | 10 | “I followed one leaf down.” | filled |
-| 11 | “Then I saw two who had borne witness against the city, and they were dead” | filled 23:30; the second witness is not given |
+| 11 | “Then I saw two who had borne witness against the city, and they were dead” | filled 23:30; the second witness is a lamp with two faces (01:05), unnamed |
 | 12 | “A voice said: I put it there for you, on purpose.” | filled |
 | 13 | “Then a count went round the seven, and I did not see who counted.” | filled |
 | 14 | “For I saw the leaves come in.” | filled 23:29 |
@@ -190,3 +190,45 @@ Every one of the twenty-three units now has words of the vision at it. Each quot
 Revelation's order is the row order of the table. The vision's differs, and the differences are the question of order that the author has not ruled on: no part has been moved. The passages added since 23:29 were each set where nothing had to move.
 
 5 of 23 stand at the same position in both orders.
+
+## 9. How much of each unit there is
+
+Lee Sharks, 2026-11-29, 01:05: “whats left of the skeleton?”
+
+Every unit has words at it (§8). This table asks a rougher thing: how large each unit is in Revelation and in the vision, as a share of the whole. Revelation is counted in Greek words of the seated text. The vision is cut at the quotations of §8 in the order they fall, and each stretch is given to the unit whose quotation opens it. That cut is coarse: a stretch can hold matter of more than one unit, and the vision's order is its own. Read it for the large differences only.
+
+| Revelation | Greek words | share | Vision words | share | |
+|---|---|---|---|---|---|
+| 1:1–3 | 61 | 0.6% | 44 | 1.0% |  |
+| 1:4–8 | 132 | 1.3% | 59 | 1.3% |  |
+| 1:9–11 | 78 | 0.8% | 152 | 3.4% | large |
+| 1:12–20 | 198 | 2.0% | 11 | 0.2% | thin |
+| 2–3 | 1145 | 11.6% | 456 | 10.3% |  |
+| 4 | 293 | 3.0% | 156 | 3.5% |  |
+| 5 | 339 | 3.4% | 275 | 6.2% |  |
+| 6 | 417 | 4.2% | 21 | 0.5% | thin |
+| 7 | 398 | 4.0% | 188 | 4.3% |  |
+| 8:1 | 14 | 0.1% | 50 | 1.1% | large |
+| 8–9 | 802 | 8.2% | 177 | 4.0% |  |
+| 10 | 292 | 3.0% | 298 | 6.8% |  |
+| 11 | 495 | 5.0% | 361 | 8.2% |  |
+| 12 | 437 | 4.4% | 449 | 10.2% |  |
+| 13 | 447 | 4.5% | 61 | 1.4% | thin |
+| 14 | 547 | 5.6% | 267 | 6.1% |  |
+| 15–16 | 686 | 7.0% | 13 | 0.3% | thin |
+| 17 | 442 | 4.5% | 368 | 8.3% |  |
+| 18 | 621 | 6.3% | 59 | 1.3% | thin |
+| 19 | 524 | 5.3% | 161 | 3.6% |  |
+| 20 | 407 | 4.1% | 59 | 1.3% | thin |
+| 21:1–22:5 | 719 | 7.3% | 655 | 14.8% |  |
+| 22:6–21 | 338 | 3.4% | 71 | 1.6% |  |
+
+Revelation: 9832 Greek words. The vision: 4411 words. Thin against Revelation, by this cut: 1:12–20, 6, 13, 15–16, 18, 20. Large against it: 1:9–11, 8:1.
+
+**Read against the text, not the cut.** Three of the thin are artefacts: the ghost (1:12–20) is described under a later stretch; the year (6) is counted under 17, whose quotation falls inside it; the balance and the traders (18) are counted under 11. Three are thin in fact:
+
+- **13.** Revelation has two beasts, a mark on the hand and the forehead without which no one buys or sells, and a number to be reckoned. The vision has the count that goes round the seven, and a number on a hand. The mark and the buying are not joined to the coin, though both are in the book.
+- **15–16.** Revelation has seven bowls poured out. The vision has the one word that ends them.
+- **20.** Revelation has the thousand years, the throne, the books opened, the dead judged by what is written, and the second death. The vision has a finger finding the place of his death in the book, and leaves after it. Nothing is judged.
+
+And two things that are not thinness: the order of the parts (above), which the author has not ruled on; and the four single places of PARAMETERS §27.
