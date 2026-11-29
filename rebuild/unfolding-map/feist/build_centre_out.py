@@ -109,6 +109,46 @@ LINE = [
 ("The island", "Patmos. A voice behind. Seven lampstands. One like a son of man: hair white as wool, eyes flame, feet bronze, seven stars, a sword from the mouth. Fell as dead. A right hand: Do not fear. Write. A door open in heaven."),
 ("The centre, come down", "New heaven, new earth, no sea. A city coming down, a bride. Foursquare. Twelve gates, twelve pearls. Gold street like glass. No temple. No sun. No night. River from the throne. Tree of life, twelve fruits. His face."),
 ]
+TREE = """Lee Sharks, 03:24: “it almost needs to be arranged as a tree - throne.room, then split parallel layers side by side”.
+
+**Root.** Throne. One seated. Book in the right hand. Lamb in the midst. Rainbow, elders, four creatures around. Lamps, glass sea, altar before.
+
+**First split: three, side by side.** Each leaves the room from a different place and lands on the same earth.
+
+| | Seals | Trumpets | Bowls |
+|---|---|---|---|
+| from | the midst: the Lamb opens | before: seven angels; fire off the altar | around: a creature hands them out |
+| 1 | white horse, bow | hail, fire, blood: a third of the earth | sores |
+| 2 | red horse, sword | burning mountain: a third of the sea | the sea, blood |
+| 3 | black horse, balance | Wormwood: a third of the rivers | the rivers, blood |
+| 4 | pale horse, Death | a third of sun, moon, stars | the sun scorches |
+| 5 | the slain under the altar: How long? | the shaft opened; locusts | dark on the beast's throne |
+| 6 | sun black, moon blood, stars fall, sky rolled up | Euphrates: four angels, two hundred million | Euphrates dry; frogs; Harmagedon |
+| between | four winds held; the sealed; the multitude | little book eaten; a reed; two witnesses | nothing |
+| 7 | silence, half an hour | the kingdom has become our Lord's; the ark seen | It is done; the city in three |
+| the room answers | lightning, voices, thunder, earthquake | the same, and hail | the same, and an earthquake such as never was |
+
+**Second split: two, side by side.** Everything on one side has its double on the other.
+
+| The Lamb's side | The dragon's side |
+|---|---|
+| a woman: sun, moon, twelve stars | a woman: purple, scarlet, a gold cup |
+| in labour; fled to the wilderness | seated on a beast, in a wilderness |
+| a lamb, standing, as slain | a beast, one head as slain, and healed |
+| seven horns, seven eyes | seven heads, ten horns |
+| a name on the foreheads | a mark on hand or forehead |
+| a hundred and forty-four thousand | six hundred and sixty-six |
+| the throne | the adversary's throne; the beast's throne |
+| two witnesses | a false prophet |
+| a white horse; the armies of heaven | the kings of the earth, gathered |
+| the supper of the marriage | the supper of the birds |
+| a city coming down, a bride | a city thrown down, a millstone |
+| a river, a tree | a lake of fire |
+
+**The edge.** Seven cities. An island. One man, turning at a voice behind him.
+
+**The end.** The root, on the ground: the throne in a city with no temple, a river running from it down the street.
+"""
 def refs(t):
     out = []
     for grp in re.findall(r"\(([0-9:,\- ]+)\)", t):
@@ -130,6 +170,7 @@ o = ["# Revelation from the centre outward", "", "Working file, not a deposit. 2
 o += ["## The line", "", "Lee Sharks, 03:22: “very staccato, little narrative framing: throne, book in right hand, lamb - center outward, a to b to c in a line”.", ""]
 for n, t in LINE: o += [f"**{n}.** {t}", ""]
 o += [f"{sum(len(re.findall(r'[^ ]+', t)) for _, t in LINE)} words. The same again follows, opened out, with its verses.", ""]
+o += ["## The tree", "", TREE]
 for name, t in S: o += [f"## {name}", "", t, ""]
 o += ["## Where the same moment stands in several places", "", "The three sevens happen at once on both sides of the centre. Read across a row for one moment; read down a column for one place.", "",
  "| | | In the midst | Around | Before | Earth, sea, sky |", "|---|---|---|---|---|---|"]

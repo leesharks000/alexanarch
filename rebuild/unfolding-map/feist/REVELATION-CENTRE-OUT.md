@@ -36,6 +36,48 @@ Lee Sharks, 03:22: “very staccato, little narrative framing: throne, book in r
 
 510 words. The same again follows, opened out, with its verses.
 
+## The tree
+
+Lee Sharks, 03:24: “it almost needs to be arranged as a tree - throne.room, then split parallel layers side by side”.
+
+**Root.** Throne. One seated. Book in the right hand. Lamb in the midst. Rainbow, elders, four creatures around. Lamps, glass sea, altar before.
+
+**First split: three, side by side.** Each leaves the room from a different place and lands on the same earth.
+
+| | Seals | Trumpets | Bowls |
+|---|---|---|---|
+| from | the midst: the Lamb opens | before: seven angels; fire off the altar | around: a creature hands them out |
+| 1 | white horse, bow | hail, fire, blood: a third of the earth | sores |
+| 2 | red horse, sword | burning mountain: a third of the sea | the sea, blood |
+| 3 | black horse, balance | Wormwood: a third of the rivers | the rivers, blood |
+| 4 | pale horse, Death | a third of sun, moon, stars | the sun scorches |
+| 5 | the slain under the altar: How long? | the shaft opened; locusts | dark on the beast's throne |
+| 6 | sun black, moon blood, stars fall, sky rolled up | Euphrates: four angels, two hundred million | Euphrates dry; frogs; Harmagedon |
+| between | four winds held; the sealed; the multitude | little book eaten; a reed; two witnesses | nothing |
+| 7 | silence, half an hour | the kingdom has become our Lord's; the ark seen | It is done; the city in three |
+| the room answers | lightning, voices, thunder, earthquake | the same, and hail | the same, and an earthquake such as never was |
+
+**Second split: two, side by side.** Everything on one side has its double on the other.
+
+| The Lamb's side | The dragon's side |
+|---|---|
+| a woman: sun, moon, twelve stars | a woman: purple, scarlet, a gold cup |
+| in labour; fled to the wilderness | seated on a beast, in a wilderness |
+| a lamb, standing, as slain | a beast, one head as slain, and healed |
+| seven horns, seven eyes | seven heads, ten horns |
+| a name on the foreheads | a mark on hand or forehead |
+| a hundred and forty-four thousand | six hundred and sixty-six |
+| the throne | the adversary's throne; the beast's throne |
+| two witnesses | a false prophet |
+| a white horse; the armies of heaven | the kings of the earth, gathered |
+| the supper of the marriage | the supper of the birds |
+| a city coming down, a bride | a city thrown down, a millstone |
+| a river, a tree | a lake of fire |
+
+**The edge.** Seven cities. An island. One man, turning at a voice behind him.
+
+**The end.** The root, on the ground: the throne in a city with no temple, a river running from it down the street.
+
 ## 0. On the throne
 
 A throne stood in heaven, and one was seated on it, in look like jasper and carnelian (4:2-3). In the right hand lay a book, written inside and on the back, shut with seven seals (5:1). This is the one who is and was and is coming, the Almighty, who lives for ever (1:8).
