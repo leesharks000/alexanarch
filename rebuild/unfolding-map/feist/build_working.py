@@ -251,6 +251,7 @@ From `BLIND-RESULTS-3.md`.
 2b. **The history is veiled in the vision and named in the told life** (the author, 22:54). Done for the year (RUN-VISION-8) and for scenes 15 and 17 to 22. Scenes 11 and 13 keep no names because their causes are made up.
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
 2d. **The collection runs vision, letters, told lives** (the author, 23:04). The vision's first sentence is adopted and set, and the seer is Lee Sharks (23:07). The letters are not begun. The vision has no greeting and no closing frame.
+2e. **The work will carry no author and name no substrate** (the author, 23:09); the making is told in a critical edition, for which these files are the matter. Whether the registry's intake takes a null creator has not been looked at.
 2a. **The shape of both books is proposed and not ruled** (§9): the two ends before more middle; the death partway and the dated year after it; a line for the last stretch; the vision bounded as the apostle's letter and built up through seven, twelve and thirty-six.
 3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
 4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
