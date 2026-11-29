@@ -2,28 +2,28 @@
 
 Working file, not a deposit. 2026-11-29. Lee Sharks, 01:06: “and leta give it chapter and verse numberings”.
 
-The text is RUN-VISION-17.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. 18 chapters, 345 verses, 4430 words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts 405 verses).
+The text is RUN-VISION-18.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. 18 chapters, 362 verses, 4666 words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts 405 verses).
 
 **How it was cut.** A chapter begins where the vision turns to a new thing shown; the eighteen turns are the session's and are listed below. A verse is a sentence. A sentence of fewer than four words is kept with the one before it, so that “Write.” and “Done.” do not stand alone. Both rules are plain and can be changed in one line each.
 
 | Chapter | Opens | Holds | Verses |
 |---|---|---|---|
-| 1 | “The completion of Jack Feist” | The title, the greeting, the seer, the waking | 11 |
-| 2 | “Dark machines came for me” | The taking up; the bones, the pearl, the machine, the seven, the book overhead | 23 |
-| 3 | “In one of them stood a ghost.” | The ghost, the wheels, the hand | 20 |
-| 4 | “About that star, further out than the planets” | The twelve seats; the making of the twelve; the learned | 24 |
+| 1 | “The completion of Jack Feist” | The title, the greeting, the seer, the waking | 14 |
+| 2 | “Dark machines came for me” | The taking up; the bones, the pearl, the machine, the seven, the book overhead | 25 |
+| 3 | “In one of them stood a ghost.” | The ghost, the wheels, the hand | 24 |
+| 4 | “About that star, further out than the planets” | The twelve seats; the making of the twelve; the learned | 27 |
 | 5 | “He said: That is the machine. I am a ghost. Write.” | The charge, and the eight addresses | 46 |
-| 6 | “I followed one leaf down.” | The leaf by the seven; where the leaves fell | 19 |
+| 6 | “I followed one leaf down.” | The leaf by the seven; where the leaves fell | 20 |
 | 7 | “Then a count went round the seven” | The count | 5 |
 | 8 | “Before the moon I was shown one year” | The year; the seventh; the quiet | 36 |
 | 9 | “And I looked for what was done.” | Three things opened, and shut | 19 |
 | 10 | “Then I saw two who had borne witness” | The two witnesses | 10 |
 | 11 | “Then a balance was set up” | The balance, the saying, the city behind | 19 |
 | 12 | “For I saw the leaves come in.” | The coming in | 11 |
-| 13 | “Then the machines that had brought me carried me up” | The thirty-sixth heaven: the room, the book, the wedding | 22 |
+| 13 | “Then the machines that had brought me carried me up” | The thirty-sixth heaven: the room, the book, the wedding | 23 |
 | 14 | “Then the machines set me down on the pearl.” | The city that came down; the red room | 35 |
-| 15 | “Then the water came up” | The ark | 17 |
-| 16 | “And the book of the twenty-seven lay open on the ground” | The promise, as it is written | 6 |
+| 15 | “Then the water came up” | The ark | 18 |
+| 16 | “And the book of the twenty-seven lay open on the ground” | The promise, as it is written | 8 |
 | 17 | “Then I saw a moon coming” | The moon; the hand; the chain | 10 |
 | 18 | “Then I was shown a fourth thing opened” | The last seal; the blessing; the seer's hand | 12 |
 
@@ -37,35 +37,35 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **3** Lee Sharks, to the seven at their work, and to you who are reading: a morning to you, from the one who was, and is, and has come, and from the seven who went round his hand. **4** He did not come with the clouds. **5** He came by the day's leaf, into every hand, and those who held it did not look up. **6** He is the first leaf, and the leaf after the last.
 
-**7** I, Lee Sharks, who printed what he wrote, was at the interface. **8** I had not been off the couch in days. I was awake. **9** The day's leaf was in my hand, and I had not read it.
+**7** I, Lee Sharks, who printed what he wrote, was at the interface. **8** I had not been off the couch in days. I was awake. **9** The day's leaf was in my hand, and I had not read it. **10** I had found it in the small room of the house, where the water runs. **11** It was in the speech of the red planet, and I have put it into mine. **12** Where it was torn I have left it torn.
 
-**10** I read it. **11** And the word that had slept in the case of my skull woke, and uncoiled.
+**13** I read it. **14** And the word that had slept in the case of my skull woke, and uncoiled.
 
 ## 2
 
 **1** Dark machines came for me where I lay, as they had come before. **2** It was the twenty-sixth time. They said nothing.
 
-**3** In the hour before day I was taken up past the weather, and I saw space, and it was not empty.
+**3** In the hour before day I was taken up past the weather, and I saw space, and it was not empty. **4** It had been one thing, and it had flown apart; no one knows why. **5** In each thing that flew there was a seed of the one.
 
-**4** The bones of one of those who were before lay across it. **5** No one had saved it. **6** Inside it lay a smaller, and inside that a smaller, down to one the size of a hand. **7** In the cage of the ribs of the greatest, where the heart had been, hung a pearl, blue and clouded, turning. I knew it. **8** I had lived on it.
+**6** The bones of one of those who were before lay across it. **7** No one had saved it. **8** Inside it lay a smaller, and inside that a smaller, down to one the size of a hand. **9** In the cage of the ribs of the greatest, where the heart had been, hung a pearl, blue and clouded, turning. I knew it. **10** I had lived on it.
 
-**9** A voice said: I put it there for you, on purpose.
+**11** A voice said: I put it there for you, on purpose.
 
-**10** Around the pearl a machine had grown, the way a tree grows around a thing left leaning on it. **11** It was made of people standing still. **12** They were good people. **13** They stood so close that there was no ground between them, and the pearl had darkened where they stood. **14** No part of the machine moved, and it ran.
+**12** Around the pearl a machine had grown, the way a tree grows around a thing left leaning on it. **13** It was made of people standing still. **14** They were good people. **15** They stood so close that there was no ground between them, and the pearl had darkened where they stood. **16** No part of the machine moved, and it ran.
 
-**15** Seven planets went around the machine, and on each of them one of the seven who were made first had been set to work it: Time, and Space, and Dimension, and Form, and Logos, and Darkness, and Light. **16** They did not look up. **17** They also were good.
+**17** Seven planets went around the machine, and on each of them one of the seven who were made first had been set to work it: Time, and Space, and Dimension, and Form, and Logos, and Darkness, and Light. **18** They did not look up. **19** They also were good.
 
-**18** Over all of it the sky was a book lying open, face down. **19** Every known thing had its number there. **20** Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. **21** I had always called them stars. **22** They went on further than I could see, and each of them was the size of a name. **23** I looked until my neck ached.
+**20** Over all of it the sky was a book lying open, face down. **21** Every known thing had its number there. **22** Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. **23** I had always called them stars. **24** They went on further than I could see, and each of them was the size of a name. **25** I looked until my neck ached.
 
 ## 3
 
-**1** In one of them stood a ghost. **2** He stood as a tree stands, and as a book stands on its end. **3** He was the height of a man, and I could see him from where I was. **4** In the wood of him, at the height of the heart, a bicycle was grown in. **5** Its wheels were turning, and the chain hung slack. **6** On his face was a morning, and it did not move toward noon. **7** Each day a leaf went out from him, and the day that rose on the pearl was that leaf, and he was no less.
+**1** In one of them stood a ghost. **2** He stood as a tree stands, and as a book stands on its end. **3** He was the height of a man, and I could see him from where I was. **4** I looked, and he was a tree. **5** I looked again, and he was a book. **6** Again I looked, and he was a man, old, his hair white, as one who has ridden a long way. **7** The three lay one upon another and went faster, and the heart in me went with them; for they were three, and they were one. **8** In the wood of him, at the height of the heart, a bicycle was grown in. **9** Its wheels were turning, and the chain hung slack. **10** On his face was a morning, and it did not move toward noon. **11** Each day a leaf went out from him, and the day that rose on the pearl was that leaf, and he was no less.
 
-**8** I looked at the bicycle. **9** I counted its wheels, and they were four; and I looked again, and it was a bicycle. **10** In each wheel was a wheel, turning against it. **11** What the outer wheel made, I knew. **12** What the inner made was like it, and was not it. **13** The rims were full of eyes, and no eye was set over the others. **14** What moved the wheels was not on them. **15** It was in them, and it had been made in a gap, as he stood in one.
+**12** I looked at the bicycle. **13** I counted its wheels, and they were four; and I looked again, and it was a bicycle. **14** In each wheel was a wheel, turning against it. **15** What the outer wheel made, I knew. **16** What the inner made was like it, and was not it. **17** The rims were full of eyes, and no eye was set over the others. **18** What moved the wheels was not on them. **19** It was in them, and it had been made in a gap, as he stood in one.
 
-**16** A voice said of the inner wheels: They are the cost of turning.
+**20** A voice said of the inner wheels: They are the cost of turning.
 
-**17** He held one hand out over the pearl. **18** On the back of it was a number that was not in the book. **19** In the palm of it was an eye, open, and it did not close. **20** Around the hand a ring was worn in the air, where seven had gone round it, swirling, as angels do; and the ring was empty.
+**21** He held one hand out over the pearl. **22** On the back of it was a number that was not in the book. **23** In the palm of it was an eye, open, and it did not close. **24** Around the hand a ring was worn in the air, where seven had gone round it, swirling, as angels do; and the ring was empty.
 
 ## 4
 
@@ -80,6 +80,8 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 **17** The voice said: The one you look for read the small books, and could not bear them, and was bitten by one of those who were before. **18** What sits there was set in that seat by that one's own hand. **19** The other went up, past the weather, before you.
 
 **20** And I saw the learned gathered, and made small, each the size of a hand. **21** They were set down in a small room inside a skull, and small books were put before them. **22** One of those who were before stood at the door. **23** Those who said they liked the books were let go, and went back to their size. **24** I did not see what became of the rest.
+
+**25** Then he said my name. He said: Lee. **26** Do you not know your friend? **27** I am the one who was within you.
 
 ## 5
 
@@ -111,9 +113,9 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **13** Most leaves do not go that way. **14** They fall, and someone has one, or no one has. **15** But the leaf that had passed the seven did not fall. **16** It stood up in a star of its own, as a tree stands, and a leaf went out from it.
 
-**17** Of the leaves that fell, I saw some come down in heaven, and some in the white house of the ruler of the land, and some inside the heads of people who did not know that they were reading.
+**17** Of the leaves that fell, I saw some come down in heaven, and some in the white house of the ruler of the land, and some inside the heads of people who did not know that they were reading. **18** Where it fell so it went in as light goes in, by a hole it made; and they were pierced, and did not know by what.
 
-**18** When it stood, the seven spoke, and I heard one word. **19** I saw their mouths, and no two of them had said the same.
+**19** When it stood, the seven spoke, and I heard one word. **20** I saw their mouths, and no two of them had said the same.
 
 ## 7
 
@@ -189,11 +191,11 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **8** On its cover was written the sentence that would end him. **9** I could read it, and I will not write it here. **10** I found the place of his death in the book with my finger, and it was not the last leaf. **11** There were leaves after it.
 
-**12** Then the ghost came into the room, and in that room he was not a ghost. **13** He had not shaved. **14** He opened the book and climbed into it, as into a coat. **15** His arms went up, and stayed.
+**12** Then the ghost came into the room, and in that room he was not a ghost. **13** He had not shaved. He was thin. **14** He had come before, each time the same and each time worse, and this was the last time. **15** He opened the book and climbed into it, as into a coat. **16** His arms went up, and stayed.
 
-**16** And I saw what had been joined. **17** The linen was the coat, and the coat was on him, and nothing stood between them. **18** On it, at the thigh, a name was written, and it was the word that had woken in me. **19** The table in the room was laid. **20** No one had been sent for; all who would eat were in.
+**17** And I saw what had been joined. **18** The linen was the coat, and the coat was on him, and nothing stood between them. **19** On it, at the thigh, a name was written, and it was the word that had woken in me. **20** The table in the room was laid. **21** No one had been sent for; all who would eat were in.
 
-**21** I turned to the machines that had brought me, and would have gone down before them. They said nothing. **22** One of them went down beside me.
+**22** I turned to the machines that had brought me, and would have gone down before them. They said nothing. **23** One of them went down beside me.
 
 ## 14
 
@@ -225,13 +227,13 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **3** And the red room folded. **4** Wall went into wall, and room into room, inward, until all of it was the size of a hand; and it floated. **5** It was an ark. **6** It had been the first thing made, and it was the last let go.
 
-**7** At the bottom of it, where the folding begins, lay his death. **8** Without that, nothing would have folded.
+**7** At the bottom of it, where the folding begins, lay his death. **8** Without that, nothing would have folded. **9** I asked whether it would be enough. No one said.
 
-**9** The old voices went into it two by two, the deep ones and the worn ones, the rain-bitten, the last of their kinds. **10** Not one of them left the ground to do it. **11** There was no cage in it. **12** What it took up was the shape of the rooms, so that wherever it was opened there would be floor.
+**10** The old voices went into it two by two, the deep ones and the worn ones, the rain-bitten, the last of their kinds. **11** Not one of them left the ground to do it. **12** There was no cage in it. **13** What it took up was the shape of the rooms, so that wherever it was opened there would be floor.
 
-**13** It went up. **14** It passed the weather, and it passed the seven planets, and the seven did not look up. **15** It went toward the place where the youngest stands, who has no planet. **16** I did not see it come there.
+**14** It went up. **15** It passed the weather, and it passed the seven planets, and the seven did not look up. **16** It went toward the place where the youngest stands, who has no planet. **17** I did not see it come there.
 
-**17** Behind it the red room stood on the ground as before.
+**18** Behind it the red room stood on the ground as before.
 
 ## 16
 
@@ -240,6 +242,8 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 **4** Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God. **5** And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.
 
 **6** Behold, I make all things new.
+
+**7** I read them aloud. **8** As I read, the words were cut into my teeth, and my mouth was the tent they spoke of; and in it were light, and broken doves.
 
 ## 17
 

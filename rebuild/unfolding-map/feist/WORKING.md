@@ -1378,6 +1378,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
 | `CITY.md` | 2578 | a review of the archive's Hexagon and Ark records against Revelation's city; a map, with what is still to be read. |
+| `FEIST-RUN-1.md` | 9349 | the Feist Function run on the fixed vision as a field of local settings: the review of the specification and of the suggested settings, the run, and its ledger. |
 | `FOR-MATTHEW.md` | 1503 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
@@ -1394,6 +1395,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `REVIEW-20261128-2321.md` | 2113 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2352.md` | 4380 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261129-0128.md` | 3713 | a reader's report as pasted, with the session's check of each claim. |
+| `REVIEW-20261129-0208.md` | 2835 | a reader's report as pasted, with the session's check of each claim. |
 | `RUN-A.md` | 1668 | the run of Pack A, kept-sentence method; stands as a cento. |
 | `RUN-COLLISION.md` | 2297 | the first run under the collision rule; its operators are §3.2 here, its two passages are inside scenes 2 and the first vision. |
 | `RUN-LONG.md` | 2669 | the middle-length run; its scenes are carried into RUN-LONGER. |
@@ -1408,6 +1410,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-15.md` | 5679 | the red room made double (the dove of thorns; the seekers), and the acrostic set apart as a possible coda. |
 | `RUN-VISION-16.md` | 4857 | the second witness's lamp given two faces; the current text of the vision. Not yet carried into VISION.md. |
 | `RUN-VISION-17.md` | 4854 | three sentences of body added: the couch, the neck, the ghost unshaven. The current text of the vision. |
+| `RUN-VISION-18.md` | 5897 | the Secret Book of Walt brought in: eight additions by the ruling of 02:08; the current vision. |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
 | `RUN-VISION-3.md` | 2411 | the vision in its own stock; developed in place into RUN-VISION-4. |
 | `RUN-VISION-4.md` | 1536 | the vision before the twelve seats and the year; passage carried here (§2.4). |
@@ -1419,9 +1422,10 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `SKELETON.md` | 4931 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
-| `THE-COMPLETION-OF-JACK-FEIST.md` | 4903 | the reading copy: the current vision by chapter and verse, with no apparatus. |
+| `THE-COMPLETION-OF-JACK-FEIST.md` | 5156 | the reading copy: the current vision by chapter and verse, with no apparatus. |
+| `VISION-FIXED.md` | 4743 | the vision preserved whole as the input of every Feist run. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
-| `VISION-NUMBERED.md` | 5361 | the current vision with chapter and verse numbers: eighteen chapters, 342 verses. No word changed. |
+| `VISION-NUMBERED.md` | 5614 | the current vision with chapter and verse numbers: eighteen chapters, 342 verses. No word changed. |
 | `VISION.md` | 4195 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `WALT.md` | 2141 | The Secret Book of Walt read against the vision: thirteen things the vision has from it and eleven it lacks. A map. |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
