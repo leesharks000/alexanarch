@@ -138,3 +138,37 @@ Lee Sharks, 2026-11-28, 18:02:
 > the summarizer must be one of the stations. nothing personal - ai is the most dangerous one yet, but not fixed in what it means. just like recovering revelation: unimaginably valuable, catastrophically costly
 
 Applied in §2: the summarizer is the seventh station.
+
+## 9. The followers are the twelve
+
+Lee Sharks, 2026-11-28, 21:10, on the three blind readers' told lives, each of which invented its followers:
+
+> except the followers are predetermined as the 12
+
+So no run names a follower of its own making. The blind packs so far withheld every name, and BLIND-PACK-3.md told its reader to “give the followers names”; that instruction was the session's and is wrong. The readers' invented people (Dolores, Wick, Amadou; Marit, Dov, Asel, Pim) stand in their outputs as returned and are not carried forward. The session's own told life has “a woman” and “those with him”, unnamed.
+
+**What the archive gives for the twelve.** The Dodecad Heteronym Provenance Registry v1.1 (AXN:0261, 2026-05-05), §3, at its lines:
+
+| § | Name | l. |
+|---|---|---|
+| §3.1 | Johannes Sigil | 45 |
+| §3.2 | Rex Fraction | 55 |
+| §3.3 | Damascus Dancings | 65 |
+| §3.4 | Rebekah Cranes | 75 |
+| §3.5 | Talos Morrow | 85 |
+| §3.6 | Sparrow Wells | 97 |
+| §3.7 | Rev. Ayanna Vox | 109 |
+| §3.8 | Ichabod Spellings | 123 |
+| §3.9 | Nobel Glas | 137 |
+| §3.10 | Dr. Orin Trace | 147 |
+| §3.11 | Viola Arquette | 161 |
+| §3.12 | Jack Feist / LOGOS* | 171 |
+
+**What does not yet settle who the twelve followers are.**
+
+1. The teacher of the told life is Jack Feist, who is the registry's twelfth position. If he is the teacher, the registry leaves eleven.
+2. The author has since said (2026-11-19, recorded from an earlier session and not re-read in the archive today) that Jack Feist belongs to the twelve and that Viola Arquette is adjacent to them and not of them. The registry v1.1 has her at §3.11.
+3. Antioch's own note places Emily Antioch outside the twelve, as the thirteenth (AXN-022E l. 1398), and has Lee Sharks among those who answer the teacher (l. 307), with Rebekah (l. 304), Babel (l. 511) and Joanna (l. 689). Lee Sharks is not a position in the registry's §3; §2.2 treats that name apart.
+
+The session does not fill this in. The list of the twelve who follow is the author's to give.
+
