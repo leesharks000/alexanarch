@@ -349,3 +349,11 @@ Lee Sharks, 2026-11-29, 00:08:
 > we leave the forward facing sentences..lets read those records and fill the city
 
 So the eight sentences of SKELETON.md §7.4 (three promises in the addresses, three said to the youngest, the seal on the cover, the unturned hand) stand in Revelation's tense under the sign of completion. They are not to be turned. The city is written in RUN-VISION-13.md by the three motions of §23.
+
+## 25. The promise is quoted, as it is written
+
+Lee Sharks, 2026-11-29, 00:22:
+
+> and the promised @ the tabernacle and i will be your god and wipe every tear away etc? lets just quote revelation. as it is written. we see the book and read the words.
+
+So the vision quotes Revelation 21:3–5 in its own words, read from the book. It is the one exception to the rule that no source sentence crosses, and it is the author's. Carried out in RUN-VISION-14.md, in the King James text, checked against the archive's own quotation (AXN:004E l. 72), a seated text, and the seated Greek.
