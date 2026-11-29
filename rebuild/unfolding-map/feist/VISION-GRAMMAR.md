@@ -66,3 +66,23 @@ Of these, V5–V7, V9, V10 and V14 have each happened once in the runs. V2 and V
 ## 5. A first test, when wanted
 
 One sustained sequence, of the vision only, built on V1 to V4 and V8: an opening figure with a store; seven windows opened in an order that is not the told life's; each with the same fields unevenly filled; and for each thing the speaker has, its turned twin on the beast. The told life of RUN-LONGER.md is the source of events and is left as it stands.
+
+## 6. After the first test (added 20:47 to 20:50)
+
+Lee Sharks, 20:47, on RUN-VISION.md:
+
+> the symbols need to be more monumental
+
+And at 20:48, while the second test was being written:
+
+> everyday is for the gospel; for the vision, its machines, ghosts, bicycles, pearls, and so on - bigger
+
+> planets, space, dinosaurs, and so on
+
+What changes in the operators.
+
+- **V1, rewritten.** The opening holds a few symbols, each able to supply several clauses later. It is not a list of everything that happened to him. (The first wording, “with more attributes than the opening needs”, produced ten accessories.)
+- **V15. Raise to the world.** A relation from the told life is taken out of the thing it first stood in and made a condition of the world the vision shows: of its time, its sky, its ground. It has to bear more than one later use.
+- **V16. A cosmology under it.** V15 needs something to raise a relation into. Revelation had Philo's cosmos (In the Midst of the Seven §§9, 11.2). This corpus has The Secret Book of Walt §§II–V: a record before the world, a veil, seven made first in a fixed order, a youngest made last by the Book.
+- **V17. The stock is divided between the two books.** The everyday (windows, forms, counters, cards, waiting rooms) belongs to the told life. The vision's things are the corpus's own large and strange ones: machines, ghosts, bicycles, pearls, planets, space, dinosaurs, moons. This supersedes PARAMETERS.md §7.2, where Walt's furniture was let go from the vision; that sentence was the session's and is wrong for the vision.
+
