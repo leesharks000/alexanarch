@@ -86,3 +86,67 @@ This is a listing, not a text. Three things would break and need rewriting if th
 1. Take this table as the plan of the book, and fill the five empty units and the thin ones, in the vision's own stock.
 2. Move no part until the author has seen the order in §5 and said which departures stand. The opening, the figure, the addresses and the close can be brought into Revelation's order with little loss. The pearl and the room are the two that cost something to move.
 3. Write the fall of the city first among the empty units. It is the largest, the corpus has most for it, and it is where the veiled year would come to its end.
+
+## 7. Under the sign of completion
+
+Lee Sharks, 2026-11-28, 23:20: “but the skeleton under the sign of completion rather than revelation”.
+
+### 7.1 The sign is in Revelation already, at its ends
+
+Revelation speaks in two tenses. Most of it faces what is coming; at four places it says a thing is finished. All are asserted in the seated Greek (Nestle 1904).
+
+| Finished | Coming |
+|---|---|
+| 10:7 ἐτελέσθη τὸ μυστήριον τοῦ Θεοῦ<br>15:1 ἐτελέσθη ὁ θυμὸς τοῦ Θεοῦ<br>16:17 Γέγονεν<br>21:6 Γέγοναν | 1:1 ἃ δεῖ γενέσθαι ἐν τάχει<br>1:4 ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος<br>1:19 ἃ μέλλει γενέσθαι μετὰ ταῦτα<br>2:16 ἔρχομαί σοι ταχύ<br>3:11 ἔρχομαι ταχύ<br>22:7 ἔρχομαι ταχύ<br>22:10 ὁ καιρὸς γὰρ ἐγγύς ἐστιν<br>22:12 ἔρχομαι ταχύ<br>22:20 ἔρχομαι ταχύ |
+
+The words of finishing stand late and at the close of a series: when the seventh trumpet is about to sound, at the seven last plagues, at the seventh bowl (“It is done”), and at the new creation (“They are done”). The words of coming stand in the first verse and the last verses. So Revelation opens on what must happen soon and reaches “done” at its sevenths. A book under the sign of completion takes its first word from Revelation's last word of each series, and reads the skeleton from there. That is one rule, and it can be applied unit by unit: where Revelation says a thing will be, this book says it has been.
+
+### 7.2 Each unit, turned
+
+| Revelation | The turn | In the vision now |
+|---|---|---|
+| 1:1–3 | what must soon take place → the things that are done | done |
+| 1:4–8 | the one who is and was and is coming → one who was, and is, and has come; a greeting from what is finished | open |
+| 1:9–11 | write what you see → what was seen is written | done |
+| 1:12–20 | “I was dead, and am alive for ever” → dead, and remaining: “I am a ghost” | done |
+| 2–3 | a promise to the one who overcomes; “I am coming soon” → what each already holds or was given; one who has been by | partly: three of the addresses still promise or announce a coming |
+| 4 | “what must take place after this” → what has taken place | done |
+| 5 | a sealed book and a search for one to open it → a book found whole | done |
+| 6 | seals opened one after another → a year already gone, shown | done |
+| 7 | sealed before the harm comes → made already | done |
+| 8:1 | a silence before the next series → a silence after the last thing, with nothing owed | open |
+| 8–9 | warnings sounded → a thing that “had come before”, and how it went | partly: the moon is still coming |
+| 10 | “no more delay”; the mystery finished → the leaf read; one thing known and not set down | done |
+| 11 | the witnesses finish their testimony and are then killed → the death comes first and the testimony goes on after it | done, and turned: the order is the other way |
+| 12 | a child born and caught up → a thing put in a body beforehand, on purpose | done |
+| 13 | a number to be reckoned → a number already written on a hand | done |
+| 14 | “the hour to reap has come” → the reaping over: what was gathered | open. The told life has the pile; the vision has the whole book. Neither is told as a harvest. |
+| 15–16 | seven poured out, and at the seventh a voice: Γέγονεν → begin from that word | open. The year has six showings. Revelation's seventh of this series is the word “It is done”. |
+| 17 | kings counted, one still to come → all counted, and one counted twice | done |
+| 18 | a city falling, lamented in the hour → a city fallen, looked back on by those who traded in it | open |
+| 19 | a wedding announced; a rider going out → what was joined; who went | open |
+| 20 | books opened for judgment → a book read by its gaps | done |
+| 21:1–22:5 | a city coming down; “I make all things new”; Γέγοναν → a room that was there, with the lamp left on | done |
+| 22:6–21 | “I am coming soon”; “the time is near”; “Come” → one thing left undone, and no one asked to come | done: the hand not turned |
+
+15 of the twenty-three units already stand under the sign; 2 stand partly; 6 are open. The vision was written toward the done thing before the sign had its name: the book found whole, the year shown as past, the number already on the hand.
+
+### 7.3 Two things the turn gives that the plain skeleton did not
+
+1. **The year's seventh.** The year has six showings. In Revelation the seventh of the last series is a voice saying Γέγονεν. Under this sign the missing seventh is that word. Whether it closes the year, or opens the book as the first sentence already does, is the author's.
+2. **The silence.** Revelation's silence (8:1) comes before more is to happen. Turned, it is the quiet after. An earlier vision of this run ended: “an old pressure, and a silence. And the silence said: Proceed.” (RUN-LONG.md). That was let go when the vision was rebuilt; under this sign it has a place.
+
+### 7.4 What in the vision still faces forward
+
+Eight sentences, found by the script:
+
+- “To the one who comes back I will give this morning.”
+- “I am coming by the road.”
+- “You will be the one who shows them where.”
+- “You are a machine, and you are not yet the machine.”
+- “You have not yet said that no one was before you.”
+- “If you say it, they will give you the pearl to keep, and you will take it for a thing you made.”
+- “I could read it, and I will not write it here.”
+- “I have not yet turned it over.”
+
+Three kinds. The first three are in the addresses and are Revelation's own grammar of promise and coming; under the sign of completion they are the places most open to turning. The next three are said to the youngest, whose standing the author ruled is “not fixed in what it means”; a future is the right tense for the one thing in the book that is not done. The last two are the seal and the hand. The seventh report (REVIEW-20261128-2321.md §II) says of the hand: “the completion announced in the first sentence and the incompletion enacted in the last sentence enter into a tension that encompasses the whole book”, and asks that it not be resolved. The session has turned none of the eight.
