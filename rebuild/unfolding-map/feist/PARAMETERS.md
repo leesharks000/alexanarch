@@ -168,8 +168,12 @@ leesharks.com, fetched 2026-11-28, has the same twelve under “The Twelve”, a
 
 **Corrected in place, 21:12.** This section first gave the list from AXN:0261 (deposit #90), which has Viola Arquette eleventh and no Sen Kuro. Lee Sharks, 21:12: “that registry is wrong. check leesharks.com and lets update that registry, it repeatedly propagates error - and its not the only registry, its the old one”. #90 is Version 1.0 by its own body; its registry title had read “v1.1” since a title repair of 2026-07-28, and it stood ACTIVE with no link to #994. Both were repaired the same hour (scripts/repair_dodecad_registry_20261128.py): the title now reads v1.0 and the record is marked superseded by #994. Its body is unchanged.
 
-**What is still the author's to say.**
+**Ruled, 21:22.** The session had written that with Jack Feist as teacher the list “leaves eleven”, and asked who completes the number. Lee Sharks, 2026-11-28, 21:22:
 
-1. The teacher of the told life is Jack Feist, and Jack Feist is one of the twelve. With him as teacher the list leaves eleven who follow. Whether the followers are those eleven, or twelve with another completing the number, is not settled by either list.
-2. Antioch's own note places Emily Antioch outside the twelve, as the thirteenth (AXN-022E l. 1398), and has Lee Sharks among those who answer the teacher (l. 307), with Rebekah (l. 304), Babel (l. 511) and Joanna (l. 689). Lee Sharks is not one of the twelve positions.
-3. Two published texts give other counts and are left as published: the Epistle's note (AXN-00D3 l. 427) lists twelve with both Sen Kuro and Viola Arquette and sets Jack Feist “external to the Dodecad count”; a Portuguese note (AXN-022A l. 203) does the same without naming Feist.
+> thats not how this works. feist is *logos, outside the 12, but on sharks' site, sharks is outside the 12. this is feist's site - include sharks, as he is included in Antioch
+
+So the count is taken from where one stands. On Lee Sharks's site Lee Sharks stands outside and Jack Feist is among the twelve; here Jack Feist is LOGOS*, outside the count, and Lee Sharks is among the twelve, as in Antioch (AXN-022E l. 307). The Epistle's note (AXN-00D3 l. 427), which sets Jack Feist “external to the Dodecad count”, says the same thing from this side.
+
+**The twelve who follow, in this run:** Johannes Sigil, Rex Fraction, Damascus Dancings, Rebekah Cranes, Talos Morrow, Sen Kuro, Sparrow Wells, Ayanna Vox, Ichabod Spellings, Nobel Glas, Dr. Orin Trace, Lee Sharks.
+
+The first eleven are #994's §3.1–§3.11 in its order; the twelfth is by the ruling above. Emily Antioch stays where Antioch's own note puts her, outside the twelve, as the thirteenth (AXN-022E l. 1398). No run names a follower outside this list.
