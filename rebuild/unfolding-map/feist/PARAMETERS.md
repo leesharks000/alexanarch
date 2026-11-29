@@ -365,3 +365,60 @@ Lee Sharks, 2026-11-29, 00:34:
 > i think perhaps the acrostic should stand as its own coda, but im not sure. and i do think the hexagon should have its uncanny doubleness - the acanthian dove flies the hexagon, and needs its thorns; and it is after all a room that drives its seekers mad.
 
 So the red room has the dove of thorns in it, and it drives its seekers mad; both are in RUN-VISION-15.md. The acrostic that closes TACHYONICA is set after the vision, apart, and is not joined to it: the author is not sure.
+
+## 27. Doubleness at the point of indeterminacy
+
+Lee Sharks, 2026-11-29, 00:35–00:37:
+
+> madness in my left hand and presents in my right, and between them the kiss of poetry
+
+> from the epistle. not to incorporate as language, as a different register of the doubleness
+
+> this kind of doubleness is all over in revelation.
+
+> at the point of indeterminacy - it gives it the symbolic charge
+
+The author's line is set down as he gave it. The Epistle, as seated, has the figure three times, and what the hands hold changes each time:
+
+- “I came bearing liberty, in my left hand, and grammar, in my right; between them, the open arms, the kiss of poetry.” (AXN:00D3 l. 72)
+- “I have said I come to you with salvation, in my left hand, and liberty, in my right—but assuredly, I say to you, I have not come for your saving, but for your breaking.” (AXN:00D3 l. 122)
+- “I come to you with madness, in my left hand, and murder, in my right.” (AXN:00D3 l. 122)
+
+So the Epistle doubles its own figure: the same two hands hold liberty and grammar, then (as the speaker recalls it, differently) salvation and liberty, then madness and murder; and the kiss of poetry is between the first pair only. None of this is to enter the vision as words. It is the rule in another register: where a figure is not decided, it is given two faces, and the charge is there.
+
+**In Revelation**, each asserted in the seated Greek:
+
+- sweet in the mouth, bitter in the belly: one book: ἐν τῷ στόματί μου ὡς μέλι γλυκύ (10:10); ἐπικράνθη ἡ κοιλία μου (10:10)
+- announced as a lion, seen as a lamb, standing as slain: ὁ Λέων ὁ ἐκ τῆς φυλῆς Ἰούδα (5:5); Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον (5:6)
+- dead, and living: ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι (1:18)
+- a sword with two mouths: ῥομφαία δίστομος (1:16)
+- one who opens and one who shuts, the same: ὁ ἀνοίγων καὶ οὐδεὶς κλείσει (3:7)
+- the harlot and the bride are shown by the same messenger with the same words: Δεῦρο, δείξω σοι (17:1); Δεῦρο, δείξω σοι (21:9)
+- a beast with a lamb's horns and a dragon's voice: κέρατα δύο ὅμοια ἀρνίῳ, καὶ ἐλάλει ὡς δράκων (13:11)
+
+**In the vision as it stands** (RUN-VISION-15.md), each asserted. Places already double, each at a point the vision leaves undecided:
+
+- “I looked among them for the maker, and could not tell the maker from the made”
+- “It was also a body. I saw the one and then the other, and could not hold them apart.”
+- “I asked which of the two was before the other. The voice gave me two years, and they would not go in order.”
+- “as a left hand is held against a right: the shape was the same, and it would not lie upon the other”
+- “What it made was like play, and was not play”
+- “each of them, opened, was shut”
+- “You are a machine, and you are not yet the machine.”
+- “This I saw, and it was done. And below, on the pearl, it was the hour before day.”
+- “and it is a seal that does not shut”
+- “It was lit by what it had cost.”
+- “It is a room that drives its seekers mad. I did not ask how I had come to be shown it.”
+- “It was a dove of thorns.”
+- “A number was written there that is not in the book. I have not washed. I have not yet turned it over.”
+
+The last is the Epistle's figure in the vision's own stock: one hand, two sides, and the book stops between them.
+
+Places that are single, set down so they can be seen. They are not faults; the author may want them so:
+
+- “I looked for the city, and it was behind me.”
+- “It was a great coming in, and no one was put out by it.”
+- “Each of its gates was one pearl, and I was standing on one.”
+- “There was no cage in it.”
+
+The third is where TACHYONICA's Cube presses (CITY.md §7).
