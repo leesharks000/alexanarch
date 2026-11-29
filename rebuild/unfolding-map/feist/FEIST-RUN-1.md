@@ -1,6 +1,6 @@
 # The Feist Function on the vision: run 1
 
-Working file, not a deposit. 2026-11-29. A new file. The fixed vision is VISION-FIXED.md and is not touched.
+Working file, not a deposit. 2026-11-29. A new file. Its input is VISION-FIXED-RUN-1.md (RUN-VISION-18), which is not touched. The vision has since been drawn back (RUN-VISION-19.md); this run stands as a witness of the earlier state.
 
 Lee Sharks, 02:08: “its time for the feist function. preserve the vision whole separately - this is a new file. review the feist function docs... here are chatgpt's suggestions about settings”.
 
@@ -351,7 +351,7 @@ These stand to the letter in the run; the script asserts each.
 
 ## 7. What this run is not
 
-1. It is one run. The specification says the output differs each time; a second run is made from VISION-FIXED.md, not from this.
+1. It is one run. The specification says the output differs each time; a second run is made from the fixed vision, not from this.
 2. It is a light run by the specification's own averages, and deliberately uneven. The numbers in section 3 are counts of what was done, not a calibration.
 3. No symbol is explained, no held place is filled, no number is changed. Two places that were whole are now torn, and one letter (to Form) no longer finishes.
 4. The words brought in are Pearl's, at their lines. Nothing is taken from the specification's own examples.

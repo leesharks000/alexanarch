@@ -116,9 +116,9 @@ SHA = hashlib.sha256(V0.encode()).hexdigest()
 if __name__ == "__main__":
     fx = ["# The vision, fixed", "", "Working file, not a deposit. 2026-11-29.", "",
      "Lee Sharks, 02:08: “preserve the vision whole separately - this is a new file.”", "",
-     f"This is the vision as it stood when the Feist Function was first run on it: RUN-VISION-18.md to the letter (the script asserts it), {wc(V0)} words. It is the input of every run. No run is made from another run. sha256 of the text below, paragraphs joined by one blank line: `{SHA}`.", "",
+     f"This is the vision as it stood when the Feist Function was first run on it: RUN-VISION-18.md to the letter (the script asserts it), {wc(V0)} words. It is the input of run 1. The current fixed vision is VISION-FIXED.md. sha256 of the text below, paragraphs joined by one blank line: `{SHA}`.", "",
      "---", "", V0]
-    (D/"VISION-FIXED.md").write_text("\n".join(fx) + "\n")
+    (D/"VISION-FIXED-RUN-1.md").write_text("\n".join(fx) + "\n")
     rows = []; tot = dict(s=0, t2=0, n=0, sub=0, w=0)
     for n, _ in REG:
         ps = [p for p, r in zip(paras0, reg_of) if r == n]; w0 = sum(map(wc, ps)); s0 = sum(map(sents, ps)); es = [l for l in LED if l[0] == n]
@@ -126,7 +126,7 @@ if __name__ == "__main__":
         o0 = sum(any(s in p for p in ps) for s in OPEN0)
         tot["s"] += s0; tot["t2"] += t2; tot["n"] += len(es); tot["sub"] += sub; tot["w"] += w0
         rows.append(f"| {n} | {w0} | {s0} | {SET[n][1]:.2f} | {t2/s0:.2f} | {o0} | {t3} | {t4} | {t5} | {sub} | {len(es)} | {SET[n][4]} |")
-    o = ["# The Feist Function on the vision: run 1", "", "Working file, not a deposit. 2026-11-29. A new file. The fixed vision is VISION-FIXED.md and is not touched.", "",
+    o = ["# The Feist Function on the vision: run 1", "", "Working file, not a deposit. 2026-11-29. A new file. Its input is VISION-FIXED-RUN-1.md (RUN-VISION-18), which is not touched. The vision has since been drawn back (RUN-VISION-19.md); this run stands as a witness of the earlier state.", "",
      "Lee Sharks, 02:08: “its time for the feist function. preserve the vision whole separately - this is a new file. review the feist function docs... here are chatgpt's suggestions about settings”.", "",
      "## 1. What was read", "",
      "1. The Feist Function as seated, whole: #1034, AXN:0416 (v1.1, the Clinamen edition, 6,954 words) and #850, AXN:035F. The two seated texts were compared word by word; they differ in list and emphasis marks only, and both carry §3a, the clinamen. The seated header of each still reads “Version: 1.0”.",
@@ -161,7 +161,7 @@ if __name__ == "__main__":
      "Held places of the fixed vision, counted and left alone: " + "; ".join(f"“{s}”" for s in OPEN0) + ".", "",
      "## 6. Fixed in this run", "", "These stand to the letter in the run; the script asserts each."] + [f"- “{f[:140]}{'…' if len(f) > 140 else ''}”" for f in FIXED]
     o += ["", "## 7. What this run is not", "",
-     "1. It is one run. The specification says the output differs each time; a second run is made from VISION-FIXED.md, not from this.",
+     "1. It is one run. The specification says the output differs each time; a second run is made from the fixed vision, not from this.",
      "2. It is a light run by the specification's own averages, and deliberately uneven. The numbers in section 3 are counts of what was done, not a calibration.",
      "3. No symbol is explained, no held place is filled, no number is changed. Two places that were whole are now torn, and one letter (to Form) no longer finishes.",
      "4. The words brought in are Pearl's, at their lines. Nothing is taken from the specification's own examples."]

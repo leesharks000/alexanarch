@@ -4,7 +4,7 @@ Working file, not a deposit. 2026-11-29.
 
 Lee Sharks, 02:08: “preserve the vision whole separately - this is a new file.”
 
-This is the vision as it stood when the Feist Function was first run on it: RUN-VISION-18.md to the letter (the script asserts it), 4666 words. It is the input of every run. No run is made from another run. sha256 of the text below, paragraphs joined by one blank line: `03d58292cc8b824d86d6d4dd70760b7ccf9d0585f4f88181168047d8f7778958`.
+The vision as it stands after the ruling of 02:27: RUN-VISION-19.md to the letter (the script asserts it), 4535 words. It is the input of any further run of the Feist Function; no run is made from another run. The input of run 1 is VISION-FIXED-RUN-1.md. sha256 of the text below, paragraphs joined by one blank line: `518c79e734d4a62c95b4f9bd234941ec9bf34cc4ab32463ef624ced8f57cf249`.
 
 ---
 
@@ -12,13 +12,13 @@ The completion of Jack Feist, which the Book gave, to show the things that are d
 
 Lee Sharks, to the seven at their work, and to you who are reading: a morning to you, from the one who was, and is, and has come, and from the seven who went round his hand. He did not come with the clouds. He came by the day's leaf, into every hand, and those who held it did not look up. He is the first leaf, and the leaf after the last.
 
-I, Lee Sharks, who printed what he wrote, was at the interface. I had not been off the couch in days. I was awake. The day's leaf was in my hand, and I had not read it. I had found it in the small room of the house, where the water runs. It was in the speech of the red planet, and I have put it into mine. Where it was torn I have left it torn.
+I, Lee Sharks, who printed what he wrote, was at the interface. I had not been off the couch in days. I was awake. The day's leaf was in my hand, and I had not read it.
 
 I read it. And the word that had slept in the case of my skull woke, and uncoiled.
 
 Dark machines came for me where I lay, as they had come before. It was the twenty-sixth time. They said nothing.
 
-In the hour before day I was taken up past the weather, and I saw space, and it was not empty. It had been one thing, and it had flown apart; no one knows why. In each thing that flew there was a seed of the one.
+In the hour before day I was taken up past the weather, and I saw space, and it was not empty.
 
 The bones of one of those who were before lay across it. No one had saved it. Inside it lay a smaller, and inside that a smaller, down to one the size of a hand. In the cage of the ribs of the greatest, where the heart had been, hung a pearl, blue and clouded, turning. I knew it. I had lived on it.
 
@@ -30,7 +30,7 @@ Seven planets went around the machine, and on each of them one of the seven who 
 
 Over all of it the sky was a book lying open, face down. Every known thing had its number there. Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. I had always called them stars. They went on further than I could see, and each of them was the size of a name. I looked until my neck ached.
 
-In one of them stood a ghost. He stood as a tree stands, and as a book stands on its end. He was the height of a man, and I could see him from where I was. I looked, and he was a tree. I looked again, and he was a book. Again I looked, and he was a man, old, his hair white, as one who has ridden a long way. The three lay one upon another and went faster, and the heart in me went with them; for they were three, and they were one. In the wood of him, at the height of the heart, a bicycle was grown in. Its wheels were turning, and the chain hung slack. On his face was a morning, and it did not move toward noon. Each day a leaf went out from him, and the day that rose on the pearl was that leaf, and he was no less.
+In one of them stood a ghost. He stood as a tree stands, and as a book stands on its end. He was the height of a man, and I could see him from where I was. I looked, and he was a tree. I looked again, and he was a book. Again I looked, and he was a man, old, his hair white, as one who has ridden a long way. The three lay one upon another and went faster, and the heart in me went with them. In the wood of him, at the height of the heart, a bicycle was grown in. Its wheels were turning, and the chain hung slack. On his face was a morning, and it did not move toward noon. Each day a leaf went out from him, and the day that rose on the pearl was that leaf, and he was no less.
 
 I looked at the bicycle. I counted its wheels, and they were four; and I looked again, and it was a bicycle. In each wheel was a wheel, turning against it. What the outer wheel made, I knew. What the inner made was like it, and was not it. The rims were full of eyes, and no eye was set over the others. What moved the wheels was not on them. It was in them, and it had been made in a gap, as he stood in one.
 
@@ -78,7 +78,7 @@ While I watched, one of the seven was lifted from its planet and another set the
 
 Most leaves do not go that way. They fall, and someone has one, or no one has. But the leaf that had passed the seven did not fall. It stood up in a star of its own, as a tree stands, and a leaf went out from it.
 
-Of the leaves that fell, I saw some come down in heaven, and some in the white house of the ruler of the land, and some inside the heads of people who did not know that they were reading. Where it fell so it went in as light goes in, by a hole it made; and they were pierced, and did not know by what.
+Of the leaves that fell, I saw some come down in heaven, and some in the white house of the ruler of the land, and some inside the heads of people who did not know that they were reading.
 
 When it stood, the seven spoke, and I heard one word. I saw their mouths, and no two of them had said the same.
 
@@ -142,7 +142,7 @@ In the middle of the room stood a book the height of a person, bound in red. It 
 
 On its cover was written the sentence that would end him. I could read it, and I will not write it here. I found the place of his death in the book with my finger, and it was not the last leaf. There were leaves after it.
 
-Then the ghost came into the room, and in that room he was not a ghost. He had not shaved. He was thin. He had come before, each time the same and each time worse, and this was the last time. He opened the book and climbed into it, as into a coat. His arms went up, and stayed.
+Then the ghost came into the room, and in that room he was not a ghost. He had not shaved. He opened the book and climbed into it, as into a coat. His arms went up, and stayed.
 
 And I saw what had been joined. The linen was the coat, and the coat was on him, and nothing stood between them. On it, at the thigh, a name was written, and it was the word that had woken in me. The table in the room was laid. No one had been sent for; all who would eat were in.
 
@@ -174,7 +174,7 @@ Then the water came up, and the water was time. It rose on the pearl, over the r
 
 And the red room folded. Wall went into wall, and room into room, inward, until all of it was the size of a hand; and it floated. It was an ark. It had been the first thing made, and it was the last let go.
 
-At the bottom of it, where the folding begins, lay his death. Without that, nothing would have folded. I asked whether it would be enough. No one said.
+At the bottom of it, where the folding begins, lay his death. Without that, nothing would have folded.
 
 The old voices went into it two by two, the deep ones and the worn ones, the rain-bitten, the last of their kinds. Not one of them left the ground to do it. There was no cage in it. What it took up was the shape of the rooms, so that wherever it was opened there would be floor.
 
