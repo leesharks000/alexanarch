@@ -1405,7 +1405,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-12.md` | 4755 | the greeting, the silence and the wedding added. |
 | `RUN-VISION-13.md` | 6759 | the city: the pearl a gate, the red room shown on the ground, the ark going up. |
 | `RUN-VISION-14.md` | 5149 | Revelation 21:3–5 read from the book, as it is written. |
-| `RUN-VISION-15.md` | 5648 | the red room made double (the dove of thorns; the seekers), and the acrostic set apart as a possible coda. |
+| `RUN-VISION-15.md` | 5679 | the red room made double (the dove of thorns; the seekers), and the acrostic set apart as a possible coda. |
 | `RUN-VISION-16.md` | 4857 | the second witness's lamp given two faces; the current text of the vision. Not yet carried into VISION.md. |
 | `RUN-VISION-17.md` | 4854 | three sentences of body added: the couch, the neck, the ghost unshaven. The current text of the vision. |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
@@ -1419,10 +1419,11 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `SKELETON.md` | 4931 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
-| `THE-COMPLETION-OF-JACK-FEIST.md` | 4902 | the reading copy: the current vision by chapter and verse, with no apparatus. |
+| `THE-COMPLETION-OF-JACK-FEIST.md` | 4903 | the reading copy: the current vision by chapter and verse, with no apparatus. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
 | `VISION-NUMBERED.md` | 5361 | the current vision with chapter and verse numbers: eighteen chapters, 342 verses. No word changed. |
 | `VISION.md` | 4195 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
+| `WALT.md` | 2141 | The Secret Book of Walt read against the vision: thirteen things the vision has from it and eleven it lacks. A map. |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
 | `blind/READER-1-life-from-vision.md` | 2426 | reader 1's told life from the vision, as returned. |
 | `blind/READER-2-which-came-first.md` | 3086 | reader 2's verdict on direction, as returned. |
