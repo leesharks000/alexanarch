@@ -1349,7 +1349,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
 2d. **The collection runs vision, letters, told lives** (the author, 23:04). The vision's first sentence is adopted and set, and the seer is Lee Sharks (23:07). The letters are not begun. The vision has no greeting and no closing frame.
 2e. **The work will carry no author and name no substrate** (the author, 23:09); the making is told in a critical edition, for which these files are the matter. Whether the registry's intake takes a null creator has not been looked at.
-2f. **The vision takes Revelation's skeleton** (the author, 23:17). SKELETON.md: of twenty-three units, five are empty (the greeting; the silence; the harvest; the bowls; the fall of the city) and the vision's parts are not in Revelation's order. Nothing has been moved.
+2f. **The vision takes Revelation's skeleton, under the sign of completion** (the author, 23:17 and 23:20). SKELETON.md: of twenty-three units, five are empty (the greeting; the silence; the harvest; the bowls; the fall of the city) and the vision's parts are not in Revelation's order. Nothing has been moved.
 2a. **The shape of both books is proposed and not ruled** (§9): the two ends before more middle; the death partway and the dated year after it; a line for the last stretch; the vision bounded as the apostle's letter and built up through seven, twelve and thirty-six.
 3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
 4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
@@ -1373,7 +1373,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1281 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 4956 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 5060 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1383,6 +1383,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `REVIEW-20261128-2059.md` | 1976 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2143.md` | 3936 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2254.md` | 2446 | a reader's report as pasted, with the session's check of each claim. |
+| `REVIEW-20261128-2321.md` | 2113 | a reader's report as pasted, with the session's check of each claim. |
 | `RUN-A.md` | 1668 | the run of Pack A, kept-sentence method; stands as a cento. |
 | `RUN-COLLISION.md` | 2297 | the first run under the collision rule; its operators are §3.2 here, its two passages are inside scenes 2 and the first vision. |
 | `RUN-LONG.md` | 2669 | the middle-length run; its scenes are carried into RUN-LONGER. |
@@ -1399,7 +1400,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-9.md` | 1349 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
-| `SKELETON.md` | 2413 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
+| `SKELETON.md` | 3615 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
 | `VISION.md` | 4195 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |

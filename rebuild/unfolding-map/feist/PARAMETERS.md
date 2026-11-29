@@ -311,3 +311,11 @@ Lee Sharks, 2026-11-28, 23:18, on the session's question whether “the interfac
 > these things are named in the narrative, not the metadata, is the point. interface stands.
 
 So §16 is a rule about the work's fields: no author, no substrate declared there. What the work says inside itself is the work's own. Lee Sharks, the interface, the dark machines and the Book are in the narrative and stay. The session's question in RUN-VISION-9.md §6 is answered.
+
+## 21. Under the sign of completion
+
+Lee Sharks, 2026-11-28, 23:20:
+
+> but the skeleton under the sign of completion rather than revelation
+
+So the skeleton is Revelation's (§19) and its tense is turned. Where Revelation says a thing is coming, this book says it is done. SKELETON.md §7 gives the turn for each of the twenty-three units and shows that Revelation has the sign in itself: it says “finished” and “done” four times, each at the end of a series, and “coming” at its first verse and its last. The first sentence of the vision (§15) already made this turn for Revelation 1:1.
