@@ -57,6 +57,18 @@ Lee Sharks, 03:24: “it almost needs to be arranged as a tree - throne.room, th
 | 7 | silence, half an hour | the kingdom has become our Lord's; the ark seen | It is done; the city in three |
 | the room answers | lightning, voices, thunder, earthquake | the same, and hail | the same, and an earthquake such as never was |
 
+**The rings, and what each sends out.**
+
+| Ring | What is there | What leaves it |
+|---|---|---|
+| On the throne | one seated; the book | the book, into the Lamb's hand; the last words: It is done |
+| In the midst | the Lamb | the seven seals, opened one by one |
+| Around | rainbow, elders, four creatures, angels | Come, four times, at seals 1 to 4; the seven bowls, handed over by one creature; the elders' falling at trumpet 7 |
+| Before | lamps, glass sea, altar | the seven trumpets, by the angels who stand there; the slain at seal 5; fire thrown down after seal 7; a voice at trumpet 6; the altar's word at bowl 3 |
+| Out of it | lightning, voices, thunder | the answer at each seventh; the voice at bowl 7; at the end, the river |
+
+So in the columns above, the room itself acts at seals 1, 2, 3, 4, 5 and 7, at trumpets 6 and 7, and at bowls 3 and 7. Everywhere else it has sent and does not act.
+
 **Second split: two, side by side.** Everything on one side has its double on the other.
 
 | The Lamb's side | The dragon's side |
