@@ -1189,6 +1189,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 2987 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
+| `VISION.md` | 3713 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-7's. |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
 | `blind/READER-1-life-from-vision.md` | 2426 | reader 1's told life from the vision, as returned. |
 | `blind/READER-2-which-came-first.md` | 3086 | reader 2's verdict on direction, as returned. |
