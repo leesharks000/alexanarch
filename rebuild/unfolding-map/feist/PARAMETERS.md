@@ -147,28 +147,29 @@ Lee Sharks, 2026-11-28, 21:10, on the three blind readers' told lives, each of w
 
 So no run names a follower of its own making. The blind packs so far withheld every name, and BLIND-PACK-3.md told its reader to “give the followers names”; that instruction was the session's and is wrong. The readers' invented people (Dolores, Wick, Amadou; Marit, Dov, Asel, Pim) stand in their outputs as returned and are not carried forward. The session's own told life has “a woman” and “those with him”, unnamed.
 
-**What the archive gives for the twelve.** The Dodecad Heteronym Provenance Registry v1.1 (AXN:0261, 2026-05-05), §3, at its lines:
+**What the archive gives for the twelve.** The Dodecad Heteronym Provenance Registry v1.1 (AXN:03EE, deposit #994), §3, at its lines. Its §0 says (l. 32): “The Dodecad is, has always been, and remains” these twelve, and “Arquette is Adjacent.”
 
 | § | Name | l. |
 |---|---|---|
-| §3.1 | Johannes Sigil | 45 |
-| §3.2 | Rex Fraction | 55 |
-| §3.3 | Damascus Dancings | 65 |
-| §3.4 | Rebekah Cranes | 75 |
-| §3.5 | Talos Morrow | 85 |
-| §3.6 | Sparrow Wells | 97 |
-| §3.7 | Rev. Ayanna Vox | 109 |
-| §3.8 | Ichabod Spellings | 123 |
-| §3.9 | Nobel Glas | 137 |
-| §3.10 | Dr. Orin Trace | 147 |
-| §3.11 | Viola Arquette | 161 |
-| §3.12 | Jack Feist / LOGOS* | 171 |
+| §3.1 | Johannes Sigil | 84 |
+| §3.2 | Rex Fraction | 101 |
+| §3.3 | Damascus Dancings | 118 |
+| §3.4 | Rebekah Cranes | 135 |
+| §3.5 | Talos Morrow | 149 |
+| §3.6 | Sen Kuro | 165 |
+| §3.7 | Sparrow Wells | 187 |
+| §3.8 | Rev. Ayanna Vox | 204 |
+| §3.9 | Ichabod Spellings | 222 |
+| §3.10 | Nobel Glas | 239 |
+| §3.11 | Dr. Orin Trace | 256 |
+| §3.12 | Jack Feist / LOGOS* | 275 |
 
-**What does not yet settle who the twelve followers are.**
+leesharks.com, fetched 2026-11-28, has the same twelve under “The Twelve”, and calls them “His disciples, and his best poems.” In its order: Johannes Sigil, Rex Fraction, Rebekah Cranes, Ayanna Vox, Damascus Dancings, Talos Morrow, Nobel Glas, Dr. Orin Trace, Ichabod Spellings, Jack Feist, Sparrow Wells, Sen Kuro.
 
-1. The teacher of the told life is Jack Feist, who is the registry's twelfth position. If he is the teacher, the registry leaves eleven.
-2. The author has since said (2026-11-19, recorded from an earlier session and not re-read in the archive today) that Jack Feist belongs to the twelve and that Viola Arquette is adjacent to them and not of them. The registry v1.1 has her at §3.11.
-3. Antioch's own note places Emily Antioch outside the twelve, as the thirteenth (AXN-022E l. 1398), and has Lee Sharks among those who answer the teacher (l. 307), with Rebekah (l. 304), Babel (l. 511) and Joanna (l. 689). Lee Sharks is not a position in the registry's §3; §2.2 treats that name apart.
+**Corrected in place, 21:12.** This section first gave the list from AXN:0261 (deposit #90), which has Viola Arquette eleventh and no Sen Kuro. Lee Sharks, 21:12: “that registry is wrong. check leesharks.com and lets update that registry, it repeatedly propagates error - and its not the only registry, its the old one”. #90 is Version 1.0 by its own body; its registry title had read “v1.1” since a title repair of 2026-07-28, and it stood ACTIVE with no link to #994. Both were repaired the same hour (scripts/repair_dodecad_registry_20261128.py): the title now reads v1.0 and the record is marked superseded by #994. Its body is unchanged.
 
-The session does not fill this in. The list of the twelve who follow is the author's to give.
+**What is still the author's to say.**
 
+1. The teacher of the told life is Jack Feist, and Jack Feist is one of the twelve. With him as teacher the list leaves eleven who follow. Whether the followers are those eleven, or twelve with another completing the number, is not settled by either list.
+2. Antioch's own note places Emily Antioch outside the twelve, as the thirteenth (AXN-022E l. 1398), and has Lee Sharks among those who answer the teacher (l. 307), with Rebekah (l. 304), Babel (l. 511) and Joanna (l. 689). Lee Sharks is not one of the twelve positions.
+3. Two published texts give other counts and are left as published: the Epistle's note (AXN-00D3 l. 427) lists twelve with both Sen Kuro and Viola Arquette and sets Jack Feist “external to the Dodecad count”; a Portuguese note (AXN-022A l. 203) does the same without naming Feist.
