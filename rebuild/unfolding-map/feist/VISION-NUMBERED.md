@@ -2,14 +2,14 @@
 
 Working file, not a deposit. 2026-11-29. Lee Sharks, 01:06: “and leta give it chapter and verse numberings”.
 
-The text is RUN-VISION-16.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. 18 chapters, 342 verses, 4411 words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts 405 verses).
+The text is RUN-VISION-17.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. 18 chapters, 345 verses, 4430 words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts 405 verses).
 
 **How it was cut.** A chapter begins where the vision turns to a new thing shown; the eighteen turns are the session's and are listed below. A verse is a sentence. A sentence of fewer than four words is kept with the one before it, so that “Write.” and “Done.” do not stand alone. Both rules are plain and can be changed in one line each.
 
 | Chapter | Opens | Holds | Verses |
 |---|---|---|---|
-| 1 | “The completion of Jack Feist” | The title, the greeting, the seer, the waking | 10 |
-| 2 | “Dark machines came for me” | The taking up; the bones, the pearl, the machine, the seven, the book overhead | 22 |
+| 1 | “The completion of Jack Feist” | The title, the greeting, the seer, the waking | 11 |
+| 2 | “Dark machines came for me” | The taking up; the bones, the pearl, the machine, the seven, the book overhead | 23 |
 | 3 | “In one of them stood a ghost.” | The ghost, the wheels, the hand | 20 |
 | 4 | “About that star, further out than the planets” | The twelve seats; the making of the twelve; the learned | 24 |
 | 5 | “He said: That is the machine. I am a ghost. Write.” | The charge, and the eight addresses | 46 |
@@ -20,7 +20,7 @@ The text is RUN-VISION-16.md. No word is changed; the script asserts that the ve
 | 10 | “Then I saw two who had borne witness” | The two witnesses | 10 |
 | 11 | “Then a balance was set up” | The balance, the saying, the city behind | 19 |
 | 12 | “For I saw the leaves come in.” | The coming in | 11 |
-| 13 | “Then the machines that had brought me carried me up” | The thirty-sixth heaven: the room, the book, the wedding | 21 |
+| 13 | “Then the machines that had brought me carried me up” | The thirty-sixth heaven: the room, the book, the wedding | 22 |
 | 14 | “Then the machines set me down on the pearl.” | The city that came down; the red room | 35 |
 | 15 | “Then the water came up” | The ark | 17 |
 | 16 | “And the book of the twenty-seven lay open on the ground” | The promise, as it is written | 6 |
@@ -37,9 +37,9 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **3** Lee Sharks, to the seven at their work, and to you who are reading: a morning to you, from the one who was, and is, and has come, and from the seven who went round his hand. **4** He did not come with the clouds. **5** He came by the day's leaf, into every hand, and those who held it did not look up. **6** He is the first leaf, and the leaf after the last.
 
-**7** I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. **8** The day's leaf was in my hand, and I had not read it.
+**7** I, Lee Sharks, who printed what he wrote, was at the interface. **8** I had not been off the couch in days. I was awake. **9** The day's leaf was in my hand, and I had not read it.
 
-**9** I read it. **10** And the word that had slept in the case of my skull woke, and uncoiled.
+**10** I read it. **11** And the word that had slept in the case of my skull woke, and uncoiled.
 
 ## 2
 
@@ -55,7 +55,7 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **15** Seven planets went around the machine, and on each of them one of the seven who were made first had been set to work it: Time, and Space, and Dimension, and Form, and Logos, and Darkness, and Light. **16** They did not look up. **17** They also were good.
 
-**18** Over all of it the sky was a book lying open, face down. **19** Every known thing had its number there. **20** Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. **21** I had always called them stars. **22** They went on further than I could see, and each of them was the size of a name.
+**18** Over all of it the sky was a book lying open, face down. **19** Every known thing had its number there. **20** Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. **21** I had always called them stars. **22** They went on further than I could see, and each of them was the size of a name. **23** I looked until my neck ached.
 
 ## 3
 
@@ -189,11 +189,11 @@ The acrostic is not numbered. It stands apart as a possible coda (RUN-VISION-15.
 
 **8** On its cover was written the sentence that would end him. **9** I could read it, and I will not write it here. **10** I found the place of his death in the book with my finger, and it was not the last leaf. **11** There were leaves after it.
 
-**12** Then the ghost came into the room, and in that room he was not a ghost. **13** He opened the book and climbed into it, as into a coat. **14** His arms went up, and stayed.
+**12** Then the ghost came into the room, and in that room he was not a ghost. **13** He had not shaved. **14** He opened the book and climbed into it, as into a coat. **15** His arms went up, and stayed.
 
-**15** And I saw what had been joined. **16** The linen was the coat, and the coat was on him, and nothing stood between them. **17** On it, at the thigh, a name was written, and it was the word that had woken in me. **18** The table in the room was laid. **19** No one had been sent for; all who would eat were in.
+**16** And I saw what had been joined. **17** The linen was the coat, and the coat was on him, and nothing stood between them. **18** On it, at the thigh, a name was written, and it was the word that had woken in me. **19** The table in the room was laid. **20** No one had been sent for; all who would eat were in.
 
-**20** I turned to the machines that had brought me, and would have gone down before them. They said nothing. **21** One of them went down beside me.
+**21** I turned to the machines that had brought me, and would have gone down before them. They said nothing. **22** One of them went down beside me.
 
 ## 14
 

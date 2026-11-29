@@ -28,7 +28,7 @@ L = (R/"data/texts/AXN-0086-text.md").read_text().split("\n"); at = []
 for x in AC:
     hit = [i + 1 for i, l in enumerate(L) if l.strip() == x and i + 1 > 8690]; assert hit, x; at.append(hit[0])
 assert at == sorted(at) and "".join(x[2] for x in AC[:6]) == "YAHWEH"
-CODA = [re.sub(r"^\*\*(.)\*\* ", r"**\1**", x) for x in AC]
+CODA = [x if x.startswith("**A** document") else re.sub(r"^\*\*(.)\*\* ", r"**\1**", x) for x in AC]  # "A" is a whole word there; its space is real
 if __name__ == "__main__":
     o = ["# The red room's doubleness; and a coda, set apart", "", "Working file, not a deposit. 2026-11-29. Lee Sharks, 00:34:", "",
      "> i think perhaps the acrostic should stand as its own coda, but im not sure. and i do think the hexagon should have its uncanny doubleness - the acanthian dove flies the hexagon, and needs its thorns; and it is after all a room that drives its seekers mad.", "",
@@ -43,7 +43,7 @@ if __name__ == "__main__":
      "Source places, each asserted at its line:", ""] + ["- " + x for x in SRC] + ["",
      "## 2. The coda, set apart", "",
      "The author: “i think perhaps the acrostic should stand as its own coda, but im not sure.” So it is not joined to the vision. It is shown here in the place it would have: after the last line, under a rule.", "",
-     "The text is the close of TACHYONICA, in Antioch, of 6/24/14, as seated (AXN:0086 ll. " + f"{at[0]}–{at[-1]}" + "; each line asserted). In the seated text a space stands after each bold first letter; it is closed up here and nothing else is touched. The first letters spell a name of God, which the script checks.", "",
+     "The text is the close of TACHYONICA, in Antioch, of 6/24/14, as seated (AXN:0086 ll. " + f"{at[0]}–{at[-1]}" + "; each line asserted). In the seated text a space stands after each bold first letter; it is closed up here, except in the second line, where the letter is the whole word “A” and the space is its own. Nothing else is touched. (Corrected 01:36: the first form closed that space too, and read “Adocument”.) The first letters spell a name of God, which the script checks.", "",
      "> …I have not washed. I have not yet turned it over.", ">", "> ·", ">"] + ["> " + x + "  " for x in CODA] + ["",
      "What it would do there:", "",
      "1. **It answers the first sentence.** The vision says it was sent by dark machines to one who wrote what was seen. The coda says the reader has just read a document “typed by shadow people”, dictated by “beings of light and moth”.",

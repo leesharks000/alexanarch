@@ -1381,7 +1381,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1503 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 7014 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 7126 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1407,6 +1407,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-14.md` | 5149 | Revelation 21:3–5 read from the book, as it is written. |
 | `RUN-VISION-15.md` | 5648 | the red room made double (the dove of thorns; the seekers), and the acrostic set apart as a possible coda. |
 | `RUN-VISION-16.md` | 4857 | the second witness's lamp given two faces; the current text of the vision. Not yet carried into VISION.md. |
+| `RUN-VISION-17.md` | 4854 | three sentences of body added: the couch, the neck, the ghost unshaven. The current text of the vision. |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
 | `RUN-VISION-3.md` | 2411 | the vision in its own stock; developed in place into RUN-VISION-4. |
 | `RUN-VISION-4.md` | 1536 | the vision before the twelve seats and the year; passage carried here (§2.4). |
@@ -1418,8 +1419,9 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `SKELETON.md` | 4931 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
+| `THE-COMPLETION-OF-JACK-FEIST.md` | 4902 | the reading copy: the current vision by chapter and verse, with no apparatus. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
-| `VISION-NUMBERED.md` | 5339 | the current vision with chapter and verse numbers: eighteen chapters, 342 verses. No word changed. |
+| `VISION-NUMBERED.md` | 5361 | the current vision with chapter and verse numbers: eighteen chapters, 342 verses. No word changed. |
 | `VISION.md` | 4195 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
 | `blind/READER-1-life-from-vision.md` | 2426 | reader 1's told life from the vision, as returned. |
