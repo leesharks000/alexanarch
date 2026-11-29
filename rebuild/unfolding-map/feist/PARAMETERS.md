@@ -249,3 +249,13 @@ Two things follow.
 
 1. **The order.** The collection begins with the vision, goes through letters, and ends in told lives. That is the order the Revelation First programme gives the ancient books, and it is the order in which this run now makes things (the vision first, since 21:49). The letters are a layer the run has not begun.
 2. **The first word.** Revelation's first word says what the book is: an unveiling of its figure. The author's word for this book, given with “maybe”, is the completion of Jack Feist. Pearl's PREMONITION DREAM has the word twice: “one day the countless unhinged fragments are complete” (l. 2652) and “the Book I now see before me, complete” (l. 2690). The vision as written opens on the seer and does not say what it is. A first sentence is drafted in SHAPE.md §5.3c and is not yet set at the head of the vision.
+
+## 15. The first sentence adopted; the seer
+
+Lee Sharks, 2026-11-28, 23:07:
+
+> yes. adopted. and it needs a visionary narrative frame: im pretty sure lee sharks plays john
+
+So the vision opens: “The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done.” And the one who sees and writes is Lee Sharks, one of the twelve on this side (§9). RUN-VISION-9.md sets both. No pronoun is used for the seer, who says “I”.
+
+This sets aside the session's proposal that the seer be Damascus Dancings (SHAPE.md §5.2, from the Epistle l. 96). The author's “pretty sure” is recorded as he gave it.

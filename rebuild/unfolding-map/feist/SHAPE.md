@@ -93,6 +93,12 @@ RUN-VISION-7.md has now set seven of the nine in the vision, where they fell by 
 
 The sixth report (REVIEW-20261128-2254.md §5) advises against moving the putting of the pearl and the death together at the centre: “The reader first discovers the world as a gift. Much later the reader discovers the body of the giver as a book.” And: “The grammar should be capable of producing an architecture of its own, rather than reproducing Revelation's architecture irrespective of the needs of the new object.” It reads the present order as an ascent to the whole book and a return to the seer's own body, and would build around the room at the top. The session's proposal in §5.3 and this view are both set before the author. Nothing has been moved.
 
+### 5.3d The seer is Lee Sharks, and the frame is set (23:07)
+
+The author, 23:07: “yes. adopted. and it needs a visionary narrative frame: im pretty sure lee sharks plays john”. The first sentence of §5.3c now stands at the head of the vision with the seer named in it, and a frame follows it (RUN-VISION-9.md). §5.2 item 1 and the first paragraph of §5.3 took the seer to be Damascus Dancings, from the Epistle l. 96, and proposed the vision as “a letter from the apostle”. That is set aside: the seer is Lee Sharks. The taking-up the Epistle tells of her stays in the vision as his.
+
+Of the bounds proposed in §5.3 there remain: a greeting and a closing frame; the two ends of the life (with the counter-view of §5.3b); something said to or by the twelve.
+
 ### 5.3c The collection runs from the vision, and the vision's first word (23:04)
 
 The author, 23:04: “this collection will run the other way, starting with this book and moving through epistles to gospels. so maybe it is the completion of jack feist.” (Recorded in PARAMETERS §14 with his words of 22:59 on Revelation's title.)
