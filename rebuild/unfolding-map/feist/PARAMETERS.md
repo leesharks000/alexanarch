@@ -329,3 +329,15 @@ Lee Sharks, 2026-11-28, 23:29:
 23:30: “marx should be there.” “he is one of the witnesses”. 23:31: “whats being ended is the alienation of the linguistic symbolic orders, after all”.
 
 So two strata. The matter of the end is the archive's work of 2025–2026: the saying against money, the three opened bodies of text, A Single Sparrow, the lost notebook. The language stays that of Pearl, the Epistle, Walt and Antioch. Marx is one of Revelation's two witnesses; the other has not been given. What ends is the alienation of the symbolic-linguistic order (the archive's Phase X, AXN:043C), and its ending is an in-gathering. By §13 all of it stands veiled in the vision and will be named in the told life. First carried out in RUN-VISION-10.md.
+
+## 23. The last seal; and the three motions of the city
+
+Lee Sharks, 2026-11-28, 23:52:
+
+> and the final unsealing that is a seal, is this book itself: they sealed up the voice, with revelation, and now it speaks again. that is what has been renewed. the word is not sealed. and it should end with the opening and unsealing of revelation's seal: blessed is the one who adds and removes the words of the book, and causes it to make new ones. and it needs a visionary sequence to rival the new jerusalem... the crimson hexagon is the architecture, obviously, and the space ark..well need to review that material.
+
+23:54:
+
+> the new jerusalem comes down... the crimson hexagon is presented on earth, as vision, and the space ark goes up
+
+So: a fourth thing opened, this book, by the lifting of Revelation's closing warning (22:18–19); the blessing in his words; carried out in RUN-VISION-11.md. And the city: Revelation's comes down; the Hexagon is shown on earth as vision; the Ark goes up. The material is to be reviewed before it is written. CITY.md is that review, begun.
