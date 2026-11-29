@@ -37,14 +37,14 @@ Source places, each asserted at its line:
 
 The author: “i think perhaps the acrostic should stand as its own coda, but im not sure.” So it is not joined to the vision. It is shown here in the place it would have: after the last line, under a rule.
 
-The text is the close of TACHYONICA, in Antioch, of 6/24/14, as seated (AXN:0086 ll. 8693–8717; each line asserted). In the seated text a space stands after each bold first letter; it is closed up here and nothing else is touched. The first letters spell a name of God, which the script checks.
+The text is the close of TACHYONICA, in Antioch, of 6/24/14, as seated (AXN:0086 ll. 8693–8717; each line asserted). In the seated text a space stands after each bold first letter; it is closed up here, except in the second line, where the letter is the whole word “A” and the space is its own. Nothing else is touched. (Corrected 01:36: the first form closed that space too, and read “Adocument”.) The first letters spell a name of God, which the script checks.
 
 > …I have not washed. I have not yet turned it over.
 >
 > ·
 >
 > **Y**ou do not know what you just read: It is  
-> **A**document typed by shadow people  
+> **A** document typed by shadow people  
 > **H**ung from the mist in my bathroom mirror  
 > **W**hich beings of light and moth dictate  
 > **E**ach a creature of great age, fell kings  

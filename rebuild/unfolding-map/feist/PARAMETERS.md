@@ -463,3 +463,13 @@ No evaluation was attached to this message; the session has not seen it. What fo
 **The vision's seer** has: “I was awake.” “I knew it. I had lived on it.” “would have gone down before them”. “I did not ask how I had come to be shown it.” “I have not washed.” The seer looks, counts and asks. A search of the text for words of weeping, falling, fear, sleep, cold and the parts of the body finds them only of other things: leaves fall, the word had slept, the sparrow stood alone, the tears are in the quotation. The small room is the dream's room, and its lamp is “left on”; the dream says who fell asleep with the lights on.
 
 Nothing is changed. Whether the seer is given the body, and where, is the author's.
+
+## 30. Three sentences of body; a reading copy
+
+Lee Sharks, 2026-11-29, 01:32:
+
+> adopted... and then lets get a standalone chapter and verse version of the vision whole - i want to read it through
+
+Adopted: the couch at the interface, the neck under the book overhead, and one particular for the ghost in the small room (RUN-VISION-17.md). Not adopted and not made: the sentence about the day's leaf; the shortening of the dove's paragraph.
+
+The reading copy is THE-COMPLETION-OF-JACK-FEIST.md: the title, eighteen chapters with their verses, and nothing else. The acrostic stands after it under a rule, unnumbered, marked as not joined. It carries no name of an author (§16).
