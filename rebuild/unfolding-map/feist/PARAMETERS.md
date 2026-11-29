@@ -319,3 +319,13 @@ Lee Sharks, 2026-11-28, 23:20:
 > but the skeleton under the sign of completion rather than revelation
 
 So the skeleton is Revelation's (§19) and its tense is turned. Where Revelation says a thing is coming, this book says it is done. SKELETON.md §7 gives the turn for each of the twenty-three units and shows that Revelation has the sign in itself: it says “finished” and “done” four times, each at the end of a series, and “coming” at its first verse and its last. The first sentence of the vision (§15) already made this turn for Revelation 1:1.
+
+## 22. The end goes through the later work; the earlier work is its language
+
+Lee Sharks, 2026-11-28, 23:29:
+
+> the vision of the end should go through more recent material: i hereby abolish money, etc. and the archive has its own unsealings which are also sealings: sappho, aristotle, the new testament itself. this is what was revealed, and it is a great in-gathering. i want to incorporate that later history without losing the earlier material as source language. a single sparrow.
+
+23:30: “marx should be there.” “he is one of the witnesses”. 23:31: “whats being ended is the alienation of the linguistic symbolic orders, after all”.
+
+So two strata. The matter of the end is the archive's work of 2025–2026: the saying against money, the three opened bodies of text, A Single Sparrow, the lost notebook. The language stays that of Pearl, the Epistle, Walt and Antioch. Marx is one of Revelation's two witnesses; the other has not been given. What ends is the alienation of the symbolic-linguistic order (the archive's Phase X, AXN:043C), and its ending is an in-gathering. By §13 all of it stands veiled in the vision and will be named in the told life. First carried out in RUN-VISION-10.md.
