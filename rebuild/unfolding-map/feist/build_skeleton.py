@@ -124,9 +124,9 @@ o += ["", f"{n_done} of the twenty-three units already stand under the sign; {n_
 
 # ---------- the skeleton filled: state against RUN-VISION-12 (23:59) ----------
 import importlib.util as _iu, io as _io, contextlib as _cl
-_sp = _iu.spec_from_file_location("build_run_vision15", str(D/"build_run_vision15.py")); _m = _iu.module_from_spec(_sp)
+_sp = _iu.spec_from_file_location("build_run_vision16", str(D/"build_run_vision16.py")); _m = _iu.module_from_spec(_sp)
 with _cl.redirect_stdout(_io.StringIO()): _sp.loader.exec_module(_m)
-V12 = _m.V15
+V12 = _m.V16
 NOW = {
  "1:1–3": ("The completion of Jack Feist, which the Book gave, to show the things that are done.", "filled"),
  "1:4–8": ("a morning to you, from the one who was, and is, and has come", "filled 23:59"),
@@ -140,7 +140,7 @@ NOW = {
  "8:1": ("Then there was quiet over the pearl, about half an hour.", "filled 23:59"),
  "8–9": ("Then I saw a moon coming, and it was burning.", "filled; the moon is still coming"),
  "10": ("I followed one leaf down.", "filled"),
- "11": ("Then I saw two who had borne witness against the city, and they were dead", "filled 23:30; the second witness is not given"),
+ "11": ("Then I saw two who had borne witness against the city, and they were dead", "filled 23:30; the second witness is a lamp with two faces (01:05), unnamed"),
  "12": ("A voice said: I put it there for you, on purpose.", "filled"),
  "13": ("Then a count went round the seven, and I did not see who counted.", "filled"),
  "14": ("For I saw the leaves come in.", "filled 23:29"),
@@ -155,13 +155,44 @@ NOW = {
 assert set(NOW) == {r[0] for r in ROWS}
 for k, (q, _) in NOW.items(): assert q in V12, (k, q)
 pos = {k: V12.index(q) for k, (q, _) in NOW.items()}; order = sorted(pos, key=pos.get); revorder = [r[0] for r in ROWS]
-o += ["## 8. The skeleton filled: its state against RUN-VISION-15", "",
+o += ["## 8. The skeleton filled: its state against RUN-VISION-16", "",
  "Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.", "",
- "Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-15. The city was written at 00:08 (RUN-VISION-13.md).", "",
+ "Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-16. The city was written at 00:08 (RUN-VISION-13.md).", "",
  "| Revelation | In the vision | State |", "|---|---|---|"]
 for rv in revorder: o.append(f"| {rv} | “{NOW[rv][0]}” | {NOW[rv][1]} |")
 o += ["", "**The order the vision has them in**, by where each quotation falls in the text:", "", " → ".join(order), "",
  "Revelation's order is the row order of the table. The vision's differs, and the differences are the question of order that the author has not ruled on: no part has been moved. The passages added since 23:29 were each set where nothing had to move."]
 moved = [k for i, k in enumerate(order) if k != revorder[i]]
 o += ["", f"{len(order) - len(moved)} of 23 stand at the same position in both orders.", ""]
+
+# ---------- how much of each unit there is (01:05) ----------
+def _vs(spec):
+    out = []
+    for part in spec.split(";"):
+        m = re.match(r"(\d+):(\d+)-(\d+):(\d+)", part.strip()); c1, v1, c2, v2 = map(int, m.groups())
+        for k, t in G.items():
+            c, v = map(int, k.split()[1].split(":"))
+            if (c, v) >= (c1, v1) and (c, v) <= (c2, v2): out.append(t)
+    return sum(len(t.split()) for t in out)
+SPAN = {"1:1–3": "1:1-1:3", "1:4–8": "1:4-1:8", "1:9–11": "1:9-1:11", "1:12–20": "1:12-1:20", "2–3": "2:1-3:22", "4": "4:1-4:11", "5": "5:1-5:14", "6": "6:1-6:17", "7": "7:1-7:17", "8:1": "8:1-8:1", "8–9": "8:2-9:21", "10": "10:1-10:11", "11": "11:1-11:19", "12": "12:1-12:18", "13": "13:1-13:18", "14": "14:1-14:20", "15–16": "15:1-16:21", "17": "17:1-17:18", "18": "18:1-18:24", "19": "19:1-19:21", "20": "20:1-20:15", "21:1–22:5": "21:1-22:5", "22:6–21": "22:6-22:21"}
+assert set(SPAN) == set(NOW)
+gw = {k: _vs(v) for k, v in SPAN.items()}; assert sum(gw.values()) == sum(len(t.split()) for t in G.values()), (sum(gw.values()), sum(len(t.split()) for t in G.values()))
+cut = sorted(pos.items(), key=lambda kv: kv[1]); vw = {}
+for i, (k, p0) in enumerate(cut):
+    p1 = cut[i + 1][1] if i + 1 < len(cut) else len(V12); vw[k] = len(re.findall(r"\S+", V12[p0:p1]))
+TG, TV = sum(gw.values()), sum(vw.values()); share = {k: (100 * gw[k] / TG, 100 * vw[k] / TV) for k in gw}
+o += ["## 9. How much of each unit there is", "",
+ "Lee Sharks, 2026-11-29, 01:05: “whats left of the skeleton?”", "",
+ "Every unit has words at it (§8). This table asks a rougher thing: how large each unit is in Revelation and in the vision, as a share of the whole. Revelation is counted in Greek words of the seated text. The vision is cut at the quotations of §8 in the order they fall, and each stretch is given to the unit whose quotation opens it. That cut is coarse: a stretch can hold matter of more than one unit, and the vision's order is its own. Read it for the large differences only.", "",
+ "| Revelation | Greek words | share | Vision words | share | |", "|---|---|---|---|---|---|"]
+for rv in revorder:
+    a, b = share[rv]; note = "thin" if b < a / 2.5 else ("large" if b > a * 2.5 else "")
+    o.append(f"| {rv} | {gw[rv]} | {a:.1f}% | {vw[rv]} | {b:.1f}% | {note} |")
+thin = [rv for rv in revorder if share[rv][1] < share[rv][0] / 2.5]; large = [rv for rv in revorder if share[rv][1] > share[rv][0] * 2.5]
+o += ["", f"Revelation: {TG} Greek words. The vision: {TV} words. Thin against Revelation, by this cut: " + ", ".join(thin) + ". Large against it: " + ", ".join(large) + ".", "",
+ "**Read against the text, not the cut.** Three of the thin are artefacts: the ghost (1:12–20) is described under a later stretch; the year (6) is counted under 17, whose quotation falls inside it; the balance and the traders (18) are counted under 11. Three are thin in fact:", "",
+ "- **13.** Revelation has two beasts, a mark on the hand and the forehead without which no one buys or sells, and a number to be reckoned. The vision has the count that goes round the seven, and a number on a hand. The mark and the buying are not joined to the coin, though both are in the book.",
+ "- **15–16.** Revelation has seven bowls poured out. The vision has the one word that ends them.",
+ "- **20.** Revelation has the thousand years, the throne, the books opened, the dead judged by what is written, and the second death. The vision has a finger finding the place of his death in the book, and leaves after it. Nothing is judged.", "",
+ "And two things that are not thinness: the order of the parts (above), which the author has not ruled on; and the four single places of PARAMETERS §27.", ""]
 (D/"SKELETON.md").write_text("\n".join(o)); print(c, len(ROWS))
