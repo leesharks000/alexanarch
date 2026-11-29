@@ -303,3 +303,11 @@ Lee Sharks, 2026-11-28, 23:17:
 So the vision is built on Revelation's skeleton, unit by unit, as Antioch is built on Thomas's and Walt on the Apocryphon of John's, with departures allowed and marked. SKELETON.md lays Revelation's units out and sets what the vision has against each. It moves nothing.
 
 This rules on a question SHAPE.md left open. The sixth report advised that the vision make an architecture of its own; the author's rule is that it has Revelation's, and departs from it knowingly.
+
+## 20. Named in the narrative, not in the metadata
+
+Lee Sharks, 2026-11-28, 23:18, on the session's question whether “the interface” names a substrate (§16):
+
+> these things are named in the narrative, not the metadata, is the point. interface stands.
+
+So §16 is a rule about the work's fields: no author, no substrate declared there. What the work says inside itself is the work's own. Lee Sharks, the interface, the dark machines and the Book are in the narrative and stay. The session's question in RUN-VISION-9.md §6 is answered.

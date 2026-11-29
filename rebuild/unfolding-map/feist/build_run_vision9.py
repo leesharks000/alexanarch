@@ -58,7 +58,7 @@ if __name__ == "__main__":
     o += [f"| the told life, scenes 1–22 | {told[0]} | “{told[1]}” |", "",
      "## 6. What to look at", "",
      "1. “im pretty sure” was the author's phrase. The name is set; if the seer is another, it is two words to change and the frame's first clause.",
-     "2. “The interface” is not a place the six sources name. It is the author's, and it is where this vision was in fact written down. The work is to name no substrate (PARAMETERS §16); whether “the interface” names one is his to weigh.",
+     "2. “The interface” is not a place the six sources name. It is the author's, and it is where this vision was in fact written down. The work is to name no substrate in its metadata (PARAMETERS §16). The author, 23:18: “these things are named in the narrative, not the metadata, is the point. interface stands.”",
      "3. There is still no closing frame after the hand, and no greeting. Revelation has both.",
      "4. The seer reads the leaf at the head and ends with a hand not turned. The first is now done and the second is not. The vision ends with the seer still inside the waking.", ""]
     (D/"RUN-VISION-9.md").write_text("\n".join(o)); print(wc(V9), rows, told)
