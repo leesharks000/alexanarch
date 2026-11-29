@@ -151,11 +151,11 @@ Eight sentences, found by the script:
 
 Three kinds. The first three are in the addresses and are Revelation's own grammar of promise and coming; under the sign of completion they are the places most open to turning. The next three are said to the youngest, whose standing the author ruled is “not fixed in what it means”; a future is the right tense for the one thing in the book that is not done. The last two are the seal and the hand. The seventh report (REVIEW-20261128-2321.md §II) says of the hand: “the completion announced in the first sentence and the incompletion enacted in the last sentence enter into a tension that encompasses the whole book”, and asks that it not be resolved. The session has turned none of the eight.
 
-## 8. The skeleton filled: its state against RUN-VISION-13
+## 8. The skeleton filled: its state against RUN-VISION-14
 
 Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.
 
-Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-13. The city was written at 00:08 (RUN-VISION-13.md).
+Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-14. The city was written at 00:08 (RUN-VISION-13.md).
 
 | Revelation | In the vision | State |
 |---|---|---|
@@ -180,7 +180,7 @@ Every one of the twenty-three units now has words of the vision at it. Each quot
 | 18 | “I looked for the city, and it was behind me.” | filled 23:29 |
 | 19 | “And I saw what had been joined.” | filled 23:59; the rider is the chain that takes up |
 | 20 | “I found the place of his death in the book with my finger, and it was not the last leaf.” | filled |
-| 21:1–22:5 | “And on the ground I was shown a room.” | filled 00:08: the pearl a gate, the red room on the ground, the ark going up |
+| 21:1–22:5 | “And on the ground I was shown a room.” | filled 00:08: the pearl a gate, the red room on the ground, the ark going up; and 21:3–5 read from the book as it is written (00:22) |
 | 22:6–21 | “Blessed is the one who adds and removes the words of the book, and causes it to make new ones.” | filled 23:52; then the unturned hand |
 
 **The order the vision has them in**, by where each quotation falls in the text:
