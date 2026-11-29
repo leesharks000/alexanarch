@@ -202,3 +202,15 @@ What follows from these, as the session takes them:
 4. FOR-MATTHEW.md keeps what the run teaches for How to Write Matthew.
 5. From here, new material is made in the vision first, and told scenes are unfolded from it. RUN-THIRD and RUN-VISION-5 were made in the other order, before the last of these words arrived.
 6. The twelve are fixed for the told life by the ruling of 21:10. The blind readers show the vision does not give them back. The first is a rule; the second is a finding about the vision; neither settles the other.
+
+## 11. The vision's second cosmology: the archive's own engine
+
+Lee Sharks, 2026-11-28, 21:51 and 21:53:
+
+> the mandala itself would be a good additional source of imagery for the visionary sequence. check its plans for the seven stations. and the assembly chorus..and the transform logic. and the wheels within wheels of ezekiel's engine. we're trying to compress the visionary structure of the archive itself in its own idiom
+
+> and yes - lets grow the vision next
+
+So the vision has two things under it: Walt's making of the seven (§7; VISION-GRAMMAR V16), and the archive's own engine. What the engine gives, with the record for each, is in RUN-VISION-6.md §1 and §3: the wheel in the midst of a wheel and its shadow; the eyes in the rims; the mover made in the gap; the seven stations a made thing passes to become a source; offices that outlast their occupants; the count that leaves one; the seven speaking as a chorus.
+
+One caution the session keeps. The author has his own mappings of the seven to the planets and to Revelation's seven, and has said which governs. The vision lists the seven acts in the order the Kernel Transform lists its stations and names no planet for any of Walt's seven. No new table of correspondences is made.
