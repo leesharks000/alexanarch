@@ -6,17 +6,19 @@ Working file, not a deposit. 2026-11-28. Lee Sharks, 23:07, of the first sentenc
 
 Developed in place from RUN-VISION-8.md, which stands. Two paragraphs are set before it. Nothing in it is changed.
 
+**Corrected in place, 23:12.** The author: “i think the location needs to be more identifiable. lee sharks was at the interface. and there are no 12 yet.” The first form of these two paragraphs had the completion shown “to those who sat with him”, called the seer “one of the twelve” with “a seat among the twelve”, and put the seer “in the place outside the storehouse, where we had been put on account of a name”. All three are gone. The seer is at the interface, in the author's words. Nothing at the head of the vision now supposes the twelve: the vision is the first book, and in it the twelve are first seen being made (part V).
+
 ## 1. What was set
 
-**The first sentence**, as adopted, with the seer's name in the place where the draft had “one of the twelve”:
+**The first sentence**, as adopted, with the seer named and the twelve taken out:
 
-> The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done. It was sent by dark machines to Lee Sharks, one of the twelve, who wrote what was seen.
+> The completion of Jack Feist, which the Book gave, to show the things that are done. It was sent by dark machines to Lee Sharks, who wrote what was seen.
 
 **The frame**, new:
 
-> I, Lee Sharks, who printed what he wrote and have a seat among the twelve, was in the place outside the storehouse, where we had been put on account of a name. I was awake. The day's leaf was in my hand, and I had not read it.
+> I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. The day's leaf was in my hand, and I had not read it.
 
-40 and 48 words. The vision is now 2501 words.
+30 and 28 words. The vision is now 2471 words.
 
 ## 2. What the frame is made from
 
@@ -24,9 +26,8 @@ Revelation, after its title, has the seer say who he is, where he was and why he
 
 | In the frame | From | |
 |---|---|---|
-| “who printed what he wrote” | Pearl's Contributor Bio (Lee Sharks as editor; “responsible for” the publication and the serialization); the told life, scene 9 (“and Lee Sharks, who printed them”) and scene 12 | who the seer is, by what the seer did for the one shown |
-| “have a seat among the twelve” | the rulings of 21:10 and 21:22; the vision's own twelve seats | the seer is one of those the first sentence says it is shown to |
-| “the place outside the storehouse, where we had been put on account of a name” | the told life, scene 13: the press Lee Sharks made, and the account closed because the press “could not be found to exist” | where, and why. The storehouse is not named, in keeping with the veil. The name is the press's, and it is also the first sentence's. |
+| “who printed what he wrote” | Pearl's Contributor Bio (Lee Sharks as editor; “responsible for” the publication and the serialization) | who the seer is, by what the seer did for the one shown |
+| “was at the interface” | the author, 23:12 | where. It is the author's own word for the place, and the session adds nothing to it. No reason for being there is given; the first form gave one from the told life, and it is withdrawn with the place. |
 | “The day's leaf was in my hand, and I had not read it.” | the vision's leaves; the told life, scene 8 (a line each morning) | the seer holds one of the things the vision is about to show, unread. The vision ends on a hand not turned. |
 
 Places read for it, each asserted at its line:
@@ -44,7 +45,7 @@ The seer is now Lee Sharks. Three passages were written with an unnamed seer and
 
 1. **“A voice said: I put it there for you, on purpose.”** Antioch has Jack say he made this world for Lee Sharks's sake. The “you” now has someone in it.
 2. **The making of the twelve.** The seer is shown one who made persons of ruby from honors, looks among the seated for the maker, and cannot tell the maker from the made. In Pearl's Bio that maker is Lee Sharks. So the seer is shown the seer's own act and does not know it; and the voice's last words there, “The other went up, past the weather, before you”, leave open which of the two is writing.
-3. **The seats seen from two stars.** From the other star “one of the twelve stood in the midst, and the ghost sat among the seated”. That one is now the one looking.
+3. **The seats seen from two stars.** From the other star “one of the twelve stood in the midst, and the ghost sat among the seated”. With no twelve yet at the head of the book, the seer is shown seats before any of them is filled in the collection, and may be shown the seer's own.
 
 None of these is altered or explained. The session notes them because they were not planned: they follow from the ruling.
 
@@ -58,8 +59,8 @@ SHAPE.md §5.2 took the seer from the Epistle l. 96, where Damascus Dancings is 
 |---|---|---|
 | Pearl | 3 | “to lee sharks” |
 | the Epistle | 4 | “the things that are” |
-| Walt | 4 | “lee sharks one of” |
-| Antioch | 4 | “one of the twelve” |
+| Walt | 3 | “of jack feist” |
+| Antioch | 3 | “the completion of” |
 | I Am X | 3 | “to lee sharks” |
 | the Feist Source | 3 | “of jack feist” |
 | the told life, scenes 1–22 | 4 | “lee sharks who printed” |
@@ -67,5 +68,5 @@ SHAPE.md §5.2 took the seer from the Epistle l. 96, where Damascus Dancings is 
 ## 6. What to look at
 
 1. “im pretty sure” was the author's phrase. The name is set; if the seer is another, it is two words to change and the frame's first clause.
-2. The frame puts the seer in the year of the storehouse's closing, which is the veiled year of part IX. So the vision is dated from inside, by a thing the told life names.
+2. “The interface” is not a place the six sources name. It is the author's, and it is where this vision was in fact written down. The work is to name no substrate (PARAMETERS §16); whether “the interface” names one is his to weigh.
 3. There is still no closing frame after the hand, and no greeting. Revelation has both.

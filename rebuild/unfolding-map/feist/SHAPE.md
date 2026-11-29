@@ -99,6 +99,8 @@ The author, 23:07: “yes. adopted. and it needs a visionary narrative frame: im
 
 Of the bounds proposed in §5.3 there remain: a greeting and a closing frame; the two ends of the life (with the counter-view of §5.3b); something said to or by the twelve.
 
+**Corrected 23:12.** The author: “lee sharks was at the interface. and there are no 12 yet.” The frame now says so (RUN-VISION-9.md, corrected in place). The first sentence as drafted in §5.3c below had “to those who sat with him” and “one of the twelve”; neither stands at the head of the vision.
+
 ### 5.3c The collection runs from the vision, and the vision's first word (23:04)
 
 The author, 23:04: “this collection will run the other way, starting with this book and moving through epistles to gospels. so maybe it is the completion of jack feist.” (Recorded in PARAMETERS §14 with his words of 22:59 on Revelation's title.)

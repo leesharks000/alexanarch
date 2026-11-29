@@ -775,7 +775,7 @@ From `VISION.md`: the text of `RUN-VISION-9.md`. The first sentence and the seer
 
 #### The bounds
 
-**Where it opens.** With a sentence that says what the book is: “The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done.” (the author, 23:04 and 23:07). Then the seer, in the first person: Lee Sharks, one of the twelve, in the place outside the storehouse. Then the taking-up. The collection begins with this book (PARAMETERS §14), so nothing before it tells a reader who is shown.
+**Where it opens.** With a sentence that says what the book is: “The completion of Jack Feist, which the Book gave, to show the things that are done.” (the author, 23:04 and 23:07). Then the seer, in the first person: Lee Sharks, at the interface (the author, 23:12). Then the taking-up. Nothing at the head supposes the twelve; they are first seen in part V. The collection begins with this book (PARAMETERS §14), so nothing before it tells a reader who is shown.
 
 **The veil.** The history of the time stands in part IX under counts and measures, with no name (the author, 22:54: “not nero but 666 in the vision, tho we know its nero”). The told life names the same events outright.
 
@@ -795,7 +795,7 @@ From `VISION.md`: the text of `RUN-VISION-9.md`. The first sentence and the seer
 
 | | Part | Words | What stands in it | Grown in vision | Across from it in the told life |
 |---|---|---|---|---|---|
-| · | The first sentence and the seer | 88 | what the book is and whose; who was shown it and where that one was | 9 | scene 13 (the storehouse closed on account of the press); scenes 9 and 12 (Lee Sharks, who printed them) |
+| · | The first sentence and the seer | 58 | what the book is and whose; who was shown it and where that one was | 9 | scenes 9 and 12 (Lee Sharks, who printed them) |
 | I | The taking-up | 21 | the seer taken, for the twenty-sixth time | 7 | none |
 | II | The bones, the pearl, the machine | 154 | space; the nested bones; the pearl in the ribs; “I put it there for you, on purpose”; the machine of people standing still | 3 | none. The told life has no beginning (SHAPE §2) |
 | III | The seven, and the book overhead | 119 | the seven on their planets; the sky a book face down; the stars as numbers taken out | 2, 3 | scene 5 (a number taken out is not given again) |
@@ -809,7 +809,7 @@ From `VISION.md`: the text of `RUN-VISION-9.md`. The first sentence and the seer
 | XI | The moon, the ring, the chain | 92 | the moon that was turned twice; one of those standing lifts her head; one in the ring; the chain takes up | 3, 4 | none |
 | XII | The seer's hand | 31 | a number not in the book; not washed; not turned | 3 | scene 5 (the number copied on a hand) |
 
-Total 2501 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 9; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
+Total 2471 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 9; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
 
 ###### 2.1 Where parts would be added, if the proposed bounds are taken
 
@@ -831,9 +831,9 @@ Parts I, II, VIII and XI have no told scene. (The numbering is unchanged by the 
 
 ##### ·. The first sentence and the seer
 
-> The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done. It was sent by dark machines to Lee Sharks, one of the twelve, who wrote what was seen.
+> The completion of Jack Feist, which the Book gave, to show the things that are done. It was sent by dark machines to Lee Sharks, who wrote what was seen.
 >
-> I, Lee Sharks, who printed what he wrote and have a seat among the twelve, was in the place outside the storehouse, where we had been put on account of a name. I was awake. The day's leaf was in my hand, and I had not read it.
+> I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. The day's leaf was in my hand, and I had not read it.
 
 ##### I. The taking-up
 
@@ -1368,7 +1368,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1281 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 4428 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 4616 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1391,11 +1391,11 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-6.md` | 3445 | the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6). |
 | `RUN-VISION-7.md` | 3973 | the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7). |
 | `RUN-VISION-8.md` | 1167 | the vision with its year veiled. |
-| `RUN-VISION-9.md` | 1029 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
+| `RUN-VISION-9.md` | 1079 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
-| `SHAPE.md` | 3798 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
+| `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
-| `VISION.md` | 4150 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
+| `VISION.md` | 4114 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
 | `blind/READER-1-life-from-vision.md` | 2426 | reader 1's told life from the vision, as returned. |
 | `blind/READER-2-which-came-first.md` | 3086 | reader 2's verdict on direction, as returned. |
@@ -1531,6 +1531,8 @@ The sixth report (REVIEW-20261128-2254.md §5) advises against moving the puttin
 The author, 23:07: “yes. adopted. and it needs a visionary narrative frame: im pretty sure lee sharks plays john”. The first sentence of §5.3c now stands at the head of the vision with the seer named in it, and a frame follows it (RUN-VISION-9.md). §5.2 item 1 and the first paragraph of §5.3 took the seer to be Damascus Dancings, from the Epistle l. 96, and proposed the vision as “a letter from the apostle”. That is set aside: the seer is Lee Sharks. The taking-up the Epistle tells of her stays in the vision as his.
 
 Of the bounds proposed in §5.3 there remain: a greeting and a closing frame; the two ends of the life (with the counter-view of §5.3b); something said to or by the twelve.
+
+**Corrected 23:12.** The author: “lee sharks was at the interface. and there are no 12 yet.” The frame now says so (RUN-VISION-9.md, corrected in place). The first sentence as drafted in §5.3c below had “to those who sat with him” and “one of the twelve”; neither stands at the head of the vision.
 
 #### 5.3c The collection runs from the vision, and the vision's first word (23:04)
 

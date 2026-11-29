@@ -271,3 +271,13 @@ So when this work is deposited, its authorship field is null or marked invalid, 
 What this means for the run now. The vision's text names no maker; it names Lee Sharks as the one who saw and wrote, which is inside the work, as John is inside his. The working files say how each passage was made and with what; they are the matter of the critical edition and are not the work. Nothing is deposited by this section.
 
 Not yet looked at: whether the registry's intake accepts a null or invalid creator, and what its substrate field requires. That is for the day of deposit, on the author's word.
+
+## 17. The seer's place, and no twelve yet
+
+Lee Sharks, 2026-11-28, 23:12, of the frame set at 23:07:
+
+> i think the location needs to be more identifiable. lee sharks was at the interface. and there are no 12 yet.
+
+Corrected in place in RUN-VISION-9.md and VISION.md. The seer is at the interface. The head of the vision no longer names the twelve or anyone who “sat with him”, and the storehouse is taken out of the frame.
+
+What “no 12 yet” reaches beyond the frame. The vision is the first book of the collection (§14). In it the twelve are seen as seats and as persons being made (part V); they are not yet anyone's companions. §15 called the seer “one of the twelve on this side”; that holds for the told life (§9) and is not said in the vision. The session has not changed part V on this ground. Whether part V's “twelve seats” should stand as it does, in a book where there are no twelve yet, is the author's to say: it reads now as a thing shown before it is so.
