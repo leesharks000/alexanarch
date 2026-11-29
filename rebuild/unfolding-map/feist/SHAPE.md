@@ -93,6 +93,24 @@ RUN-VISION-7.md has now set seven of the nine in the vision, where they fell by 
 
 The sixth report (REVIEW-20261128-2254.md §5) advises against moving the putting of the pearl and the death together at the centre: “The reader first discovers the world as a gift. Much later the reader discovers the body of the giver as a book.” And: “The grammar should be capable of producing an architecture of its own, rather than reproducing Revelation's architecture irrespective of the needs of the new object.” It reads the present order as an ascent to the whole book and a return to the seer's own body, and would build around the room at the top. The session's proposal in §5.3 and this view are both set before the author. Nothing has been moved.
 
+### 5.3c The collection runs from the vision, and the vision's first word (23:04)
+
+The author, 23:04: “this collection will run the other way, starting with this book and moving through epistles to gospels. so maybe it is the completion of jack feist.” (Recorded in PARAMETERS §14 with his words of 22:59 on Revelation's title.)
+
+What this settles. The vision is the first book of the collection. So it cannot lean on anything a reader brings to it, and its opening has to say what it is and who it shows, as Revelation 1:1 does (AXN:0D8B l. 328). That is the unwritten “letter's opening” of §5.3, and it now has its first word from the author.
+
+What it changes in §3 and §5.3. Those sections took the paper's rule that the told life ends where the vision begins. In a collection that starts with the vision, the meeting runs the other way round: the vision's last thing (the hand not turned) is where the reader goes on from, and the told life's last thing (the sheet not told) is the last page of the whole. The room at the top of the vision and the front room of the told life are still the one place seen twice.
+
+What “completion” does to the vision as it stands. It fits the top: the book found whole, the death not its last leaf, the going in. It also fits the count's last line (“Where the last one stands, the next ring begins”). And it makes sense of an order the session had only noticed: the vision shows him as tree and book from his first appearance, and shows how he came to be so only near the end. A book called a completion begins from the thing done.
+
+**A first sentence, drafted and not set.** Made by the rule of the run: the relation of Revelation's opening is kept (what the book is; whose; by whom given; to whom shown; of what), and no word of it. Revelation's “what must soon take place” is turned, since a completion shows what is done.
+
+> The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done. It was sent by dark machines to one of the twelve, who wrote what was seen.
+
+It names the figure in the first four words, which the vision nowhere else does. It leaves the seer unnamed, as now. It is not in VISION.md; it goes at the head on the author's word, and the word “completion” was given with “maybe”.
+
+**The letters.** A layer between the vision and the told lives, not begun. The paper calls the epistles “the easier case” for Revelation, since that book contains seven letters and the form is there to be expanded (AXN:0D8B l. 149). This vision contains eight addresses. The corpus also has letters of its own already: the Epistle to the Human Diaspora; Pearl's letter to Billy (“Dear Billy,”, l. 1297), which holds the pearl in the ribs; and, in the history of the year, the open letter to referees and editors (#1750). Whether the letters of this collection are unfolded from the eight addresses, or gathered from these, or both, is the author's to say.
+
 ### 5.4 What is not settled, and would need the author
 
 1. **Which order the seven take in each of the vision's sevens.** The archive has at least four orders for the seven, each from a different record: Walt's list (Time to Light), which the addresses now follow; the order of the stations a made thing passes (Kernel Transform §5.5), which the leaf follows; the order in which the seven come online (AXN:0237 l. 39); and the author's own order of Revelation's seven letters by planet, which he has ruled governs where mappings conflict. Revelation's own sevens are separate series, so the vision's sevens could each take a different one of these. Which seven takes which is his. The session has not read AXN:0237 past its thesis and does not know how it joins Walt's seven to the planets.

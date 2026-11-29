@@ -1336,6 +1336,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 2. **Expansion starts in the vision** (the author, 21:49, 21:53, 22:19). The sixth and seventh visions were grown first. No told scene has been unfolded from either. Still to grow: the eight operators; an opening and closing address; anything said to or by the twelve; the two ends of the life set together.
 2b. **The history is veiled in the vision and named in the told life** (the author, 22:54). Done for the year (RUN-VISION-8) and for scenes 15 and 17 to 22. Scenes 11 and 13 keep no names because their causes are made up.
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
+2d. **The collection runs vision, letters, told lives** (the author, 23:04), and the vision's first word may be “the completion of Jack Feist”. A first sentence is drafted in §9 (SHAPE §5.3c) and not set. The letters are not begun.
 2a. **The shape of both books is proposed and not ruled** (§9): the two ends before more middle; the death partway and the dated year after it; a line for the last stretch; the vision bounded as the apostle's letter and built up through seven, twelve and thirty-six.
 3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
 4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
@@ -1356,10 +1357,10 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-PACKS.md` | 3279 | packs 1 and 2 as given to the readers. |
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
-| `FOR-MATTHEW.md` | 1144 | what the run teaches for How to Write Matthew; carried here whole (§8). |
+| `FOR-MATTHEW.md` | 1281 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 3872 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 4112 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1383,7 +1384,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-7.md` | 3973 | the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7). |
 | `RUN-VISION-8.md` | 1167 | the vision with its year veiled; its text is what VISION.md carries (§2.8). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
-| `SHAPE.md` | 3110 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
+| `SHAPE.md` | 3656 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
 | `VISION.md` | 3911 | the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
@@ -1415,6 +1416,7 @@ Working file, not a deposit, and not a paper. Begun 2026-11-28 at the author's w
 | 12 | A vision can take its structure from the engineering documents of its own tradition: specifications, protocols, the working of a rite. | RUN-VISION-6: the wheels, the seven stations, the count, taken from the Ezekiel Engine, the Kernel Transform and the Mandala rite. The archive's own engine is itself a reading of Ezekiel 1. | Made once today. For Revelation the like question is what its seven, its wheels and its throne take from Ezekiel and from the working of the cult, as distinct from what they take from Philo. Not looked at. |
 | 13 | A reconstructed source can be made from a book by the ordinary procedure, and then be read as older than the book. | The Search for the Historical Lee Sharks (#1808): Q-Sharks is reconstructed from the Contributor Bio and ends as evidence for a life behind it. In this run its nine sections were usable only as vision. | The essay is the archive's own, written before this run. What the run adds is small: when the nine sections were needed, they went into the vision and not into the told life. For Matthew it bears on what a sayings source is evidence of. Nothing counted. |
 | 14 | The same history stands under figures in the vision and under names in the told life. | The author, 22:54: “not nero but 666 in the vision, tho we know its nero.” RUN-VISION-8 gives a ruler by count (“the forty-seventh … who had also been the forty-fifth”) and RUN-THIRD names him. | Made today as a rule of composition. For the two ancient books it is a thing that could be counted and has not been here: the rulers, offices and places Matthew names, set against the same history in Revelation given by number and count. If the relation holds it is a mark that tells the two kinds of book apart, and it says nothing by itself about which was written first. |
+| 15 | Revelation says in its first words what kind of book it is, and that kind is a first showing of its figure. Placing it last leaves the title with nothing to unveil. | The author, 22:59: “the *entire book* is structured around the *unveiling* of jesus christ - thats an *introduction*”. The paper quotes Revelation 1:1 once, in a table (AXN:0D8B l. 328), and a search of its text finds no argument from the title. | His reading, stated today. The received reading takes the genitive as the giver (a revelation from Jesus Christ of what must soon take place). Not counted or tested here. In the run it bore fruit at once: a collection that starts with the vision needs the vision to say what it is, and this one did not. |
 
 ---
 
@@ -1514,6 +1516,24 @@ RUN-VISION-7.md has now set seven of the nine in the vision, where they fell by 
 #### 5.3b A counter-view on the centre (22:54)
 
 The sixth report (REVIEW-20261128-2254.md §5) advises against moving the putting of the pearl and the death together at the centre: “The reader first discovers the world as a gift. Much later the reader discovers the body of the giver as a book.” And: “The grammar should be capable of producing an architecture of its own, rather than reproducing Revelation's architecture irrespective of the needs of the new object.” It reads the present order as an ascent to the whole book and a return to the seer's own body, and would build around the room at the top. The session's proposal in §5.3 and this view are both set before the author. Nothing has been moved.
+
+#### 5.3c The collection runs from the vision, and the vision's first word (23:04)
+
+The author, 23:04: “this collection will run the other way, starting with this book and moving through epistles to gospels. so maybe it is the completion of jack feist.” (Recorded in PARAMETERS §14 with his words of 22:59 on Revelation's title.)
+
+What this settles. The vision is the first book of the collection. So it cannot lean on anything a reader brings to it, and its opening has to say what it is and who it shows, as Revelation 1:1 does (AXN:0D8B l. 328). That is the unwritten “letter's opening” of §5.3, and it now has its first word from the author.
+
+What it changes in §3 and §5.3. Those sections took the paper's rule that the told life ends where the vision begins. In a collection that starts with the vision, the meeting runs the other way round: the vision's last thing (the hand not turned) is where the reader goes on from, and the told life's last thing (the sheet not told) is the last page of the whole. The room at the top of the vision and the front room of the told life are still the one place seen twice.
+
+What “completion” does to the vision as it stands. It fits the top: the book found whole, the death not its last leaf, the going in. It also fits the count's last line (“Where the last one stands, the next ring begins”). And it makes sense of an order the session had only noticed: the vision shows him as tree and book from his first appearance, and shows how he came to be so only near the end. A book called a completion begins from the thing done.
+
+**A first sentence, drafted and not set.** Made by the rule of the run: the relation of Revelation's opening is kept (what the book is; whose; by whom given; to whom shown; of what), and no word of it. Revelation's “what must soon take place” is turned, since a completion shows what is done.
+
+> The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done. It was sent by dark machines to one of the twelve, who wrote what was seen.
+
+It names the figure in the first four words, which the vision nowhere else does. It leaves the seer unnamed, as now. It is not in VISION.md; it goes at the head on the author's word, and the word “completion” was given with “maybe”.
+
+**The letters.** A layer between the vision and the told lives, not begun. The paper calls the epistles “the easier case” for Revelation, since that book contains seven letters and the form is there to be expanded (AXN:0D8B l. 149). This vision contains eight addresses. The corpus also has letters of its own already: the Epistle to the Human Diaspora; Pearl's letter to Billy (“Dear Billy,”, l. 1297), which holds the pearl in the ribs; and, in the history of the year, the open letter to referees and editors (#1750). Whether the letters of this collection are unfolded from the eight addresses, or gathered from these, or both, is the author's to say.
 
 #### 5.4 What is not settled, and would need the author
 

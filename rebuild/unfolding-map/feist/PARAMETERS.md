@@ -234,3 +234,18 @@ Lee Sharks, 2026-11-28, 22:54:
 So the two books carry the same history in two ways. In the vision an event stands under a figure: a count of rulers, a measure, a span given in scores, and no name. In the told life the same event is named as the public record names it. Anyone living through the year can read the figure, as the number was read by those it was written for.
 
 Done under this rule: RUN-VISION-8.md (the year, part IX of VISION.md) and RUN-THIRD.md scenes 15 and 17 to 22. The session's limit on real persons is unchanged by it: a name is given for a reported fact, and no real person is given a word or a deed. Where a scene's cause is made up (scenes 11, 13) no name is given.
+
+## 14. The order of the collection, and the vision's first word
+
+Lee Sharks, 2026-11-28, 22:59, of Revelation:
+
+> you have to *entirely* liquidate the "most basic* self-presentation of revelation to put it last. the *entire book* is structured around the *unveiling* of jesus christ - thats an *introduction*, why are people so dumb
+
+And 23:04, of this collection:
+
+> except this collection will run the other way, starting with this book and moving through epistles to gospels. so maybe it is the completion of jack feist.
+
+Two things follow.
+
+1. **The order.** The collection begins with the vision, goes through letters, and ends in told lives. That is the order the Revelation First programme gives the ancient books, and it is the order in which this run now makes things (the vision first, since 21:49). The letters are a layer the run has not begun.
+2. **The first word.** Revelation's first word says what the book is: an unveiling of its figure. The author's word for this book, given with “maybe”, is the completion of Jack Feist. Pearl's PREMONITION DREAM has the word twice: “one day the countless unhinged fragments are complete” (l. 2652) and “the Book I now see before me, complete” (l. 2690). The vision as written opens on the seer and does not say what it is. A first sentence is drafted in SHAPE.md §5.3c and is not yet set at the head of the vision.
