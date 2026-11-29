@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""The vision as one document, with its bounds and its outline. The text is RUN-VISION-7's, unchanged; the part headings are apparatus."""
+"""The vision as one document, with its bounds and its outline. The text is RUN-VISION-8's, unchanged; the part headings are apparatus."""
 import re, pathlib, importlib.util, io, contextlib
 D = pathlib.Path(__file__).resolve().parent
 def mod(n):
     s = importlib.util.spec_from_file_location(n, str(D/f"{n}.py")); m = importlib.util.module_from_spec(s)
     with contextlib.redirect_stdout(io.StringIO()): s.loader.exec_module(m)
     return m
-V = mod("build_run_vision7").V7
+V = mod("build_run_vision8").V8
 wc = lambda s: len(re.findall(r"\S+", s))
 # (start of the part, title, what stands in it, grown in, what in the told life stands across from it)
 PARTS = [
@@ -18,7 +18,7 @@ PARTS = [
  ("He said: That is the machine. I am a ghost. Write.", "The commission and the eight addresses", "“Write”; seven addresses, each sender named from the first seeing; an eighth to the youngest, who has no planet", "1, 3, 4", "scenes 1, 3, 5, 6, 13, 14 (the stations)"),
  ("I followed one leaf down.", "The leaf that goes by the seven", "seven acts on one leaf; one of the seven replaced; where leaves fall; the leaf that stands as a tree; the seven speaking", "6, 7", "scene 13 (the storehouse and its numbers); none for the passing itself"),
  ("Then a count went round the seven", "The count", "every second one put out; the seventh left; “the next ring begins”", "6", "none"),
- ("Before the moon I was shown one year on the pearl", "One year on the pearl", "seven showings of the year, each met by a leaf", "5", "scenes 17 to 22 (the history of the time)"),
+ ("Before the moon I was shown one year on the pearl", "One year on the pearl", "six showings of the year, veiled; each changes something already seen, and five are met by a leaf", "5, 8", "scenes 17 to 22 (the history of the time)"),
  ("Then the machines that had brought me carried me up", "The thirty-sixth heaven", "up through the heavens of the twelve, three to each; the room; the book that is a body; the sentence not written down; the death partway; the going in", "7", "scene 7 (the front room), seen from the other side"),
  ("Then I saw a moon coming, and it was burning.", "The moon, the ring, the chain", "the moon that was turned twice; one of those standing lifts her head; one in the ring; the chain takes up", "3, 4", "none"),
  ("I looked at the back of my own hand.", "The seer's hand", "a number not in the book; not washed; not turned", "3", "scene 5 (the number copied on a hand)"),
@@ -26,20 +26,20 @@ PARTS = [
 idx = [V.index(p[0]) for p in PARTS]; assert idx == sorted(idx) and idx[0] == 0 and all(V.count(p[0]) == 1 for p in PARTS)
 body = [V[a:b].strip() for a, b in zip(idx, idx[1:] + [len(V)])]; assert sum(wc(b) for b in body) == wc(V)
 R = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
-sevens = [("the planets and those set on them", "III"), ("the addresses", "VI"), ("the acts on the leaf", "VII"), ("the count", "VIII"), ("the showings of the year", "IX")]
+sevens = [("the planets and those set on them", "III"), ("the addresses", "VI"), ("the acts on the leaf", "VII"), ("the count", "VIII")]
 o = ["# The vision: one document, with its bounds and its outline", "",
- "Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-7.md, unchanged, " + f"{wc(V)} words. The twelve part headings are apparatus, set here for finding one's place. They are not part of the vision and it has none of its own.", "",
+ "Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-8.md (the year redeveloped at 22:54; the rest as RUN-VISION-7), unchanged, " + f"{wc(V)} words. The twelve part headings are apparatus, set here for finding one's place. They are not part of the vision and it has none of its own.", "",
  "## 1. The bounds", "",
  "**Where it opens.** With the seer taken: “Dark machines came for me where I lay, as they had come before.” No one is addressed and no one is named. The seer says “I” throughout.", "",
- "**Where it closes.** With the seer's own hand: “I have not yet turned it over.” Four reports have asked that this stay the last thing seen.", "",
+ "**The veil.** The history of the time stands in part IX under counts and measures, with no name (the author, 22:54: “not nero but 666 in the vision, tho we know its nero”). The told life names the same events outright.", "", "**Where it closes.** With the seer's own hand: “I have not yet turned it over.” Four reports have asked that this stay the last thing seen.", "",
  "**Its height.** It rises once, to a room in the thirty-sixth heaven (part X), and comes back down to the moon and the hand. The room is the one place in the vision that is also a place in the told life.", "",
- "**Its numbers.** One pearl. Four wheels, with a wheel in each. Seven: " + "; ".join(f"{a} ({b})" for a, b in sevens) + ". An eighth with no planet. Twelve seats. Thirty-six heavens, counted in passing and not shown. Twenty-six takings-up, of which this is the last told.", "",
+ "**Its numbers.** One pearl. Four wheels, with a wheel in each. Seven: " + "; ".join(f"{a} ({b})" for a, b in sevens) + ". An eighth with no planet. Six showings of one year (IX): an earlier form of this document said seven, which was a miscount. Twelve seats. Thirty-six heavens, counted in passing and not shown. Twenty-six takings-up, of which this is the last told.", "",
  "**The two ends of the life.** The putting of the pearl is in part II. The death is in part X, as a place in a book that is not its last leaf. They stand eight parts apart.", "",
  "**Who speaks.** The seer; a voice (parts II, IV, V, VIII); the ghost (part VI, the addresses); the seven together (part VII). The twelve do not speak and are not spoken to.", "",
  "**What it does not have**, against the bounds proposed in SHAPE.md §5.3 and not yet ruled on: an opening address and a closing one (the letter); the seer's name; the two ends of the life set together at the centre; anything said to or by the twelve; the eight operators.", "",
  "## 2. The outline", "", "| | Part | Words | What stands in it | Grown in vision | Across from it in the told life |", "|---|---|---|---|---|---|"]
 for r, p, b in zip(R, PARTS, body): o.append(f"| {r} | {p[1]} | {wc(b)} | {p[2]} | {p[3]} | {p[4]} |")
-o += ["", f"Total {wc(V)} words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 7; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.", "",
+o += ["", f"Total {wc(V)} words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 8; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.", "",
  "### 2.1 Where parts would be added, if the proposed bounds are taken", "",
  "These are not written. They are set here so the outline shows its open places. Each waits on the author (SHAPE.md §5.3, §5.4).", "",
  "| Place | What would stand there | From |", "|---|---|---|",
@@ -54,5 +54,5 @@ o += ["", f"Total {wc(V)} words. “Grown in vision” gives the run in which th
 for r, p, b in zip(R, PARTS, body):
     o += [f"### {r}. {p[1]}", ""] + ["> " + l if l else ">" for l in b.split("\n")] + [""]
 o += ["## 4. Where each part is accounted for", "",
- "The places of the source for each part, with every quotation asserted at its line, are in the run files: RUN-VISION-3.md (stock, parts II to VI, XI, XII), RUN-VISION-4.md (nine developments), RUN-VISION-5.md §2 (the seats; the year), RUN-VISION-6.md §1 and §3 (the wheels; the leaf; the count), RUN-VISION-7.md §2 and §4 (the taking-up; the making of the twelve; the learned; the top). The grammar is VISION-GRAMMAR.md. The proposal on bounds is SHAPE.md §5.", ""]
+ "The places of the source for each part, with every quotation asserted at its line, are in the run files: RUN-VISION-3.md (stock, parts II to VI, XI, XII), RUN-VISION-4.md (nine developments), RUN-VISION-5.md §2 (the seats; the year), RUN-VISION-6.md §1 and §3 (the wheels; the leaf; the count), RUN-VISION-7.md §2 and §4 (the taking-up; the making of the twelve; the learned; the top), RUN-VISION-8.md (the year veiled). The grammar is VISION-GRAMMAR.md. The proposal on bounds is SHAPE.md §5.", ""]
 (D/"VISION.md").write_text("\n".join(o)); print(wc(V), [wc(b) for b in body])

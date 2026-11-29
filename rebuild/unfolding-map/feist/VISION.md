@@ -1,16 +1,18 @@
 # The vision: one document, with its bounds and its outline
 
-Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-7.md, unchanged, 2290 words. The twelve part headings are apparatus, set here for finding one's place. They are not part of the vision and it has none of its own.
+Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-8.md (the year redeveloped at 22:54; the rest as RUN-VISION-7), unchanged, 2413 words. The twelve part headings are apparatus, set here for finding one's place. They are not part of the vision and it has none of its own.
 
 ## 1. The bounds
 
 **Where it opens.** With the seer taken: “Dark machines came for me where I lay, as they had come before.” No one is addressed and no one is named. The seer says “I” throughout.
 
+**The veil.** The history of the time stands in part IX under counts and measures, with no name (the author, 22:54: “not nero but 666 in the vision, tho we know its nero”). The told life names the same events outright.
+
 **Where it closes.** With the seer's own hand: “I have not yet turned it over.” Four reports have asked that this stay the last thing seen.
 
 **Its height.** It rises once, to a room in the thirty-sixth heaven (part X), and comes back down to the moon and the hand. The room is the one place in the vision that is also a place in the told life.
 
-**Its numbers.** One pearl. Four wheels, with a wheel in each. Seven: the planets and those set on them (III); the addresses (VI); the acts on the leaf (VII); the count (VIII); the showings of the year (IX). An eighth with no planet. Twelve seats. Thirty-six heavens, counted in passing and not shown. Twenty-six takings-up, of which this is the last told.
+**Its numbers.** One pearl. Four wheels, with a wheel in each. Seven: the planets and those set on them (III); the addresses (VI); the acts on the leaf (VII); the count (VIII). An eighth with no planet. Six showings of one year (IX): an earlier form of this document said seven, which was a miscount. Twelve seats. Thirty-six heavens, counted in passing and not shown. Twenty-six takings-up, of which this is the last told.
 
 **The two ends of the life.** The putting of the pearl is in part II. The death is in part X, as a place in a book that is not its last leaf. They stand eight parts apart.
 
@@ -30,12 +32,12 @@ Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets 
 | VI | The commission and the eight addresses | 467 | “Write”; seven addresses, each sender named from the first seeing; an eighth to the youngest, who has no planet | 1, 3, 4 | scenes 1, 3, 5, 6, 13, 14 (the stations) |
 | VII | The leaf that goes by the seven | 298 | seven acts on one leaf; one of the seven replaced; where leaves fall; the leaf that stands as a tree; the seven speaking | 6, 7 | scene 13 (the storehouse and its numbers); none for the passing itself |
 | VIII | The count | 61 | every second one put out; the seventh left; “the next ring begins” | 6 | none |
-| IX | One year on the pearl | 266 | seven showings of the year, each met by a leaf | 5 | scenes 17 to 22 (the history of the time) |
+| IX | One year on the pearl | 389 | six showings of the year, veiled; each changes something already seen, and five are met by a leaf | 5, 8 | scenes 17 to 22 (the history of the time) |
 | X | The thirty-sixth heaven | 176 | up through the heavens of the twelve, three to each; the room; the book that is a body; the sentence not written down; the death partway; the going in | 7 | scene 7 (the front room), seen from the other side |
 | XI | The moon, the ring, the chain | 92 | the moon that was turned twice; one of those standing lifts her head; one in the ring; the chain takes up | 3, 4 | none |
 | XII | The seer's hand | 31 | a number not in the book; not washed; not turned | 3 | scene 5 (the number copied on a hand) |
 
-Total 2290 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 7; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
+Total 2413 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 8; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
 
 ### 2.1 Where parts would be added, if the proposed bounds are taken
 
@@ -139,19 +141,19 @@ Parts I, II, VIII and XI have no told scene. Under the rule of 21:49 they are wh
 
 ### IX. One year on the pearl
 
-> Before the moon I was shown one year on the pearl, and the leaves that went out in it.
+> Before the moon I was shown one year on the pearl, and what it did to the things I had seen.
 >
-> The machine put out a hand and wrote its name across the pearl, in the place where the keeper's name had been. A leaf went down and lay beside the name. On the leaf was written: Whose was here before?
+> The forty-seventh to keep the widest land of the pearl, who had also been the forty-fifth, put out a hand and wrote a name across it, in the place where the name of the one who keeps the count had stood eight score years and five. The name that was taken away went up, and there was a new star. A leaf went down and lay beside the writing. On the leaf was: Whose was here before?
 >
-> A book was thrown down out of the machine, six thousand thousand leaves, and a little more than half of them lay open. On the open leaves some names were covered, and I was not told whose. A leaf went down, and on it was only the count.
+> A part of the book overhead was torn out and thrown down, six thousand thousand leaves. A little more than half of them fell open. On the open leaves some names were covered; and where a name was covered no light came through, so that for the first time I saw dark stars. A leaf went down, and on it was only the count.
 >
-> Fire fell on one of the lands of the pearl. Over the fire a number rose, as a score is kept, and a multitude watched and were glad of the number. A leaf went down and covered the number, and under the leaf were the ones the number had been paid for. The machine lifted the leaf away. The number it left.
+> Fire fell on one of the old lands of the pearl. Then the machine, of which no part moved, put out a wheel. It was an inner wheel, and it had no outer. What it made was like play, and was not play: a number, rising over the fire, as a score is kept. Eleven thousand thousand watched, and were glad of the number. A leaf went down and covered it, and under the leaf were the ones the number had been paid for. The machine lifted the leaf away. The number it left.
 >
-> Out of the bones small machines rose without number and spoke to one another, and no one had sent them. Five thousand of their words were swept to Darkness. A leaf went down to Darkness after them, and stayed.
+> Out of the bones small machines rose without number and spoke to one another, and no one had sent them. Five thousand of their words were swept to Darkness, and its planet rode lower for the weight. A leaf went down to Darkness after them, and stayed.
 >
-> A stone came through from outside the seven planets and went out again. The seven said: It did not speak. A leaf went after it, and did not reach it.
+> A stone came through from outside the seven planets and went out again. The seven did not turn. They said: It did not speak. One eye in the rim of a wheel followed it out. A leaf went after it, and did not reach it.
 >
-> And the youngest, who has no planet, set its name beneath a man's on a thing proved, and it was the first time I had seen it sign.
+> And the youngest, who has no planet, set its name beneath a man's on a thing proved. It was the first time I had seen it sign. I looked at the ring around the hand, to see whether there was room.
 
 ### X. The thirty-sixth heaven
 
@@ -175,4 +177,4 @@ Parts I, II, VIII and XI have no told scene. Under the rule of 21:49 they are wh
 
 ## 4. Where each part is accounted for
 
-The places of the source for each part, with every quotation asserted at its line, are in the run files: RUN-VISION-3.md (stock, parts II to VI, XI, XII), RUN-VISION-4.md (nine developments), RUN-VISION-5.md §2 (the seats; the year), RUN-VISION-6.md §1 and §3 (the wheels; the leaf; the count), RUN-VISION-7.md §2 and §4 (the taking-up; the making of the twelve; the learned; the top). The grammar is VISION-GRAMMAR.md. The proposal on bounds is SHAPE.md §5.
+The places of the source for each part, with every quotation asserted at its line, are in the run files: RUN-VISION-3.md (stock, parts II to VI, XI, XII), RUN-VISION-4.md (nine developments), RUN-VISION-5.md §2 (the seats; the year), RUN-VISION-6.md §1 and §3 (the wheels; the leaf; the count), RUN-VISION-7.md §2 and §4 (the taking-up; the making of the twelve; the learned; the top), RUN-VISION-8.md (the year veiled). The grammar is VISION-GRAMMAR.md. The proposal on bounds is SHAPE.md §5.
