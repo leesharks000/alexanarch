@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""The vision with chapter and verse numbers (01:06). A presentation of RUN-VISION-17: no word is changed."""
+"""The vision with chapter and verse numbers (01:06). A presentation of RUN-VISION-18: no word is changed."""
 import re, pathlib, importlib.util, io, contextlib
 D = pathlib.Path(__file__).resolve().parent
 def mod(n):
     s = importlib.util.spec_from_file_location(n, str(D/f"{n}.py")); m = importlib.util.module_from_spec(s)
     with contextlib.redirect_stdout(io.StringIO()): s.loader.exec_module(m)
     return m
-V = mod("build_run_vision17").V17
+V = mod("build_run_vision18").V18
 CH = [("The completion of Jack Feist", "The title, the greeting, the seer, the waking"), ("Dark machines came for me", "The taking up; the bones, the pearl, the machine, the seven, the book overhead"),
       ("In one of them stood a ghost.", "The ghost, the wheels, the hand"), ("About that star, further out than the planets", "The twelve seats; the making of the twelve; the learned"),
       ("He said: That is the machine. I am a ghost. Write.", "The charge, and the eight addresses"), ("I followed one leaf down.", "The leaf by the seven; where the leaves fell"),
@@ -38,7 +38,7 @@ norm = lambda s: re.sub(r"\s+", " ", s).strip()
 assert norm(" ".join(back)) == norm(V)   # every word, in order, and nothing else
 wc = len(re.findall(r"\S+", V))
 o = ["# The Completion of Jack Feist: the vision, numbered", "", "Working file, not a deposit. 2026-11-29. Lee Sharks, 01:06: “and leta give it chapter and verse numberings”.", "",
-     f"The text is RUN-VISION-17.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. {len(CH)} chapters, {total} verses, {wc} words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts " + "{REVV}" + " verses).", "",
+     f"The text is RUN-VISION-18.md. No word is changed; the script asserts that the verses, read in order, are that text and nothing else. {len(CH)} chapters, {total} verses, {wc} words. Revelation has 22 chapters and 404 verses in the common numbering (stated from memory; the seated Greek counts " + "{REVV}" + " verses).", "",
      "**How it was cut.** A chapter begins where the vision turns to a new thing shown; the eighteen turns are the session's and are listed below. A verse is a sentence. A sentence of fewer than four words is kept with the one before it, so that “Write.” and “Done.” do not stand alone. Both rules are plain and can be changed in one line each.", "",
      "| Chapter | Opens | Holds | Verses |", "|---|---|---|---|"]
 for c, ((op, title), n) in enumerate(zip(CH, per), 1): o.append(f"| {c} | “{op}” | {title} | {n} |")
