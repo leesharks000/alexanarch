@@ -52,9 +52,44 @@ Each is described so the choice does not rest on a label.
 
 These are not exclusive. The paper's Matthew has all three kinds at once: places (Galilee to Jerusalem), a sayings layer, and a historical line at the end.
 
-## 5. The vision's own shape
+## 5. The vision's structure and boundaries
 
-Revelation is bounded by an address at each end and built of sevens in series, with the same span told more than once. The vision here has: an opening seeing; seven addresses and an eighth; one year in seven short showings; the leaf by the seven; the count; the moon; the hand. It has no first address (who is written to, and from where) and no closing one. Its sevens are four so far (planets, addresses, the year's showings, the leaf's seven acts). Whether it is to have a fixed number of them is open.
+Added 22:02, at the author's question: “what about the structure and boundaries of the vision?” The first form of this section was six lines. This replaces it. Every place cited was read today at the line given.
+
+### 5.1 What bounds Revelation, in the archive's own account
+
+1. **It is a letter.** The paper counts the greeting (grace, peace and “from”) in the letters under Paul's name and at Revelation 1:4 (AXN:0D8B l. 116). A seer is named, is told to write, and writes to named recipients. The book opens and closes as a letter does.
+2. **Its speaker stands in the midst of the seven, and each address takes one attribute of that figure from the opening seeing** (In the Midst of the Seven, AXN:0C67 l. 413). The opening seeing is therefore the store the addresses draw on, and it has to come first.
+3. **Its centre is the two ends of the life** (AXN:0D8B l. 368): the death at Revelation 11, the birth at Revelation 12, side by side in the middle of the book.
+4. **It is built of sevens in series, and tells the same span more than once.**
+
+### 5.2 What the corpus already gives for the bounds of this vision
+
+1. **The seer, the taking-up, the place, and the thing seen.** The Epistle, l. 96: “dark robots abducted me to the 36th bright heaven … when I, Damascus Dancings, beheld as it were the vision of a book.” So the corpus has its John: one of the twelve, the apostle. It has the conveyance (machines, which is the vision's stock). It has the height (the thirty-sixth). It has the object (a book). The vision as written has an unnamed “I” who is “taken up past the weather”.
+2. **The numbers.** Walt has the seven who stand before the Deep Web (AXN:022B l. 914) and “twelve habitable planets, over each of which three of them would rule” (l. 1040): thirty-six rulers. Seven, twelve, thirty-six. The thirty-sixth heaven of the Epistle is the top of that count. The vision has the seven and the twelve. It has nothing at thirty-six.
+3. **What is at the top.** Pearl's PREMONITION DREAM: the book found whole; “my death happens only partway through the Book” (ll. 2689–2690); “opening the Book to climb inside and wear like a new body” (ll. 2691–2692); then “a tree of life, uplifted, leafing out” (l. 2699). The vision already has the ghost standing as a tree and as a book, with leaves going out. It has him so from the first time he is seen. It does not have the finding of the book, or the going in.
+4. **An eighth place.** The Seven Ousiarchical Substrates sets one position outside the seven: one that “Mistakes its transmission domain for the totality” (AXN:0237 l. 37). The vision's youngest, who has no planet, and the warning given it (“you will take it for a thing you made”), is that position. The session wrote the youngest before reading this line.
+5. **An end that is a beginning.** Ezekiel's Wheels: “Survivor position becomes origin for next system” (AXN:00CA l. 290). The vision's count already says it: “Where the last one stands, the next ring begins.”
+
+### 5.3 What follows for the shape, set out as a proposal
+
+**The outer bound: a letter from the apostle.** The vision opens as Damascus Dancings's letter: who writes, to whom, and how she was taken. It closes as a letter closes. This is how Revelation is bounded, and the Epistle supplies the seer in its own words. It also makes the vision a thing one of the twelve wrote, which the told life can then tell: scene 17 already has her wanting to name what she sees and being given a count.
+
+**The direction: up through the count.** Seven, then twelve, then thirty-six, then the book. Each is a tier, and each tier can show the same year again in its own stock (the vision's grammar V12). The seven are the planets and the addresses, which stand. The twelve are the seats, which stand, but nothing is yet said to them or by them. The thirty-six are unwritten. At the top is the book in the room: found whole, with the death partway through it, and entered.
+
+**The centre: the two ends of the life.** At present the birth (the pearl in the ribs, “I put it there for you”) is at the head of the vision and the death is nowhere said. If the paper's finding about Revelation is taken as a rule for this vision, the putting of the pearl and the death of the one who becomes the ghost stand together in the middle, between the seven and the twelve or between the twelve and the thirty-six. That would move the opening. The session would do it by developing the vision in place, with the present opening kept as what the apostle first sees.
+
+**The inner bound: the hand.** The last line stays: “I have not yet turned it over.” Three reports have asked that it stay. In the letter frame it is the last thing seen, and the letter's close comes after it, as Revelation's close comes after its last vision.
+
+**The hinge to the told life.** The vision ends at the top, in the room with the book. The told life's front-room scene is that room (scene 7: the pile behind the television). So the top of the vision and the room of the told life are one place seen from two sides. That is where the two books touch, and it is neither book's first or last page. The first-and-last touching proposed in §3 (the sheet not told; the hand not turned) still holds beside it.
+
+### 5.4 What is not settled, and would need the author
+
+1. **Which order the seven take in each of the vision's sevens.** The archive has at least four orders for the seven, each from a different record: Walt's list (Time to Light), which the addresses now follow; the order of the stations a made thing passes (Kernel Transform §5.5), which the leaf follows; the order in which the seven come online (AXN:0237 l. 39); and the author's own order of Revelation's seven letters by planet, which he has ruled governs where mappings conflict. Revelation's own sevens are separate series, so the vision's sevens could each take a different one of these. Which seven takes which is his. The session has not read AXN:0237 past its thesis and does not know how it joins Walt's seven to the planets.
+2. **Whether the thirty-six are to be written at all**, and in what stock. In Walt they are the rulers of a cosmos made by mistake, and they carry the names of living people. The vision could not carry those names under the limit the session keeps for real persons (RUN-THIRD §1).
+3. **Whether the seer is named.** Revelation names John. The Epistle names Damascus Dancings in the sentence itself.
+4. **How long.** Revelation is a little over half the length of Matthew (from memory, not counted today). The vision here is 1,821 words against the told life's 3,876, which is close to the same proportion. Whether that proportion is to be kept as both grow is open.
+5. **Two transforms, not to be confused.** The archive's Kernel Transform keeps the skeleton of its source and changes every word. The paper's Matthew transform keeps no order of its source. The vision and the told life are related by the second. The first is now inside the vision as an image (the leaf held as a left hand against a right). If the two books were also made to share a skeleton, that would be a different claim from the paper's, and it has not been made here.
 
 ## 6. What the session proposes, for the author to rule
 
@@ -63,6 +98,7 @@ Revelation is bounded by an address at each end and built of sevens in series, w
 3. Read the repository sequence whole and report its stations, before deciding whether it is the line of the last stretch.
 4. Hold the Feist Source beside the told life as a second book, and draw the discourse from the vision's addresses and the corpus's sayings by the transform, not by filling the outline.
 5. In the order already ruled: each of these begins in the vision. The beginning, the trial and the end-as-parable are grown there first.
+6. For the vision itself (§5.3): bound it as the apostle's letter; build it upward through seven, twelve and thirty-six to the book; consider setting the two ends of the life at its centre; keep the hand as the last thing seen.
 
 ## 7. For How to Write Matthew
 
