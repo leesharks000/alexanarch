@@ -23,7 +23,7 @@ ORDER = ["1. The board", "2. The locker (a likeness)", "3. The county office", "
 SC = {**A.SC, **B.SC, **C.SC}; assert set(ORDER) == set(SC), set(SC) ^ set(ORDER)
 life = "\n\n".join(f"**{n}**\n\n{quote(SC[n])}" for n in ORDER); lw = sum(wc(SC[n]) for n in ORDER)
 v_long = sec("RUN-LONGER.md", "## 2. Back", "## 3.")
-v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage"); v5 = sec("RUN-VISION-5.md", "## 1. The passage"); v6 = sec("RUN-VISION-6.md", "## 2. The passage"); v6what = sec("RUN-VISION-6.md", "## 3. "); v7 = sec("RUN-VISION-7.md", "## 3. The passage"); v7what = sec("RUN-VISION-7.md", "## 4. "); shape = sec("SHAPE.md", "# ", "\x00")
+v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage"); v5 = sec("RUN-VISION-5.md", "## 1. The passage"); v6 = sec("RUN-VISION-6.md", "## 2. The passage"); v6what = sec("RUN-VISION-6.md", "## 3. "); v7 = sec("RUN-VISION-7.md", "## 3. The passage"); v7what = sec("RUN-VISION-7.md", "## 4. "); v8 = sec("VISION.md", "## 3. The vision"); v8b = sec("VISION.md", "## 1. The bounds"); v8o = sec("VISION.md", "## 2. The outline"); v8y = sec("RUN-VISION-8.md", "## 3. "); shape = sec("SHAPE.md", "# ", "\x00")
 files = sorted(p.name for p in D.glob("*.md")) + sorted("blind/" + p.name for p in (D/"blind").glob("*.md"))
 NOTE = {
  "LEDGER.md": "68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored.",
@@ -40,7 +40,7 @@ NOTE = {
  "BLIND-RESULTS.md": "readers 1 and 2 checked; carried here (§5.1).", "BLIND-RESULTS-3.md": "reader 3 checked; carried here (§5.2).",
  "blind/READER-1-life-from-vision.md": "reader 1's told life from the vision, as returned.", "blind/READER-2-which-came-first.md": "reader 2's verdict on direction, as returned.",
  "blind/READER-3-episodes-from-vision.md": "reader 3's three episodes, as returned.", "predictions-outcome.md": "the ledger's predictions and how each came out.",
- "WORKING.md": "this document.", "VISION.md": "the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-7's.", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "RUN-VISION-7.md": "the vision as it now stands, grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7).", "SHAPE.md": "how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
+ "WORKING.md": "this document.", "RUN-VISION-8.md": "the vision with its year veiled; its text is what VISION.md carries (§2.8).", "VISION.md": "the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-7's.", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "RUN-VISION-7.md": "the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7).", "SHAPE.md": "how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
 }
 for f in files:
     if f.startswith("REVIEW-"): NOTE[f] = "a reader's report as pasted, with the session's check of each claim."
@@ -53,7 +53,7 @@ Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: �
 What it holds, in order:
 
 1. The told life, all twenty-two scenes, in the order of the story ({lw} words).
-2. The visions: seven, in the order they were made.
+2. The visions: eight, in the order they were made; the last is given in twelve parts with its bounds and outline.
 3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar; the history of the time.
 4. The places of the source for every scene.
 5. What the blind readers showed.
@@ -118,7 +118,7 @@ What each addition holds, from `RUN-VISION-6.md` §3:
 
 {v6what}
 
-### 2.7 The vision as it now stands
+### 2.7 The vision with the making of the twelve and the top
 
 From `RUN-VISION-7.md` §3: RUN-VISION-6 with five passages added from Q-Sharks and the Contributor Bio, the Epistle, and PREMONITION DREAM (the taking-up; the making of the twelve; the learned made small; where the leaves fell; the room at the top).
 
@@ -127,6 +127,26 @@ From `RUN-VISION-7.md` §3: RUN-VISION-6 with five passages added from Q-Sharks 
 What each addition holds, from `RUN-VISION-7.md` §4:
 
 {v7what}
+
+### 2.8 The vision as it now stands, in twelve parts
+
+From `VISION.md`: the text of `RUN-VISION-8.md`, in which the year (part IX) is veiled and the rest is as 2.7. The part headings are apparatus.
+
+#### The bounds
+
+{down(v8b, 3)}
+
+#### The outline
+
+{down(v8o, 3)}
+
+#### The text
+
+{down(v8, 2)}
+
+How the year is veiled, from `RUN-VISION-8.md` §3:
+
+{v8y}
 
 ---
 

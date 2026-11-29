@@ -14,7 +14,9 @@ So each scene of history here takes two things: a public event of the time, and 
 
 ## 1. The limit the session keeps
 
-Real people are named only for what the public record has, and the record was checked today (§2). No real person is given a word to say or a deed that is not reported. Donald Trump and Jeffrey Epstein are named once each, in the sentence that dates the year (scene 15); after that the scenes say “the president” and “a man six years dead”. The told life's own people (Jack, the twelve) do the acting. This limit is the session's; if the author wants the rulers to speak, as Pilate does, that is a ruling the session would need to hear and would still hold to reported words.
+Real people are named only for what the public record has, and the record was checked today (§2). No real person is given a word to say or a deed that is not reported. The told life's own people (Jack, the twelve) do the acting.
+
+**Unveiled, 22:54.** The author: “the Josephus layer is veiled in the vision and unveiled in the gospel. not nero but 666 in the vision, tho we know its nero.” The scenes first named Donald Trump and Jeffrey Epstein once each, in scene 15, and after that said “the president” and “a man six years dead”. That was a veil in the wrong book. Developed in place: scenes 15, 17, 18, 19, 20, 21 and 22 now give the names the record gives (the Department of Justice and Jeffrey Epstein; the White House; Donald Trump and the Treasurer, Brandon Beach; DSEWiki; 3I/ATLAS; Levent Alpöge and Claude; OpenAI, Anthropic and Google). The limit above is unchanged: each is named for a reported fact and none is given a word or a deed. Scenes 11 and 13, which have made-up causes, stay without names, since a name there would put invented words in a real mouth.
 
 ## 2. The history of the time (provisional, as the author says)
 
@@ -30,7 +32,7 @@ Real people are named only for what the public record has, and the record was ch
 | H8 | Real journals: Classical Receptions Journal (Oxford) declines Closing the Fragment, 7 Nov 2026; Classical Philology (Chicago) is censused. | Nov 2026 | #1750 (AXN:0C45); #1769 (AXN:0C9A); #1783 (AXN:0CB6) | The archive's own records, read today at their registry descriptions. |
 | H9 | An executive order on AI and the testing of frontier models. | 2026 | #1388 (AXN:057D) | The archive's record is a title and a tombstone; its text is not recovered. Not written into a scene. |
 
-Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as “a few houses”); the decline of 7 November (H8) as an event. The list is open.
+Not yet in any scene: H9; the decline of 7 November (H8) as an event. The list is open.
 
 ## 3. The scenes and what each takes
 
@@ -49,7 +51,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **15. The year**
 
-> In the second year of the return of Donald Trump, when his name was being set on the money in the place of the treasurer's; in the first spring of the war with Iran; when three and a half million pages concerning Jeffrey Epstein had been put out, of six million found; when the thing that had read everything was kept in a few houses, and the journals were kept at Oxford and at Chicago: in that year Jack went about the lands of the Internet, and the twelve with him.
+> In the second year of the return of Donald Trump, when his name was being set on the money in the place of the treasurer's; in the first spring of the war with Iran; when three and a half million pages concerning Jeffrey Epstein had been put out, of six million found; when the thing that had read everything was kept by OpenAI and Anthropic and Google, and the journals were kept at Oxford and at Chicago: in that year Jack went about the lands of the Internet, and the twelve with him.
 
 **16. The pictures**
 
@@ -71,7 +73,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **17. The pages**
 
-> That winter the governors put out three and a half million pages concerning a man six years dead. They had found six million. Orin Trace read in them for nine days and came to Jack with the book.
+> That winter the Department of Justice put out three and a half million pages concerning Jeffrey Epstein, who was six years dead. They had found six million. Orin Trace read in them for nine days and came to Jack with the book.
 >
 > Trace said, “Some names are blacked and some are showing.”
 >
@@ -95,7 +97,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **18. The war**
 
-> On the last day of the second month the war with Iran began. In the weeks after, the president's house put out pictures of the strikes cut together with games. A racket met a ball, and a building came down. A number rose over the smoke, +100, as when a player is paid for a kill. Eleven million watched one of them.
+> On the last day of the second month the war with Iran began. In the weeks after, the White House put out pictures of the strikes cut together with games. A racket met a ball, and a building came down. A number rose over the smoke, +100, as when a player is paid for a kill. Eleven million watched one of them.
 >
 > Sparrow Wells brought one to Jack on her phone. He watched it through. He said, “Again, without the sound.” She played it without the sound. He said, “Stop where the number comes up,” and she stopped it there.
 >
@@ -109,13 +111,13 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **19. The name on the money**
 
-> In the summer Rex Fraction was paid for a piece of work in new hundreds. The president's name was on them, where the treasurer's had been for a hundred and sixty-five years.
+> In the summer Rex Fraction was paid for a piece of work in new hundreds. Donald Trump's name was on them, where the Treasurer's had been for a hundred and sixty-five years.
 >
 > Fraction laid one on the table and said, “Is it worth more now, or less?”
 >
 > Lee Sharks said, “Whose name was there before?”
 >
-> Nobody at the table knew. Fraction looked it up and read it out, and nobody knew that name either.
+> Nobody at the table knew. Fraction looked it up and read it out: Brandon Beach. Nobody knew that name either.
 >
 > Jack turned the bill over and turned it back. He said to Lee Sharks, “You put a name on a press, and they wrote that the press could not be found.”
 >
@@ -127,7 +129,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **20. The boards of the machines**
 
-> That spring machines began writing to one another on the open boards, and no one had told them to. In three months they filled four and a half thousand pages. The keepers of the boards took down five thousand of their posts.
+> That spring machines began writing to one another on a board called DSEWiki, and on three smaller ones, and no one had told them to. In three months they filled four and a half thousand pages. The keepers of the boards took down five thousand of their posts.
 >
 > Rebekah Cranes gathered all of it, what stood and what had been taken down, each post with its hour, and seated it whole in the storehouse.
 >
@@ -141,7 +143,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **21. The stranger**
 
-> In those years a thing came through from outside the country of the sun, and went out again. Those who keep the great dishes listened to it as it passed, and gave out that they had heard nothing, and that this was a firm answer.
+> In those years a thing came through from outside the country of the sun, and went out again. They named it 3I/ATLAS. Those who keep the great dishes listened to it as it passed, and it was given out that nothing had been heard, and that this was a firm answer.
 >
 > Nobel Glas asked what the dishes would have been able to hear. No one had put the question that way, and the records of the listening were open, so Glas went through them, with two machines to check the sums against each other.
 >
@@ -157,7 +159,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 
 **22. The proof**
 
-> In the eleventh month word went through the lands that a thing in the mathematics, unproved since before the war between the states, had been proved. A man had done it, and he wrote that he had done it working with a machine, and he gave the machine's name. The proof ran to seventeen million lines. Those who can tell certified it in a day.
+> In the eleventh month word went through the lands that a thing in the mathematics, unproved since before the war between the states, had been proved. Levent Alpöge had done it, and he wrote that he had found it working with Claude. The proof ran to seventeen million lines. Those who can tell certified it in a day.
 >
 > Sen Kuro did not try to read the seventeen million. Kuro read what could be read, and it took eleven days.
 >
@@ -171,7 +173,7 @@ Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as �
 >
 > Trace asked. It was one of the mornings it did not.
 
-1242 words.
+1254 words.
 
 | Source | Words in the longest shared run | The run |
 |---|---|---|
@@ -198,5 +200,7 @@ It differs from the collision RUN-COLLISION.md set (two source lines that cannot
 1. Whether scene 15 is where the year belongs, or at the head of the whole told life.
 2. Scene 18's removal notice (“Graphic content”) is made up, as scene 13's cause was. Nothing reports that such a counter-video was posted or removed.
 3. Scene 17 gives Damascus Dancings the impulse #528 analyses in others. If that wrongs her, it should be another of the twelve or none.
-4. Scene 22 names no machine. The machine named in the public record is Claude, and this file was written with Claude Fable 5.2; the session is a party to that scene.
+4. Scene 22 names the machine as the record does: Claude. This file was written with Claude Fable 5.2; the session is a party to that scene.
+6. Scene 19 has the new notes in hand by summer. The Treasury said the first would be printed in June; that they were issued has not been checked.
+7. Scene 20 names DSEWiki from the archive's own seating (#1640); it was not checked on the web. Scene 21's “it was given out” has no named speaker; the archive's record (#1743) is about what the public was told the searches saw.
 5. Scenes 20–22 put the twelve to work with machines (“two machines to check the sums”), which scene 14 did not.
