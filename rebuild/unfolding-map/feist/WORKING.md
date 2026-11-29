@@ -1373,7 +1373,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1281 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 4866 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 4956 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1396,7 +1396,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-6.md` | 3445 | the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6). |
 | `RUN-VISION-7.md` | 3973 | the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7). |
 | `RUN-VISION-8.md` | 1167 | the vision with its year veiled. |
-| `RUN-VISION-9.md` | 1337 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
+| `RUN-VISION-9.md` | 1349 | the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `SKELETON.md` | 2413 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
