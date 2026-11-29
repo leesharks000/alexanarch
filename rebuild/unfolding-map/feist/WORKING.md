@@ -1385,6 +1385,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `PARAMETERS.md` | 7126 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
+| `REVELATION-CENTRE-OUT.md` | 4779 | Revelation rearranged from the centre outward with its images compressed: the line, then the same opened out with verses. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2011.md` | 2117 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2029.md` | 2514 | a reader's report as pasted, with the session's check of each claim. |
@@ -1425,6 +1426,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `SHAPE.md` | 3851 | how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9). |
 | `SKELETON.md` | 4931 | Revelation's skeleton unit by unit, with what the vision has at each; a concordance in Antioch's manner. |
 | `THE-COMPLETION-OF-JACK-FEIST.md` | 5017 | the reading copy: the current vision by chapter and verse, with no apparatus. |
+| `THRONE.md` | 1416 | Revelation mapped from the throne outward by its own prepositions, from the seated Greek. |
 | `VISION-FIXED-RUN-1.md` | 4742 | the input of Feist run 1 (RUN-VISION-18). |
 | `VISION-FIXED.md` | 4618 | the current vision preserved whole (RUN-VISION-19), the input of any further Feist run. |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
