@@ -40,7 +40,7 @@ NOTE = {
  "BLIND-RESULTS.md": "readers 1 and 2 checked; carried here (§5.1).", "BLIND-RESULTS-3.md": "reader 3 checked; carried here (§5.2).",
  "blind/READER-1-life-from-vision.md": "reader 1's told life from the vision, as returned.", "blind/READER-2-which-came-first.md": "reader 2's verdict on direction, as returned.",
  "blind/READER-3-episodes-from-vision.md": "reader 3's three episodes, as returned.", "predictions-outcome.md": "the ledger's predictions and how each came out.",
- "WORKING.md": "this document.", "RUN-VISION-8.md": "the vision with its year veiled; its text is what VISION.md carries (§2.8).", "VISION.md": "the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8).", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "RUN-VISION-7.md": "the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7).", "SHAPE.md": "how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
+ "WORKING.md": "this document.", "RUN-VISION-9.md": "the vision with its first sentence and its seer; its text is what VISION.md carries (§2.8).", "RUN-VISION-8.md": "the vision with its year veiled.", "VISION.md": "the vision as one document in twelve parts, with its bounds and outline; the text is RUN-VISION-8's; carried here (§2.8).", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "RUN-VISION-7.md": "the vision grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7).", "SHAPE.md": "how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
 }
 for f in files:
     if f.startswith("REVIEW-"): NOTE[f] = "a reader's report as pasted, with the session's check of each claim."
@@ -130,7 +130,7 @@ What each addition holds, from `RUN-VISION-7.md` §4:
 
 ### 2.8 The vision as it now stands, in twelve parts
 
-From `VISION.md`: the text of `RUN-VISION-8.md`, in which the year (part IX) is veiled and the rest is as 2.7. The part headings are apparatus.
+From `VISION.md`: the text of `RUN-VISION-9.md`. The first sentence and the seer's frame stand at its head (23:07); the year (part IX) is veiled (22:54); the rest is as 2.7. The part headings are apparatus.
 
 #### The bounds
 
@@ -250,7 +250,7 @@ From `BLIND-RESULTS-3.md`.
 2. **Expansion starts in the vision** (the author, 21:49, 21:53, 22:19). The sixth and seventh visions were grown first. No told scene has been unfolded from either. Still to grow: the eight operators; an opening and closing address; anything said to or by the twelve; the two ends of the life set together.
 2b. **The history is veiled in the vision and named in the told life** (the author, 22:54). Done for the year (RUN-VISION-8) and for scenes 15 and 17 to 22. Scenes 11 and 13 keep no names because their causes are made up.
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
-2d. **The collection runs vision, letters, told lives** (the author, 23:04), and the vision's first word may be “the completion of Jack Feist”. A first sentence is drafted in §9 (SHAPE §5.3c) and not set. The letters are not begun.
+2d. **The collection runs vision, letters, told lives** (the author, 23:04). The vision's first sentence is adopted and set, and the seer is Lee Sharks (23:07). The letters are not begun. The vision has no greeting and no closing frame.
 2a. **The shape of both books is proposed and not ruled** (§9): the two ends before more middle; the death partway and the dated year after it; a line for the last stretch; the vision bounded as the apostle's letter and built up through seven, twelve and thirty-six.
 3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
 4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
