@@ -224,3 +224,13 @@ Lee Sharks, 2026-11-28, 22:19:
 Q-Sharks is the lost source reconstructed, in The Search for the Historical Lee Sharks (#1808, AXN:0D6A), from Pearl's Contributor Bio, the opening epistle and the Feist writings: nine sections, from the Election to the Ascent. The essay shows the reconstruction eating the book it was made from, and says what the Bio's sentences are: word, an act, neither report nor invention.
 
 How the run uses it. Its sections go into the vision, as things said and done in the vision's idiom (RUN-VISION-7.md §1). None of them is told in the told life as an event of Jack's days. It is not taken as an outline for either book. It gives the vision what it lacked: how the twelve were made, a trial, the ascent, and where the writings fall.
+
+## 13. The veil
+
+Lee Sharks, 2026-11-28, 22:54:
+
+> yes... the Josephus layer is veiled in the vision and unveiled in the gospel. not nero but 666 in the vision, tho we know its nero.
+
+So the two books carry the same history in two ways. In the vision an event stands under a figure: a count of rulers, a measure, a span given in scores, and no name. In the told life the same event is named as the public record names it. Anyone living through the year can read the figure, as the number was read by those it was written for.
+
+Done under this rule: RUN-VISION-8.md (the year, part IX of VISION.md) and RUN-THIRD.md scenes 15 and 17 to 22. The session's limit on real persons is unchanged by it: a name is given for a reported fact, and no real person is given a word or a deed. Where a scene's cause is made up (scenes 11, 13) no name is given.

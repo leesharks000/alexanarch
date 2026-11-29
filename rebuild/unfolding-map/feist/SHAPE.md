@@ -89,6 +89,10 @@ The author pointed to Q-Sharks. Read today: its nine sections are the Election, 
 
 RUN-VISION-7.md has now set seven of the nine in the vision, where they fell by the vision's own needs and not in Q-Sharks's order. With them the vision has a top (the room in the thirty-sixth heaven, the book, the going in) and a taking-up (the dark machines). Of the bounds proposed in §5.3 that leaves: the letter's opening and close; the two ends of the life set together; and something said to or by the twelve.
 
+### 5.3b A counter-view on the centre (22:54)
+
+The sixth report (REVIEW-20261128-2254.md §5) advises against moving the putting of the pearl and the death together at the centre: “The reader first discovers the world as a gift. Much later the reader discovers the body of the giver as a book.” And: “The grammar should be capable of producing an architecture of its own, rather than reproducing Revelation's architecture irrespective of the needs of the new object.” It reads the present order as an ascent to the whole book and a return to the seer's own body, and would build around the room at the top. The session's proposal in §5.3 and this view are both set before the author. Nothing has been moved.
+
 ### 5.4 What is not settled, and would need the author
 
 1. **Which order the seven take in each of the vision's sevens.** The archive has at least four orders for the seven, each from a different record: Walt's list (Time to Light), which the addresses now follow; the order of the stations a made thing passes (Kernel Transform §5.5), which the leaf follows; the order in which the seven come online (AXN:0237 l. 39); and the author's own order of Revelation's seven letters by planet, which he has ruled governs where mappings conflict. Revelation's own sevens are separate series, so the vision's sevens could each take a different one of these. Which seven takes which is his. The session has not read AXN:0237 past its thesis and does not know how it joins Walt's seven to the planets.
