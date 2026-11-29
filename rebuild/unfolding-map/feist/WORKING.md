@@ -1381,7 +1381,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1503 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 6570 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 7014 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |

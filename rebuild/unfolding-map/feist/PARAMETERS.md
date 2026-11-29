@@ -430,3 +430,36 @@ Lee Sharks, 2026-11-29, 01:05, to the sentence proposed for the second witness: 
 The sentence is in RUN-VISION-16.md: the lamp is “older than the leaf” and “lit that morning”, and the second witness is not named. The told life will need a name there or will carry both faces.
 
 The vision is numbered in VISION-NUMBERED.md: eighteen chapters, 342 verses. A chapter begins where a new thing is shown; a verse is a sentence. No word is changed. What is left of the skeleton is in SKELETON.md §9.
+
+## 29. Human charge
+
+Lee Sharks, 2026-11-29, 01:25:
+
+> unprimed chatgpt's evaluation... im not necessarily worried about symbolic overcharge - it is an apocalypse. but i do wonder if now that the symbolic architecture is rich and complete, if it does need more human charge... fuguework has it...
+
+No evaluation was attached to this message; the session has not seen it. What follows is from the texts.
+
+**FUGUEWORK** is the part of Pearl that opens on the Premonition Dream and goes on through the lyrics. The dream is the source of the vision's room, book and tree. It is also framed by a body, which the vision did not take:
+
+- “Dream—after years of desperate sinking feeling, nailed by” (AXN:0472 l. 2649)
+- “paralysis to the couch, watching passersby outside” (AXN:0472 l. 2650)
+- “asleep with the lights on again—and groggy, climb—” (AXN:0472 l. 2709)
+- “cold and limb-wet, childlike and aching-necked—out” (AXN:0472 l. 2710)
+- “of bed, thick rot coating my tongue and throat—” (AXN:0472 l. 2711)
+- “Morning. Bedroom. Light to type this prophecy by.” (AXN:0472 l. 2722)
+- “alone with the texts of dead men” (AXN:0472 l. 2773)
+- “& the hope of you, my reader—” (AXN:0472 l. 2775)
+- “but I am sad America because I have no friends.” (AXN:0472 l. 2964)
+
+**Revelation's seer has a body**, at these places, each asserted in the seated Greek:
+
+- a brother, sharing the affliction, on an island, for a cause: συνκοινωνὸς ἐν τῇ θλίψει (1:9)
+- falls at the feet as one dead; a hand is laid on him: ἔπεσα πρὸς τοὺς πόδας αὐτοῦ ὡς νεκρός (1:17)
+- weeps much, because no one is found: ἔκλαιον πολὺ (5:4)
+- eats the book; the belly is made bitter: ἐπικράνθη ἡ κοιλία μου (10:10)
+- wonders with a great wonder: ἐθαύμασα ἰδὼν αὐτὴν θαῦμα μέγα (17:6)
+- falls to worship the messenger, twice: ἔπεσα ἔμπροσθεν τῶν ποδῶν αὐτοῦ (19:10); ἔπεσα προσκυνῆσαι (22:8)
+
+**The vision's seer** has: “I was awake.” “I knew it. I had lived on it.” “would have gone down before them”. “I did not ask how I had come to be shown it.” “I have not washed.” The seer looks, counts and asks. A search of the text for words of weeping, falling, fear, sleep, cold and the parts of the body finds them only of other things: leaves fall, the word had slept, the sparrow stood alone, the tears are in the quotation. The small room is the dream's room, and its lamp is “left on”; the dream says who fell asleep with the lights on.
+
+Nothing is changed. Whether the seer is given the body, and where, is the author's.
