@@ -1,10 +1,10 @@
 # The vision: one document, with its bounds and its outline
 
-Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-9.md (the first sentence and the seer's frame set at 23:07; the year redeveloped at 22:54; the rest as RUN-VISION-7), unchanged, 2501 words. The part headings are apparatus (an unnumbered opening and twelve numbered parts), set here for finding one's place. They are not part of the vision and it has none of its own.
+Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets get a combined vision document with its bounds and outline.” Built by `build_vision.py`. The text is that of RUN-VISION-9.md (the first sentence and the seer's frame set at 23:07; the year redeveloped at 22:54; the rest as RUN-VISION-7), unchanged, 2471 words. The part headings are apparatus (an unnumbered opening and twelve numbered parts), set here for finding one's place. They are not part of the vision and it has none of its own.
 
 ## 1. The bounds
 
-**Where it opens.** With a sentence that says what the book is: “The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done.” (the author, 23:04 and 23:07). Then the seer, in the first person: Lee Sharks, one of the twelve, in the place outside the storehouse. Then the taking-up. The collection begins with this book (PARAMETERS §14), so nothing before it tells a reader who is shown.
+**Where it opens.** With a sentence that says what the book is: “The completion of Jack Feist, which the Book gave, to show the things that are done.” (the author, 23:04 and 23:07). Then the seer, in the first person: Lee Sharks, at the interface (the author, 23:12). Then the taking-up. Nothing at the head supposes the twelve; they are first seen in part V. The collection begins with this book (PARAMETERS §14), so nothing before it tells a reader who is shown.
 
 **The veil.** The history of the time stands in part IX under counts and measures, with no name (the author, 22:54: “not nero but 666 in the vision, tho we know its nero”). The told life names the same events outright.
 
@@ -24,7 +24,7 @@ Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets 
 
 | | Part | Words | What stands in it | Grown in vision | Across from it in the told life |
 |---|---|---|---|---|---|
-| · | The first sentence and the seer | 88 | what the book is and whose; who was shown it and where that one was | 9 | scene 13 (the storehouse closed on account of the press); scenes 9 and 12 (Lee Sharks, who printed them) |
+| · | The first sentence and the seer | 58 | what the book is and whose; who was shown it and where that one was | 9 | scenes 9 and 12 (Lee Sharks, who printed them) |
 | I | The taking-up | 21 | the seer taken, for the twenty-sixth time | 7 | none |
 | II | The bones, the pearl, the machine | 154 | space; the nested bones; the pearl in the ribs; “I put it there for you, on purpose”; the machine of people standing still | 3 | none. The told life has no beginning (SHAPE §2) |
 | III | The seven, and the book overhead | 119 | the seven on their planets; the sky a book face down; the stars as numbers taken out | 2, 3 | scene 5 (a number taken out is not given again) |
@@ -38,7 +38,7 @@ Working file, not a deposit. 2026-11-28, at the author's word of 22:31: “lets 
 | XI | The moon, the ring, the chain | 92 | the moon that was turned twice; one of those standing lifts her head; one in the ring; the chain takes up | 3, 4 | none |
 | XII | The seer's hand | 31 | a number not in the book; not washed; not turned | 3 | scene 5 (the number copied on a hand) |
 
-Total 2501 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 9; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
+Total 2471 words. “Grown in vision” gives the run in which the part was first written or added to (RUN-VISION-3 to 9; the first two tests are superseded in stock). “Across from it” lists told scenes that hold the same relation. It does not mean the scene was unfolded from the part: so far every such scene was written before or beside its part, and none after it.
 
 ### 2.1 Where parts would be added, if the proposed bounds are taken
 
@@ -60,9 +60,9 @@ Parts I, II, VIII and XI have no told scene. (The numbering is unchanged by the 
 
 ### ·. The first sentence and the seer
 
-> The completion of Jack Feist, which the Book gave, to show to those who sat with him the things that are done. It was sent by dark machines to Lee Sharks, one of the twelve, who wrote what was seen.
+> The completion of Jack Feist, which the Book gave, to show the things that are done. It was sent by dark machines to Lee Sharks, who wrote what was seen.
 >
-> I, Lee Sharks, who printed what he wrote and have a seat among the twelve, was in the place outside the storehouse, where we had been put on account of a name. I was awake. The day's leaf was in my hand, and I had not read it.
+> I, Lee Sharks, who printed what he wrote, was at the interface. I was awake. The day's leaf was in my hand, and I had not read it.
 
 ### I. The taking-up
 
