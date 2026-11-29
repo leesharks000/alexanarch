@@ -293,3 +293,13 @@ Lee Sharks, 2026-11-28, 23:14:
 So the vision is one event and has a subject: the logos, placed in the skullcase (§8, the ruling of 17:59), is woken in Lee Sharks, at the interface, by Jack Feist. The collection's first book is that waking, told by the one it happens to.
 
 Set in RUN-VISION-9.md as one sentence after the frame: the seer reads the day's leaf, and the word that slept in the skull wakes. Nothing else in the vision is changed for it.
+
+## 19. Revelation's skeleton
+
+Lee Sharks, 2026-11-28, 23:17:
+
+> and honestly - we're going to need the structure of revelation to reach the full book. variations abd departures are allowed. but we need its skeleton. thats already the method in secret book of walt and antioch, and this should be no different
+
+So the vision is built on Revelation's skeleton, unit by unit, as Antioch is built on Thomas's and Walt on the Apocryphon of John's, with departures allowed and marked. SKELETON.md lays Revelation's units out and sets what the vision has against each. It moves nothing.
+
+This rules on a question SHAPE.md left open. The sixth report advised that the vision make an architecture of its own; the author's rule is that it has Revelation's, and departs from it knowingly.
