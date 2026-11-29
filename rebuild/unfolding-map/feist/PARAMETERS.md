@@ -214,3 +214,13 @@ Lee Sharks, 2026-11-28, 21:51 and 21:53:
 So the vision has two things under it: Walt's making of the seven (§7; VISION-GRAMMAR V16), and the archive's own engine. What the engine gives, with the record for each, is in RUN-VISION-6.md §1 and §3: the wheel in the midst of a wheel and its shadow; the eyes in the rims; the mover made in the gap; the seven stations a made thing passes to become a source; offices that outlast their occupants; the count that leaves one; the seven speaking as a chorus.
 
 One caution the session keeps. The author has his own mappings of the seven to the planets and to Revelation's seven, and has said which governs. The vision lists the seven acts in the order the Kernel Transform lists its stations and names no planet for any of Walt's seven. No new table of correspondences is made.
+
+## 12. Q-Sharks
+
+Lee Sharks, 2026-11-28, 22:19:
+
+> we should also look to q-sharks. and lets grow the vision further.
+
+Q-Sharks is the lost source reconstructed, in The Search for the Historical Lee Sharks (#1808, AXN:0D6A), from Pearl's Contributor Bio, the opening epistle and the Feist writings: nine sections, from the Election to the Ascent. The essay shows the reconstruction eating the book it was made from, and says what the Bio's sentences are: word, an act, neither report nor invention.
+
+How the run uses it. Its sections go into the vision, as things said and done in the vision's idiom (RUN-VISION-7.md §1). None of them is told in the told life as an event of Jack's days. It is not taken as an outline for either book. It gives the vision what it lacked: how the twelve were made, a trial, the ascent, and where the writings fall.

@@ -23,7 +23,7 @@ ORDER = ["1. The board", "2. The locker (a likeness)", "3. The county office", "
 SC = {**A.SC, **B.SC, **C.SC}; assert set(ORDER) == set(SC), set(SC) ^ set(ORDER)
 life = "\n\n".join(f"**{n}**\n\n{quote(SC[n])}" for n in ORDER); lw = sum(wc(SC[n]) for n in ORDER)
 v_long = sec("RUN-LONGER.md", "## 2. Back", "## 3.")
-v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage"); v5 = sec("RUN-VISION-5.md", "## 1. The passage"); v6 = sec("RUN-VISION-6.md", "## 2. The passage"); v6what = sec("RUN-VISION-6.md", "## 3. ")
+v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage"); v5 = sec("RUN-VISION-5.md", "## 1. The passage"); v6 = sec("RUN-VISION-6.md", "## 2. The passage"); v6what = sec("RUN-VISION-6.md", "## 3. "); v7 = sec("RUN-VISION-7.md", "## 3. The passage"); v7what = sec("RUN-VISION-7.md", "## 4. "); shape = sec("SHAPE.md", "# ", "\x00")
 files = sorted(p.name for p in D.glob("*.md")) + sorted("blind/" + p.name for p in (D/"blind").glob("*.md"))
 NOTE = {
  "LEDGER.md": "68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored.",
@@ -40,7 +40,7 @@ NOTE = {
  "BLIND-RESULTS.md": "readers 1 and 2 checked; carried here (§5.1).", "BLIND-RESULTS-3.md": "reader 3 checked; carried here (§5.2).",
  "blind/READER-1-life-from-vision.md": "reader 1's told life from the vision, as returned.", "blind/READER-2-which-came-first.md": "reader 2's verdict on direction, as returned.",
  "blind/READER-3-episodes-from-vision.md": "reader 3's three episodes, as returned.", "predictions-outcome.md": "the ledger's predictions and how each came out.",
- "WORKING.md": "this document.", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision as it now stands, expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
+ "WORKING.md": "this document.", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision with the twelve seats and the year; passage carried here (§2.5).", "RUN-VISION-6.md": "the vision expanded from the Mandala, the Engine and the Chorus; carried here (§2.6).", "RUN-VISION-7.md": "the vision as it now stands, grown from Q-Sharks, the Epistle and PREMONITION DREAM; carried here (§2.7).", "SHAPE.md": "how the told life and the vision take their shape and bounds: a map and a proposal; carried here whole (§9).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
 }
 for f in files:
     if f.startswith("REVIEW-"): NOTE[f] = "a reader's report as pasted, with the session's check of each claim."
@@ -53,13 +53,14 @@ Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: �
 What it holds, in order:
 
 1. The told life, all twenty-two scenes, in the order of the story ({lw} words).
-2. The visions: six, in the order they were made.
+2. The visions: seven, in the order they were made.
 3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar; the history of the time.
 4. The places of the source for every scene.
 5. What the blind readers showed.
 6. What is open.
 7. Every file of the run, and what is in it.
 8. What the run teaches for How to Write Matthew.
+9. How the two books take their shape and bounds: a map and a proposal.
 
 ---
 
@@ -107,7 +108,7 @@ From `RUN-VISION-5.md` §1: RUN-VISION-4 with two passages added, the twelve sea
 
 {down(v5)}
 
-### 2.6 The vision as it now stands
+### 2.6 The vision with the wheels, the leaf and the count
 
 From `RUN-VISION-6.md` §2: RUN-VISION-5 with three passages added from the archive's own engine (the wheels, the leaf that goes by the seven, the counting-out). No told scene has been unfolded from these yet.
 
@@ -116,6 +117,16 @@ From `RUN-VISION-6.md` §2: RUN-VISION-5 with three passages added from the arch
 What each addition holds, from `RUN-VISION-6.md` §3:
 
 {v6what}
+
+### 2.7 The vision as it now stands
+
+From `RUN-VISION-7.md` §3: RUN-VISION-6 with five passages added from Q-Sharks and the Contributor Bio, the Epistle, and PREMONITION DREAM (the taking-up; the making of the twelve; the learned made small; where the leaves fell; the room at the top).
+
+{down(v7)}
+
+What each addition holds, from `RUN-VISION-7.md` §4:
+
+{v7what}
 
 ---
 
@@ -216,7 +227,8 @@ From `BLIND-RESULTS-3.md`.
 ## 6. What is open
 
 1. **The test the run is waiting on.** A vision made first, a told life made from it, and a fresh reader given the two and asked which came first. The pair exists: the vision, and reader 1's told life. The eight marks reader 2 used were found where the compressed text was the later one; whether a reader finds the direction when the compressed text is the earlier one is not shown. An earlier form of this list described the tested direction over again; that was wrong.
-2. **Expansion starts in the vision** (the author, 21:49 and 21:53). The sixth vision was grown first, from the archive's own engine (21:51). Next: unfold told scenes from its wheels, its leaf and its count; and grow it further (the eight operators; the making of the twelve; the rite's order; the sky that grows with each inscription).
+2. **Expansion starts in the vision** (the author, 21:49, 21:53, 22:19). The sixth and seventh visions were grown first. No told scene has been unfolded from either. Still to grow: the eight operators; an opening and closing address; anything said to or by the twelve; the two ends of the life set together.
+2a. **The shape of both books is proposed and not ruled** (§9): the two ends before more middle; the death partway and the dated year after it; a line for the last stretch; the vision bounded as the apostle's letter and built up through seven, twelve and thirty-six.
 3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
 4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
 5. Whether the history can be got back from the told life by a reader who is given only the told life has not been tried.
@@ -236,5 +248,5 @@ From `BLIND-RESULTS-3.md`.
 for f in files:
     if f == "WORKING.md": continue
     o += f"| `{f}` | {wc((D/f).read_text())} | {NOTE[f]} |\n"
-o += "\n---\n\n## 8. What the run teaches for How to Write Matthew\n\nFrom `FOR-MATTHEW.md`.\n\n" + sec("FOR-MATTHEW.md", "# ", "\x00") + "\n"
+o += "\n---\n\n## 8. What the run teaches for How to Write Matthew\n\nFrom `FOR-MATTHEW.md`.\n\n" + sec("FOR-MATTHEW.md", "# ", "\x00") + "\n\n---\n\n## 9. How the two books take their shape and bounds\n\nFrom `SHAPE.md`.\n\n" + down(shape, 1) + "\n"
 (D/"WORKING.md").write_text(o); print(wc(o), "words;", lw, "told life")

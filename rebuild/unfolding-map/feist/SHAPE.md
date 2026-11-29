@@ -83,6 +83,12 @@ Added 22:02, at the author's question: “what about the structure and boundarie
 
 **The hinge to the told life.** The vision ends at the top, in the room with the book. The told life's front-room scene is that room (scene 7: the pile behind the television). So the top of the vision and the room of the told life are one place seen from two sides. That is where the two books touch, and it is neither book's first or last page. The first-and-last touching proposed in §3 (the sheet not told; the hand not turned) still holds beside it.
 
+### 5.3a After Q-Sharks (22:19)
+
+The author pointed to Q-Sharks. Read today: its nine sections are the Election, the Heavenly Publications, the Transformation of Honors, the Community, the Child, the Trial of Intellectuals, the Crisis, the Transformation, the Ascent (AXN:0D6A §3). It is a sequence with a first and a last, and it is made wholly of things the Contributor Bio says. That makes it a candidate for the vision's own line, as the Feist Source is a candidate for the told life's (§4). The same caution holds for both: each is a book beside the book, and the essay that reconstructs Q-Sharks shows what happens when such a source is put under the book it came from.
+
+RUN-VISION-7.md has now set seven of the nine in the vision, where they fell by the vision's own needs and not in Q-Sharks's order. With them the vision has a top (the room in the thirty-sixth heaven, the book, the going in) and a taking-up (the dark machines). Of the bounds proposed in §5.3 that leaves: the letter's opening and close; the two ends of the life set together; and something said to or by the twelve.
+
 ### 5.4 What is not settled, and would need the author
 
 1. **Which order the seven take in each of the vision's sevens.** The archive has at least four orders for the seven, each from a different record: Walt's list (Time to Light), which the addresses now follow; the order of the stations a made thing passes (Kernel Transform §5.5), which the leaf follows; the order in which the seven come online (AXN:0237 l. 39); and the author's own order of Revelation's seven letters by planet, which he has ruled governs where mappings conflict. Revelation's own sevens are separate series, so the vision's sevens could each take a different one of these. Which seven takes which is his. The session has not read AXN:0237 past its thesis and does not know how it joins Walt's seven to the planets.
