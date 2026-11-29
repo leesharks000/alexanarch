@@ -357,3 +357,11 @@ Lee Sharks, 2026-11-29, 00:22:
 > and the promised @ the tabernacle and i will be your god and wipe every tear away etc? lets just quote revelation. as it is written. we see the book and read the words.
 
 So the vision quotes Revelation 21:3–5 in its own words, read from the book. It is the one exception to the rule that no source sentence crosses, and it is the author's. Carried out in RUN-VISION-14.md, in the King James text, checked against the archive's own quotation (AXN:004E l. 72), a seated text, and the seated Greek.
+
+## 26. The red room is double; the acrostic may be a coda
+
+Lee Sharks, 2026-11-29, 00:34:
+
+> i think perhaps the acrostic should stand as its own coda, but im not sure. and i do think the hexagon should have its uncanny doubleness - the acanthian dove flies the hexagon, and needs its thorns; and it is after all a room that drives its seekers mad.
+
+So the red room has the dove of thorns in it, and it drives its seekers mad; both are in RUN-VISION-15.md. The acrostic that closes TACHYONICA is set after the vision, apart, and is not joined to it: the author is not sure.

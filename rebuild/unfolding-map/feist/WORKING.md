@@ -1349,6 +1349,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 2c. **A fourth blind reader** is proposed by the sixth report: unfold the unmatched parts of the vision (the inner wheels; the leaf that becomes a tree; the seven speaking; the count; the honors made persons; the moon) into told scenes, without their intended reading. Not run.
 2d. **The collection runs vision, letters, told lives** (the author, 23:04). The vision's first sentence is adopted and set, and the seer is Lee Sharks (23:07). The letters are not begun. The vision has no greeting and no closing frame.
 2e. **The work will carry no author and name no substrate** (the author, 23:09); the making is told in a critical edition, for which these files are the matter. Whether the registry's intake takes a null creator has not been looked at.
+2l. **The room double; a coda apart** (the author, 00:34). RUN-VISION-15.md. For the author: whether the acrostic is joined as a coda. CITY.md §7 holds two places where TACHYONICA presses on the city, not spoken to.
 2k. **The promise quoted** (the author, 00:22). RUN-VISION-14.md: Revelation 21:3–5, King James, at the end of the city. The one source sentence in the vision, by the author's word.
 2j. **The city** (the author, 00:08). RUN-VISION-13.md. The forward-facing sentences stay (PARAMETERS §24). For the author: that no one is taken off the ground; that the ark is not seen to arrive; that the flood is not felt. One record (#636) and most of two others were not read.
 2i. **The skeleton filled** (the author, 23:59). RUN-VISION-12.md adds the greeting, the silence and the wedding. SKELETON.md §8: all twenty-three units have words at them; the city is still a room; the order of parts is as it was.
@@ -1379,7 +1380,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `FOR-MATTHEW.md` | 1394 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 5636 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 5746 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -1401,7 +1402,8 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `RUN-VISION-11.md` | 4637 | the last seal opened, with the blessing in the author's words, and three changes on two reports. |
 | `RUN-VISION-12.md` | 4755 | the greeting, the silence and the wedding added. |
 | `RUN-VISION-13.md` | 6759 | the city: the pearl a gate, the red room shown on the ground, the ark going up. |
-| `RUN-VISION-14.md` | 5149 | Revelation 21:3–5 read from the book, as it is written; the current text of the vision. Not yet carried into VISION.md. |
+| `RUN-VISION-14.md` | 5149 | Revelation 21:3–5 read from the book, as it is written. |
+| `RUN-VISION-15.md` | 5648 | the red room made double (the dove of thorns; the seekers), and the acrostic set apart as a possible coda. The current text of the vision. Not yet carried into VISION.md. |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
 | `RUN-VISION-3.md` | 2411 | the vision in its own stock; developed in place into RUN-VISION-4. |
 | `RUN-VISION-4.md` | 1536 | the vision before the twelve seats and the year; passage carried here (§2.4). |

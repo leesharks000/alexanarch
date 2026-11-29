@@ -151,11 +151,11 @@ Eight sentences, found by the script:
 
 Three kinds. The first three are in the addresses and are Revelation's own grammar of promise and coming; under the sign of completion they are the places most open to turning. The next three are said to the youngest, whose standing the author ruled is “not fixed in what it means”; a future is the right tense for the one thing in the book that is not done. The last two are the seal and the hand. The seventh report (REVIEW-20261128-2321.md §II) says of the hand: “the completion announced in the first sentence and the incompletion enacted in the last sentence enter into a tension that encompasses the whole book”, and asks that it not be resolved. The session has turned none of the eight.
 
-## 8. The skeleton filled: its state against RUN-VISION-14
+## 8. The skeleton filled: its state against RUN-VISION-15
 
 Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.
 
-Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-14. The city was written at 00:08 (RUN-VISION-13.md).
+Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-15. The city was written at 00:08 (RUN-VISION-13.md).
 
 | Revelation | In the vision | State |
 |---|---|---|

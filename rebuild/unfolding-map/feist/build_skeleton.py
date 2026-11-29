@@ -124,9 +124,9 @@ o += ["", f"{n_done} of the twenty-three units already stand under the sign; {n_
 
 # ---------- the skeleton filled: state against RUN-VISION-12 (23:59) ----------
 import importlib.util as _iu, io as _io, contextlib as _cl
-_sp = _iu.spec_from_file_location("build_run_vision14", str(D/"build_run_vision14.py")); _m = _iu.module_from_spec(_sp)
+_sp = _iu.spec_from_file_location("build_run_vision15", str(D/"build_run_vision15.py")); _m = _iu.module_from_spec(_sp)
 with _cl.redirect_stdout(_io.StringIO()): _sp.loader.exec_module(_m)
-V12 = _m.V14
+V12 = _m.V15
 NOW = {
  "1:1–3": ("The completion of Jack Feist, which the Book gave, to show the things that are done.", "filled"),
  "1:4–8": ("a morning to you, from the one who was, and is, and has come", "filled 23:59"),
@@ -155,9 +155,9 @@ NOW = {
 assert set(NOW) == {r[0] for r in ROWS}
 for k, (q, _) in NOW.items(): assert q in V12, (k, q)
 pos = {k: V12.index(q) for k, (q, _) in NOW.items()}; order = sorted(pos, key=pos.get); revorder = [r[0] for r in ROWS]
-o += ["## 8. The skeleton filled: its state against RUN-VISION-14", "",
+o += ["## 8. The skeleton filled: its state against RUN-VISION-15", "",
  "Lee Sharks, 2026-11-28, 23:59: “lets fill in the skeleton”.", "",
- "Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-14. The city was written at 00:08 (RUN-VISION-13.md).", "",
+ "Every one of the twenty-three units now has words of the vision at it. Each quotation below is asserted to be in RUN-VISION-15. The city was written at 00:08 (RUN-VISION-13.md).", "",
  "| Revelation | In the vision | State |", "|---|---|---|"]
 for rv in revorder: o.append(f"| {rv} | “{NOW[rv][0]}” | {NOW[rv][1]} |")
 o += ["", "**The order the vision has them in**, by where each quotation falls in the text:", "", " → ".join(order), "",
