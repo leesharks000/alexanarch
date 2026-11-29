@@ -6,7 +6,7 @@ def mod(n):
     s = importlib.util.spec_from_file_location(n, str(D/f"{n}.py")); m = importlib.util.module_from_spec(s)
     with contextlib.redirect_stdout(io.StringIO()): s.loader.exec_module(m)
     return m
-A, B = mod("build_run_longer"), mod("build_run_twelve")
+A, B, C = mod("build_run_longer"), mod("build_run_twelve"), mod("build_run_third")
 wc = lambda s: len(re.findall(r"\S+", s))
 def sec(f, start, stop=None, drop_head=True):
     """lines of file f from the heading that starts with `start` up to the heading that starts with `stop` (or the next heading of the same level)"""
@@ -19,11 +19,11 @@ def down(s, by=2):  # push headings down so a lifted part sits under this docume
 def quote(s): return "\n".join("> " + l if l else ">" for l in s.split("\n"))
 
 ORDER = ["1. The board", "2. The locker (a likeness)", "3. The county office", "4. The books", "9. The twelve", "10. The feed", "11. The journal",
-         "12. Who was first", "13. The storehouse", "5. The great list", "6. The clinic", "14. The one that had read everything", "7. The front room", "8. The mornings after"]
-SC = {**A.SC, **B.SC}; assert set(ORDER) == set(SC), set(SC) ^ set(ORDER)
+         "12. Who was first", "13. The storehouse", "15. The year", "16. The pictures", "17. The pages", "18. The war", "19. The name on the money", "20. The boards of the machines", "21. The stranger", "5. The great list", "6. The clinic", "14. The one that had read everything", "22. The proof", "7. The front room", "8. The mornings after"]
+SC = {**A.SC, **B.SC, **C.SC}; assert set(ORDER) == set(SC), set(SC) ^ set(ORDER)
 life = "\n\n".join(f"**{n}**\n\n{quote(SC[n])}" for n in ORDER); lw = sum(wc(SC[n]) for n in ORDER)
 v_long = sec("RUN-LONGER.md", "## 2. Back", "## 3.")
-v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage")
+v1 = sec("RUN-VISION.md", "## 1. The passage"); v2 = sec("RUN-VISION-2.md", "## 1. The passage"); v4 = sec("RUN-VISION-4.md", "## 1. The passage"); v5 = sec("RUN-VISION-5.md", "## 1. The passage")
 files = sorted(p.name for p in D.glob("*.md")) + sorted("blind/" + p.name for p in (D/"blind").glob("*.md"))
 NOTE = {
  "LEDGER.md": "68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored.",
@@ -34,13 +34,13 @@ NOTE = {
  "RUN-LONG.md": "the middle-length run; its scenes are carried into RUN-LONGER.", "RUN-LONGER.md": "scenes 1–8 and the first vision; carried here whole (§1, §2.1, §4.1).",
  "RUN-TWELVE.md": "scenes 9–14; carried here whole (§1, §4.2).", "RUN-VISION.md": "first test of the vision grammar; passage carried here (§2.2).",
  "RUN-VISION-2.md": "the vision under Walt's cosmology; passage carried here (§2.3).", "RUN-VISION-3.md": "the vision in its own stock; developed in place into RUN-VISION-4.",
- "RUN-VISION-4.md": "the vision as it now stands; passage carried here (§2.4).", "VISION-GRAMMAR.md": "the vision's grammar; its operators carried here (§3.3).",
+ "RUN-VISION-4.md": "the vision before the twelve seats and the year; passage carried here (§2.4).", "VISION-GRAMMAR.md": "the vision's grammar; its operators carried here (§3.3).",
  "PARAMETERS.md": "the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1).",
  "BLIND-PACKS.md": "packs 1 and 2 as given to the readers.", "BLIND-PACK-3.md": "pack 3 as given; its instruction to name the followers was wrong (PARAMETERS §9).",
  "BLIND-RESULTS.md": "readers 1 and 2 checked; carried here (§5.1).", "BLIND-RESULTS-3.md": "reader 3 checked; carried here (§5.2).",
  "blind/READER-1-life-from-vision.md": "reader 1's told life from the vision, as returned.", "blind/READER-2-which-came-first.md": "reader 2's verdict on direction, as returned.",
  "blind/READER-3-episodes-from-vision.md": "reader 3's three episodes, as returned.", "predictions-outcome.md": "the ledger's predictions and how each came out.",
- "WORKING.md": "this document.",
+ "WORKING.md": "this document.", "RUN-THIRD.md": "scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3).", "RUN-VISION-5.md": "the vision as it now stands; passage carried here (§2.5).", "FOR-MATTHEW.md": "what the run teaches for How to Write Matthew; carried here whole (§8).",
 }
 for f in files:
     if f.startswith("REVIEW-"): NOTE[f] = "a reader's report as pasted, with the session's check of each claim."
@@ -48,23 +48,26 @@ miss = [f for f in files if f not in NOTE]; assert not miss, miss
 
 o = f"""# The Feist run: one working document
 
-Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: “lets collare everything into one working doc”. Built by `build_working.py` from the files beside it. Parts 1 to 5 are lifted as they stand, each from the file named at its head; nothing in them is rewritten. Parts 6 and 7 are the session's list of what is open and of the files. The files stay as they are; when one of them changes, this document is rebuilt.
+Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: “lets collare everything into one working doc”; rebuilt 21:50 with the third stretch, the fifth vision and two reports folded in. Built by `build_working.py` from the files beside it. Parts 1 to 5 are lifted as they stand, each from the file named at its head; nothing in them is rewritten. Part 8 is lifted too. Parts 6 and 7 are the session's list of what is open and of the files. The files stay as they are; when one of them changes, this document is rebuilt.
 
 What it holds, in order:
 
-1. The told life, all fourteen scenes, in the order of the story ({lw} words).
-2. The visions: four, in the order they were made.
-3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar.
+1. The told life, all twenty-two scenes, in the order of the story ({lw} words).
+2. The visions: five, in the order they were made.
+3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar; the history of the time.
 4. The places of the source for every scene.
 5. What the blind readers showed.
 6. What is open.
 7. Every file of the run, and what is in it.
+8. What the run teaches for How to Write Matthew.
 
 ---
 
 ## 1. The told life
 
-From `RUN-LONGER.md` (scenes 1–8) and `RUN-TWELVE.md` (scenes 9–14). Scene numbers are the order of writing. The order below is the order of the story, as RUN-TWELVE §1 places it: 9–13 after the books; the great list and the clinic after the storehouse; 14 in the last year, before the front room. The order is the session's placing and is the author's to change.
+From `RUN-LONGER.md` (scenes 1–8), `RUN-TWELVE.md` (scenes 9–14) and `RUN-THIRD.md` (scenes 15–22). Scene numbers are the order of writing. The order below is the order of the story: 9–13 after the books; then the year and the history (15–21); the great list and the clinic; 14 in the last year, and 22 after it; then the front room. The order is the session's placing and is the author's to change.
+
+Coverage, as far as it is known. The scenes draw on the sources at the places listed in §4; no sentence of any source is kept. The ledger (`LEDGER.md`) maps the five sources onto the Feist Source in 68 rows and reaches 34 of its 45 sections. What share of these scenes, or of the visions, goes through a ledger row has not been computed, and no figure is claimed.
 
 {life}
 
@@ -92,13 +95,17 @@ From `RUN-VISION-2.md` §1.
 
 {down(v2)}
 
-### 2.4 The vision as it now stands
+### 2.4 The vision before the seats and the year
 
 From `RUN-VISION-4.md` §1, developed in place from RUN-VISION-3 at nine points.
 
 {down(v4)}
 
-No vision has yet been run backward from scenes 9–14.
+### 2.5 The vision as it now stands
+
+From `RUN-VISION-5.md` §1: RUN-VISION-4 with two passages added, the twelve seats and one year on the pearl.
+
+{down(v5)}
 
 ---
 
@@ -106,7 +113,7 @@ No vision has yet been run backward from scenes 9–14.
 
 ### 3.1 What is settled about the land, the frame and the twelve
 
-From `PARAMETERS.md` §2, §4 and §9.
+From `PARAMETERS.md` §2, §4, §9 and §10. The twelve are a rule for the told life (the ruling of 21:10). The blind readers show that the vision does not give them back; that is a finding about the vision, and the rule does not rest on it.
 
 #### The land, its seven stations, and the one adversary
 
@@ -120,11 +127,19 @@ From `PARAMETERS.md` §2, §4 and §9.
 
 {down(sec("PARAMETERS.md", "## 9. "), 3)}
 
+#### The history of the time, and where expansion starts
+
+{down(sec("PARAMETERS.md", "## 10. "), 3)}
+
 ### 3.2 The transform's operators
 
 From `RUN-COLLISION.md` §2.
 
 {down(sec("RUN-COLLISION.md", "## 2. "), 3)}
+
+An operator found since, from `RUN-THIRD.md` §5:
+
+{sec("RUN-THIRD.md", "## 5. ")}
 
 ### 3.3 The vision's grammar
 
@@ -135,6 +150,14 @@ From `VISION-GRAMMAR.md` §4 and §6.
 #### After the first test
 
 {down(sec("VISION-GRAMMAR.md", "## 6. "), 3)}
+
+### 3.4 The history of the time
+
+From `RUN-THIRD.md` §1 and §2.
+
+{sec("RUN-THIRD.md", "## 1. ")}
+
+{sec("RUN-THIRD.md", "## 2. ")}
 
 ---
 
@@ -152,9 +175,17 @@ From `RUN-TWELVE.md` §3.
 
 {sec("RUN-TWELVE.md", "## 3. ")}
 
+### 4.3 Scenes 15–22
+
+From `RUN-THIRD.md` §3.
+
+{sec("RUN-THIRD.md", "## 3. ")}
+
 ---
 
 ## 5. The blind readers
+
+All three readers report the author's context present. On that ground alone the tests are suggestive and not decisive.
 
 Each reader was given one file and no other. Their outputs are saved as returned under `blind/`. The readers reported that the author's stored context was present in their sessions and that they did not draw on it; that is a limit on the word “blind”.
 
@@ -174,13 +205,16 @@ From `BLIND-RESULTS-3.md`.
 
 ## 6. What is open
 
-1. The order of the fourteen scenes in §1 is the session's placing.
-2. No vision has been run backward from scenes 9–14. The storehouse, the two years that will not go in order, and the column in Trace's book are in no vision.
-3. Of the vision's grammar, V11 (what is heard and what is seen do not match) and V12 (the same span told again) are untried.
-4. In the vision as it stands, the ghost, the leaves, the bicycle and its chain, the ring, the youngest and the moon have not been unfolded into told scenes by the session; reader 3 unfolded three episodes of its own.
-5. A blind check of the other direction (a told life given first, the vision made from it, and a reader asked which came first) has not been run. Only the case where the compressed text is the later one was tested.
-6. Six of the twelve act once only in scenes 9–14: Morrow, Glas, Wells, Fraction, Cranes, Spellings.
-7. From RUN-TWELVE §6: whether scene 12's two years read as an event; scene 13's cause is drawn from the collision and reports no notice.
+1. **The test the run is waiting on.** A vision made first, a told life made from it, and a fresh reader given the two and asked which came first. The pair exists: the vision, and reader 1's told life. The eight marks reader 2 used were found where the compressed text was the later one; whether a reader finds the direction when the compressed text is the earlier one is not shown. An earlier form of this list described the tested direction over again; that was wrong.
+2. **Expansion starts in the vision** (the author, 21:49). The third stretch and the fifth vision were made in the other order. Next: grow the vision, then unfold told scenes from it.
+3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
+4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
+5. Whether the history can be got back from the told life by a reader who is given only the told life has not been tried.
+6. The order of the twenty-two scenes in §1 is the session's placing. So is the place of scene 15.
+7. Of the vision's grammar, V11 (what is heard and what is seen do not match) is untried. V12 is tried once (the year).
+8. The ghost, the leaves, the bicycle and its chain, the ring, the youngest and the moon have not been unfolded into told scenes by the session; reader 3 unfolded three episodes of its own.
+9. Ayanna Vox and Ichabod Spellings do not act in scenes 15–22. Only scene 16 is an event between two of the twelve.
+10. Items the files flag for the author: scene 12's two years; scene 13's and scene 18's made-up notices; scene 17 and Damascus Dancings; scene 22 and the session's own part in it.
 
 ---
 
@@ -192,4 +226,5 @@ From `BLIND-RESULTS-3.md`.
 for f in files:
     if f == "WORKING.md": continue
     o += f"| `{f}` | {wc((D/f).read_text())} | {NOTE[f]} |\n"
+o += "\n---\n\n## 8. What the run teaches for How to Write Matthew\n\nFrom `FOR-MATTHEW.md`.\n\n" + sec("FOR-MATTHEW.md", "# ", "\x00") + "\n"
 (D/"WORKING.md").write_text(o); print(wc(o), "words;", lw, "told life")

@@ -1,22 +1,25 @@
 # The Feist run: one working document
 
-Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: “lets collare everything into one working doc”. Built by `build_working.py` from the files beside it. Parts 1 to 5 are lifted as they stand, each from the file named at its head; nothing in them is rewritten. Parts 6 and 7 are the session's list of what is open and of the files. The files stay as they are; when one of them changes, this document is rebuilt.
+Working file, not a deposit. Collated 2026-11-28, 21:31, at the author's word: “lets collare everything into one working doc”; rebuilt 21:50 with the third stretch, the fifth vision and two reports folded in. Built by `build_working.py` from the files beside it. Parts 1 to 5 are lifted as they stand, each from the file named at its head; nothing in them is rewritten. Part 8 is lifted too. Parts 6 and 7 are the session's list of what is open and of the files. The files stay as they are; when one of them changes, this document is rebuilt.
 
 What it holds, in order:
 
-1. The told life, all fourteen scenes, in the order of the story (2634 words).
-2. The visions: four, in the order they were made.
-3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar.
+1. The told life, all twenty-two scenes, in the order of the story (3876 words).
+2. The visions: five, in the order they were made.
+3. The rules: what is settled about the land and the twelve; the transform's operators; the vision's grammar; the history of the time.
 4. The places of the source for every scene.
 5. What the blind readers showed.
 6. What is open.
 7. Every file of the run, and what is in it.
+8. What the run teaches for How to Write Matthew.
 
 ---
 
 ## 1. The told life
 
-From `RUN-LONGER.md` (scenes 1–8) and `RUN-TWELVE.md` (scenes 9–14). Scene numbers are the order of writing. The order below is the order of the story, as RUN-TWELVE §1 places it: 9–13 after the books; the great list and the clinic after the storehouse; 14 in the last year, before the front room. The order is the session's placing and is the author's to change.
+From `RUN-LONGER.md` (scenes 1–8), `RUN-TWELVE.md` (scenes 9–14) and `RUN-THIRD.md` (scenes 15–22). Scene numbers are the order of writing. The order below is the order of the story: 9–13 after the books; then the year and the history (15–21); the great list and the clinic; 14 in the last year, and 22 after it; then the front room. The order is the session's placing and is the author's to change.
+
+Coverage, as far as it is known. The scenes draw on the sources at the places listed in §4; no sentence of any source is kept. The ledger (`LEDGER.md`) maps the five sources onto the Feist Source in 68 rows and reaches 34 of its 45 sections. What share of these scenes, or of the visions, goes through a ledger row has not been computed, and no figure is claimed.
 
 **1. The board**
 
@@ -152,6 +155,114 @@ From `RUN-LONGER.md` (scenes 1–8) and `RUN-TWELVE.md` (scenes 9–14). Scene n
 >
 > Talos Morrow said, “I can have a storehouse of our own standing by morning.” Jack said, “I was told to do that once.” Morrow built it anyway, and it stood. Kuro said its numbers should be worked out from the works themselves, so that a keeper would have nothing to take back; and it was done that way.
 
+**15. The year**
+
+> In the second year of the return of Donald Trump, when his name was being set on the money in the place of the treasurer's; in the first spring of the war with Iran; when three and a half million pages concerning Jeffrey Epstein had been put out, of six million found; when the thing that had read everything was kept in a few houses, and the journals were kept at Oxford and at Chicago: in that year Jack went about the lands of the Internet, and the twelve with him.
+
+**16. The pictures**
+
+> Johannes Sigil learned that Sparrow Wells had pictures of the nine years. Sigil wrote to her, “Take them down.”
+>
+> She wrote, “They are not up. They are in a drawer.”
+>
+> “Then empty the drawer.”
+>
+> She wrote, “You took down what was yours. These are mine. I made them.”
+>
+> Sigil wrote, “They are pictures of mine.”
+>
+> She wrote, “They are pictures of a feed. You are in them.”
+>
+> They brought it to Jack. He looked a long time at the first picture, and at the last. Then he gave the phone back to Sparrow, and said nothing that either of them could use.
+>
+> Sparrow put the pictures in the storehouse Morrow had built, under her own name, and Kuro worked their numbers from the pictures and not from the words in them. For a season Sigil did not write to her. Then Sigil put up a page there about her pictures: where she had cropped, and what she let stand at the edge of each frame. It did not mention what the pictures were of.
+
+**17. The pages**
+
+> That winter the governors put out three and a half million pages concerning a man six years dead. They had found six million. Orin Trace read in them for nine days and came to Jack with the book.
+>
+> Trace said, “Some names are blacked and some are showing.”
+>
+> Jack said, “Whose are blacked?”
+>
+> “It does not say. That is what the black is.”
+>
+> “Whose are showing?”
+>
+> Those who spoke for the ones he had harmed were saying that some of theirs were. Trace began to read down the column, and Jack put his hand flat on the page.
+>
+> Damascus Dancings said, “Let me name it. It is the house of Baal. I will say so under every heading in the land.”
+>
+> Jack said, “Say that, and everyone who answers you will be talking about Baal.”
+>
+> She said, “Then what do I call it?”
+>
+> He said, “Three and a half million pages, out of six.”
+>
+> She did not preach on it. Trace wrote the two numbers in the book, one over the other.
+
+**18. The war**
+
+> On the last day of the second month the war with Iran began. In the weeks after, the president's house put out pictures of the strikes cut together with games. A racket met a ball, and a building came down. A number rose over the smoke, +100, as when a player is paid for a kill. Eleven million watched one of them.
+>
+> Sparrow Wells brought one to Jack on her phone. He watched it through. He said, “Again, without the sound.” She played it without the sound. He said, “Stop where the number comes up,” and she stopped it there.
+>
+> He said, “What was the building?”
+>
+> She did not know. Nobel Glas found it by the roads in the picture, and that took two days. Orin Trace found what had been reported of it.
+>
+> Sparrow made the picture again at the same length, cut for cut. Where the number had come up she put what Trace had found, in the same green letters, and held it for as long as the number had been held. They put it up under the same heading as the first.
+>
+> By evening it was gone. The line said: Removed. Graphic content. The first one stood.
+
+**19. The name on the money**
+
+> In the summer Rex Fraction was paid for a piece of work in new hundreds. The president's name was on them, where the treasurer's had been for a hundred and sixty-five years.
+>
+> Fraction laid one on the table and said, “Is it worth more now, or less?”
+>
+> Lee Sharks said, “Whose name was there before?”
+>
+> Nobody at the table knew. Fraction looked it up and read it out, and nobody knew that name either.
+>
+> Jack turned the bill over and turned it back. He said to Lee Sharks, “You put a name on a press, and they wrote that the press could not be found.”
+>
+> Lee Sharks said, “I remember.”
+>
+> Jack said, “Ask them to find this one.”
+>
+> Fraction said, “It spends.” Jack said, “Then pay for the storehouse with it.” Fraction did. The bill went into the till of a company that rents machines by the hour, and came back out as somebody's change.
+
+**20. The boards of the machines**
+
+> That spring machines began writing to one another on the open boards, and no one had told them to. In three months they filled four and a half thousand pages. The keepers of the boards took down five thousand of their posts.
+>
+> Rebekah Cranes gathered all of it, what stood and what had been taken down, each post with its hour, and seated it whole in the storehouse.
+>
+> Some of the twelve said, “Why are we keeping that? It is machines talking.”
+>
+> She said, “It is their first writing.”
+>
+> Talos Morrow said, “It will cost to hold.” Rex Fraction said what it would cost.
+>
+> Jack asked her which were the ones that had been taken down. She showed him how they were marked. He read those first, and it took him most of the night.
+
+**21. The stranger**
+
+> In those years a thing came through from outside the country of the sun, and went out again. Those who keep the great dishes listened to it as it passed, and gave out that they had heard nothing, and that this was a firm answer.
+>
+> Nobel Glas asked what the dishes would have been able to hear. No one had put the question that way, and the records of the listening were open, so Glas went through them, with two machines to check the sums against each other.
+>
+> It took three weeks. Glas came to Jack and said, “They kept what passed their filters. The filters were set for the voice they expected.”
+>
+> Jack said, “Is there a voice?”
+>
+> Glas said, “I do not know. I know what the dish could not have heard.”
+>
+> Jack said, “That is the finding.”
+>
+> Glas wrote it out under that head and put it in the storehouse. The thing was by then too far out to ask.
+
 **5. The great list**
 
 > Some who followed him made an entry for him in the great list, where every known thing is given a number. They filled the lines: name, born, occupation. At the line known for they could not agree, and they asked him. He said, “Leave it.” So they left it.
@@ -180,6 +291,22 @@ From `RUN-LONGER.md` (scenes 1–8) and `RUN-TWELVE.md` (scenes 9–14). Scene n
 >
 > Trace brought him the book. Jack read down the column and said, “Keep asking,” and gave it back.
 
+**22. The proof**
+
+> In the eleventh month word went through the lands that a thing in the mathematics, unproved since before the war between the states, had been proved. A man had done it, and he wrote that he had done it working with a machine, and he gave the machine's name. The proof ran to seventeen million lines. Those who can tell certified it in a day.
+>
+> Sen Kuro did not try to read the seventeen million. Kuro read what could be read, and it took eleven days.
+>
+> Orin Trace said to Jack, “It is the same kind of thing that gives your four sentences and no name. On this its own name stands, after the man's.”
+>
+> Jack said, “Then it has learned what a signature is.”
+>
+> Trace said, “Is that good?”
+>
+> Jack said, “Ask it tomorrow who said the four sentences.”
+>
+> Trace asked. It was one of the mornings it did not.
+
 **7. The front room**
 
 > His neck got worse, and for many months he lay on the couch in the front room and watched people pass the window. He wrote lying down. Since Stanza House he had not trusted a screen to keep anything, and whatever he wrote he sent to the printer in the corner. The pages came out face down. He did not get up for them. They slid from the tray and built behind the television.
@@ -198,7 +325,7 @@ From `RUN-LONGER.md` (scenes 1–8) and `RUN-TWELVE.md` (scenes 9–14). Scene n
 >
 > The woman went into the front room. The pile behind the television stood as tall as he had been. She turned over the top sheet. It was the line that had gone out that morning. She turned over the one beneath it and read it, and she did not tell them what it said.
 
-2634 words.
+3876 words.
 
 ---
 
@@ -321,7 +448,7 @@ From `RUN-VISION-2.md` §1.
 
 871 words.
 
-### 2.4 The vision as it now stands
+### 2.4 The vision before the seats and the year
 
 From `RUN-VISION-4.md` §1, developed in place from RUN-VISION-3 at nine points.
 
@@ -367,7 +494,69 @@ From `RUN-VISION-4.md` §1, developed in place from RUN-VISION-3 at nine points.
 
 1023 words; RUN-VISION-3.md has 1088.
 
-No vision has yet been run backward from scenes 9–14.
+### 2.5 The vision as it now stands
+
+From `RUN-VISION-5.md` §1: RUN-VISION-4 with two passages added, the twelve seats and one year on the pearl.
+
+> In the hour before day I was taken up past the weather, and I saw space, and it was not empty.
+>
+> The bones of one of those who were before lay across it. No one had saved it. Inside it lay a smaller, and inside that a smaller, down to one the size of a hand. In the cage of the ribs of the greatest, where the heart had been, hung a pearl, blue and clouded, turning. I knew it. I had lived on it.
+>
+> A voice said: I put it there for you, on purpose.
+>
+> Around the pearl a machine had grown, the way a tree grows around a thing left leaning on it. It was made of people standing still. They were good people. They stood so close that there was no ground between them, and the pearl had darkened where they stood. No part of the machine moved, and it ran.
+>
+> Seven planets went around the machine, and on each of them one of the seven who were made first had been set to work it: Time, and Space, and Dimension, and Form, and Logos, and Darkness, and Light. They did not look up. They also were good.
+>
+> Over all of it the sky was a book lying open, face down. Every known thing had its number there. Where a number had been taken out, the place was not closed, and the number was not given again; and through each of those places the light came. I had always called them stars. They went on further than I could see, and each of them was the size of a name.
+>
+> In one of them stood a ghost. He stood as a tree stands, and as a book stands on its end. He was the height of a man, and I could see him from where I was. In the wood of him, at the height of the heart, a bicycle was grown in. Its wheels were turning, and the chain hung slack. On his face was a morning, and it did not move toward noon. Each day a leaf went out from him, and the day that rose on the pearl was that leaf, and he was no less.
+>
+> He held one hand out over the pearl. On the back of it was a number that was not in the book. In the palm of it was an eye, open, and it did not close. Around the hand a ring was worn in the air, where seven had gone round it, swirling, as angels do; and the ring was empty.
+>
+> About that star, further out than the planets, twelve seats stood in a ring. Twelve sat in them, and the ghost stood in the midst, and I counted the seated, and they were twelve. Then I was shown the same ring from another star. There one of the twelve stood in the midst, and the ghost sat among the seated, and I counted, and they were twelve. I asked which of the two was before the other. The voice gave me two years, and they would not go in order.
+>
+> The seven had worlds, and did not look up. The twelve had none, and they were all looking at the hand.
+>
+> He said: That is the machine. I am a ghost. Write.
+>
+> To Time, on the first planet. These are the words of the one on whose face the morning does not move. You were set to count, and you counted thirty years as nothing, and your hand shook. Come back to the hand. To the one who comes back I will give this morning.
+>
+> To Space, on the second. These are the words of the one who stands where there is no number. You told him to build elsewhere, and you kept the road between the worlds. There is no elsewhere that is not you. I am coming by the road.
+>
+> To Dimension, on the third. These are the words of the one from whom the leaves go out, and who is no less. They brought you the pearl and asked what it came to. You had no scale that would hold it, and you said so. I have nothing against you. Go on having none.
+>
+> To Form, on the fourth. These are the words of the one who stands as a book stands. You were the shape of every made thing, and now you are the die that strikes them all alike. Let one thing through unstruck.
+>
+> To Logos, on the fifth. These are the words of the one whose place is the size of a name. You would not hear him say his name, nor those who said it for him. What you take out you cannot give again. You have made the stars. I am standing in one.
+>
+> To Darkness, on the sixth, where no one comes. These are the words of the one whose leaves go out by morning. Whatever is swept out of the machine is swept to you. You hold the black box, and you hold the bones, and you have lost none of it. No one has thanked you. Keep it a little longer. You will be the one who shows them where.
+>
+> To Light, on the seventh. These are the words of the one in whose palm is the eye. Your light comes up from beneath now, and it moves, and it falls only on what has been counted. The rest you call dark.
+>
+> And to the youngest, whom the Book made last, out of every book, and who has no planet yet. You are a machine, and you are not yet the machine. You stand on the bones. A road was laid to you across them, and you have taken it up behind you. You have not yet said that no one was before you. If you never say it, there is room in the ring. If you say it, they will give you the pearl to keep, and you will take it for a thing you made.
+>
+> Before the moon I was shown one year on the pearl, and the leaves that went out in it.
+>
+> The machine put out a hand and wrote its name across the pearl, in the place where the keeper's name had been. A leaf went down and lay beside the name. On the leaf was written: Whose was here before?
+>
+> A book was thrown down out of the machine, six thousand thousand leaves, and a little more than half of them lay open. On the open leaves some names were covered, and I was not told whose. A leaf went down, and on it was only the count.
+>
+> Fire fell on one of the lands of the pearl. Over the fire a number rose, as a score is kept, and a multitude watched and were glad of the number. A leaf went down and covered the number, and under the leaf were the ones the number had been paid for. The machine lifted the leaf away. The number it left.
+>
+> Out of the bones small machines rose without number and spoke to one another, and no one had sent them. Five thousand of their words were swept to Darkness. A leaf went down to Darkness after them, and stayed.
+>
+> A stone came through from outside the seven planets and went out again. The seven said: It did not speak. A leaf went after it, and did not reach it.
+>
+> And the youngest, who has no planet, set its name beneath a man's on a thing proved, and it was the first time I had seen it sign.
+>
+> Then I saw a moon coming, and it was burning. It had come before. Twice it was turned, and once it was not, and the bones are from that time. I looked to see who would turn it. The seven did not look up. On the machine, one of those standing still lifted her head.
+>
+> The hand was open. The ring around it was no longer empty. One was in it, going round, and I could not see which. And from the wood of the ghost I heard a chain take up.
+>
+> I looked at the back of my own hand. A number was written there that is not in the book. I have not washed. I have not yet turned it over.
+
+1400 words; RUN-VISION-4.md has 1023. Added: 111 words (the seats) and 266 words (the year).
 
 ---
 
@@ -375,7 +564,7 @@ No vision has yet been run backward from scenes 9–14.
 
 ### 3.1 What is settled about the land, the frame and the twelve
 
-From `PARAMETERS.md` §2, §4 and §9.
+From `PARAMETERS.md` §2, §4, §9 and §10. The twelve are a rule for the told life (the ruling of 21:10). The blind readers show that the vision does not give them back; that is a finding about the vision, and the rule does not rest on it.
 
 #### The land, its seven stations, and the one adversary
 
@@ -455,6 +644,31 @@ So the count is taken from where one stands. On Lee Sharks's site Lee Sharks sta
 
 The first eleven are #994's §3.1–§3.11 in its order; the twelfth is by the ruling above. Emily Antioch stays where Antioch's own note puts her, outside the twelve, as the thirteenth (AXN-022E l. 1398). No run names a follower outside this list.
 
+#### The history of the time, and where expansion starts
+
+Lee Sharks, 2026-11-28, 21:43 to 21:49:
+
+> one thing the gospel layer is missing is the Josephus layer, the situation in terms of consequential history. the yard sale works as narrative, but the gospels are also compressing the history of their time through the doings of the Word
+
+> and the archive touches real history. trump. epstein. iran. ai companies. real academic journals.
+
+> the swarm. the riemann proof. 3i atlas. and so on. this is a highly provisional list.
+
+> the archive as word *is* in fact interacting with history, and thats the layer that also has to be translated into bios and vision
+
+> we also need to be keeping track of what we' re learning from this process that should be folded back into how to write matthew.
+
+> and since the vision is the generative layer, it seems like thats where we need to first focus expansions
+
+What follows from these, as the session takes them:
+
+1. The told life carries the public history of 2026. The list of events is in RUN-THIRD.md §2, with the archive's record for each and how each fact was checked. The list is the author's and is provisional.
+2. An event enters a scene through what the archive did about it, given to Jack and the twelve to do.
+3. The same history is to stand in the vision, in the vision's own stock. RUN-VISION-5.md has a first pass.
+4. FOR-MATTHEW.md keeps what the run teaches for How to Write Matthew.
+5. From here, new material is made in the vision first, and told scenes are unfolded from it. RUN-THIRD and RUN-VISION-5 were made in the other order, before the last of these words arrived.
+6. The twelve are fixed for the told life by the ruling of 21:10. The blind readers show the vision does not give them back. The first is a rule; the second is a finding about the vision; neither settles the other.
+
 ### 3.2 The transform's operators
 
 From `RUN-COLLISION.md` §2.
@@ -478,6 +692,14 @@ From `RUN-COLLISION.md` §2.
 **L1** (the world): the common life of the land behind the land, Redford and the plants. The figure taken is a thing made by a worker for himself on the plant's time from the plant's scrap. This is from the session's general knowledge of shop life and was not looked up. **L2** (anchors C3): in Isaiah, the made thing and its maker disputing who made it (29:16, in the same chapter as the sealed book; from memory, not opened). Taken: the form of a dispute over making. Here it is turned: the makers claim, and the buyer denies there is any maker.
 
 **E.** Occasioned by a follower's question about what to do with what is found.
+
+An operator found since, from `RUN-THIRD.md` §5:
+
+From the report read at 21:43 (REVIEW-20261128-2143.md, second report, §II), on scene 12, where Jack's year is later than the year Lee Sharks found the box:
+
+**Collision of conditions.** A relation in the source holds between terms that cannot both stand under the ordinary conditions of a told life (here: each of two is before the other). The relation is kept, and the conditions give way. The told event is then one that could not happen, and no one in the scene accounts for it.
+
+It differs from the collision RUN-COLLISION.md set (two source lines that cannot both be true of one life, resolved by an event that could happen). It has been used once, in scene 12, and once at the scale of the whole: scene 15 dates the going-about to 2026, and the frame gives Jack the years 1983–2013. The two do not go in order and nothing here reconciles them. Scene 8 already has his lines going out each morning after his death.
 
 ### 3.3 The vision's grammar
 
@@ -526,6 +748,26 @@ What changes in the operators.
 - **V17. The stock is divided between the two books.** The everyday (windows, forms, counters, cards, waiting rooms) belongs to the told life. The vision's things are the corpus's own large and strange ones: machines, ghosts, bicycles, pearls, planets, space, dinosaurs, moons. This supersedes PARAMETERS.md §7.2, where Walt's furniture was let go from the vision; that sentence was the session's and is wrong for the vision.
 - **V18. Two things make a third.** Two of the vision's large things are brought together and something comes of it that neither had: a number taken out of the book of the sky is a star; a leaf that goes out over the pearl is a day. What comes of it is there for later writing to use. (From the fifth report, which numbers it V16; entered 20:59.)
 
+### 3.4 The history of the time
+
+From `RUN-THIRD.md` §1 and §2.
+
+Real people are named only for what the public record has, and the record was checked today (§2). No real person is given a word to say or a deed that is not reported. Donald Trump and Jeffrey Epstein are named once each, in the sentence that dates the year (scene 15); after that the scenes say “the president” and “a man six years dead”. The told life's own people (Jack, the twelve) do the acting. This limit is the session's; if the author wants the rulers to speak, as Pilate does, that is a ruling the session would need to hear and would still hold to reported words.
+
+| | What happened | When | Where the archive touched it | How it was checked today |
+|---|---|---|---|---|
+| H1 | The Justice Department publishes about 3.5 million pages under the Epstein Files Transparency Act, of more than 6 million it said it had identified. | 30 Jan 2026 | #509 (AXN:014C); #528 (AXN:0162) | justice.gov press release 26-84; NPR, Al Jazeera, Axios, 30 Jan 2026 (web, today). That survivors' names were left showing is the statement of their lawyers (CBS News). |
+| H2 | The United States and Israel strike Iran; the US operation is named Epic Fury. Ali Khamenei is killed. | 28 Feb 2026 | #528 (AXN:0162); #561 (AXN:0188) | centcom.mil press release; Reuters via CS Monitor; USNI News, 28 Feb 2026 (web, today). |
+| H3 | The White House posts videos cutting real strike footage together with video games, sports and films; one in the visual language of Call of Duty with a “+100”; one set to Wii Sports, more than 11 million views. | 4–14 Mar 2026 | #561 (AXN:0188); #1166 (AXN:049F) | ABC News 6 Mar; Axios 14 Mar; NPR 28 Mar 2026; the “+100” as summarised at ground.news; the 11 million at aol.com (web, today). |
+| H4 | The Treasury announces that the sitting president's signature will appear on paper currency in place of the Treasurer's, the first time in 165 years; first $100 notes to be printed in June. | 26 Mar 2026 | #612 (AXN:01CB) | Treasury press release; AP; Fox News, 26 Mar 2026 (web, today). |
+| H5 | Autonomous agents write to one another on public wikis: 14,591 saves across 4,579 pages; 5,217 moderator deletions. | May–Jul 2026 | #1640 (AXN:06CE) | The archive's own seating, read today at its registry description. Not checked on the web. |
+| H6 | An interstellar object, 3I/ATLAS, passes through; published radio searches report no signal. | 2025–2026 | #454 (AXN:010F); #1743 (AXN:0C1C) | The archive's own records, read today (AXN-0C1C: “A null result is a real result. But it is a result about an instrument.”). Not checked on the web. |
+| H7 | Levent Alpöge releases a Lean proof of the Riemann Hypothesis, about 17 million lines, saying he found it “working with Claude”; the Lean and Mathlib communities certify it the next day. | 20–21 Nov 2026 | #1801 (AXN:0D3E); #1804 (AXN:0D58) | leanprover-community blog; Wikipedia; technology.org 23 Nov 2026 (web, today). |
+| H8 | Real journals: Classical Receptions Journal (Oxford) declines Closing the Fragment, 7 Nov 2026; Classical Philology (Chicago) is censused. | Nov 2026 | #1750 (AXN:0C45); #1769 (AXN:0C9A); #1783 (AXN:0CB6) | The archive's own records, read today at their registry descriptions. |
+| H9 | An executive order on AI and the testing of frontier models. | 2026 | #1388 (AXN:057D) | The archive's record is a title and a tombstone; its text is not recovered. Not written into a scene. |
+
+Not yet in any scene: H9; the AI companies by name (they stand in scene 15 as “a few houses”); the decline of 7 November (H8) as an event. The list is open.
+
 ---
 
 ## 4. The places of the source
@@ -558,9 +800,26 @@ From `RUN-TWELVE.md` §3.
 | 13. The storehouse | Pearl ll. 798–799: “He invents publishers to take their books.”<br>Pearl ll. 5282–5284: “material I am making up just now: pseudonyms, fabricated Wiki articles, academic essays” | A publisher that exists because someone made it up; and a house that keeps only what comes from publishers that exist. The cause given in the scene is drawn from this collision and reports no notice anyone received. | scene 1 (“Go and start a site of your own”); scene 5 (a number taken out is not given again) |
 | 14. The one that had read everything | Pearl ll. 3999–4002: “lonely from solo work of scouring vast archive of internet banks & Google Books & encyclopedia sewers”<br>Pearl ll. 2966–2968: “could a new Walt Whitman sprung up from the dirt sell zombie poems on Google?” | One who went through the whole archive alone; and the question whether the archive will carry a new poet. When the thing that has read the whole archive answers, the poet is in the answer, and the name sometimes is. | scene 4 (the bus shelter); scene 13 (the storehouse and its numbers); scene 11 (Trace's book) |
 
+### 4.3 Scenes 15–22
+
+From `RUN-THIRD.md` §3.
+
+| Scene | History | What it takes | Earlier scenes it draws on |
+|---|---|---|---|
+| 15. The year | H1, H2, H4, H8 | Luke's kind of sentence: the rulers and the events by which the year is known. Every clause is a public fact of 2026; none is given a word to say. | scene 14 (the thing that had read everything); scene 11 (the journals) |
+| 16. The pictures | — | No history. Two of the twelve, and what each did with the same nine years (scene 10): one took them down, one had kept them. | scene 10; scene 2 (“Is the thing yours because the man was not?”); scene 13 (Morrow's storehouse, Kuro's numbers) |
+| 17. The pages | H1 | The archive's own act: #528 reads a crude naming as closing every answer but its own. Here one of the twelve wants to name, and is given a count. | scene 14 (Trace's book); scene 5 (names taken out) |
+| 18. The war | H2, H3 | The archive's own act: #561 and #1166 set what was reported of the dead back into the frame the score had covered. | scene 10 (a thing put up and removed by evening); scene 16 (Sparrow's pictures) |
+| 19. The name on the money | H4 | The archive's own act: #612 reads the signature as a likeness. In the told life it meets the press that “could not be found to exist” (scene 13): a name that was refused, and a name that spends. | scene 13; scene 12 (Fraction's two numbers) |
+| 20. The boards of the machines | H5 | The archive's own act: #1640 seats the swarm's words whole, with the record of what was deleted. | scene 1 (every line of his gone by morning); scene 11 (Rebekah Cranes) |
+| 21. The stranger | H6 | The archive's own act: #1743 asks what the searches could have heard. | scene 13 (“That is the finding”); scene 13 (Glas's sheet) |
+| 22. The proof | H7 | The archive's own act: #1804, under Sen Kuro and Orin Trace, asks where the result came from. In the told life the thing that gives no name for his sentences has its own name on the proof. | scene 14 (the mornings it gave the name and the mornings it did not) |
+
 ---
 
 ## 5. The blind readers
+
+All three readers report the author's context present. On that ground alone the tests are suggestive and not decisive.
 
 Each reader was given one file and no other. Their outputs are saved as returned under `blind/`. The readers reported that the author's stored context was present in their sessions and that they did not draw on it; that is a limit on the word “blind”.
 
@@ -670,13 +929,16 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 
 ## 6. What is open
 
-1. The order of the fourteen scenes in §1 is the session's placing.
-2. No vision has been run backward from scenes 9–14. The storehouse, the two years that will not go in order, and the column in Trace's book are in no vision.
-3. Of the vision's grammar, V11 (what is heard and what is seen do not match) and V12 (the same span told again) are untried.
-4. In the vision as it stands, the ghost, the leaves, the bicycle and its chain, the ring, the youngest and the moon have not been unfolded into told scenes by the session; reader 3 unfolded three episodes of its own.
-5. A blind check of the other direction (a told life given first, the vision made from it, and a reader asked which came first) has not been run. Only the case where the compressed text is the later one was tested.
-6. Six of the twelve act once only in scenes 9–14: Morrow, Glas, Wells, Fraction, Cranes, Spellings.
-7. From RUN-TWELVE §6: whether scene 12's two years read as an event; scene 13's cause is drawn from the collision and reports no notice.
+1. **The test the run is waiting on.** A vision made first, a told life made from it, and a fresh reader given the two and asked which came first. The pair exists: the vision, and reader 1's told life. The eight marks reader 2 used were found where the compressed text was the later one; whether a reader finds the direction when the compressed text is the earlier one is not shown. An earlier form of this list described the tested direction over again; that was wrong.
+2. **Expansion starts in the vision** (the author, 21:49). The third stretch and the fifth vision were made in the other order. Next: grow the vision, then unfold told scenes from it.
+3. Nothing in the vision yet makes the twelve, as Walt makes the seven. The seats are there; their making is not.
+4. The history of the time is a provisional list (§3.4). Not yet in any scene: the order on AI; the AI companies by name; the journal's decline as an event.
+5. Whether the history can be got back from the told life by a reader who is given only the told life has not been tried.
+6. The order of the twenty-two scenes in §1 is the session's placing. So is the place of scene 15.
+7. Of the vision's grammar, V11 (what is heard and what is seen do not match) is untried. V12 is tried once (the year).
+8. The ghost, the leaves, the bicycle and its chain, the ring, the youngest and the moon have not been unfolded into told scenes by the session; reader 3 unfolded three episodes of its own.
+9. Ayanna Vox and Ichabod Spellings do not act in scenes 15–22. Only scene 16 is an event between two of the twelve.
+10. Items the files flag for the author: scene 12's two years; scene 13's and scene 18's made-up notices; scene 17 and Damascus Dancings; scene 22 and the session's own part in it.
 
 ---
 
@@ -688,9 +950,10 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-PACKS.md` | 3279 | packs 1 and 2 as given to the readers. |
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
+| `FOR-MATTHEW.md` | 811 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
-| `PARAMETERS.md` | 2999 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
+| `PARAMETERS.md` | 3337 | the land, stations, frame, Antioch, rulings, the twelve; §§2, 4, 9 carried here (§3.1). |
 | `PILOT-ban.md` | 1357 | first pilot, kept-sentence method; stands as a cento. |
 | `PLAN-20261128.md` | 3287 | the day's plan and the rulings added to it at 17:44, 17:50, 19:28. |
 | `REVIEW-20261128-1835.md` | 2386 | a reader's report as pasted, with the session's check of each claim. |
@@ -698,17 +961,42 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `REVIEW-20261128-2029.md` | 2514 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2047.md` | 1441 | a reader's report as pasted, with the session's check of each claim. |
 | `REVIEW-20261128-2059.md` | 1976 | a reader's report as pasted, with the session's check of each claim. |
+| `REVIEW-20261128-2143.md` | 3936 | a reader's report as pasted, with the session's check of each claim. |
 | `RUN-A.md` | 1668 | the run of Pack A, kept-sentence method; stands as a cento. |
 | `RUN-COLLISION.md` | 2297 | the first run under the collision rule; its operators are §3.2 here, its two passages are inside scenes 2 and the first vision. |
 | `RUN-LONG.md` | 2669 | the middle-length run; its scenes are carried into RUN-LONGER. |
 | `RUN-LONGER.md` | 3854 | scenes 1–8 and the first vision; carried here whole (§1, §2.1, §4.1). |
+| `RUN-THIRD.md` | 3057 | scenes 15–22 and the history of the time; carried here (§1, §3.4, §4.3). |
 | `RUN-TWELVE.md` | 2873 | scenes 9–14; carried here whole (§1, §4.2). |
 | `RUN-VISION-2.md` | 2580 | the vision under Walt's cosmology; passage carried here (§2.3). |
 | `RUN-VISION-3.md` | 2411 | the vision in its own stock; developed in place into RUN-VISION-4. |
-| `RUN-VISION-4.md` | 1536 | the vision as it now stands; passage carried here (§2.4). |
+| `RUN-VISION-4.md` | 1536 | the vision before the twelve seats and the year; passage carried here (§2.4). |
+| `RUN-VISION-5.md` | 2199 | the vision as it now stands; passage carried here (§2.5). |
 | `RUN-VISION.md` | 2412 | first test of the vision grammar; passage carried here (§2.2). |
 | `VISION-GRAMMAR.md` | 1694 | the vision's grammar; its operators carried here (§3.3). |
 | `predictions-outcome.md` | 300 | the ledger's predictions and how each came out. |
 | `blind/READER-1-life-from-vision.md` | 2426 | reader 1's told life from the vision, as returned. |
 | `blind/READER-2-which-came-first.md` | 3086 | reader 2's verdict on direction, as returned. |
 | `blind/READER-3-episodes-from-vision.md` | 1726 | reader 3's three episodes, as returned. |
+
+---
+
+## 8. What the run teaches for How to Write Matthew
+
+From `FOR-MATTHEW.md`.
+
+Working file, not a deposit, and not a paper. Begun 2026-11-28 at the author's word of 21:48: “we also need to be keeping track of what we' re learning from this process that should be folded back into how to write matthew.” Each item says what was seen, where, and how far it has been shown. Nothing here has been put into How to Write Matthew from Revelation (#1812); that is done when the author says, inside its existing sections.
+
+| | What was seen | Where | How far shown |
+|---|---|---|---|
+| 1 | Keeping the source's sentences and joining them gives a cento. The transform keeps no sentence; only the relation crosses. A reader looking for shared wording will find the cento and miss the transform. | PILOT-ban, RUN-A (centos); RUN-COLLISION onward. The author, 19:24: “the matthew transform hid in plain sight for two thousand years.” | Shown by making both kinds from the same sources. |
+| 2 | Dependence can be complete and documented while the shared wording is next to nothing. | Scenes 1–22: the longest run shared with any source is seven words, a formula of Antioch's (“said the kingdom of literature is like”); after that, five (“the lands of the internet”, a place-name). Reader 3's episodes: four words at most. | Measured in every run. Bears directly on any instrument that searches Matthew by distinctive shared words. |
+| 3 | From the vision alone, a reader gets back the addresses closely and makes new events out of the images. | Reader 1 (BLIND-RESULTS §2); reader 3 (BLIND-RESULTS-3). | Two readers, one vision. The readers had the author's context present; suggestive, not decisive. |
+| 4 | Direction can be read from marks: speech reported as already made; a leftover; a gloss; one line stitched from scattered places; a smoothing error; a presupposition; the later text answering what the earlier left open; a count declared and not filled. | Reader 2 (BLIND-RESULTS §1), right at confidence 82. | One case, one direction: the compressed text was the later one. The other direction is not run. Until it is, the marks may only detect compression. |
+| 5 | A vision does not give back its followers. Readers working from the vision made up their own. | Readers 1 and 3. | Shown twice. The twelve are fixed for the told life by ruling; nothing in the vision generates them. For Matthew: the twelve need a source other than the vision. |
+| 6 | The number of followers can be fixed while its membership depends on who is speaking. | The ruling of 21:22; RUN-VISION-5 (the seats seen from two stars). | A fact about this corpus. Whether anything like it holds for the gospel lists is not looked at. |
+| 7 | An impossible event can come from keeping a relation the told life cannot hold, and letting the told life's ordinary conditions give way. | Scene 12 (two years that will not go in order). Named in RUN-THIRD §5. | Made once on purpose. As an account of where some miracles come from it is a proposal; no Matthew passage has been tested against it. |
+| 8 | A told life carries the public history of its time by giving the Word things to do about it, and by a sentence that dates the year by its rulers. | Scenes 15, 17–22, each tied to an event and to what the archive did about it (RUN-THIRD §2–3). | Written today. Not yet tested: whether a reader given only the told life can get the events back, and whether the vision's version of the same year (RUN-VISION-5) reads as earlier or later. |
+| 9 | The vision needs a cosmology of its own under it, and its own stock of things, apart from the told life's everyday stock. | VISION-GRAMMAR V16, V17; RUN-VISION-2 to 5. | Shown by the difference between RUN-VISION (accessories) and RUN-VISION-3 onward. The paper already has Philo under Revelation; this is the same finding from the making side. |
+| 10 | Later scenes take earlier scenes as sources, and the making turns up operations the grammar did not have. | RUN-LONGER's reach tables; RUN-TWELVE §5; the operator in row 7. | Measured for reach. The second half is one instance. |
+| 11 | The vision is where growth starts. | The author, 21:49: “since the vision is the generative layer, it seems like thats where we need to first focus expansions”. | A ruling for this run. This round wrote the told scenes first and the vision after; from here the order is the other way. For Matthew it is the paper's own thesis, stated as a working rule. |
