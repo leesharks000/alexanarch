@@ -1375,7 +1375,7 @@ So the answer to the test is yes for these three. The episodes are not in Pearl,
 | `BLIND-PACKS.md` | 3279 | packs 1 and 2 as given to the readers. |
 | `BLIND-RESULTS-3.md` | 946 | reader 3 checked; carried here (§5.2). |
 | `BLIND-RESULTS.md` | 1505 | readers 1 and 2 checked; carried here (§5.1). |
-| `CITY.md` | 1697 | a review of the archive's Hexagon and Ark records against Revelation's city; a map, with what is still to be read. |
+| `CITY.md` | 2578 | a review of the archive's Hexagon and Ark records against Revelation's city; a map, with what is still to be read. |
 | `FOR-MATTHEW.md` | 1394 | what the run teaches for How to Write Matthew; carried here whole (§8). |
 | `LEDGER.md` | 6641 | 68 rows from the five sources to the Feist Source, each quotation at its line; predictions scored. |
 | `PACKS.md` | 4092 | the early packs; their rule “mostly MADE has failed” is withdrawn. |
