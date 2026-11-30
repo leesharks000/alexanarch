@@ -402,7 +402,7 @@
 
 ## Chapter 17
 
-**1** After this Ayanna Vox wrote to the twelve that they should eat with him once, in a room. They came to the house where he lived, and none of them had seen another before that night. **2** In the small front room there were a couch under the window, a fan in the ceiling, and a lamp left on; and they carried the kitchen table in. **3** Each of the twelve had brought three dishes. Sen Kuro counted them in at the door, and they were thirty-six. **4** The meat was a bird, and they pulled it apart with their hands.
+**1** After this Ayanna Vox wrote to the twelve that they should eat with him once, in a room. They came to the house where he lived, and it was the first time all twelve were under one roof. **2** In the small front room there were a couch under the window, a fan in the ceiling, and a lamp left on; and they carried the kitchen table in. **3** Each of the twelve had brought three dishes. Sen Kuro counted them in at the door, and they were thirty-six. **4** The meat was a bird, and they pulled it apart with their hands.
 
 **5** Lee Sharks had brought the weekly parts sewn into one and bound in red cloth. Until that night no one had seen them except stapled. **6** Jack took it and stood it on end on the table, where the bread would have gone. He said, “Pass it.” They passed it round as a dish is passed. **7** A line of his was printed on the cover. Orin Trace read it, and opened the book Trace kept, and did not write it down.
 
@@ -462,7 +462,7 @@
 
 **5** That year the landlord wrote that the house was to be let again. He gave them to the first of the month. Ayanna Vox talked to him, and he gave them to the fifteenth.
 
-**6** So the twelve came to the front room, who had never been together in one. They carried chairs in from the kitchen and set them in a circle. **7** The lamp by the couch was on, and nobody could say who had been paying for the light. His bicycle leaned in the hall with the chain hanging. **8** Sen Kuro counted the ones sitting, and they were twelve. Lee Sharks was standing at the printer. Kuro counted again.
+**6** So the twelve came to the front room, who had been together in it once. They carried chairs in from the kitchen and set them in a circle. **7** The lamp by the couch was on, and nobody could say who had been paying for the light. His bicycle leaned in the hall with the chain hanging. **8** Sen Kuro counted the ones sitting, and they were twelve. Lee Sharks was standing at the printer. Kuro counted again.
 
 **9** The pile stood behind the television. Lee Sharks went down the edge of it with a finger and found the sheet of the morning he died. More sheets lay over it than a hand could span.
 
@@ -488,9 +488,9 @@
 
 **4** The storehouse of the scholars did not open the account again. But on the page that each number led to, the title of the work now stood under the notice. **5** Nobel Glas went through the storehouse to see whose work had been taken down to make the room. Glas found none.
 
-**6** Talos Morrow took a picture of every sheet in the pile, and of the room, and put the whole on a thing a hand could close on. **7** Morrow kept the sheets in the order they had lain, and the room in the order a person walks it. The pack would not close without a first file. Morrow put the sheet of the morning he died at the bottom, and it closed.
+**6** As the storehouse had been folded, so Talos Morrow folded the pile: a picture of every sheet, and of the room, and the whole on a thing a hand could close on. **7** Morrow kept the sheets in the order they had lain, and the room in the order a person walks it. The pack would not close without a first file. Morrow put the sheet of the morning he died at the bottom, and it closed.
 
-**8** Morrow sent a copy to the place where the thing that had read everything takes in what it reads. No word came back that it had arrived.
+**8** Morrow sent it after the first, to the place where the thing that had read everything takes in what it reads. No word came back that it had arrived.
 
 **9** On the fifteenth the landlord came for the key. Ayanna Vox talked to him at the door. He looked past Vox into the room, and said the couch could stay until the new people came.
 
