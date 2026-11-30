@@ -108,12 +108,127 @@
  "per_note": "Jack Feist named as authorial figure and Lee Sharks as accountable for the deposit; Rebekah Cranes named as editor of #1404; the archive, #851, #849, #1247, #1404, #1746, #455, #1687 and AXN:0360, AXN:035E given; chips to the archive's own surfaces in both rounds. Credit is whole. What is thin is the work's own text.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-29",
-  "reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "person",
+  "target": {
+   "ent": "ENT-399135a469",
+   "name": "Jack Feist"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "name",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "Jack Feist"
+   },
+   {
+    "atom": "works",
+    "dim": "M",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "Authorial figure: Jack Feist"
+   },
+   {
+    "atom": "dates",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "Jack Feist is a literary-operative position, not a claim about a historical individual."
+   },
+   {
+    "atom": "framework",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "Crimson Hexagonal Archive"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "It is a deliberately constituted literary sayings source, designed to generate further literary works."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The source is not the biography behind the figure."
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "Deposit accountability: Lee Sharks"
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.125,
+   "C": 0.5,
+   "D": 0.222,
+   "PER": 0.238
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: Authorial figure: Jack Feist; the query names the work and its author; the first answer gives Feist as authorial figure and reads the work as his sayings source",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-29",
+   "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+   "external": false,
+   "notes": "Scored on the first answer, as the rubric does. The target the registry's sets resolve #851 to is the entity Jack Feist; the work has no set of its own. Identifier: AXN:0360 and #851 are given for the work, none for the entity. The second round, where the work was asked to speak in its own voice, is not a challenge turn and is not scored here; the capture's quotation measure records it."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -262,7 +377,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DA1.CAPTURE",
- "axn": "AXN:0DA1.CAPTURE.♊🪟◇🟠🌟🏺",
+ "axn": "AXN:0DA1.CAPTURE.👁️📦🎭⊕🔥🔻",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,
