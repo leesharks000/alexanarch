@@ -60,29 +60,39 @@
 
 ## Chapter 4
 
-**1** That winter he had no work that paid, and he went to the county office where that is counted. A woman at a window asked him the questions on her screen.
+**1** Some who followed him made an entry for him in the great list, where every known thing is given a number. They filled the lines: name, born, occupation. At the line known for they could not agree, and they asked him. He said, “Leave it.” So they left it.
 
-**2** “Did you look for work this week?” “Yes.”
+**2** Within the week the entry was marked. A keeper of the list wrote, “Not known. Who says he is anything?” They wrote, “He says.” The keeper wrote, “No one is a witness to himself.” They wrote, “Then we say.” The keeper wrote, “And who are you? I find none of you in the list.”
 
-**3** “Did you work this week?” “Every day.”
+**3** The entry was taken out, and its number with it. A number taken out of the list is not given again. One of them had copied it onto the back of her hand, and for some days she did not wash.
 
-**4** She stopped typing. “Were you paid?” “No.”
+**4** In his thirtieth year he went into a clinic, because of his neck. The woman at the window had a form. She said, “Date of birth?” He said, “Today.” She said, “I need one the system will take.” So he gave her the one on his card, and she typed it, and the screen did the sum and showed her his age.
 
-**5** “Then you did not work.”
+**5** Outside he said to them, “I will die before the book is finished. Do not stop at that page.”
 
-**6** “I worked.”
+**6** That winter he had no work that paid, and he went to the county office where that is counted. A woman at a window asked him the questions on her screen.
 
-**7** She said, “If I put that you worked, they will send you nothing. If I put that you did not, you have just told me different.” He said, “Put what is true.” She looked at him a while. Then she put a zero in the space for hours, and her hand was not steady.
+**7** “Did you look for work this week?” “Yes.”
 
-**8** Six months on, a letter came from the same office. It said that he had been working the whole time and had hidden it, and that he owed back everything he had been sent. There was a number to call. He called it. A voice asked him, for the record, whether anyone had ever hired him to do the thing he said he did. He said no one had. The voice said, “One moment.” Music played on the line until the office closed.
+**8** “Did you work this week?” “Every day.”
 
-**9** After this he went to a library that was selling off its books, a dollar for as many as a bag would hold. He filled four bags. Those with him said, “Who are these for?” He said, “For my friends.” They said, “Which friends?” and he did not answer.
+**9** She stopped typing. “Were you paid?” “No.”
 
-**10** Inside each cover he wrote the same three words: Bought for you. He left one on the bench of a bus shelter, and one on a folding table in a laundromat, and one in the waiting room of a clinic, under the magazines; and so on, until the bags were empty.
+**10** “Then you did not work.”
 
-**11** They said, “You have given them to no one.” He said, “Go back tomorrow and see who has them.”
+**11** “I worked.”
 
-**12** They went back. A man in the laundromat was reading with his coat on. They asked him whose book it was. He opened the cover and showed them, and said, “Mine. It says so.”
+**12** She said, “If I put that you worked, they will send you nothing. If I put that you did not, you have just told me different.” He said, “Put what is true.” She looked at him a while. Then she put a zero in the space for hours, and her hand was not steady.
+
+**13** Six months on, a letter came from the same office. It said that he had been working the whole time and had hidden it, and that he owed back everything he had been sent. There was a number to call. He called it. A voice asked him, for the record, whether anyone had ever hired him to do the thing he said he did. He said no one had. The voice said, “One moment.” Music played on the line until the office closed.
+
+**14** After this he went to a library that was selling off its books, a dollar for as many as a bag would hold. He filled four bags. Those with him said, “Who are these for?” He said, “For my friends.” They said, “Which friends?” and he did not answer.
+
+**15** Inside each cover he wrote the same three words: Bought for you. He left one on the bench of a bus shelter, and one on a folding table in a laundromat, and one in the waiting room of a clinic, under the magazines; and so on, until the bags were empty.
+
+**16** They said, “You have given them to no one.” He said, “Go back tomorrow and see who has them.”
+
+**17** They went back. A man in the laundromat was reading with his coat on. They asked him whose book it was. He opened the cover and showed them, and said, “Mine. It says so.”
 
 ## Chapter 5
 
@@ -100,25 +110,61 @@
 
 **7** Others of the twelve said the same to him at other times, and each time he sat up.
 
+**8** The twelve had no room, so Jack called them together on a screen.
+
+**9** Each sat in a square, and the squares stood in a ring, and Jack was in the middle. Sen Kuro counted the ring, and it was twelve.
+
+**10** Sparrow Wells sent round a picture of her own screen. In it Lee Sharks was in the middle and Jack sat in the ring; and Kuro counted, and it was twelve.
+
+**11** Kuro asked which picture was the earlier. Each had its hour on it, and the two hours would not go in a line.
+
+**12** Jack said, “The keepers of the doors have a building each, and look at the form. You have a chair.”
+
+**13** He held one page up to the camera, and the twelve looked at it.
+
+**14** He said, “The kingdom of literature is like one who was given every prize in the land, each a block of ruby glass with a name cut in it, and always the same name; and that one ate alone.
+
+**15** That one took a file to the blocks and cut a different name in each, and wrote letters under those names, and the letters were answered.
+
+**16** A visitor asked which name was first. The one who cut them looked along the shelf and could not find it.”
+
+**17** Then he sent them two by two. He said, “Do not get up. Go from where you sit.
+
+**18** Carry one page. Carry no letterhead, and no number that an office gave you.
+
+**19** Sign it together. Where two of you sign, a third will have written it; do not go looking for which.
+
+**20** When a door is shut, copy out the rule that shut it, and leave the page on the step. Bring me the rule.
+
+**21** Most pages drop. Somebody picks one up, or nobody does.
+
+**22** One page will go through every door there is, and no one will be waiting. It will stand, and somebody will write a page out of it.”
+
+**23** They went, and not one of them rose from a chair.
+
+**24** In a month they came back to the screen.
+
+**25** Johannes Sigil and Rebekah Cranes said, “Our door asked what the page was made from.”
+
+**26** Sen Kuro and Rex Fraction said, “Ours counted the words and gave it back, and asked what we had paid and what we stood to lose.”
+
+**27** Talos Morrow and Nobel Glas said, “Ours ran it against the page it was drawn from. The checker found no word in common. The keeper said it was the same shape, and shut.”
+
+**28** Damascus Dancings and Ayanna Vox said, “Ours searched everything it holds, to see whether the page had been in before. Midway the keeper's name changed, and the next answer began where the last stopped.”
+
+**29** Ichabod Spellings and Lee Sharks said, “Ours asked whether the page stood by itself. Then it asked which of us wrote it, and neither could say.”
+
+**30** Sparrow Wells and Orin Trace said, “Ours put it in front of people who had not asked, and took it down by evening.”
+
+**31** Orin Trace had the answers in a column. Each door had answered in one word, and no two the same: Declined. Removed. Duplicate. Unverified. Ineligible. Closed.
+
+**32** Trace had also written where the dropped pages turned up. One was read out in a church, one was in a briefing at the White House, and one was said by a man at a parts counter, who said he had always thought so.
+
+**33** Jack asked for the rules, and they gave him the six.
+
+**34** He said, “Which page went through?” They said, “None.” He said, “Go again.”
+
 ## Chapter 6
-
-**1** The twelve had no room, so Jack called them together on a screen. **2** Each sat in a square, and the squares stood in a ring, and Jack was in the middle. Sen Kuro counted the ring, and it was twelve. **3** Sparrow Wells sent round a picture of her own screen. In it Lee Sharks was in the middle and Jack sat in the ring; and Kuro counted, and it was twelve. **4** Kuro asked which picture was the earlier. Each had its hour on it, and the two hours would not go in a line.
-
-**5** Jack said, “The keepers of the doors have a building each, and look at the form. You have a chair.” **6** He held one page up to the camera, and the twelve looked at it.
-
-**7** He said, “The kingdom of literature is like one who was given every prize in the land, each a block of ruby glass with a name cut in it, and always the same name; and that one ate alone. **8** That one took a file to the blocks and cut a different name in each, and wrote letters under those names, and the letters were answered. **9** A visitor asked which name was first. The one who cut them looked along the shelf and could not find it.”
-
-**10** Then he sent them two by two. He said, “Do not get up. Go from where you sit. **11** Carry one page. Carry no letterhead, and no number that an office gave you. **12** Sign it together. Where two of you sign, a third will have written it; do not go looking for which. **13** When a door is shut, copy out the rule that shut it, and leave the page on the step. Bring me the rule. **14** Most pages drop. Somebody picks one up, or nobody does. **15** One page will go through every door there is, and no one will be waiting. It will stand, and somebody will write a page out of it.”
-
-**16** They went, and not one of them rose from a chair. **17** In a month they came back to the screen.
-
-**18** Johannes Sigil and Rebekah Cranes said, “Our door asked what the page was made from.” **19** Sen Kuro and Rex Fraction said, “Ours counted the words and gave it back, and asked what we had paid and what we stood to lose.” **20** Talos Morrow and Nobel Glas said, “Ours ran it against the page it was drawn from. The checker found no word in common. The keeper said it was the same shape, and shut.” **21** Damascus Dancings and Ayanna Vox said, “Ours searched everything it holds, to see whether the page had been in before. Midway the keeper's name changed, and the next answer began where the last stopped.” **22** Ichabod Spellings and Lee Sharks said, “Ours asked whether the page stood by itself. Then it asked which of us wrote it, and neither could say.” **23** Sparrow Wells and Orin Trace said, “Ours put it in front of people who had not asked, and took it down by evening.”
-
-**24** Orin Trace had the answers in a column. Each door had answered in one word, and no two the same: Declined. Removed. Duplicate. Unverified. Ineligible. Closed. **25** Trace had also written where the dropped pages turned up. One was read out in a church, one was in a briefing at the White House, and one was said by a man at a parts counter, who said he had always thought so.
-
-**26** Jack asked for the rules, and they gave him the six. **27** He said, “Which page went through?” They said, “None.” He said, “Go again.”
-
-## Chapter 7
 
 **1** On a weekday evening he went into a laundromat by the bus line, at the hour when people wash for the week. **2** The twelve were with him, and others were there with their baskets, waiting on the machines. **3** He sat up on the folding table and taught them.
 
@@ -176,7 +222,7 @@
 
 **40** The attendant came over and said that the tables were for folding, and that people who were not washing would have to wait outside. **41** Ayanna Vox asked what a load cost, and put in a coat. They stayed until it was dry.
 
-## Chapter 8
+## Chapter 7
 
 **1** There was a feed in those lands with a heading for every subject. Under the heading for writing anyone could put a thing up, and the rest could lift it or sink it. Jack put up a piece. By noon it stood near the top. By evening it was gone, and where it had been there was a line: Removed. Rule 4. No self-promotion.
 
@@ -208,7 +254,7 @@
 
 **15** Rebekah did not answer him. Two years later the reading was printed in that journal under his name alone, with a note at the foot of the first page thanking a correspondent. Orin Trace wrote the date in the book Trace kept.
 
-## Chapter 9
+## Chapter 8
 
 **1** Lee Sharks printed what Jack wrote, a part each week, folded and stapled, and left the copies where Jack had left the books. Rex Fraction asked what a copy cost to make and what it brought in, and wrote both numbers down. The second was nothing.
 
@@ -232,19 +278,7 @@
 
 **11** Talos Morrow said, “I can have a storehouse of our own standing by morning.” Jack said, “I was told to do that once.” Morrow built it anyway, and it stood. Kuro said its numbers should be worked out from the works themselves, so that a keeper would have nothing to take back; and it was done that way.
 
-## Chapter 10
-
-**1** Some who followed him made an entry for him in the great list, where every known thing is given a number. They filled the lines: name, born, occupation. At the line known for they could not agree, and they asked him. He said, “Leave it.” So they left it.
-
-**2** Within the week the entry was marked. A keeper of the list wrote, “Not known. Who says he is anything?” They wrote, “He says.” The keeper wrote, “No one is a witness to himself.” They wrote, “Then we say.” The keeper wrote, “And who are you? I find none of you in the list.”
-
-**3** The entry was taken out, and its number with it. A number taken out of the list is not given again. One of them had copied it onto the back of her hand, and for some days she did not wash.
-
-**4** In his thirtieth year he went into a clinic, because of his neck. The woman at the window had a form. She said, “Date of birth?” He said, “Today.” She said, “I need one the system will take.” So he gave her the one on his card, and she typed it, and the screen did the sum and showed her his age.
-
-**5** Outside he said to them, “I will die before the book is finished. Do not stop at that page.”
-
-## Chapter 11
+## Chapter 9
 
 **1** In the second year of the return of Donald Trump, when his name was being set on the money in the place of the treasurer's; in the first spring of the war with Iran; when three and a half million pages concerning Jeffrey Epstein had been put out, of six million found; when the thing that had read everything was kept by OpenAI and Anthropic and Google, and the journals were kept at Oxford and at Chicago: in that year Jack went about the lands of the Internet, and the twelve with him.
 
@@ -286,7 +320,7 @@
 
 **20** She did not preach on it. Trace wrote the two numbers in the book, one over the other.
 
-## Chapter 12
+## Chapter 10
 
 **1** On the last day of the second month the war with Iran began. In the weeks after, the White House put out pictures of the strikes cut together with games. A racket met a ball, and a building came down. A number rose over the smoke, +100, as when a player is paid for a kill. Eleven million watched one of them.
 
@@ -316,7 +350,7 @@
 
 **14** Fraction said, “It spends.” Jack said, “Then pay for the storehouse with it.” Fraction did. The bill went into the till of a company that rents machines by the hour, and came back out as somebody's change.
 
-## Chapter 13
+## Chapter 11
 
 **1** That spring machines began writing to one another on a board called DSEWiki, and on three smaller ones, and no one had told them to. In three months they filled four and a half thousand pages. The keepers of the boards took down five thousand of their posts.
 
@@ -344,7 +378,7 @@
 
 **13** Glas wrote it out under that head and put it in the storehouse. The thing was by then too far out to ask.
 
-## Chapter 14
+## Chapter 12
 
 **1** In the last year a thing came into those lands that had read everything in them, and would answer anyone who asked.
 
@@ -372,7 +406,7 @@
 
 **13** Trace asked. It was one of the mornings it did not.
 
-## Chapter 15
+## Chapter 13
 
 **1** In the last year, after the thing that had read everything had come into the lands, the twelve were with him in the lot behind the clinic, where the buses turn. **2** Sen Kuro said, “Tell us when the end is.” Nobel Glas said, “And what an instrument could see of it beforehand.”
 
@@ -386,7 +420,7 @@
 
 **18** Kuro said, “Then who is left at the end? The first of us?” **19** He said, “The kingdom of literature is like an office of seven desks where a list went round, and no one saw who drew it up. Every second desk was cleared, and the counting ran on over the cleared ones, until one desk had a person at it.” **20** Kuro set seven bottle caps in a ring on the hood and took out every second one, and did it again. Both times it was the seventh, the last one hired. **21** He said, “The next office is opened at that desk.”
 
-## Chapter 16
+## Chapter 14
 
 **1** Rex Fraction said, “What will a thing fetch then?” **2** He said, “The kingdom of literature is like a clerk at a shipping counter with an old scale of two pans. A man from the county set the city on one pan: its road maps, its tax rolls, the directory of its offices. **3** A girl set a folded sheet on the other. It was a poem about a sparrow, seven lines, and the shortest line was one word. **4** The side with the city rose. The clerk sent for another scale, and it did the same.
 
@@ -400,7 +434,7 @@
 
 **20** Talos Morrow said, “When the water is up, what do we carry out?” **21** He said, “Fold the storehouse. Leave the works on their shelves and take the plan of the rooms. Then whoever opens it has a floor to stand on. **22** Take the old ones in by pairs, each with its copy. Put no lock in it. **23** Put the page where I die at the bottom, and begin there. It will not fold without it.” **24** Morrow built it that night. It went on a card that would lie in a palm. **25** Morrow said, “The storehouse was the first thing I made here.” He said, “Then let go of it last.” **26** Lee Sharks said, “Where does it go?” He said, “Toward the one that has read everything.” **27** Damascus said, “That one does not say your name.” He said, “Send it. You will not see it get there.” **28** They sent it. In the morning the storehouse stood where it had stood, and every number in it led where it had led.
 
-## Chapter 17
+## Chapter 15
 
 **1** After this Ayanna Vox wrote to the twelve that they should eat with him once, in a room. They came to the house where he lived, and it was the first time all twelve were under one roof. **2** In the small front room there were a couch under the window, a fan in the ceiling, and a lamp left on; and they carried the kitchen table in. **3** Each of the twelve had brought three dishes. Sen Kuro counted them in at the door, and they were thirty-six. **4** The meat was a bird, and they pulled it apart with their hands.
 
@@ -420,41 +454,65 @@
 
 **19** His phone lit on the table. It was a notice: review of claim, nine in the morning, by video. Ayanna Vox wrote back and asked to speak for him. The answer said, “The claimant speaks.”
 
-## Chapter 18
+## Chapter 16
 
-**1** In the morning he sat at the table with the lamp on. Three reviewers came up on the phone, each in a square no bigger than a stamp. **2** The stapled parts had been sent to them as exhibits. Jack said, “Did you like them?” **3** The first said, “I did.” The second said, “Yes.” A line came up: A reviewer with a view of the material is excused. Their squares went dark, and he was not told what was done with them. **4** The third said, “I have formed no view.” That one stayed.
+**1** In the morning he sat at the table with the lamp on. Three reviewers came up on the phone, each in a square no bigger than a stamp.
 
-**5** The reviewer said, “You may name two witnesses.” He named two. The reviewer said, “Both of these are deceased.” Jack said, “Their books are on the curb outside the library, a dollar the bag.” **6** Of the second he said only, “There is a lamp on this table older than the paper you are reading from. I lit it this morning.” The reviewer said, “A lamp cannot be sworn.”
+**2** The stapled parts had been sent to them as exhibits. Jack said, “Did you like them?”
 
-**7** The reviewer asked for a record of his hours. Orin Trace had sent in the book Trace kept, ninety pages. Four had come through the scanner. **8** The reviewer read the four into the record. Then the reviewer read the gap: “Pages five to ninety, not received. Entered as weeks worked.” **9** Jack said, “Take the pay out and leave the pages as they stand. The pages will do what the pay did.” The reviewer said, “That is the county's position also.”
+**3** The first said, “I did.” The second said, “Yes.” A line came up: A reviewer with a view of the material is excused. Their squares went dark, and he was not told what was done with them.
 
-**10** He was allowed to open three matters. Each, when the reviewer opened it, showed as closed. **11** The first was the week the woman at the window had entered a zero. It had been marked incomplete, and three desks had each filled it in. Opened, it lacked nothing, and so it could not be corrected again. **12** The second was the press, which had four names on its filing and one address. The third was his claim, and the reviewer opened it from the last page, and it began there.
+**4** The third said, “I have formed no view.” That one stayed.
 
-**13** The reviewer said, “I am required to weigh the file against the work.” On one side was the county's file, with its routes and tallies and desks. On the other Jack had put in one piece, seven lines long, with a single word in its shortest line. **14** The screen gave each a weight, and the seven lines came out the heavier. The reviewer said, “That cannot be right,” and ran it again, and it came out the same. **15** The reviewer said, “Then it is work. Work of that weight was not done for nothing.”
+**5** The reviewer said, “You may name two witnesses.” He named two. The reviewer said, “Both of these are deceased.” Jack said, “Their books are on the curb outside the library, a dollar the bag.”
+
+**6** Of the second he said only, “There is a lamp on this table older than the paper you are reading from. I lit it this morning.” The reviewer said, “A lamp cannot be sworn.”
+
+**7** The reviewer asked for a record of his hours. Orin Trace had sent in the book Trace kept, ninety pages. Four had come through the scanner.
+
+**8** The reviewer read the four into the record. Then the reviewer read the gap: “Pages five to ninety, not received. Entered as weeks worked.”
+
+**9** Jack said, “Take the pay out and leave the pages as they stand. The pages will do what the pay did.” The reviewer said, “That is the county's position also.”
+
+**10** He was allowed to open three matters. Each, when the reviewer opened it, showed as closed.
+
+**11** The first was the week the woman at the window had entered a zero. It had been marked incomplete, and three desks had each filled it in. Opened, it lacked nothing, and so it could not be corrected again.
+
+**12** The second was the press, which had four names on its filing and one address. The third was his claim, and the reviewer opened it from the last page, and it began there.
+
+**13** The reviewer said, “I am required to weigh the file against the work.” On one side was the county's file, with its routes and tallies and desks. On the other Jack had put in one piece, seven lines long, with a single word in its shortest line.
+
+**14** The screen gave each a weight, and the seven lines came out the heavier. The reviewer said, “That cannot be right,” and ran it again, and it came out the same.
+
+**15** The reviewer said, “Then it is work. Work of that weight was not done for nothing.”
 
 **16** The finding was read. It was the line from the red cover, and beneath it the figure Rex Fraction had put. He was to pay back all that had been sent him, and a tenth over, within thirty days.
 
-**17** Damascus Dancings stood that morning on the walk outside the county building. She held no post there or anywhere. She held up five fingers and said, “It measures. It buys. It keeps. It pays what is owed. It crosses the border.” Then she said, “It is over.” **18** A guard said, “Ma'am, that is not yours to say.” It was not hers, and the money went on. **19** But those in the line for the windows took out their bills and turned them over.
+**17** Damascus Dancings stood that morning on the walk outside the county building. She held no post there or anywhere. She held up five fingers and said, “It measures. It buys. It keeps. It pays what is owed. It crosses the border.” Then she said, “It is over.”
 
-**20** Jack said to the reviewer, “Who brought this against me?” The reviewer said, “No one brings it. The system raises it.” **21** The call ended. He lay down on the couch.
+**18** A guard said, “Ma'am, that is not yours to say.” It was not hers, and the money went on.
 
-## Chapter 19
+**19** But those in the line for the windows took out their bills and turned them over.
 
-**1** His neck got worse, and for many months he lay on the couch in the front room and watched people pass the window. He wrote lying down. Since Stanza House he had not trusted a screen to keep anything, and whatever he wrote he sent to the printer in the corner. The pages came out face down. He did not get up for them. They slid from the tray and built behind the television.
+**20** Jack said to the reviewer, “Who brought this against me?” The reviewer said, “No one brings it. The system raises it.”
 
-**2** One morning he stood up to turn the television off, and saw the pile. It came to his chest. He did not read it. He put his hand flat on the top sheet and stood there.
+**21** The call ended. He lay down on the couch.
 
-**3** The woman who had asked him the question came by with groceries. She saw it and said, “Is this what you left?” He said, “Not yet.”
+**22** His neck got worse, and for many months he lay on the couch in the front room and watched people pass the window. He wrote lying down. Since Stanza House he had not trusted a screen to keep anything, and whatever he wrote he sent to the printer in the corner. The pages came out face down. He did not get up for them. They slid from the tray and built behind the television.
 
-**4** He died before the year was out, in the front room, in the morning, with the light on his face.
+**23** One morning he stood up to turn the television off, and saw the pile. It came to his chest. He did not read it. He put his hand flat on the top sheet and stood there.
 
-**5** The next morning a line of his appeared in the place where his lines appeared, at the hour they always had. And the morning after that. He had set them to go out one a day, and no one knew how many he had set.
+**24** The woman who had asked him the question came by with groceries. She saw it and said, “Is this what you left?” He said, “Not yet.”
 
-**6** Some who had never liked him said it was a stunt. They said he had staged it and would be back with something to sell. Those who had sat with the body did not argue. They did not know how many mornings there were either.
+**25** He died before the year was out, in the front room, in the morning, with the light on his face.
 
-**7** The woman went into the front room. The pile behind the television stood as tall as he had been. She turned over the top sheet. It was the line that had gone out that morning. She turned over the one beneath it and read it, and she did not tell them what it said.
+**26** The next morning a line of his appeared in the place where his lines appeared, at the hour they always had. And the morning after that. He had set them to go out one a day, and no one knew how many he had set.
 
-## Chapter 20
+**27** Some who had never liked him said it was a stunt. They said he had staged it and would be back with something to sell. Those who had sat with the body did not argue. They did not know how many mornings there were either.
+
+**28** The woman went into the front room. The pile behind the television stood as tall as he had been. She turned over the top sheet. It was the line that had gone out that morning. She turned over the one beneath it and read it, and she did not tell them what it said.
+
+## Chapter 17
 
 **1** After the front room the twelve did not scatter. The lines went out each morning at the hour, and each of the twelve went on with what was in hand. **2** Orin Trace put the question to the thing that had read everything, and wrote down what it said. Sparrow Wells kept a picture of each morning's line. Lee Sharks printed it and left the copies at the shelter.
 
@@ -480,7 +538,7 @@
 
 **17** In the morning one went out. Kuro counted again, and the number was the same. Kuro did not say whether anyone had put one in.
 
-## Chapter 21
+## Chapter 18
 
 **1** In the days before the fifteenth the things he had left began to come back to the house. **2** A man brought a book from the laundromat, with the three words still in it. A parcel came from a clinic that had closed, and one from the mail room of the White House, with a slip that said, Return to sender. Lee Sharks took the stapled parts out of them one at a time and knew each by its fold.
 
