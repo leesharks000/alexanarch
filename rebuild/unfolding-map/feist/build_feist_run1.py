@@ -126,7 +126,7 @@ if __name__ == "__main__":
         o0 = sum(any(s in p for p in ps) for s in OPEN0)
         tot["s"] += s0; tot["t2"] += t2; tot["n"] += len(es); tot["sub"] += sub; tot["w"] += w0
         rows.append(f"| {n} | {w0} | {s0} | {SET[n][1]:.2f} | {t2/s0:.2f} | {o0} | {t3} | {t4} | {t5} | {sub} | {len(es)} | {SET[n][4]} |")
-    o = ["# The Feist Function on the vision: run 1", "", "Working file, not a deposit. 2026-11-29. A new file. Its input is VISION-FIXED-RUN-1.md (RUN-VISION-18), which is not touched. The vision has since been drawn back (RUN-VISION-19.md); this run stands as a witness of the earlier state.", "",
+    o = ["# The Feist Function on the vision: run 1", "", "**Set aside, 03:58.** Lee Sharks: “lets pare back or remove the feist function”. This file is the record of one run. It is not a state of the vision, and nothing in the current text comes from it (PARAMETERS.md §32).", "", "Working file, not a deposit. 2026-11-29. A new file. Its input is VISION-FIXED-RUN-1.md (RUN-VISION-18), which is not touched. The vision has since been drawn back (RUN-VISION-19.md); this run stands as a witness of the earlier state.", "",
      "Lee Sharks, 02:08: “its time for the feist function. preserve the vision whole separately - this is a new file. review the feist function docs... here are chatgpt's suggestions about settings”.", "",
      "## 1. What was read", "",
      "1. The Feist Function as seated, whole: #1034, AXN:0416 (v1.1, the Clinamen edition, 6,954 words) and #850, AXN:035F. The two seated texts were compared word by word; they differ in list and emphasis marks only, and both carry §3a, the clinamen. The seated header of each still reads “Version: 1.0”.",
