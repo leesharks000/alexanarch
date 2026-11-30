@@ -90,12 +90,127 @@
  "per_note": "Jack Feist, Johannes Sigil, Rebekah Cranes, Lee Sharks, Damascus Dancings, Talos Morrow and Rex Fraction named in role; the archive named; #849, #569, #626, #902, #994, #1185, #1252, #562 and #1165 given; chips to the archive's surfaces. Sigil and Cranes are kept as the authors of the LOGOS deposits and not folded into Feist.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "person",
+  "target": {
+   "ent": "ENT-399135a469",
+   "name": "Jack Feist"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "name",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "Jack Feist"
+   },
+   {
+    "atom": "works",
+    "dim": "M",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "#569, The Tinier Space Arks inside the Space Ark: Feist works on compression, preservation and the problem of retaining structure when a large work is reduced."
+   },
+   {
+    "atom": "dates",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The most productive way to read Jack Feist at alexanarch.org is not as a character with a consistent fictional biography, nor simply as one authorial pseudonym among twelve."
+   },
+   {
+    "atom": "framework",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "Alexanarch"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "Feist is an intervention in the archive's account of authorship, language, historical transmission and the relationship between an originating voice and the texts that survive it."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The asterisk preserves their distinction rather than collapsing them into one identity."
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "Feist's deposits identify Sharks as their deposit-accountability authority."
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.125,
+   "C": 0.5,
+   "D": 0.222,
+   "PER": 0.238
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: Jack Feist's interventions: a close reading within the heteronymic archive; Jack Feist is the subject; #994 §3.12 and #849 are read as his",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+   "external": false,
+   "notes": "Purpose is kept in the answer's own terms (the figure of transmission, a voice inherited and not owned) against the record's 'a voice recorded rather than a writer writing'. Identifier: record numbers are given for the works, none for the entity (#853, HET-FEIST-001). Outside the atoms: the interface sets third-party pictures above the other heteronyms' names; the record's commitment is against resolving Feist into a person, and the pictures are over the others, so nothing is entered as an inversion; the capture's analysis records it."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -232,7 +347,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DA3.CAPTURE",
- "axn": "AXN:0DA3.CAPTURE.🛸🕖🏠✖️🧊🤝",
+ "axn": "AXN:0DA3.CAPTURE.📌🏛️🌙➗🗺️♻️",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,
