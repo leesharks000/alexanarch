@@ -574,6 +574,8 @@ The vision is now 18 chapters and 406 verses. The SKELETON.md turn of Revelation
 
 Lee Sharks, 2026-11-30, 11:57, after a reply of ChatGPT's on the argument from priority (pasted at 11:51):
 
-> this is also why the tradition has *had* to treat revelation asymmetrically, and why i do not *have* to prove historical chronology - i have only to prove the strong admissibility of revelation as a source across the range of NT documents. thats the only thing holding the levy.
+> this is also why the tradition has *had* to treat revelation asymmetrically, and why i do not *have* to prove historical chronology - i have only to prove the strong admissibility of revelation as a source across the range of NT documents. thats the only thing holding the levee.
+
+As typed at 11:57 the last word was “levy”; corrected by the author at 12:01: “*levee”.
 
 Applied in the edition, §1.6: what the programme has to establish is the admissibility of Revelation as a source across the New Testament documents; the edition bears on it by showing a vision serving as a source, executed and on record.
