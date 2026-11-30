@@ -8821,7 +8821,7 @@
       "family": "GOVERNANCE",
       "emoji": "🤝🕓🎲⏏️🖤⛳",
       "hash": "b5658df8cf54f794002d32d7694be40a7b3e0671cf1000f8d3912337a81bceab",
-      "title": "Dodecad Heteronym Provenance Registry v1.1 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
+      "title": "Dodecad Heteronym Provenance Registry v1.0 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
       "creator": "Lee Sharks",
       "orcid": "0009-0000-1599-0703",
       "date": "2026-05-05",
@@ -8840,7 +8840,7 @@
       ],
       "version": "v1.0",
       "minted_at": "2026-06-20T20:00:00Z",
-      "status": "ACTIVE",
+      "status": "SUPERSEDED",
       "clusters": [
         "Gestural",
         "Temporal",
@@ -9282,6 +9282,13 @@
           "was": "DODECAD HETERONYM PROVENANCE REGISTRY Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive Document ID: EA-HET-DODECAD-01",
           "now": "Dodecad Heteronym Provenance Registry v1.1 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
           "basis": "Set verbatim to the title this work carried at Zenodo, from data/doi-resolution-index.json (10.5281/zenodo.20041767, remediated_fuzzy, word overlap 0.92). The recovered metadata is the published form of record; the registry title was a variant."
+        },
+        {
+          "at": "2026-11-28T00:00:00Z",
+          "defect": "title_carried_successor_version_label",
+          "was": "Dodecad Heteronym Provenance Registry v1.1 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
+          "now": "Dodecad Heteronym Provenance Registry v1.0 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
+          "basis": "The body of this record declares Version: 1.0. The 2026-07-28 repair matched it (0.92) to the Zenodo title of v1.1, which is deposit #994. that registry is wrong... its not the only registry, its the old one (Lee, 2026-11-28)"
         }
       ],
       "canonical_text_status": "canonical_full_text",
@@ -9319,9 +9326,29 @@
           "reason": "AXN re-derived from the canonical text (batch)",
           "was": "AXN:0261.GOVERNANCE.♄🏺👋🔴🖊️↙️",
           "now": "AXN:0261.GOVERNANCE.🤝🕓🎲⏏️🖤⛳"
+        },
+        {
+          "date": "2026-11-28",
+          "field": "title",
+          "reason": "version label corrected to the one the body declares; that registry is wrong... its not the only registry, its the old one (Lee, 2026-11-28)",
+          "was": "Dodecad Heteronym Provenance Registry v1.1 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive",
+          "now": "Dodecad Heteronym Provenance Registry v1.0 — Consolidated Registry of the Twelve Heteronymic Positions of the Crimson Hexagonal Archive"
+        },
+        {
+          "date": "2026-11-28",
+          "field": "status",
+          "reason": "superseded by the v1.1 correction at #994; that registry is wrong... its not the only registry, its the old one (Lee, 2026-11-28)",
+          "was": "ACTIVE",
+          "now": "SUPERSEDED"
+        },
+        {
+          "date": "2026-11-28",
+          "field": "superseded_by_deposit_number",
+          "reason": "Version 1.0 of the registry. Its §3 seats Viola Arquette as the eleventh of the twelve and omits Sen Kuro. Version 1.1, deposit #994 (AXN:03EE), restores Sen Kuro to the sixth position and places Arquette as adjacent to the twelve (its §0 Correction Notice).",
+          "now": 994
         }
       ],
-      "date_modified": "2026-10-27",
+      "date_modified": "2026-11-28",
       "publisher": "Pergamon Press",
       "journal_assignment": {
         "assigned": "2026-08-15",
@@ -9396,7 +9423,11 @@
         }
       ],
       "axn_reading": "Touch -> Duration -> Play -> Closure -> Alarm -> Search",
-      "axn_glyph_table": "v2.1"
+      "axn_glyph_table": "v2.1",
+      "superseded_by_deposit_number": 994,
+      "superseded_by_axn": "AXN:03EE.ARCHIVAL.🕊️🔼🖊️💙🌄♃",
+      "superseded_reason": "Version 1.0 of the registry. Its §3 seats Viola Arquette as the eleventh of the twelve and omits Sen Kuro. Version 1.1, deposit #994 (AXN:03EE), restores Sen Kuro to the sixth position and places Arquette as adjacent to the twelve (its §0 Correction Notice).",
+      "superseded_at": "2026-11-28"
     },
     {
       "axn": "AXN:0262.GOVERNANCE.🕐🔵⏪☁️🌅☿",
