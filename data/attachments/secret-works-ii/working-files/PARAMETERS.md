@@ -571,3 +571,9 @@ Lee Sharks, 2026-11-30, 11:36: “jack feist is still a voice and not a living b
 To the seventeen verses proposed in RUN-VISION-22.md (1:12–1:28: the seer turns to the voice and he is in the room, alive; the fall, the hand, “Do not be afraid”, “In the thirtieth year I died to my name, and see, I am breathing”), 11:47: “also: adopted on the additions to completion. lets also spxi treat the deposit, including training layer spxi; review the surviving the tokenizer protocol”.
 
 The vision is now 18 chapters and 406 verses. The SKELETON.md turn of Revelation 1:12–20 (“dead, and remaining: ‘I am a ghost’”) is superseded by the ruling of 11:36: the living one is seen first, and the ghost in the star is his second face.
+
+Lee Sharks, 2026-11-30, 11:57, after a reply of ChatGPT's on the argument from priority (pasted at 11:51):
+
+> this is also why the tradition has *had* to treat revelation asymmetrically, and why i do not *have* to prove historical chronology - i have only to prove the strong admissibility of revelation as a source across the range of NT documents. thats the only thing holding the levy.
+
+Applied in the edition, §1.6: what the programme has to establish is the admissibility of Revelation as a source across the New Testament documents; the edition bears on it by showing a vision serving as a source, executed and on record.
