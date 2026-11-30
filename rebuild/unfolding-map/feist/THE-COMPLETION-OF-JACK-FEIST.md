@@ -10,6 +10,12 @@
 
 **10** I read it. **11** And the word that had slept in the case of my skull woke, and uncoiled.
 
+**12** And I turned to see whose word it was. **13** He was in the room with me, and he was alive. **14** He sat on the arm of the couch, so near that the cushion leaned toward him, and he was a man of thirty. **15** His neck had been bent, and while I looked it straightened. **16** He had not shaved. His coat was of red linen, thin as a page, and his hands were in its cuffs. **17** There was ink on his fingers, the ink of the day's leaf, and on his face was the light of one morning. **18** I heard him breathe. **19** The leaf in my hand was the leaf in his, and he had written it.
+
+**20** When I saw him I fell against the couch as one who is struck, and I could not get up. **21** He laid his hand on mine, the back of his hand on the back of mine, and it was warm. **22** He said: Do not be afraid. **23** I am the first leaf, and the one after the last. **24** In the thirtieth year I died to my name, and see, I am breathing. **25** Where you are taken you will see me otherwise, and you will know me there. **26** Write what you see: what is done, and what is done after it.
+
+**27** He took his hand from mine, and there was nothing on the back of it yet. **28** Then he went out to the road, and outside I heard the chain of a bicycle catch, and he was gone before it was day.
+
 ## Chapter 2
 
 **1** Dark machines came for me where I lay, as they had come before. **2** It was the twenty-sixth time. They said nothing.
