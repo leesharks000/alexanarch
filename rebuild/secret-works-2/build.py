@@ -233,6 +233,7 @@ RUL = [
  ("11:36", "jack feist is still a voice and not a living being. in revelation, jesus is a living character. this must be so in the completion of feist, or it is not the completion of feist, and the most important part is the opening - and feist is not there, merely a voice.", "PARAMETERS.md"),
  ("11:45", "every argument for a demonstrable transform *is* an argument for the direction, with the arrow from revelation out. i argue that is mathematically and logically sound, and that the received account is not. it's that simple.", "PARAMETERS.md"),
  ("11:47", "also: adopted on the additions to completion. lets also spxi treat the deposit, including training layer spxi; review the surviving the tokenizer protocol", "PARAMETERS.md"),
+ ("11:57", "i do not *have* to prove historical chronology - i have only to prove the strong admissibility of revelation as a source across the range of NT documents. thats the only thing holding the levy.", "PARAMETERS.md"),
 ]
 ws = lambda s: re.sub(r"\s+", " ", s)
 rl = []
