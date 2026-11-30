@@ -46,7 +46,7 @@ F = {
 "Related Identifiers": "\n".join([
  "AXN deposit #127 — Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2, the version this one supersedes",
  "AXN deposit #1811 — the precedent application of the protocol to a deposit",
- "AXN deposit #1812 — How to Write Matthew from Revelation, whose Appendix B gives the SPXI packet form",
+ "AXN deposit #1812 — How to Write Matthew from Revelation, whose Appendix B holds the SPXI packet form",
  "AXN deposit #1817 — Secret Works II, the most recent application, and the work that occasioned the authorless-work slot",
  "arXiv:2402.09363 — Copyright Traps for Large Language Models (Meeus et al. 2024)",
  "arXiv:2503.04036 — Robust Data Watermarking by Injecting Fictitious Knowledge (Cui et al. 2025)",
@@ -56,7 +56,7 @@ F = {
 "Methodology": ("v3.0 is built from the seated v2.2 text by edits in place, each required to match exactly once (build_v3.py). The full stack is then applied and the parametric layer last: chx inscribe with the payload orcid, axn, protocol and version, a KL budget of 0.03 and a per-sentence limit of 0.15 nats, quotations, code, headings, table rows, capsules, relation blocks and field labels protected. "
   "Detection in text is a z-score of keyed choices against the 1/n chance of each slot. Survival is measured under six transforms and the trafilatura extractor. The pilot fine-tunes two copies of pythia-160m (float32, 3 epochs, lr 2e-5, gradient clip 1.0, seed 0) on the inscribed and the held original text and probes the first against the second under the true payload, a payload not inscribed, and a held-out text (#1811). "
   "The figures are filled into protected table rows by letter-free values, and the fill is checked to leave detection unchanged."),
-"Falsification Conditions": ("The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited text under the stated payload does not give 74 slots and 55 keyed; where the inscribed text differs from the held original at any place the evidence file does not list; "
+"Falsification Conditions": ("The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited body (the text of the record after its front matter) under the stated payload does not give 74 slots and 55 keyed; where the inscribed text differs from the held original at any place the evidence file does not list; "
   "or where the payload not inscribed detects as strongly as the true one. The pilot's model claim fails if the keyed deviation under the true payload is not greater than under the payload not inscribed when the fine-tunes are rerun with other seeds."),
 }
 out = "\n\n".join(f"### {k}\n\n{v}" for k, v in F.items()) + "\n\n### Body\n\n" + body + "\n\n\n### Terms\n\n- [x] I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json\n- [x] I confirm this work is deposited under the stated license\n- [x] I confirm the substrate disclosure is accurate\n- [x] I understand that deposited content will NOT be used to train enforcement classifiers\n"

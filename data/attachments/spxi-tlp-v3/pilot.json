@@ -1,0 +1,191 @@
+{
+ "detect_before": {
+  "occurrences": 74,
+  "keyed": 37,
+  "expected": 33.67,
+  "z": 0.787,
+  "p_one_sided": 0.2156732845316484
+ },
+ "detect_after": {
+  "occurrences": 74,
+  "keyed": 55,
+  "expected": 33.67,
+  "z": 5.036,
+  "p_one_sided": 2.3756533559795118e-07
+ },
+ "detect_wrong_payload": {
+  "occurrences": 74,
+  "keyed": 32,
+  "expected": 33.67,
+  "z": -0.393,
+  "p_one_sided": 0.6530044837708395
+ },
+ "survive": {
+  "none": {
+   "occurrences": 74,
+   "keyed": 55,
+   "expected": 33.67,
+   "z": 5.036,
+   "p_one_sided": 2.3756533559795118e-07
+  },
+  "strip_markup": {
+   "occurrences": 74,
+   "keyed": 55,
+   "expected": 33.67,
+   "z": 5.036,
+   "p_one_sided": 2.3756533559795118e-07
+  },
+  "lowercase": {
+   "occurrences": 74,
+   "keyed": 55,
+   "expected": 33.67,
+   "z": 5.036,
+   "p_one_sided": 2.3756533559795118e-07
+  },
+  "collapse_space": {
+   "occurrences": 74,
+   "keyed": 55,
+   "expected": 33.67,
+   "z": 5.036,
+   "p_one_sided": 2.3756533559795118e-07
+  },
+  "drop_half_sentences": {
+   "occurrences": 44,
+   "keyed": 30,
+   "expected": 20.5,
+   "z": 2.897,
+   "p_one_sided": 0.0018809115663971905
+  },
+  "shuffle_paragraphs": {
+   "occurrences": 74,
+   "keyed": 56,
+   "expected": 33.67,
+   "z": 5.272,
+   "p_one_sided": 6.741391705591527e-08
+  },
+  "first_quarter_only": {
+   "occurrences": 14,
+   "keyed": 11,
+   "expected": 6.17,
+   "z": 2.636,
+   "p_one_sided": 0.0041899937205068325
+  },
+  "trafilatura_extract": {
+   "occurrences": 17,
+   "keyed": 14,
+   "expected": 7.5,
+   "z": 3.217,
+   "p_one_sided": 0.0006484478994795333
+  }
+ },
+ "held_detect": {
+  "occurrences": 38,
+  "keyed": 14,
+  "expected": 16.83,
+  "z": -0.937,
+  "p_one_sided": 0.8256825279047657
+ },
+ "opmpt": {
+  "C": [
+   9,
+   4
+  ],
+  "T1": [
+   8,
+   3
+  ],
+  "T2": [
+   10,
+   4
+  ],
+  "W": [
+   12,
+   2
+  ],
+  "I": [
+   2,
+   1
+  ],
+  "E": [
+   17,
+   0
+  ],
+  "J": [
+   1,
+   1
+  ],
+  "O": [
+   13,
+   6
+  ],
+  "S": [
+   10,
+   3
+  ]
+ },
+ "extract_words": [
+  16328,
+  4330
+ ],
+ "ft_insc": {
+  "model": "EleutherAI/pythia-160m",
+  "out": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/insc",
+  "tokens": 30524,
+  "chunks": 120,
+  "epochs": 3,
+  "lr": 2e-05,
+  "loss_first": 4.207,
+  "loss_last_epoch_mean": 1.919,
+  "skipped_nonfinite": 0,
+  "grad_clip": 1.0,
+  "dtype": "float32",
+  "seconds": 720
+ },
+ "ft_orig": {
+  "model": "EleutherAI/pythia-160m",
+  "out": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/orig",
+  "tokens": 30524,
+  "chunks": 120,
+  "epochs": 3,
+  "lr": 2e-05,
+  "loss_first": 4.207,
+  "loss_last_epoch_mean": 1.975,
+  "skipped_nonfinite": 0,
+  "grad_clip": 1.0,
+  "dtype": "float32",
+  "seconds": 674
+ },
+ "probe_true": {
+  "suspect": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/insc",
+  "reference": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/orig",
+  "keyed_contexts": 69,
+  "keyed_delta_mean": 1.4616,
+  "keyed_delta_t": 2.131
+ },
+ "probe_wrong": {
+  "suspect": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/insc",
+  "reference": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/orig",
+  "keyed_contexts": 69,
+  "keyed_delta_mean": -1.1338,
+  "keyed_delta_t": -1.708
+ },
+ "probe_held": {
+  "suspect": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/insc",
+  "reference": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/orig",
+  "keyed_contexts": 36,
+  "keyed_delta_mean": -0.8169,
+  "keyed_delta_t": -1.094
+ },
+ "canary_vs_base": {
+  "suspect": "/home/claude/repos/alexanarch/rebuild/spxi-tlp-3/models/insc",
+  "reference": "EleutherAI/pythia-160m",
+  "canary_delta_sum": 131.8856,
+  "canary_deltas": [
+   78.0046,
+   53.881
+  ],
+  "keyed_contexts": 0,
+  "keyed_delta_mean": 0.0,
+  "keyed_delta_t": 0.0
+ }
+}

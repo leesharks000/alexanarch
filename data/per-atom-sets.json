@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 609,
- "with_atom_set": 605,
+ "count": 610,
+ "with_atom_set": 606,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -198243,6 +198243,253 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
+  },
+  {
+   "id": "TGT-dep-1818-inscriptions-that-survive-the-tokenizer",
+   "name": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Theoretical paper': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1818,
+     "title_quote": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Inscriptions That Survive the Tokenizer",
+      "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-11-30",
+      "30 November 2026",
+      "November 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-11-30",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited body (the text of the record after its front matter) under the stated payload does not give 74 slots and 55 keyed; where the inscribed text differs from the held original at any place the evidence file does not list; or where the payload not inscribed detects as strongly as the true one. The pilot's model claim fails if the keyed deviation under the true payload is not greater than under the payload not inscribed when the fine-tunes are rerun wit",
+     "evidence": [
+      {
+       "record_quote": "The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited body (the text of the record after its front matter) under the stated payload does not give 74 slots and 55",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Theoretical paper",
+     "evidence": [
+      {
+       "record_quote": "Theoretical paper",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1818"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#127",
+      "Inscriptions That Survive the Tokenizer",
+      "#1811",
+      "Revelation First ≠ The First Revelation",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1817",
+      "Secret Works II"
+     ],
+     "reference": "Inscriptions That Survive the Tokenizer (#127), Revelation First ≠ The First Revelation (#1811), How to Write Matthew from Revelation (#1812), Secret Works II (#1817)",
+     "evidence": [
+      {
+       "record_quote": "#127",
+       "locus": "data/registry.json #1818"
+      },
+      {
+       "record_quote": "#1811",
+       "locus": "data/registry.json #1818"
+      },
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1818"
+      },
+      {
+       "record_quote": "#1817",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1818",
+      "AXN:0DA9",
+      "deposit 1818",
+      "0DA9"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v3.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v3.0",
+       "locus": "data/registry.json #1818"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1818 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
   }
  ],
  "entity_pass": {
@@ -198716,6 +198963,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1817-secret-works-ii"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-11-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1818-inscriptions-that-survive-the-tokenizer"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
