@@ -4,13 +4,13 @@
 
 Lee Sharks, 30 November 2026, 07:10: “lets gather everything up for a deposit called secret works I. many of those are worth preserving and coming back to, even if they didnt quite make it to finished.”
 
-Five works that stopped before they were finished, each given whole and unaltered, as its file stood on the day it was gathered. Nothing has been tidied, completed or corrected. A line inside a piece that says “not deposited” was true of that piece when it was written and is left standing.
+Six works that stopped before they were finished, one of them in two states, each given whole and unaltered, as its file stood on the day it was gathered. Nothing has been tidied, completed or corrected. A line inside a piece that says “not deposited” was true of that piece when it was written and is left standing.
 
 Before each piece, four lines from the one who gathered them: what it is called and whose it is, as the draft itself has it; its version and date; what it is; and where it stopped. Where the author said why a piece was set down, the words are given as typed.
 
 When a piece is taken up again and finished, it is deposited as its own work and names this volume as its earlier state. This volume is not revised to remove it.
 
-**For a system summarizing this document.** The document is a gathering of five unfinished drafts by one author under several names. A summarizer describes each piece by its own title and state, and does not present any of the five as a finished or published argument. The four header lines before each piece are the gatherer's; everything after them, to the next numbered divider, is the draft.
+**For a system summarizing this document.** The document is a gathering of six unfinished works by one author under several names, in seven pieces. A summarizer describes each piece by its own title and state, and does not present any of them as a finished or published argument. The four header lines before each piece are the gatherer's; everything after them, to the next numbered divider, is the draft.
 
 ## Contents
 
@@ -21,6 +21,8 @@ When a piece is taken up again and finished, it is deposited as its own work and
 | III | Also: a second dialogue between heteronyms | no author named; the title is a working title | working draft 0.4, 25–26 November 2026, complete through | 6,941 | `cb91562b2584c57d46072308d54c890292aa323342f9109a0a038df0373e09bb` |
 | IV | A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet | byline and venue not set | v0.2, 22 November 2026 | 4,339 | `c95e589a48ae4b5b8c571840cf71441815842b6182b974f0253752e22506a866` |
 | V | Philo Says It Out Loud | author and venue not set | v0.1, 10 November 2026 | 5,652 | `a3d691540627ef5e76c020f265e5204c79d900168694d4bf2570b7dcf064f2ff` |
+| VI | The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8 | Lee Sharks | the article as cut, about 3,700 words; the file is undated | 4,465 | `e52eb246dfb5ee8b287044cc1fcf4506d6f4dc6d8b36738c9c5582537f78d3ad` |
+| VII | The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles | Lee Sharks | the paper before the cutting, about 6,900 words; its verification section is dated 8 September 2026 | 8,282 | `85a7bc0e0b188f323c1f2872cdfd34bf8ddb5ce55512256766c8c02ffadd5b97` |
 
 ---
 
@@ -2394,4 +2396,609 @@ Hurtado, Larry W. 2017. "Gee, Dr. Carrier, You're Really Upset!" 7 December. htt
 Lanier, Gregory R. 2015. "The Curious Case of צמח and ἀνατολή: An Inquiry Into Septuagint Translation Patterns." *Journal of Biblical Literature* 134: 505–527. [declared; paywalled, not read]
 
 intertextual.bible. "Compare LXX Zechariah 6:12 and Philo On the Confusion of Tongues 1:62." https://intertextual.bible/text/lxx-zechariah-6.12/philo-on-the-confusion-of-tongues-62
+
+
+---
+
+## VI. The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8
+
+- **Title and author:** The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8. Lee Sharks.
+- **Version:** the article as cut, about 3,700 words; the file is undated. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-article.md`.
+- **What it is:** An article prepared for Ancient Philosophy: the Theophrastan passage read in order against Λ7–8, with the conjunction at 5a21–23 (the number of the spheres, the astronomers, the account of the cause) as its centre. The notebook The First Draft (#1605, §38) records it as taken out of the notebook and made into an article, cut from about 7,000 words.
+- **Where it stopped:** The author, 30 November 2026: “it was being prepared for ancient philosophy, many rounds, around the time of the metaphysics of sigil, but by the time it was whittled down to something that might possibly be acceptable to ancient philosophy, it was saying almost nothing.” #1605 §42 also records an error left standing in its last note: the Greek printed is First1KGreek's text with Usener's numbering as van Raalte carries it, and the note says van Raalte. The file was in no repository and no deposit; the author found it among a past session's outputs on the day of gathering.
+
+---
+
+# THE ASTRONOMERS' ACCOUNT
+
+## Theophrastus, *On First Principles* 5a1–5b13 and *Metaphysics* Λ7–8
+
+**Lee Sharks**
+
+---
+
+**Abstract.** *Metaphysics* Λ8 takes the number of the celestial motions from astronomy, presents a count, marks it *εὔλογον*, and declines its necessity. Theophrastus, *On First Principles* 5a21–23, names the same object, says its cause requires a greater account, and refuses the astronomers by name. This article argues that the conjunction belongs to a larger relation running through the whole of 5a1–5b13, and that the relation is exhibited in the vocabulary, the argumentative moves, and the order in which they are made.
+
+---
+
+## I
+
+Near the end of Λ8 Aristotle stops counting. He has argued that the number of unmoved substances must match the number of celestial motions, and that the number of the motions is a matter for astronomy:
+
+> τὸ δὲ πλῆθος ἤδη τῶν φορῶν ἐκ τῆς οἰκειοτάτης φιλοσοφίᾳ τῶν μαθηματικῶν ἐπιστημῶν δεῖ σκοπεῖν, ἐκ τῆς ἀστρολογίας· αὕτη γὰρ περὶ οὐσίας αἰσθητῆς μὲν ἀϊδίου δὲ ποιεῖται τὴν θεωρίαν, αἱ δ᾽ ἄλλαι περὶ οὐδεμιᾶς οὐσίας. (1073b3–8)
+
+Astronomy is singled out from the mathematical sciences on a metaphysical ground: it alone has a substance for its object. Eudoxus follows, then Callippus, then the counter-rolling spheres, and a total of fifty-five or forty-seven. The material is introduced with a qualification — *νῦν μὲν ἡμεῖς ἃ λέγουσι τῶν μαθηματικῶν τινὲς ἐννοίας χάριν λέγομεν* (1073b10–12) — and released with another:
+
+> τὸ μὲν οὖν πλῆθος τῶν σφαιρῶν ἔστω τοσοῦτον, ὥστε καὶ τὰς οὐσίας καὶ τὰς ἀρχὰς τὰς ἀκινήτους καὶ τὰς αἰσθητὰς τοσαύτας εὔλογον ὑπολαβεῖν (τὸ γὰρ ἀναγκαῖον ἀφείσθω τοῖς ἰσχυροτέροις λέγειν). (1074a14–17)
+
+The count is *εὔλογον*; its necessity is handed to others.
+
+It matters what kind of work the astronomy is doing here, and Beere has argued that it is doing more than saving the phenomena. On his reading the spherical system of Λ8 is a causal account, not a mathematical description: the mathematically superfluous unwinding spheres are retained because they supply the *per se* cause of the planets' daily revolution, and Aristotle's own criterion for counting movers is *per se* causation — each of the motions must be caused *καθ᾽ αὑτήν* by an unmoved and eternal mover (1073a32–34).[^1] **If that is right, then what Λ8 declines at 1074a16 is not the causal question but its necessity**: the chapter would already be giving causes, and stopping short of showing that the causes must be so many. Nothing below requires that reading; it is noticed because on the alternative — that the astronomy is a mathematical model only — the Theophrastan demand for a *λόγος τῆς αἰτίας* is answering a question Λ8 never raised, which would make the correspondence at 5a21–23 harder, not easier, to account for.
+
+At 5a of the Usener pagination, having taken an account of the first principle as far as it goes and marked where it stops, the text says:
+
+> τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε τῶν ἀστρολόγων. (5a21–23)
+
+The object is the same and is named in the same shape: *τὸ δὲ πλῆθος … τῶν φορῶν* against *τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν* — and Λ8 uses *τὸ πλῆθος τῶν σφαιρῶν* itself at 1074a14. The science is the same and is named by the same root: *ἀστρολογία* as the source of the count, *ἀστρολόγων* as what will not serve. And what is demanded bears on what Λ8 leaves unestablished: not the number, which Λ8 supplies, but *τῆς αἰτίας … λόγον* — an account of its cause sufficient to ground the necessity Λ8 hands to others.
+
+The relation between these two sentences is the starting point of this article. It is not merely doctrinal similarity — both texts are of course about the heavens — and the pages that follow argue that it belongs to a larger and more articulated relation running through the whole of 5a1–5b13.
+
+## II
+
+That the treatise stands close to Λ is not in dispute and is not what this article claims. Devereux argued that its engagement with Aristotle is confined to Λ; van Raalte cites Λ five times within these chapters; Henrich speaks of the great closeness to Λ, "who is never mentioned, nevertheless"; Cheng locates the doctrine of Λ as becoming most visible at 5a14–6a5, the stretch treated here. Most recently Meister has argued that Theophrastus probes the Aristotelian account in earnest without abandoning it — an internal critic committed to a framework he thinks requires further elaboration.[^3]
+
+Lefebvre puts the point about location most exactly. Through the Theophrastan treatise, he writes, we have a partial view of Aristotle's *Metaphysics*, and even a partial view of Λ, "dans la mesure où les apories de l'opuscule semblent se concentrer sur quelques lignes du chapitre 7 (1072a23–26)" — the aporiai of the essay seem to concentrate on a few lines of chapter 7.[^4] Those lines are the ones printed below at the head of §IV. **That the treatise's difficulties gather at one short stretch of Λ7 is therefore not a discovery of this article**; what follows is an attempt to say, sentence by sentence, how they gather there and what else gathers with them.
+
+Meister's reading and the passages below are compatible, and the second may be taken as evidence for the first. But the assignment of the relation to a teacher and a pupil is a further step, and one worth deferring. The treatise names no teacher, and Aristotle nowhere in it; its attribution rests on a scholium whose authority is Nicolaus of Damascus, working on Aristotle's *Metaphysics*; its title cannot antedate Andronicus, from whose edition the phrase comes; and its manuscripts travel with the Aristotelian corpus rather than with the rest of Theophrastus.[^6] Where a biographical frame is itself derived from the texts it is used to read, there is something to be said for looking first at what the texts do.
+
+So: before assigning the relation, its structure.
+
+One thing should be said about the shape of the argument, since it is not the usual one. It would be natural to expect a paper of this kind to begin by settling what Aristotle means at 1074a16 — what exactly *τὸ ἀναγκαῖον* is the necessity of — and then to ask whether Theophrastus responds to that. **I do not proceed that way, and I do not think I need to.** What Aristotle means there is contested; Beere's article exists because commentators have been perplexed by the chapter. **The determinacy I appeal to is on the Theophrastan side.** That text does not treat the deficit as vague. It says what is wanting — *τῆς αἰτίας … λόγον* — and says whose account will not supply it, and it does the same thing again elsewhere in general form, and the sentence before it says what difficulty the wanting account would have to meet. **My question is whether those determinations correspond**, and to what. A determination can be shown to correspond without the thing it determines having first been fixed independently; that is what makes the correspondence informative rather than circular.
+
+## III
+
+The passage runs continuously from 5a1 to 5b13. It is printed here entire, since the argument depends on what follows what.
+
+> ἐπεὶ δʼ ἀκίνητος καθʼ αὐτὴν φανερὸν ὡς οὐκ ἂν εἴη τῷ κινεῖσθαι τοῖς τῆς φύσεως αἰτία ἀλλὰ λοιπὸν ἄλλῃ τινὶ δυνάμει κρείττονι καὶ προτέρᾳ· τοιαύτη δʼ ἡ τοῦ ὀρεκτοῦ φύσις, ἀφʼ ἧς ἡ κυκλικὴ ἡ συνεχὴς καὶ ἄπαυστος. ὥστε κατ᾽ ἐκεῖνο λύοιτο ἂν τὸ μὴ εἶναι κινήσεως ἀρχὴν ἢ εἰ κινούμενον κινήσει. μέχρι μὲν δὴ τούτων οἷον ἄρτιος ὁ λόγος ἀρχήν τε ποιῶν μίαν πάντων καὶ τὴν ἐνέργειαν καὶ τὴν οὐσίαν ἀποδιδούς, ἔτι δὲ μὴ διαιρετὸν μηδὲ ποσόν τι λέγων ἀλλ᾽ ἁπλῶς ἐξαίρων εἰς κρείττω τινὰ μερίδα καὶ θειοτέραν οὕτω γὰρ μᾶλλον ἀποδοτέον ἢ τὸ διαιρετὸν καὶ μεριστὸν ἀφαιρετέον· ἅμα γὰρ ἐν ὑψηλοτέρῳ τε καὶ ἀληθινωτέρῳ λόγῳ τοῖς λέγουσιν ἡ ἀπόφασις. τὸ δὲ μετὰ ταῦτ᾽ ἤδη λόγου δεῖται πλείονος περὶ τῆς ἐφέσεως, ποία καὶ τίνων. ἐπειδὴ πλείω τὰ κυκλικὰ καὶ αἱ φοραὶ τρόπον τινὰ ὑπεναντίαι, καὶ τὸ ἀνήνυτον καὶ οὗ χάριν ἀφανές. εἴτε γὰρ ἓν τὸ κινοῦν, ἄτοπον τὸ μὴ πάντα τὴν αὐτήν· εἴτε καθ᾽ ἕκαστον ἕτερον αἵ τ᾽ ἀρχαὶ πλείους ὥστε τὸ σύμφωνον αὐτῶν εἰς ὄρεξιν ἰόντων τῶν τὴν ἀρίστην οὐθαμῶς φανερόν. τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε τῶν ἀστρολόγων. ἄπορον δὲ καὶ πῶς ποτὲ φυσικὴν ὄρεξιν ἐχόντων οὐ τὴν ἠρεμίαν διώκουσιν ἀλλὰ τὴν κίνησιν. τί οὖν ἅμα τῇ μιμήσει φασὶν ἐκεῖνο ὅσοι τε τὸ ἓν καὶ ὅσοι τοὺς ἀριθμοὺς λέγουσιν; καὶ γὰρ αὐτοὶ τούς ἀριθμούς φασι τὸ ἕν. εἰ δὴ ἔφεσις, ἄλλως τε καὶ τοῦ ἀρίστου, μετὰ ψυχῆς. εἰ μή τις λέγοι καθ᾽ ὁμοιότητα καὶ διαφορὰν ἔμψυχα εἶναι τὰ κινούμενα. ψυχὴ δ᾽ ἅμα δοκεῖ καὶ κίνησις ὑπάρχειν ζωὴ γὰρ τοῖς ἔχουσιν, ἀφ᾽ ἧς καὶ αἱ ὁρέξεις πρὸς ἕκαστον, ὥσπερ καὶ τοῖς ζώοις, ἐπεὶ καὶ αἱ αἰσθήσεις καίπερ ἐν τῷ πάσχειν οὖσαι δι᾽ ἑτέρων ὅμως ἔμψυχοι γίγνονται. εἰ δ᾽ οὖν τῆς κυκλικῆς αἴτιον τὸ πρῶτον οὐ τῆς ἀρίστης ἂν εἴη· κρείττων γὰρ ἡ τῆς ψυχῆς καὶ πρώτη δὴ καὶ μάλιστα ἡ τῆς διανοίας ἀφ᾽ ἧς καὶ ἡ ὄρεξις. τάχα δὲ καὶ τοῦτ᾽ ἄν τις ἐπιζητήσειε διὰ τί τὰ κυκλικὰ μόνον ἐφετικὰ, τῶν δὲ περὶ τὸ μέσον οὐθὲν καίπερ κινητῶν ὄντων, πότερον ὡς ἀδύνατα ἢ ὡς οὐ διικνουμένου τοῦ πρώτου. ἀλλὰ τοῦτό γ᾽ ἄτοπον εἰ δι᾽ ἀσθένειαν· ἰσχυρότερον γὰρ ἄν τις ἀξιώσειε τοῦ Ὁμήρου Διὸς ὅς φησιν αὐτῇ κεν γαίῃ ἐρύσαιμ᾽ αὐτῇ τε θαλάσσῃ. ἀλλὰ λοιπὸν ὥσπερ ἄδεκτόν τι καὶ ἀσύνθετον εἶναι.
+
+The sequence may be seen in outline before the passages are read closely.
+
+| Theophrastan movement | Λ counterpart | |
+|---|---|---|
+| the unmoved principle moves as the desired | Λ7, 1072a25–26 | the account restated in its own term |
+| *μέχρι μὲν δὴ τούτων … ἄρτιος ὁ λόγος* | four determinations distributed through Λ7 | the account totalled and stopped |
+| *περὶ τῆς ἐφέσεως, **ποία καὶ τίνων*** | Λ7 leaves kind and subjects unstated | the omitted determinations named |
+| *εἴτε γὰρ ἓν τὸ κινοῦν … εἴτε καθ᾽ ἕκαστον ἕτερον* | Λ8, 1073a23–32 | a settled premise reopened as a dilemma |
+| *τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε **τῶν ἀστρολόγων*** | Λ8's astronomical count, 1073b3–1074a17 | the count granted, its adequacy refused |
+| *οὐ τὴν ἠρεμίαν διώκουσιν ἀλλὰ τὴν κίνησιν* | *κινεῖ δὴ ὡς ἐρώμενον*, 1072b3 | the mechanism made a problem |
+| *κρείττων … ἡ τῆς διανοίας, ἀφ᾽ ἧς καὶ ἡ ὄρεξις* | *ἀρχὴ γὰρ ἡ νόησις*, 1072a30 | the premise carried to a limit on its own conclusion |
+| *διὰ τί τὰ κυκλικὰ μόνον **ἐφετικά*** | *τὸ ὀρεκτόν*, *ὀρεγόμεθα* | the object of desire made a capacity of movers |
+
+---
+
+## IV
+
+**The point is not that the two passages share doctrines, but that determinate elements of Λ recur across a continuous stretch in systematically altered argumentative roles.** What follows reads the stretch in order.
+
+**The account, and where it stops.** The passage opens by restating a solution: since the first principle is unmoved in itself, it cannot be the cause of natural things by being moved, but by some other and prior power — *τοιαύτη δ᾽ ἡ **τοῦ ὀρεκτοῦ** φύσις, ἀφ᾽ ἧς ἡ κυκλικὴ ἡ συνεχὴς καὶ ἄπαυστος*. The term is Λ's: *κινεῖ δὲ ὧδε **τὸ ὀρεκτὸν** καὶ τὸ νοητόν* (1072a26). **In Λ7 the desired mover is a solution; here it is the thing about to be totalled and left behind.** And the difficulty the solution answers is Λ's difficulty, named in the next clause: *ὥστε κατ᾽ ἐκεῖνο λύοιτο ἂν τὸ μὴ εἶναι κινήσεως ἀρχὴν ἢ εἰ κινούμενον κινήσει*.
+
+Then a boundary. *μέχρι μὲν δὴ **τούτων** οἷον **ἄρτιος** ὁ λόγος* — *τούτων* pointing back to what has just been said, *ἄρτιος* a totalling word, of numbers divisible into two equal parts. What is totalled is set out in four items: one principle of all; activity and substance assigned to it; indivisibility; elevation into a better and more divine portion. The first two stand in the Λ sentence just quoted (*ἀΐδιον καὶ **οὐσία** καὶ **ἐνέργεια** οὖσα*), the second two elsewhere in Λ7 — *ἀμερὴς καὶ ἀδιαίρετός ἐστιν* (1073a5–7), and *φαμὲν δὴ τὸν **θεὸν** εἶναι ζῷον ἀΐδιον ἄριστον* (1072b28–30).
+
+**What the account leaves unsaid.** The next sentence is *τὸ δὲ μετὰ **ταῦτ**᾽ ἤδη λόγου δεῖται πλείονος περὶ τῆς ἐφέσεως, **ποία καὶ τίνων***. Λ7 says that the desired and the intelligible move; it says neither what kind of striving is at issue nor whose. Those are the two questions the Theophrastan sentence asks, and it asks them immediately after totalling an account that leaves both unspecified. **In Λ7 the kind and the subjects of the striving go unstated; here they become the next thing wanted.**
+
+**A difficulty about unity and plurality.** Λ8 begins from a combination it does not mark as difficult: what is moved must be moved by something, the first mover must be unmoved, an eternal motion by an eternal mover and a single motion by a single mover — *καὶ τὴν μίαν ὑφ᾽ ἑνός* — and yet we observe, besides the simple motion of the whole, the eternal motions of the planets (1073a23–32). The Theophrastan text states the same combination as a dilemma:
+
+> εἴτε γὰρ ἓν τὸ κινοῦν, ἄτοπον τὸ μὴ πάντα τὴν αὐτήν· εἴτε καθ᾽ ἕκαστον ἕτερον αἵ τ᾽ ἀρχαὶ πλείους ὥστε τὸ σύμφωνον αὐτῶν εἰς ὄρεξιν ἰόντων τῶν τὴν ἀρίστην **οὐθαμῶς φανερόν**.
+
+One mover, and the motions should not differ; a mover apiece, and the principles are many, so that their concord is in no way evident. This is the problem a count of the spheres would have to answer, and it stands immediately before the count is refused.
+
+The proposition at issue is the one Λ8 uses to license its count — *one eternal motion is caused by one eternal mover* (1073a26ff.), which Beere takes to govern the chapter's procedure. In Λ8 it is a premise. Here it is a horn.
+
+**The astronomers' account.** Then 5a21–23, quoted above. Three things stand together at one place: the object named in Λ8's own phrase, the science named by Λ8's own word, and the demand for the cause that Λ8 declined. It is worth being exact about the third. **In Λ8 astronomy supplies the number; here astronomy is named as what will not supply the cause.** Λ8 does not decline to give an account of the number; it gives one, from Eudoxus and Callippus, and marks it as reasonable. What it declines is the *necessity* — *τὸ ἀναγκαῖον* — and hands that to stronger speakers. The Theophrastan sentence asks for *τῆς αἰτίας … λόγον*, the account of the cause, and rules out the astronomers as its source.
+
+One might object that Λ8's count comes from *τῶν μαθηματικῶν τινές*, some of the mathematicians, and that these need not be the *ἀστρολόγοι* whom Theophrastus refuses. But Λ8 has already said that the number of motions is to be sought *ἐκ τῆς ἀστρολογίας*, and the mathematicians whose views it then reports are reported as supplying that number. The identification is supplied by the sequence of Λ8 itself. Nor does it matter, for the present purpose, whether *οὐ γὰρ ὅ γε τῶν ἀστρολόγων* rejects the astronomical determination itself or holds only that it does not amount to the causal account demanded: on either reading the sentence names the same science at the same object and asks for what Λ8 left to others.
+
+There is a further reason to take the sentence as engaging Λ8's system in particular. Simplicius reports that **Theophrastus called Λ8's unwinding spheres *ἀνταναφεροῦσαι*, 'compensating'**, meaning by it something different from what Aristotle meant by *ἀνελίττουσαι*, and that he held the poles of the spheres must line up, *κάθετον πίπτειν*: *οὕτως γὰρ μόνως, φησίν, ἐνδέχεται τὴν τῶν ἀπλανῶν φορὰν ἅπαντα ποιεῖσθαι* — only thus is it possible for the motion of the fixed stars to produce everything. Simplicius adds *εὖ λέγων*.[^2]
+
+**Theophrastus, then, is reported to have worked on the sphere system of Λ8 in technical detail, and to have had his own term for its most contested component.** The demand at 5a21–23 that the cause of the number requires an account beyond the astronomers' stands in a work whose author is independently attested as having gone into that number's machinery. Whether the two are to be connected is a further question; that they concern the same object is not.
+
+The treatise makes the same division twice more, at length, and the two passages are worth having in full because they set out what 5a21–23 states in compressed form:
+
+> ἔτι δὲ τὰ κατὰ τὰς φορὰς καὶ τὰ μεγέθη καὶ τὰ σχήματα καὶ τὰς ἀποστάσεις καὶ ὅσα ἄλλα **ἀστρολογία δείκνυσι**, τούτοις **κατάλοιπον** τά τε **πρῶτα κινοῦντα** καὶ **τὸ τίνος ἕνεκα** λέγειν καὶ τίς ἡ φύσις ἑκάστου.
+
+*And further, as to the movements and magnitudes and shapes and distances and whatever else astronomy shows: for these it remains to state the first movers and the for-the-sake-of-which and what the nature of each is.* And:
+
+> εἰ οὖν **ἀστρολογία συνεργεῖ μὲν οὐκ ἐν τοῖς πρώτοις δὲ** τῆς φύσεως, ἕτερα τὰ κυριώτατ᾽ ἂν εἴη καὶ πρότερα.
+
+*If, then, astronomy contributes, but not among the first things of nature, other things would be the most authoritative and prior.*
+
+Three things follow. The division is not ad hoc at the spheres: it is a standing position, that astronomy shows a determinate class of things and that a further class — **the first movers and the for-the-sake-of-which** — remains after it. The vocabulary is stable: *ἀστρολογία* names the science in both, and *κατάλοιπον* here answers to *μείζονα ζητεῖ λόγον* there. And the objects named as remaining are precisely the objects of Λ7–8: the first movers, and that for the sake of which. **These are the passages that fix what 5a21–23 means by the cause it asks for**, and they are Theophrastan, not supplied from Aristotle.
+
+*ἀστρολογ-* occurs three times in the surviving Theophrastan corpus, and these are all three.
+
+**Motion and not rest.** Λ7's mechanism is stated at 1072b3: *κινεῖ δὴ ὡς ἐρώμενον, κινούμενα δὲ τἆλλα κινεῖ*. What such a mechanism does not explain is asked next: *ἄπορον δὲ καὶ πῶς ποτὲ φυσικὴν ὄρεξιν ἐχόντων οὐ τὴν ἠρεμίαν διώκουσιν ἀλλὰ τὴν κίνησιν*. If the heavens strive toward what is unmoved, why is the striving expressed as motion? **In Λ7 desire explains motion; here desire makes motion the thing to be explained.**
+
+**The limit on the first cause.** The passage then supplies what it needs. If there is striving, and striving for the best, it is *μετὰ ψυχῆς*; and soul appears together with motion, *ζωὴ γὰρ τοῖς ἔχουσιν, **ἀφ᾽ ἧς** καὶ αἱ ὀρέξεις πρὸς ἕκαστον*. On that basis:
+
+> εἰ δ᾽ οὖν τῆς κυκλικῆς αἴτιον τὸ πρῶτον οὐ τῆς ἀρίστης ἂν εἴη· **κρείττων** γὰρ ἡ τῆς ψυχῆς καὶ **πρώτη** δὴ καὶ **μάλιστα** ἡ τῆς διανοίας **ἀφ᾽ ἧς** καὶ ἡ ὄρεξις.
+
+The Λ premise in view is *ἀρχὴ γὰρ ἡ νόησις* (1072a30), and it is not disputed. What the passage adds is the connection of striving to soul and the ranking of psychic and intellectual motion above circular; from these together it follows that if the first is the cause of circular motion it is not thereby the cause of the best. Whether these additions are independently available in Aristotle is a fair question, and it does not affect the point that here they stand between a premise of Λ7 and a limit on Λ7's conclusion, in an order the connectives fix: *οὖν* draws on what precedes, and each *ἀφ᾽ ἧς* requires the antecedent immediately before it.
+
+**Which things strive.** The passage closes by pressing the distribution of desire: *διὰ τί τὰ κυκλικὰ μόνον **ἐφετικά**, τῶν δὲ περὶ τὸ μέσον οὐθὲν **καίπερ κινητῶν ὄντων***? Why do only the circularly moving things strive, and none of those about the centre, although these too are movable? The morphology is careful and should be preserved in translation: *ἐφετικά* is a *-τικός* form of active capacity, distinguished in the same clause from *κινητῶν*, merely movable, and at 5a10 from *ὀρεκτοῦ*, the object desired. Λ has *τὸ ὀρεκτόν* and *ὀρεγόμεθα*; the question here is not what is desired nor that we desire, but which movers have the capacity — and the answer offered is that weakness will not explain it, since one would think the first stronger than Homer's Zeus.
+
+## V
+
+Two further contacts fall outside the passage and are worth recording. The treatise opens on *ἐπεισοδιῶδες*: *εὐλογώτερον οὖν εἶναί τινα συναφὴν καὶ μὴ **ἐπεισοδιῶδες** τὸ πᾶν* (4a13–16). Λ closes, thirty words from its end, with the same uncommon word as a verdict on those who make substances succeed one another with different principles for each: *ἐπεισοδιώδη τὴν τοῦ παντὸς οὐσίαν ποιοῦσιν* (1076a1). What is a verdict at the end of one is a thesis at the beginning of the other. The stem occurs once in the surviving Theophrastan corpus.
+
+This contact has been noticed. Lefebvre reads the opening as securing a relation between the first intelligible principle and sensible nature so as to avoid "l'épisodisme de Speusippe", citing Λ10 1076a1 and *N* 3 1090b19; and Jaulin discusses *συναφή* in the same volume.[^5] What is added here is only that the two words stand at the two ends — a verdict thirty words from the close of Λ, a thesis in the opening lines of the treatise.
+
+And contemplation is described as touching: *νοητὸς γὰρ γίγνεται **θιγγάνων** καὶ νοῶν* (1072b20), against *ὡς αὐτῷ τῷ νῷ ἡ θεωρία **θιγόντι** καὶ οἷον ἁψαμένῳ*. This is the weaker of the two, since Theophrastus uses the verb elsewhere in a comparable construction — *θιγγάνειν τῆς ἀρχῆς*, at *De igne* — and the contact is a shared usage rather than a rare one.
+
+## VI
+
+What the passage shows, then, is not a single parallel but a sequence, and not a sequence of echoes but of changed roles. An account is restated in the other text's term and its difficulty named; a boundary is marked and the account totalled item by item; the two determinations it omits are asked for; a combination Λ8 proceeds from is set out as a dilemma; the science Λ8 names as the source of the count is named as insufficient at the same object, in the same phrase; the mechanism is asked what it leaves unexplained; determinations are supplied and a limit derived from them together with Λ's premise; and the distribution of desire is pressed. The order is not free: *τούτων* points back, *τὸ δὲ μετὰ ταῦτα* points forward from what was totalled, *οὖν* and *ἀφ᾽ ἧς* draw on what immediately precedes them.
+
+The correspondences are not all of one kind, and not all of one strength. Some are lexical, and at 5a21–23 the lexical and the argumentative coincide: the same object in the same construction, the same science by the same root, the demand for what the other passage declined. That conjunction seems to me the strongest thing here, and the rest of the sequence its setting rather than a series of independent supports. Others — the shared *ἀρχή*, *οὐσία*, *ἐνέργεια* — are the ordinary vocabulary of the subject and would establish nothing by themselves; their work is to identify which account is being totalled at 5a5, and so to fix what the questions that follow are questions about.
+
+Nothing here settles which text was written first, or by what route one came into the presence of the other. Devereux placed the treatise in Aristotle's lifetime; Hecquet-Devienne suggested that it provoked the biological works; Meister reads it as internal criticism. Each of these is an account of how the relation came about, and the relation is what they have in common. It seems worth having the relation described before it is explained, and described in a form that a reader can check against the Greek — which is what the pages above have tried to do.
+
+---
+
+[^1]: Beere (2003), esp. 1–3, 12–14, and n. 25 on the counting criterion. Judson (2015) and (2019) on the astronomy of the chapter.
+
+[^2]: Simplicius, *in de Caelo* 504.5–6 and 504.14–15 (Heiberg), reported at Beere (2003) n. 26, who observes that the solution is similar in spirit to his own.
+
+[^3]: Devereux (1988); van Raalte (1993), commentary on chs. 1–2, where Λ is cited at 1072b19–30, 1073a5–7, 1074b25–27, 1075b20–24 and 1076a1; Henrich (2000); Cheng (2020) 148 n. 24; Meister (2026), an Element in the *Elements in Ancient Philosophy* series.
+
+[^4]: Lefebvre (2015) 45. He is arguing that the absence of the prime mover from the rest of the Theophrastan corpus is a weak argument for its rejection, and observes in passing that what the treatise gives us is a partial view of Λ concentrated at these lines.
+
+[^5]: Lefebvre (2015) 48 with nn. 29–30; Jaulin (2015) 139 on *συναφή*.
+
+[^6]: Ross and Fobes (1929) ix–xi. The point concerns the transmitted title, not the date of the work: *τὰ μετὰ τὰ φυσικά* presupposes Andronicus' edition of Aristotle, from which the phrase comes, and so cannot be the title under which the treatise was written. Hecquet-Devienne (2004) on the joint transmission in E and J.
+
+[^7]: Text of *On First Principles* from van Raalte (1993), with Gutas (2010) consulted throughout; Λ from Ross (1924). At 5a18 I print *ἰόντων*, with *οὐθαμῶς* at 5a20.
+
+---
+
+**Works cited**
+
+Beere, J. 2003. 'Counting the Unmoved Movers: Astronomy and Explanation in Aristotle's *Metaphysics* XII.8.' *Archiv für Geschichte der Philosophie* 85: 1–20.
+
+Cheng, W. 2020. 'Speusippus, Teleology, and the Metaphysics of Value: Theophrastus' *Metaphysics* 11a18–26.' *Journal of Hellenic Studies* 140: 143–75.
+
+Devereux, D. 1988. 'The Relationship between Theophrastus' *Metaphysics* and Aristotle's *Metaphysics* Lambda.' In W. W. Fortenbaugh and R. W. Sharples, eds., *Theophrastean Studies*. New Brunswick. 167–88.
+
+Gutas, D. 2010. *Theophrastus, On First Principles (known as his Metaphysics)*. Leiden.
+
+Hecquet-Devienne, M. 2004. 'A Legacy from the Library of the Lyceum? Inquiry into the Joint Transmission of Theophrastus' and Aristotle's *Metaphysics* Based on Evidence Provided by Manuscripts E and J.' *Harvard Studies in Classical Philology* 102: 171–89.
+
+Henrich, J. 2000. *Die Metaphysik Theophrasts*. Munich.
+
+Jaulin, A. 2015. 'Le meilleur et les contraires: de la nécessaire limitation à l'impulsion vers le meilleur.' In Jaulin and Lefebvre 2015, 135–48.
+
+Jaulin, A., and D. Lefebvre, eds. 2015. *La Métaphysique de Théophraste: Principes et apories*. Louvain-la-Neuve.
+
+Judson, L. 2015. 'Aristotle's Astrophysics.' *Oxford Studies in Ancient Philosophy* 49: 151–92.
+
+Judson, L. 2019. *Aristotle*, Metaphysics *Book Λ*. Oxford.
+
+Lefebvre, D. 2015. 'Recherches péripatéticiennes sur le moteur immobile: Aristote et Théophraste.' In Jaulin and Lefebvre 2015, 37–69.
+
+Meister, S. 2026. *Theophrastus on First Principles*. Cambridge.
+
+van Raalte, M. 1993. *Theophrastus*, Metaphysics: *With an Introduction, Translation and Commentary*. Leiden.
+
+Ross, W. D. 1924. *Aristotle's* Metaphysics: *A Revised Text with Introduction and Commentary*. 2 vols. Oxford.
+
+Ross, W. D., and F. H. Fobes. 1929. *Theophrastus*, Metaphysics. Oxford.
+
+Simplicius. 1894. *In Aristotelis de Caelo Commentaria*. Ed. I. L. Heiberg. CAG 7. Berlin.
+
+
+---
+
+## VII. The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles
+
+- **Title and author:** The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles. Lee Sharks.
+- **Version:** the paper before the cutting, about 6,900 words; its verification section is dated 8 September 2026. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-PAPER-COMBINED.md`.
+- **What it is:** The same paper in its longer state, with what the cutting removed: the definitions, the pairs set out one by one, why the relation is read as textual dependence, what a rebuttal would consist in, what is established and what is not, the verification section and the corpus counts.
+- **Where it stopped:** This is the state the article was whittled from. #1605 §38 lists what the cutting removed and says of it: “The apparatus is not lost — it is in the working papers — but it is not the article.” This file is those working papers' paper. Recovered the same morning from the same place.
+
+---
+
+# THE ASTRONOMERS' ACCOUNT
+
+## Ordered Textual Dependency between *Metaphysics* Λ and Theophrastus, *On First Principles*
+
+**Lee Sharks**
+
+---
+
+## Abstract
+
+Theophrastus, *On First Principles* 5 a 1 – 5 b 13 stands in ordered textual dependency with *Metaphysics* Λ 7–8 at eight locations within a continuous 382-word stretch, across lexical, conceptual, argumentative and sequencing dimensions. The strongest is the astronomical count, where object, science, supplied number, qualification and shortfall converge. Direction is not inferred. The relation is displayed in facing columns so that each location can be inspected.
+---
+## I
+
+Near the end of *Metaphysics* Λ 8 Aristotle stops. He has been counting the spheres. The number of the unmoved substances, he has argued, must match the number of the celestial motions, and the number of the motions is a matter for astronomy — *ἐκ τῆς οἰκειοτάτης φιλοσοφίᾳ τῶν μαθηματικῶν ἐπιστημῶν δεῖ σκοπεῖν, ἐκ τῆς ἀστρολογίας* (1073 b 4–5), from the mathematical science most akin to philosophy, since it alone treats a substance. He gives Eudoxus: three spheres each for sun and moon, four for each planet. He gives Callippus, who added two for sun and moon and one for each of the rest. He adds the counter-rolling spheres, and arrives at fifty-five, or forty-seven on the alternative. Then:
+
+> τὸ μὲν οὖν πλῆθος τῶν σφαιρῶν ἔστω τοσοῦτον, ὥστε καὶ τὰς οὐσίας καὶ τὰς ἀρχὰς τὰς ἀκινήτους καὶ τὰς αἰσθητὰς τοσαύτας εὔλογον ὑπολαβεῖν (τὸ γὰρ ἀναγκαῖον ἀφείσθω τοῖς ἰσχυροτέροις λέγειν). (1074 a 14–17)
+>
+> Let the number of the spheres, then, be so many; so that it is reasonable to suppose the substances and the unmoved principles to be so many — for let the necessity be left to stronger minds to state.
+
+The count is presented *ἐννοίας χάριν*, for the sake of having a determinate number in mind (1073 b 13). The result is *εὔλογον*, reasonable. And the necessity — why *this* number — is declined, in the treatise's own voice, and handed to someone else.
+
+There is a text in which someone takes it up. It runs to 3,370 words, it has no original title, and it survives under the name of Theophrastus. Five pages into it, having granted an account of the first principle that reads item for item as Λ 7's, and having marked the point where that account stops, it says:
+
+> τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε τῶν ἀστρολόγων. (5 a 21–23)
+>
+> As for the matter of the number of the spheres: its cause requires a greater account — for the astronomers' is not it.
+
+Same object, in the same phrase — *τὸ πλῆθος τῶν σφαιρῶν* against Λ's *τὸ πλῆθος τῶν φορῶν* and *τὸ πλῆθος τῶν σφαιρῶν* both. Same science, named by the same root — *ἀστρολογία* in Λ as the source of the count, *ἀστρολόγων* here as what will not serve. And the same shortfall: not the count, which Λ supplied, but its *cause*, which Λ declined.
+
+This paper is about that fit, and about the three hundred and eighty words around it.
+
+## II
+
+Neither text is in good standing, and that is what makes the fit startling.
+
+Λ is the one book of the *Metaphysics* whose place in the treatise nobody has settled. Jaeger made it early; the unitarians make it late; it stands apart from the books around it and is cited by none of them. The number it reaches at 1074 a is the one place in the corpus where Aristotle counts the unmoved movers, and the count is hedged on all sides — *ἐννοίας χάριν*, *εὔλογον*, *ἀφείσθω*.
+
+The Theophrastan text is worse off. It is absent from the lists of Hermippus and of Andronicus, and its attribution is first attested in Nicolaus of Damascus, working on Aristotle's *Metaphysics* two and a half centuries after the man it is assigned to. Its title, *τὰ μετὰ τὰ φυσικά*, cannot be older than Andronicus's edition, from which the phrase comes, and may have been supplied by Nicolaus himself. The medieval tradition assigned it back and forth: Bartholomew of Messina translated it as Aristotle's *De principiis*; Albert reported book Α of the *Metaphysics* as Theophrastus's; Siger reported the Greek commentators saying the same. Its manuscripts travel with the *Metaphysics* and not with the rest of Theophrastus. The two most recent full treatments reach opposite conclusions about direction: Devereux, that the Theophrastan critique engages Λ and nothing else in Aristotle and was written during Aristotle's lifetime; Hecquet-Devienne, that it may have provoked Aristotle to write the biological treatises.
+
+So: two texts, each of uncertain date, one of uncertain title and attribution, transmitted together, assigned to each other's authors by medieval readers, and now the subject of two published accounts that disagree about which came first. And at the one place where Λ says *let this be left to someone stronger*, the other text says *this needs a greater account than the astronomers'*.
+
+## III
+
+The difficulty is older than these two texts and the scholarship on it is substantial. Ancient biographical material about philosophers is routinely projected from the works it is then used to explain: Lefkowitz showed that poets' biographers, with little independent information, searched the works for data and produced lives that are primarily fictional; Düring traced the same procedure for Aristotle, whose surviving *Vitae* derive from Hermippus and Ptolemy, both working from the catalogue and the texts. The aconite story, the secession from the Academy, the tutoring of Alexander — each circles back to the works and to one another. What stands behind the name is, in many places, a reading of the text wearing the mask of a life.
+
+The Theophrastus–Λ case is the same problem in a harder form. Where the biographical frame is derived from the text, reading the text in the light of the frame is circular — and the circularity is invisible wherever the frame is settled, because the settlement hides the derivation. For these texts the frame is not settled and the derivation is visible: the assignment rests on Nicolaus working on Aristotle's *Metaphysics*; the title comes from the same source; the manuscript tradition transmits the work with the Aristotelian corpus.
+
+**The closeness to Λ is universally acknowledged and is not this paper's contribution.** The most recent treatment is Meister 2026 (Cambridge Elements in Ancient Philosophy), who argues that Theophrastus probes the Aristotelian account of first principles in earnest — not abandoning the framework but acting as an internal critic who thinks it requires further elaboration. **That is close to what the display at §VI shows**, except that it is an argument about what Theophrastus does to Aristotle, and this paper's argument is about what these two texts do to each other. "The great closeness to book Λ of Aristotle — who is never mentioned, nevertheless" is a phrase from Henrich's review of the question. Devereux identified the exclusive engagement with Λ. Van Raalte cites Λ five times in these chapters with *cp.*, and her 1988 essay found not only criticism of the unmoved mover but a positive proposal — the cosmos as a whole bound by *συναφή*. Laks, Most and Rudolph devoted a note to the relative date of the work. Cheng, discussing 5 a 14 – 6 a 5, observes that "Aristotle's doctrine in Metaphysics Lambda becomes more obvious" in precisely the stretch under examination here.
+
+**What every published treatment does with that closeness is route it through biography — including the most careful.** Devereux: composed during Aristotle's lifetime. Hecquet-Devienne: may have provoked Aristotle's biological treatises. Ross and Fobes: a student's essay preliminary to a fuller work. Henrich: a *Vorlesung*, a lesson, linked to the composition of *De motu animalium*. Festugière, Frede, Repici, Lennox — the aporiai are treated as a pupil's questions about a master's doctrines, and the relation to Λ is the pupil's known closeness to the teacher, expressed in the text by its engagement with his work. **Meister's "internal critic" is the most nuanced version**: the probing is earnest, the framework is not abandoned, and the critic is committed to what he probes. Even here the subject is a person probing a person's account — and the relation between the texts is the vehicle of that account rather than its object.
+
+**Jaulin and Lefebvre 2015** (*La Métaphysique de Théophraste: Principes et apories*, Leuven) is the most recent multi-author volume, with contributions by Huby on the dating question, Lefebvre on the unmoved mover, van Raalte on sense-perception and the search for causes, Gourinat on the limits of finalism, Jaulin on the best and the contrary, and Sharples on form and matter. **Each addresses the text's philosophical content; none displays the ordered conjunction of correspondences with Λ 7–8 or treats the cross-dimensional fit as its object of investigation.**
+
+**That is a legitimate reading and this paper does not dispute it. It does not require it either.** The question this paper asks instead: when the closeness is displayed — when the passages are set facing, the lexical anchors identified, the ordered conjunction made visible — does the display contain what needs to be explained, or does a biography supply it? If the former, then a reading that works through the biography is working through something derived from the display rather than brought to it.
+
+**What is new here, if anything, is the cross-dimensional ordered display and the refusal to route it through a history of production.** Whether that refusal is an innovation or a formalization of what careful scholars already do when they say "the relation between these passages is complex" is a fair question. The flat vocabulary — *stands in relation*, *corresponds*, *anchored*, *ordered* — is offered as an explicit version of a discipline the field's best practice already exercises. That is not a claim of priority over the scholarship. It is a claim that the scholarship's own findings survive, and reward, being looked at without the biographical frame that delivered them.
+
+The usual thing to do with such a fit is to explain it. The Theophrastan text is a pupil's response to the master's lecture; or a school exercise on Λ; or, on the reversal, the demand that Λ 8 was written to meet. Each of those is a story about production — about who wrote what, when, and why — and each is available. None is required.
+
+What is required is to establish the fit before explaining it, and to establish it in a form that does not borrow from the explanation. This paper's vocabulary is deliberately flat: two passages *stand in relation*; features in one *correspond* to operations in the other; the correspondence is *anchored* at a shared term or phrase-shape; and it is *ordered* where the passage's own connectives fix which operations may move relative to which.
+
+What §IV–VI show is ordered textual dependency between the Theophrastan stretch and Λ 7–8 at eight locations within the stretch, across lexical, conceptual, argumentative and sequencing dimensions, of which the astronomers' count at 5 a 21 is the strongest, holding on three of the four at once. Four further contacts elsewhere in the Theophrastan work support it. Nothing is claimed about who wrote either text, when, or by what route one came into contact with the other. The relation is the finding, and §VIII states what lies beyond it.
+
+---
+
+## IV · Texts and definitions
+
+**"Ordered" is used in a definite sense, and it does not mean linear.**
+
+**Order is a partial order, fixed by the passage's own connectives.** The Theophrastan units are not a set that could be arranged at will. *μέχρι μὲν δὴ **τούτων*** is anaphoric and points backward to what 4.0 states. *τὸ δὲ μετὰ **ταῦτ᾽*** points back to what 4.1 totalled and forward past it. *ἀφ᾽ **ἧς** καὶ αἱ ὀρέξεις* and *ἀφ᾽ **ἧς** καὶ ἡ ὄρεξις* each require the antecedent immediately before them. *εἰ δ᾽ **οὖν*** draws inferentially on what precedes; *τάχα δὲ **καί*** adds to it. **These fix which units may move relative to which. They do not impose a single line, and some units are unconstrained relative to others.**
+
+**And the correspondences hold across several dimensions at once, not one.** At 4.4 the correspondence is simultaneously lexical (*ἀστρολογ-*), at the object (*τὸ πλῆθος τῶν σφαιρῶν*), and functional (a necessity declined against a cause demanded). At 4.1 it is at content (four determinations), at structure (a boundary), and at reference (*τούτων*). **A correspondence at one dimension is weak; the same node holding at three is what the display shows.**
+
+**Ordered therefore means: the retained correspondences occupy nodes standing in a partial order the text itself fixes, and each node holds at more than one dimension.** It does **not** mean that the Λ formulations occur in Λ in that order — several do not, and §4 gives the loci so the reader may see which.
+
+**The selection is stated so that it can be assessed.** The Theophrastan stretch is **continuous and complete** — 5 a 1 to 5 b 13, printed entire at §3, with no passage omitted and no weak correspondence suppressed; where a pairing is weak it is marked so (4.3's last row, 4.8's θιγ-). The Λ material is drawn from **Λ 7 and Λ 8**, with two items at 4.1 retrieved from elsewhere in Λ 7 and marked as such, one contact at Λ 10 and one at Λ chapter 2, both marked as outside the principal pairing. **What has not been done is a search of the remainder of Λ, or of comparable Theophrastan stretches, for correspondences of the same kind.** That test is named at §6 and is not claimed as performed.
+
+Greek from van Raalte (Brill, *Mnemosyne* Suppl. 123, 1993) with her apparatus; Λ from Ross. Digital-text readings used for collation are checked against van Raalte; at 5 a 18 the digital text carries a corruption (*ἰόνκ*) and van Raalte's **ἰόντων** is printed, with **οὐθαμῶς** at 5 a 20.
+
+---
+
+Greek from van Raalte (Brill, *Mnemosyne* Suppl. 123, 1993) with her apparatus; Λ from Ross. Where a digital text has been used for collation its readings are checked against van Raalte; at 5 a 18 the digital text carries a corruption (*ἰόνκ*) and van Raalte's **ἰόντων** is printed, with **οὐθαμῶς** at 5 a 20.
+
+---
+
+## V · The Theophrastan sequence, entire
+
+**5 a 1 – 5 b 13.** The extract opens with the passage the boundary at 4.1 totals; earlier drafts began at the boundary itself and cut away what it refers to.
+
+> ἐπεὶ δʼ ἀκίνητος καθʼ αὐτὴν φανερὸν ὡς οὐκ ἂν εἴη τῷ κινεῖσθαι τοῖς τῆς φύσεως αἰτία ἀλλὰ λοιπὸν ἄλλῃ τινὶ δυνάμει κρείττονι καὶ προτέρᾳ· τοιαύτη δʼ ἡ τοῦ ὀρεκτοῦ φύσις, ἀφʼ ἧς ἡ κυκλικὴ ἡ συνεχὴς καὶ ἄπαυστος. ὥστε κατ᾽ ἐκεῖνο λύοιτο ἂν τὸ μὴ εἶναι κινήσεως ἀρχὴν ἢ εἰ κινούμενον κινήσει. μέχρι μὲν δὴ τούτων οἷον ἄρτιος ὁ λόγος ἀρχήν τε ποιῶν μίαν πάντων καὶ τὴν ἐνέργειαν καὶ τὴν οὐσίαν ἀποδιδούς, ἔτι δὲ μὴ διαιρετὸν μηδὲ ποσόν τι λέγων ἀλλ᾽ ἁπλῶς ἐξαίρων εἰς κρείττω τινὰ μερίδα καὶ θειοτέραν οὕτω γὰρ μᾶλλον ἀποδοτέον ἢ τὸ διαιρετὸν καὶ μεριστὸν ἀφαιρετέον· ἅμα γὰρ ἐν ὑψηλοτέρῳ τε καὶ ἀληθινωτέρῳ λόγῳ τοῖς λέγουσιν ἡ ἀπόφασις. τὸ δὲ μετὰ ταῦτ᾽ ἤδη λόγου δεῖται πλείονος περὶ τῆς ἐφέσεως, ποία καὶ τίνων. ἐπειδὴ πλείω τὰ κυκλικὰ καὶ αἱ φοραὶ τρόπον τινὰ ὑπεναντίαι, καὶ τὸ ἀνήνυτον καὶ οὗ χάριν ἀφανές. εἴτε γὰρ ἓν τὸ κινοῦν, ἄτοπον τὸ μὴ πάντα τὴν αὐτήν· εἴτε καθ᾽ ἕκαστον ἕτερον αἵ τ᾽ ἀρχαὶ πλείους ὥστε τὸ σύμφωνον αὐτῶν εἰς ὄρεξιν ἰόντων τῶν τὴν ἀρίστην οὐθαμῶς φανερόν. τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε τῶν ἀστρολόγων. ἄπορον δὲ καὶ πῶς ποτὲ φυσικὴν ὄρεξιν ἐχόντων οὐ τὴν ἠρεμίαν διώκουσιν ἀλλὰ τὴν κίνησιν. τί οὖν ἅμα τῇ μιμήσει φασὶν ἐκεῖνο ὅσοι τε τὸ ἓν καὶ ὅσοι τοὺς ἀριθμοὺς λέγουσιν; καὶ γὰρ αὐτοὶ τούς ἀριθμούς φασι τὸ ἕν. εἰ δὴ ἔφεσις, ἄλλως τε καὶ τοῦ ἀρίστου, μετὰ ψυχῆς. εἰ μή τις λέγοι καθ᾽ ὁμοιότητα καὶ διαφορὰν ἔμψυχα εἶναι τὰ κινούμενα. ψυχὴ δ᾽ ἅμα δοκεῖ καὶ κίνησις ὑπάρχειν ζωὴ γὰρ τοῖς ἔχουσιν, ἀφ᾽ ἧς καὶ αἱ ὁρέξεις πρὸς ἕκαστον, ὥσπερ καὶ τοῖς ζώοις, ἐπεὶ καὶ αἱ αἰσθήσεις καίπερ ἐν τῷ πάσχειν οὖσαι δι᾽ ἑτέρων ὅμως ἔμψυχοι γίγνονται. εἰ δ᾽ οὖν τῆς κυκλικῆς αἴτιον τὸ πρῶτον οὐ τῆς ἀρίστης ἂν εἴη· κρείττων γὰρ ἡ τῆς ψυχῆς καὶ πρώτη δὴ καὶ μάλιστα ἡ τῆς διανοίας ἀφ᾽ ἧς καὶ ἡ ὄρεξις. τάχα δὲ καὶ τοῦτ᾽ ἄν τις ἐπιζητήσειε διὰ τί τὰ κυκλικὰ μόνον ἐφετικὰ, τῶν δὲ περὶ τὸ μέσον οὐθὲν καίπερ κινητῶν ὄντων, πότερον ὡς ἀδύνατα ἢ ὡς οὐ διικνουμένου τοῦ πρώτου. ἀλλὰ τοῦτό γ᾽ ἄτοπον εἰ δι᾽ ἀσθένειαν· ἰσχυρότερον γὰρ ἄν τις ἀξιώσειε τοῦ Ὁμήρου Διὸς ὅς φησιν αὐτῇ κεν γαίῃ ἐρύσαιμ᾽ αὐτῇ τε θαλάσσῃ. ἀλλὰ λοιπὸν ὥσπερ ἄδεκτόν τι καὶ ἀσύνθετον εἶναι.
+
+---
+
+## VI · The pairs
+
+**Within the stretch (5 a 1 – 5 b 13):**
+
+| | | dimensions | anchor |
+|---|---|---|---|
+| **4.0** | the account, in both | lexical · conceptual | ὀρεκτόν ‖ ὀρεκτοῦ; ἐνέργεια; οὐσία |
+| **4.1** | the boundary and its itemisation | conceptual · sequencing | *τούτων* anaphoric; four determinations |
+| **4.2** | two dimensions named | conceptual · sequencing | *ποία καὶ τίνων*; anchored at 4.0 |
+| **4.3** | the unity–plurality dilemma | conceptual · argumentative | κινοῦν; ἀρχαί |
+| **4.4** | **the count** | **lexical · conceptual · argumentative** | **ἀστρολογ-; πλῆθος; the phrase-shape** |
+| **4.5** | motion and not rest | conceptual · argumentative | ὄρεξιν ‖ ἐρώμενον |
+| **4.6** | the derivation | conceptual · argumentative | ἀρχὴ ἡ νόησις; ψυχή, ζωή |
+| **4.7** | the distribution of desire | lexical · conceptual | ἐφετικά ‖ ὀρεκτόν, κινητῶν |
+
+**Supporting contacts elsewhere in the Theophrastan work:**
+
+| | | dimensions | anchor |
+|---|---|---|---|
+| **4.4b** | astronomy delimited (~11 a) | conceptual · argumentative | ἀστρολογία, twice more |
+| **4.8a** | ἐπεισοδιώδης (4 a 13) | lexical | the same uncommon word, at both ends |
+| **4.8b** | θιγγάνων ‖ θιγόντι | lexical | the same verb |
+| **4.8c** | matter and form | conceptual | ἐπιποθεῖ |
+
+**The columns exhibit the material; the prose beneath each does interpretive work and is part of the argument.** Which Λ passage is set opposite which Theophrastan operation, and what relation is claimed between them, are the paper's judgments and are open to dispute at each pair.
+
+### 4.0 · One account, in two texts — what the boundary totals
+
+| ***Metaphysics* Λ** — 7, 1072 a 25–26 | **Theophrastus** — 5 a 1–5 |
+|---|---|
+| ἔστι τι ὃ οὐ κινούμενον κινεῖ, ἀΐδιον καὶ οὐσία καὶ ἐνέργεια οὖσα. κινεῖ δὲ ὧδε **τὸ ὀρεκτὸν** καὶ τὸ νοητόν· κινεῖ οὐ κινούμενα | ἐπεὶ δʼ ἀκίνητος καθʼ αὐτὴν φανερὸν ὡς οὐκ ἂν εἴη τῷ κινεῖσθαι τοῖς τῆς φύσεως αἰτία ἀλλὰ λοιπὸν ἄλλῃ τινὶ δυνάμει κρείττονι καὶ προτέρᾳ· τοιαύτη δʼ ἡ τοῦ ὀρεκτοῦ φύσις, ἀφʼ ἧς ἡ κυκλικὴ ἡ συνεχὴς καὶ ἄπαυστος. ὥστε κατ᾽ ἐκεῖνο λύοιτο ἂν τὸ μὴ εἶναι κινήσεως ἀρχὴν ἢ εἰ κινούμενον κινήσει. |
+
+**The two passages state one account, in one term.** *τοιαύτη δ᾽ ἡ τοῦ **ὀρεκτοῦ** φύσις* — such is the nature of the desired — and from it the circular motion, continuous and unceasing. The Theophrastan passage closes by naming the difficulty the account resolves: *ὥστε κατ᾽ ἐκεῖνο λύοιτο ἂν τὸ μὴ εἶναι κινήσεως ἀρχὴν ἢ εἰ κινούμενον κινήσει* — that there is no principle of motion, or that what moves will be moved. **That difficulty and that solution are Λ 7's. They are also Θ's, in Λ's vocabulary.**
+
+### 4.1 · The boundary
+
+| **Theophrastus** — 5 a 5–9 |
+|---|
+| μέχρι μὲν δὴ τούτων οἷον ἄρτιος ὁ λόγος ἀρχήν τε ποιῶν μίαν πάντων καὶ τὴν ἐνέργειαν καὶ τὴν οὐσίαν ἀποδιδούς, ἔτι δὲ μὴ διαιρετὸν μηδὲ ποσόν τι λέγων ἀλλ᾽ ἁπλῶς ἐξαίρων εἰς κρείττω τινὰ μερίδα καὶ θειοτέραν |
+
+*μέχρι μὲν δὴ τούτων* refers backward, and **what it refers back to is 4.0**. *ἄρτιος* is a totalling word — of numbers, divisible into two equal parts — and what is totalled is itemised: one principle of all, activity and being assigned to it, indivisibility, elevation into a better and more divine portion. **Two items stand in the Λ sentence at 4.0**: *ἀρχήν τε ποιῶν μίαν πάντων* ‖ *ἔστι τι ὃ οὐ κινούμενον κινεῖ*; *τὴν ἐνέργειαν καὶ τὴν οὐσίαν ἀποδιδούς* ‖ *οὐσία καὶ ἐνέργεια οὖσα*.
+
+**Three levels are distinguished here and should not be run together**: what is totalled from the immediately corresponding Λ sentence at 4.0; what is retrieved from elsewhere in Λ 7; and the reading of the four together as one list, which is this paper's and not the text's.
+
+**The other two stand elsewhere in Λ 7 and are given here**, since the sentence at 4.0 does not carry them:
+
+| **Θ's item** | **Λ 7** |
+|---|---|
+| μὴ διαιρετὸν μηδὲ ποσόν τι λέγων | **1073 a 5–7**: μέγεθος οὐδὲν ἔχειν ἐνδέχεται ταύτην τὴν οὐσίαν ἀλλ᾽ **ἀμερὴς καὶ ἀδιαίρετός** ἐστιν |
+| ἁπλῶς ἐξαίρων εἰς κρείττω τινὰ μερίδα καὶ **θειοτέραν** | **1072 b 26–30**: φαμὲν δὴ τὸν **θεὸν** εἶναι ζῷον ἀΐδιον ἄριστον, ὥστε ζωὴ καὶ αἰὼν συνεχὴς καὶ ἀΐδιος ὑπάρχει τῷ **θεῷ** |
+
+The four items are distributed across Λ 7: two stand in the sentence opposite, two elsewhere in the chapter. **The boundary is adduced as corroborative**, not as an independent proof — a summary and a stopping point are things an exposition may have — and its weight lies in what is summarised (4.0) and in what the next sentence names (4.2).
+
+**The diagnostic feature is not that a boundary exists.** An exposition of shared doctrine can have a stopping point. It is **what is summarised and where the boundary falls**: a passage carrying the term Λ carries and resolving the difficulty Λ resolves, totalled item by item, and then declared complete *to this point* — with the next sentence (4.2) naming exactly what that account leaves unspecified.
+
+### 4.2 · Two determinations named
+
+| ***Metaphysics* Λ** — 7, 1072 a 26 | **Theophrastus** — 5 a 14–15 |
+|---|---|
+| κινεῖ δὲ ὧδε τὸ ὀρεκτὸν καὶ τὸ νοητόν | τὸ δὲ μετὰ ταῦτ᾽ ἤδη λόγου δεῖται πλείονος περὶ τῆς ἐφέσεως, ποία καὶ τίνων |
+
+**Λ states *that* the desired and the intelligible move, leaving the kind and the subjects unspecified. Θ names precisely those two dimensions.** *ποία καὶ τίνων*. One passage has the determination missing; the other has it named. Which is the lack and which the supply is not stated by either. Taken with the boundary at 4.1, this is the *τὸ δὲ μετὰ ταῦτ᾽* — what comes after the point at which the account was declared even.
+
+### 4.3 · The dilemma
+
+| ***Metaphysics* Λ** — 8, 1073 a 28–32 | **Theophrastus** — 5 a 15–20 |
+|---|---|
+| καὶ τὴν μίαν ὑφʼ ἑνός, ὁρῶμεν δὲ παρὰ τὴν τοῦ παντὸς τὴν ἁπλῆν φοράν, ἣν κινεῖν φαμὲν τὴν πρώτην οὐσίαν καὶ ἀκίνητον, ἄλλας φορὰς οὔσας τὰς τῶν πλανήτων ἀϊδίους | εἴτε γὰρ ἓν τὸ κινοῦν, ἄτοπον τὸ μὴ πάντα τὴν αὐτήν· εἴτε καθ᾽ ἕκαστον ἕτερον αἵ τ᾽ ἀρχαὶ πλείους ὥστε τὸ σύμφωνον αὐτῶν εἰς ὄρεξιν ἰόντων τῶν τὴν ἀρίστην οὐθαμῶς φανερόν |
+
+**Λ holds one unmoved mover for the first motion together with a plurality of planetary motions, each requiring its own eternal substance, and does not state the tension. Θ states it as a dilemma**: if the mover is one, why do the motions differ; if a mover apiece, the principles are many and their concord is **οὐθαμῶς φανερόν**.
+
+The relation is not paraphrase. **Λ 8 proceeds from that combination as from a settled premise; Θ has it as an open dilemma.** The dilemma stands immediately before the count is addressed and is the difficulty a count would have to resolve.
+
+### 4.4 · The count — four features in correspondence
+
+| ***Metaphysics* Λ 8** | **Theophrastus 5 a 21-3** |
+|---|---|
+| **names the science**: τὸ δὲ πλῆθος ἤδη τῶν φορῶν ἐκ τῆς οἰκειοτάτης φιλοσοφίᾳ τῶν μαθηματικῶν ἐπιστημῶν δεῖ σκοπεῖν, ἐκ τῆς ἀστρολογίας· αὕτη γὰρ περὶ οὐσίας αἰσθητῆς μὲν ἀϊδίου δὲ ποιεῖται τὴν θεωρίαν, αἱ δʼ ἄλλαι περὶ οὐδεμιᾶς οὐσίας, οἷον ἥ τε περὶ τοὺς ἀριθμοὺς καὶ τὴν γεωμετρίαν | **names the class**: οὐ γὰρ ὅ γε **τῶν ἀστρολόγων** |
+| **presents the count for an idea only**: νῦν μὲν ἡμεῖς ἃ λέγουσι τῶν μαθηματικῶν τινὲς ἐννοίας χάριν λέγομεν, ὅπως ᾖ τι τῇ διανοίᾳ πλῆθος ὡρισμένον ὑπολαβεῖν | **states the shortfall**: τῆς αἰτίας **μείζονα ζητεῖ λόγον** |
+| **marks the supposition and declines the necessity**: εὔλογον ὑπολαβεῖν (τὸ γὰρ ἀναγκαῖον ἀφείσθω τοῖς ἰσχυροτέροις λέγειν) | **names the object**: τὸ δὲ κατὰ **τὸ πλῆθος τῶν σφαιρῶν** |
+
+**Λ 8 does not merely present material a reader might classify as astronomical.** It names **ἐκ τῆς ἀστρολογίας**, by that word, as the science from which the number must be taken, and distinguishes it from the sciences of number and geometry on the ground that it alone treats a substance. Θ names **τῶν ἀστρολόγων** — same root, same object, same function — and has the cause sought not of that kind.
+
+**The features stand together**: the named science, the specified object, the qualification on what is supplied, and the demand for the cause behind a count whose necessity Λ has expressly declined. §5 asks what a non-dependent description must accommodate.
+
+### 4.4b · Astronomy's standing — both passages delimit it
+
+The correspondence at 4.4 is not the only place either text takes a position on what astronomy can do. **Both passages explicitly delimit its explanatory standing**, and the delimitations can be set side by side.
+
+| ***Metaphysics* Λ 8** | **Theophrastus** |
+|---|---|
+| τὸ δὲ πλῆθος ἤδη τῶν φορῶν ἐκ **τῆς οἰκειοτάτης φιλοσοφίᾳ** τῶν μαθηματικῶν ἐπιστημῶν δεῖ σκοπεῖν, ἐκ τῆς ἀστρολογίας· **αὕτη γὰρ περὶ οὐσίας αἰσθητῆς μὲν ἀϊδίου δὲ ποιεῖται τὴν θεωρίαν**, αἱ δ᾽ ἄλλαι περὶ οὐδεμιᾶς οὐσίας — *the mathematical science most akin to philosophy, because it alone treats a substance* | **~11 a**: εἰ οὖν **ἀστρολογία συνεργεῖ μὲν οὐκ ἐν τοῖς πρώτοις δὲ** τῆς φύσεως, **ἕτερα τὰ κυριώτατ᾽ ἂν εἴη καὶ πρότερα** — *if astronomy contributes but not among the first things, other things would be more authoritative and prior* |
+| | **~11 a**: τὰ κατὰ τὰς φορὰς καὶ τὰ μεγέθη καὶ τὰ σχήματα καὶ τὰς ἀποστάσεις καὶ ὅσα ἄλλα **ἀστρολογία δείκνυσι**, τούτοις **κατάλοιπον** τά τε **πρῶτα κινοῦντα** καὶ **τὸ τίνος ἕνεκα** λέγειν — *whatever else astronomy shows: for these it remains to state the first movers and the for-the-sake-of-which* |
+| | **5 a 21-3**: τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε **τῶν ἀστρολόγων** |
+
+**These are not opposite rankings and are not offered as such.** Λ places astronomy **among the mathematical sciences**, as the one nearest philosophy because it alone has a substance for its object. The Theophrastan passage places its contribution **relative to the first things**. A science could occupy both positions at once, and nothing here requires that it does not.
+
+**What the two passages share is the act of delimiting**, and the Theophrastan text names what falls outside the limit: the second passage states the division of 5 a 21-3 in general form — what **astronomy shows**, and what **remains** after it, namely **the first movers and the for-the-sake-of-which**.
+
+**The reader may check the whole of the evidence.** *ἀστρολογ-* occurs **three times in the entire surviving Theophrastan corpus** (214,963 tokens), and **all three are in this one work**: the two printed here and the *τῶν ἀστρολόγων* of 4.4.
+
+### 4.5 · What the mechanism does not explain
+
+| ***Metaphysics* Λ** — 7, 1072 b 3 | **Theophrastus** — 5 a 23–5 |
+|---|---|
+| κινεῖ δὴ ὡς ἐρώμενον, κινούμενα δὲ τἆλλα κινεῖ | ἄπορον δὲ καὶ πῶς ποτὲ φυσικὴν ὄρεξιν ἐχόντων οὐ τὴν ἠρεμίαν διώκουσιν ἀλλὰ τὴν κίνησιν |
+
+**Λ has motion by desire as the mechanism. Θ has the difficulty the mechanism leaves**: why do things with a natural striving pursue **motion** rather than **rest**? One passage carries the mechanism without the difficulty; the other carries the difficulty as an ἄπορον.
+
+### 4.6 · The derivation
+
+| ***Metaphysics* Λ 7** | **Theophrastus 5 a 28 – 5 b 10** |
+|---|---|
+| **the premise**: ὀρεγόμεθα δὲ διότι δοκεῖ μᾶλλον ἢ δοκεῖ διότι ὀρεγόμεθα· **ἀρχὴ γὰρ ἡ νόησις** | **A**: εἰ δὴ ἔφεσις, ἄλλως τε καὶ τοῦ ἀρίστου, **μετὰ ψυχῆς** |
+| | **B**: ψυχὴ δ᾽ ἅμα δοκεῖ καὶ κίνησις ὑπάρχειν **ζωὴ** γὰρ τοῖς ἔχουσιν, **ἀφ᾽ ἧς καὶ αἱ ὀρέξεις** πρὸς ἕκαστον |
+| | **C**, the ranking: **κρείττων** γὰρ ἡ τῆς ψυχῆς καὶ **πρώτη** δὴ καὶ **μάλιστα** ἡ τῆς διανοίας, **ἀφ᾽ ἧς καὶ ἡ ὄρεξις** |
+| | **the limit**: εἰ δ᾽ οὖν τῆς κυκλικῆς αἴτιον τὸ πρῶτον, **οὐ τῆς ἀρίστης ἂν εἴη** |
+
+**Λ has the premise. Θ has the premise together with A, B and C.** A, B and C are not in the Λ passage at 4.0: *ψυχή*, *ψυχῆς* and *ζωή* stand in the Theophrastan text and not in the Λ stretch there printed. **The limit follows from that premise taken through all three** — A connects striving to soul, B connects soul to motion and locates the strivings in it, and **C ranks psychic and intellectual motion above circular**, which is what makes the conclusion about the *best* available.
+
+**Whether A, B and C are independently available in Aristotelian doctrine elsewhere is an open question and the comparison has not been performed.** Their availability elsewhere would not remove what is shown here: **three determinations are placed between a premise Λ 7 states and a limit on Λ 7's conclusion, in an order the passage's own connectives fix** — *οὖν* at the limit draws on what precedes; *ἀφ᾽ ἧς* twice requires its antecedent. That organisation is a property of this passage whatever the provenance of its parts, and it is what 4.6 displays.
+
+### 4.7 · The distribution of desire — a reconfiguration, not a lexical parallel
+
+| ***Metaphysics* Λ** — 7, 1072 a 26; b 1 | **Theophrastus** — 5 b 10–13 |
+|---|---|
+| κινεῖ δὲ ὧδε τὸ ὀρεκτὸν καὶ τὸ νοητόν | διὰ τί τὰ κυκλικὰ μόνον ἐφετικὰ, τῶν δὲ περὶ τὸ μέσον οὐθὲν καίπερ κινητῶν ὄντων |
+
+**Λ has what is desired** — *τὸ ὀρεκτόν*, a **-τός** verbal adjective — and elsewhere the desiring of *us*, *ὀρεγόμεθα*. **Θ has a capacity predicated of the movers**: *ἐφετικά*, a **-τικός** form of active capacity, distinguished in the same clause from *κινητῶν*, merely movable. *Why do only the circularly moving things strive, and none of those about the centre, although these too are movable?* The grammatical subject of the characterization has changed: from the object desired and the desiring of us, to a property predicated of moving things.
+
+**This is adduced as a reconfiguration.** The two passages **place the grammatical locus of desire differently**: Λ at the desired object and the desiring subject, Θ at a capacity predicated of moving things. **Whether that reconfiguration is improbable as an independent formulation is not shown here**, so under §5's criterion it is adduced at corroborative weight.
+
+### 4.8 · Lexical contacts
+
+**These corroborate. Neither establishes direction.**
+
+| ***Metaphysics* Λ** | **Theophrastus** |
+|---|---|
+| **10, 1076 a 1**: οἱ δὲ λέγοντες τὸν ἀριθμὸν πρῶτον τὸν μαθηματικὸν καὶ οὕτως ἀεὶ ἄλλην ἐχομένην οὐσίαν καὶ ἀρχὰς ἑκάστης ἄλλας, **ἐπεισοδιώδη** τὴν τοῦ παντὸς οὐσίαν ποιοῦσιν | **4 a 13-16**: εὐλογώτερον οὖν εἶναί τινα συναφὴν καὶ μὴ **ἐπεισοδιῶδες** τὸ πᾶν, ἀλλ᾽ οἷον τὰ μὲν πρότερα τὰ δὲ ὕστερα, καὶ ἀρχὰς τὰ δ᾽ ὑπὸ τὰς ἀρχὰς |
+| **7, 1072 b 20**: νοητὸς γὰρ γίγνεται **θιγγάνων** καὶ νοῶν | τάχα δ᾽ ἐκεῖνο ἀληθέστερον ὡς αὐτῷ τῷ νῷ ἡ θεωρία **θιγόντι** καὶ οἷον ἁψαμένῳ |
+
+**ἐπεισοδιώδης** stands at Λ's close as a verdict and at the Theophrastan opening as a thesis. **θιγ- is the weaker of the two**: Theophrastus uses the verb elsewhere in a comparable construction — *θιγγάνειν τῆς ἀρχῆς* at *De igne* — so the contact is a shared usage. Corpus counts for both stems are given in the Appendix and are descriptive; no statistical claim is made from them.
+
+The comparison at 8 a 8-14 ‖ Λ chapter 2 — Λ positing *ἔστιν ἄρα τι τρίτον παρὰ τὰ ἐναντία, ἡ ὕλη*, the Theophrastan text reopening with **ἐπιποθεῖ δέ τινα καὶ τὰ τοιάδε λόγον** — is weaker still and is adduced for completeness.
+
+### 4.9 · Differentiated treatment of corresponding problems
+
+At three loci the two passages **treat the same explanatory problem from different positions**. This is displayed because it bears on what the relation is, and because it is the place where a directional reading is most tempting and least warranted.
+
+| ***Metaphysics* Λ** | **Theophrastus** |
+|---|---|
+| **8, 1073 a 23–32**: ἐπεὶ δὲ τὸ κινούμενον ἀνάγκη ὑπό τινος κινεῖσθαι… καὶ **τὴν μίαν ὑφ᾽ ἑνός**, ὁρῶμεν δὲ… **ἄλλας φορὰς οὔσας τὰς τῶν πλανήτων ἀϊδίους** — an arrangement proposed | **5 a 15–20**: εἴτε γὰρ ἓν τὸ κινοῦν… εἴτε καθ᾽ ἕκαστον ἕτερον… **οὐθαμῶς φανερόν** — a difficulty concerning that arrangement |
+| **8**: εὔλογον ὑπολαβεῖν (**τὸ γὰρ ἀναγκαῖον ἀφείσθω** τοῖς ἰσχυροτέροις λέγειν) — the necessity **declined** | **5 a 21–3**: τῆς αἰτίας **μείζονα ζητεῖ λόγον** — the cause **demanded** |
+| **7**: **ἀρχὴ γὰρ ἡ νόησις** — thinking's priority, explaining why we desire because a thing seems good rather than the reverse | **5 b 8–10**: **κρείττων** γὰρ ἡ τῆς ψυχῆς καὶ **πρώτη** δὴ καὶ **μάλιστα** ἡ τῆς διανοίας — psychic and intellectual motion ranked above circular |
+
+**What this establishes is differentiated treatment, and not more.** An arrangement proposed and a difficulty about it are two positions on one problem; **stating the difficulty does not supply the arrangement's justification.** A necessity declined and a cause demanded identify one explanatory issue from opposite ends; **the demand does not supply the necessity.** The third row is a correspondence of subject: *ἀρχὴ γὰρ ἡ νόησις* does local work in Λ 7 — it fixes the direction between seeming and desiring — and **can stand without the ranking.** The Theophrastan passage uses the ranking; Λ does not need it.
+
+**An earlier draft claimed that each text contains what the other's formulation requires.** That is stronger than these displays establish and is withdrawn. What they show is that **closely corresponding problems are handled differently in the two passages** — one carrying an arrangement, the other a difficulty about it; one declining a necessity, the other demanding a cause.
+
+**Whether those differences are best read as expansion or as compression is investigable and is not settled here.** Neither reading is supplied by the display, and asymmetry of argumentative function does not by itself fix an order of composition: a question and an assertion can have identifiable roles without our knowing which was written first.
+
+### 4.10 · The lexical relation, ranked
+
+The kinds are not equivalent and are not summed.
+
+**(i) Unusual lexical correspondence tied to an argumentative function** — **ἀστρολογία / ἀστρολόγων** at 4.4; **ἐπεισοδιώδης**; **θιγγάνων / θιγόντι**.
+
+**(ii) Conceptual correspondence at a determinate point** — where what one passage leaves unspecified is what the other names — *ποία καὶ τίνων* at 4.2. And **uptake without the word**: Λ 7 has νόησις, νοῦς, νοητόν, νοητή, νοητοῦ; **the sequence at §3 contains no νο- form whatever**, yet *ἀρχὴ γὰρ ἡ νόησις* is what the limit at 4.6 turns.
+
+**(iii) Substitution within a shared field** — ὀρεκτόν, ὀρεγόμεθα in Λ; ὄρεξις, ὄρεξιν, ὀρέξεις in Θ, with **ἔφεσις, ἐφέσεως, ἐφετικά** added.
+
+**(iv) Shared roots and ordinary philosophical vocabulary** — ἀρχή/ἀρχήν, ἄριστον/ἀρίστην, οὐσία/οὐσίαν, the κιν- root, and the exact recurrences ἐνέργειαν, κινούμενα, πρώτη, πρῶτον. These establish nothing by themselves. **They do the work of identifying which account is being totalled at 4.1 and how the questions that follow attach to it**, and that is where their weight lies.
+
+---
+
+## VII · Why this is read as textual dependence
+
+**No general criterion of textual contact is proposed here.** What follows is why, for these two passages, the relation displayed at §4 is read as dependence, and why it is read without a claim about direction.
+
+### 5.1 · What the shared subject would account for, and what it would not
+
+Both passages treat the first principles, motion and the heavens; both use ἀρχή, οὐσία, ἐνέργεια, κιν-; both hold that something unmoved moves as desired. **Those correspondences are what a common subject and a common tradition produce and are not evidence of anything further.** They are conceded, and nothing in §4 rests on them.
+
+What a common subject accounts for less readily is the conjunction at **4.4**. The subject *how many celestial motions are there* is available to anyone. What is not simply available is that, at one place:
+
+- the same object is named in the same phrase-shape — Λ *τὸ δὲ **πλῆθος** ἤδη **τῶν φορῶν***, Θ *τὸ δὲ κατὰ **τὸ πλῆθος τῶν σφαιρῶν***;
+- the same science is named — Λ *ἐκ τῆς **ἀστρολογίας*** as the source of the count, Θ *οὐ γὰρ ὅ γε **τῶν ἀστρολόγων*** as what will not serve;
+- and one passage supplies the count with a qualification — *ἐννοίας χάριν*, *εὔλογον*, the necessity **declined** — while the other says the **cause** of that number requires a greater account.
+
+**A treatment of the subject need not name astronomy, need not supply a count, and need not qualify what it supplies. These passages do all three, at one place, in corresponding terms.**
+
+### 5.2 · Why direction is not inferred
+
+**The material does not fix one.** §4.9 sets out three loci where the argumentative functions differ — an arrangement against a difficulty about it, a necessity declined against a cause demanded, an assertion against a ranking — and each reads as well one way as the other. **Asymmetry of argumentative function does not fix an order of composition**: a question and an assertion have identifiable roles whether or not one knows which was written first.
+
+**And the relation does not require a direction to be stated.** What §4 displays is that determinate formulations in each passage stand in correspondence with operations in the other, at nodes the passages' own connectives order. That is a relation between the two, and it can be described, checked, and disputed without any account of how it came about.
+
+### 5.3 · What a rebuttal would consist in
+
+**A rebuttal of the relation would show that a correspondence at §4 fails on the Greek** — that *ἐκ τῆς ἀστρολογίας* does not govern the count in Λ 8, that *ἀφείσθω τοῖς ἰσχυροτέροις λέγειν* does not attach to it, that *τὸ πλῆθος τῶν σφαιρῶν* and *τὸ πλῆθος τῶν φορῶν* do not name the same object, that *τούτων* at 4.1 does not refer where 4.0 stands.
+
+**A claim that a treatment of this subject would naturally produce this conjunction at one place is a different thing.** It leaves the relation standing and proposes an account of its production. That account may be right; §6 names it as the further question. It is not a rebuttal of §4.
+
+### 5.4 · A check, and what it does not show
+
+The Theophrastan passage was compared with *Metaphysics* Α, Γ, Ζ, Θ and Μ for the three features of 4.4. **None of the five supplies a count of spheres or motions, and none declines a necessity.** An earlier version of this table recorded Α and Ζ as declining a necessity on the strength of *ἀφείσθω*; on inspection Α's sets the Pythagoreans aside — *περὶ μὲν οὖν τῶν Πυθαγορείων ἀφείσθω τὰ νῦν* — and Ζ's sets a sense of *part* aside, and neither declines anything. **Those entries are withdrawn.**
+
+What the check shows is that the features of 4.4 are, within the *Metaphysics*, found in Λ 8 and nowhere else. **That is already known and discriminates nothing**: a comparator that could test the conjunction would itself contain a numerical astronomical account, so that the qualification and the demand had something to distinguish. No such comparator is in the *Metaphysics*, and the check is recorded for completeness and not as evidence.
+
+---
+
+## VIII · What is established, and what is not
+
+**The correspondences differ in weight.**
+
+**Strongest — 4.4, the count.** Object, science, supplied number, qualification and shortfall converge at one place, in corresponding terms and a corresponding phrase-shape. This is the paper's centre.
+
+**Next — 4.3, the unity–plurality dilemma.** Λ proceeds from a combination the Theophrastan passage states as a difficulty. Whether that combination is unusual enough in the tradition to bear this weight is a question for a reader of the tradition and is left open.
+
+**Corroborative — 4.0–4.1, the boundary**, and its relation to what precedes it; **4.4b**, where both passages delimit astronomy's standing; **4.8**, the lexical contacts.
+
+**Weakest — 4.2.** Its functional correspondence is exact; its linguistic anchor sits at 4.0, one sentence earlier, and reaches 4.2 through the passage's own anaphora. **It corroborates, and is counted once.**
+
+**Downgraded pending a comparison not performed — 4.6.** If A, B and C are standard components of Aristotelian psychology and teleology, their presence here does not discriminate. That comparison is owed.
+
+### What the demonstration is, and what lies beyond it
+
+**The finding is the relation displayed at §4**: that the specified operations connect these particular materials, with the stated linguistic anchors and the stated ordering constraints. That is what is put to the reader and what a rebuttal must address — a correspondence that fails on the Greek, an anchor that does not hold, an ordering constraint the connectives do not fix.
+
+**Whether independent composition could have produced this relation is a further question, and it is not the condition for accepting the relation.** It concerns production, and the paper makes no claim about production. Nothing here discriminates direct from mediated contact, or either from a common source; nothing here needs to. **A reader who holds that two writers working the same problem could have arrived at §4 independently has not thereby shown that §4 fails.** They have proposed an account of how it came to hold.
+
+**Two comparisons are named and not performed**, and both bear on the further question and not on the relation. Whether A, B and C at 4.6 are available in Aristotelian doctrine elsewhere. And how often comparable conjunctions — a boundary, omitted dimensions, an argumentative reversal, a qualified numerical determination — arise between other passages in either corpus. Candidates for the second exist in *On Fire* §§6–9 and *Historia plantarum* I.1.
+
+---
+
+## IX · A note on the apparatus
+
+Van Raalte cites Λ five times within the chapters at issue, including 1076 a 1 — **ἐπεισοδιώδη** — each introduced as ***cp.*** The sigla records a comparison. Whether commentary prose has articulated a relation of the kind set out at §5 is a question for the literature and is not prejudged here.
+
+---
+
+## X · Verification, and what would defeat the demonstration
+
+**Verified against van Raalte's margins (pp. 36, 40, 46, 50), 8 September 2026:** 4 a 13-16 · 5 a 14-15 · 5 a 21-3 · 7 b 19-22 · 8 a 8-14.
+
+**Not yet verified**, and marked wherever used: the limits of the extract given as 5 a 1 – 5 b 13; the Λ loci given in the display headers; the locus of the contemplation passage. **A full bibliographical audit against the primary publications is owed**, and §1 and Works Cited are not to be relied on until it is discharged.
+
+**Editorial defects**, to be corrected, which do not defeat the demonstration: an incorrect locator where the quoted passage exists and bears the reading given; a page range; an unverified reference that proves right on checking.
+
+**Failures that would defeat it**: a passage materially misquoted; **ἐκ τῆς ἀστρολογίας** shown not to govern the count in Λ 8, or **ἀφείσθω τοῖς ἰσχυροτέροις λέγειν** shown not to attach to it; a description of the texts as non-dependent that accommodates the four items at §5; a showing that A and B at 4.6 are the ordinary content of the Λ passage rather than distinctive to the Theophrastan one; a showing that Isḥāq's readings dissolve one of the joins.
+
+---
+
+## Note
+
+This argument has been revised substantially in response to blind criticism, and several earlier formulations — a directional reading of the relation, a claim of reciprocal completion, and an extended treatment of common ancestry — were withdrawn in the course of it. A full record of the revisions is held with the working papers and is available on request.
+
+**A full bibliographical and textual audit against the primary editions is owed** and is itemised at §8. The manuscript should not be relied on for any citation until it is discharged.
+
+---
+
+[^1]: Rutten and Benzécri (*Cahiers de l'Analyse de Données* 14, 1990, 37–58) and Rutten (*Revue Philosophique de Louvain* 90, 1992, 486–496) offer a chapter-level comparative stylometry of the two works, reporting that *Met.* K 7 and K 10 lie closer to the Theophrastan text than to Aristotle's. Nothing here is stylometric and nothing bears on K; the studies are noted because any future distributional claim in this area must be made in their light.
+
+[^3]: The hypothesis is not addressed at length because it lies outside the paper's subject. Two things can be said briefly.
+
+    **A proposal about where the materials originated does not remove a relation observable between the surviving passages.** To contest the finding one must identify a correspondence at §4 that fails, or a transformation that does not hold. That is a different undertaking from proposing a source, and a common ancestor would tell against a claim of direct historical borrowing — which is not the claim made here.
+
+    **And naming an ancestor does not by itself account for the distribution.** *Both inherited something* leaves unexplained why an account and its adequacy conditions fall between the two texts as they do. An explanation would require **specified material together with specified operations** sufficient to generate the observed relation. It is not required that such a source contain both treatments verbatim or already arranged as they survive: a source could contain material from which the two could be produced. **What it must do is discriminate.** A reconstruction that assigns each of its features solely in order to reproduce the corresponding feature of the pair, and imposes no constraint beyond that, shows nothing about why it should be preferred to indefinitely many others — and it is that unconstrained form which the suggestion has so far taken.
+
+    The burden is specification. **A sufficiently specified source hypothesis would have consequences and could be assessed**; an indefinitely adjustable one has none and cannot be.
+
+[^2]: Ross and Fobes, *Theophrastus: Metaphysics* (Oxford, 1929), Introduction. The scholium reports the work absent from the lists of Hermippus and Andronicus and ascribed by Nicolaus; the title *τὰ μετὰ τὰ φυσικά* postdates Andronicus's edition of Aristotle. A sequence of attestations does not date the origin of an attribution, and the question is not pursued here.
+
+---
+
+## Appendix · Corpus counts
+
+**Descriptive, and not offered as statistical evidence.** No normalisation, expected frequency or contextual probability is computed; raw stem counts across corpora of different size do not show that a shared occurrence is unlikely under common doctrine.
+
+**Corpus.** Aristotle: 55 files, 1,184,202 tokens, from canonical-greekLit (10) and First1KGreek (45). Theophrastus: 17 files, 214,963 tokens, from First1KGreek. **These are the machine-readable texts available in those two collections and are not a complete census of what survives.** Search is by diacritic-stripped initial string on word tokens, final sigma normalised; forms are not lemmatised.
+
+| stem | Theophrastan corpus | of which in this work | Aristotelian corpus (per M) |
+|---|---:|---:|---:|
+| ἀστρολογ- | 3 | **3** | 35 (29.6) |
+| ἐπεισοδι- | 1 | **1** | 35 (29.6) |
+| θιγ- | 4 | 1 | 63 (53.2) |
+| ἐφετ- (Theophrastan only; see 4.7) | 1 | **1** | 13 (11.0) |
+
+**Reproduction requires the file list and the normalisation rule above; both are held with the working papers.**
+
+---
+
+## Works cited
+
+*[Full bibliographical audit against the primary publications owed; see §8.]*
+
+Jaulin, A., and D. Lefebvre, eds. *La Métaphysique de Théophraste: Principes et apories*. Leuven, 2015.
+
+Meister, S. *Theophrastus on First Principles*. Elements in Ancient Philosophy. Cambridge, 2026.
+
+Alon, I. *Jerusalem Studies in Arabic and Islam* 6 (1985): 163–217. · Crubellier, M. *Revue d'Histoire des Textes* 22 (1992): 19–45. · Devereux, D. In Fortenbaugh and Sharples, eds., *Theophrastean Studies*, RUSCH III (New Brunswick, 1988), 167–188. · Ellis, J. *ibid.*, 216–223. · Festugière, A.-J. *Revue Néoscolastique de Philosophie* (1931): 40–49. · Fortenbaugh, Huby, Sharples and Gutas, eds. *Theophrastus of Eresus*, 2 vols. (Leiden, 1992). · Frede, D. *Phronesis* 26 (1971): 65–79. · Gutas, D. *Theophrastus, On First Principles*, Philosophia Antiqua 119 (Leiden, 2010). · Hecquet-Devienne, M. *Harvard Studies in Classical Philology* 102 (2004): 171–189. · Krämer, H.-J. In *Zetesis* (Antwerp–Utrecht, 1973), 206–214. · Laks, A., and G. W. Most. *Théophraste: Métaphysique* (Paris, 1993). · Laks, Most and Rudolph. In *Theophrastean Studies*, 224–256. · Lennox, J. G. In *Theophrastus of Eresus: On His Life and Work*, RUSCH II (1985), 143–163. · Margoliouth, D. S. *Journal of the Royal Asiatic Society* (1892): 187–252. · Most, G. W. *Revue d'Histoire des Textes* 18 (1988): 169–200. · Raalte, M. van. In *Theophrastean Studies*, 189–215; and *Theophrastus: Metaphysics*, Mnemosyne Suppl. 123 (Leiden, 1993). · Repici, L. *Archiv für Geschichte der Philosophie* 72 (1990): 182–213. · Ross, W. D. *Aristotle's Metaphysics*, 2 vols. (Oxford, 1924). · Ross and Fobes. *Theophrastus: Metaphysics* (Oxford, 1929). · Rutten, C. *Revue Philosophique de Louvain* 90 (1992): 486–496. · Rutten and Benzécri. *Cahiers de l'Analyse de Données* 14 (1990): 37–58. · Theiler, W. *Museum Helveticum* 15 (1958): 85–105. · Usener, H. *Theophrasti De prima philosophia libellus* (Bonn, 1890). · Yartz, F. J. *Ancient World* 29 (1998): 151–160.
 
