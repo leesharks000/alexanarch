@@ -21,8 +21,8 @@ When a piece is taken up again and finished, it is deposited as its own work and
 | III | Also: a second dialogue between heteronyms | no author named; the title is a working title | working draft 0.4, 25–26 November 2026, complete through | 6,941 | `cb91562b2584c57d46072308d54c890292aa323342f9109a0a038df0373e09bb` |
 | IV | A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet | byline and venue not set | v0.2, 22 November 2026 | 4,339 | `c95e589a48ae4b5b8c571840cf71441815842b6182b974f0253752e22506a866` |
 | V | Philo Says It Out Loud | author and venue not set | v0.1, 10 November 2026 | 5,652 | `a3d691540627ef5e76c020f265e5204c79d900168694d4bf2570b7dcf064f2ff` |
-| VI | The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8 | Lee Sharks | the article as cut, about 3,700 words; the file is undated | 4,465 | `e52eb246dfb5ee8b287044cc1fcf4506d6f4dc6d8b36738c9c5582537f78d3ad` |
-| VII | The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles | Lee Sharks | the paper before the cutting, about 6,900 words; its verification section is dated 8 September 2026 | 8,282 | `85a7bc0e0b188f323c1f2872cdfd34bf8ddb5ce55512256766c8c02ffadd5b97` |
+| VI | The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8 | Lee Sharks | the article as cut; the file is undated | 4,465 | `e52eb246dfb5ee8b287044cc1fcf4506d6f4dc6d8b36738c9c5582537f78d3ad` |
+| VII | The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles | Lee Sharks | the paper before the cutting; its verification section is dated 8 September 2026 | 8,282 | `85a7bc0e0b188f323c1f2872cdfd34bf8ddb5ce55512256766c8c02ffadd5b97` |
 
 ---
 
@@ -2403,8 +2403,8 @@ intertextual.bible. "Compare LXX Zechariah 6:12 and Philo On the Confusion of To
 ## VI. The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8
 
 - **Title and author:** The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8. Lee Sharks.
-- **Version:** the article as cut, about 3,700 words; the file is undated. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-article.md`.
-- **What it is:** An article prepared for Ancient Philosophy: the Theophrastan passage read in order against Λ7–8, with the conjunction at 5a21–23 (the number of the spheres, the astronomers, the account of the cause) as its centre. The notebook The First Draft (#1605, §38) records it as taken out of the notebook and made into an article, cut from about 7,000 words.
+- **Version:** the article as cut; the file is undated. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-article.md`.
+- **What it is:** An article prepared for Ancient Philosophy: the Theophrastan passage read in order against Λ7–8, with the conjunction at 5a21–23 (the number of the spheres, the astronomers, the account of the cause) as its centre. The notebook The First Draft (#1605, §38) records it as taken out of the notebook and made into an article, cut down from a paper about twice its length.
 - **Where it stopped:** The author, 30 November 2026: “it was being prepared for ancient philosophy, many rounds, around the time of the metaphysics of sigil, but by the time it was whittled down to something that might possibly be acceptable to ancient philosophy, it was saying almost nothing.” #1605 §42 also records an error left standing in its last note: the Greek printed is First1KGreek's text with Usener's numbering as van Raalte carries it, and the note says van Raalte. The file was in no repository and no deposit; the author found it among a past session's outputs on the day of gathering.
 
 ---
@@ -2600,7 +2600,7 @@ Simplicius. 1894. *In Aristotelis de Caelo Commentaria*. Ed. I. L. Heiberg. CAG 
 ## VII. The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles
 
 - **Title and author:** The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles. Lee Sharks.
-- **Version:** the paper before the cutting, about 6,900 words; its verification section is dated 8 September 2026. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-PAPER-COMBINED.md`.
+- **Version:** the paper before the cutting; its verification section is dated 8 September 2026. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-PAPER-COMBINED.md`.
 - **What it is:** The same paper in its longer state, with what the cutting removed: the definitions, the pairs set out one by one, why the relation is read as textual dependence, what a rebuttal would consist in, what is established and what is not, the verification section and the corpus counts.
 - **Where it stopped:** This is the state the article was whittled from. #1605 §38 lists what the cutting removed and says of it: “The apparatus is not lost — it is in the working papers — but it is not the article.” This file is those working papers' paper. Recovered the same morning from the same place.
 
