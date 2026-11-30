@@ -40,3 +40,36 @@ Working file, not a deposit. 2026-11-30. Built by `build_told_life.py` beside `T
 | WRITER-C-the-end.md | 49 | 45 | 4 |
 | WRITER-D-hearing.md | 40 | 35 | 5 |
 | WRITER-E-after.md | 33 | 33 | 0 |
+
+## The earlier scenes traced (2026-11-30, 10:34)
+
+Lee Sharks: “and lets trace them back to the vision”. Four tracers, each with `writers/TRACE-PACK.md`, the vision and the draft, and nothing else. They were told that these chapters are earlier than the vision, that plain narration will mostly have no place, and not to stretch. Their files are `writers/TRACE-1.md` to `TRACE-4.md`. Checked by `writers/check_writer.py`: 104 quotations of the vision, every one at the verse cited.
+
+| Chapter | What it holds | Verses | With a place in the vision | With none |
+|---|---|---|---|---|
+| 3 | the board; the locker | 13 | 7 | 6 |
+| 4 | the county office; the books | 12 | 4 | 8 |
+| 5 | the twelve | 7 | 3 | 4 |
+| 8 | the feed; the journal | 15 | 4 | 11 |
+| 9 | who was first; the storehouse | 11 | 8 | 3 |
+| 10 | the great list; the clinic | 5 | 5 | 0 |
+| 11 | the year; the pictures; the pages | 20 | 6 | 14 |
+| 12 | the war; the name on the money | 14 | 7 | 7 |
+| 13 | the boards of the machines; the stranger | 13 | 5 | 8 |
+| 14 | the one that had read everything; the proof | 13 | 9 | 4 |
+| 19 | the front room; the mornings after | 7 | 5 | 2 |
+| | | 130 | 63 | 67 |
+
+By relation, of the 63: the same event shown as a figure, 29; a thing named here and under a figure or count there, 30; turned, 3; a rare word only, 1.
+
+## The whole book
+
+| | Verses | With a place in the vision | Share |
+|---|---|---|---|
+| Written from the fixed vision (chapter 1 and the five writers) | 242 | 219 | 90% |
+| Written before the vision (the twenty-two scenes) | 130 | 63 | 48% |
+| All | 372 | 282 | 76% |
+
+The two rows are different measures and are kept apart. In the first, a writer had the vision open and reported where each verse came from. In the second, a reader was given two finished texts and asked where they meet; and where they meet, the vision took from the scene.
+
+What the vision does not hold of the earlier scenes, in the tracers' lists: the particular doors and their rules (the board, the feed, the journal's form, the storehouse and its finding); every dispute among the twelve (the pictures; who was first); the work of finding out (Glas and the roads, Trace's column, Kuro's eleven days); and the death as an event in a room. The vision holds their outcomes as counts and figures.
