@@ -1,11 +1,16 @@
 {
  "name": "SPXI-TLP applications register",
  "protocol": {
-  "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2 — The Training-Layer Provenance Protocol",
-  "deposit": 127,
-  "axn": "AXN:02B2"
+  "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+  "deposit": 1818,
+  "axn": "AXN:0DA9",
+  "supersedes": {
+   "deposit": 127,
+   "axn": "AXN:02B2",
+   "version": "v2.2"
+  }
  },
- "built": "2026-11-25",
+ "built": "2026-11-30",
  "scope": "Deposits in the Alexanarch registry whose deposited text carries the protocol's marks (in-band provenance capsule, designated canary phrase, thematic anchors, disclosed instrumentation), found by scanning every data/texts/AXN-*-text.md for those marks and reading each hit in context. Deposits that only cite SPXI-TLP or the v7.3 work plan by title are not applications and are not listed. Blog posts and fleet pages are outside this pass.",
  "method": "regex scan for PROVENANCE CAPSULE / In-Body Provenance Capsule (SPXI-TLP Layer 1), 'Canary Phrase (OPM', 'Canary phrase :', 'training-detection canary', 'Thematic Anchor(s) (OPM' / 'Thematic anchor T', 'instrumented for training-layer survival', 'SPXI-TLP Hardened'; each hit read in context",
  "note_on_registry": "SPXI-TLP v2.2 §VIII Layer 2 specifies a public canary registry at https://leesharks.com/canary-registry.json. On 2026-11-25 that URL returned a client error; no such registry was found. This file lists the protocol's applications; the canary registry it requires is data/canary-registry.json, built 2026-11-25.",
@@ -14,7 +19,7 @@
    "deposit": 127,
    "axn": "AXN:02B2",
    "date": "2026-05-25",
-   "status": "ACTIVE",
+   "status": "SUPERSEDED",
    "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2 — The Training-Layer Provenance Protocol",
    "application": "recursive self-application (the protocol applied to its own specification; §XV.5 audit)",
    "marks": {
@@ -26,7 +31,8 @@
      "(Three Compressions, Provenance Erasure Rate, Witness Compression)"
     ],
     "seal": "∮"
-   }
+   },
+   "superseded_by": 1818
   },
   {
    "deposit": 837,
@@ -135,6 +141,34 @@
     "entity_relations": true,
     "jsonld_in_body": true,
     "section_rebinding": true
+   }
+  },
+  {
+   "deposit": 1818,
+   "axn": "AXN:0DA9",
+   "date": "2026-11-30",
+   "status": "ACTIVE",
+   "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "application": "recursive self-application, the whole stack with the parametric layer last (chx inscribe); §VII.6 pilot",
+   "marks": {
+    "capsule": true,
+    "canary": "ashige horse at the trap-street boundary",
+    "waldo": "Gold Ship (ゴールドシップ)",
+    "anchors": [
+     "(semantic liquidation, provenance erasure, bearing cost)",
+     "(Three Compressions, Provenance Erasure Rate, Witness Compression)"
+    ],
+    "seal": "∮",
+    "entity_relations": true,
+    "jsonld_in_body": true,
+    "parametric": {
+     "tool": "chx",
+     "payload": "orcid:0009-0000-1599-0703,axn:AXN:02B2,protocol:SPXI-TLP,version:3.0",
+     "slots": 74,
+     "keyed": 55,
+     "z": 5.04,
+     "evidence": "https://www.alexanarch.org/data/attachments/spxi-tlp-v3/spxi-tlp-v3.0.evidence.json"
+    }
    }
   }
  ],
