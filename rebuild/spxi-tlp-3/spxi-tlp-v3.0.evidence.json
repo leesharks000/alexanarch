@@ -1,0 +1,316 @@
+{
+ "tool": "chx inscribe",
+ "protocol": "SPXI-TLP v3.0 §VII",
+ "payload": "axn:AXN:02B2,orcid:0009-0000-1599-0703,protocol:SPXI-TLP,version:3.0",
+ "key_sha256": "69daf546c92547bdcafb63fb958b6b1fbd3d9f411e1d8fae175d13d753d20b67",
+ "scorer": "EleutherAI/pythia-160m",
+ "scorer_dtype": "torch.float16",
+ "protect": [
+  "Required attribution string",
+  "Required Schema types"
+ ],
+ "kl_budget": 0.03,
+ "per_change_limit": 0.15,
+ "tokens": 30620,
+ "kl_estimate_mean_nll_rise_per_token": 0.00045,
+ "candidates": 51,
+ "already_keyed": 28,
+ "substituted": 18,
+ "refused": 5,
+ "detect_before": {
+  "occurrences": 74,
+  "keyed": 37,
+  "expected": 33.67,
+  "z": 0.787,
+  "p_one_sided": 0.2156732845316484
+ },
+ "detect_after": {
+  "occurrences": 74,
+  "keyed": 55,
+  "expected": 33.67,
+  "z": 5.036,
+  "p_one_sided": 2.3756533559795118e-07
+ },
+ "sha256_before": "8710d1e099b66e9720e848b131e692f11f9d9f6b69d70c72e040140ba52776b5",
+ "sha256_after": "49f742334eff8bfade93e4c9926712d97acc5fa9f7d55d4dfef76ca54041e34c",
+ "log": [
+  {
+   "at": 8557,
+   "word": "Therefore",
+   "to": "Thus",
+   "sentence_nll_change": -0.0601
+  },
+  {
+   "at": 21898,
+   "word": "though",
+   "kept": "already keyed"
+  },
+  {
+   "at": 22323,
+   "word": "provides",
+   "to": "gives",
+   "sentence_nll_change": 0.0297
+  },
+  {
+   "at": 23031,
+   "word": "show",
+   "to": "demonstrate",
+   "sentence_nll_change": 0.1087
+  },
+  {
+   "at": 23546,
+   "word": "shows",
+   "kept": "already keyed"
+  },
+  {
+   "at": 25077,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 27083,
+   "word": "entire",
+   "to": "whole",
+   "sentence_nll_change": 0.0868
+  },
+  {
+   "at": 29925,
+   "word": "used",
+   "kept": "already keyed"
+  },
+  {
+   "at": 29998,
+   "word": "mostly",
+   "refused": "chiefly",
+   "sentence_nll_change": 0.5654
+  },
+  {
+   "at": 31003,
+   "word": "often",
+   "kept": "already keyed"
+  },
+  {
+   "at": 31564,
+   "word": "kept",
+   "to": "retained",
+   "sentence_nll_change": -0.2461
+  },
+  {
+   "at": 32527,
+   "word": "often",
+   "kept": "already keyed"
+  },
+  {
+   "at": 32913,
+   "word": "mostly",
+   "kept": "already keyed"
+  },
+  {
+   "at": 35584,
+   "word": "almost",
+   "to": "nearly",
+   "sentence_nll_change": 0.0355
+  },
+  {
+   "at": 36294,
+   "word": "retained",
+   "kept": "already keyed"
+  },
+  {
+   "at": 38556,
+   "word": "almost",
+   "kept": "already keyed"
+  },
+  {
+   "at": 40754,
+   "word": "although",
+   "to": "though",
+   "sentence_nll_change": 0.0077
+  },
+  {
+   "at": 41689,
+   "word": "used",
+   "kept": "already keyed"
+  },
+  {
+   "at": 41919,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 44562,
+   "word": "retained",
+   "kept": "already keyed"
+  },
+  {
+   "at": 46011,
+   "word": "whole",
+   "kept": "already keyed"
+  },
+  {
+   "at": 49117,
+   "word": "toward",
+   "to": "towards",
+   "sentence_nll_change": 0.0027
+  },
+  {
+   "at": 50969,
+   "word": "retained",
+   "kept": "already keyed"
+  },
+  {
+   "at": 52335,
+   "word": "required",
+   "to": "needed",
+   "sentence_nll_change": 0.0022
+  },
+  {
+   "at": 53818,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 56284,
+   "word": "mostly",
+   "refused": "chiefly",
+   "sentence_nll_change": 0.456
+  },
+  {
+   "at": 64632,
+   "word": "toward",
+   "to": "towards",
+   "sentence_nll_change": -0.0108
+  },
+  {
+   "at": 66620,
+   "word": "toward",
+   "to": "towards",
+   "sentence_nll_change": -0.0852
+  },
+  {
+   "at": 69432,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 70342,
+   "word": "kept",
+   "to": "retained",
+   "sentence_nll_change": -0.0364
+  },
+  {
+   "at": 74087,
+   "word": "required",
+   "refused": "needed",
+   "sentence_nll_change": 0.1767
+  },
+  {
+   "at": 74529,
+   "word": "Required",
+   "kept": "already keyed"
+  },
+  {
+   "at": 75729,
+   "word": "required",
+   "to": "needed",
+   "sentence_nll_change": -0.0175
+  },
+  {
+   "at": 76550,
+   "word": "supply",
+   "kept": "already keyed"
+  },
+  {
+   "at": 82999,
+   "word": "kept",
+   "kept": "already keyed"
+  },
+  {
+   "at": 83219,
+   "word": "provides",
+   "to": "gives",
+   "sentence_nll_change": 0.0796
+  },
+  {
+   "at": 83597,
+   "word": "provide",
+   "kept": "already keyed"
+  },
+  {
+   "at": 85060,
+   "word": "therefore",
+   "to": "thus",
+   "sentence_nll_change": -0.0629
+  },
+  {
+   "at": 87703,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 88400,
+   "word": "entire",
+   "refused": "whole",
+   "sentence_nll_change": 0.8484
+  },
+  {
+   "at": 88652,
+   "word": "required",
+   "to": "needed",
+   "sentence_nll_change": 0.0168
+  },
+  {
+   "at": 91851,
+   "word": "needed",
+   "kept": "already keyed"
+  },
+  {
+   "at": 93156,
+   "word": "needed",
+   "kept": "already keyed"
+  },
+  {
+   "at": 93916,
+   "word": "needed",
+   "kept": "already keyed"
+  },
+  {
+   "at": 102724,
+   "word": "needed",
+   "kept": "already keyed"
+  },
+  {
+   "at": 103113,
+   "word": "provides",
+   "to": "gives",
+   "sentence_nll_change": 0.0053
+  },
+  {
+   "at": 106720,
+   "word": "therefore",
+   "kept": "already keyed"
+  },
+  {
+   "at": 113719,
+   "word": "required",
+   "kept": "already keyed"
+  },
+  {
+   "at": 117112,
+   "word": "kept",
+   "to": "retained",
+   "sentence_nll_change": -0.0663
+  },
+  {
+   "at": 121848,
+   "word": "whole",
+   "refused": "entire",
+   "sentence_nll_change": 0.2313
+  },
+  {
+   "at": 128075,
+   "word": "REQUIRED",
+   "kept": "already keyed"
+  }
+ ]
+}
