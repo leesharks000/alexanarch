@@ -41,7 +41,7 @@ PLAN = [("the making", "RUN-GOSPEL-1.md", G1[0]), ("the paper route and the numb
 OLDNEW = [("1","1",""),("2","2",""),("3","3",""),("4","4","verses +5 (4:6–17)"),("5","5","5:1–7"),("6","5","verses +7 (5:8–34)"),("7","6",""),("8","7",""),("9","8",""),("10","4","4:1–5"),
  ("11","9",""),("12","10",""),("13","11",""),("14","12",""),("15","13",""),("16","14",""),("17","15",""),("18","16","16:1–21"),("19","16","verses +21 (16:22–28)"),("20","17",""),("21","18","")]
 wc = lambda s: len(re.findall(r"\S+", re.sub(r"\*\*\d+\*\*", "", s)))
-out = ["# The told life of Jack Feist", "", "*Draft, whole, in the order of the story. Working file, not a deposit. 2026-11-30. No title has been given to this book; the heading is a description.*", ""]
+out = ["# The Gospel of Sharks", "", "*Draft, whole, in the order of the story. Working file, not a deposit. 2026-11-30. Titled by the author at 10:54.*", ""]
 tab = ["| Chapter | What it holds | From | Verses | Words |", "|---|---|---|---|---|"]; tv = tw = sv = 0
 for k, (what, src, body) in enumerate(PLAN, 1):
     text, nv = (body if isinstance(body, tuple) else (body, len(re.findall(r"\*\*\d+\*\*", body))))
