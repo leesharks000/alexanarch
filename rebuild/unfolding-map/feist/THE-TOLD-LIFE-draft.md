@@ -1,6 +1,6 @@
-# The told life of Jack Feist
+# The Gospel of Sharks
 
-*Draft, whole, in the order of the story. Working file, not a deposit. 2026-11-30. No title has been given to this book; the heading is a description.*
+*Draft, whole, in the order of the story. Working file, not a deposit. 2026-11-30. Titled by the author at 10:54.*
 
 ## Chapter 1
 

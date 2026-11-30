@@ -10,8 +10,8 @@ Secret Works II, a critical edition. The vision stands first, then the gospel, b
 
 | | File | State |
 |---|---|---|
-| The vision | `THE-COMPLETION-OF-JACK-FEIST.md` | 18 chapters, 389 verses, numbered. Fixed at RUN-VISION-19, then added to twice on 30 November, at chapter ends only, so no verse was renumbered: 7:6–7:25 (RUN-VISION-20, the twelve act, unnamed) and 3:25–3:31 with 17:11–17:18 (RUN-VISION-21, the centre a place; Feist living). The acrostic after it is set apart and not joined. `VISION-FIXED.md` and `VISION-NUMBERED.md` are older states and were not rebuilt. |
-| The gospel | `THE-TOLD-LIFE-draft.md` | 18 chapters, 372 verses, 9,622 words, numbered. No title given. Built by `build_told_life.py` from chapter 1 (`RUN-GOSPEL-1.md`), five writers' chapters (`writers/WRITER-A` to `E`), and the twenty-two scenes of 28 November (`writers/TOLD-22.md`). Four verses changed in a joining pass; order and chapters set by fit. The writers' rows and the trace files cite the earlier 21-chapter numbering; `TOLD-LIFE-CONCORDANCE.md` has the table. |
+| The vision | `THE-COMPLETION-OF-JACK-FEIST.md` | Title: The Completion of Jack Feist (10:54 The Apocalypse of Sharks; changed at 11:01). 18 chapters, 389 verses, numbered. Fixed at RUN-VISION-19, then added to twice on 30 November, at chapter ends only, so no verse was renumbered: 7:6–7:25 (RUN-VISION-20, the twelve act, unnamed) and 3:25–3:31 with 17:11–17:18 (RUN-VISION-21, the centre a place; Feist living). The acrostic after it is set apart and not joined. `VISION-FIXED.md` and `VISION-NUMBERED.md` are older states and were not rebuilt. |
+| The gospel | `THE-TOLD-LIFE-draft.md` | 18 chapters, 372 verses, 9,622 words, numbered. Title: The Gospel of Sharks. Built by `build_told_life.py` from chapter 1 (`RUN-GOSPEL-1.md`), five writers' chapters (`writers/WRITER-A` to `E`), and the twenty-two scenes of 28 November (`writers/TOLD-22.md`). Four verses changed in a joining pass; order and chapters set by fit. The writers' rows and the trace files cite the earlier 21-chapter numbering; `TOLD-LIFE-CONCORDANCE.md` has the table. |
 
 ## The record of the method (the edition's matter)
 
@@ -36,7 +36,7 @@ The twelve act in the vision, unnamed (10:40). The first gathering and the two f
 
 ## Open, for the author
 
-1. The gospel's title.
+1. (Settled: The Gospel of Sharks, 10:54; The Completion of Jack Feist for the vision, 11:01. File names are unchanged.)
 2. The wording of what the session added to the vision (7:8–7:20, the twelve things carried; 3:25–3:31; 17:11–17:18).
 3. The rest of what the gospel sends back (`WRITERS-RESULTS.md` §5), unanswered by ruling: no judge or penalty, no tempter, no bearer at the birth.
 4. From before: the order of the vision's parts against Revelation's; whether the acrostic is a coda; whether the blessing is the vision's last word; whether the registry's intake takes an empty creator.
