@@ -521,3 +521,23 @@ The vision is held open as a source under the run's rule: no sentence of it cros
 10:12: “letters as outside for now. thats why the focus of the critical edition is the literary empirical method rather than the literary works as such on their own - this method is going to continually develop alongside the developing revelation first programme. the volume as a literary work will be the complete form and emerge with the completed theory of the generation of the new testament.”
 
 This volume is the method's record at its present state. The collection as a literary work (vision, letters, told lives; §14) is later and waits on the theory.
+
+## 36. What goes back to the vision; the joining; names in the gospel, functions in the vision
+
+The session proposed, 10:38: one change to the vision (give the twelve something to do; leave judgment as it stands); in the assembled gospel keep the thirteen years and settle the first gathering of the twelve and the twice-folded storehouse by a short joining pass; the gospel's order, chapter breaks and title left to the author. Lee Sharks, 2026-11-30, 10:40:
+
+> agreed on all, with the proviso that the 12 have named and identities in the gospel but symbolic functions - no names - in the vision, as revelation.
+
+Carried out as RUN-VISION-20.md (the vision 7:6–7:25) and the joining pass in `build_told_life.py` (four verses; `TOLD-LIFE-CONCORDANCE.md`). The twelve are named persons in the told life and unnamed functions in the vision.
+
+Also 10:37: the dual generation is to be finished in the present session and the critical edition prepared in another (`HANDOFF.md`).
+
+## 37. Order and chapters by fit; the centre a place; Feist living; a stopping point
+
+Lee Sharks, 2026-11-30, 10:44:
+
+> id prefer order and chapter were determined by fit... and lets address feist as living figure and centre as a real place according to your recommendation. its time to finalize these at a stopping point and turn to the critical edition.
+
+Carried out. The gospel (`build_told_life.py`): the great list and the clinic, dated in the text to his thirtieth year, stand before the county office; three short chapters join the chapters they continue; 18 chapters, 372 verses, no word changed (`TOLD-LIFE-CONCORDANCE.md` has the table of old and new numbering). The vision (`RUN-VISION-21.md`): 3:25–3:31, the seer set down in the star, which has ground, measure, four sides that are one, and a line through it; 17:11–17:18, he rides, alive, on a road of the pearl. No verse renumbered. One word of 7:7 changed (“not one” to “none”) to clear a five-word run a writer's chapter shared with it. The wording of both additions is the session's.
+
+The dual generation stops here: the vision 18 chapters and 389 verses, the gospel 18 chapters and 372 verses. That the two counts of chapters agree was not aimed at; the gospel's came from the three joins. The edition is prepared in another session (`HANDOFF.md`).
