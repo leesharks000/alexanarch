@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 606,
- "with_atom_set": 602,
+ "count": 607,
+ "with_atom_set": 603,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -197439,6 +197439,283 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-28",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-28"
+  },
+  {
+   "id": "TGT-dep-1815-the-first-draft",
+   "name": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Notebook': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1815,
+     "title_quote": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The First Draft",
+      "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-11-30",
+      "30 November 2026",
+      "November 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-11-30",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "§44's account fails if any of the ten sections is found seated in a deposit the searches missed, or if a result it lists as carried by no deposit is found in one. The appendix's figures cannot be confirmed from what the archive holds: the code for the runs of §§36–43 was looked for and not found, so each stands as a recorded figure until rerun, and a rerun on the seated texts that does not reproduce the ordering (operation above name on blind discovery; the fragment-into-Λ edge at or near the top of the directed uptake ranking; the one-hand controls recovered at the level reported) falsifies t",
+     "evidence": [
+      {
+       "record_quote": "§44's account fails if any of the ten sections is found seated in a deposit the searches missed, or if a result it lists as carried by no deposit is found in one.",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Notebook",
+     "evidence": [
+      {
+       "record_quote": "Notebook",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1605",
+      "The First Draft",
+      "#1594",
+      "#1593",
+      "Measuring the Operation, Not the Name",
+      "#1595",
+      "EA-CORPORA-14",
+      "#1596",
+      "The Metaphysics of Sigil I",
+      "#1597",
+      "The Metaphysics of Sigil II",
+      "#1602",
+      "Locating the Dependencies",
+      "#1581",
+      "Catalogues and Wills",
+      "#1583",
+      "Aristotelian or Theophrastan",
+      "#1590",
+      "The Ghost Catalogues",
+      "#1731",
+      "EA-CORPORA-32",
+      "#1733",
+      "Legitimately Many",
+      "#1754",
+      "Socrates as Orthonym",
+      "#1773",
+      "This Is Not Philosophy",
+      "#1614",
+      "The Transcript Is the Capture"
+     ],
+     "reference": "The First Draft (#1605), The First Draft (#1594), Measuring the Operation, Not the Name (#1593), EA-CORPORA-14 (#1595), The Metaphysics of Sigil I (#1596), The Metaphysics of Sigil II (#1597), Locating the Dependencies (#1602), Catalogues and Wills (#1581), Aristotelian or Theophrastan (#1583), The Ghost Catalogues (#1590), EA-CORPORA-32 (#1731), Legitimately Many (#1733), Socrates as Orthonym (#1754), This Is Not Philosophy (#1773), The Transcript Is the Capture (#1614)",
+     "evidence": [
+      {
+       "record_quote": "#1605",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "#1594",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "#1593",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "#1595",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "#1596",
+       "locus": "data/registry.json #1815"
+      },
+      {
+       "record_quote": "#1597",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1815",
+      "AXN:0DA2",
+      "deposit 1815",
+      "0DA2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DA2.UNCLASSIFIED.🔽↙️⏏️🀄🪧🌅",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.1",
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.1 (v1.0 whole, with §44 and Appendix A added; supersedes v1.0 FINAL, #1605)",
+       "locus": "data/registry.json #1815"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1815 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
   }
  ],
  "entity_pass": {
@@ -197888,6 +198165,14 @@
     "TGT-dep-1810-how-much-you-wanna-bet-the-value-of-a-recovery-f",
     "TGT-dep-1811-revelation-first-the-first-revelation",
     "TGT-dep-1812-how-to-write-matthew-from-revelation"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-11-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1815-the-first-draft"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
