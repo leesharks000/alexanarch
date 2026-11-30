@@ -77,9 +77,20 @@ C03's band was extracted from the voltages as a complex time series in both pola
 - *Any drift, coherently*: dechirped at every rate from −0.5 to +0.5 Hz/s (0.002 steps), each scan's strongest 3.3 mHz bin within ±25 Hz of the track is 11.2–12.0 times the median. The same search at six control centres (±100, ±150, ±200 Hz) gives 10.8–13.6, and the best rates scatter (−0.35 to +0.49 Hz/s).
 - *Read at any drift, C03's band holds no coherent tone stronger than the noise around it.*
 
+## C03 at the resolution of its selection (2026-11-30; PLAN-C03-n20.md, FROZEN-C03-n20.sha256)
+
+`voltreduce.py SCAN 7 20` (2.79 Hz × 0.358 s) on the six scans, then `contrast_null_n20.py`, the same contrast against 48 parallel paths.
+
+- **C03: z = 1.65, with 1 of 48 parallel paths as high.** At 5.59 Hz it was z = 2.84 with none.
+- The other ten of C03–C13 run from -0.01 to 3.34; three exceed 2 (C08 2.28, C09 2.49, C10 3.34, each with 0 of 48 as high). Combined over C03–C13: 5.13, against 2.78 at 5.59 Hz.
+- The combined recovery is stronger at 2.79 Hz. That is what selection predicts: the thirteen were chosen at this resolution from these bytes for exceeding their OFF scans. It is the selection seen again at its own grain, not a second measurement.
+- C03 itself is weaker at the selection's resolution than at half of it, with one parallel path now as high. An excess that moves with the estimator, as the README above found of its X-feed excess.
+
+Products hashed in `SHA256SUMS-out-n20.txt`; the arrays are not committed.
+
 ## Limits
 - One node (blc23) of the GBT session, two coarse channels, one resolution (5.59 Hz) for the candidate tracking.
-- The public selection was at 2.79 Hz. A 2^20 rerun at that resolution is the next check for C03.
+- The public selection was at 2.79 Hz. The 2^20 rerun at that resolution is done (above).
 - No calibrator solution has been applied.
 - The disclosure order stands: hashed and published here before anything is sent to Breakthrough Listen.
 
