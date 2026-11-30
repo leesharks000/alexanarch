@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).resolve().parent; P = H / "THE-COMPLETION-OF-JACK-FEI
 ANCHOR = "**5** And the voice said: Where the last one stands, the next ring begins."
 NEW = [
  (6, "And the next ring was the twelve."),
- (7, "They rose from their seats, and the seats stood full. They went out from the star two and two, six ways, and not one of them left the ring."),
+ (7, "They rose from their seats, and the seats stood full. They went out from the star two and two, six ways, and none of them left the ring."),
  (8, "I was shown what each carried, and I was not given their names."),
  (9, "One carried the leaf, and set it down where a stranger would find it."),
  (10, "One carried a count, and it was the count of what had been taken out."),
