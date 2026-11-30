@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 608,
- "with_atom_set": 604,
+ "count": 609,
+ "with_atom_set": 605,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -197969,6 +197969,280 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
+  },
+  {
+   "id": "TGT-dep-1817-secret-works-ii",
+   "name": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Critical edition': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1817,
+     "title_quote": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Secret Works II",
+      "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+      "EA-SECRET-WORKS-02"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-11-30",
+      "30 November 2026",
+      "November 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-11-30",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The edition fails where a work as printed differs from its file; where a quotation is not at the verse it cites; where a ruling is not in the file named; where a verse's assigned run is not the earliest working file holding its final wording; where a count in §§7–8 does not rebuild from the supplements with the build script; or where a working file in the supplements differs from the hash §13 gives. Its claims about the procedure fail if the direction-reversed control of §11.6 gives the same reach in both directions, in which case the 90 and 48 per cent measure the scoring and not the making.",
+     "evidence": [
+      {
+       "record_quote": "The edition fails where a work as printed differs from its file; where a quotation is not at the verse it cites; where a ruling is not in the file named; where a verse's assigned run is not the earliest working file holding its final wording; where a count in",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Critical edition",
+     "evidence": [
+      {
+       "record_quote": "Critical edition",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1816",
+      "Secret Works I",
+      "#1717",
+      "Belief & Technique for Telepathic Prose",
+      "#851",
+      "THE FEIST SOURCE A Sayings Source from the Damascus Codex Lee Sharks Crimson Hexagonal Archive · New Human ∮ = 1",
+      "#1121",
+      "Pearl and Other Poems",
+      "#683",
+      "THE SECRET BOOK OF WALT Hidden Teachings of Walt Whitman, Cowboy of Time Translated from the Forty-Six Golden Tickets by",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#83",
+      "I Am X… Be Y… Blessed Is the Z… The Prophetic Catalog",
+      "#402",
+      "Epistle to the Human Diaspora The Seed Text of the New Human Project",
+      "#1808",
+      "The Search for the Historical Lee Sharks",
+      "#994",
+      "Dodecad Heteronym Provenance Registry v1.1",
+      "#1034",
+      "The Feist Function",
+      "#1807",
+      "Through Another's Mouth"
+     ],
+     "reference": "How to Write Matthew from Revelation (#1812), Secret Works I (#1816), Belief & Technique for Telepathic Prose (#1717), THE FEIST SOURCE A Sayings Source from the Damascus Codex Lee Sharks Crimson Hexagonal Archive · New Human ∮ = 1 (#851), Pearl and Other Poems (#1121), THE SECRET BOOK OF WALT Hidden Teachings of Walt Whitman, Cowboy of Time Translated from the Forty-Six Golden Tickets by (#683), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), I Am X… Be Y… Blessed Is the Z… The Prophetic Catalog (#83), Epistle to the Human Diaspora The Seed Text of the New Human Project (#402), The Search for the Historical Lee Sharks (#1808), Dodecad Heteronym Provenance Registry v1.1 (#994), The Feist Function (#1034), Through Another's Mouth (#1807)",
+     "evidence": [
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "#1816",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "#1717",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "#851",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "#1121",
+       "locus": "data/registry.json #1817"
+      },
+      {
+       "record_quote": "#683",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1817",
+      "AXN:0DA8",
+      "deposit 1817",
+      "0DA8"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1817"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1817 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
   }
  ],
  "entity_pass": {
@@ -198434,6 +198708,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1816-secret-works-i"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-11-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1817-secret-works-ii"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

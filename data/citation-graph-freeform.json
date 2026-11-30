@@ -3,8 +3,8 @@
  "@type": "Dataset",
  "name": "Alexanarch Freeform Citation Graph (Stage C heuristic layer)",
  "description": "Edges from freeform reference-section and TANG-body entries, parsed in-session (heuristic bulk pass; refinement retypes relations and settles ontic status). Separate from the mechanical external graph so each regenerates independently.",
- "dateModified": "2026-11-30T14:58:35Z",
- "total_edges": 8936,
+ "dateModified": "2026-11-30T17:03:38Z",
+ "total_edges": 8939,
  "edges": [
   {
    "source_deposit": 217,
@@ -166465,6 +166465,51 @@
    "venue": "Cambridge",
    "year": "2026",
    "confidence": 0.95
+  },
+  {
+   "source_deposit": 1817,
+   "source_axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐",
+   "target_bibkey": "bib:856d892de282",
+   "via": "refsec_entry",
+   "locus": "refsec",
+   "relation": "cites",
+   "ontic_status": "unverified",
+   "raw": "*The sources of the two works, as the edition (ed. Lee Sharks, 2026) records their admission.*",
+   "authors": null,
+   "title": "The sources of the two works, as the edition (ed. Lee Sharks, 2026) records their admission.",
+   "venue": null,
+   "year": "2026",
+   "confidence": 0.75
+  },
+  {
+   "source_deposit": 1817,
+   "source_axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐",
+   "target_bibkey": "bib:20f56b6cf27a",
+   "via": "refsec_entry",
+   "locus": "refsec",
+   "relation": "cites",
+   "ontic_status": "unverified",
+   "raw": "| Source | Record | Place | Admitted | What it gave, at the verse | |---|---|---|---|---| | Pearl and Other Poems (2014) | #1121, AXN:0472 | the vision (Revelation) | 16:35 | the pearl in the ribs: “I put it there for you, on purpose.” (*Completion* 2:9), from Pearl l. 1326; the man-sized red book a",
+   "authors": null,
+   "title": "I put it there for you, on purpose",
+   "venue": "Completion",
+   "year": "2014",
+   "confidence": 0.8
+  },
+  {
+   "source_deposit": 1817,
+   "source_axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐",
+   "target_bibkey": "bib:981152f57a57",
+   "via": "refsec_entry",
+   "locus": "refsec",
+   "relation": "cites",
+   "ontic_status": "unverified",
+   "raw": "| *Completion* | Source | What crossed | |---|---|---| | 2:9, “A voice said: I put it there for you, on purpose.” | Pearl l. 1326–1327, “I put / it there for you, on purpose, so that you could find / and sell it.” | the clause, kept; the purpose clause let go (R3) | | 4:26–27, “Do you not know your ",
+   "authors": null,
+   "title": "A voice said: I put it there for you, on purpose",
+   "venue": "Completion",
+   "year": null,
+   "confidence": 0.7
   }
  ]
 }
