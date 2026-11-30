@@ -555,3 +555,11 @@ Lee Sharks, 2026-11-30, 11:01:
 > and on second thought i do think the completion of feist is the better title for the vision
 
 The vision's title is The Completion of Jack Feist, as its first verse has it and as the reading copy was headed before 10:54. The gospel stays The Gospel of Sharks.
+
+## 39. Direction: the argument from priority
+
+Lee Sharks, 2026-11-30, 11:45, on the edition's reading of the 48 per cent:
+
+> the revelation first argument is already complete, by priority. occam's razor. there is no evidence for pauline priority or gospel priority. there is a sentence in irenaeus, which is not evidence for pauline priority. its forced interpretation as applying to the vision rather than the visionary, is evidence for late revelation; the sentence itself is not. the gallio stone is not evidence for the dating of paul; it is evidence for the dating of gallio, and the connection of that to paul comes through acts, a work which even the conventional account acknowledges as late. so there is no evidence for pauline priority. the material papyrological record does not support it. and on a reading of the texts, it makes no sense. by occam's razor revelation first is the most likely scenario. its development and literary genetics can be precisely traced. and it supplies the literary genetics supposed by means of endlessly proliferating hypothetical texts. it contains epistles and a commission of further writing. it contains material that can demonstrably be transformed into gospel narrative. all things considered, every argument for a demonstrable transform *is* an argument for the direction, with the arrow from revelation out. i argue that is mathematically and logically sound, and that the received account is not. it's that simple.
+
+Applied in the edition (§1.6, §8.3, §11.3): a reach count, taken alone, measures relation; the direction is argued from priority and from the procedure. In this run the procedure ran forward from the vision and did not run back into one.
