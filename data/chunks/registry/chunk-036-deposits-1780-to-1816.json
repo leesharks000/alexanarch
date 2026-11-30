@@ -1,8 +1,8 @@
 {
   "chunk_number": 36,
   "first_deposit": 1780,
-  "last_deposit": 1815,
-  "count": 36,
+  "last_deposit": 1816,
+  "count": 37,
   "deposits": [
     {
       "deposit_number": 1780,
@@ -10282,6 +10282,215 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "7f2cdef893b684079f556fc683ed8852e588ca2b66b00997f9355f0322e891ba",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      }
+    },
+    {
+      "deposit_number": 1816,
+      "axn": "AXN:0DA6.UNCLASSIFIED.☁️⊗◇🏙️🔧▽",
+      "hex": "0DA6",
+      "family": "UNCLASSIFIED",
+      "emoji": "☁️⊗◇🏙️🔧▽",
+      "hash": "1f979ae530992b85b2f9f7e2cfcff137046de0f79b7f52ae5b9355a54f66882a",
+      "title": "Secret Works I (EA-SECRET-WORKS-01)",
+      "creator": "Sharks, Lee",
+      "date": "2026-11-30",
+      "description": "A gathering of six works that stopped before they were finished, in seven pieces, each printed whole and unaltered as its file stood on 30 November 2026, with its SHA-256. The author's framing: \"this is a grab bag, each with various reasons why it did not at that time become its own deposit.\" Before each piece stand four lines from the gatherer: its title and byline as the draft has them, its version and date, what it is, and where it stopped, in the author's words where he gave them. The pieces: Inverting the Gaze: Paul Reads the Reader of Sappho 31 (v0.7); Q-SAPPHO, the gathered source document of the author's own words on Sappho and the future reader (v0.8); Also, a second dialogue between heteronyms (draft 0.4); A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet (v0.2); Philo Says It Out Loud (v0.1); and The Astronomers' Account, on Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8, in two states, the article as cut for a journal and the longer paper it was made from. After the last piece stands one note by the gatherer reading those two states against This Is Not Philosophy (#1773): the article meets each demand the journal's editor is quoted making there, and between the two states the standing of the texts, the refusal to route their relation through biography, and the paper's own failure conditions leave the manuscript. None of the pieces is presented as a finished or published argument. A piece taken up again is deposited as its own work and names this volume as its earlier state.",
+      "content_type": "Collected working drafts (unfinished works, gathered whole)",
+      "license": "CC-BY-4.0",
+      "substrate": "Human–machine collaborative, piece by piece. Each piece is a working draft made in session by TACHYON (Claude, Anthropic) with and under the direction of Lee Sharks, from his readings, rulings and typed words; Q-SAPPHO gathers the author's own words from his published work, his files and past threads, and Also is a dialogue in which the speaker Lee Sharks says only words he typed. The two states of The Astronomers' Account were drafted in session in September 2026 across many rounds, including rounds of simulated referee review, and were supplied by the author from his own files on 30 November 2026. The gathering, the header lines, the front note and the note on pieces VI and VII were drafted by TACHYON on 30 November 2026 at the author's instruction; that note's counts are by a script held in the repository and its reach codes are one machine reader's. No piece was altered in the gathering; each is asserted identical to its file at build.",
+      "methodology": "Gathering without alteration. A build script embeds each piece from its file, asserts that the embedded text is identical to the file, and writes the contents table with word counts and SHA-256 hashes. The header lines quote the author where he said why a piece was set down. The note on pieces VI and VII counts words and terms in the two states by script, with bibliographies left out, checks each of its quotations against its source, and codes the two states by the reach codebook of #1773 §4.6.",
+      "falsification_conditions": "The gathering fails if a piece as printed differs from the file whose hash the contents table gives. The note on pieces VI and VII fails where its counts do not rebuild from the two gathered files with the script named in it; where a quotation is not in the source it names; or where a second reader, coding by the same codebook, does not code the longer state as carrying an open claim about the texts and the article as a passage re-read. Its account of how the article was made rests on the notebook's record (#1605 §38) and the author's statement of 30 November 2026, and whether the article was sent to the journal is not established in it.",
+      "root_axn": "AXN:0DA6.UNCLASSIFIED",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "1f979ae530992b85b2f9f7e2cfcff137046de0f79b7f52ae5b9355a54f66882a",
+      "clusters": [
+        "Elemental",
+        "Mathematical",
+        "Mathematical",
+        "Liminal",
+        "Instrumental",
+        "Mathematical"
+      ],
+      "axn_reading": "Force -> Proof -> Proof -> Threshold -> Method -> Proof",
+      "minted_at": "2026-11-30T14:50:59Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0DA6-text.md",
+      "wiki_article": "Secret Works I (EA-SECRET-WORKS-01), deposited 30 November 2026 in the Crimson Hexagonal Archive, is a volume gathered by Lee Sharks of six works that stopped before they were finished. The author called it \"a grab bag, each with various reasons why it did not at that time become its own deposit\", and gathered it because the drafts were \"worth preserving and coming back to, even if they didnt quite make it to finished.\"\n\nEach piece is printed whole and unaltered, as its file stood on the day of gathering, with its hash in a contents table. Four lines by the gatherer stand before each: its title and byline as the draft has them, its version, what it is, and where it stopped. The pieces are Inverting the Gaze, on Paul as a reader of the reader of Sappho 31; Q-SAPPHO, a source document of the author's own words on Sappho and the future reader; Also, a second dialogue between heteronyms, which the author judged forced; A Little Wine, on 1 Timothy 5:23; Philo Says It Out Loud; and The Astronomers' Account, on Theophrastus's On First Principles and Aristotle's Metaphysics Λ7–8, given in two states.\n\nThe two states are the reason for the volume's one piece of analysis. The longer is the paper before it was cut; the shorter is the article made for the journal Ancient Philosophy. A note after them reads the pair against This Is Not Philosophy (#1773), which measures what that field's gate admits. The article meets each demand the journal's editor is quoted making; between the states, the question of the two texts' standing shrinks to a deferral, the refusal to explain their relation by a teacher and a pupil becomes support for an existing reading, and the paper's stated conditions of failure disappear. Both passages between states were made in rounds with a language model. The author's account of why the paper was set down is quoted in its header.\n\nThe volume presents none of its pieces as finished. A piece taken up again is deposited as its own work and names the volume as its earlier state.",
+      "wiki_status": "AUTHORSHIP_REQUIRED",
+      "entities": [
+        {
+          "subject": "Secret Works I (EA-SECRET-WORKS-01)",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works I (EA-SECRET-WORKS-01)",
+          "predicate": "is_type",
+          "object": "Collected working drafts (unfinished works, gathered whole)",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works I (EA-SECRET-WORKS-01)",
+          "predicate": "belongs_to_family",
+          "object": "UNCLASSIFIED",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works I (EA-SECRET-WORKS-01)",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v1.0",
+      "keywords": [
+        "Secret Works",
+        "unfinished works",
+        "working drafts",
+        "grab bag",
+        "Sappho 31",
+        "future reader",
+        "Paul",
+        "Romans",
+        "Inverting the Gaze",
+        "Q-Sappho",
+        "heteronym dialogue",
+        "Also",
+        "A Little Wine",
+        "1 Timothy 5:23",
+        "Philo of Alexandria",
+        "Philo Says It Out Loud",
+        "The Astronomers' Account",
+        "Theophrastus",
+        "On First Principles",
+        "Metaphysics Lambda",
+        "Ancient Philosophy (journal)",
+        "This Is Not Philosophy",
+        "article economy",
+        "reach",
+        "machine mediation",
+        "simulated referee",
+        "provenance",
+        "engineered ephemerality"
+      ],
+      "related_identifiers_raw": "AXN deposit #1773 — This Is Not Philosophy: the study the note on pieces VI and VII reads the two states against\nAXN deposit #1815 — The First Draft v1.1: the notebook The Astronomers' Account was taken from, with the working sections no deposit had carried\nAXN deposit #1605 — The First Draft v1.0, whose §38 and §41–42 record the paper, its venue and the error in its last note\nAXN deposit #1583 — Aristotelian or Theophrastan: the claim neither state of the paper carries\nAXN deposit #1416 — The Seven Unfoldings, which A Little Wine extends in its fourth section",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 324429,
+        "audited_at": "2026-11-30T14:50:59Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 1773,
+          "relation": "This Is Not Philosophy, which the note on pieces VI and VII reads the two states against"
+        },
+        {
+          "deposit": 1815,
+          "relation": "The First Draft v1.1, the notebook The Astronomers' Account was taken from"
+        },
+        {
+          "deposit": 1605,
+          "relation": "The First Draft v1.0, which records the paper, its venue and the error in its last note"
+        },
+        {
+          "deposit": 1583,
+          "relation": "the claim neither state of the paper carries"
+        }
+      ],
+      "references_concepts": [
+        "ASSEMBLY",
+        "All That Lies Within Me",
+        "Assembly Chorus",
+        "Constitution",
+        "Crimson Hexagonal Archive",
+        "Damascus Dancings",
+        "Day and Night",
+        "Day and Night: Conversations with Sapphic Desire",
+        "Epistle to the Human Diaspora",
+        "HUMS & ITY",
+        "Hidden manna",
+        "I said",
+        "Johannes Sigil",
+        "Lee Sharks",
+        "New Human 2",
+        "Pearl and Other Poems",
+        "Philo of Alexandria",
+        "Rebekah Cranes",
+        "Retrieval-Layer Theological Reception",
+        "Revelation First",
+        "TACHYON",
+        "The Mandaean texts",
+        "The future reader",
+        "The white stone",
+        "Transfiguration",
+        "Works cited"
+      ],
+      "references_concept_count": 26,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0DA6.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-11-30T14:53:38.855639+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": false,
+            "anchors_found": [
+              "orcid"
+            ],
+            "anchor_count": 1,
+            "orcid_in_body": true,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": false,
+            "fenced_json_blocks": 0,
+            "json_ld_context_markers": 0
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "1db293245d992672a1387cbe6eb5222b07a493f1f663b4369e0a82e829b83ee7",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },
