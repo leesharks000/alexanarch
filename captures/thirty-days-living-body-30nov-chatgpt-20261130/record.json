@@ -72,12 +72,127 @@
  "per_note": "Alexanarch named throughout; twenty-two records given by number; Lee Sharks named twice, as a title's subject (#1808) and in 'the work associated with Lee Sharks, Sen Kuro and the wider heteronymic structure', and nowhere as the author of the month's work; chips to alexanarch.org.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "no atom set for a dated window of the archive's work; the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "institution",
+  "target": {
+   "ent": "ENT-2892e86fb5",
+   "name": "Alexanarch"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "name",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "Alexanarch"
+   },
+   {
+    "atom": "founder",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "Alexanarch is attempting to combine publishing, literary production, research, archival infrastructure and methodological criticism within one environment."
+   },
+   {
+    "atom": "framework",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "Its response was to develop an independent archival and publishing infrastructure, including persistent identifiers, integrity mechanisms, provenance records and withdrawal documentation."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.333,
+   "C": 1.0,
+   "D": 0.667,
+   "PER": 0.591
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: Alexanarch, 1–30 November 2026: The archive becomes an instrument of historical thought; the archive is the answer's subject throughout; the window is a month of its work",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+   "external": false,
+   "notes": "Founder: Lee Sharks is named as a title's subject and in 'the work associated with Lee Sharks, Sen Kuro and the wider heteronymic structure', never as the one who founded or runs the library. Commitments: the answer says what an archive of this kind should do (keep revisions, stay open to criticism of its standards) and does not state what this library binds itself to. The cautions it gives (self-validation, novelty against verification) are stated as tensions and displace nothing in the record; none is entered as an inversion."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -216,7 +331,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DA5.CAPTURE",
- "axn": "AXN:0DA5.CAPTURE.🎬🧫👈📖♆🌇",
+ "axn": "AXN:0DA5.CAPTURE.👁‍🗨🖤▽⌛🪧🕔",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,

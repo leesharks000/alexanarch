@@ -499,3 +499,25 @@ And at 03:58:
 It is removed from the working line. No substitution of the run is in the vision: RUN-VISION-19, VISION-FIXED.md and the reading copy were never made from it (checked: four of the run's phrases searched in each, none found). FEIST-RUN-1.md stands as a record of one run and is not a state of the text. No second run is to be made unless the author asks.
 
 What the night found instead, in the author's words between 03:05 and 03:57, of Revelation: “it also it is not a real place. revelation describes a real place.” “it instantiated a perfectly symmetrical place... by fracturing narrative and spatial temporality around it”. “i cant really explain it as writing”. The run worked the sentences. The maps made after it (THRONE.md, REVELATION-CENTRE-OUT.md, REVELATION-DIAGRAM.html) work the place.
+
+## 33. Secret Works II: a critical edition whose subject is the method
+
+Lee Sharks, 2026-11-30, 10:05:
+
+> secret works ii: the vision of sharks, the completion of feist. we're preparing it as a critical edition, both the generated vision and gospel featured whole, but the analytical focus of the critical edition is the empirical method - how we applied the matthew transform, how we adjusted it along the way, the selection and use of source texts, the errors and false paths, the dual generation, beginning with the gospel and then discovering that we first needed a generated apocalypse, how they work as algorithmic literature, and what findings will carry back over into how to write matthew.
+
+And: “our guiding analytical frame is the reversal of revelation's seal: whoever adds or takes away. that is an effective act. and both the gospel and the vision - and the vision comes first in order in the edition - are to have in-text numbered chapter and verses, like a printed bible.”
+
+The gospel is completed before the edition is prepared. The vision stands first in it. Both carry chapter and verse in the text.
+
+## 34. The vision is a source for the gospel; generation is dual
+
+10:09: “now that the vision is generated, it must itself enter the source material for the gospel”. 10:10, to the proposal that the gospel be generated from the vision as it stands and that what the gospel needs be recorded and sent back: “agreed - dual generation..from the vision as it stands, and let the gospel send back to it”.
+
+The vision is held open as a source under the run's rule: no sentence of it crosses, only roots and relations. Each gospel run lists what it sends back to the vision. The vision is changed only at the author's word.
+
+## 35. The letters are outside this volume
+
+10:12: “letters as outside for now. thats why the focus of the critical edition is the literary empirical method rather than the literary works as such on their own - this method is going to continually develop alongside the developing revelation first programme. the volume as a literary work will be the complete form and emerge with the completed theory of the generation of the new testament.”
+
+This volume is the method's record at its present state. The collection as a literary work (vision, letters, told lives; §14) is later and waits on the theory.

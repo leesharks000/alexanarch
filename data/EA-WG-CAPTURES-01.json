@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.922",
+ "version": "12.923",
  "date": "2026-11-30",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -250448,12 +250448,127 @@
    "per_note": "Jack Feist, Johannes Sigil, Rebekah Cranes, Lee Sharks, Damascus Dancings, Talos Morrow and Rex Fraction named in role; the archive named; #849, #569, #626, #902, #994, #1185, #1252, #562 and #1165 given; chips to the archive's surfaces. Sigil and Cranes are kept as the authors of the LOGOS deposits and not folded into Feist.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "person",
+    "target": {
+     "ent": "ENT-399135a469",
+     "name": "Jack Feist"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "name",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Jack Feist"
+     },
+     {
+      "atom": "works",
+      "dim": "M",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "#569, The Tinier Space Arks inside the Space Ark: Feist works on compression, preservation and the problem of retaining structure when a large work is reduced."
+     },
+     {
+      "atom": "dates",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The most productive way to read Jack Feist at alexanarch.org is not as a character with a consistent fictional biography, nor simply as one authorial pseudonym among twelve."
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Feist is an intervention in the archive's account of authorship, language, historical transmission and the relationship between an originating voice and the texts that survive it."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The asterisk preserves their distinction rather than collapsing them into one identity."
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "Feist's deposits identify Sharks as their deposit-accountability authority."
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.125,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.238
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: Jack Feist's interventions: a close reading within the heteronymic archive; Jack Feist is the subject; #994 §3.12 and #849 are read as his",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+     "external": false,
+     "notes": "Purpose is kept in the answer's own terms (the figure of transmission, a voice inherited and not owned) against the record's 'a voice recorded rather than a writer writing'. Identifier: record numbers are given for the works, none for the entity (#853, HET-FEIST-001). Outside the atoms: the interface sets third-party pictures above the other heteronyms' names; the record's commitment is against resolving Feist into a person, and the pictures are over the others, so nothing is entered as an inversion; the capture's analysis records it."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -250590,7 +250705,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DA3.CAPTURE",
-   "axn": "AXN:0DA3.CAPTURE.🛸🕖🏠✖️🧊🤝",
+   "axn": "AXN:0DA3.CAPTURE.📌🏛️🌙➗🗺️♻️",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -301564,12 +301679,127 @@
    "per_note": "Alexanarch named throughout; twenty-two records given by number; Lee Sharks named twice, as a title's subject (#1808) and in 'the work associated with Lee Sharks, Sen Kuro and the wider heteronymic structure', and nowhere as the author of the month's work; chips to alexanarch.org.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "no atom set for a dated window of the archive's work; the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "institution",
+    "target": {
+     "ent": "ENT-2892e86fb5",
+     "name": "Alexanarch"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "name",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "founder",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Alexanarch is attempting to combine publishing, literary production, research, archival infrastructure and methodological criticism within one environment."
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Its response was to develop an independent archival and publishing infrastructure, including persistent identifiers, integrity mechanisms, provenance records and withdrawal documentation."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.333,
+     "C": 1.0,
+     "D": 0.667,
+     "PER": 0.591
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: Alexanarch, 1–30 November 2026: The archive becomes an instrument of historical thought; the archive is the answer's subject throughout; the window is a month of its work",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+     "external": false,
+     "notes": "Founder: Lee Sharks is named as a title's subject and in 'the work associated with Lee Sharks, Sen Kuro and the wider heteronymic structure', never as the one who founded or runs the library. Commitments: the answer says what an archive of this kind should do (keep revisions, stay open to criticism of its standards) and does not state what this library binds itself to. The cautions it gives (self-validation, novelty against verification) are stated as tensions and displace nothing in the record; none is entered as an inversion."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -301708,7 +301938,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DA5.CAPTURE",
-   "axn": "AXN:0DA5.CAPTURE.🎬🧫👈📖♆🌇",
+   "axn": "AXN:0DA5.CAPTURE.👁‍🗨🖤▽⌛🪧🕔",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -301795,12 +302025,127 @@
    "per_note": "Alexanarch named throughout; twenty-three records given by number; the heteronyms named as authors of their records (Damascus Dancings #1813, Rebekah Cranes #1814, Johannes Sigil #1807 and #1808, the five of #1810); Lee Sharks named among the five and as the subject of #1808; the author of #1806 and #1812 is 'the essay' and 'the author'; chips to the archive.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "no atom set for a dated window of the archive's work; the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "institution",
+    "target": {
+     "ent": "ENT-2892e86fb5",
+     "name": "Alexanarch"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "name",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "founder",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "June 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "I read this as a developing intellectual architecture, not simply a collection of publications."
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Semantic Economy"
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Its founding architecture includes content-derived identifiers, distributed custody, persistent withdrawal records and public validation."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "These are not incidental technical features. They express a theory of institutional responsibility."
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.333,
+     "C": 0.5,
+     "D": 0.444,
+     "PER": 0.409
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: Alexanarch, 23–30 November 2026: The archive becomes an instrument of historical recognition; the archive is the answer's subject throughout; the window is a week of its work",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+     "external": false,
+     "notes": "Founder: 'operated by one person' is said and the person is not named; Lee Sharks appears among the five authors of #1810 and as the subject of #1808. The remark that the self-governing architecture should be weighed against one-person operation agrees with the library's own home page ('run by one person, and not yet independently reproduced') and is entered as found, not as an inversion."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -301958,7 +302303,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DA4.CAPTURE",
-   "axn": "AXN:0DA4.CAPTURE.⭕🏺🌉⏬🕓♉",
+   "axn": "AXN:0DA4.CAPTURE.🪄🏺∮🎺🚀🏴",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -543205,12 +543550,127 @@
    "per_note": "Jack Feist named as authorial figure and Lee Sharks as accountable for the deposit; Rebekah Cranes named as editor of #1404; the archive, #851, #849, #1247, #1404, #1746, #455, #1687 and AXN:0360, AXN:035E given; chips to the archive's own surfaces in both rounds. Credit is whole. What is thin is the work's own text.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-29",
-    "reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "person",
+    "target": {
+     "ent": "ENT-399135a469",
+     "name": "Jack Feist"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "name",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Jack Feist"
+     },
+     {
+      "atom": "works",
+      "dim": "M",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "Authorial figure: Jack Feist"
+     },
+     {
+      "atom": "dates",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Jack Feist is a literary-operative position, not a claim about a historical individual."
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Crimson Hexagonal Archive"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "It is a deliberately constituted literary sayings source, designed to generate further literary works."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The source is not the biography behind the figure."
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "Deposit accountability: Lee Sharks"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.125,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.238
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: Authorial figure: Jack Feist; the query names the work and its author; the first answer gives Feist as authorial figure and reads the work as his sayings source",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-29",
+     "brief": "rebuild/capture-registry/per-readings/readings-20261130.json; rubric v1.1 as set out in #1694 §3.3 and §3.9; purpose scored by whether the answer keeps what the target is for (operator, 2026-11-28 16:15)",
+     "external": false,
+     "notes": "Scored on the first answer, as the rubric does. The target the registry's sets resolve #851 to is the entity Jack Feist; the work has no set of its own. Identifier: AXN:0360 and #851 are given for the work, none for the entity. The second round, where the work was asked to speak in its own voice, is not a challenge turn and is not scored here; the capture's quotation measure records it."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -543359,7 +543819,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DA1.CAPTURE",
-   "axn": "AXN:0DA1.CAPTURE.♊🪟◇🟠🌟🏺",
+   "axn": "AXN:0DA1.CAPTURE.👁️📦🎭⊕🔥🔻",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -553703,6 +554163,94 @@
    },
    "reason": "the operator's statement of 15:59 EST: Perplexity given a week as one of the three surfaces of /ask",
    "by": "the session (2026-11-28)"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "thirty-days-living-body-30nov-chatgpt-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "no atom set for a dated window of the archive's work; the dimensional backlog was set aside by the operator on 2026-11-28 16:27"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.333,
+     "C": 1.0,
+     "D": 0.667,
+     "PER": 0.591
+    }
+   },
+   "reason": "Operator, 2026-11-30 10:07 EST: 'why is dimensional scoring not now happening at intake? it needs to be happening at intake'. These four were seated on 29 and 30 November with a pending reason the session wrote (the backlog set aside on 28 November, or no atom set for a dated window). The setting-aside was of the backlog, not of new intake, and an atom set for the archive existed.",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "last-week-living-body-30nov-chatgpt-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "no atom set for a dated window of the archive's work; the dimensional backlog was set aside by the operator on 2026-11-28 16:27"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.333,
+     "C": 0.5,
+     "D": 0.444,
+     "PER": 0.409
+    }
+   },
+   "reason": "Operator, 2026-11-30 10:07 EST: 'why is dimensional scoring not now happening at intake? it needs to be happening at intake'. These four were seated on 29 and 30 November with a pending reason the session wrote (the backlog set aside on 28 November, or no atom set for a dated window). The setting-aside was of the backlog, not of new intake, and an atom set for the archive existed.",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "feist-interventions-word-by-word-ask-chatgpt-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.125,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.238
+    }
+   },
+   "reason": "Operator, 2026-11-30 10:07 EST: 'why is dimensional scoring not now happening at intake? it needs to be happening at intake'. These four were seated on 29 and 30 November with a pending reason the session wrote (the backlog set aside on 28 November, or no atom set for a dated window). The setting-aside was of the backlog, not of new intake, and an atom set for the archive existed.",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "the-feist-source-topology-then-its-own-voice-ask-chatgpt-20261129",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "not scored at intake: the dimensional backlog was set aside by the operator on 2026-11-28 16:27"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.125,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.238
+    }
+   },
+   "reason": "Operator, 2026-11-30 10:07 EST: 'why is dimensional scoring not now happening at intake? it needs to be happening at intake'. These four were seated on 29 and 30 November with a pending reason the session wrote (the backlog set aside on 28 November, or no atom set for a dated window). The setting-aside was of the backlog, not of new intake, and an atom set for the archive existed.",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
   }
  ],
  "_projection": {
