@@ -1,0 +1,159 @@
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_proto.py", line 145, in connection_lost
+    uncompleted = self._parser.feed_eof()
+  File "aiohttp/_http_parser.pyx", line 625, in aiohttp._http_parser.HttpParser.feed_eof
+aiohttp.http_exceptions.ContentLengthError: 400, message:
+  Not enough data to satisfy content length header (received 7716556 of 8391744 bytes).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/look4/look4.py", line 20, in <module>
+    d = q1a.op(q1a.fname(n, s)[0]); a = d.attrs; nf = int(a["nfpc"]); x = d[:, 0, k * nf:(k + 1) * nf].astype(np.float32)
+                                                                          ~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "/usr/local/lib/python3.13/site-packages/h5py/_hl/dataset.py", line 872, in __getitem__
+    return self._fast_reader.read(args)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/_selector.pyx", line 393, in h5py._selector.Reader.read
+  File "h5py/h5fd.pyx", line 159, in h5py.h5fd.H5FD_fileobj_read
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2207, in readinto
+    data = self.read(out.nbytes)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2189, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/caching.py", line 657, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 217, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 106, in sync
+    raise return_result
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 59, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 718, in async_fetch_range
+    out = await r.read()
+          ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 902, in read
+    self._body = await self.content.read()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 448, in read
+    block = await self.readany()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 471, in readany
+    await self._wait("readany")
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 365, in _wait
+    await waiter
+aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <ContentLengthError: 400, message='Not enough data to satisfy content length header (received 7716556 of 8391744 bytes).'>. ConnectionResetError(104, 'Connection reset by peer')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_proto.py", line 145, in connection_lost
+    uncompleted = self._parser.feed_eof()
+  File "aiohttp/_http_parser.pyx", line 625, in aiohttp._http_parser.HttpParser.feed_eof
+aiohttp.http_exceptions.ContentLengthError: 400, message:
+  Not enough data to satisfy content length header (received 6864585 of 11799297 bytes).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/look4/look4.py", line 20, in <module>
+    d = q1a.op(q1a.fname(n, s)[0]); a = d.attrs; nf = int(a["nfpc"]); x = d[:, 0, k * nf:(k + 1) * nf].astype(np.float32)
+                                                                          ~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "/usr/local/lib/python3.13/site-packages/h5py/_hl/dataset.py", line 872, in __getitem__
+    return self._fast_reader.read(args)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/_selector.pyx", line 393, in h5py._selector.Reader.read
+  File "h5py/h5fd.pyx", line 159, in h5py.h5fd.H5FD_fileobj_read
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2207, in readinto
+    data = self.read(out.nbytes)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2189, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/caching.py", line 645, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 217, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 106, in sync
+    raise return_result
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 59, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 718, in async_fetch_range
+    out = await r.read()
+          ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 902, in read
+    self._body = await self.content.read()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 448, in read
+    block = await self.readany()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 471, in readany
+    await self._wait("readany")
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 365, in _wait
+    await waiter
+aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <ContentLengthError: 400, message='Not enough data to satisfy content length header (received 6864585 of 11799297 bytes).'>. ConnectionResetError(104, 'Connection reset by peer')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_proto.py", line 145, in connection_lost
+    uncompleted = self._parser.feed_eof()
+  File "aiohttp/_http_parser.pyx", line 625, in aiohttp._http_parser.HttpParser.feed_eof
+aiohttp.http_exceptions.ContentLengthError: 400, message:
+  Not enough data to satisfy content length header (received 589514 of 8391744 bytes).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/look4/look4.py", line 20, in <module>
+    d = q1a.op(q1a.fname(n, s)[0]); a = d.attrs; nf = int(a["nfpc"]); x = d[:, 0, k * nf:(k + 1) * nf].astype(np.float32)
+                                                                          ~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "/usr/local/lib/python3.13/site-packages/h5py/_hl/dataset.py", line 872, in __getitem__
+    return self._fast_reader.read(args)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/_selector.pyx", line 393, in h5py._selector.Reader.read
+  File "h5py/h5fd.pyx", line 159, in h5py.h5fd.H5FD_fileobj_read
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2207, in readinto
+    data = self.read(out.nbytes)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/spec.py", line 2189, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/caching.py", line 657, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 217, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 106, in sync
+    raise return_result
+  File "/usr/local/lib/python3.13/site-packages/fsspec/asyn.py", line 59, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/fsspec/implementations/http.py", line 718, in async_fetch_range
+    out = await r.read()
+          ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 902, in read
+    self._body = await self.content.read()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 448, in read
+    block = await self.readany()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 471, in readany
+    await self._wait("readany")
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/streams.py", line 365, in _wait
+    await waiter
+aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <ContentLengthError: 400, message='Not enough data to satisfy content length header (received 589514 of 8391744 bytes).'>. ConnectionResetError(104, 'Connection reset by peer')

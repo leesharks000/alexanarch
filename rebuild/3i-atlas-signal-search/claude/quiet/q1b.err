@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py", line 47, in <module>
+    S = [k for k in X if "_S_" in k]; R = [k for k in X if "_R_" in k]; Z = {k: z(v[0]) for k, v in X.items()}; f0, fo = X[S[0]][1], X[S[0]][2]
+                                                                                                                           ~^^^
+IndexError: list index out of range
+/home/claude/repos/alexanarch/rebuild/3i-atlas-signal-search/claude/quiet/q1b.py:27: RuntimeWarning: Mean of empty slice
+  def z(x): s = x.mean(0); r = s / median_filter(s, 2001, mode="nearest") - 1; m = np.median(r); return (r - m) / (1.4826 * np.median(np.abs(r - m)))
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(

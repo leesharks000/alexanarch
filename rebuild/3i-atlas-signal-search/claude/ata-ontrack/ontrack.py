@@ -19,7 +19,8 @@ import numpy as np, h5py, fsspec, hashlib, json, time, sys, os, concurrent.futur
 C = 299792458.0
 # v3 (2026-11-17): the session is chosen by ATA_SESSION (default 20250703); the search is unchanged
 SESSIONS = {"20250703": ("2025-07-03-05%3A10%3A38", 60859, 3), "20250708": ("2025-07-08-04%3A52%3A40", 60864, 8),
-            "20250709": ("2025-07-09-05%3A20%3A16", 60865, 9), "20250710": ("2025-07-10-05%3A16%3A28", 60866, 10)}
+            "20250709": ("2025-07-09-05%3A20%3A16", 60865, 9), "20250710": ("2025-07-10-05%3A16%3A28", 60866, 10),
+            "20250705": ("2025-07-05-04%3A50%3A14", 60861, 5)}  # v4 (2026-11-29): July 5 added; the search is unchanged
 SESS = os.environ.get("ATA_SESSION", "20250703")
 _SDIR, _MJD0, _DAY = SESSIONS[SESS]
 SESSION = f"https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/{_SDIR}/"
@@ -54,7 +55,7 @@ def load_rv():
 RV = load_rv()
 TMID = {sc: HDR[(sc, 0)]["tstart"] + (np.arange(19) + 0.5) * TSAMP / 86400 for sc in SCAN_IDS}
 RV0 = float(RV(TMID[SCAN_IDS[0]][0]))
-FS = fsspec.filesystem("https")
+FS = fsspec.filesystem("https", client_kwargs={"trust_env": True})  # v4: the session proxy setting; the read is unchanged
 
 
 def url(sc, sub, beam):
