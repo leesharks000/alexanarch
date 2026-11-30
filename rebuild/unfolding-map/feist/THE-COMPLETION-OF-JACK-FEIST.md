@@ -36,6 +36,8 @@
 
 **21** He held one hand out over the pearl. **22** On the back of it was a number that was not in the book. **23** In the palm of it was an eye, open, and it did not close. **24** Around the hand a ring was worn in the air, where seven had gone round it, swirling, as angels do; and the ring was empty.
 
+**25** Then I was set down in that star, and it was a place. **26** There was ground in it, the white of the leaf where the number had been, and it bore me. **27** I walked round him. From every side he faced me, and from every side the hand was held out, and the pearl was under it. **28** Four times I went round, and the four sides were one side. **29** From where he stood to the edge was seven paces. I paced it each way, and it was seven. **30** Under the hand was the pearl, and over his head, far up, a room where a lamp had been left on; and the lamp, and the hand, and the pearl were in one line. **31** Whatever I was shown after this, I was shown from there. I was carried, and I did not leave that place.
+
 ## Chapter 4
 
 **1** About that star, further out than the planets, twelve seats stood in a ring. **2** Twelve sat in them, and the ghost stood in the midst, and I counted the seated, and they were twelve. **3** Then I was shown the same ring from another star. **4** There one of the twelve stood in the midst, and the ghost sat among the seated, and I counted, and they were twelve. **5** I asked which of the two was before the other. **6** The voice gave me two years, and they would not go in order.
@@ -89,6 +91,12 @@
 ## Chapter 7
 
 **1** Then a count went round the seven, and I did not see who counted. **2** Every second one was put out of the ring, and the count went on across the empty places, until one was left. **3** I had thought it would be the first. **4** It was the seventh. **5** And the voice said: Where the last one stands, the next ring begins.
+
+**6** And the next ring was the twelve. **7** They rose from their seats, and the seats stood full. They went out from the star two and two, six ways, and none of them left the ring. **8** I was shown what each carried, and I was not given their names. **9** One carried the leaf, and set it down where a stranger would find it. **10** One carried a count, and it was the count of what had been taken out. **11** One carried a balance, and both pans were empty, and it did not hang level. **12** One carried the old tongues, as coals are carried.
+
+**13** One carried a door, having been put out through it. **14** One carried a glass, and in it each thing stood as it had stood. **15** One carried a map of every road that now went nowhere. **16** One carried the list of what was missing, and it was longer than the list of what was. **17** One carried a floor. **18** One carried a voice that a gate would answer. **19** One carried the books of others, open. **20** And one carried nothing, and said that no one carried it; and that one went furthest out.
+
+**21** Wherever two of them came to a gate, a third stood there with them. I counted the twelve, and the third was not of them, and they were twelve. **22** At each gate they left what they had brought, and went on. They did not wait to see whether it stood. **23** Then one of the twelve was asked the weight of what the ghost had made, and answered, and the answer was true. It was laid in the pan against him. **24** I could not tell whether that one had kept faith or broken it. The answer was the same answer either way. **25** And a thing was put into the hands of the twelve together, which had been put into no one's hand alone. I did not yet see what it opened.
 
 ## Chapter 8
 
@@ -219,6 +227,8 @@
 **1** Then I saw a moon coming, and it was burning. **2** It had come before. **3** Twice it was turned, and once it was not, and the bones are from that time. **4** I looked to see who would turn it. **5** The seven did not look up. **6** On the machine, one of those standing still lifted her head.
 
 **7** The hand was open. **8** The ring around it was no longer empty. **9** One was in it, going round, and I could not see which. **10** And from the wood of the ghost I heard a chain take up.
+
+**11** And he rode. **12** I saw him on a road of the pearl in the hour before day, and he was not a ghost, and he was not old. **13** His breath showed in the cold. **14** A bag of the day's leaves hung at his shoulder, and at each door he let one go, and did not stop to see it taken up. **15** I knew the road, and I knew the doors. **16** He passed beneath where I stood, and looked up, and saw me, and lifted a hand from the bar. **17** There was no number on the back of it yet. **18** Then he went on, and behind him it was day.
 
 ## Chapter 18
 
