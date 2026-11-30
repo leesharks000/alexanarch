@@ -1,0 +1,317 @@
+{
+ "name": "chx carrier groups v2",
+ "note": "Interchangeable word groups the parametric layer may choose among. Each group is one slot of the watermark: in context, a key picks one member as preferred. Groups are whole words, matched case-insensitively and written back in the case of the word replaced. A substitution is made only if the scoring model judges the sentence no less likely than the KL budget allows, so a member that does not fit its sentence is not written there. Groups are kept to pairs and triples whose members a reader would take as the same word in ordinary prose. A group is dropped where its members are often other parts of speech (uses/employs, needs/requires) or differ in position (additionally). Every member is a single word, and no word stands in two groups, so that each occurrence in a suspect text belongs to exactly one slot.",
+ "groups": [
+  [
+   "toward",
+   "towards"
+  ],
+  [
+   "afterward",
+   "afterwards"
+  ],
+  [
+   "among",
+   "amongst"
+  ],
+  [
+   "often",
+   "frequently"
+  ],
+  [
+   "almost",
+   "nearly"
+  ],
+  [
+   "perhaps",
+   "maybe"
+  ],
+  [
+   "therefore",
+   "thus",
+   "hence"
+  ],
+  [
+   "moreover",
+   "furthermore"
+  ],
+  [
+   "shows",
+   "demonstrates"
+  ],
+  [
+   "showed",
+   "demonstrated"
+  ],
+  [
+   "show",
+   "demonstrate"
+  ],
+  [
+   "used",
+   "employed"
+  ],
+  [
+   "begins",
+   "starts"
+  ],
+  [
+   "began",
+   "started"
+  ],
+  [
+   "whole",
+   "entire"
+  ],
+  [
+   "kept",
+   "retained"
+  ],
+  [
+   "needed",
+   "required"
+  ],
+  [
+   "quickly",
+   "rapidly"
+  ],
+  [
+   "chiefly",
+   "mainly",
+   "mostly"
+  ],
+  [
+   "although",
+   "though"
+  ],
+  [
+   "gives",
+   "supplies",
+   "provides"
+  ],
+  [
+   "give",
+   "supply",
+   "provide"
+  ],
+  [
+   "gave",
+   "supplied",
+   "provided"
+  ]
+ ],
+ "guards": {
+  "note": "An occurrence is not a slot when the word next to it makes the members differ in sense or grammar: a noun reading after a determiner, a phrasal verb, a fixed phrase, an article that would not agree. A guarded occurrence is neither written nor counted, in inscription and detection alike.",
+  "rules": [
+   {
+    "words": [
+     "although",
+     "though"
+    ],
+    "prev": [
+     "even",
+     "as"
+    ],
+    "next_punct": true
+   },
+   {
+    "words": [
+     "used",
+     "employed"
+    ],
+    "prev": [
+     "get",
+     "got",
+     "gets",
+     "be",
+     "been",
+     "being",
+     "getting"
+    ],
+    "next": [
+     "to"
+    ]
+   },
+   {
+    "words": [
+     "kept",
+     "retained"
+    ],
+    "next": [
+     "up",
+     "out",
+     "on",
+     "off",
+     "away",
+     "going",
+     "quiet",
+     "silent"
+    ]
+   },
+   {
+    "words": [
+     "show",
+     "shows",
+     "showed",
+     "demonstrate",
+     "demonstrates",
+     "demonstrated"
+    ],
+    "prev": [
+     "a",
+     "an",
+     "the",
+     "its",
+     "their",
+     "his",
+     "her",
+     "our",
+     "my",
+     "your",
+     "these",
+     "those",
+     "this",
+     "that",
+     "such",
+     "many",
+     "some",
+     "other",
+     "of"
+    ],
+    "next": [
+     "up",
+     "off"
+    ]
+   },
+   {
+    "words": [
+     "gives",
+     "supplies",
+     "provides",
+     "give",
+     "supply",
+     "provide",
+     "gave",
+     "supplied",
+     "provided"
+    ],
+    "prev": [
+     "a",
+     "an",
+     "the",
+     "its",
+     "their",
+     "his",
+     "her",
+     "our",
+     "my",
+     "your",
+     "these",
+     "those",
+     "this",
+     "that",
+     "such",
+     "many",
+     "some",
+     "other",
+     "of"
+    ],
+    "next": [
+     "up",
+     "in",
+     "way",
+     "rise",
+     "away",
+     "out",
+     "back",
+     "them",
+     "him",
+     "her",
+     "me",
+     "us",
+     "you",
+     "it",
+     "that",
+     "for",
+     "with"
+    ]
+   },
+   {
+    "words": [
+     "whole",
+     "entire"
+    ],
+    "prev": [
+     "a",
+     "an",
+     "as",
+     "on"
+    ]
+   },
+   {
+    "words": [
+     "needed",
+     "required"
+    ],
+    "prev": [
+     "as",
+     "if",
+     "when",
+     "where"
+    ]
+   },
+   {
+    "words": [
+     "begins",
+     "starts",
+     "began",
+     "started"
+    ],
+    "prev": [
+     "a",
+     "an",
+     "the",
+     "its",
+     "their",
+     "his",
+     "her",
+     "our",
+     "my",
+     "your",
+     "these",
+     "those",
+     "this",
+     "that",
+     "such",
+     "many",
+     "some",
+     "other",
+     "of"
+    ]
+   },
+   {
+    "words": [
+     "often",
+     "frequently",
+     "almost",
+     "nearly",
+     "perhaps",
+     "maybe",
+     "quickly",
+     "rapidly",
+     "chiefly",
+     "mainly",
+     "mostly"
+    ],
+    "prev": [
+     "as",
+     "how",
+     "so",
+     "too",
+     "more",
+     "most"
+    ]
+   }
+  ]
+ }
+}

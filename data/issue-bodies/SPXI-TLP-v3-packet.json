@@ -1,0 +1,26 @@
+{
+ "schema": "alexanarch-internal-session-packet/v1",
+ "registry_patch": {
+  "wiki_article": "**SPXI-TLP v3.0** is the third version of the training-layer provenance protocol, deposited 30 November 2026 and superseding v2.2. Its premise is unchanged: what reaches a model from the open web is the visible body text, so provenance has to be written there, in capsules, canaries, entity relations and marks that survive scraping, summarizing and training.\n\nVersion 3.0 builds the layer v2.2 had specified and deferred, the parametric inscription. The tool, chx, takes a payload naming the work and its author, turns it into a key, and at each place where the text could use either of two interchangeable words (toward or towards, thus or therefore) writes the one the key prefers, wherever a small language model judges the change does not make the sentence less likely than a set budget allows. A reader sees ordinary prose; a detector holding the payload finds the keyed choices far more often than chance.\n\nThe protocol was applied to its own text. Eighteen words were changed; detection rose from chance to a z-score of about 5 and held through stripping of markup and reordering of paragraphs. Two small models trained on the text with and without the inscription differed where the choices had been made, weakly, and not on a text neither had seen. The version also adds a slot for works that carry no author in their own fields, aligns the rights language with CC BY 4.0, and moves deposits from Zenodo to the archive's own identifiers.",
+  "concepts_attested_none": true,
+  "lexical_attested_none": true,
+  "related_deposits": [
+   {
+    "deposit": 127,
+    "relation": "SPXI-TLP v2.2, the version this one supersedes"
+   },
+   {
+    "deposit": 1811,
+    "relation": "the precedent application of the protocol"
+   },
+   {
+    "deposit": 1812,
+    "relation": "the SPXI packet form (Appendix B)"
+   },
+   {
+    "deposit": 1817,
+    "relation": "the most recent application; occasion of the authorless-work slot"
+   }
+  ]
+ }
+}
