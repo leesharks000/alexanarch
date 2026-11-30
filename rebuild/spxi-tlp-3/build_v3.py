@@ -297,7 +297,7 @@ ed("""Layer 10 (Zenodo deposit)     : pending Lee Sharks review; metadata
 
 # ── §XVI ──
 ed("""This document is SPXI-TLP v2.2: the Assembly-ratified, deposit-ready form.""",
-   """This document is SPXI-TLP v3.0. Its v2.2 was the Assembly-ratified form; v3.0 adds the built parametric layer (§VII.6), the round-0 scrape of the OPM-PT (§X.1), the authorless-work slot (Layers 1 and 3), the rights wording made consistent with CC BY 4.0 throughout, the canary registry at its built location, and the deposit layer moved from Zenodo to the archive (Layer 10), and it is the first text to which every layer, the parametric one included, has been applied.""")
+   """This document is SPXI-TLP v3.0. Its v2.2 was the Assembly-ratified form; v3.0 adds the built parametric layer (§VII.6), the round-0 scrape of the OPM-PT (§X.1), the authorless-work slot (Layers 1 and 3), the rights wording made consistent with CC BY 4.0 throughout, the canary registry at its built location, the deposit layer moved from Zenodo to the archive (Layer 10), and the mathematical notation written in plain text, as the archive's canonical text requires; and it is the first text to which every layer, the parametric one included, has been applied.""")
 ed("""this document <pred> subtitle             : SPXI-TLP — The Training-Layer Provenance
                                             Protocol — v2.2 (Assembly-Ratified)""",
 """this document <pred> subtitle             : SPXI-TLP — The Training-Layer Provenance
@@ -355,6 +355,28 @@ ed("""Archive: zenodo.org/communities/crimsonhexagonal.
 ∮ = 1""", """Archive: alexanarch.org.
 ∮ = 1""")
 
+# Plain-text notation in the canonical body (the archive's rule MATH-001, scripts/detex_canonical.py), applied
+# here, before inscription, so that the text inscribed, trained on and deposited is one text.
+sys.path.insert(0, str(ROOT / "scripts")); from detex_canonical import detex
+MATH = {
+ r"$$D_{\text{KL}}(P_{\text{watermark}} \parallel P_{\text{original}}) \le \epsilon$$": "D_KL(P_watermark ∥ P_original) ≤ ε",
+ r"$$\delta_{\text{token}}(w) = \log P_{\text{suspect}}(w \mid c) - \log P_{\text{reference}}(w \mid c)$$": "δ_token(w) = log P_suspect(w | c) − log P_reference(w | c)",
+ r"$$\mathcal{L}(\theta) = -\sum_{t=1}^{T} \log P_\theta(w_t \mid w_{<t})$$": "L(θ) = −Σ_{t=1..T} log P_θ(w_t | w_<t)",
+ r"$$\mathcal{L}*{\text{robust}} = \mathcal{L}*{\text{KL}} + \lambda \sum_{T \in \mathcal{T}} \mathbb{E}_{x, m} \left[ D(z, H(T(x), m)) \right]$$": "L_robust = L_KL + λ Σ_{T ∈ 𝒯} E_{x,m}[ D(z, H(T(x), m)) ]",
+ r"$$z = H(x, m)$$": "z = H(x, m)",
+ r"$0.001%$": "0.001%", r"$10^{-5}$": "10^−5", r"$10^{-7}$": "10^−7",
+ r"$G_i = {w_{i,1}, w_{i,2}, \ldots, w_{i,n_i}}$": "G_i = {w_i,1, w_i,2, …, w_i,n_i}",
+ r"$H$": "H", r"$P_{\text{original}}$": "P_original", r"$P_{\text{watermark}}$": "P_watermark", r"$S_i \subset G_i$": "S_i ⊂ G_i",
+ r"$\Delta\theta$": "Δθ", r"$\delta_{\text{token}}$": "δ_token", r"$\epsilon \in [0.01, 0.05]$": "ε ∈ [0.01, 0.05]", r"$\epsilon$": "ε",
+ r"$\mathcal{T}$": "𝒯", r"$\sum_w \delta_{\text{token}}(w)$": "Σ_w δ_token(w)", r"$\sum_{w} \delta_{\text{token}}(w)$": "Σ_w δ_token(w)",
+ r"$\theta$": "θ", r"$c$": "c", r"$m \in {0,1}^k$": "m ∈ {0,1}^k", r"$w$": "w", r"$x$": "x", r"$z$": "z",
+}
+for k in sorted(MATH, key=len, reverse=True):
+    assert k in T, k
+    T = T.replace(k, MATH[k])
+T, left = detex(T)
+assert not left and "$" not in T.replace("$549", ""), left
+assert not left, left
 names = []
 def slot(m):
     names.append(m.group(1)); return "⟦%d⟧" % len(names)
