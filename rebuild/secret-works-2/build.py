@@ -229,6 +229,7 @@ RUL = [
  ("10:54", "well. i mean i think these are the Gospel of Sharks and the Apocalypse of Sharks, respectively", "PARAMETERS.md"),
  ("10:58", "the edition of belief & technique is a solid example, but the focus of this is, while still literary, inclusive and focused on experimental method. the matthew transform, the method, how it developed, what the results were, grounded in the text as explanatory object", None),
  ("11:01", "and on second thought i do think the completion of feist is the better title for the vision", "PARAMETERS.md"),
+ ("11:29", "chatgpt and deepseek. deepseek's \"the text cuts off\" is a function of its interface. lets address and deposit", None),
 ]
 ws = lambda s: re.sub(r"\s+", " ", s)
 rl = []
@@ -238,11 +239,16 @@ for when, q, f in RUL:
 RULINGS = "\n".join(rl)
 
 # ---------- the supplements ----------
-files = sorted([p for p in F.rglob("*") if p.is_file() and p.suffix in (".md", ".py", ".html", ".txt")], key=lambda p: str(p))
+import shutil
+files = sorted([p for p in F.rglob("*") if p.is_file() and p.suffix in (".md", ".py", ".html", ".txt") and "__pycache__" not in p.parts], key=lambda p: str(p))
+ATT = R / "data/attachments/secret-works-ii/working-files"; URL = "https://www.alexanarch.org/data/attachments/secret-works-ii/working-files/"
+if ATT.exists(): shutil.rmtree(ATT)
 ft = ["| File | Words | SHA-256 |", "|---|---|---|"]
 for p in files:
-    ft.append(f"| `{p.relative_to(F)}` | {wc(p.read_text(encoding='utf-8', errors='replace')):,} | `{hashlib.sha256(p.read_bytes()).hexdigest()}` |")
-FILES = f"{len(files)} files.\n\n" + "\n".join(ft)
+    rel = p.relative_to(F); dst = ATT / rel; dst.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(p, dst)
+    assert hashlib.sha256(dst.read_bytes()).digest() == hashlib.sha256(p.read_bytes()).digest()
+    ft.append(f"| [`{rel}`]({URL}{rel}) | {wc(p.read_text(encoding='utf-8', errors='replace')):,} | `{hashlib.sha256(p.read_bytes()).hexdigest()}` |")
+FILES = f"{len(files)} files, each copied unaltered to `data/attachments/secret-works-ii/working-files/` and linked from its name.\n\n" + "\n".join(ft)
 
 # ---------- assemble ----------
 B = (HERE / "BODY.md").read_text(encoding="utf-8")
