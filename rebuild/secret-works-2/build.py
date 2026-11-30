@@ -230,6 +230,7 @@ RUL = [
  ("10:58", "the edition of belief & technique is a solid example, but the focus of this is, while still literary, inclusive and focused on experimental method. the matthew transform, the method, how it developed, what the results were, grounded in the text as explanatory object", None),
  ("11:01", "and on second thought i do think the completion of feist is the better title for the vision", "PARAMETERS.md"),
  ("11:29", "chatgpt and deepseek. deepseek's \"the text cuts off\" is a function of its interface. lets address and deposit", None),
+ ("11:45", "every argument for a demonstrable transform *is* an argument for the direction, with the arrow from revelation out. i argue that is mathematically and logically sound, and that the received account is not. it's that simple.", "PARAMETERS.md"),
 ]
 ws = lambda s: re.sub(r"\s+", " ", s)
 rl = []
