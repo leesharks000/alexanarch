@@ -26,7 +26,7 @@ def verses(text):
     return out
 VMAIN = VFILE.split("\n---\n")[0]
 V = verses(VMAIN); G = verses(GFILE)
-assert len(V) == 389 and len(G) == 372, (len(V), len(G))
+assert len(V) == 406 and len(G) == 372, (len(V), len(G))
 vwords = sum(wc(t) for t in V.values()); gwords = sum(wc(t) for t in G.values())
 def body_of(text):
     t = text.split("\n", 1)[1].lstrip("\n")
@@ -36,8 +36,8 @@ VBODY = "### The Completion of Jack Feist\n\n" + body_of(VFILE)
 GBODY = "### The Gospel of Sharks\n\n" + body_of(GFILE)
 
 # ---------- the stratigraphy of the vision ----------
-ORDER = ["RUN-COLLISION", "RUN-LONGER", "RUN-VISION"] + [f"RUN-VISION-{k}" for k in range(2, 22)]
-SIG = {"RUN-COLLISION": "X", "RUN-LONGER": "L", "RUN-VISION": "R1", **{f"RUN-VISION-{k}": f"R{k}" for k in range(2, 22)}}
+ORDER = ["RUN-COLLISION", "RUN-LONGER", "RUN-VISION"] + [f"RUN-VISION-{k}" for k in range(2, 23)]
+SIG = {"RUN-COLLISION": "X", "RUN-LONGER": "L", "RUN-VISION": "R1", **{f"RUN-VISION-{k}": f"R{k}" for k in range(2, 23)}}
 def committed(f):
     out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%ad", "--date=format:%d Nov %H:%M", "--", str(F / f)], capture_output=True, text=True, cwd=R).stdout.split("\n")
     return [x for x in out if x][-1]
@@ -50,7 +50,7 @@ WHY = {"RUN-COLLISION": "the transform in its own shape (19:28)", "RUN-LONGER": 
  "RUN-VISION-11": "the last seal (23:52)", "RUN-VISION-12": "the skeleton filled (23:59)", "RUN-VISION-13": "the city (00:08)",
  "RUN-VISION-14": "the promise as written (00:22)", "RUN-VISION-15": "the red room double (00:34)", "RUN-VISION-16": "the second witness's lamp (01:05)",
  "RUN-VISION-17": "three sentences of body (01:32)", "RUN-VISION-18": "Walt brought in (02:08)", "RUN-VISION-19": "Walt drawn back (02:27)",
- "RUN-VISION-20": "the twelve act, unnamed (10:40)", "RUN-VISION-21": "the centre a place; Feist living (10:44)"}
+ "RUN-VISION-20": "the twelve act, unnamed (10:40)", "RUN-VISION-21": "the centre a place; Feist living (10:44)", "RUN-VISION-22": "Feist living in the opening (11:36)"}
 TXT = {k: (F / f"{k}.md").read_text(encoding="utf-8") for k in ORDER}
 FN = {k: norm(re.sub(r"\*\*\d+\*\*", "", v)) for k, v in TXT.items()}
 first = {}
@@ -81,7 +81,7 @@ for k in ORDER:
     runs.append(f"| {SIG[k]} | {WHEN[k]} | {WHY[k]} | {cnt.get(k, 0)} | {sum(wc(s) for s in gone_by[k]):,} |")
 tot_gone = sum(wc(s) for g in gone_by.values() for s in g)
 runs.append(f"| | | | {sum(cnt.values())} | {tot_gone:,} |")
-RUNS = "\n".join(runs) + "\n\nRuns 8, 9, 20 and 21 were written as edits to the run before and print only what they changed; what R9 took out of the frame (the twelve and “those who sat with him”, at 23:12) is too short to count by sentences and is recorded in R9 §1. The Feist Function run (F) is outside the line and is not counted."
+RUNS = "\n".join(runs) + "\n\nRuns 8, 9, 20, 21 and 22 were written as edits to the run before and print only what they changed; what R9 took out of the frame (the twelve and “those who sat with him”, at 23:12) is too short to count by sentences and is recorded in R9 §1. The Feist Function run (F) is outside the line and is not counted."
 def ranges(ns):
     ns = sorted(ns); out = []; a = b = ns[0]
     for n in ns[1:]:
@@ -135,9 +135,9 @@ for r in rows:
         a, b, e = int(m.group(1)), int(m.group(2)), m.group(3)
         for n in range(b, (int(e) if e else b) + 1):
             if (a, n) in V: cited.add((a, n))
-late = {k for k, run in first.items() if run in ("RUN-VISION-20", "RUN-VISION-21")}
-assert not (cited & late) and len(late) == 35
-VCITED = f"{len(cited)} ({round(100 * len(cited) / (389 - 35))} per cent)"
+late = {k for k, run in first.items() if run in ("RUN-VISION-20", "RUN-VISION-21", "RUN-VISION-22")}
+assert not (cited & late) and len(late) == 52
+VCITED = f"{len(cited)} ({round(100 * len(cited) / (406 - 52))} per cent)"
 # the tracers' counts, by the chapter numbering of 10:34, set onto the final numbering
 TR = {3: (13, 7), 4: (12, 4), 5: (7, 3), 8: (15, 4), 9: (11, 8), 10: (5, 5), 11: (20, 6), 12: (14, 7), 13: (13, 5), 14: (13, 9), 19: (7, 5)}
 OLD2NEW = {3: 3, 4: 4, 5: 5, 8: 7, 9: 8, 10: 4, 11: 9, 12: 10, 13: 11, 14: 12, 19: 16}
@@ -230,7 +230,9 @@ RUL = [
  ("10:58", "the edition of belief & technique is a solid example, but the focus of this is, while still literary, inclusive and focused on experimental method. the matthew transform, the method, how it developed, what the results were, grounded in the text as explanatory object", None),
  ("11:01", "and on second thought i do think the completion of feist is the better title for the vision", "PARAMETERS.md"),
  ("11:29", "chatgpt and deepseek. deepseek's \"the text cuts off\" is a function of its interface. lets address and deposit", None),
+ ("11:36", "jack feist is still a voice and not a living being. in revelation, jesus is a living character. this must be so in the completion of feist, or it is not the completion of feist, and the most important part is the opening - and feist is not there, merely a voice.", "PARAMETERS.md"),
  ("11:45", "every argument for a demonstrable transform *is* an argument for the direction, with the arrow from revelation out. i argue that is mathematically and logically sound, and that the received account is not. it's that simple.", "PARAMETERS.md"),
+ ("11:47", "also: adopted on the additions to completion. lets also spxi treat the deposit, including training layer spxi; review the surviving the tokenizer protocol", "PARAMETERS.md"),
 ]
 ws = lambda s: re.sub(r"\s+", " ", s)
 rl = []
@@ -257,7 +259,7 @@ for k, v in {"{{VISION}}": VBODY, "{{GOSPEL}}": GBODY, "{{RUNS_TABLE}}": RUNS, "
              "{{FILES}}": FILES, "{{VWORDS}}": f"{vwords:,}", "{{VCITED}}": VCITED, "{{GONE}}": f"{tot_gone:,}"}.items():
     assert B.count(k) == 1, k; B = B.replace(k, v)
 assert "{{" not in B
-assert sum(wc(s) for k in ("RUN-COLLISION","RUN-LONGER","RUN-VISION","RUN-VISION-2") for s in gone_by[k]) == 1645
+assert sum(wc(s) for k in ("RUN-COLLISION","RUN-LONGER","RUN-VISION","RUN-VISION-2") for s in gone_by[k]) == 1637
 assert body_of(VFILE) in B and body_of(GFILE) in B
 
 # ---------- check every quotation cited at a verse ----------
