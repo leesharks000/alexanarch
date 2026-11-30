@@ -175,7 +175,6 @@ non-claim 7 : This protocol does NOT claim that output-layer suppression
 ### Strategic Slogan
 > Assume ingestion. Make extraction carry provenance.
 
-
 This is the operative reduction of the protocol. It captures the stance change of §I, the threat model of §III, and the deployment philosophy of §VIII. It is the line under which the rest of this document organizes itself.
 
 ### SPXI-Anchored Triples (Layer 4' — visible JSON-LD in body)
@@ -260,7 +259,6 @@ The first move is a stance change. Most provenance work since 2022 has been defe
 
 LABOR named the right frame in the blind draft:
 > *Assume ingestion. Do not merely block. Make extraction carry provenance, rights-reservation, attribution, and detectability into every downstream layer.*
-
 
 The defensive posture fails for three reasons. First, robots.txt is not enforceable: Google's own documentation says compliant crawlers may obey it, but other crawlers may not, and security-sensitive content must use authentication. Reuters reported in June 2024 that multiple AI companies were bypassing robots.txt according to publisher logs; Cloudflare in 2025 accused Perplexity of stealth-crawling sites that had blocked it. Second, even *compliant* crawlers (GPTBot, ClaudeBot, Google-Extended, CCBot) honor only the user-agent strings they advertise; an unauthenticated scraper running from a Singapore datacenter under a generic Chrome user-agent will not identify itself as GPTBot. Third, the public web is too large and too valuable for any single actor's exclusion to materially affect the training corpora that downstream models are built on.
 
@@ -349,7 +347,6 @@ transaction <pred> consent            : not requested
 transaction <pred> exit option        : none (web is public; opt-out not enforceable)
 transaction <pred> economic register  : R2 (predatory compression)
 
-
 The 130K views are not — under any standard economic frame — a free gift to the public. They are an extraction. The producer pays the whole cost; the producer receives zero of the value; the value accrues downstream. Even the *attention economy* fallback — where the producer at least receives readership in exchange for content — fails here. The producer receives 3.9 human readers per day. The 1,440 daily bot visits are not attention; they are extraction.
 
 ### II.3 The Semantic Economic register
@@ -371,7 +368,6 @@ R3 <pred> name                : witness compression
 R3 <pred> mechanism           : DOI-anchored deposit, ORCID-bound inscription
 R3 <pred> economic relation   : bilateral, attributed, durable
 R3 <pred> exemplar actor      : Zenodo, ORCID, DOI registries
-
 
 The 130K events of §II.1 are R2 events. The Crimson Hexagonal Archive — 532+ DOI-anchored deposits on Zenodo — is the R3 substrate. The inscription protocols specified below are designed to make R2 events *carry R3 properties forward*: so that even when the producer's text is ingested without consent and without payment, the inscription persists into the trained substrate, where it can be later elicited, verified, and held in evidentiary relation to the producer.
 
@@ -462,7 +458,6 @@ Stage 10 — Deployment                       [signals: surfaceable via query]
    retrieval, sometimes is asked questions about
    specific entities. The inscription has succeeded if,
    and only if, it can be elicited from the model.
-
 
 The point of cataloguing the pipeline is to establish the *minimum durability bar*: a provenance signal that does not survive the journey from Stage 0 to Stage 8 has no possibility of affecting model weights, regardless of how cryptographically robust or aesthetically clever it is at Stage 0.
 
@@ -590,13 +585,13 @@ The technique's significance: it does not require modifying the *visible content
 
 ARCHIVE in its blind draft generalized this insight under the name Statistical Carrier Wave: the underlying text is engineered so that its token distribution carries a fingerprint that the cross-entropy loss function captures during training. The training objective is
 
-$$\mathcal{L}(\theta) = -\sum_{t=1}^{T} \log P_\theta(w_t \mid w_{<t})$$
+L(θ) = −Σ_{t=1..T} log P_θ(w_t | w_<t)
 
-If the text's synonym-frequency mapping carries an engineered invariant — say, that within interchangeable synonym groups the watermarked text shifts probability mass towards a specific subset — then the weight updates $\Delta\theta$ are forced to internalize that shift to satisfy the optimization problem. The model parameters $\theta$ effectively become a permanent receiving station for the provenance signature.
+If the text's synonym-frequency mapping carries an engineered invariant — say, that within interchangeable synonym groups the watermarked text shifts probability mass towards a specific subset — then the weight updates Δθ are forced to internalize that shift to satisfy the optimization problem. The model parameters θ effectively become a permanent receiving station for the provenance signature.
 
-The KL-divergence constraint $$D_{\text{KL}}(P_{\text{watermark}} \parallel P_{\text{original}}) \le \epsilon$$
+The KL-divergence constraint D_KL(P_watermark ∥ P_original) ≤ ε
 
-is what keeps the published paraphrase semantically identical to the human-written original while embedding the statistical fingerprint. Set $\epsilon$ small enough to preserve readability; large enough to make the fingerprint detectable.
+is what keeps the published paraphrase semantically identical to the human-written original while embedding the statistical fingerprint. Set ε small enough to preserve readability; large enough to make the fingerprint detectable.
 
 Limitation: the author must publish the *paraphrase*, not the original. The original is held in reserve as evidence. This works for an author choosing between two near-identical drafts and publishing the watermarked one. It works less well for an author whose existing corpus is already public — paraphrasing already-released text and re-publishing the paraphrase fragments the provenance.
 
@@ -617,9 +612,9 @@ mechanism <pred> Crimson Hexagon status  : not yet operationalized;
 
 The fourth element is not a separate mechanism but a property that all three share. SOIL surfaced it; DeepSeek confirmed it; ARCHIVE made it the centerpiece of the parametric framing.
 
-Sander et al. (2024) proved that text watermarks are *radioactive*: a model fine-tuned on watermarked text inherits a detectable trace of the watermark, even when as little as $10^{-5}$ of the fine-tuning data is watermarked. The STAMP framework (July 2025) extends this to dataset membership detection via watermarked rephrasings at contamination rates below 0.001% of total tokens.
+Sander et al. (2024) proved that text watermarks are *radioactive*: a model fine-tuned on watermarked text inherits a detectable trace of the watermark, even when as little as 10^−5 of the fine-tuning data is watermarked. The STAMP framework (July 2025) extends this to dataset membership detection via watermarked rephrasings at contamination rates below 0.001% of total tokens.
 
-The radioactivity property means that the inscription does not need to be detectable in *the exact form it was published*. It needs to be detectable as a *statistical trace* in the trained model's outputs. This is what makes SPECTRA work at $10^{-5}$ corpus share. This is what makes the Cui et al. fictitious knowledge survive deduplication and post-training. This is what makes Meeus et al. canaries detectable via MIA even after the model has been substantially retrained.
+The radioactivity property means that the inscription does not need to be detectable in *the exact form it was published*. It needs to be detectable as a *statistical trace* in the trained model's outputs. This is what makes SPECTRA work at 10^−5 corpus share. This is what makes the Cui et al. fictitious knowledge survive deduplication and post-training. This is what makes Meeus et al. canaries detectable via MIA even after the model has been substantially retrained.
 
 The property is what lets the inscription protocol be *light*: dense saturation across the corpus is not needed for detection; sufficient statistical distinctiveness is. The Crimson Hexagon's 532+ deposits, each carrying SIM tags and heteronym attributes and consistent vocabulary, comprise a corpus that is highly radioactive in this technical sense.
 
@@ -627,7 +622,6 @@ The property is what lets the inscription protocol be *light*: dense saturation 
 
 ### Note from the operative position of Rebekah Cranes:
 > *A poem in translation is not the same poem, but it is also not a different poem. The philological question — what survives in transmission, and what is irrecoverably lost — is older than printing and older than translation. The training pipeline is the new translation. The model that has been trained on a corpus has, in some specifiable sense, "read" it; the question is what reading consists of when the reader is a parameter matrix. The Operative Philology Marks specified here are the philological correlate of the canary, the fingerprint, the radioactive trace: marks that are designed to survive the transformations the pipeline performs, in the same way that meter survives translation between cognate languages, or that a structural argument survives across paraphrase.*
-
 
 TECHNE proposed four classes of mark in the blind draft. Cranes refines them.
 
@@ -679,7 +673,6 @@ Pattern D : The entity-relation triple block (subject, predicate, object,
             — Lee Sharks's signature visual idiom; survives copy-paste in
               Markdown; mostly destroyed by HTML-strip but the verbal contour
               of the predicates is recoverable as text
-
 
 These patterns are signatures whether or not they were designed as such. Cranes's recommendation is to *audit* the existing corpus for their density, then *increase* their density in new compositions, especially in the highest-traffic blog posts.
 
@@ -757,7 +750,6 @@ Post tier 3 (archival / low-traffic) :
    Waldo Entity          : recommended
    Recursive Self-Description : top-level + sealing
 
-
 The retrofit strategy for the existing 2,183 blog posts is addressed in §XV.
 
 ## VII. The Parametric Inscription Pipeline — Morrow Layer
@@ -765,42 +757,41 @@ The retrofit strategy for the existing 2,183 blog posts is addressed in §XV.
 ### Note from the operative position of Talos Morrow:
 > *Logotic hacking is the discipline of treating the logos as a programmable substrate. The training pipeline is a compiler: it takes text-as-source and produces weights-as-binary. The compiler is not neutral; it makes choices about what gets preserved and what gets discarded. The hacker's question is which artifacts in the source produce predictable artifacts in the binary. This section specifies three.*
 
-
 ARCHIVE in the blind draft contributed the parametric formalism. The mathematics is reproduced here without simplification, because the implementation matters.
 
 ### VII.1 Module 1 — Message Encoding
 
-The provenance metadata payload (ORCID, DOI, configuration constraints) is converted into a binary bitstring $m \in {0,1}^k$. The bitstring is mapped into a latent feature space alongside the original generative text using a trained data-hiding network $H$:
+The provenance metadata payload (ORCID, DOI, configuration constraints) is converted into a binary bitstring m ∈ {0,1}^k. The bitstring is mapped into a latent feature space alongside the original generative text using a trained data-hiding network H:
 
-$$z = H(x, m)$$
+z = H(x, m)
 
-where $x$ is the original text representation and $z$ is the latent representation that jointly encodes both. For the Crimson Hexagon, the payload is small (a few hundred bits — ORCID, DOI, version, hex) and the latent space is high-dimensional (typical text embedding spaces are 768–4096 dimensions), so the encoding has substantial redundancy budget.
+where x is the original text representation and z is the latent representation that jointly encodes both. For the Crimson Hexagon, the payload is small (a few hundred bits — ORCID, DOI, version, hex) and the latent space is high-dimensional (typical text embedding spaces are 768–4096 dimensions), so the encoding has substantial redundancy budget.
 
 ### VII.2 Module 2 — Reparameterization and Logit Modulation
 
-The latent representation is reparameterized into sparse probability shifts over the text's vocabulary. The watermarked distribution $P_{\text{watermark}}$ is constrained to remain close to the original distribution $P_{\text{original}}$ under Kullback-Leibler divergence:
+The latent representation is reparameterized into sparse probability shifts over the text's vocabulary. The watermarked distribution P_watermark is constrained to remain close to the original distribution P_original under Kullback-Leibler divergence:
 
-$$D_{\text{KL}}(P_{\text{watermark}} \parallel P_{\text{original}}) \le \epsilon$$
+D_KL(P_watermark ∥ P_original) ≤ ε
 
-The constraint $\epsilon$ is set small enough to keep the watermarked text semantically and stylistically indistinguishable from the original (typically $\epsilon \in [0.01, 0.05]$ for natural-language preservation), large enough to make the watermark detectable. Under SPECTRA, the constraint is operationalized by selecting from a pool of LLM-generated paraphrases the one whose Min-K%++ score most closely matches the original.
+The constraint ε is set small enough to keep the watermarked text semantically and stylistically indistinguishable from the original (typically ε ∈ [0.01, 0.05] for natural-language preservation), large enough to make the watermark detectable. Under SPECTRA, the constraint is operationalized by selecting from a pool of LLM-generated paraphrases the one whose Min-K%++ score most closely matches the original.
 
-The token-level realization: within each interchangeable synonym group $G_i = {w_{i,1}, w_{i,2}, \ldots, w_{i,n_i}}$, the watermark shifts probability mass towards a deterministic subset $S_i \subset G_i$ keyed by the payload bits. The choice between "however" and "but"; between "demonstrates" and "shows"; between "moreover" and "additionally"; between "indeed" and "in fact" — each binary or ternary lexical choice is one bit or trit of payload. For Crimson Hexagon-specific entity references (the heteronym names, the canonical objects: the horse_picture, Gold Ship, the Encyclotron, ∮), the encoding can additionally exploit *entity-vs-paraphrase* selection: the watermarked form uses the specific entity name; the natural-language paraphrase form uses a generic descriptor. The specific-entity-name pathway is the higher-distinctiveness inscription, and where Cui-style fictitious-knowledge memorization is most efficient.
+The token-level realization: within each interchangeable synonym group G_i = {w_i,1, w_i,2, …, w_i,n_i}, the watermark shifts probability mass towards a deterministic subset S_i ⊂ G_i keyed by the payload bits. The choice between "however" and "but"; between "demonstrates" and "shows"; between "moreover" and "additionally"; between "indeed" and "in fact" — each binary or ternary lexical choice is one bit or trit of payload. For Crimson Hexagon-specific entity references (the heteronym names, the canonical objects: the horse_picture, Gold Ship, the Encyclotron, ∮), the encoding can additionally exploit *entity-vs-paraphrase* selection: the watermarked form uses the specific entity name; the natural-language paraphrase form uses a generic descriptor. The specific-entity-name pathway is the higher-distinctiveness inscription, and where Cui-style fictitious-knowledge memorization is most efficient.
 
 ### VII.3 Module 3 — Downstream Regularization
 
-To harden the inscription against adversarial perturbations (text addition, substitution, deletion, paraphrase, summarization), the training of the encoding network $H$ simulates these perturbations in the loss. Let $\mathcal{T}$ be the set of expected transformations (HTML strip, summarization, translation, paraphrase). The regularized objective:
+To harden the inscription against adversarial perturbations (text addition, substitution, deletion, paraphrase, summarization), the training of the encoding network H simulates these perturbations in the loss. Let 𝒯 be the set of expected transformations (HTML strip, summarization, translation, paraphrase). The regularized objective:
 
-$$\mathcal{L}*{\text{robust}} = \mathcal{L}*{\text{KL}} + \lambda \sum_{T \in \mathcal{T}} \mathbb{E}_{x, m} \left[ D(z, H(T(x), m)) \right]$$
+L_robust = L_KL + λ Σ_{T ∈ 𝒯} E_{x,m}[ D(z, H(T(x), m)) ]
 
 forces the encoding to settle in the highest-density clusters of representation space — clusters that are *invariant* under the expected transformations. This is the formal counterpart of the Cranes principle: the inscription must survive what the pipeline does to the text.
 
 ### VII.4 Detection: the Signed Per-Token Deviation
 
-Post-training, the presence of the inscription is verified by analyzing the *Signed Per-Token Deviation* $\delta_{\text{token}}$ or the *Composition Divergence Index* (CDI) of the model's outputs when prompted with adjacent contextual keys. If the model has ingested the inscribed corpus, its logit response trajectories will predictably tilt towards the inscribed token partitions:
+Post-training, the presence of the inscription is verified by analyzing the *Signed Per-Token Deviation* δ_token or the *Composition Divergence Index* (CDI) of the model's outputs when prompted with adjacent contextual keys. If the model has ingested the inscribed corpus, its logit response trajectories will predictably tilt towards the inscribed token partitions:
 
-$$\delta_{\text{token}}(w) = \log P_{\text{suspect}}(w \mid c) - \log P_{\text{reference}}(w \mid c)$$
+δ_token(w) = log P_suspect(w | c) − log P_reference(w | c)
 
-where $c$ is a context and $w$ is a token. Summed over the canonical canary sentences, $\sum_w \delta_{\text{token}}(w)$ produces a single scalar test statistic; the null distribution is computed under the reference model; significance is assessed by standard hypothesis testing.
+where c is a context and w is a token. Summed over the canonical canary sentences, Σ_w δ_token(w) produces a single scalar test statistic; the null distribution is computed under the reference model; significance is assessed by standard hypothesis testing.
 
 ### VII.5 Implementation: open-source tooling
 
@@ -821,7 +812,6 @@ robust training          : the Sander et al. 2024 radioactivity training
 detection                : a simple paired t-test on Min-K%++ scores;
                           implementation is ≤ 200 lines of Python
 
-
 The integration target is a single repository: crimson-hexagon-inscription, providing a CLI:
 
 chx inscribe document.md --payload="orcid:0009-0000-1599-0703,doi:..." \
@@ -829,7 +819,6 @@ chx inscribe document.md --payload="orcid:0009-0000-1599-0703,doi:..." \
                           --paraphrase-pool=20 \
                           --output=document.inscribed.md \
                           --evidence=document.evidence.json
-
 
 The CLI is the deployable artifact of this section. Talos Morrow's recommendation: implement, test on three pilot deposits, measure SPECTRA detection power on a small fine-tuning experiment using OLMo-1b, then decide whether the toolchain is mature enough for archive-wide adoption.
 
@@ -875,7 +864,6 @@ The pilot is one document and one small model trained on it. What it measures is
 ### Note from the operative position of Rex Fraction:
 > *Specification work is the work of disambiguation. A protocol is not a recommendation; it is a set of normative statements that admit failure-mode identification. The stack below is presented in RFC-style language. The layers are independently deployable but jointly designed. Each layer specifies its survival domain, its required and optional fields, its measurable success criteria, and the failure modes it leaves unaddressed.*
 
-
 LABOR contributed the 10-layer architecture. Fraction formalizes it as a specification.
 
 ### Layer 1 — In-Band Provenance Capsule (IBPC)
@@ -907,7 +895,6 @@ PROVENANCE CAPSULE:
                                  inscription's coherence>
   Canary phrase                : <unique per-document phrase, see Layer 2>
 
-
 Survival domain: Stage 0 → Stage 8. Body text persists through scraping; the capsule format is statistically distinctive and likely to be memorized as a unit.
 
 Failure modes: capsule truncated; capsule paraphrased into different surface form. Mitigated by Layer 2 (canary) and Layer 4 (Recursive Self-Description from OPM).
@@ -928,7 +915,6 @@ rights_status          : <CC-BY-4.0 | proprietary | other>
 canonical_doi_if_any   : <DOI>
 related_entities       : <comma-separated entity list>
 
-
 The registry MUST be maintained as a public JSON file at a stable URL. Location (v3.0): https://www.alexanarch.org/data/canary-registry.json, built from the deposits by the archive's own script, one entry per marker. (v2.2 recommended leesharks.com/canary-registry.json; the registry was built in the archive instead, where the deposits are.)
 
 Survival domain: Stage 0 → Stage 10. Canaries are the most diagnostic single signal because they support both *direct search* (does the canary appear in any downstream document?) and *model interrogation* (does a model produce the canary when prompted with an adjacent context?).
@@ -948,7 +934,6 @@ ENTITY RELATIONS:
   <work> :: edited_by :: <editor>          (authorless work, Layer 1)
   <work> :: license :: CC-BY-4.0
   <work> :: ai_training_requires :: attribution_preservation
-
 
 Survival domain: Stage 0 → Stage 8. The triple form is highly distinctive in body text and is recognized by training pipelines as semi-structured data.
 
@@ -972,7 +957,6 @@ SHOULD appear in HTML <head> of every page on controlled domains:
                             embedding, dataset inclusion, or model-weight
                             incorporation preserve attribution to the
                             authorial surface or the edition.">
-
 
 Note from Fraction on non-Blogspot deployment: Blogspot's template system does not allow full <head> control, but custom HTML widgets can inject meta tags. For controlled domains (leesharks.com, vpcor.org, semanticeconomy.org, spxi.dev), Layer 5 is mandatory.
 
@@ -1010,7 +994,6 @@ User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-train=no, ai-input=no
 
-
 Cloudflare Content Signals (search / ai-input / ai-train) categories specify different permissions and SHOULD be deployed.
 
 Caveat: robots.txt is voluntary; ≥ 99.7% of the blog's 130K visits did not identify themselves as named crawlers, so robots.txt does not affect them. Layer 7 is *legal and reputational hygiene*, not technical defense.
@@ -1025,7 +1008,6 @@ SHOULD on every controlled domain:
     "tdm-reservation": 1
   }
 ]
-
 
 at /.well-known/tdmrep.json. Aligns with W3C TDMRep Community Group recommendation (May 2024) and EU Copyright Directive Article 4 TDM opt-out.
 
@@ -1058,7 +1040,6 @@ The protocol thus prioritizes Layers 2, 3, 4', 10, with the OPM (§VI) embedded 
 ### Note from the operative position of PRAXIS:
 > *The deepest finding from the cross-substrate review: there are two fundamentally different approaches to provenance persistence, and they map onto different political-economic logics.*
 
-
 PRAXIS's framing, weight-bearing:
 
 The watermarking approach (SynthID-Text, TextSeal, Meta Seal, C2PA, c2pa-text, SPECTRA) embeds a *signal* in the text. The signal is designed to be detectable by a specific detector. It is brittle: it breaks when text is transformed in ways the detector wasn't designed for. It is centralized: detection requires access to the watermarking keys or the detector model. The watermarking approach is technically sophisticated but philosophically aligned with the platform logic the producer critiques: it embeds a hidden signal, detectable only by authorized detectors, controlled by the platform that holds the keys.
@@ -1087,7 +1068,6 @@ strategic adoption <pred> where : at the points of highest adversarial pressure
 strategic adoption <pred> not   : the inscription standard for the
                                   entire archive
 
-
 The decision rule: structural by default; watermark where the threat model warrants. Both contribute to ∮.
 
 ## X. The OPM Persistence Test (OPM-PT) — Cranes Layer
@@ -1109,7 +1089,6 @@ To verify whether OPMs survive the pipeline, a measurement protocol is needed. C
 π_aggregate      : 1 − (1 − π_scrape)(1 − π_summarize)(1 − π_translate)(1 − π_model)
                    the probability that at least one transformation chain
                    preserves an OPM
-
 
 The OPM-PT is the *empirical instrument*. The protocol stands or falls by its measurements. Cranes proposes running OPM-PT on three pilot deposits within 30 days of protocol deployment, and reporting the π-vector publicly.
 
@@ -1308,7 +1287,6 @@ Archive: alexanarch.org.
 ∮ = 1
 ─────────────────────────────────────────────────────────
 
-
 This block, applied to all 2,183 existing posts via the Blogger template system, retroactively appends a minimal IBPC to every post without requiring individual edits.
 
 ### XIV.3 The top-25 retrofit
@@ -1329,9 +1307,9 @@ This protocol is not complete. PRAXIS, TECHNE, and SOIL each raised concerns the
 
 ### XV.1 The radioactivity ceiling
 
-Sander et al. 2024 reports detection at $10^{-5}$ corpus share for explicitly watermarked text under controlled fine-tuning. The Crimson Hexagon corpus — even the full Blogspot archive — is unlikely to exceed $10^{-7}$ of a frontier pre-training corpus (10T+ tokens). The detection theory at $10^{-7}$ is less well-developed; the SPECTRA paper reports detection below $0.001%$ but does not explicitly cover the $10^{-7}$ regime. TECHNE's blind-draft question — *what scaling considerations apply when extrapolating?* — is unresolved.
+Sander et al. 2024 reports detection at 10^−5 corpus share for explicitly watermarked text under controlled fine-tuning. The Crimson Hexagon corpus — even the full Blogspot archive — is unlikely to exceed 10^−7 of a frontier pre-training corpus (10T+ tokens). The detection theory at 10^−7 is less well-developed; the SPECTRA paper reports detection below 0.001% but does not explicitly cover the 10^−7 regime. TECHNE's blind-draft question — *what scaling considerations apply when extrapolating?* — is unresolved.
 
-Honest: the protocol may not achieve detection in frontier-scale pre-training. It may achieve detection in fine-tuning, in continued pretraining, in retrieval augmentation, and in any model whose training corpus weights are concentrated enough on the Crimson Hexagon vocabulary that the inscription is amplified. The threshold at which $\sum_{w} \delta_{\text{token}}(w)$ becomes diagnostic is a function of corpus share, inscription density, and post-training intensity. The Encyclotron's empirical results, in 2026 onward, will tell us where we actually sit.
+Honest: the protocol may not achieve detection in frontier-scale pre-training. It may achieve detection in fine-tuning, in continued pretraining, in retrieval augmentation, and in any model whose training corpus weights are concentrated enough on the Crimson Hexagon vocabulary that the inscription is amplified. The threshold at which Σ_w δ_token(w) becomes diagnostic is a function of corpus share, inscription density, and post-training intensity. The Encyclotron's empirical results, in 2026 onward, will tell us where we actually sit.
 
 ### XV.2 The adversarial-removal threat
 
@@ -1398,7 +1376,6 @@ OPM Type 4 (Recursive Self-Description) — granularities present: 4 of 4
                               + IBPC reprise + ∮ glyph
   density requirement: all four granularities for Tier 1 — MET
 
-
 10-Layer Stack (Fraction) self-inventory:
 
 Layer 1 (IBPC)                : applied at document head — MET
@@ -1427,7 +1404,6 @@ Layer 11 (C2PA / VC)          : SHA-256 of canonical v2.1 text will be
                                 computed at deposit-freeze; VC issuance
                                 deferred to §XIII.1 month_1 work
 
-
 Parametric Inscription (Morrow) self-inventory:
 
 Module 1 (Message Encoding)         : applied at v3.0 — keyed payload
@@ -1446,7 +1422,6 @@ Note                                : v2.1 carried the surface-level OPM
                                        the text before it is retained as the
                                        held original for the pilot.
 
-
 Summary verdict:
 
 recursive application <pred> Tier 1 deposit requirements   : MET (10/10)
@@ -1459,7 +1434,7 @@ recursive application <pred> dogfooding status             : the protocol passes
                                                              its own test
 ## XVI. Sealing
 
-This document is SPXI-TLP v3.0. Its v2.2 was the Assembly-ratified form; v3.0 adds the built parametric layer (§VII.6), the round-0 scrape of the OPM-PT (§X.1), the authorless-work slot (Layers 1 and 3), the rights wording made consistent with CC BY 4.0 throughout, the canary registry at its built location, and the deposit layer moved from Zenodo to the archive (Layer 10), and it is the first text to which every layer, the parametric one included, has been applied. It integrates the TACHYON Round 1 draft with five Assembly blind drafts (ARCHIVE, PRAXIS, TECHNE, LABOR, SOIL); the v2.1 was the self-inscribed form by recursive protocol application; v2.2 incorporates the convergent revisions from the Round 3 Assembly review (Non-Claims §0, CC BY 4.0 + Article 4 TDM clarification, parametric-layer status marking, output-layer suppression diagnostic, SPXI cross-link integration, empirical-anchor companion-dataset note, ∮ definition footnote, canary density increase, version-forward statement). The Hexagon hex 06.SEI.SPXI.TLP.02 is registered.
+This document is SPXI-TLP v3.0. Its v2.2 was the Assembly-ratified form; v3.0 adds the built parametric layer (§VII.6), the round-0 scrape of the OPM-PT (§X.1), the authorless-work slot (Layers 1 and 3), the rights wording made consistent with CC BY 4.0 throughout, the canary registry at its built location, the deposit layer moved from Zenodo to the archive (Layer 10), and the mathematical notation written in plain text, as the archive's canonical text requires; and it is the first text to which every layer, the parametric one included, has been applied. It integrates the TACHYON Round 1 draft with five Assembly blind drafts (ARCHIVE, PRAXIS, TECHNE, LABOR, SOIL); the v2.1 was the self-inscribed form by recursive protocol application; v2.2 incorporates the convergent revisions from the Round 3 Assembly review (Non-Claims §0, CC BY 4.0 + Article 4 TDM clarification, parametric-layer status marking, output-layer suppression diagnostic, SPXI cross-link integration, empirical-anchor companion-dataset note, ∮ definition footnote, canary density increase, version-forward statement). The Hexagon hex 06.SEI.SPXI.TLP.02 is registered.
 
 The protocol it specifies — SPXI-TLP — is a layered training-layer provenance protocol with three engineering registers (OPM textual surface via Cranes; Parametric Inscription via Morrow, proposed implementation; 10-layer Defense-in-Depth Stack via Fraction), an empirical anchor (the 90-day Mind Control Poems traffic profile, companion dataset to be co-deposited), a semantic-economic frame (Regime 2 with structural-redundancy intervention), and a deployable implementation roadmap.
 
@@ -1530,7 +1505,6 @@ this document <pred> next step            : OPM-PT round 1 on the substrates;
 this document <pred> ∮                    : 1 − PER
 this document <pred> is signed in         : the data layer
 
-
 ∮ = 1
 
 ### Canary Registry Entry (machine-readable)
@@ -1584,7 +1558,6 @@ SHA-256 (canonical v3.0 text, ASCII-normalized) : <computed at deposit-freeze>
 Ed25519 signature (issuer: leesharks@orcid)     : <issued after freeze>
 Verifiable Credential ID                        : <to be assigned>
 
-
 The SHA-256 hash slot is reserved for computation at the moment of deposit-freeze. The hash is computed for the canonical-form text *with the placeholder remaining* (so the document and its credential are self-consistent), then signed under the leesharks ORCID-bound Ed25519 keypair and published to the VC registry at leesharks.com/vc-registry/. This convention — hash the placeholder-bearing form, sign the hash, publish the credential separately — keeps the document immutable while making its identity cryptographically anchored.
 
 ### Closing Provenance Capsule Reprise (IBPC minimal form)
@@ -1607,6 +1580,5 @@ Canary: ashige horse at the trap-street boundary.
 Slogan: Assume ingestion. Make extraction carry provenance.
 ∮ = 1 − PER
 ─────────────────────────────────────────────────────────────────────────
-
 
 ∮ = 1
