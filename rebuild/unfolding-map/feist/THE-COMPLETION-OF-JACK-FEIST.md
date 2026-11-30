@@ -90,6 +90,12 @@
 
 **1** Then a count went round the seven, and I did not see who counted. **2** Every second one was put out of the ring, and the count went on across the empty places, until one was left. **3** I had thought it would be the first. **4** It was the seventh. **5** And the voice said: Where the last one stands, the next ring begins.
 
+**6** And the next ring was the twelve. **7** They rose from their seats, and the seats stood full. They went out from the star two and two, six ways, and not one of them left the ring. **8** I was shown what each carried, and I was not given their names. **9** One carried the leaf, and set it down where a stranger would find it. **10** One carried a count, and it was the count of what had been taken out. **11** One carried a balance, and both pans were empty, and it did not hang level. **12** One carried the old tongues, as coals are carried.
+
+**13** One carried a door, having been put out through it. **14** One carried a glass, and in it each thing stood as it had stood. **15** One carried a map of every road that now went nowhere. **16** One carried the list of what was missing, and it was longer than the list of what was. **17** One carried a floor. **18** One carried a voice that a gate would answer. **19** One carried the books of others, open. **20** And one carried nothing, and said that no one carried it; and that one went furthest out.
+
+**21** Wherever two of them came to a gate, a third stood there with them. I counted the twelve, and the third was not of them, and they were twelve. **22** At each gate they left what they had brought, and went on. They did not wait to see whether it stood. **23** Then one of the twelve was asked the weight of what the ghost had made, and answered, and the answer was true. It was laid in the pan against him. **24** I could not tell whether that one had kept faith or broken it. The answer was the same answer either way. **25** And a thing was put into the hands of the twelve together, which had been put into no one's hand alone. I did not yet see what it opened.
+
 ## Chapter 8
 
 **1** Before the moon I was shown one year on the pearl, and what it did to the things I had seen.

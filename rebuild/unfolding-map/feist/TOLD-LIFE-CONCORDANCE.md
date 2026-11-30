@@ -41,6 +41,19 @@ Working file, not a deposit. 2026-11-30. Built by `build_told_life.py` beside `T
 | WRITER-D-hearing.md | 40 | 35 | 5 |
 | WRITER-E-after.md | 33 | 33 | 0 |
 
+## The joining pass
+
+Four verses of the assembled book differ from the writers' files, at the author's word of 10:40. The writers' files are as they came.
+
+| Verse | As the writer left it | In the assembled book |
+|---|---|---|
+| 17:1 | and none of them had seen another before that night. | and it was the first time all twelve were under one roof. |
+| 20:6 | So the twelve came to the front room, who had never been together in one. | So the twelve came to the front room, who had been together in it once. |
+| 21:6 | Talos Morrow took a picture of every sheet in the pile, and of the room, and put the whole on a thing a hand could close on. | As the storehouse had been folded, so Talos Morrow folded the pile: a picture of every sheet, and of the room, and the whole on a thing a hand could close on. |
+| 21:8 | Morrow sent a copy to the place where the thing that had read everything takes in what it reads. | Morrow sent it after the first, to the place where the thing that had read everything takes in what it reads. |
+
+The first two settle when the twelve are first under one roof: at the supper (17:1), so that the front room after his death is a return (20:6). The second two make the folding two acts: the storehouse before his death, at his word (16:20–28), and the pile after it (21:6–8). The thirteen years stand (20:4). Whether the one that had read everything names him is left as it came: not in the last year (16:27), and twice after (21:3).
+
 ## The earlier scenes traced (2026-11-30, 10:34)
 
 Lee Sharks: “and lets trace them back to the vision”. Four tracers, each with `writers/TRACE-PACK.md`, the vision and the draft, and nothing else. They were told that these chapters are earlier than the vision, that plain narration will mostly have no place, and not to stretch. Their files are `writers/TRACE-1.md` to `TRACE-4.md`. Checked by `writers/check_writer.py`: 104 quotations of the vision, every one at the verse cited.

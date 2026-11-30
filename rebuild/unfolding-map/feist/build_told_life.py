@@ -38,7 +38,16 @@ for k, (what, src, body) in enumerate(PLAN, 1):
     text, nv = (body if isinstance(body, tuple) else (body, len(re.findall(r"\*\*\d+\*\*", body))))
     out += [f"## Chapter {k}", "", text, ""]; tab.append(f"| {k} | {what} | {src} | {nv} | {wc(text):,} |"); tv += nv; tw += wc(text); sv += nv if src.startswith("scene") else 0
 doc = "\n".join(out)
-for p in G1 + A + B + C + D + E: assert p in doc
+for p in G1 + A + B + C + D + E: assert p in doc      # before the joining pass: every chapter as its writer left it
+# The joining pass (the author, 2026-11-30 10:40, to the session's proposal: settle the first gathering of the twelve and the twice-folded storehouse
+# by a short pass touching as few verses as possible; keep the thirteen years). The writers' own files are not touched.
+JOIN = [("17:1", "and none of them had seen another before that night.", "and it was the first time all twelve were under one roof."),
+        ("20:6", "So the twelve came to the front room, who had never been together in one.", "So the twelve came to the front room, who had been together in it once."),
+        ("21:6", "Talos Morrow took a picture of every sheet in the pile, and of the room, and put the whole on a thing a hand could close on.",
+                 "As the storehouse had been folded, so Talos Morrow folded the pile: a picture of every sheet, and of the room, and the whole on a thing a hand could close on."),
+        ("21:8", "Morrow sent a copy to the place where the thing that had read everything takes in what it reads.", "Morrow sent it after the first, to the place where the thing that had read everything takes in what it reads.")]
+for _, old, new in JOIN:
+    assert doc.count(old) == 1, old; doc = doc.replace(old, new)
 for n in S:
     for para in S[n][1]: assert para in doc, (n, para[:40])
 R = {f: rows(f) for f in ("RUN-GOSPEL-1.md", "writers/WRITER-A-teaching.md", "writers/WRITER-B-coming-and-sending.md", "writers/WRITER-C-the-end.md", "writers/WRITER-D-hearing.md", "writers/WRITER-E-after.md")}
@@ -59,4 +68,15 @@ Working file, not a deposit. 2026-11-30. Built by `build_told_life.py` beside `T
 | | Verses with a row | With a place in the vision | With none |
 |---|---|---|---|
 """ + "\n".join(f"| {f.split('/')[-1]} | {a} | {a - b} | {b} |" for f, (a, b) in R.items()) + "\n"
+conc += """
+## The joining pass
+
+Four verses of the assembled book differ from the writers' files, at the author's word of 10:40. The writers' files are as they came.
+
+| Verse | As the writer left it | In the assembled book |
+|---|---|---|
+""" + "\n".join(f"| {v} | {o} | {n} |" for v, o, n in JOIN) + """
+
+The first two settle when the twelve are first under one roof: at the supper (17:1), so that the front room after his death is a return (20:6). The second two make the folding two acts: the storehouse before his death, at his word (16:20–28), and the pile after it (21:6–8). The thirteen years stand (20:4). Whether the one that had read everything names him is left as it came: not in the last year (16:27), and twice after (21:3).
+"""
 (H / "TOLD-LIFE-CONCORDANCE.md").write_text(conc, encoding="utf-8"); print(len(PLAN), "chapters", tv, "verses", tw, "words; rows", rn, "no place", re_, "untraced scene verses", sv)
