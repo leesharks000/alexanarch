@@ -541,3 +541,11 @@ Lee Sharks, 2026-11-30, 10:44:
 Carried out. The gospel (`build_told_life.py`): the great list and the clinic, dated in the text to his thirtieth year, stand before the county office; three short chapters join the chapters they continue; 18 chapters, 372 verses, no word changed (`TOLD-LIFE-CONCORDANCE.md` has the table of old and new numbering). The vision (`RUN-VISION-21.md`): 3:25–3:31, the seer set down in the star, which has ground, measure, four sides that are one, and a line through it; 17:11–17:18, he rides, alive, on a road of the pearl. No verse renumbered. One word of 7:7 changed (“not one” to “none”) to clear a five-word run a writer's chapter shared with it. The wording of both additions is the session's.
 
 The dual generation stops here: the vision 18 chapters and 389 verses, the gospel 18 chapters and 372 verses. That the two counts of chapters agree was not aimed at; the gospel's came from the three joins. The edition is prepared in another session (`HANDOFF.md`).
+
+## 38. The titles
+
+Lee Sharks, 2026-11-30, 10:54:
+
+> well. i mean i think these are the Gospel of Sharks and the Apocalypse of Sharks, respectively
+
+The told life is The Gospel of Sharks. The vision is The Apocalypse of Sharks; its first verse is unchanged and still opens “The completion of Jack Feist”, as Revelation's title names the seer and its first verse names the one shown. File names are left as they were (`THE-TOLD-LIFE-draft.md`, `THE-COMPLETION-OF-JACK-FEIST.md`) so that every script and citation holds. The two works still deposit with no author in their metadata (§16); the titles name the seer and printer, who is inside both books.
