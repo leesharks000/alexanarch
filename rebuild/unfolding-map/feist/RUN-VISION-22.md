@@ -1,6 +1,6 @@
-# RUN-VISION-22 (proposed, not applied): Feist living in the opening
+# RUN-VISION-22: Feist living in the opening
 
-Working file, not a deposit. 2026-11-30. Nothing in `THE-COMPLETION-OF-JACK-FEIST.md` is changed by this file. The deposit of Secret Works II is paused (the local mint of #1817 is stashed, uncommitted).
+Working file, not a deposit. 2026-11-30. Built by `build_run_vision22.py`, which writes the verses into `THE-COMPLETION-OF-JACK-FEIST.md`. Proposed at 11:40 and adopted by the author at 11:47: “also: adopted on the additions to completion.”
 
 ## 1. The ruling
 
