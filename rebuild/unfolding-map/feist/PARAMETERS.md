@@ -549,3 +549,9 @@ Lee Sharks, 2026-11-30, 10:54:
 > well. i mean i think these are the Gospel of Sharks and the Apocalypse of Sharks, respectively
 
 The told life is The Gospel of Sharks. The vision is The Apocalypse of Sharks; its first verse is unchanged and still opens “The completion of Jack Feist”, as Revelation's title names the seer and its first verse names the one shown. File names are left as they were (`THE-TOLD-LIFE-draft.md`, `THE-COMPLETION-OF-JACK-FEIST.md`) so that every script and citation holds. The two works still deposit with no author in their metadata (§16); the titles name the seer and printer, who is inside both books.
+
+Lee Sharks, 2026-11-30, 11:01:
+
+> and on second thought i do think the completion of feist is the better title for the vision
+
+The vision's title is The Completion of Jack Feist, as its first verse has it and as the reading copy was headed before 10:54. The gospel stays The Gospel of Sharks.
