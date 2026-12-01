@@ -1,6 +1,6 @@
 # Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew
 
-*Lee Sharks. Working draft, 30 November 2026; not deposited. The title is provisional. Seats: Nestle 1904 for the New Testament; the Abegg–Bowley–Cook transcriptions of the non-biblical scrolls (ETCBC); Swete for the Septuagint; Cohn–Wendland for Philo; Niese for Josephus. Square brackets in a scroll line mark letters an editor restored. Every count below is from these seats, by the scripts in rebuild/unfolding-map/dss/ (the Matthew lists), dss/rev/ (the Revelation list) and dss/challenge/ (the challenge). The research record for Matthew is The Dead Sea Scrolls as a Source for Matthew (dss/DSS-AND-MATTHEW.md); the paper this stands beside is How to Write Matthew from Revelation (#1812, v3.0, section D).*
+*Lee Sharks. Grammata: Journal of Operative Philology. EA-REVFIRST-SCROLLS-01, v1.0, 30 November 2026; also at revelationfirst.com/unfolding/scrolls/. With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. Seats: Nestle 1904 for the New Testament; the Abegg–Bowley–Cook transcriptions of the non-biblical scrolls (ETCBC); Swete for the Septuagint; Cohn–Wendland for Philo; Niese for Josephus. Square brackets in a scroll line mark letters an editor restored. Every count below is from these seats, by the scripts in [rebuild/unfolding-map/dss/](https://github.com/leesharks000/alexanarch/tree/main/rebuild/unfolding-map/dss) (the Matthew lists), dss/rev/ (the Revelation list) and dss/challenge/ (the challenge, with the blind readers' files), runnable from a checkout as [revelationfirst.com/unfolding/notebook/work/](https://www.revelationfirst.com/unfolding/notebook/work/) describes. The research record for Matthew is The Dead Sea Scrolls as a Source for Matthew (dss/DSS-AND-MATTHEW.md); the paper this stands beside is How to Write Matthew from Revelation (#1812, v3.0, section D).*
 
 ---
 
@@ -430,7 +430,7 @@ The background account is not false. At the level of composition it explains les
 - the Aramaic New Jerusalem text read through, not only checked for two words;
 - a sealed search of the extant literature for the conjunction of 11Q19 LXIV's two capital cases: a handing-over and a cursing, punished alike, given different ends (3.7a).
 
-A deposit of this paper states which of these were outstanding at deposit.
+At deposit, on 30 November 2026, all of these were outstanding.
 
 These limits are stated in the record because they were measured. No reader needs to diagnose the investigator to find them.
 
