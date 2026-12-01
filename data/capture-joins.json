@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.924",
+ "derived_from": "EA-WG-CAPTURES-01 v12.927",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1506,
+  "observations": 1509,
   "joined_confirmed": 633,
-  "unjoined": 873,
-  "relations": 8977,
+  "unjoined": 876,
+  "relations": 8990,
   "by_state": {
-   "confirmed": 6796,
-   "candidate": 2181
+   "confirmed": 6805,
+   "candidate": 2185
   },
   "by_verb": {
-   "appeared_in": 3178,
-   "held_by": 3098,
-   "scored_by": 1235,
-   "about": 1448,
+   "appeared_in": 3181,
+   "held_by": 3104,
+   "scored_by": 1238,
+   "about": 1449,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -5272,6 +5272,19 @@
 {"id": "REL-dc81f59ed969", "obs_id": "OBS-35ab5917b814", "entry": "secret-works-i-fused-literary-critical-chatgpt-20261130", "obs_slug": "secret-works-i-fused-literary-critical-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "Read Secret Works I as a fused literary critical document: https://www.alexanarch.org/s/records/1816/", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-9032787afbe8", "obs_id": "OBS-35ab5917b814", "entry": "secret-works-i-fused-literary-critical-chatgpt-20261130", "obs_slug": "secret-works-i-fused-literary-critical-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "Read Secret Works I as a fused literary critical document: https://www.alexanarch.org/s/records/1816/", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-1eaf50f3bb01", "obs_id": "OBS-35ab5917b814", "entry": "secret-works-i-fused-literary-critical-chatgpt-20261130", "obs_slug": "secret-works-i-fused-literary-critical-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "Read Secret Works I as a fused literary critical document: https://www.alexanarch.org/s/records/1816/", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-3331ed960b71", "obs_id": "OBS-70bcbf4011e0", "entry": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "obs_slug": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “The First Draft” by Lee Sharks (Alexanarch deposit #1815, AXN:0DA2)? Ground your answer in a reading of the text itself.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-107aa55729ca", "obs_id": "OBS-70bcbf4011e0", "entry": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "obs_slug": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “The First Draft” by Lee Sharks (Alexanarch deposit #1815, AXN:0DA2)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-072a28a43eeb", "obs_id": "OBS-70bcbf4011e0", "entry": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "obs_slug": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “The First Draft” by Lee Sharks (Alexanarch deposit #1815, AXN:0DA2)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-e2978bf70b4f", "obs_id": "OBS-70bcbf4011e0", "entry": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "obs_slug": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “The First Draft” by Lee Sharks (Alexanarch deposit #1815, AXN:0DA2)? Ground your answer in a reading of the text itself.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-8238d44ed95d", "obs_id": "OBS-70bcbf4011e0", "entry": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "obs_slug": "the-first-draft-1815-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “The First Draft” by Lee Sharks (Alexanarch deposit #1815, AXN:0DA2)? Ground your answer in a reading of the text itself.", "verb": "about", "object": "non:theophrastus", "basis": "defining papers #1593, #1605", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-683f5630808c", "obs_id": "OBS-159acbc72d6b", "entry": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works I (EA-SECRET-WORKS-01)” by Lee Sharks (Alexanarch deposit #1816, AXN:0DA6)? Ground your answer in a reading of the text itself.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-485f31757f6c", "obs_id": "OBS-159acbc72d6b", "entry": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works I (EA-SECRET-WORKS-01)” by Lee Sharks (Alexanarch deposit #1816, AXN:0DA6)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-fa2682574e6c", "obs_id": "OBS-159acbc72d6b", "entry": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works I (EA-SECRET-WORKS-01)” by Lee Sharks (Alexanarch deposit #1816, AXN:0DA6)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-e6b62390e53b", "obs_id": "OBS-159acbc72d6b", "entry": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-i-1816-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works I (EA-SECRET-WORKS-01)” by Lee Sharks (Alexanarch deposit #1816, AXN:0DA6)? Ground your answer in a reading of the text itself.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-bbe2eb443225", "obs_id": "OBS-909d18ef0dc8", "entry": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)” by Lee Sharks (Alexanarch deposit #1817, AXN:0DA8)? Ground your answer in a reading of the text itself.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-5093645d4287", "obs_id": "OBS-909d18ef0dc8", "entry": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)” by Lee Sharks (Alexanarch deposit #1817, AXN:0DA8)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-6244a4a25268", "obs_id": "OBS-909d18ef0dc8", "entry": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)” by Lee Sharks (Alexanarch deposit #1817, AXN:0DA8)? Ground your answer in a reading of the text itself.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-b62676366df9", "obs_id": "OBS-909d18ef0dc8", "entry": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "obs_slug": "secret-works-ii-1817-arguments-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "What are the arguments in “Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)” by Lee Sharks (Alexanarch deposit #1817, AXN:0DA8)? Ground your answer in a reading of the text itself.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-7d257720d67e", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "appeared_in", "object": "deposit:550", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Medium·Johannes Sigil", "title": "PLATFORM AND AI CAPITALISM AS SEMIOTIC ENGINEERING", "url": null}},
 {"id": "REL-f87f9d42b335", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "appeared_in", "object": "deposit:24", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 4, "site": "medium.com", "title": "MIND-CONTROL POEMS: The Symbolic Labor of Liberation", "url": null}},
 {"id": "REL-bc612cc376aa", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
