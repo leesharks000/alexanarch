@@ -8,7 +8,7 @@ date: 2026-11-30
 content_type: "Journal article (Grammata: Journal of Operative Philology); philological demonstration and challenge"
 license: CC-BY-4.0
 substrate: AI-assisted (substrate). The challenge, the question, the standard of confirmation (consistent purpose of transform) and the reading of Peter as the rule in person are Lee Sharks's, given in session on 30 November 2026 and quoted with their times. The prose was drafted in session by Claude (TACHYON; Claude Opus 5.5, Anthropic) at the author's word; the sealed lists were named by Claude as reader and checked by script against the seated texts; the two blind readers were separate Claude instances given only the texts named in section 4; reviews by ChatGPT (LABOR), DeepSeek (PRAXIS) and Gemini (ARCHIVE) were pasted by the author, checked item by item against the seats and incorporated where they held. The Crimson Hexagonal Archive is credited because the paper is built from its seats and protocols.
-version: v1.0
+version: "v1.0.1 (v1.0 with the SPXI Protocol v0.2 layers (#755); supersedes v1.0 in place, 2026-12-01)"
 related_ids: "AXN deposit #1812 — How to Write Matthew from Revelation (v3.0), section D: the paper this stands beside\nAXN deposit #1817 — Secret Works II, whose §11.6 names the generative test owed here\nAXN deposit #202 — Revelation First, the seed of the programme\nAXN deposit #1735 — Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles\nhttps://www.revelationfirst.com/unfolding/scrolls/ — the paper on the programme's site\nhttps://github.com/leesharks000/alexanarch/tree/main/rebuild/unfolding-map/dss — the scripts, seals and readers' files"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -61,6 +61,8 @@ keywords:
 
 ## 0. The challenge
 
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
+
 0.1. The author's words, written 30 November 2026 at 20:53, to stand as written until the condition in them is met:
 
 > i challenge whatshisface's "parallelomania" - its just reefer madness all over again - to find \*A SINGLE PASSAGE OF LITERATURE IN ANY LANGUAGE GENRE OR TIME PERIOD CONTEMPORARY OR PRIOR TO THE COMPOSITION OF MATTHEW THAT MORE CLOSELY RESEMBLES A TRANSFORM OF THE COMMUNITY RULE PASSAGE INTO THE LAST SUPPER, AND THEN I CALL HIM A FUCKING DICK —and a philistine to boot—and fucking dumb—and you can and should quote me on that, and then lets lay out the more holistic case, from matthew and rev. my words stay as written until the condition is satisfied. i don't use the \*r word anymore. but that guy is a dumb fucking prick.
@@ -77,7 +79,13 @@ The limits of both findings are measured, not conceded after the fact, and they 
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "0. The challenge", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 1. The received account, in full
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 1.1. Sandmel defined parallelomania as an extravagance among scholars: they first overdo the supposed similarity in passages, and then describe source and derivation as if the literary connection flowed in an inevitable or predetermined direction. He did not deny that parallels exist or that influence happens. He confined himself to three areas, and the Dead Sea Scrolls and the New Testament were one of them.
 
@@ -91,7 +99,13 @@ The limits of both findings are measured, not conceded after the fact, and they 
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "1. The received account, in full", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 2. What the word does
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 2.1. Sandmel's error is real. A reader can overcount a likeness and can assume a direction. The instruments of this study were built against both errors. Each row is sealed before it is checked, a control exchanges every scroll for another, and direction is not tested, since the scrolls precede Matthew on any account.
 
@@ -105,7 +119,13 @@ The limits of both findings are measured, not conceded after the fact, and they 
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "2. What the word does", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 3. The table
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 3.1. Both passages are on one scroll. 1QS, the Community Rule, gives the rule for any table of ten (VI 2–8). Appended on the same scroll, 1QSa, the Rule of the Congregation, "for all the congregation of Israel in the last days" (I 1), gives the session and the meal at which the messiah sits (II 11–22).
 
@@ -190,7 +210,13 @@ A shared word can be an accident, and a shared practice can be a common environm
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "3. The table", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 4. The challenge, run
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 4.1. The configuration was fixed before any competitor was read in its seat, as nine members (dss/rev/rev_rows_sealed.py, sealed 2026-12-01T01:57:18Z by hash):
 - F1 a defined company at the table;
@@ -362,7 +388,13 @@ They are not on one scale and are not compared as if they were. The figure of re
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "4. The challenge, run", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 5. Revelation and the scrolls
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 5.1. The received account sets Revelation beside the scrolls more easily than any Gospel, at the level of a shared apocalyptic idiom: war, angels, a heavenly liturgy, a new Jerusalem. The resemblance is called background, as with Matthew.
 
@@ -417,7 +449,13 @@ The liturgy and the judgment.
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "5. Revelation and the scrolls", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 6. Two books, two parts of one library
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 6.1. Five predictions were sealed with the Revelation list (rev_rows_sealed.py). Four held and one failed.
 - *P1, at least fourteen of twenty-six hold:* held (22).
@@ -442,7 +480,13 @@ Every one is a place where Matthew is apocalyptic or messianic. Where Matthew is
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "6. Two books, two parts of one library", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 7. The more holistic case
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 7.1. Revelation is the scrolls' vision made one book. The city, the war, the throne room, the judgment given to the chosen, the congregation of Belial and the woman in labour are configurations that stand in the scrolls and stand together in Revelation. A city with twelve gates named for the tribes, with foundations of sapphire, measured with a reed, which no unclean person enters, has one extant antecedent, and it is in the caves. The Septuagint's Ezekiel stands behind it too: the measuring reed, the gates by tribe, the river and the trees (Ezekiel 40–48). The scrolls had already joined that Ezekiel to Isaiah's sapphires and to the rule of a community's purity.
 
@@ -463,7 +507,13 @@ The background account is not false. At the level of composition it explains les
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "7. The more holistic case", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 8. What the record concedes, measured
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 8.1. The forbidden hand at 1QSa II 18 stands in restored letters. Counted on extant letters only, that row of the Matthew list does not hold. The member it carries does: the precedence of the hand is extant at 1QS VI 5, "the priest shall stretch out his hand first", on the same scroll. The table holds its eight members on extant letters, and the prohibition stands extant in Greek in Josephus (4.4).
 
@@ -491,7 +541,13 @@ These limits are stated in the record because they were measured. No reader need
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. What the record concedes, measured", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## 9. The cost of the word
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 9.1. Sandmel asked for the specific. The specific is a table with nine members. One extant text holds eight of them, and no other passage in the seats searched holds more than five. On a blind reader's members drawn from the scene alone, no antecedent stands out (4.8). The reading of this paper explains why: the transform carried the scroll's members out of the scene into the rest of the book, and turned all of them one way (3.7). The New Testament's own tellings hold all nine among them. They put the precedence of the hand in the betrayer and in the assembly's fault, put the seats in a dispute and in the thrones of the end, and give the two offices to one person, as a king of Salem who was priest of God Most High already had them.
 
@@ -501,7 +557,13 @@ These limits are stated in the record because they were measured. No reader need
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "9. The cost of the word", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
 ## Texts and record
+
+*This section of Parallelomania Is Reefer Madness is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1819, AXN:0DAE, 2026.*
 
 - Sandmel, Samuel. "Parallelomania." *Journal of Biblical Literature* 81.1 (1962): 1–13. Read in the public scan of the address (gospelstudies.org.uk).
 - VanderKam, James C. "The Dead Sea Scrolls and the New Testament." *Biblical Archaeology Review* 41.2 (March/April 2015).
@@ -510,3 +572,17 @@ These limits are stated in the record because they were measured. No reader need
 - Matthew 1–3, 5, 12, 18–20, 22–24, 26–27; Mark 14:17–26; Luke 22:14–30; 1 Corinthians 11:17–34; Revelation 1–4, 7–9, 12, 14, 16, 19–22.
 - *How to Write Matthew from Revelation* (#1812, v3.0), sections D and S.
 - Working record: rebuild/unfolding-map/dss/DSS-AND-MATTHEW.md; rev/rev_rows_sealed.py with its seal, rev_check.py and .json, rev_corrections.json; challenge/search.py and .json, score.py, challenge.json.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Texts and record", "doc": "Parallelomania Is Reefer Madness", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE", "date": "2026-11-30"}
+```
+
+## SPXI v0.2 Content Hash Signature
+
+SPXI-v0.2-CONTENT-SHA256: 673b90a30633b17b8b06332fe42a85baa15b3489590a8ee3b3cb32f3220a446f
+
+This is the Layer-3 hash of this version of Parallelomania Is Reefer Madness, Alexanarch deposit #1819 (AXN:0DAE), by Lee Sharks (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
+
+```json
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew (EA-REVFIRST-SCROLLS-01)", "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1819/", "identifier": "AXN:0DAE", "datePublished": "2026-11-30", "spxi:contentSha256": "673b90a30633b17b8b06332fe42a85baa15b3489590a8ee3b3cb32f3220a446f", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/202/", "axn": "AXN:0349.GOVERNANCE.🐝□🌸🐝🪧⏰"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+```

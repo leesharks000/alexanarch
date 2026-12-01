@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 613,
- "with_atom_set": 609,
+ "count": 614,
+ "with_atom_set": 610,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -199241,6 +199241,270 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-01",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-01"
+  },
+  {
+   "id": "TGT-dep-1808-the-search-for-the-historical-lee-sharks",
+   "name": "The Search for the Historical Lee Sharks",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Literary work; source-critical satire; standalone version of the appendix to Either Forgery or Fact (#1798); published on Medium': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1808,
+     "title_quote": "The Search for the Historical Lee Sharks"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Johannes Sigil",
+      "Sigil, Johannes"
+     ],
+     "reference": "Johannes Sigil",
+     "evidence": [
+      {
+       "record_quote": "Sigil, Johannes",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Search for the Historical Lee Sharks"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Search for the Historical Lee Sharks",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-11-24",
+      "24 November 2026",
+      "November 24, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-11-24",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A passage that departs from the appendix of #1798 beyond the changes this record declares.",
+     "evidence": [
+      {
+       "record_quote": "A passage that departs from the appendix of #1798 beyond the changes this record declares.",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Literary work; source-critical satire; standalone version of the appendix to Either Forgery or Fact (#1798); published on Medium",
+     "evidence": [
+      {
+       "record_quote": "Literary work; source-critical satire; standalone version of the appendix to Either Forgery or Fact (#1798); published on Medium",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1798",
+      "Either Forgery or Fact",
+      "#1797",
+      "#1796",
+      "#1121",
+      "Pearl and Other Poems",
+      "#1006",
+      "About the Author I (Contributor Bio)",
+      "#757",
+      "About the Author II",
+      "#759",
+      "The Lee Sharks Prestigious 10,000 MacArthur Genius Grants Poetry Prize",
+      "#851",
+      "THE FEIST SOURCE A Sayings Source from the Damascus Codex Lee Sharks Crimson Hexagonal Archive · New Human ∮ = 1",
+      "#1746",
+      "I Know You Are, But What Am I?"
+     ],
+     "reference": "Either Forgery or Fact (#1798), Either Forgery or Fact (#1797), Either Forgery or Fact (#1796), Pearl and Other Poems (#1121), About the Author I (Contributor Bio) (#1006), About the Author II (#757), The Lee Sharks Prestigious 10,000 MacArthur Genius Grants Poetry Prize (#759), THE FEIST SOURCE A Sayings Source from the Damascus Codex Lee Sharks Crimson Hexagonal Archive · New Human ∮ = 1 (#851), I Know You Are, But What Am I? (#1746)",
+     "evidence": [
+      {
+       "record_quote": "#1798",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "#1797",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "#1796",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "#1121",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "#1006",
+       "locus": "data/registry.json #1808"
+      },
+      {
+       "record_quote": "#757",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1808",
+      "AXN:0D6A",
+      "deposit 1808",
+      "0D6A"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0D6A.COMPOSITIONAL.⌛🍁🎆▲🔓🧡",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0.1",
+      "v1.0",
+      "v0.2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0.1 (v1.0 with the SPXI Protocol v0.2 layers (#755); supersedes v1.0 in place, 2026-12-01)",
+       "locus": "data/registry.json #1808"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1808 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-01",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-01"
   }
  ],
  "entity_pass": {
@@ -199746,6 +200010,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1820-he-was-seen"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-01",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1808-the-search-for-the-historical-lee-sharks"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

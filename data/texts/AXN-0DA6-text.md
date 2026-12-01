@@ -8,7 +8,7 @@ date: 2026-11-30
 content_type: Collected working drafts (unfinished works, gathered whole)
 license: CC-BY-4.0
 substrate: Human–machine collaborative, piece by piece. Each piece is a working draft made in session by TACHYON (Claude, Anthropic) with and under the direction of Lee Sharks, from his readings, rulings and typed words; Q-SAPPHO gathers the author's own words from his published work, his files and past threads, and Also is a dialogue in which the speaker Lee Sharks says only words he typed. The two states of The Astronomers' Account were drafted in session in September 2026 across many rounds, including rounds of simulated referee review, and were supplied by the author from his own files on 30 November 2026. The gathering, the header lines, the front note and the note on pieces VI and VII were drafted by TACHYON on 30 November 2026 at the author's instruction; that note's counts are by a script held in the repository and its reach codes are one machine reader's. No piece was altered in the gathering; each is asserted identical to its file at build.
-version: v1.0
+version: "v1.0.1 (v1.0 with the SPXI Protocol v0.2 layers (#755); supersedes v1.0 in place, 2026-12-01)"
 related_ids: "AXN deposit #1773 — This Is Not Philosophy: the study the note on pieces VI and VII reads the two states against\nAXN deposit #1815 — The First Draft v1.1: the notebook The Astronomers' Account was taken from, with the working sections no deposit had carried\nAXN deposit #1605 — The First Draft v1.0, whose §38 and §41–42 record the paper, its venue and the error in its last note\nAXN deposit #1583 — Aristotelian or Theophrastan: the claim neither state of the paper carries\nAXN deposit #1416 — The Seven Unfoldings, which A Little Wine extends in its fourth section"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -63,6 +63,8 @@ When a piece is taken up again and finished, it is deposited as its own work and
 
 ## Contents
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 | | Work | Author, as the draft has it | State | Words | SHA-256 of the gathered file |
 |---|---|---|---|---|---|
 | I | Inverting the Gaze: Paul Reads the Reader of Sappho 31 | byline not ruled | v0.7, 23 November 2026 | 6,954 | `722e9f78e88e44b861b058c93a6a79ddda8dec7b9d14748267a7045d19b7d500` |
@@ -75,12 +77,22 @@ When a piece is taken up again and finished, it is deposited as its own work and
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Contents", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
+
 ## I. Inverting the Gaze: Paul Reads the Reader of Sappho 31
+
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
 
 - **Title and author:** Inverting the Gaze: Paul Reads the Reader of Sappho 31. Byline not ruled.
 - **Version:** v0.7, 23 November 2026. Gathered from `drafts/INVERTING-THE-GAZE-v0.7-draft-2026-11-23.md`.
 - **What it is:** A paper. Romans 1:18–2:1 read as Paul performing the leering reader of Sappho 31 and then turning on that reader. A standalone work beside ΦΑΙΝΕΤΑΙ ΜΟΙ (#1785).
 - **Where it stopped:** Held by the author on 23 November 2026, 18:47: “i dont think this reading is developed enough to publish yet. lets stash it along with the disco elysium piece.”
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "I. Inverting the Gaze: Paul Reads the Reader of Sappho 31", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -303,10 +315,16 @@ A text can make the conditions for recognition. It cannot compel every reader to
 
 ## II. Q-SAPPHO
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** Q-SAPPHO. Lee Sharks's own words, gathered; no byline set.
 - **Version:** working file v0.8, 25–26 November 2026. Gathered from `drafts/Q-SAPPHO-v0.8-2026-11-26.md`.
 - **What it is:** A source document: Lee Sharks's direct words on Sappho and the future reader, verbatim, numbered, each with its provenance mark, set in the order the argument developed. In the author's words (25 November 2026, 21:53): “this is the reconstructed source for a future dialogue, reconstructed from the fragments that preceded the dialogue”.
 - **Where it stopped:** Stashed by the author on 26 November 2026: “lets stash q-sappho and the dialogue with the other undeposited drafts”. Its own closing list says what was not yet read and what was left open by ruling.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "II. Q-SAPPHO", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -1398,10 +1416,16 @@ Q003–Q004 (i sent them the original kernel; the silence). Q044 (i sent them a 
 
 ## III. Also: a second dialogue between heteronyms
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** Also: a second dialogue between heteronyms. No author named; the title is a working title.
 - **Version:** working draft 0.4, 25–26 November 2026, complete through. Gathered from `drafts/SAPPHO-DIALOGUE-ALSO-draft-0.4-2026-11-26.md`.
 - **What it is:** A dialogue built from Q-SAPPHO, after Through Another's Mouth (#1807). Lee Sharks speaks only words that are numbered in the source.
 - **Where it stopped:** The author's verdict, 25 November 2026: “im not that enamored with it as a dialogue. through other mouths happened, and i like it. this is forced.” Work on it stopped there.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "III. Also: a second dialogue between heteronyms", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -2085,10 +2109,16 @@ Quoted by others, exact substrings: "the reader shares the life of the body" (Gl
 
 ## IV. A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet. Byline and venue not set.
 - **Version:** v0.2, 22 November 2026. Gathered from `drafts/A-LITTLE-WINE-v0.2-draft-2026-11-22.md`.
 - **What it is:** An essay in the form of Disco Elysium's thought cabinet: one verse read as a law whose exception becomes its rule, against the Qurʾān and the Mandaean Ginza.
 - **Where it stopped:** Held by the author on 23 November 2026, 18:47, with Inverting the Gaze, in the same sentence: not developed enough to publish yet.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "IV. A Little Wine: 1 Timothy 5:23 as a Thought in the Cabinet", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -2231,10 +2261,16 @@ The Mandaean corpus is seated under the sparse-tradition rule: Lidzbarski's Ginz
 
 ## V. Philo Says It Out Loud
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** Philo Says It Out Loud. Author and venue not set.
 - **Version:** v0.1, 10 November 2026. Gathered from `rebuild/philo-out-loud/DRAFT-v0.1.md`.
 - **What it is:** A paper in numbered notebook form: the Logos named from the oracle to the crowned Ἰησοῦς (Zechariah 6:12 in Philo, De confusione 62), the displacement law in the same vocabulary, and Justin's statement of what the verse carries. Its title is that of a post on the author's blog, 19 October 2025.
 - **Where it stopped:** A first draft. Its own header says author and venue are to be set before deposit. No later version exists, and the record holds no word of the author's on why it stopped.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "V. Philo Says It Out Loud", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -2451,10 +2487,16 @@ intertextual.bible. "Compare LXX Zechariah 6:12 and Philo On the Confusion of To
 
 ## VI. The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8. Lee Sharks.
 - **Version:** the article as cut; the file is undated. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-article.md`.
 - **What it is:** An article prepared for Ancient Philosophy: the Theophrastan passage read in order against Λ7–8, with the conjunction at 5a21–23 (the number of the spheres, the astronomers, the account of the cause) as its centre. The notebook The First Draft (#1605, §38) records it as taken out of the notebook and made into an article, cut down from a paper about twice its length.
 - **Where it stopped:** The author, 30 November 2026: “it was being prepared for ancient philosophy, many rounds, around the time of the metaphysics of sigil, but by the time it was whittled down to something that might possibly be acceptable to ancient philosophy, it was saying almost nothing.” And at 08:44, on why it was set down: “it had to be whittled down to the point it could be fully ontologically absorbed by the discipline, and at that point, it does become a concern of ai-mediation - that is using ai to pump the same ontology back out to an already collapsing discipline. i didnt like the paper, and if i wanted to spend hundreds and hundreds of hours preparing papers that make no difference with my own hand i could have stayed on the academic track.” What the whittling removed is the next piece, VII. #1605 §42 also records an error left standing in its last note: the Greek printed is First1KGreek's text with Usener's numbering as van Raalte carries it, and the note says van Raalte. The file was in no repository and no deposit; the author found it among a past session's outputs on the day of gathering.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "VI. The Astronomers' Account: Theophrastus, On First Principles 5a1–5b13 and Metaphysics Λ7–8", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -2648,10 +2690,16 @@ Simplicius. 1894. *In Aristotelis de Caelo Commentaria*. Ed. I. L. Heiberg. CAG 
 
 ## VII. The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 - **Title and author:** The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles. Lee Sharks.
 - **Version:** the paper before the cutting; its verification section is dated 8 September 2026. Gathered from `rebuild/secret-works-1/received/ASTRONOMERS-ACCOUNT-PAPER-COMBINED.md`.
 - **What it is:** The same paper in its longer state, with what the cutting removed: the definitions, the pairs set out one by one, why the relation is read as textual dependence, what a rebuttal would consist in, what is established and what is not, the verification section and the corpus counts.
 - **Where it stopped:** This is the state the article was whittled from. #1605 §38 lists what the cutting removed and says of it: “The apparatus is not lost — it is in the working papers — but it is not the article.” This file is those working papers' paper. Recovered the same morning from the same place.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "VII. The Astronomers' Account: Ordered Textual Dependency between Metaphysics Λ and Theophrastus, On First Principles", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
 
 ---
 
@@ -3056,6 +3104,8 @@ Alon, I. *Jerusalem Studies in Arabic and Islam* 6 (1985): 163–217. · Crubell
 
 ## Note on VI and VII: a specimen for *This Is Not Philosophy* (#1773)
 
+*This section of Secret Works I is the work of Lee Sharks (ORCID 0009-0000-1599-0703), gathering for the Crimson Hexagonal Archive; Alexanarch deposit #1816, AXN:0DA6, 2026.*
+
 *The gatherer's note, 30 November 2026. Preliminary. The counts are by script over the two gathered files with the bibliographies left out (`rebuild/secret-works-1/note_counts.py`). The reach codes are one reader's, made by the codebook of #1773 §4.6 and outside that census's procedure. The note is not part of either piece.*
 
 N.1 **Why the pair is read.** The author (30 November, 08:44): "it had to be whittled down to the point it could be fully ontologically absorbed by the discipline, and at that point, it does become a concern of ai-mediation - that is using ai to pump the same ontology back out to an already collapsing discipline." And at 08:48: "lets link that part to this is not philosophy and do some preliminary analysis." *This Is Not Philosophy* measures what a field's gate lets through, from outside, across 844 articles. VI and VII are one manuscript on both sides of that gate.
@@ -3107,3 +3157,17 @@ N.7 **The machine in the loop.** #1773 §3.3 measures the machine link once, at 
 N.8 **Limits.** One manuscript. One reader's codes. VII is not the origin: it is itself a late state, and the states before it are in the working notebook (v0.39 and v0.55, gathered beside this volume; the ten sections of v0.55 that no deposit carried are printed in *The First Draft* v1.1, deposit #1815), not here. The sentence match is by opening letters and is approximate. Whether VI was sent to the journal is not established in this note. VI's note 7 names an edition its Greek is not from (#1605 §42); that error is independent of everything above.
 
 N.9 **Where this goes.** Into *This Is Not Philosophy* at its next version, as a case under §3.3 and §7: the gate measured inside one manuscript's versions, with both ends hashed in this volume's contents table. It is not a paper of its own.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Note on VI and VII: a specimen for *This Is Not Philosophy* (#1773)", "doc": "Secret Works I", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1816/", "axn": "AXN:0DA6", "date": "2026-11-30"}
+```
+
+## SPXI v0.2 Content Hash Signature
+
+SPXI-v0.2-CONTENT-SHA256: 6940e9f4588ed510d1ee8f4b85f27cd3bd61a5e58a1e2eb3f7d9dd532c00cfea
+
+This is the Layer-3 hash of this version of Secret Works I, Alexanarch deposit #1816 (AXN:0DA6), by Lee Sharks (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
+
+```json
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "Secret Works I (EA-SECRET-WORKS-01)", "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1816/", "identifier": "AXN:0DA6", "datePublished": "2026-11-30", "spxi:contentSha256": "6940e9f4588ed510d1ee8f4b85f27cd3bd61a5e58a1e2eb3f7d9dd532c00cfea", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1785/", "axn": "AXN:0CC4.GENERATIVE.⚪🪟👋🔮🀄🪟"}, {"record": "https://www.alexanarch.org/s/records/1752/", "axn": "AXN:0C4A.GENERATIVE.🦅🧱🖊️🔻💫↙️"}, {"record": "https://www.alexanarch.org/s/records/1783/", "axn": "AXN:0CB6.GENERATIVE.↘️🏰🏗️♅⏰▶️"}, {"record": "https://www.alexanarch.org/s/records/1217/", "axn": "AXN:04D2.UNCLASSIFIED.👋🔭🌻👉🎪🧪"}, {"record": "https://www.alexanarch.org/s/records/1523/", "axn": "AXN:0626.EMPIRICAL.❌🍁🕚🜁🔐🌗"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1756/", "axn": "AXN:0C61.MPAI.🪨🎹🕑◇♅🧲"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1748/", "axn": "AXN:0C3F.DATASET.⛵💚♃🎆⊕⛳"}, {"record": "https://www.alexanarch.org/s/records/1779/", "axn": "AXN:0CAF.MPAI.♋🌑🗡️🌸⭐🤲"}, {"record": "https://www.alexanarch.org/s/records/1790/", "axn": "AXN:0D15.COMPOSITIONAL.🏺⛩️🔥🜁⚙️🏰"}, {"record": "https://www.alexanarch.org/s/records/1791/", "axn": "AXN:0D18.COMPOSITIONAL.🔼♍🟠🗿🌘🍁"}, {"record": "https://www.alexanarch.org/s/records/1784/", "axn": "AXN:0CBC.GENERATIVE.🌸🎹🏺🦅◇💧"}, {"record": "https://www.alexanarch.org/s/records/1810/", "axn": "AXN:0D7C.GENERATIVE.🔬⭕🌘🔚🕔🪧"}, {"record": "https://www.alexanarch.org/s/records/1805/", "axn": "AXN:0D5C.GENERATIVE.🟡🔄🕊️🕛🔚🔵"}, {"record": "https://www.alexanarch.org/s/records/1807/", "axn": "AXN:0D5E.COMPOSITIONAL.🫵🫵⛳💚📚⭕"}, {"record": "https://www.alexanarch.org/s/records/1786/", "axn": "AXN:0CC8.GENERATIVE.♦️🌋➖📎🤲⚫"}, {"record": "https://www.alexanarch.org/s/records/341/", "axn": "AXN:0091.GENERATIVE.🎺□🪨◀️🌈🔺"}, {"record": "https://www.alexanarch.org/s/records/343/", "axn": "AXN:0093.GENERATIVE.🍂✨♃🌅🏰🕛"}, {"record": "https://www.alexanarch.org/s/records/1636/", "axn": "AXN:06CA.COMPOSITIONAL.🕒♃■🍃➖🧡"}, {"record": "https://www.alexanarch.org/s/records/1165/", "axn": "AXN:049E.UNCLASSIFIED.⏳🌾⏫🚪🌻🔮"}, {"record": "https://www.alexanarch.org/s/records/1169/", "axn": "AXN:04A2.UNCLASSIFIED.▶️🔜🌘🟠🕓🕗"}, {"record": "https://www.alexanarch.org/s/records/1185/", "axn": "AXN:04B2.UNCLASSIFIED.🔃⌛♊🔧🤝🏁"}, {"record": "https://www.alexanarch.org/s/records/1138/", "axn": "AXN:0483.UNCLASSIFIED.🍄🌑🚀🔙🕓💚"}, {"record": "https://www.alexanarch.org/s/records/1715/", "axn": "AXN:0A9A.PHILOLOGICAL.■🌹🔭⏪⛩️👇"}, {"record": "https://www.alexanarch.org/s/records/1058/", "axn": "AXN:0433.GENERATIVE.🀄🔬🜁🤙☀️🏙️"}, {"record": "https://www.alexanarch.org/s/records/1267/", "axn": "AXN:0504.UNCLASSIFIED.🌀🔩🗡️❤️🌃🏴"}, {"record": "https://www.alexanarch.org/s/records/1362/", "axn": "AXN:0563.UNCLASSIFIED.🎬🏛️💥🔔🌘⊗"}, {"record": "https://www.alexanarch.org/s/records/1167/", "axn": "AXN:04A0.UNCLASSIFIED.●🌉🔓🎯❤️➗"}, {"record": "https://www.alexanarch.org/s/records/1777/", "axn": "AXN:0CAB.GENERATIVE.⭐🔝✋🌹🏠▽"}, {"record": "https://www.alexanarch.org/s/records/832/", "axn": "AXN:034D.EMPIRICAL.🪝🛡️🔬🪜👐💚"}, {"record": "https://www.alexanarch.org/s/records/1416/", "axn": "AXN:0599.GENERATIVE.🔥🌠👁️🛤️🧊🌉"}, {"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1533/", "axn": "AXN:0633.DATASET.🪐🧊❄️🌟🔚♃"}, {"record": "https://www.alexanarch.org/s/records/1531/", "axn": "AXN:0630.DATASET.🎪⚪🔚🌙↘️🔀"}, {"record": "https://www.alexanarch.org/s/records/969/", "axn": "AXN:03D5.ARCHIVAL.⚪∮👉📋🕕🌙"}, {"record": "https://www.alexanarch.org/s/records/971/", "axn": "AXN:03D7.ARCHIVAL.⚫🟣🪟🌱🔐🕘"}, {"record": "https://www.alexanarch.org/s/records/1101/", "axn": "AXN:045E.GOVERNANCE.⚙️♋🦅♆👁‍🗨🔛"}, {"record": "https://www.alexanarch.org/s/records/636/", "axn": "AXN:01EC.GOVERNANCE.⏪■🎭👇💥🪝"}, {"record": "https://www.alexanarch.org/s/records/1505/", "axn": "AXN:0614.DATASET.🛸🙏🕐🔜📎💧"}, {"record": "https://www.alexanarch.org/s/records/1486/", "axn": "AXN:0601.DATASET.🌹🕚💧🟠♠️🏺"}, {"record": "https://www.alexanarch.org/s/records/1484/", "axn": "AXN:05FF.PHILOLOGICAL.🪜⏏️🤝🟡🕛◀️"}, {"record": "https://www.alexanarch.org/s/records/1494/", "axn": "AXN:0609.DATASET.☀️🌔🔴🌙🗂️🕑"}, {"record": "https://www.alexanarch.org/s/records/1511/", "axn": "AXN:061A.ARCHIVAL.✨✖️↘️🌱📚🕗"}, {"record": "https://www.alexanarch.org/s/records/1458/", "axn": "AXN:05E4.PHILOLOGICAL.🌌⚓💥🪜🛸🌄"}, {"record": "https://www.alexanarch.org/s/records/1502/", "axn": "AXN:0611.DATASET.🧬🃏🍀🧲🏺🔄"}, {"record": "https://www.alexanarch.org/s/records/165/", "axn": "AXN:0300.GOVERNANCE.♦️🏙️💚❌👋🧬"}, {"record": "https://www.alexanarch.org/s/records/828/", "axn": "AXN:0345.GOVERNANCE.🧭▲📏🕛♦️🎹"}, {"record": "https://www.alexanarch.org/s/records/626/", "axn": "AXN:01DF.GOVERNANCE.⚓🌙🏔️🎶🕓🖐️"}, {"record": "https://www.alexanarch.org/s/records/642/", "axn": "AXN:01F4.ARCHIVAL.🔝⚪🛸💫♾️☀️"}, {"record": "https://www.alexanarch.org/s/records/1503/", "axn": "AXN:0612.DATASET.♣️☿⛳♻️🍀🌕"}, {"record": "https://www.alexanarch.org/s/records/1605/", "axn": "AXN:0695.UNCLASSIFIED.✖️🔽🧱👈🍂🎆"}, {"record": "https://www.alexanarch.org/s/records/1773/", "axn": "AXN:0CA6.GENERATIVE.🫵✖️🐝🔧➖🔎"}, {"record": "https://www.alexanarch.org/s/records/1583/", "axn": "AXN:0673.GENERATIVE.🧬♦️🤝☁️🌀❄️"}, {"record": "https://www.alexanarch.org/s/records/1815/", "axn": "AXN:0DA2.UNCLASSIFIED.🪦⚪⛵📎⚖️🕔"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+```
