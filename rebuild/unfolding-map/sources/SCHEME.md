@@ -239,3 +239,54 @@ What Matthew does to Revelation, on these counts:
 Revelation's numbers dropped and names added are the episodes file's finding (numbers cut one way, names the other), now counted over the whole ledger and not ten episodes.
 
 **Still owed:** the operations that need a reader (O2, O3, O4, O12, O15, O16, O17), and the blind second reader for F, M3 and those operations.
+
+## 10. The reader operations, the second reader, and the economy test (2026-11-30, asked 20:30)
+
+**The reader operations.** The first coder hand-coded O2, O3, O4, O12, O15, O16 and O17 for all 366 rows (`codes.py`, OPS). For the Revelation rows the ledger's own move column was read with the two places.
+
+| Source | O2 staged | O3 made sign | O4 another bearer | O12 persons added | O15 widened | O16 narrowed | O17 open turn |
+|---|---|---|---|---|---|---|---|
+| Septuagint, named | 32 | 0 | 16 | 8 | 0 | 3 | 11 |
+| Septuagint, tacit | 14 | 0 | 21 | 10 | 3 | 0 | 0 |
+| Revelation | 27 | 8 | 20 | 21 | 0 | 9 | 1 |
+| Philo, with Revelation | 22 | 0 | 11 | 0 | 0 | 0 | 11 |
+| The letters | 4 | 2 | 0 | 2 | 0 | 0 | 0 |
+| Josephus | 0 | 12 | 9 | 0 | 0 | 0 | 0 |
+| The scrolls | 12 | 0 | 12 | 2 | 2 | 0 | 2 |
+
+**The blind second reader (§6.2).** 73 rows, a stratified fifth drawn with a fixed seed (`blind_sample.py`).
+- What the reader was given: the two places as text, the record's one-line note, and SCHEME.md §1 and §3 with the coding note.
+- What the reader was not given: the prediction, the totals, or the first coder's codes.
+- Codes: `blind_codes.json`. Agreement: `agreement.json`.
+
+Cohen's kappa against the first coder:
+
+| Code | Kappa | Same code |
+|---|---|---|
+| F | 0.64 | 73% |
+| O2 | 0.74 | |
+| O17 | 1.0 | |
+| O3 | 0.55 | |
+| O4 | 0.19 | |
+| O12 | 0.24 | |
+| O16 | 0.15 | |
+| O15 | 0.0 | |
+| M3 reversed | 0.16 | |
+
+Read against the 0.6 bar set in §6.2:
+- *Stable:* F, O2 and O17.
+- *Unstable* (reported, not dropped): O3, O4, O12, O15, O16 and M3.
+
+Where the two readers differ on F, the second reader moves rows out of speech:
+- Revelation into events, 9 of 32 rows against 5;
+- the letters into practice, 3 of 10 against 0;
+- Josephus into circumstance, 5 of 6 against 3.
+
+**The economy test.** Sealed in `OCCAM.sealed.md` (sha256 `357a7d2d…`, 01:32 UTC) before it was run. Run by `occam.py`; output `occam.json`.
+- Extant sources without Revelation reach 354 of Matthew's 1,068 verses (33.1%). With Revelation and Philo-through-Revelation, they reach 544 (50.9%).
+- Revelation reaches 190 verses that no other source reaches.
+- Within the received account's posited bins:
+  - DOUBLE (the remit of Q) goes from 40.2% to 63.6%.
+  - OWN (the remit of M) goes from 34.8% to 55.5%.
+  - Together, 131 verses.
+- P1, P2 and P3 held.
