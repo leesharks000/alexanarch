@@ -73,12 +73,17 @@ def treat(body: str, meta: dict):
     who = f"{name} ({meta['name_note']}; ORCID {ORCID})" if meta.get("name_note") else f"{name} (ORCID {ORCID})"
     rec = f"https://www.alexanarch.org/s/records/{n}/"
     lines = body.rstrip("\n").split("\n")
-    heads = _sections(lines)
+    # meta['protected']: (start, end) line ranges (0-based, end exclusive) given whole and unaltered inside a frame (a gathered work,
+    # an earlier version printed whole). No anchor or kernel is set inside them, and each one ends the frame section before it.
+    prot = sorted(meta.get("protected", []))
+    inside = lambda i: any(a <= i < b for a, b in prot)
+    heads = [i for i in _sections(lines) if not inside(i)]
+    cuts = sorted(set(heads + [a for a, b in prot] + [b for a, b in prot if b < len(lines)]))
     out = []
-    for k, i in enumerate(heads + [len(lines)]):
-        start = 0 if k == 0 else heads[k - 1]
+    for k, i in enumerate(cuts + [len(lines)]):
+        start = 0 if k == 0 else cuts[k - 1]
         seg = lines[start:i]
-        if k > 0:
+        if k > 0 and start in heads:
             h = lines[start]
             title = re.sub(r"^#+\s*", "", h).strip()
             anchor = (f"*This section of {short} is the work of {who}, {meta['position']}; Alexanarch deposit #{n}, AXN:{hx}, "
