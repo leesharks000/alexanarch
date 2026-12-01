@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 611,
- "with_atom_set": 607,
+ "count": 612,
+ "with_atom_set": 608,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -198733,6 +198733,254 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
+  },
+  {
+   "id": "TGT-dep-1819-parallelomania-is-reefer-madness",
+   "name": "Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew (EA-REVFIRST-SCROLLS-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); philological demonstration and challenge': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1819,
+     "title_quote": "Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew (EA-REVFIRST-SCROLLS-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Parallelomania Is Reefer Madness",
+      "Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew (EA-REVFIRST-SCROLLS-01)",
+      "EA-REVFIRST-SCROLLS-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Parallelomania Is Reefer Madness: The Dead Sea Scrolls in Revelation and Matthew (EA-REVFIRST-SCROLLS-01)",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-11-30",
+      "30 November 2026",
+      "November 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-11-30",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A row fails where its patterns are absent from the named seat; the challenge is met by an extant passage not later than Matthew that holds more of the sealed configuration, read with the operations, than 1QS VI with 1QSa II, or whose members Matthew turns as consistently; the purposive claim fails if a reader of Matthew whole, blind to the scrolls, finds the shared members kept or scattered rather than turned one way; the shelves fail if a second reader's sealed lists put Revelation's and Matthew's scroll rows in the same parts of the library.",
+     "evidence": [
+      {
+       "record_quote": "A row fails where its patterns are absent from the named seat; the challenge is met by an extant passage not later than Matthew that holds more of the sealed configuration, read with the operations, than 1QS VI with 1QSa II, or whose members Matthew turns as",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); philological demonstration and challenge",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); philological demonstration and challenge",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1819"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1817",
+      "Secret Works II",
+      "#202",
+      "Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document",
+      "#1735",
+      "Revelation First"
+     ],
+     "reference": "How to Write Matthew from Revelation (#1812), Secret Works II (#1817), Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document (#202), Revelation First (#1735)",
+     "evidence": [
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1819"
+      },
+      {
+       "record_quote": "#1817",
+       "locus": "data/registry.json #1819"
+      },
+      {
+       "record_quote": "#202",
+       "locus": "data/registry.json #1819"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1819",
+      "AXN:0DAE",
+      "deposit 1819",
+      "0DAE"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DAE.PHILOLOGICAL.📝🔮👁‍🗨⚡🕊️🥁",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1819"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1819 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
   }
  ],
  "entity_pass": {
@@ -199222,6 +199470,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1593-measuring-the-operation-not-the-name"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-11-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1819-parallelomania-is-reefer-madness"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
