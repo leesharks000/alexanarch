@@ -8,10 +8,13 @@ def norm(s):
     s = s.replace("æ", "ae").replace("œ", "oe")
     s = re.sub(r"[^\w]+", " ", s); return re.sub(r"\s+", " ", s).strip()
 def latin(s): return norm(s).replace("ae", "e").replace("j", "i").replace("v", "u")
-seats = ["eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt", "irenaeus-adversus-haereses/text/harvey-ii.ocr.txt",
+seats = ["eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt", "eusebius-historia-ecclesiastica-lake/text/historia-ecclesiastica.txt", "irenaeus-adversus-haereses/text/harvey-ii.ocr.txt",
          "justin-dialogus/text/*.txt", "lxx-swete/text/*.txt", "gnt-nestle1904/text/*.txt", "josephus/text/CA.txt",
          "diodorus-bibliotheca/text/*.txt", "athenaeus/original/perseus/*.xml", "remembrance-dossier/text/dio-orationes.txt"]
+EXTRA = ["/tmp/greek/First1KGreek/data/tlg1271/tlg006/*grc*.xml", "/tmp/greek/First1KGreek/data/tlg1419/tlg001/*grc*.xml", "/tmp/greek/canonical-greekLit/data/tlg0555/tlg004/*grc*.xml"]  # open corpora, read in place
 G = ""
+for x in EXTRA:
+    for f in glob.glob(x): G += " " + re.sub(r"<[^>]+>", " ", open(f, encoding="utf-8", errors="ignore").read())
 for pat in seats:
     for f in glob.glob(str(C / pat)): G += " " + open(f, encoding="utf-8", errors="ignore").read()
 G = re.sub(r"-\s*\n\s*", "", G)  # rejoin hyphenated line breaks
