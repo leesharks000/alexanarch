@@ -109,9 +109,15 @@ Every turn points one way. What the rule distributes among the table (first bles
 | could you not watch one hour? (26:40) | the Many keep watch together a third of every night of the year (1QS VI 7) | the vigil failed |
 | he denies with an oath, then begins to curse and to swear (26:72, 74) | the oath forbidden at 5:33–37; and the second law of 11Q19 LXIV 9–11: one who flees among the nations and curses his people, hanged on the tree | the statute's offender, performed |
 
-11Q19 LXIV holds two capital cases, each hanged on the tree. The first is the man who hands his people over to a foreign nation (64:7–9). The second is the man who flees among the nations and curses his people (64:9–11). Matthew stages both on one night. Judas hands over and hangs himself (27:5). Peter curses and swears, goes out, and weeps (26:74–75), and he is not hanged. The rule's first case is carried out on the offender by his own hand. Its second is answered by tears and is not carried out. That is the same purpose: the statute's penalty is kept for the one case and remitted in the other.
+11Q19 LXIV holds two capital cases, each hanged on the tree. The first is the man who hands his people over to a foreign nation (64:7–9). The second is the man who flees among the nations and curses his people (64:9–11). Matthew stages both on one night. Judas hands over and hangs himself (27:5). Peter curses and swears, goes out, and weeps (26:74–75), and he is not hanged. The rule's first case is carried out on the offender by his own hand. Its second is answered by tears and is not carried out. That is the same purpose: the statute's penalty is kept for the one case and remitted in the other. The pairing is a transformation of a legal configuration, not a quotation of it, and two conditions of the second case are met only in part:
+- *The flight.* All the disciples flee (ἔφυγον, 26:56), and Peter follows at a distance into the high priest's court (26:58). He flees, but not among the nations.
+- *The curse.* Its object is not named (καταθεματίζειν, 26:74). The statute's object is "his people".
 
-So the office Matthew shares is the rule's own office, kept in the community as the keys and the binding, and borne by the figure who performs the rule: first in rank, reprover, counter, vigil-keeper, swearer. He is set beneath the one, failing and forgiven. That is the rule's structure given a body inside the told life and subordinated to the one who supersedes it. It does not run against the purpose of 3.7; it is that purpose carried into a person.
+What holds is the two capital cases of one column, a handing-over and a cursing, staged on one night and given different ends. A sealed search for that conjunction elsewhere in the extant literature is owed (8.8).
+
+The rule has to be given standing inside the narrative before the narrative can transform it. So the office Matthew shares is the rule's own office, kept in the community as the keys and the binding, and borne by the figure who performs the rule: first in rank, reprover, counter, vigil-keeper, swearer. He is set beneath the one, failing and forgiven. That is the rule's structure given a body inside the told life and subordinated to the one who supersedes it. It does not run against the purpose of 3.7; it is that purpose carried into a person.
+
+3.7b. What the purpose is, exactly. It does not erase authority. Matthew keeps the highest authority in the one, gives Peter the keys, promises twelve thrones, and keeps judgment and exclusion (22:11–13). What it sets itself against is precedence that authorizes itself by rank, by purity and by office. The purpose has two movements. *Concentration:* the divided offices and their final authority converge in the one. *Redistribution:* the one gives authority, food, forgiveness and a place at the end to others, under another principle. Authority remains, and its constitution changes. The officer is made subject to the operation of the office: Peter holds the keys and is rebuked, fails, and is forgiven.
 
 3.8. The same purpose beyond the table. The response does not stop at the supper. Matthew keeps the problem each rule addresses and reworks its answer, and the reworking runs the same way. The rule's apparatus of separation and precedence is met by the one who presides, who gives himself to those it separates.
 - *Who may eat together.* 4Q514 1 i 6–10 (the last line partly restored): no one eats his bread until his purification is complete, and "let no one eat or drink with any man" who has not. The teacher reclines with tax collectors and sinners, is asked why (9:10–11), and answers "I desire mercy and not sacrifice" (9:13).
@@ -125,7 +131,7 @@ So the office Matthew shares is the rule's own office, kept in the community as 
 3. *Operational:* recurrent, named transformations of that configuration (#1812's moves: KEEP, EXCHANGE, OPPOSE, FORETELL, a statute made to happen).
 4. *Purposive:* the transformations together do one articulable thing.
 
-A shared word can be an accident, and a shared practice can be a common environment. Neither accounts for a series of responses to the particular organization of another text, all turned the same way. A consistent purpose constrains the operations: they are no longer free to be adjusted one at a time, because each belongs to one undertaking. That is an economy of its own. The scroll's table holds at all four levels, the fourth carried by the first three. The comparative question the challenge puts is therefore not which text shares more words with the supper, but which extant text the structured response of 3.7 and 3.8 answers more economically.
+A shared word can be an accident, and a shared practice can be a common environment. Neither accounts for a series of responses to the particular organization of another text, all turned the same way. A consistent purpose constrains the operations: they are no longer free to be adjusted one at a time, because each belongs to one undertaking. That is an economy of its own. It is the argument from economy of #1812 O applied one level down. There the economy is in the number of antecedent documents an account needs. Here it is in the number of independent decisions an account needs to explain the receiving book. Ten relations each explained by its own reason leave ten free choices; ten derived from one purpose leave one. The scroll's table holds at all four levels, the fourth carried by the first three. The comparative question the challenge puts is therefore not which text shares more words with the supper, but which extant text the structured response of 3.7 and 3.8 answers more economically.
 
 ---
 
@@ -277,16 +283,25 @@ Its members include the distributed configuration the first reading found: the r
 | 1 Corinthians 11:17–34 | 6 | mostly kept; turns do not form one direction |
 | Philo, *De vita contemplativa* 64–89 | 6 | mostly turned, one direction, one member kept |
 | Josephus, *War* 2.128–146 | 6 | turned, one direction: every shared member reversed |
-| 1QS VI with 1QSa | 5 (each 1 on extant letters) | **turned, one direction: "every turn removes priestly and ranked precedence"** |
+| 1QS VI with 1QSa | 5 (each of the five members attested on extant letters) | **turned, one direction: "every turn removes priestly and ranked precedence"** |
 | Exodus 12:1–14 | 5 | turned, one direction: the victim's blood moved to the presider's own |
 | Exodus 24:1–11; Joseph and Aseneth | 4 each | turned one direction; partly kept, partly turned |
 | Revelation 3:20–21 | 3 | mixed; the turns scatter |
 | Genesis 14 with Psalm 109; 1 Chronicles 29; Revelation 19:7–9 | 2 each | — |
 
+What the reader was told about turns: to judge whether the members Matthew shares with a candidate stand in Matthew kept, or turned ("set against, reversed, moved to another bearer"), and, if turned, whether the turns point one way or scatter. It was given that definition of a turn and no direction. The direction it names for the scroll, "every turn removes priestly and ranked precedence", is in its own words.
+
 What the third reading shows:
-- *Totals do not separate the antecedents.* Five candidates stand between five and six of twelve.
+- *Totals do not separate the antecedents.* Five candidates stand between five and six of twelve. On this reader's count the scroll does not lead: Philo and Josephus stand at six, the scroll at five.
 - *The direction does.* The reader found independently what 3.7 states: the scroll's members are turned, all one way, and the way is the removal of priestly and ranked precedence. It found the same one-way turn against Josephus's Essene table, which is the same table seen from outside (4.4). It found it against the Passover and the covenant meal of Exodus, whose blood the supper moves to the presider. That is the scriptural layer every account grants (26:28 keeps Exodus 24:8's "the blood of the covenant"). It found Philo mostly turned one way. Against Revelation 3, the turns scatter.
 - *What that makes of the purpose.* The purpose is the receiving book's. It shows against every antecedent that orders precedence, admission or sacrifice. So the purpose by itself does not pick one source from among them; it says what the book does to each. What picks among them is the purpose together with what it is applied to. Exodus gives the blood and the covenant, and the supper turns them. The community's table gives the first blessing, the two offices, the hand, the ranks, the Many and the last days, and the supper turns all of them the same way. Taken together as the one table they describe, the scroll and Josephus's outside account of it hold 8 of the third reader's twelve members, against Philo's six, every one turned the same way. That is a combination of two texts and is marked as one. On the first reading, the scroll alone holds eight of nine. At one scene, several extant sources, each answered in one direction. That is the division of labour of #1812 S.10, at the table.
+
+4.8b. Three instruments, one figure of record. The scroll's figures in this section are three measures, not one measure taken three times:
+- 8 of 9, on the configuration sealed before any competitor was read, read with Matthew's operations (4.1–4.2);
+- 4 of 12, on members a blind reader drew from the scene alone (4.8);
+- 5 of 12, on members a blind reader drew from the whole book (4.8a).
+
+They are not on one scale and are not compared as if they were. The figure of record is the first, because the challenge asks about a transform and the first is the measure taken with the transform read. The other two say what the scroll scores without the operations. The third adds what the totals do not show: a reader blind to the scroll found its members turned all one way, in a direction the reader named.
 
 4.9. The limits of the run. Three Greek corpora were searched, with the named texts and the scrolls. The condition says any language, genre or period, and nothing searched here exhausts that. The challenge is open to anyone, in any seat.
 
@@ -412,7 +427,10 @@ The background account is not false. At the level of composition it explains les
 8.8. Owed:
 - a second reader's sealed lists, for Matthew and for Revelation;
 - a generative test of the challenge, as in Secret Works II: writers given each candidate antecedent, and not Matthew, are asked to make a farewell meal in a told life, and readers blind to the sources compare the results with the four tellings. Secret Works II names the nearest form of it (§11.6): the supper of *Gospel* 15 rerun with the Community Rule and the Rule of the Congregation open beside the vision, its plan frozen before it is run;
-- the Aramaic New Jerusalem text read through, not only checked for two words.
+- the Aramaic New Jerusalem text read through, not only checked for two words;
+- a sealed search of the extant literature for the conjunction of 11Q19 LXIV's two capital cases: a handing-over and a cursing, punished alike, given different ends (3.7a).
+
+A deposit of this paper states which of these were outstanding at deposit.
 
 These limits are stated in the record because they were measured. No reader needs to diagnose the investigator to find them.
 
