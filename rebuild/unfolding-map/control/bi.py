@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import re,glob,collections,itertools,random,unicodedata as U,statistics as st
-C='/home/claude/repos/alexanarch/data/corpora/'
+C=_CORP+'/'
 def norm(t):
     t=U.normalize('NFD',t); return ''.join(c for c in t if not U.combining(c)).lower().replace('ς','σ')
 def stems(t): return {w[:5] for w in re.findall(r'[α-ω]+',norm(t)) if len(w)>=5}

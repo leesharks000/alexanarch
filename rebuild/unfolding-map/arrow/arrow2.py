@@ -27,6 +27,7 @@ above 0.05, the instrument abstains. The quotation sets of the first run (Septua
 Revelation) are read the same way and reported, as a check of the conditioning: a quotation is not expected to pass.
 Owed, not run here: common-source resistance (two derivatives of one antecedent), and the Secret Works II control.
 """
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import re, glob, math, random, collections, json, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H))
@@ -144,7 +145,7 @@ def recovery(vals, sign):
 
 if __name__ == "__main__":
     KC, KJ = build_kc(), build_kj()
-    L = json.load(open("/home/claude/unfold/map/rev-matthew-ledger.json"))["rows"]
+    L = json.load(open(str(_UM)+"/map/rev-matthew-ledger.json"))["rows"]
     RM = [(ntkeys("Rev", r["rev"]), ntkeys("Matt", r["matt"]), "Rev", "Matt") for r in L]
     RM = [r for r in RM if r[0] and r[1]]
     out = {"rows": {"K→C": len(KC), "K→J": len(KJ), "Rev↔Matt": len(RM)}}

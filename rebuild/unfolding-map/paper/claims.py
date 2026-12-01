@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import sys,json,collections
-sys.path.insert(0,'/home/claude/unfold/seats')
+sys.path.insert(0,str(_UM)+'/seats')
 import tisch
 B=['MT','MR','LU','JOH','AC','RO','1CO','2CO','GA','EPH','PHP','COL','1TH','2TH','1TI','2TI','TIT','PHM','HEB','JAS','1PE','2PE','1JO','2JO','3JO','JUDE','RE']
 D={}
@@ -26,6 +27,6 @@ p('buy~blood',vn(n('ἀγοράζω'),n('αἷμα')))
 p('barley',verses(lambda l:n('κριθή') in l or n('κρίθινος') in l))
 p('oil+wine',verses(lambda l:n('ἔλαιον') in l and n('οἶνος') in l))
 p('barley~denarius',[(b,k) for b in D for k in D[b] if (n('κριθή') in L(b,k) or n('κρίθινος') in L(b,k)) and near(b,k,n('δηνάριον'),2)])
-j=json.load(open('/home/claude/unfold/map/rev-matthew-ledger.json'))
+j=json.load(open(str(_UM)+'/map/rev-matthew-ledger.json'))
 rows=j if isinstance(j,list) else j.get('rows',j)
 print(len(rows)); print(collections.Counter(str(r.get('move')) for r in rows))

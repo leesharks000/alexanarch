@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import sys,glob,os,unicodedata,collections,re
-sys.path.insert(0,'/home/claude/unfold/map'); from tisch import load
+sys.path.insert(0,str(_UM)+'/map'); from tisch import load
 nf=lambda s:unicodedata.normalize('NFC',s)
 D='/tmp/fetch/tischendorf-data/word-per-line/2.8/Unicode/'
 books=[os.path.basename(f)[:-4] for f in sorted(glob.glob(D+'*.txt'))]

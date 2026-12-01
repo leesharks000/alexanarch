@@ -1,7 +1,8 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import json,re,sys,html
-sys.path.insert(0,'/home/claude/unfold/seats'); import tisch
+sys.path.insert(0,str(_UM)+'/seats'); import tisch
 RE=tisch.load('RE'); MT=tisch.load('MT')
-rows=json.load(open('/home/claude/unfold/map/rev-matthew-ledger.json'))['rows']
+rows=json.load(open(str(_UM)+'/map/rev-matthew-ledger.json'))['rows']
 def axis(V):
     ks=list(V); pos={k:i for i,k in enumerate(ks)}; ch={}
     for k in ks: ch.setdefault(k[0],[pos[k],pos[k]]); ch[k[0]][1]=pos[k]

@@ -1,8 +1,9 @@
 """Load the seated Text-Fabric DSS (ETCBC/dss 1.9) and export per-word rows: scroll, line, biblical book/chapter/verse, lexeme."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json, pathlib, pickle
 from tf.fabric import Fabric
 H = pathlib.Path(__file__).resolve().parent
-SRC = "/home/claude/repos/alexanarch/data/corpora/dss/original"
+SRC = _CORP+"/dss/original"
 TF = Fabric(locations=SRC, modules=[""], silent="deep")
 api = TF.load("glex lex book chapter verse scroll line biblical lang fragment", silent="deep")
 F, L, T = api.F, api.L, api.T

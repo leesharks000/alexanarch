@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import sys,re,json,collections,unicodedata as U
-sys.path.insert(0,'/home/claude/unfold/seats'); import tisch
+sys.path.insert(0,str(_UM)+'/seats'); import tisch
 n=lambda s:U.normalize('NFC',s)
 B=['MT','MR','LU','JOH','AC','RO','1CO','2CO','GA','EPH','PHP','COL','1TH','2TH','1TI','2TI','TIT','PHM','HEB','JAS','1PE','2PE','1JO','2JO','3JO','JUDE','RE']
 D={}
@@ -61,7 +62,7 @@ cls={}
 for i,k in enumerate(K['MT']):
     c=content('MT',i)
     cls[k]='MARK' if match(c,MK) else ('DOUBLE' if match(c,LK) else 'OWN')
-rows=json.load(open('/home/claude/unfold/map/rev-matthew-ledger.json'))['rows']
+rows=json.load(open(str(_UM)+'/map/rev-matthew-ledger.json'))['rows']
 cov=set(); covh=set()
 for r in rows:
     for part in str(r['matt']).split(';'):

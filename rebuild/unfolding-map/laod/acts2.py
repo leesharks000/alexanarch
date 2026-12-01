@@ -1,9 +1,10 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import collections,unicodedata,re,glob,io,contextlib
 with contextlib.redirect_stdout(io.StringIO()): exec(open('acts.py').read().split("out={}")[0])
 def nrm(s):
     s=unicodedata.normalize('NFD',s.lower()); return ''.join(c for c in s if (c.isalpha() or c.isspace()) and not unicodedata.combining(c)).replace('ς','σ')
 LX=set()
-for f in glob.glob('/home/claude/repos/alexanarch/data/corpora/lxx-swete/text/*.txt'):
+for f in glob.glob(_CORP+'/lxx-swete/text/*.txt'):
     ws=[]
     for l in open(f,encoding='utf8',errors='ignore'):
         if '\t' in l: ws+=nrm(l.split('\t',1)[1]).split()

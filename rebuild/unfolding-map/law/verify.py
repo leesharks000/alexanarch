@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import re, unicodedata, pathlib, collections, sys
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora/gnt-nestle1904/text")
+C = pathlib.Path(_CORP+"/gnt-nestle1904/text")
 def norm(s):
     s = unicodedata.normalize("NFD", s); s = "".join(c for c in s if not unicodedata.combining(c)).lower().replace("ς", "σ"); return re.sub(r"[^α-ω ]+", " ", s)
 V = [(l.split("\t")[0], norm(l.split("\t", 1)[1])) for p in sorted(C.glob("*.txt")) for l in p.read_text(encoding="utf-8").splitlines() if "\t" in l]

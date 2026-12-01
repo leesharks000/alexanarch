@@ -1,9 +1,10 @@
 """Checks rev_rows_sealed.py (hash checked) against the seats, runs the exchanged-scroll control, and tests P1-P5. Writes rev_check.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json, re, random, unicodedata as U, pathlib, collections, hashlib, sys
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H))
 assert hashlib.sha256((H / "rev_rows_sealed.py").read_bytes()).hexdigest() in (H / "rev_rows_sealed.seal.txt").read_text()
 from rev_rows_sealed import ROWS, CITY, RULE
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora/")
+C = pathlib.Path(_CORP+"/")
 def gnorm(t):
     t = U.normalize("NFD", t); return "".join(c for c in t if not U.combining(c)).lower().replace("ς", "σ")
 FIN = str.maketrans("ךםןףץ", "כמנפצ")

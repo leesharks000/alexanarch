@@ -16,6 +16,7 @@ and the place of the Revelation verse in Revelation, with a permutation p (2,000
 retellings (K→C, K→J) and for the ledger (Revelation → Matthew), for comparison of operations. Order is reported as
 a property of the operation, not as a sign of direction.
 """
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import json, math, random, collections, re, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H))
@@ -74,7 +75,7 @@ if __name__ == "__main__":
     KC, KJ = B.build_kc(), B.build_kj()
     order["Kgdms→Chron"] = order_test([(B.IDX["Kgdms"][r[0][0]], B.IDX["Chron"][r[1][0]]) for r in KC])
     order["Kgdms→AJ"] = order_test([(B.IDX["Kgdms"][r[0][1] if len(r[0]) > 1 else r[0][0]], B.IDX["AJ"][r[1][0]]) for r in KJ])
-    L = json.load(open("/home/claude/unfold/map/rev-matthew-ledger.json"))["rows"]
+    L = json.load(open(str(_UM)+"/map/rev-matthew-ledger.json"))["rows"]
     lp = []
     for r in L:
         rk, mk = B.ntkeys("Rev", r["rev"]), B.ntkeys("Matt", r["matt"])
