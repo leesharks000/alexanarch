@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-01T18:14:49Z",
+  "regenerated_at": "2026-12-01T20:35:56Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "e05d95e2fc241fc3b83102e73f54887142e89c9babd43255ce48cf2fc457379b",
+    "mm-main-capture": "11a44b5276af410e33b8d943757560bae9ab6d1dc9e2a8bbbc2c9000ed08d405",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3027,
-  "total_observations": 1638,
+  "total_addresses": 3028,
+  "total_observations": 1639,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1275,
+    "observed_address": 1276,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2147,
+    "unmatched": 2148,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -84257,6 +84257,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "what are some of lee sharks' more significant quotes, and why?": {
+      "canonical_query": "what are some of lee sharks' more significant quotes, and why?",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-01",
+          "status": "LEE SHARKS'S SIGNIFICANT QUOTATIONS ON CHATGPT — SEVEN LINES, ALL VERBATIM IN THE RECORDS; ITS OWN RULE ON THE HETERONYMS STATED, THEN BROKEN ONCE (THE EPISTLE IS DAMASCUS DANCINGS'S)",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "significant-quotes-chatgpt-20261201",
+          "gallery_url": "https://www.alexanarch.org/captures/#significant-quotes-chatgpt-20261201",
+          "record_url": "https://www.alexanarch.org/captures/significant-quotes-chatgpt-20261201/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#significant-quotes-chatgpt-20261201",
+          "details_excerpt": "LEE SHARKS'S SIGNIFICANT QUOTES, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-01. Seven quotations, each with its context and why it matters: two lines from Through Another's Mouth (Aristotle's Politics: chance made to loo"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "person",
+        "spxi_treatment": "full",
+        "basis": "Lee Sharks, the archive's principal author and heteronym aperture (heteronym record lee-sharks). Recorded 2026-12-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-01",
+      "latest_status": "LEE SHARKS'S SIGNIFICANT QUOTATIONS ON CHATGPT — SEVEN LINES, ALL VERBATIM IN THE RECORDS; ITS OWN RULE ON THE HETERONYMS STATED, THEN BROKEN ONCE (THE EPISTLE IS DAMASCUS DANCINGS'S)"
     },
     "what are some recent debates surrounding the journal ancient philosophy?": {
       "canonical_query": "what are some recent debates surrounding the journal ancient philosophy?",
