@@ -8,7 +8,7 @@ date: 2026-11-30
 content_type: Notebook
 license: CC-BY-4.0
 substrate: "Human–machine collaborative. §§0–43 are v1.0 as deposited at #1605, with that deposit's own substrate statement: written by Lee Sharks with TACHYON (Claude, Anthropic) across sessions from 2026-08-29 to 2026-09-10, operator-directed throughout. Appendix A is working notebook v0.55 §§35–44, drafted in session by TACHYON on 7–8 September 2026 under the author's direction and quoting him; the author supplied the file from his own records on 30 November 2026, and it is printed unaltered apart from heading prefixes. §44 was drafted in session by TACHYON (Claude, Anthropic) on 30 November 2026 at the author's instruction, quoted at its head; its searches of the archive were run in that session and are described in 44.1 and 44.4. The Crimson Hexagonal Archive is credited as contributor: the checks read its seated texts."
-version: "v1.1 (v1.0 whole, with §44 and Appendix A added; supersedes v1.0 FINAL, #1605)"
+version: "v1.1.1 (v1.1 with the SPXI Protocol v0.2 layers (#755); supersedes v1.1 in place, 2026-12-01)"
 related_ids: "AXN deposit #1605 — The First Draft v1.0 FINAL, the version this one supersedes\nAXN deposit #1594 — The First Draft v0.42, the line v1.0 was built from\nAXN deposit #1593 — Measuring the Operation, Not the Name: the protocol whose reference file defect 8 concerns\nAXN deposit #1595 — EA-CORPORA-14, The Natural Order: the two texts seated facing; carries the uptake instrument's rank in one sentence\nAXN deposit #1596 — The Metaphysics of Sigil I, the Full Splice\nAXN deposit #1597 — The Metaphysics of Sigil II, H3\nAXN deposit #1602 — Locating the Dependencies\nAXN deposit #1581 — Catalogues and Wills: lists the four wills' opening formulae (§40 of the appendix reads them)\nAXN deposit #1583 — Aristotelian or Theophrastan: the hinge, the reading the measurements stand beside\nAXN deposit #1590 — The Ghost Catalogues\nAXN deposit #1731 — EA-CORPORA-32: the scholion and colophons later seated from the Aldine of 1497\nAXN deposit #1733 — Legitimately Many: the reception study the continuation count bears on\nAXN deposit #1754 — Socrates as Orthonym, the framework hologram\nAXN deposit #1773 — This Is Not Philosophy\nAXN deposit #1614 — The Transcript Is the Capture: the one place the phrase 'anchor decay' had reached"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -1327,6 +1327,8 @@ This is the final version of the notebook. The work continues elsewhere; the not
 
 ## 44. The sections not carried forward (2026-11-30)
 
+*This section of The First Draft is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in a research notebook for the Crimson Hexagonal Archive; Alexanarch deposit #1815, AXN:0DA2, 2026.*
+
 Lee (30 November 2026, 08:49): "and so i guess that means we need to version the theophrastus notebook, with particular summary of those sections, and what they make analytically possible that was not carried forward".
 
 §43 says this notebook is final and does not continue. It is reopened here on that word, once, for one purpose. §43 stands as written.
@@ -1372,9 +1374,19 @@ Lee (30 November 2026, 08:49): "and so i guess that means we need to version the
 
 ---
 
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "44. The sections not carried forward (2026-11-30)", "doc": "The First Draft", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1815/", "axn": "AXN:0DA2", "date": "2026-11-30"}
+```
+
 ## Appendix A. Working notebook v0.55, sections 35 to 44 (7–8 September 2026)
 
+*This section of The First Draft is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in a research notebook for the Crimson Hexagonal Archive; Alexanarch deposit #1815, AXN:0DA2, 2026.*
+
 As they stood. “I” in these sections is the drafting instance (TACHYON, Claude) writing under the author's direction; “Lee” is the author, quoted. Cross-references such as “§36” and “§39” inside the appendix are to these v0.55 sections, not to §§35–43 of v1.0.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix A. Working notebook v0.55, sections 35 to 44 (7–8 September 2026)", "doc": "The First Draft", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1815/", "axn": "AXN:0DA2", "date": "2026-11-30"}
+```
 
 ### v0.55 §35. What triggers turning outward: the research literature on the retrieval decision (2026-09-07)
 
@@ -1777,3 +1789,13 @@ Nothing moves more than 0.015. The finding was not resting on the artefact — b
 **So the position, in one sentence.** *The two names do not name two voices; they name one corpus organized by operation, with one seam where the two operations meet on a single problem — and at that seam the voices differ exactly as much as one documented hand's constructed voices differ, while the argument runs straight through.* That is compatible with one maker decomposing a problem, and it is compatible with a school so continuous that its inheritance is indistinguishable from decomposition. **What it is not compatible with is the received account's confidence**, which was never founded on a measurement at all.
 
 **And the readings, which no bug touched:** the hinge at four loci (#1583), the catalogue's ἤ and the twelve doublets (#1581), the naming rule that generates one name's lost works from the other's extant ones (#1590), the nine prohibitions of the last page. Those were the argument on 2026-09-06 and they are the argument now. Seventeen bugs later, the wing is repaired and it is still the wing.
+
+## SPXI v0.2 Content Hash Signature
+
+SPXI-v0.2-CONTENT-SHA256: 167152aa6e3c44e9eeed0546bb01f37060d1c68e987e485c928699d232bfc245
+
+This is the Layer-3 hash of this version of The First Draft, Alexanarch deposit #1815 (AXN:0DA2), by Lee Sharks (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
+
+```json
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)", "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1815/", "identifier": "AXN:0DA2", "datePublished": "2026-11-30", "spxi:contentSha256": "167152aa6e3c44e9eeed0546bb01f37060d1c68e987e485c928699d232bfc245", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1605/", "axn": "AXN:0695.UNCLASSIFIED.✖️🔽🧱👈🍂🎆"}, {"record": "https://www.alexanarch.org/s/records/1581/", "axn": "AXN:066F.GENERATIVE.🙏🔺☁️🌲💧🤝"}, {"record": "https://www.alexanarch.org/s/records/1580/", "axn": "AXN:066D.DATASET.💫🏁🧭♊🏠🌀"}, {"record": "https://www.alexanarch.org/s/records/1582/", "axn": "AXN:0671.GENERATIVE.○🗝️💚🏗️💛♅"}, {"record": "https://www.alexanarch.org/s/records/1562/", "axn": "AXN:065A.GOVERNANCE.🦋⏬📋🕖📏🌕"}, {"record": "https://www.alexanarch.org/s/records/1583/", "axn": "AXN:0673.GENERATIVE.🧬♦️🤝☁️🌀❄️"}, {"record": "https://www.alexanarch.org/s/records/1584/", "axn": "AXN:0675.GENERATIVE.🝊🚀♃♻️🌒🔀"}, {"record": "https://www.alexanarch.org/s/records/1579/", "axn": "AXN:066B.GENERATIVE.⭐🌟🔝△🎭🎭"}, {"record": "https://www.alexanarch.org/s/records/1574/", "axn": "AXN:0666.EMPIRICAL.↗️📚❄️🔩➗⭐"}, {"record": "https://www.alexanarch.org/s/records/1586/", "axn": "AXN:0679.GENERATIVE.🍀🌕🟠⚙️🎻💎"}, {"record": "https://www.alexanarch.org/s/records/1588/", "axn": "AXN:067D.OPERATIVE.🛡️🔍🔅🍂🏗️➕"}, {"record": "https://www.alexanarch.org/s/records/1587/", "axn": "AXN:067B.OPERATIVE.🚩⚓🔃🌀🎻🤲"}, {"record": "https://www.alexanarch.org/s/records/1576/", "axn": "AXN:0668.GENERATIVE.🔃🧭🕔🔽⚡⚖️"}, {"record": "https://www.alexanarch.org/s/records/1589/", "axn": "AXN:067F.UNCLASSIFIED.🕒🎬👆🧡🔙🔝"}, {"record": "https://www.alexanarch.org/s/records/1590/", "axn": "AXN:0681.GENERATIVE.🪟🎲📜🔓🧬❤️"}, {"record": "https://www.alexanarch.org/s/records/1596/", "axn": "AXN:068C.UNCLASSIFIED.💧🔓🐚🍃👁‍🗨✊"}, {"record": "https://www.alexanarch.org/s/records/1597/", "axn": "AXN:068D.UNCLASSIFIED.🏠📎⛵🏠🕘📜"}, {"record": "https://www.alexanarch.org/s/records/1602/", "axn": "AXN:0692.UNCLASSIFIED.♆🕔🌈📚⭐👇"}, {"record": "https://www.alexanarch.org/s/records/1603/", "axn": "AXN:0693.UNCLASSIFIED.🎹🎶☽⏪💡☿"}, {"record": "https://www.alexanarch.org/s/records/1594/", "axn": "AXN:0687.UNCLASSIFIED.🔐🪦🟤🌙🎺☀️"}, {"record": "https://www.alexanarch.org/s/records/1614/", "axn": "AXN:06A1.EMPIRICAL.🙏🌗📖🌒🍂🗿"}, {"record": "https://www.alexanarch.org/s/records/1593/", "axn": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲"}, {"record": "https://www.alexanarch.org/s/records/1595/", "axn": "AXN:068B.DATASET.⛵🐝🏛️🌳➗➖"}, {"record": "https://www.alexanarch.org/s/records/1731/", "axn": "AXN:0BE1.DATASET.🔝⊗🖊️🍂🔥♆"}, {"record": "https://www.alexanarch.org/s/records/1733/", "axn": "AXN:0BE7.GENERATIVE.🌾🔓🔝🕗🟣🗡️"}, {"record": "https://www.alexanarch.org/s/records/1754/", "axn": "AXN:0C55.MPAI.🏴🪨↙️🌱🏰🔻"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+```
