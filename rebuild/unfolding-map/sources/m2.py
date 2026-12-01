@@ -13,8 +13,9 @@ round each hit), and M2 is reported at the best place and at the first, since a 
 The scrolls are Hebrew and Aramaic: a Greek family of the Matthew place counts when the bridge (dss/bridge.json) links it to a Hebrew
 family present in the named lines. That is a different instrument from the Greek-Greek count and is reported apart.
 Writes m2.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP, REVFIRST as _RF  # where the corpora are: see paths.py
 import json, re, glob, pickle, collections, statistics, pathlib, sys
-H = pathlib.Path(__file__).resolve().parent; UM = H.parent; C = "/home/claude/repos/alexanarch/data/corpora/"
+H = pathlib.Path(__file__).resolve().parent; UM = H.parent; C = _CORP+"/"
 sys.path.insert(0, str(UM / "dss")); from bridge import gnorm, gfeats, hcons, GSTOP
 from codes import F, EXCL
 src = (UM / "dss/thorough.py").read_text(encoding="utf-8")
@@ -79,7 +80,7 @@ def philo_text(ref):
             out += [t for s, t in blk if a <= s <= z]
     return " ".join(out)
 # Josephus places: re-run the sealed check's search (notebook scripts/bj.py) and keep its places
-bj = open("/home/claude/repos/revelationfirst-com/unfolding/notebook/scripts/bj.py", encoding="utf-8").read()
+bj = open(_RF+"/notebook/scripts/bj.py", encoding="utf-8").read()
 ns = {}; exec(bj.split("def has(t,keys)")[0], ns)
 J, JROWS = ns["J"], ns["ROWS"]
 def has(t, keys): return all(re.search(k, t) for k in keys)

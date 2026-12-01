@@ -31,9 +31,10 @@ the interval excludes zero in both. Only features that pass are read on (c): the
 Matthew as target, a pair-specific value of the calibrated sign is the signature of Revelation → Matthew, and of
 the opposite sign the signature of Matthew → Revelation. Features that fail are reported and not read.
 """
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP, UM as _UM  # where the corpora are: see paths.py
 import json, re, glob, math, random, collections, unicodedata as U, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
-C = "/home/claude/repos/alexanarch/data/corpora/"
+C = _CORP+"/"
 MAC = "/tmp/fetch/macula/macula-greek/Nestle1904/tsv/macula-greek-Nestle1904.tsv"
 def strip(t):
     t = U.normalize("NFD", t); return "".join(c for c in t if not U.combining(c)).lower().replace("ς", "σ")
@@ -160,8 +161,8 @@ def summarize(tru, exc, n):
     return out
 
 if __name__ == "__main__":
-    sys.path.insert(0, "/home/claude/unfold/scripture")
-    src = open("/home/claude/unfold/scripture/x1.py", encoding="utf-8").read()
+    sys.path.insert(0, str(_UM)+"/scripture")
+    src = open(str(_UM)+"/scripture/x1.py", encoding="utf-8").read()
     EXPL = eval(re.search(r"EXPL=(\[.*?\])\n", src, re.S).group(1)); TAC = eval(re.search(r"TAC=(\[.*?\])\n", src, re.S).group(1))
     A = []
     for r in EXPL + TAC:
@@ -172,7 +173,7 @@ if __name__ == "__main__":
     for (rv, b, c, v, _) in RR:
         T = ntspan("Rev", rv); S = lxxspan(b, c, v, T)
         if S and T: Bc.append((S, T, b, "Rev"))
-    L = json.load(open("/home/claude/unfold/map/rev-matthew-ledger.json"))["rows"]
+    L = json.load(open(str(_UM)+"/map/rev-matthew-ledger.json"))["rows"]
     Cc = []
     for r in L:
         S = ntspan("Rev", r.get("rev")); T = ntspan("Matt", r.get("matt"))

@@ -17,10 +17,11 @@ A verse of Matthew is reached when the window centred on it is joined to some sc
 Controls, run through the identical rule: Mark, Luke, Revelation (inside the system); 1 Maccabees (Septuagint
 Greek, a Jewish book of the period, not hypothesized as Matthew's source); Epictetus's Discourses (Koine,
 outside the Jewish world). Writes thorough.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json, pickle, re, math, glob, collections, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H)); from bridge import gnorm, gfeats, hcons
-C = "/home/claude/repos/alexanarch/data/corpora/"
+C = _CORP+"/"
 B = {g: [lex for _, lex in v] for g, v in json.load(open(H / "bridge.json"))["bridge"].items()}
 
 PRE = ["συν", "συμ", "συγ", "συλ", "απο", "αφ", "επι", "εφ", "κατα", "καθ", "κατ", "ανα", "δια", "εκ", "εξ", "εισ", "εν", "εμ", "περι",

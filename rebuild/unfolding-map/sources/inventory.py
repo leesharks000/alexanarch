@@ -1,7 +1,8 @@
 """Inventory of rows for the v3.0 coding (SCHEME.md §7). Reads each source's row list from the file where it was sealed or ledgered;
 writes rows.inventory.json. No coding here."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import REVFIRST as _RF  # where the corpora are: see paths.py
 import json, re, ast, pathlib
-H = pathlib.Path(__file__).resolve().parent; UM = H.parent; NB = pathlib.Path('/home/claude/repos/revelationfirst-com/unfolding/notebook/scripts')
+H = pathlib.Path(__file__).resolve().parent; UM = H.parent; NB = pathlib.Path(_RF+'/notebook/scripts')
 def lit(path, name):
     src = pathlib.Path(path).read_text(encoding='utf-8'); m = re.search(r'^' + name + r'\s*=\s*\[', src, re.M)
     i = m.end() - 1; depth = 0

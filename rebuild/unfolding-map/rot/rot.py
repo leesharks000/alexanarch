@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json,re,random,collections
-R='/home/claude/repos/alexanarch/data/corpora/gnt-nestle1904/text'
+R=_CORP+'/gnt-nestle1904/text'
 import os,glob
 idx=collections.defaultdict(list)
 for f in sorted(glob.glob(R+'/*')):

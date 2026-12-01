@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import sys,itertools,json,collections,unicodedata as U
-sys.path.insert(0,'/home/claude/unfold/seats'); import tisch
+sys.path.insert(0,str(_UM)+'/seats'); import tisch
 SP={'σῴζω':'σώζω','ἀποθνῄσκω':'ἀποθνήσκω'}
 n=lambda s:U.normalize('NFC',SP.get(U.normalize('NFC',s),s))
 B=['MT','MR','LU','JOH','AC','RO','1CO','2CO','GA','EPH','PHP','COL','1TH','2TH','1TI','2TI','TIT','PHM','HEB','JAS','1PE','2PE','1JO','2JO','3JO','JUDE','RE']

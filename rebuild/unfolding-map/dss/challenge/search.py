@@ -2,8 +2,9 @@
 is scored for the nine members of the configuration fixed in ../rev/rev_rows_sealed.py (sealed 2026-12-01T01:57:18Z), by word.
 A window enters only if it has bread with wine or a cup (F3) and a blessing or thanksgiving (F4). The top windows are then read.
 A lexical finder: it proposes, a reader decides. Writes search.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import re, json, pathlib, unicodedata as U
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora")
+C = pathlib.Path(_CORP+"")
 def g(t):
     t = U.normalize("NFD", t); return "".join(c for c in t if not U.combining(c)).lower().replace("ς", "σ")
 F = {"F1": r"\bδωδεκα|\bδεκα\b|συναγωγ|εκκλησι|συστημα|πληθοσ",

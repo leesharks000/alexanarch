@@ -2,9 +2,10 @@
 section of Philo and in no verse of the Septuagint together), applied to Matthew's verses and to controls of the
 same size: Epictetus in verse-sized pieces, and Mark and Luke. If the rule accepts Epictetus as often as Matthew,
 its rows are not evidence of Philo as a source. Writes philo_control.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import re, json, glob, collections, itertools, unicodedata as U, pathlib
 H = pathlib.Path(__file__).resolve().parent
-C = "/home/claude/repos/alexanarch/data/corpora/"
+C = _CORP+"/"
 def stems(t):
     t = U.normalize("NFD", t); t = "".join(c for c in t if not U.combining(c)).lower().replace("ς", "σ")
     return {w[:5] for w in re.findall(r"[α-ω]+", t) if len(w) >= 5}

@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 exec(open('v6.py').read().split("random.seed(6)")[0])
-P=json.load(open('/home/claude/unfold/rev3/matt-proxy-classes.json'))
+P=json.load(open(str(_UM)+'/rev3/matt-proxy-classes.json'))
 allv=set(); nonrel=set()
 for r in Lr:
     mk=set(segs(MT,r['matt'])); allv|=mk

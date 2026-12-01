@@ -1,10 +1,11 @@
 """Why nothing passed: how often a shared stem changes its part of speech or tense at all, by set; NAT by kind of row."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import re, json, collections, sys
 import arrow as A
-src = open("/home/claude/unfold/scripture/x1.py", encoding="utf-8").read()
+src = open(str(_UM)+"/scripture/x1.py", encoding="utf-8").read()
 EXPL = eval(re.search(r"EXPL=(\[.*?\])\n", src, re.S).group(1)); TAC = eval(re.search(r"TAC=(\[.*?\])\n", src, re.S).group(1))
 from rev_lxx_sealed import ROWS as RR
-L = json.load(open("/home/claude/unfold/map/rev-matthew-ledger.json"))["rows"]
+L = json.load(open(str(_UM)+"/map/rev-matthew-ledger.json"))["rows"]
 sets = {"LXX→Matt explicit": [(A.lxxspan(b, c, v, A.ntspan("Matt", m)), A.ntspan("Matt", m), b, "Matt") for m, b, c, v in EXPL],
         "LXX→Matt tacit": [(A.lxxspan(r[1], r[2], r[3], A.ntspan("Matt", r[0])), A.ntspan("Matt", r[0]), r[1], "Matt") for r in TAC],
         "LXX→Rev": [(A.lxxspan(b, c, v, A.ntspan("Rev", rv)), A.ntspan("Rev", rv), b, "Rev") for rv, b, c, v, _ in RR],

@@ -1,6 +1,7 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 exec(open('../residue/r1.py').read().split("print('P1")[0])
 import json,glob,unicodedata,statistics,random,collections,os
-SEAT='/home/claude/repos/alexanarch/data/corpora/lxx-swete/text/'
+SEAT=_CORP+'/lxx-swete/text/'
 BK={'Gen':'tlg001','Exod':'tlg002','Lev':'tlg003','Num':'tlg004','Deut':'tlg005','3Kgdms':'tlg013','4Kgdms':'tlg014','Ps':'tlg027','Prov':'tlg029','Sir':'tlg034','Hos':'tlg036','Mic':'tlg038','Jonah':'tlg041','Zech':'tlg046','Mal':'tlg047','Isa':'tlg048','Jer':'tlg049','Ezek':'tlg053','Dan':'tlg057'}
 LX={}; ORDER={}
 for b,t in BK.items():

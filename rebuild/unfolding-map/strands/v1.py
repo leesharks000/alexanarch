@@ -1,3 +1,4 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 exec(open('../residue/r1.py').read().split("print('P1")[0])
 import json,itertools,collections,random,statistics
 N=nf; MT=NT['MT']; RE=NT['RE']; mi={k:i for i,k in enumerate(MT)}; ri={k:i for i,k in enumerate(RE)}
@@ -44,7 +45,7 @@ al=lambda *ls:(lambda S_: bool(S_&{N(x) for x in ls}))
 cont=lambda b,ks:{l for k in ks for l,t,_ in NT[b][k] if t[:2] in('N-','A-','V-')}
 print('V2 shared content lemmas Mt 18:21-22 ~ Rev 2:20-21; 3:19-20:',sorted(cont('MT',[(18,21),(18,22)])&cont('RE',[(2,20),(2,21),(3,19),(3,20)])))
 import unicodedata
-g=unicodedata.normalize('NFC',open('/home/claude/repos/alexanarch/data/corpora/lxx-swete/text/tlg001-Γένεσις.txt',encoding='utf-8').read())
+g=unicodedata.normalize('NFC',open(_CORP+'/lxx-swete/text/tlg001-Γένεσις.txt',encoding='utf-8').read())
 m=re.search(r'Γένεσις 4:24\t[^\n]*',g); print('   Gen 4:24 LXX:',m.group(0)[:120] if m else None); print('   Mt 18:22:',text('MT',(18,22)))
 ran=lambda S_: fam(S_,'λύτρον','λυτρόω','ἀντίλυτρον','λύτρωσις')
 print('V3 ἄρχων near ransom-root ±3:',fmt(cfg([al('ἄρχων'),ran],3)),'| ἄρχων near λύω+αἷμα ±1:',fmt(cfg([al('ἄρχων'),al('λύω'),al('αἷμα')],1)))

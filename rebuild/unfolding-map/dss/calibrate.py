@@ -1,10 +1,11 @@
 """Calibration of the open search on the sealed rows that hold: for each row, where does the scroll place it names
 rank among all scroll windows, as seen from its Matthew verses? Variants of the instrument are compared on
 alternate rows (odd rows to choose, even rows to report), so the choice is not scored on the rows that made it."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json, pickle, re, math, collections, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H)); from bridge import gnorm, gfeats, hcons
-C = "/home/claude/repos/alexanarch/data/corpora/"
+C = _CORP+"/"
 B = {g: [lex for _, lex in v] for g, v in json.load(open(H / "bridge.json"))["bridge"].items()}
 chk = json.load(open(H / "check.json")); held = [r for r in chk["rows"] if r["holds"]]
 held += [dict(r, hebrew_at=c["at"]) for c in chk["corrections"] for r in chk["rows"] if (r["matt"], r["scroll"]) == (c["matt"], c["scroll"]) and c["holds"]]

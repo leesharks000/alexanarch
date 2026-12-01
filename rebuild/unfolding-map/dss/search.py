@@ -6,9 +6,10 @@ over the distinct scroll lexemes reached, of their weight log(N/df), where df co
 the lexeme; lexemes in more than 1.5 per cent of windows are not used. Matthew is compared with texts that run
 through the same bridge: Mark, Luke, Revelation, and three Greek books outside the hypothesized system and of the
 same period and idiom (1 Maccabees, Judith, Psalms of Solomon). Writes search.json."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP  # where the corpora are: see paths.py
 import json, pickle, re, math, glob, collections, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
-C = "/home/claude/repos/alexanarch/data/corpora/"
+C = _CORP+"/"
 sys.path.insert(0, str(H)); from bridge import gnorm, gfeats, hcons
 B = {g: [lex for _, lex in v] for g, v in json.load(open(H / "bridge.json"))["bridge"].items()}
 d = pickle.load(open(H / "dss_words.pkl", "rb")); lab = d["lab"]

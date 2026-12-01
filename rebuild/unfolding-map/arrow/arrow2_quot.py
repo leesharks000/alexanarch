@@ -1,7 +1,8 @@
 """The design of arrow2.py also reads the two quotation sets of the first run with the frozen sign; this does that."""
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import UM as _UM  # where the corpora are: see paths.py
 import re, json, sys
 import arrow2 as B, arrow as A
-src = open("/home/claude/unfold/scripture/x1.py", encoding="utf-8").read()
+src = open(str(_UM)+"/scripture/x1.py", encoding="utf-8").read()
 EXPL = eval(re.search(r"EXPL=(\[.*?\])\n", src, re.S).group(1)); TAC = eval(re.search(r"TAC=(\[.*?\])\n", src, re.S).group(1))
 from rev_lxx_sealed import ROWS as RR
 crit = json.load(open("arrow2.json"))["calibration"]

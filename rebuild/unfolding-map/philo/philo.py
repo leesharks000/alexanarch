@@ -1,5 +1,6 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP, UM as _UM  # where the corpora are: see paths.py
 import re,json,glob,collections,itertools,unicodedata as U,sys
-C='/home/claude/repos/alexanarch/data/corpora/'
+C=_CORP+'/'
 def stems(t):
     t=U.normalize('NFD',t); t=''.join(c for c in t if not U.combining(c)).lower().replace('ς','σ')
     return {w[:5] for w in re.findall(r'[α-ω]+',t) if len(w)>=5}
@@ -31,8 +32,8 @@ def pairs(ss):
         if p: P.append((a,b,sorted(p)[:3]))
         if j: J.append((a,b,sorted(j)[:3]))
     return P,J
-cls=json.load(open('/home/claude/unfold/rev3/matt-proxy-classes.json'))
-rows=json.load(open('/home/claude/unfold/map/rev-matthew-ledger.json'))['rows']
+cls=json.load(open(str(_UM)+'/rev3/matt-proxy-classes.json'))
+rows=json.load(open(str(_UM)+'/map/rev-matthew-ledger.json'))['rows']
 cov=set()
 for r in rows:
     for part in str(r['matt']).split(';'):

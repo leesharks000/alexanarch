@@ -1,10 +1,11 @@
+import pathlib as _pl, sys as _sy; _sy.path.insert(0, str(next(p for p in _pl.Path(globals().get("__file__") or _pl.Path.cwd() / "_").resolve().parents if (p / "paths.py").exists()))); from paths import CORPORA as _CORP, UM as _UM  # where the corpora are: see paths.py
 import re,sys,unicodedata as U
-S='/home/claude/repos/alexanarch/data/corpora/gnt-nestle1904/text/'
+S=_CORP+'/gnt-nestle1904/text/'
 V={}
 for b in ('Matt','Rev'):
     for l in open(S+b+'.txt',encoding='utf-8'):
         r,t=l.rstrip('\n').split('\t',1); V[r]=t
-LX='/home/claude/repos/alexanarch/data/corpora/lxx-swete/text/'
+LX=_CORP+'/lxx-swete/text/'
 for ab,fn,pre in (('Exod','tlg002-Ἔξοδος','Ἔξοδος'),('Num','tlg004-Ἀριθμοί','Ἀριθμοί'),('Deut','tlg005-Δευτερονόμιον','Δευτερονόμιον'),('Isa','tlg048-Ἠσαΐας','Ἠσαΐας'),('Ezek','tlg053-Ἰεζεκιήλ','Ἰεζεκιήλ'),('Ps','tlg027-Ψαλμοί','Ψαλμοί')):
     for l in open(LX+fn+'.txt',encoding='utf-8'):
         if '\t' not in l: continue
@@ -15,7 +16,7 @@ for ab,t in (('Gen','tlg001'),('Lev','tlg003'),('Hos','tlg036'),('Zech','tlg046'
     for l in open(_g.glob(LX+t+'-*.txt')[0],encoding='utf-8'):
         if '\t' not in l: continue
         r,x=l.rstrip('\n').split('\t',1); V[ab+' '+r.rsplit(' ',1)[1]]=x
-PHD='/home/claude/repos/alexanarch/data/corpora/philo/text/'
+PHD=_CORP+'/philo/text/'
 V['Philo Spec']=open(PHD+'tlg024-De_specialibus_legibus_lib_i_iv_.txt',encoding='utf-8').read()
 V['Philo Decal']=open(PHD+'tlg023-De_decalogo.txt',encoding='utf-8').read()
 for ab,fn in (('Somn','tlg019-De_somniis_lib_i_ii_'),('Fug','tlg017-De_fuga_et_inventione'),('Cher','tlg003-De_Cherubim'),('Plant','tlg010-De_plantatione'),('Her','tlg015-Quis_rerum_divinarum_heres_sit'),('Leg','tlg002-Legum_allegoriarum_libri_i_iii'),('Agr','tlg009-De_agricultura'),('Mut','tlg018-De_mutatione_nominum'),('Conf','tlg013-De_confusione_linguarum')):
@@ -39,7 +40,7 @@ for m in re.finditer(r'⟦([^|⟧]+)\|([^⟧]+)⟧',src):
 print(n,'quotations;',bad,'not exact')
 if '--render' in sys.argv and not bad:
     out=re.sub(r'⟦[^|⟧]+\|([^⟧]+)⟧',r'\1',src)
-    T='/home/claude/unfold/tm/'
+    T=str(_UM)+'/tm/'
     def passage(f,start):
         t=open(T+f,encoding='utf-8').read(); t=t[t.index(start)+len(start):]
         m=re.search(r'\n(#+ |PART \d)',t); t=t[:m.start()] if m else t
