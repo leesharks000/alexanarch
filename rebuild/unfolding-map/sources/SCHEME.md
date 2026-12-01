@@ -175,3 +175,67 @@ Notes on the out-of-range measures:
 - *Named Septuagint, M6.* Many of the formula citations are spoken by Jesus ("it is written", "have you not read").
 - *Named Septuagint, M3.* The antitheses reverse the law they cite, and they are formula citations.
 - *Josephus, M6.* Over a third of its rows land in speech.
+
+## 9. M2 and the script-decidable operations (2026-11-30, asked 20:13)
+
+**M2, lemmas shared, on one instrument (`m2.py`; outputs `m2-stem5.json` and `m2-stem4.json`).**
+
+The instrument is the expanded lemmas that `dss/thorough.py` builds, applied the same way to every Greek text:
+- a word's family is taken after any preverb is removed;
+- stop words are dropped;
+- the fixed opposites (OPP) count as shared.
+
+The family key was run two ways:
+- five letters, as `thorough.py` keys it;
+- four letters, on both the word and the word without its preverb.
+
+The four-letter run was added after the five-letter run missed families an inflection changes (REV005, Matthew 19:28 against Revelation 3:21: καθίσεσθε / καθίσαι, θρόνους / θρόνῳ). Both are reported; they rank the sources the same way.
+
+Every Greek row is also scored against a baseline:
+- the same source place set against 20 Matthew spans of the same length, drawn at random;
+- the excess over that baseline is reported alongside the raw count.
+
+Scrolls and Josephus are handled differently:
+- *Scrolls.* Counted through the Greek–Hebrew bridge (`dss/bridge.json`), against Hebrew families in the named lines. This is a different instrument and is reported apart. Lines were found for 43 of the 52 rows.
+- *Josephus.* The rows name a work and patterns, not a place. The count is taken at the places the sealed check found: the first place, and the best place, which is inflated.
+
+| Source | n | Median shared (5-letter) | Median shared (4-letter) | Excess over exchanged (5 / 4) | Sealed |
+|---|---|---|---|---|---|
+| Septuagint, named | 37 | 4 | 5 | +3.70 / +4.50 | ≥ 3 ✓ |
+| Septuagint, tacit | 29 | 3 | 3 | +2.55 / +2.90 | 2 ✗ (one higher) |
+| Revelation | 158 | 1 | 2 | +1.00 / +1.65 | 1 ✓ at 5 letters, ✗ at 4 |
+| Philo, with Revelation | 9 | 2 | 2 | +1.90 / +1.68 | 1 ✗ |
+| The letters | 49 | 2 | 3 | +1.85 / +2.20 | 1 ✗ |
+| Josephus (first place; best place) | 32 | 2 (3) | 2.5 (4) | +1.40 / +1.38 at the first place | 1 ✗ |
+| The scrolls, through the bridge | 52 | 3 | 3 | +0.75 | 0 ✗ (the prediction assumed no count across the language was possible) |
+
+What the measure shows:
+- Excess over the baseline puts the sources in one order on both keys: named scripture, tacit scripture, the letters and Philo, then Revelation with Josephus, then the scrolls.
+- Of the Greek sources, Matthew keeps the fewest of Revelation's words.
+- This confirms S.7's crude count on the shared instrument with a baseline: the rows between Matthew and Revelation are the loosest of any Greek source. The sealed ranges put Revelation lowest; the letters, Philo and Josephus were predicted at its level and come out above it.
+
+**The operations a script can decide (`ops_auto.py`; output `ops_auto.json`).** Per cent of the source's coded rows.
+
+| Source | O1 phrase kept | O5 conflation | O6 spread | O7 compressed | O8 expanded | O9 numbers added | O10 numbers kept | O11 numbers dropped | O13 names added | O14 names kept |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Septuagint, named | 86 | 49 | 22 | 35 | 30 | 5 | 5 | 11 | 22 | 14 |
+| Septuagint, tacit | 72 | 62 | 7 | 48 | 31 | 7 | 14 | 7 | 14 | 0 |
+| Revelation | 22 | 50 | 15 | 59 | 19 | 17 | 4 | 31 | 25 | 4 |
+| Philo, with Revelation | 25 | 100 | 0 | — | — | 12 | 0 | 50 | — | — |
+| The letters | 35 | 76 | 4 | 37 | 39 | 27 | 8 | 10 | 14 | 6 |
+| Josephus | 16 | 66 | — | — | — | 28 | 0 | 12 | — | — |
+| The scrolls | — | 63 | 4 | — | — | — | — | — | — | — |
+
+Notes on the table:
+- *O13 and O14 (names).* A name is a capitalized word whose stem is never written lower case anywhere in the seated New Testament. The figure's own names and God's are excluded. Without that rule, Nestle's capitals at the start of a speech counted as names.
+- *Not computed:* O6 for Josephus (its rows name a work, not a place); O7, O8, O13 and O14 for Josephus and Philo (the place there is a window or a whole section).
+
+What Matthew does to Revelation, on these counts:
+- It keeps a phrase in 22 per cent of rows, against 72–86 for scripture.
+- It compresses in 59 per cent.
+- It drops Revelation's numbers in 31 per cent: the highest rate of any source with ten or more rows.
+- It adds names in 25 per cent, the highest of any source.
+
+Revelation's numbers dropped and names added are the episodes file's finding (numbers cut one way, names the other), now counted over the whole ledger and not ten episodes.
+
+**Still owed:** the operations that need a reader (O2, O3, O4, O12, O15, O16, O17), and the blind second reader for F, M3 and those operations.
