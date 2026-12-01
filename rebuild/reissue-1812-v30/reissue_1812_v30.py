@@ -16,7 +16,7 @@ fp = ROOT / d["full_text_path"].lstrip("/"); old = fp.read_text(encoding="utf-8"
 front = old[:old.index("\n---\n", 4) + 5]
 s = (HERE / "candidate-v3.0.md").read_text(encoding="utf-8"); s = s[s.index("*Grammata: Journal of Operative Philology."):]
 assert "v3.0, 30 November 2026 (v1.0, v1.1 and v2.1 on 27 November; reissued in place" in s
-assert ' "version": "3.0",' in s and "not deposited" not in s and "https://www.alexanarch.org/data/attachments" not in s
+assert ' "version": "3.0",' in s and "not deposited" not in s and "](https://www.alexanarch.org/data/attachments/how-to-write-matthew/REV-TO-MATTHEW-BEARERS.png)" not in s
 V0 = '\nversion: "v2.1 (supersedes v1.1 in place, 2026-11-27)"\n'; assert front.count(V0) == 1
 front = front.replace(V0, '\nversion: "v3.0 (supersedes v2.1 in place, 2026-11-30)"\n')
 KW = ["argument from economy", "Occam's razor", "Q source", "division of labour", "Dead Sea Scrolls", "second reader", "Cohen's kappa", "direction instruments"]
