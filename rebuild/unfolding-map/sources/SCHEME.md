@@ -105,3 +105,73 @@ What would count against it is a source whose rows spread evenly across the func
 | The scrolls | 63 | dss/rows_sealed.py, dss/rows2_sealed.py |
 | Thomas (sibling) | | section T sealed pairs |
 | Revelation from the prophets (calibration) | 10 | EPISODES.md §2 |
+
+## 8. Result of the first coding (2026-11-30, recorded under §3 and §6.4)
+
+The test was run by `test.py` on the codes in `codes.py`, after `test.py` checked the seal's hash. Full figures are in `result.json`.
+
+**What was coded.**
+- 366 rows: every row that held under its own record's rule.
+- 45 rows left out:
+  - 38 failed their sealed check: letters 3, Josephus 6, scrolls 10, Septuagint 19 (5 named, 14 tacit).
+  - The scrolls' 5 example rows, read before sealing.
+  - 1 scrolls row marked "counted apart" in its record.
+  - 1 Philo row graded weak.
+- One coder, not blind. A coding note, written before the first row was coded, is at the head of `codes.py`.
+- This round coded function (F) and the reversal measure (M3) by hand.
+- The voice and speech measures (M5, M6) were not hand-coded. They were read from the speaker maps of `speaker/z1.py`, written before the earlier count.
+- Owed:
+  - M2 (lemmas shared), on one lemma instrument for every source.
+  - The operations O1–O17.
+  - The blind second reader.
+
+**Function shares, observed (per cent of the source's rows).**
+
+| Source | n | F1 speech | F2 cast | F3 circumstance | F4 practice | F5 fulfilment | F6 offices | F7 event | Modal (predicted) |
+|---|---|---|---|---|---|---|---|---|---|
+| Septuagint, named | 37 | 0 | 0 | 0 | 24.3 | 67.6 | 8.1 | 0 | F5 (F5) ✓ |
+| Septuagint, tacit | 29 | 44.8 | 3.4 | 0 | 10.3 | 0 | 13.8 | 27.6 | F1 (F7) ✗ |
+| Revelation | 158 | 61.4 | 3.2 | 1.3 | 2.5 | 1.3 | 7.6 | 22.8 | F1 (F1) ✓ |
+| Philo, with Revelation | 9 | 66.7 | 0 | 0 | 0 | 0 | 22.2 | 11.1 | F1 (F6) ✗ |
+| The letters | 49 | 69.4 | 2.0 | 0 | 12.2 | 0 | 8.2 | 8.2 | F1 (F1) ✓ |
+| Josephus | 32 | 18.8 | 18.8 | 34.4 | 6.2 | 3.1 | 0 | 18.8 | F3 (F3) ✓ |
+| The scrolls | 52 | 40.4 | 3.8 | 0 | 32.7 | 5.8 | 13.5 | 3.8 | F1 (F4) ✗ |
+
+**The rule.**
+- Modal function matched for 4 of 7 sources (5 needed to hold).
+- The table rejects one common profile: chi-square 386.9, permutation p = 0.0001 over 10,000 draws.
+- No two sources predicted to differ are within 0.15.
+
+**Verdict: PARTIAL.** It does not hold, because the modal match is 4 and the rule needs 5. It does not fail, because the match is above 3, the profiles differ, and no predicted pair converges.
+
+**The misses, as they stand.**
+- *The scrolls.* Speech comes first (40.4) and practice second (32.7). Practice is still higher in the scrolls than in any other source; the next is the named Septuagint at 24.3, which comes from the antitheses.
+- *The tacit Septuagint.* Speech (44.8) comes before event (27.6).
+- *Philo with Revelation.* Speech (66.7) comes before offices (22.2), on 9 rows.
+
+In all three misses the observed mode is speech. Speech is also the mode for Revelation and the letters. Matthew is about 60 per cent Jesus's speech on the map used, so what any source supplies tends to land in speech. This is recorded as an observation about F1, not as a reason to re-score. Under §3, the rule as sealed is the result.
+
+**The letters' second function.** The letters were predicted to supply cast second (35 per cent). They supply cast in 2.0 per cent of their rows; their second function is practice (12.2). The letters' material is speech. That supports v2.1's finding that it concentrates in the discourses, and goes against section E's heading ("give the teacher a cast").
+
+**Measures against their sealed ranges (§2 of the prediction).**
+
+| Measure | Source | Observed | Sealed range | In range? |
+|---|---|---|---|---|
+| M4 named | every source | as predicted | as predicted | yes |
+| M5 figure's voice at source | Revelation | 27.8 | 20–35 | yes |
+| M5 figure's voice at source | all others | 0 | as predicted | yes |
+| M6 Jesus's speech in Matthew | Revelation | 71.5 | ≥ 60 | yes |
+| M6 | Philo | 66.7 | ≥ 50 | yes |
+| M6 | letters | 87.8 | ≥ 60 | yes |
+| M6 | Septuagint, named | 67.6 | ≤ 30 | no |
+| M6 | Septuagint, tacit | 65.5 | 30–60 | no |
+| M6 | Josephus | 40.6 | ≤ 20 | no |
+| M6 | scrolls | 75.0 | 30–60 | no |
+| M3 reversed | Septuagint, named | 10.8 | ≤ 5 | no |
+| M3 reversed | all others | within | as predicted | yes |
+| M2 | all sources | not run | — | owed |
+
+Notes on the out-of-range measures:
+- *Named Septuagint, M6.* Many of the formula citations are spoken by Jesus ("it is written", "have you not read").
+- *Named Septuagint, M3.* The antitheses reverse the law they cite, and they are formula citations.
+- *Josephus, M6.* Over a third of its rows land in speech.
