@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 612,
- "with_atom_set": 608,
+ "count": 613,
+ "with_atom_set": 609,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -198981,6 +198981,266 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
+  },
+  {
+   "id": "TGT-dep-1820-he-was-seen",
+   "name": "He Was Seen: A Philological Note on Irenaeus, Adversus haereses 5.30.3, and Why It Is Not Evidence for the Date of Revelation (EA-REVFIRST-IRENAEUS-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); philological note': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1820,
+     "title_quote": "He Was Seen: A Philological Note on Irenaeus, Adversus haereses 5.30.3, and Why It Is Not Evidence for the Date of Revelation (EA-REVFIRST-IRENAEUS-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "He Was Seen",
+      "He Was Seen: A Philological Note on Irenaeus, Adversus haereses 5.30.3, and Why It Is Not Evidence for the Date of Revelation (EA-REVFIRST-IRENAEUS-01)",
+      "EA-REVFIRST-IRENAEUS-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "He Was Seen: A Philological Note on Irenaeus, Adversus haereses 5.30.3, and Why It Is Not Evidence for the Date of Revelation (EA-REVFIRST-IRENAEUS-01)",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-01",
+      "1 December 2026",
+      "December 1, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-01",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "In Greek before about 250: ἀποκάλυψις, a book of that name or a vision as the subject of ἑωράθη, or of a passive of ὁράω without seer or place, in a frame of public time; an author's usage showing a switch to an object embedded in an identifying epithet as the unexpressed subject of a following passive across γάρ; a reading of 5.30.3 before Eusebius or in Eusebius that names the vision as the subject; or a test on annotated Greek outside the New Testament in which adjacency decides the subject of γάρ-clauses in most cases.",
+     "evidence": [
+      {
+       "record_quote": "In Greek before about 250: ἀποκάλυψις, a book of that name or a vision as the subject of ἑωράθη, or of a passive of ὁράω without seer or place, in a frame of public time; an author's usage showing a switch to an object embedded in an identifying epithet as",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); philological note",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); philological note",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#202",
+      "Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document",
+      "#1766",
+      "Critique of Pure Inference",
+      "#1735",
+      "Revelation First",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1819",
+      "Parallelomania Is Reefer Madness",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document (#202), Critique of Pure Inference (#1766), Revelation First (#1735), How to Write Matthew from Revelation (#1812), Parallelomania Is Reefer Madness (#1819), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#202",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "#1766",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "#1819",
+       "locus": "data/registry.json #1820"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1820",
+      "AXN:0DB8",
+      "deposit 1820",
+      "0DB8"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1820"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1820 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-01",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-01"
   }
  ],
  "entity_pass": {
@@ -199478,6 +199738,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1819-parallelomania-is-reefer-madness"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-01",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1820-he-was-seen"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
