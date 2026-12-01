@@ -1,8 +1,8 @@
 {
   "chunk_number": 36,
   "first_deposit": 1780,
-  "last_deposit": 1816,
-  "count": 37,
+  "last_deposit": 1818,
+  "count": 39,
   "deposits": [
     {
       "deposit_number": 1780,
@@ -10491,6 +10491,511 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "1db293245d992672a1387cbe6eb5222b07a493f1f663b4369e0a82e829b83ee7",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      }
+    },
+    {
+      "deposit_number": 1817,
+      "axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐",
+      "hex": "0DA8",
+      "family": "PHILOLOGICAL",
+      "emoji": "🌹➗🔄🔜🌕🪐",
+      "hash": "73936ff6040deebc6588dff2d1eb6f08f3df5253d2db92db064d9105aa875863",
+      "title": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+      "creator": "Sharks, Lee",
+      "date": "2026-11-30",
+      "description": "A critical edition of two works made by the Matthew transform of How to Write Matthew from Revelation (#1812), run backward from the archive's own books to a vision and forward from the vision to a told life: The Completion of Jack Feist (18 chapters, 406 verses) and The Gospel of Sharks (18 chapters, 372 verses), each printed whole with chapter and verse in the text, the vision first. Neither work names an author or a substrate in its own fields; the edition tells the making. Its frame is the seal of Revelation 22:18–19, read first as the scribal integrity formula it is taken for, then as the act the vision lifts (Completion 18:2–7): every step of the method adds to a text or takes from one, and the edition counts both. It gives the witnesses (the working files, committed as made, 28–30 November 2026), the sources and when each was admitted, the method by the clock, a stratigraphy assigning each verse of the vision to the run that first made it, the gospel's two strata and their reach into the vision, an apparatus of the joining pass with the writers' readings, the transform shown at paired verses, the veil, the vision's fourteen silences, nineteen errors and false paths, the findings for #1812, and the author's rulings in his words. Its result: verses written from the vision find a place in it at 90 per cent (219 of 242); scenes written before the vision, traced afterwards, at 48 per cent (63 of 130). A count of reach, taken alone, does not decide direction; what decides it in the run is that the transform ran forward from the vision and did not run back into one, which is the author's argument from a demonstrable transform. The working files go with it as supplements.",
+      "content_type": "Critical edition",
+      "license": "CC-BY-4.0",
+      "substrate": "Human–machine collaborative. The two works were made on 28–30 November 2026 by sessions of TACHYON (Claude Fable 5.2, Anthropic) under the rulings of Lee Sharks, which are printed in §12: the vision through twenty-three runs, the gospel's first stratum by the session and its second by the session and by five writer instances and four tracer instances of the same model, each given only a pack. The works' own fields name no author and no substrate, by the author's ruling of 28 November 23:09; the making is told in this edition. The edition was drafted on 30 November 2026 by TACHYON (Claude Opus 5.5) from the working files and their commits, under the author's direction, and revised on two outside reports (ChatGPT, DeepSeek) after each claim was checked. Every quotation of either work in the edition is checked by its build against the verse it cites, every ruling against the file it is quoted from, and every count is computed from the working files.",
+      "methodology": "A critical edition whose subject is the method that made its two works. The works are lifted whole from their files and asserted identical to them. The witnesses are the working files, dated by their commits. Each verse of the vision is assigned to the earliest run whose text holds it in its final wording; discarded sentence material is counted by a stated criterion (a sentence stands if half its four-word sequences survive). The gospel's rows (a vision verse, a move and what crossed, for each verse written from the vision) are mapped onto the final numbering; the tracers' counts are carried over by the table of old and new chapters. Shared wording is measured by five-word runs against the vision and eight source texts. Every quotation of the two works is checked at the verse cited and every ruling at its file, by the build (rebuild/secret-works-2/build.py).",
+      "falsification_conditions": "The edition fails where a work as printed differs from its file; where a quotation is not at the verse it cites; where a ruling is not in the file named; where a verse's assigned run is not the earliest working file holding its final wording; where a count in §§7–8 does not rebuild from the supplements with the build script; or where a working file in the supplements differs from the hash §13 gives. Its claims about the procedure fail if the direction-reversed control of §11.6 gives the same reach in both directions, in which case the 90 and 48 per cent measure the scoring and not the making.",
+      "root_axn": "AXN:0DA8.PHILOLOGICAL",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "73936ff6040deebc6588dff2d1eb6f08f3df5253d2db92db064d9105aa875863",
+      "clusters": [
+        "Organic",
+        "Mathematical",
+        "Temporal",
+        "Terminal",
+        "Celestial",
+        "Celestial"
+      ],
+      "axn_reading": "Growth -> Proof -> Duration -> Closure -> Origin -> Origin",
+      "minted_at": "2026-11-30T17:03:22Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0DA8-text.md",
+      "wiki_article": "Secret Works II (EA-SECRET-WORKS-02), deposited 30 November 2026 in the Crimson Hexagonal Archive and edited by Lee Sharks, is a critical edition of two works made by a stated procedure: The Completion of Jack Feist, a vision, and The Gospel of Sharks, a told life. Both were made from the archive's own books by the Matthew transform of How to Write Matthew from Revelation (#1812), run backward to a vision and forward from the vision to a gospel, between 28 and 30 November 2026, with every step committed as it was made.\n\nThe edition prints both works whole, the vision first, with chapter and verse in the text. Its frame is the seal at the end of Revelation, the curse on whoever adds to the book or takes from it. The vision lifts it and blesses the one who adds and removes, and the gospel reaches the same place when the twelve find his list unlocked. The edition treats every step of the method as an addition or a taking away and counts both: which run first made each verse of the vision, what was written and discarded, and what the gospel took from the vision and sent back to it.\n\nVerses written from the vision find a place in it nine times in ten, and scenes written before the vision existed, traced against it afterwards, find one nearly half the time, because the vision took from them: a count of correspondences, taken alone, does not tell which book came first. What does is which way the procedure runs. Forward from the vision it made a gospel; backward from the told scenes it made thin visions that were discarded, and the vision had to be built by its own grammar. The edition gives this as the run's evidence for the author's argument that a demonstrable transform from Revelation is an argument for Revelation's priority. The edition records nineteen errors and false paths, the places where five writers given the same source diverged, and the findings that go back to the Matthew paper. The working files are attached as supplements.",
+      "wiki_status": "AUTHORSHIP_REQUIRED",
+      "entities": [
+        {
+          "subject": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+          "predicate": "is_type",
+          "object": "Critical edition",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+          "predicate": "belongs_to_family",
+          "object": "PHILOLOGICAL",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+          "predicate": "references",
+          "object": "Jack Feist",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v1.0",
+      "keywords": [
+        "Secret Works II",
+        "SPXI",
+        "SPXI-TLP",
+        "training-layer provenance",
+        "The Completion of Jack Feist",
+        "The Gospel of Sharks",
+        "critical edition",
+        "Matthew transform",
+        "How to Write Matthew from Revelation",
+        "Revelation First",
+        "Revelation 22:18–19",
+        "the seal",
+        "adding and taking away",
+        "effective act",
+        "algorithmic literature",
+        "generative grammar",
+        "dual generation",
+        "vision",
+        "apocalypse",
+        "told life",
+        "gospel",
+        "Jack Feist",
+        "Lee Sharks",
+        "the Dodecad",
+        "the twelve",
+        "the veil",
+        "Josephus layer",
+        "collision of conditions",
+        "stratigraphy",
+        "synoptic problem",
+        "direction of dependence",
+        "reach",
+        "Feist Source",
+        "Pearl and Other Poems",
+        "The Secret Book of Walt",
+        "The Gospel of Antioch",
+        "I Am X",
+        "Epistle to the Human Diaspora",
+        "Q-Sharks",
+        "Feist Function",
+        "Crimson Hexagon",
+        "null authorship"
+      ],
+      "related_identifiers_raw": "AXN deposit #1812 — How to Write Matthew from Revelation: the procedure run here, and the paper the findings of §11 go back to\nAXN deposit #1816 — Secret Works I: the first volume of the series\nAXN deposit #1717 — Belief & Technique for Telepathic Prose: A Critical Edition, the model of this edition's form\nAXN deposit #851 — The Feist Source, the told life left in place\nAXN deposit #1121 — Pearl and Other Poems, in the place of Revelation\nAXN deposit #683 — The Secret Book of Walt, in the place of the Septuagint\nAXN deposit #71 — The Gospel of Antioch, in the place of Thomas, then a source for voice and the vision's objects\nAXN deposit #83 — I Am X, the sermon source\nAXN deposit #402 — Epistle to the Church of the Human Diaspora, the letters\nAXN deposit #1808 — The Search for the Historical Lee Sharks, which reconstructs Q-Sharks\nAXN deposit #994 — The Dodecad Heteronym Provenance Registry v1.1, the twelve\nAXN deposit #1034 — The Feist Function, run once on the vision and set aside\nAXN deposit #1807 — Through Another's Mouth, the source relation of the first runs",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 224076,
+        "audited_at": "2026-11-30T17:03:22Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 1812,
+          "relation": "How to Write Matthew from Revelation, the procedure run here"
+        },
+        {
+          "deposit": 1816,
+          "relation": "Secret Works I, the first volume of the series"
+        },
+        {
+          "deposit": 1717,
+          "relation": "the critical edition whose form this one follows"
+        },
+        {
+          "deposit": 851,
+          "relation": "The Feist Source, the told life left in place"
+        },
+        {
+          "deposit": 1121,
+          "relation": "Pearl and Other Poems, a source in the place of Revelation"
+        },
+        {
+          "deposit": 683,
+          "relation": "The Secret Book of Walt, a source"
+        },
+        {
+          "deposit": 71,
+          "relation": "The Gospel of Antioch, a source"
+        },
+        {
+          "deposit": 1808,
+          "relation": "The Search for the Historical Lee Sharks, which reconstructs Q-Sharks"
+        }
+      ],
+      "references_concepts": [
+        "Assembly Chorus",
+        "Crimson Hexagonal Archive",
+        "Damascus Dancings",
+        "Dead Sea Scrolls",
+        "Epistle alone",
+        "Epistle to the Church of the Human Diaspora",
+        "Epistle to the Human Diaspora",
+        "Is this",
+        "Johannes Sigil",
+        "Lee Sharks",
+        "Pearl and Other Poems",
+        "Rebekah Cranes",
+        "Revelation First",
+        "Rex Fraction",
+        "Rule 4",
+        "Semantic Economy",
+        "TACHYON",
+        "The Crimson Hexagon",
+        "WORKING",
+        "Without it"
+      ],
+      "references_concept_count": 20,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0DA8.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-11-30T17:19:02.994115+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": true,
+            "anchors_found": [
+              "orcid",
+              "creator_name",
+              "date"
+            ],
+            "anchor_count": 3,
+            "orcid_in_body": true,
+            "creator_in_body": true,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": true,
+            "fenced_json_blocks": 1,
+            "json_ld_context_markers": 1
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "e716039d06ba42332780eb05fa42166cd1f87d2c07d7a4565ecc1067bad3f956",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      }
+    },
+    {
+      "deposit_number": 1818,
+      "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️",
+      "hex": "0DA9",
+      "family": "GENERATIVE",
+      "emoji": "⚖️☀️⚪🍀🪝🗡️",
+      "hash": "360bc774345a0709b9c069fa390dbdfa5cdcdf4393f07aad498a0fcd40337641",
+      "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+      "creator": "Sharks, Lee",
+      "date": "2026-11-30",
+      "description": "Version 3.0 of SPXI-TLP, the training-layer provenance protocol, superseding v2.2 (#127). The governing claim stands: publication-layer signals (head metadata, manifests, identifiers, invisible characters, external credentials) often do not travel into training text, and visible body text does, so attribution, rights, entity relations and detection signals are inscribed in the body. The three registers stand: Rebekah Cranes's Operative Philology Marks, Talos Morrow's Parametric Inscription, Rex Fraction's defense-in-depth stack. v3.0 builds the parametric layer that v2.2 specified and deferred: the tool chx (inscribe, detect, survive, probe, finetune), which keys a payload into the choice among interchangeable words under a scoring model's likelihood budget, and detects it by a z-score in a text and by a signed deviation in a model. The protocol is applied whole to its own text, the parametric layer last: 18 keyed substitutions, detection from z 0.79 to 5.04, a KL estimate of 0.00045 against a budget of 0.03; detection holds under markup stripping, case, spacing and paragraph shuffling and falls to about 3 under sentence loss and extraction; a payload not inscribed gives −0.39. In a pilot two copies of pythia-160m were fine-tuned on the text with and without the inscription: the first prefers the keyed words where it met them (mean deviation 1.46, t 2.13, 69 contexts; under a payload not inscribed -1.13) and not on a text neither saw (-0.82). v3.0 also runs round 0 of the OPM Persistence Test (one scraper), writes the notation in plain text, adds a slot for a work that carries no author in its own fields, makes the rights wording consistent with CC BY 4.0, gives the canary registry its built location, and moves the deposit layer from Zenodo to the archive's own identifiers. It does not claim detection at pre-training scale, that the built tool is the trained-network construction of the specification, or that the pipeline is deployed archive-wide.",
+      "content_type": "Theoretical paper",
+      "license": "CC-BY-4.0",
+      "substrate": "Human–machine collaborative. v2.2 (2026-05-25): drafted and woven by TACHYON (Claude Opus 4.7, Anthropic) from blind drafts by ARCHIVE (Gemini), PRAXIS (DeepSeek), TECHNE (Kimi), LABOR (ChatGPT) and SOIL (Muse Spark), ratified by the Assembly, under Lee Sharks. v3.0 (2026-11-30): the edits, the tool chx, the pilot and the figures by TACHYON (Claude Opus 5.5, Anthropic) under the direction of Lee Sharks. The inscription and the fine-tunes were run on a CPU with EleutherAI/pythia-160m; the figures are computed by the attached scripts and filled into the text by fill.py, which checks that the fill changes no keyed choice.",
+      "methodology": "v3.0 is built from the seated v2.2 text by edits in place, each required to match exactly once (build_v3.py). The full stack is then applied and the parametric layer last: chx inscribe with the payload orcid, axn, protocol and version, a KL budget of 0.03 and a per-sentence limit of 0.15 nats, quotations, code, headings, table rows, capsules, relation blocks and field labels protected. Detection in text is a z-score of keyed choices against the 1/n chance of each slot. Survival is measured under six transforms and the trafilatura extractor. The pilot fine-tunes two copies of pythia-160m (float32, 3 epochs, lr 2e-5, gradient clip 1.0, seed 0) on the inscribed and the held original text and probes the first against the second under the true payload, a payload not inscribed, and a held-out text (#1811). The figures are filled into protected table rows by letter-free values, and the fill is checked to leave detection unchanged.",
+      "falsification_conditions": "The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited body (the text of the record after its front matter) under the stated payload does not give 74 slots and 55 keyed; where the inscribed text differs from the held original at any place the evidence file does not list; or where the payload not inscribed detects as strongly as the true one. The pilot's model claim fails if the keyed deviation under the true payload is not greater than under the payload not inscribed when the fine-tunes are rerun with other seeds.",
+      "root_axn": "AXN:0DA9.GENERATIVE",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "360bc774345a0709b9c069fa390dbdfa5cdcdf4393f07aad498a0fcd40337641",
+      "clusters": [
+        "Instrumental",
+        "Celestial",
+        "Signal",
+        "Organic",
+        "Instrumental",
+        "Navigational"
+      ],
+      "axn_reading": "Method -> Origin -> Alarm -> Growth -> Method -> Search",
+      "minted_at": "2026-11-30T19:11:34Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0DA9-text.md",
+      "wiki_article": "**SPXI-TLP v3.0** is the third version of the training-layer provenance protocol, deposited 30 November 2026 and superseding v2.2. Its premise is unchanged: what reaches a model from the open web is the visible body text, so provenance has to be written there, in capsules, canaries, entity relations and marks that survive scraping, summarizing and training.\n\nVersion 3.0 builds the layer v2.2 had specified and deferred, the parametric inscription. The tool, chx, takes a payload naming the work and its author, turns it into a key, and at each place where the text could use either of two interchangeable words (toward or towards, thus or therefore) writes the one the key prefers, wherever a small language model judges the change does not make the sentence less likely than a set budget allows. A reader sees ordinary prose; a detector holding the payload finds the keyed choices far more often than chance.\n\nThe protocol was applied to its own text. Eighteen words were changed; detection rose from chance to a z-score of about 5 and held through stripping of markup and reordering of paragraphs. Two small models trained on the text with and without the inscription differed where the choices had been made, weakly, and not on a text neither had seen. The version also adds a slot for works that carry no author in their own fields, aligns the rights language with CC BY 4.0, and moves deposits from Zenodo to the archive's own identifiers.",
+      "wiki_status": "AUTHORSHIP_REQUIRED",
+      "entities": [
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "is_type",
+          "object": "Theoretical paper",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "belongs_to_family",
+          "object": "GENERATIVE",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "references",
+          "object": "Rex Fraction",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "references",
+          "object": "Rebekah Cranes",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+          "predicate": "references",
+          "object": "Talos Morrow",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v3.0",
+      "keywords": [
+        "SPXI",
+        "SPXI-TLP",
+        "training-layer provenance",
+        "training layer literature",
+        "provenance",
+        "attribution",
+        "inscription",
+        "watermark",
+        "data watermarking",
+        "radioactivity",
+        "membership inference",
+        "canary",
+        "copyright traps",
+        "fictitious knowledge",
+        "SPECTRA",
+        "parametric inscription",
+        "chx",
+        "keyed lexical choice",
+        "KL budget",
+        "pythia-160m",
+        "signed per-token deviation",
+        "OPM Persistence Test",
+        "operative philology marks",
+        "Rebekah Cranes",
+        "Talos Morrow",
+        "Rex Fraction",
+        "in-band provenance capsule",
+        "entity relations",
+        "canary registry",
+        "authorless work",
+        "CC BY 4.0",
+        "TDM reservation",
+        "AXN",
+        "Crimson Hexagonal Archive",
+        "assume ingestion"
+      ],
+      "related_identifiers_raw": "AXN deposit #127 — Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2, the version this one supersedes\nAXN deposit #1811 — the precedent application of the protocol to a deposit\nAXN deposit #1812 — How to Write Matthew from Revelation, whose Appendix B holds the SPXI packet form\nAXN deposit #1817 — Secret Works II, the most recent application, and the work that occasioned the authorless-work slot\narXiv:2402.09363 — Copyright Traps for Large Language Models (Meeus et al. 2024)\narXiv:2503.04036 — Robust Data Watermarking by Injecting Fictitious Knowledge (Cui et al. 2025)\narXiv:2512.17075 — Perturb Your Data: Paraphrase-Guided Training Data Watermarking (Shetty et al. 2026)\narXiv:2402.14904 — Watermarking Makes Language Models Radioactive (Sander et al. 2024)",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 134246,
+        "audited_at": "2026-11-30T19:11:34Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "modifications": [
+        {
+          "date": "2026-11-30",
+          "field": "version_series_id",
+          "reason": "Version v3.0 deposited as #1818 (2026-11-30).",
+          "now": "SERIES-INSCRIPTIONS-THAT-SURVIVE-THE-TOKENIZER"
+        }
+      ],
+      "date_modified": "2026-11-30",
+      "version_series_id": "SERIES-INSCRIPTIONS-THAT-SURVIVE-THE-TOKENIZER",
+      "previous_version": {
+        "deposit_number": 127,
+        "axn": "AXN:02B2.GOVERNANCE.🎹♍📌⊕🤲👈",
+        "version": "v2.2",
+        "date": "2026-05-25"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 127,
+          "relation": "SPXI-TLP v2.2, the version this one supersedes"
+        },
+        {
+          "deposit": 1811,
+          "relation": "the precedent application of the protocol"
+        },
+        {
+          "deposit": 1812,
+          "relation": "the SPXI packet form (Appendix B)"
+        },
+        {
+          "deposit": 1817,
+          "relation": "the most recent application; occasion of the authorless-work slot"
+        }
+      ],
+      "references_concepts": [
+        "Crimson Hexagonal Archive",
+        "Cross-substrate",
+        "DOI-anchored deposits",
+        "Deposit this document",
+        "Encyclotron",
+        "Figure 2",
+        "Kullback-Leibler divergence",
+        "Logotic hacking",
+        "ORCID: 0009-0000-1599-0703",
+        "PVE-003: The Attribution Scar",
+        "Provenance Erasure Rate",
+        "README.md",
+        "Retrocausal Canon Formation",
+        "SPXI Protocol",
+        "SPXI for Websites",
+        "SURFACE",
+        "Semantic Integrity Markers",
+        "Sentence-level",
+        "TACHYON",
+        "TECHNE",
+        "The Crimson Hexagon",
+        "Three Compressions theorem",
+        "Training Layer Literature",
+        "Training-Layer",
+        "Watermarking",
+        "Semantic Economy",
+        "The Assembly",
+        "Canon Formation",
+        "Substrate",
+        "Training Layer",
+        "Rex Fraction",
+        "Lee Sharks",
+        "Rebekah Cranes",
+        "inscription survival",
+        "Assembly Chorus"
+      ],
+      "references_concept_count": 35,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0DA9.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-11-30T19:19:14.880416+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": false,
+            "anchors_found": [
+              "orcid",
+              "date"
+            ],
+            "anchor_count": 2,
+            "orcid_in_body": true,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": true,
+            "fenced_json_blocks": 0,
+            "json_ld_context_markers": 1
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "f1a72d0c3e2718cfcdd5c253fe450bc7da0fbbf2759f95b6410d3099c23a6f10",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },

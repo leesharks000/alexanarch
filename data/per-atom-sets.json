@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 610,
- "with_atom_set": 606,
+ "count": 611,
+ "with_atom_set": 607,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -198490,6 +198490,249 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
+  },
+  {
+   "id": "TGT-dep-1593-measuring-the-operation-not-the-name",
+   "name": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Methodology specification': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1593,
+     "title_quote": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Measuring the Operation, Not the Name",
+      "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-09-07",
+      "7 September 2026",
+      "September 7, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-09-07",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The protocol fails if its controls do not behave as reported when rerun from the named open sources; if the permutation nulls are not reproduced; if the matched-removal distribution differs materially; or if a case is exhibited where the control series licenses a partition claim that independent evidence contradicts. The paper's own withdrawn claims are recorded rather than removed so that the corrections are inspectable.",
+     "evidence": [
+      {
+       "record_quote": "The protocol fails if its controls do not behave as reported when rerun from the named open sources; if the permutation nulls are not reproduced; if the matched-removal distribution differs materially; or if a case is exhibited where the control series",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "authorship-and-heteronymy"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "authorship-and-heteronymy",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Methodology specification",
+     "evidence": [
+      {
+       "record_quote": "Methodology specification",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "This protocol specifies the prior question — does a corpus's stylistic structure follow its author-names at all?",
+     "evidence": [
+      {
+       "record_quote": "This protocol specifies the prior question — does a corpus's stylistic structure follow its author-names at all?",
+       "locus": "data/registry.json #1593"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1593"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [
+      "#1586",
+      "The First Axis",
+      "#1588",
+      "Aristotle and Theophrastus ≠ Two Distinct Authors",
+      "#1594",
+      "The First Draft"
+     ],
+     "reference": "The First Axis (#1586), Aristotle and Theophrastus ≠ Two Distinct Authors (#1588), The First Draft (#1594)",
+     "evidence": []
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1593",
+      "AXN:0686",
+      "deposit 1593",
+      "0686"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v0.5",
+      "v0.4"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v0.5 (supersedes v0.4 in place, 2026-11-30)",
+       "locus": "data/registry.json #1593"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1593 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: lineage.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-11-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-11-30"
   }
  ],
  "entity_pass": {
@@ -198971,6 +199214,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1818-inscriptions-that-survive-the-tokenizer"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-11-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1593-measuring-the-operation-not-the-name"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

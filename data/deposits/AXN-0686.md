@@ -1,13 +1,14 @@
 ---
 deposit_number: 1593
 hex: 0686
-title: "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.4, with reference implementation)"
+title: "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)"
 creator: Sharks, Lee
 orcid: 0009-0000-1599-0703
 date: 2026-09-07
 content_type: Methodology specification
 license: CC-BY-4.0
 substrate: Human–machine collaborative. Written and computed in-session by TACHYON (Claude, Anthropic) at MANUS (Lee Sharks) direction; the requirement of a documented-forgery ground truth before circulation, and the principle that an authorship determination is not arrived at by a mere mean, are Lee Sharks's; two referee rounds by a second reader (ChatGPT, 2026-09-07) produced the corrections recorded in §5c, adopted on their terms, including the withdrawal of two of the author's claims. The protocol and its errors are Lee Sharks's.
+version: "v0.5 (supersedes v0.4 in place, 2026-11-30)"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
@@ -31,17 +32,17 @@ keywords:
   - reference implementation
 ---
 
-# Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.4, with reference implementation)
+# Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)
 
 # Measuring the Operation, Not the Name
 ## A protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something
 
-Lee Sharks · v0.4 · 2026-09-07 · second referee round: the repaired implementation actually delivered, the matched-removal test run, the partition difference tested directly, and the withdrawals carried into the abstract and §5b. Rebuilt after a referee report: fold isolation repaired, permutation nulls added, balanced accuracy and confusion throughout, two of v0.2's claims withdrawn. Protocol and reference implementation (`operation_axis.py`, CC0)
+Lee Sharks · v0.5 · 2026-09-08 · third referee round: the difference test withdrawn as invalid, four code defects repaired in the reference file, the p-value estimator corrected; second referee round: the repaired implementation actually delivered, the matched-removal test run, the partition difference tested directly, and the withdrawals carried into the abstract and §5b. Rebuilt after a referee report: fold isolation repaired, permutation nulls added, balanced accuracy and confusion throughout, two of v0.2's claims withdrawn. Protocol and reference implementation (`operation_axis.py`, CC0)
 ORCID 0009-0000-1599-0703 · Crimson Hexagonal Archive
 
 ### Abstract
 
-Computational authorship attribution normally asks: *given these candidate authors, which one wrote this?* That question presupposes that the candidates are authors and that the corpus divides among them. This protocol asks the prior question — *does this corpus's stylistic structure follow its author-names at all?* — and specifies the controls without which a negative answer is worthless. The instrument is deliberately ordinary: relative frequencies of function words, character trigrams and morphological endings over fixed-size blocks, an unsupervised first principal axis, and leave-one-*text*-out nearest-centroid attribution. What is not ordinary is the control series. A null result on names means nothing unless the same instrument, in the same session, on comparable material, is shown to recover authorship where authorship is present. This protocol requires four runs in order — a bounded single-author corpus; distinct authors sharing a genre; a documented attribution projected out of sample; and only then the corpus in question — and requires all of them to be reported. Applied to the corpora transmitted under the names Aristotle and Theophrastus (39 texts, short-word features, folds sealed, 150 text-level label permutations), the instrument recovers **both** partitions above their permutation nulls — the names at 0.798 balanced accuracy and the operation at 0.860 — and the difference between them survives a null for the difference itself (p < 0.005) though not a bootstrap over texts (95% CI −0.09 to +0.36). Name recovery falls to 0.564 when the botanical and zoological works are removed; a matched-removal test (120 removals with the same per-class counts) places that fall in the lower 15% of comparable removals, which is suggestive of subject dependence and not a demonstration of it. Controls on the same machinery: three tragedians at 0.872 against a null of 0.309; Chatterton's Rowley forgery separated from his own acknowledged verse at 0.864 — one documented hand, two personae, discriminated at the magnitude of three different authors. **The protocol's claim is not about Aristotle, and after two referee rounds it is not a null result at all.** It is that a partition claim becomes evidence only when it is bracketed by positive controls, permutation nulls, matched removals, and a stated limit: a supervised separation, however strong, does not license an inference to distinct makers.
+Computational authorship attribution normally asks: *given these candidate authors, which one wrote this?* That question presupposes that the candidates are authors and that the corpus divides among them. This protocol asks the prior question — *does this corpus's stylistic structure follow its author-names at all?* — and specifies the controls without which a negative answer is worthless. The instrument is deliberately ordinary: relative frequencies of function words, character trigrams and morphological endings over fixed-size blocks, an unsupervised first principal axis, and leave-one-*text*-out nearest-centroid attribution. What is not ordinary is the control series. A null result on names means nothing unless the same instrument, in the same session, on comparable material, is shown to recover authorship where authorship is present. This protocol requires four runs in order — a bounded single-author corpus; distinct authors sharing a genre; a documented attribution projected out of sample; and only then the corpus in question — and requires all of them to be reported. Applied to the corpora transmitted under the names Aristotle and Theophrastus (39 texts, short-word features, folds sealed, 150 text-level label permutations), the instrument recovers **both** partitions above their permutation nulls — the names at 0.798 balanced accuracy and the operation at 0.860 — and operation scores higher, though the ordering is **descriptive only**: the test previously reported as a null for the difference was invalid (§5d) and the bootstrap over texts straddles zero (95% CI −0.09 to +0.36). Name recovery falls to 0.564 when the botanical and zoological works are removed; a matched-removal test (120 removals with the same per-class counts) places that fall in the lower 15% of comparable removals, which is suggestive of subject dependence and not a demonstration of it. Controls on the same machinery: three tragedians at 0.872 against a null of 0.309; Chatterton's Rowley forgery separated from his own acknowledged verse at 0.864 — one documented hand, two personae, discriminated at the magnitude of three different authors. **The protocol's claim is not about Aristotle, and after two referee rounds it is not a null result at all.** It is that a partition claim becomes evidence only when it is bracketed by positive controls, permutation nulls, matched removals, and a stated limit: a supervised separation, however strong, does not license an inference to distinct makers.
 
 ---
 
@@ -170,6 +171,18 @@ That is weaker than v0.2's claim and more useful. It is also the claim a control
 
 *And three wordings corrected.* "Balanced classes of ~2,200 and ~6,800 words" was wrong: the Chatterton units are eight constructed samples per side, ~2,240 words each on the acknowledged side and ~6,760 on the Rowley side — balanced in *unit count*, not in tokens, and constructed rather than work-bounded. "Indistinguishable" from the tragedians becomes **numerically similar** (0.864 against 0.872, different experiments). And the classifier does not "call them two makers": it discriminates two textual personae of one documented author, which is the finding, and the inference to makers is exactly what §6 forbids.
 
+**Third referee round (2026-09-08), and the withdrawal of a test.** Five findings, each verified here by execution before being accepted.
+
+*The difference test was not a difference test.* `compare_partitions()` computed, per shuffle, (B_π − A) against the observed (B − A) with A held constant. Subtracting the same constant from both sides is a no-op, so it returned exactly P(B_π ≥ B) — the operation-label permutation test under a name that claimed something else. Confirmed by running it against `permutation_null(b_of)` with the same seed: both returned 1.0000, identical to twelve decimals. **The claim that the ordering survives a null for the difference is withdrawn.** There is no cheap permutation null for a difference between two different labelings of the same texts, because shuffling one destroys the pairing the comparison is about; the function now returns each partition's own null and a bootstrap over texts of the gap, and labels the ordering descriptive when that interval includes zero.
+
+*The p-value estimator allowed zero.* A sampled permutation test cannot licence p = 0. All p-values are now (b+1)/(n+1) with the permutation count reported.
+
+*Four defects in the reference implementation, all confirmed by probe and all repaired.* Decomposed Greek split at the accent, because the regex ran before NFC — NFD `λόγος` tokenized as `['λο','γοσ']`; now normalized first. The Latin class excluded the long s, so `ſein` became `ein`; ſ is now in the class and folded to s. `strip_tei` deleted whole `<app>` elements including their `<lem>`, so `α<app><lem>β</lem><rdg>γ</rdg></app>δ` became `αδ` — the editor's chosen reading deleted with the rejected ones; the lemma is now kept. And `report()` raised `KeyError: 'accuracy'`, because `attribute()`'s return keys were changed and its caller was not; it now takes a block size and returns balanced accuracy, both weightings labelled separately (block-weighted accuracy is not a comparator for a text-weighted baseline), recalls, the null and its count.
+
+*The matched-removal test matches counts, not tokens*, and is now labelled as such: it draws removals with the same per-class **text count**, and reports the real removal's percentile among them. "Unusually sensitive" is replaced by the percentile itself.
+
+*Two overclaims in the notebook's §31–32*, corrected there: length matching matches a length profile and not difficulty, and the Joyce control withheld slices rather than the work. Re-run with *Ulysses* withheld whole it gives 0.842 against a null of 0.436 (p = 0.026), where the invalid design gave 0.859 — the defect was not load-bearing, which is luck and not method.
+
 **Still owed, and not claimed as done.** The corpus manifest, extraction scripts and run configuration, so the tables can be rebuilt rather than recomputed; work-level rather than constructed-sample units for Chatterton; a subject-matched comparison rather than an exclusion, and a declaration of when each label set was fixed relative to which results (the operation labels behind 0.860 are the analyst's, fixed before the runs of §5c but after the preliminary work of the substantive paper — a dependency ordinary permutations do not absorb); a documented Engels body projected beside the *Kapital* result, since 841 blocks of one known author measure consistency and not discrimination; and the same rebuild applied to the drama and correspondence runs of §5.
 
 ## 6. What the instrument cannot do
@@ -202,10 +215,11 @@ Every text in the worked run is public: Perseus canonical-greekLit, First1KGreek
 
 Greek: Perseus canonical-greekLit (Aristotle, Theophrastus, Aristophanes, Aeschylus, Sophocles, Euripides, Diogenes Laertius, Plutarch); OpenGreekAndLatin First1KGreek (Aristotle, Theophrastus). German: Project Gutenberg, *Der Briefwechsel zwischen Friedrich Engels und Karl Marx 1844–1853* (#64327); *Das Kapital*, Erster Band, Erstauflage, Hamburg 1867, Boston Public Library copy via Internet Archive (`daskapitalkritik67marx`), OCR layer used as a stylometric finding aid only, with the seat's ruling that it is not a text layer recorded and respected. Block sizes: 1,000 (Greek prose), 1,200 (drama), 350 (letters), 350 (Kapital, matching the letters' block size for projection). All figures reproducible from the sources named.
 
-
 ---
 
-## Appendix R. Reference implementation (`operation_axis.py`, CC0)
+## Appendix R. Reference implementation (`operation_axis.py`, CC0, v0.5)
+
+The file: [operation_axis.py, v0.5](/data/attachments/measuring-the-operation/operation_axis.py) (sha256 `fb9ff4d958c1012c319c4691d9af167f127c7b94b99f58b27896b7f476b0a61e`). The v0.4 file, deposited with this record on 7 September 2026 and printed here until this version, stands at [/data/attachments/operation_axis.py](/data/attachments/operation_axis.py). The elision normalization in this file is defeated at the tokenizer for editions that write the elision mark as U+1FBD; that defect is recorded in this record's errata and in The First Draft v1.1 (#1815, Appendix A, defect 16), and the file is printed as it was delivered.
 
 ```python
 #!/usr/bin/env python3
@@ -233,7 +247,8 @@ import numpy as np
 # ---------------------------------------------------------------- tokenization
 
 GREEK = r'[\u0370-\u03FF\u1F00-\u1FFF]+'
-LATIN = r"[A-Za-zÄÖÜäöüßÀ-ÿ]+"
+LATIN = r"[A-Za-zÀ-ÿĀ-ſ]+"   # ...ſ (U+017F) included: the old regex silently ate the long s,
+                             # turning Fraktur 'ſein' into 'ein'. Verified 2026-09-08.
 
 # Elision and movable-nu are EDITORIAL conventions, not authorial ones: editions
 # differ, and the difference can correlate with the partition you are testing.
@@ -253,8 +268,15 @@ def strip_accents(w):
                    if unicodedata.category(c) != 'Mn')
 
 def tokenize(text, script='greek', normalize_elision=True):
+    """NFC FIRST. A decomposed Greek word carries its accent as a combining mark
+    (U+0300-U+036F) which falls OUTSIDE the Greek ranges, so matching before
+    normalizing splits the word at the accent: NFD 'λόγος' became ['λο','γοσ'].
+    Verified and repaired 2026-09-08."""
+    text = unicodedata.normalize('NFC', text)
     pat = GREEK if script == 'greek' else LATIN
     ws = re.findall(pat, text)
+    if script != 'greek':
+        ws = [w.replace('ſ', 's') for w in ws]
     if script == 'greek':
         ws = [strip_accents(w).replace('ς', 'σ') for w in ws]
         if normalize_elision:
@@ -267,6 +289,10 @@ def strip_tei(xml, drop_speakers=True):
     """TEI → plain text. Drops the apparatus, which is the editor's, and
     optionally speaker labels, which are the copyist's."""
     x = re.sub(r'<teiHeader.*?</teiHeader>', '', xml, flags=re.S)
+    # An <app> holds the editor's chosen reading in <lem> and the rejected ones in
+    # <rdg>. Deleting the whole element deletes the text: 'α<app><lem>β</lem>…</app>δ'
+    # became 'αδ'. Keep the lemma, drop the variants. Verified and repaired 2026-09-08.
+    x = re.sub(r'<app[^>]*>.*?<lem[^>]*>(.*?)</lem>.*?</app>', r'\1', x, flags=re.S)
     x = re.sub(r'<(note|app|rdg|bibl)[^>]*>.*?</\1>', '', x, flags=re.S)
     if drop_speakers:
         x = re.sub(r'<(speaker|label)[^>]*>.*?</\1>', '', x, flags=re.S)
@@ -436,19 +462,69 @@ def permutation_null(corpus, group_of, family='function_words', size=1000, n=150
     return np.array(out)
 
 
-def compare_partitions(corpus, a_of, b_of, family='function_words', size=1000, n=150, seed=0):
-    """Two partitions of ONE corpus, and a null for the DIFFERENCE — separate
-    nulls for each do not test whether the gap between them is reliable."""
+def p_value(null, observed):
+    """(b+1)/(n+1). A sampled permutation test cannot licence p = 0, and the raw
+    exceedance proportion reports one. Phipson & Smyth 2010."""
+    null = np.asarray(null)
+    return float((int((null >= observed).sum()) + 1) / (len(null) + 1))
+
+
+def compare_partitions(corpus, a_of, b_of, family='function_words', size=1000,
+                       n=200, seed=0, boot=200):
+    """Two partitions of ONE corpus, and an honest account of the gap between them.
+
+    WITHDRAWN 2026-09-08: the previous version computed, for each shuffle,
+    (B_pi - A) and compared it to (B - A) with A held constant. Subtracting the
+    same constant from both sides is a no-op, so it returned exactly
+    P(B_pi >= B) -- the operation-label permutation test again, under a name that
+    claimed something it did not test. Verified by execution: the old
+    `p_difference` and `permutation_null(b_of)` agreed to twelve decimals.
+
+    There is no cheap permutation null for a difference between two DIFFERENT
+    labelings of the same texts: shuffling one of them destroys the pairing that
+    the comparison is about. What is available, and is what this now returns:
+
+      p_a, p_b     each partition against its own label-permutation null
+                   (the (b+1)/(n+1) estimator; a sampled permutation test cannot
+                   licence p = 0)
+      difference   b - a, the observed gap
+      boot_ci      a bootstrap over TEXTS of that gap: resample texts with
+                   replacement, recompute both partitions on the same resample,
+                   take the difference. The interval, not a p-value, is what
+                   licences an ordering claim.
+
+    If boot_ci straddles zero the ordering is descriptive and must be reported as
+    descriptive, however large p_a and p_b are separately.
+    """
     A = attribute(corpus, a_of, family, size, fold_vocab=False)['balanced']
-    Bv = attribute(corpus, b_of, family, size, fold_vocab=False)['balanced']
-    rng = np.random.default_rng(seed); texts = list(corpus)
-    labs = [b_of(t) for t in texts]; diffs = []
-    for _ in range(n):
-        m = dict(zip(texts, rng.permutation(labs)))
-        diffs.append(attribute(corpus, lambda k: m[k], family, size, fold_vocab=False)['balanced'] - A)
-    diffs = np.array(diffs)
-    return {'a': A, 'b': Bv, 'difference': Bv - A, 'null_mean': float(diffs.mean()),
-            'p_difference': float((diffs >= (Bv - A)).mean())}
+    B = attribute(corpus, b_of, family, size, fold_vocab=False)['balanced']
+    na = permutation_null(corpus, a_of, family, size, n=n, seed=seed)
+    nb = permutation_null(corpus, b_of, family, size, n=n, seed=seed + 1)
+    rng = np.random.default_rng(seed + 2)
+    texts = list(corpus)
+    diffs = []
+    for _ in range(boot):
+        pick = list(rng.choice(texts, len(texts), replace=True))
+        sub = {f'{k}#{i}': corpus[k] for i, k in enumerate(pick)}
+        base = lambda k: k.split('#')[0]
+        try:
+            da = attribute(sub, lambda k: a_of(base(k)), family, size, fold_vocab=False)['balanced']
+            db = attribute(sub, lambda k: b_of(base(k)), family, size, fold_vocab=False)['balanced']
+        except Exception:
+            continue
+        diffs.append(db - da)
+    d = np.array(diffs)
+    return {'a': A, 'b': B, 'difference': B - A,
+            'p_a': float((int((na >= A).sum()) + 1) / (len(na) + 1)),
+            'p_b': float((int((nb >= B).sum()) + 1) / (len(nb) + 1)),
+            'n_permutations': int(len(na)),
+            'boot_n': int(len(d)),
+            'boot_mean': float(d.mean()) if len(d) else None,
+            'boot_ci95': [float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))] if len(d) else None,
+            'boot_frac_positive': float((d > 0).mean()) if len(d) else None,
+            'ordering': ('descriptive — the bootstrap interval includes zero'
+                         if (len(d) and np.percentile(d, 2.5) <= 0 <= np.percentile(d, 97.5))
+                         else 'the interval excludes zero')}
 
 
 def matched_removal(corpus, group_of, removed, family='function_words', size=1000, n=120, seed=0):
@@ -471,7 +547,10 @@ def matched_removal(corpus, group_of, removed, family='function_words', size=100
                               family, size, fold_vocab=False)['balanced'])
     vals = np.array(vals)
     return {'real': real, 'matched_mean': float(vals.mean()), 'matched_sd': float(vals.std()),
-            'fraction_at_or_below_real': float((vals <= real).mean()), 'n': len(vals)}
+            'fraction_at_or_below_real': float((vals <= real).mean()),
+            'percentile_of_real': float((vals < real).mean() * 100),
+            'n_matched_removals': len(vals),
+            'matches_on': 'count of texts removed per class, NOT token loss'}
 
 def project(train, group_of, held_out, family='function_words', size=1000):
     """Train centroids on one corpus; score texts it never saw. Vocabulary,
@@ -517,26 +596,45 @@ def localize(text_tokens, train, group_of, family='function_words',
 
 # ------------------------------------------------------------------- reporting
 
-def report(corpus, group_of, anchor=None, families=('function_words','trigrams','endings')):
-    """The minimum report the protocol requires: every family, the unsupervised
-    axis, the supervised accuracy against its own baseline, and the agreement
-    between the axis and the labels. Publish all three families or none."""
+def report(corpus, group_of, anchor=None, size=1000,
+           families=('function_words', 'trigrams', 'endings'), n_permutations=200):
+    """The minimum report the protocol requires, for every family: the unsupervised
+    axis, the supervised result with balanced accuracy and class recalls, and the
+    label-permutation null that makes an accuracy figure mean anything.
+
+    Repaired 2026-09-08: this called attribute()['accuracy'] and raised KeyError
+    after attribute() was changed to return balanced accuracy and recalls, and it
+    had no block-size argument, so it could not reproduce the letter or drama runs.
+    Note the two weightings, which are not comparators for each other:
+    `block_accuracy` is block-weighted, `text_accuracy` and `majority_baseline`
+    are text-weighted.
+    """
     rows = []
     for fam in families:
-        A = axis(corpus, fam, anchor=anchor)
-        S = attribute(corpus, group_of, fam)
+        A = axis(corpus, fam, size=size, anchor=anchor)
+        S = attribute(corpus, group_of, fam, size)
+        null = permutation_null(corpus, group_of, fam, size, n=n_permutations)
         gs = sorted({group_of(t) for t in corpus})
         agree = None
         if len(gs) == 2:
-            neg = [t for t in A['per_text'] if A['per_text'][t] < 0]
+            neg = {t for t in A['per_text'] if A['per_text'][t] < 0}
             agree = max(
                 sum(1 for t in A['per_text'] if (t in neg) == (group_of(t) == gs[0])),
                 sum(1 for t in A['per_text'] if (t in neg) == (group_of(t) == gs[1])),
             ) / len(A['per_text'])
-        rows.append({'family': fam, 'pc1_variance': A['variance_explained'],
+        rows.append({'family': fam, 'block_size': size,
+                     'pc1_variance': A['variance_explained'],
                      'axis_agrees_with_labels': agree,
-                     'attribution_accuracy': S['accuracy'], 'baseline': S['baseline']})
+                     'balanced_accuracy': S['balanced'],
+                     'block_accuracy_block_weighted': S['block_accuracy'],
+                     'text_accuracy_text_weighted': S['text_accuracy'],
+                     'majority_baseline_text_weighted': S['majority_baseline'],
+                     'recalls': S['recalls'],
+                     'permutation_null_mean': float(null.mean()),
+                     'p_value': p_value(null, S['balanced']),
+                     'n_permutations': int(len(null))})
     return rows
+
 
 if __name__ == '__main__':
     print(__doc__)
@@ -545,5 +643,103 @@ if __name__ == '__main__':
     print('  2. distinct authors, one genre     → expect the instrument to recover the names')
     print('  3. a documented case               → project a known attribution and check it')
     print('  4. then, and only then, the corpus you are asking about')
+```
 
+## Appendix S. `rigor.py`, the working file of the second referee round
+
+The file: [rigor.py](/data/attachments/measuring-the-operation/rigor.py) (sha256 `9130a81f757c1a5df82f6ec29ff14de544e900855e1517d1a566adb9e56bb899`). §5c says the repairs of that round existed in `rigor.py` before they were folded into the reference implementation: attribution with the vocabulary and scaling fitted inside each fold, the text-level permutation null, and the label-free precomputed pathway used for the nulls. It is printed as the author supplied it on 30 November 2026.
+
+```python
+import numpy as np
+from collections import Counter
+def fw(ws,maxlen=5): return [w for w in ws if len(w)<=maxlen]
+def tri(ws):
+    o=[]
+    for w in ws:
+        s='_'+w+'_'; o+=[s[i:i+3] for i in range(len(s)-2)]
+    return o
+def end(ws): return [w[-2:] for w in ws if len(w)>=3]+['3:'+w[-3:] for w in ws if len(w)>=4]
+FAM={'fw':(fw,120),'tri':(tri,400),'end':(end,300)}
+def cut(T,size):
+    B={}
+    for k,v in T.items():
+        B[k]=[v[i:i+size] for i in range(0,len(v)-size+1,size)]
+    return B
+def vecs(blocks,feature,vocab):
+    idx={w:i for i,w in enumerate(vocab)}; out=[]
+    for b in blocks:
+        c=Counter(feature(b)); tot=sum(c.values()); v=np.zeros(len(vocab))
+        for w,n in c.items():
+            if w in idx: v[idx[w]]=n/tot
+        out.append(v)
+    return np.array(out)
+def attribute_clean(T,group_of,fam='fw',size=1000,topk=None):
+    """Leave-one-TEXT-out with vocabulary AND scaling fitted inside each fold."""
+    feature,tk=FAM[fam]; topk=topk or tk
+    B=cut(T,size); texts=[k for k in T if B[k]]
+    per={}; blockhits=blockn=0; conf=Counter()
+    for t in texts:
+        tr=[k for k in texts if k!=t]
+        gs=set(group_of(k) for k in tr)
+        if len(gs)<2: continue
+        cnt=Counter()
+        for k in tr: 
+            for b in B[k]: cnt.update(feature(b))
+        vocab=[w for w,_ in cnt.most_common(topk)]
+        Xtr=np.vstack([vecs(B[k],feature,vocab) for k in tr]); Ltr=np.concatenate([[k]*len(B[k]) for k in tr])
+        mu=Xtr.mean(0); sd=Xtr.std(0)+1e-9; Ztr=(Xtr-mu)/sd
+        G=np.array([group_of(k) for k in Ltr]); cent={g:Ztr[G==g].mean(0) for g in gs}
+        Zte=(vecs(B[t],feature,vocab)-mu)/sd
+        pred=[min(cent,key=lambda g:np.linalg.norm(z-cent[g])) for z in Zte]
+        truth=group_of(t); per[t]=float(np.mean([p==truth for p in pred]))
+        for p in pred: conf[(truth,p)]+=1
+        blockhits+=sum(p==truth for p in pred); blockn+=len(pred)
+    gs=sorted({group_of(t) for t in per})
+    recall={g:(sum(conf[(g,g2)] for g2 in gs and [g]) )for g in gs}
+    rec={g: conf[(g,g)]/max(1,sum(conf[(g,h)] for h in gs)) for g in gs}
+    return {'block_acc':blockhits/max(1,blockn),'text_acc':float(np.mean(list(per.values()))),
+            'per_text':per,'recalls':rec,'balanced':float(np.mean(list(rec.values()))),
+            'confusion':{f'{a}->{b}':c for (a,b),c in conf.items()},'n_blocks':blockn}
+def permutation_null(T,group_of,fam='fw',size=1000,n=200,seed=0):
+    """Text-level label permutation preserving class counts. The honest comparator."""
+    rng=np.random.default_rng(seed); texts=list(T); labs=[group_of(t) for t in texts]
+    out=[]
+    for _ in range(n):
+        p=list(rng.permutation(labs)); m=dict(zip(texts,p))
+        out.append(attribute_clean(T,lambda k:m[k],fam,size)['balanced'])
+    return np.array(out)
+
+def precompute(T,fam='fw',size=1000,topk=None):
+    """Vocabulary by frequency uses NO labels, so it cannot bias a label-permutation
+    comparison: every labeling sees the identical feature space. Scaling and centroids
+    are still refit inside each fold."""
+    feature,tk=FAM[fam]; topk=topk or tk
+    B=cut(T,size); cnt=Counter()
+    for k in B:
+        for b in B[k]: cnt.update(feature(b))
+    vocab=[w for w,_ in cnt.most_common(topk)]
+    X={k:vecs(B[k],feature,vocab) for k in B if len(B[k])}
+    return X
+def attribute_fast(X,group_of):
+    texts=list(X); per={}; conf=Counter()
+    for t in texts:
+        tr=[k for k in texts if k!=t]; gs={group_of(k) for k in tr}
+        if len(gs)<2: continue
+        Xtr=np.vstack([X[k] for k in tr]); Ltr=np.concatenate([[k]*len(X[k]) for k in tr])
+        mu=Xtr.mean(0); sd=Xtr.std(0)+1e-9; Ztr=(Xtr-mu)/sd
+        G=np.array([group_of(k) for k in Ltr]); cent={g:Ztr[G==g].mean(0) for g in gs}
+        Z=(X[t]-mu)/sd
+        pred=[min(cent,key=lambda g:np.linalg.norm(z-cent[g])) for z in Z]
+        truth=group_of(t); per[t]=float(np.mean([p==truth for p in pred]))
+        for p in pred: conf[(truth,p)]+=1
+    gs=sorted({group_of(t) for t in per})
+    rec={g: conf[(g,g)]/max(1,sum(conf[(g,h)] for h in gs)) for g in gs}
+    return {'balanced':float(np.mean(list(rec.values()))),'recalls':rec,'per_text':per,
+            'block_acc':sum(conf[(g,g)] for g in gs)/max(1,sum(conf.values())),'confusion':dict(conf)}
+def perm_null(X,labels,n=200,seed=0):
+    rng=np.random.default_rng(seed); texts=list(X); labs=[labels[t] for t in texts]; out=[]
+    for _ in range(n):
+        m=dict(zip(texts,rng.permutation(labs)))
+        out.append(attribute_fast(X,lambda k:m[k])['balanced'])
+    return np.array(out)
 ```
