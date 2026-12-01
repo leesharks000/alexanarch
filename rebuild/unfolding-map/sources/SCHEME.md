@@ -290,3 +290,10 @@ Where the two readers differ on F, the second reader moves rows out of speech:
   - OWN (the remit of M) goes from 34.8% to 55.5%.
   - Together, 131 verses.
 - P1, P2 and P3 held.
+
+## 11. Corrections after the two reviews (DeepSeek, ChatGPT; 2026-11-30, 20:41)
+
+- **The open turn is not stable.** §10 listed O17 (kappa 1.0) among the stable codes. Each reader coded it on one row, the same row. One row decides nothing, and O17 is not counted as passing the bar. The codes that passed are F and O2.
+- **The second reader's boundaries.** On another bearer (O4), the second reader coded 35 of the 73 rows and the first coded 14; on widening (O15), 9 against none. The unstable codes differ where each reader draws the boundary of the operation. What is owed is a sharper definition, then a second reading.
+- **The scrolls: 53 held, 52 coded.** The two lists held 30 and 23 rows. The row left out of the coding is DSS041 (26:74 with 11Q19 64:9–10), which `dss/rows_sealed.py` counts apart as a reading. Two coded rows hold only on restored letters (DSS042, DSS068).
+- **The economy test's denominator.** The 1,068 verses include 21:44. The proxy for the strata does not place it, and no coded row reaches it. So 1,068 − 544 = 524 verses are unreached: 523 in the bins and 21:44.
