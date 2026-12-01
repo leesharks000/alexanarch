@@ -102,12 +102,127 @@
  "per_note": "Authors, journal, date, deposit number #1802 and AXN:0D45 given; the resolver and two capture records named as sources.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "work",
+  "target": {
+   "ent": "TGT-dep-1802-who-benefits-from-bad-inference-the-semantic-and",
+   "name": "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "author",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": true,
+    "evidence": "Lee Sharks alongside Johannes Sigil, Nobel Glas, and Rex Fraction"
+   },
+   {
+    "atom": "title",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "The Semantic and Political Economy of Inference across the Archive's Domains"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "November 23, 2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The paper models beneficiaries not as actors with malicious intent, but as structural positions"
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "Alexanarch"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "the paper examines how bad inference—and the institutional representation of inference—is converted into political economy across seven domains represented in the Alexanarch Archive"
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "Serving as a standalone companion to Critique of Pure Inference (#1766)"
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "Alexanarch deposit #1802 (identifier AXN:0D45)"
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "Transactions of the Semantic Economy Institute"
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.0,
+   "C": 0.5,
+   "D": 0.222,
+   "PER": 0.182
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: is Alexanarch deposit #1802 (identifier AXN:0D45); the paper by number, AXN, journal, date and authors",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+   "external": false,
+   "notes": "Title, date and corpus given from the answer. Claim boundary: the record's own rule (incentive and function, not intent) carried as 'not as actors with malicious intent'. Commitments (licence, substrate) absent."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -195,7 +310,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DB6.CAPTURE",
- "axn": "AXN:0DB6.CAPTURE.⚫👇🧡🎲🔜🎆",
+ "axn": "AXN:0DB6.CAPTURE.🔖⚪◇🐝⚙️🧡",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,

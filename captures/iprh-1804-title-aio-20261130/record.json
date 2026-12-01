@@ -44,12 +44,127 @@
  "per_note": "No author (Sen Kuro, Orin Trace), no archive, no number; dated 24 November against the deposit's 23.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "work",
+  "target": {
+   "ent": "TGT-dep-1804-the-inferential-provenance-of-the-riemann-result",
+   "name": "The Inferential Provenance of the Riemann Result: Mathematical Necessity, Situated Machine Agency, and the Political Economy of Attribution"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "author",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "title",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "The Inferential Provenance of the Riemann Result"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "published on November 24, 2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "This analysis examines the philosophical, computational, and socioeconomic implications of the November 20, 2026 announcement"
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.556,
+   "C": 1.0,
+   "D": 0.667,
+   "PER": 0.682
+  },
+  "src": false,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: The prompt refers to the essay; the essay by title, with its three pillars",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+   "external": false,
+   "notes": "The date given is a day late. The answer's matter is the event the essay studies, filled from outside the record, presented as the essay's."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -134,7 +249,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DB0.CAPTURE",
- "axn": "AXN:0DB0.CAPTURE.🌆🕖💧🔼♋🌙",
+ "axn": "AXN:0DB0.CAPTURE.🔍📐⭐♦️📋🔙",
  "scope": "archive",
  "scope_basis": "originator archive",
  "null_basis": null,

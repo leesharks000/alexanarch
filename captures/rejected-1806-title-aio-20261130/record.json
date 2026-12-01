@@ -55,12 +55,127 @@
  "per_note": "#1806 v1.1 and Alexanarch given; the author not named; dated 28 November against the deposit's 24.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "work",
+  "target": {
+   "ent": "TGT-dep-1806-from-the-position-of-the-rejected",
+   "name": "From the Position of the Rejected: Aristotle's Politics Read from Where It Is Written (v1.1)"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "author",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "title",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "From the Position of the Rejected"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "on November 28, 2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "Alexanarch"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The piece examines Aristotle's Politics by analyzing the literal, social, and archival conditions of exclusion from which the text was produced and transmitted."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "(`#1785`, `#1791`, `#1767`, `#1800`, `#1802`, and `#1523`)"
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "`#1806 v1.1`"
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.556,
+   "C": 0.5,
+   "D": 0.333,
+   "PER": 0.455
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: digital archive record (`#1806 v1.1`) published on; the essay by number, version, scales and loci",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+   "external": false,
+   "notes": "Every locus right; the date four days late; the author absent."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -143,7 +258,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DB2.CAPTURE",
- "axn": "AXN:0DB2.CAPTURE.🍂🦅🚩🎯🕕🌸",
+ "axn": "AXN:0DB2.CAPTURE.🟢🕗👐🕒🔬🕚",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,

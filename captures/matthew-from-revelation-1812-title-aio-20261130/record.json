@@ -91,12 +91,127 @@
  "per_note": "Lee Sharks, Grammata, #1812 and #202 given; the AXN on the card is the v2.1 one.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "work",
+  "target": {
+   "ent": "TGT-dep-1812-how-to-write-matthew-from-revelation",
+   "name": "How to Write Matthew from Revelation: The Generative Grammar of the First Gospel (EA-REVFIRST-MATTHEW-01)"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "author",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": true,
+    "evidence": "Lee Sharks"
+   },
+   {
+    "atom": "title",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "How to Write Matthew from Revelation"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "a 2026 paper"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "Alexanarch"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "exploring how the Book of Revelation might act as a generative framework for crafting New Testament texts"
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "the \"Revelation First\" programme (#202)"
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "Alexanarch deposit #1812"
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "86 relations across 178 of Matthew's verses, with expanded metrics capturing 158 relations across 305 verses"
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.222,
+   "C": 0.5,
+   "D": 0.222,
+   "PER": 0.273
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: is a 2026 paper by Lee Sharks (Grammata: Journal of Operative Philology, Alexanarch deposit #1812); the paper by author, venue, number and figures",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+   "external": false,
+   "notes": "The figures are v2.1's; v3.0's argument from economy, on the record page that evening, is absent. The paper is said to 'introduce' the programme it belongs to."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -181,7 +296,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DB1.CAPTURE",
- "axn": "AXN:0DB1.CAPTURE.🔀♊🔐👉🗺️✏️",
+ "axn": "AXN:0DB1.CAPTURE.🗺️➖♾️⊕🪄🌻",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,
