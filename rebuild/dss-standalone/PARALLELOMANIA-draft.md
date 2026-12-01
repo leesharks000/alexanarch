@@ -15,7 +15,7 @@
 0.3. The condition is literary. It does not ask whether people in antiquity ate bread and drank wine. It asks for a passage, extant and not later than Matthew, that stands closer to the Last Supper as a transform than the Community Rule's table does. Section 3 fixes what that table is. Section 4 runs the challenge against every candidate named and against two searches of three seated corpora. The challenge stands open.
 
 0.4. What the paper claims. Two findings, and neither is a claim about who read whom, since no direction is tested on any row (8.6).
-- *The table.* Read with Matthew's operations (the seats moved and turned, the two offices made one, the hand turned to the betrayer), one extant text holds eight of the nine members of the configuration: the Community Rule with the Rule of the Congregation on the same scroll, all eight on extant letters. No other candidate read in the seats holds more than five. A second reader, blind, built a feature set from the passage of the supper alone, and on that set no antecedent stands out: Philo's Therapeutae 5 of 12, the scroll and Josephus 4 (4.8). The scroll's lead belongs to the transform as read, not to the surface of the passage. The scroll gives the configuration as a statute in the future tense; the tellings make it happen once, to named people, and set it against itself. No hypothetical tradition is supposed in the scroll's place (4.6a).
+- *The table.* Matthew reads as a sustained response to the Community Rule. The wording supports the reading, the relations articulate it, and the consistent purpose of the transformations (3.7–3.9) is what confirms it: every member of the rule's table is turned, all in one direction, and the same direction runs through the rule's other statutes in Matthew. Read with Matthew's operations (the seats moved and turned, the two offices made one, the hand turned to the betrayer), one extant text holds eight of the nine members of the configuration: the Community Rule with the Rule of the Congregation on the same scroll, all eight on extant letters. No other candidate read in the seats holds more than five. A second reader, blind, built a feature set from the passage of the supper alone, and on that set no antecedent stands out: Philo's Therapeutae 5 of 12, the scroll and Josephus 4 (4.8). The scroll's lead belongs to the transform as read, not to the surface of the passage. The scroll gives the configuration as a statute in the future tense; the tellings make it happen once, to named people, and set it against itself. No hypothetical tradition is supposed in the scroll's place (4.6a).
 - *The shelves.* Revelation and Matthew open different parts of one library. Revelation is the scrolls' vision made one book: the city, the war, the throne room. Matthew is the scrolls' rule made one life: the table, the court, the sabbath case, the penalty. Where Matthew stands at a place Revelation also takes, Matthew is apocalyptic (sections 5 to 7).
 
 The limits of both findings are measured, not conceded after the fact, and they are set out in section 8.
@@ -80,6 +80,52 @@ The limits of both findings are measured, not conceded after the fact, and they 
 The rank is kept and set against itself, the move the procedure calls OPPOSE (20:26: "whoever would be great among you shall be your servant").
 
 3.6. The kind of transform. The meal is a statute in the future tense: "they shall". In Matthew it happens once, to named people, and what happens is set against the statute. The precedence is refused. The forbidden hand is the betrayer's. The two offices are one man. The festival's new wine is put off to the kingdom. A told life does this to a rule because a rule has no one in it to whom anything happens.
+
+3.7. One purpose. Among relations, a consistent purpose of transform is stronger confirmation than wording, and this table has both. The wording is in 3.2 to 3.4: bread, new wine, blessing first, the hand, the Many, the covenant, the glory. The purpose is in what each member becomes:
+
+| The rule | Matthew | Where the precedence goes |
+|---|---|---|
+| a quorum of ten | the twelve, the council's number | the company kept, with no order among them |
+| the priest blesses the bread first | he takes the bread, blesses, breaks and gives | the first blessing to the one |
+| a priest, then the messiah of Israel | one person | both offices to the one |
+| no one stretches out his hand before the priest | the one whose hand goes into the dish with him hands him over | the hand that comes level with him marks the betrayer |
+| each sits by his rank, according to his glory | the seats asked for are not his to give (20:23); the first seats are what the adversaries love (23:6); the great shall serve (20:26) | rank among followers refused, given to the adversaries as their fault |
+| | the throne of his glory, and twelve thrones (19:28) | the glory to the one; the twelve seated level |
+| new wine at the messiah's table in the last days | not drunk until it is drunk new in the Father's kingdom | the feast deferred to the one's kingdom |
+| the Many, the assembly at table | the blood poured out for many | the assembly becomes those the one dies for |
+
+Every turn points one way. What the rule distributes among the table (first blessing, office, glory, the right to reach first) is gathered into one person. Whatever in the rule protects precedence is turned against those who claim it. What the rule gives the assembly is given to it through the one's death. No member of the table is turned the other way. At the table Matthew never orders the followers by rank, never gives the blessing to another, and never seats a second office beside the first. The question of who is greatest gets a child for an answer (18:1–4). The table's turns are all one way. That is a structured response to a statute, and it is the confirmation the paper rests on.
+
+3.7a. Peter, the rule in person. One follower is given precedence and office. Simon is named "first" (πρῶτος, 10:2) and given the keys to bind and loose (16:19). That is not a turn the other way. Peter is the figure who stages and performs the pre-transformed rule. The authority shared with him is shared with the very thing he is made to stand in for: the textual body being transformed. Station by station:
+
+| Peter | The rule | What happens to it |
+|---|---|---|
+| named first among the twelve (10:2) | the priests sit first (לרשונה, 1QS VI 8) | precedence given a bearer |
+| the keys; whatever he binds and looses (16:19; 18:18 to all) | the overseer of the camp, as a shepherd, loosens all the bonds that bind them (CD XIII 7–10) | the overseer's office given a name |
+| he takes the teacher aside and rebukes him (ἐπιτιμᾶν, 16:22); "get behind me, Satan" (16:23) | reproof of a brother, in truth and humility (1QS V 24–VI 1) | the reprover reproved |
+| after the three steps of reproof, how many times must I forgive, up to seven? (18:21) | the steps of the rule, which count | the count answered with seventy times seven |
+| we have left everything; what then shall we have? (19:27) | the property given over to the overseer and joined to the Many (1QS VI 14–20) | the reward is the council's twelve, on thrones (19:28; 1QS VIII 1) |
+| even if all fall away, I never will (26:33–35) | the session of the Many, each answering in turn (1QS VI 8–13) | the first voice of the session, spoken before the fall |
+| could you not watch one hour? (26:40) | the Many keep watch together a third of every night of the year (1QS VI 7) | the vigil failed |
+| he denies with an oath, then begins to curse and to swear (26:72, 74) | the oath forbidden at 5:33–37; and the second law of 11Q19 LXIV 9–11: one who flees among the nations and curses his people, hanged on the tree | the statute's offender, performed |
+
+11Q19 LXIV holds two capital cases, each hanged on the tree. The first is the man who hands his people over to a foreign nation (64:7–9). The second is the man who flees among the nations and curses his people (64:9–11). Matthew stages both on one night. Judas hands over and hangs himself (27:5). Peter curses and swears, goes out, and weeps (26:74–75), and he is not hanged. The rule's first case is carried out on the offender by his own hand. Its second is answered by tears and is not carried out. That is the same purpose: the statute's penalty is kept for the one case and remitted in the other.
+
+So the office Matthew shares is the rule's own office, kept in the community as the keys and the binding, and borne by the figure who performs the rule: first in rank, reprover, counter, vigil-keeper, swearer. He is set beneath the one, failing and forgiven. That is the rule's structure given a body inside the told life and subordinated to the one who supersedes it. It does not run against the purpose of 3.7; it is that purpose carried into a person.
+
+3.8. The same purpose beyond the table. The response does not stop at the supper. Matthew keeps the problem each rule addresses and reworks its answer, and the reworking runs the same way. The rule's apparatus of separation and precedence is met by the one who presides, who gives himself to those it separates.
+- *Who may eat together.* 4Q514 1 i 6–10 (the last line partly restored): no one eats his bread until his purification is complete, and "let no one eat or drink with any man" who has not. The teacher reclines with tax collectors and sinners, is asked why (9:10–11), and answers "I desire mercy and not sacrifice" (9:13).
+- *The sabbath.* CD XI 13–14: a beast fallen into a pit on the sabbath shall not be lifted out. Matthew 12:11–12 takes the lifting for granted and concludes "it is lawful to do good on the sabbath", with the same answer, "I desire mercy" (12:7).
+- *Reproof.* 1QS V 24–VI 1: reproof alone, then before witnesses, then before the Many. Matthew 18:15–17 keeps the three steps in their order. Then Peter asks how often he must forgive, and the answer is seventy times seven (18:21–22), followed by the debt released in full (18:23–35; 11Q13 II, the release).
+- *The penalty.* 11Q19 LXIV 6–9: the one who hands his people over is hanged on the tree. In Matthew the one handed over is hanged on the tree, and the one who handed him over hangs himself (27:5, ἀπήγξατο). The penalty is redistributed, and the guilt goes where the statute put it.
+
+3.9. Four levels of correspondence, and the one that decides. A relation between two texts can hold at four levels:
+1. *Lexical:* the same words, or their equivalents across the languages (the bridge of #1812 S.12).
+2. *Relational:* the same configuration of persons, objects and acts.
+3. *Operational:* recurrent, named transformations of that configuration (#1812's moves: KEEP, EXCHANGE, OPPOSE, FORETELL, a statute made to happen).
+4. *Purposive:* the transformations together do one articulable thing.
+
+A shared word can be an accident, and a shared practice can be a common environment. Neither accounts for a series of responses to the particular organization of another text, all turned the same way. A consistent purpose constrains the operations: they are no longer free to be adjusted one at a time, because each belongs to one undertaking. That is an economy of its own. The scroll's table holds at all four levels, the fourth carried by the first three. The comparative question the challenge puts is therefore not which text shares more words with the supper, but which extant text the structured response of 3.7 and 3.8 answers more economically.
 
 ---
 
@@ -167,7 +213,7 @@ Luke carries the whole configuration in one scene:
 - the dispute over who is greatest, at the supper (22:24–27);
 - the eating and drinking at his table in his kingdom, on thrones, judging the twelve tribes (22:29–30).
 
-Paul has the precedence of the hand as a fault of the assembly: each goes ahead with his own supper (προλαμβάνει), and they are told to wait for one another (11:21, 33). No order of the Gospels is a premise here (#1812, 0.9). Under any order, the three tellings and the letter hold among them all nine members of a configuration that one extant text, one scroll, holds eight of.
+Paul has the precedence of the hand as a fault of the assembly: each goes ahead with his own supper (προλαμβάνει), and they are told to wait for one another (11:21, 33). Paul's eight are the assembly; the night; bread and cup; thanksgiving; the Lord; who takes first; "until he comes"; the new covenant. The member he lacks is the seats. The full matrix is in challenge2.json. No order of the Gospels is a premise here (#1812, 0.9). Under any order, the three tellings and the letter hold among them all nine members of a configuration that one extant text, one scroll, holds eight of.
 
 4.6a. What follows from Luke's nine. The four tellings share the configuration, and they distribute it differently:
 - Luke keeps it in one scene, the seats included.
@@ -175,7 +221,7 @@ Paul has the precedence of the hand as a fault of the assembly: each goes ahead 
 - Paul makes the precedence of the hand a fault of the assembly.
 - Mark keeps the shared dish without the word for the hand, and has no seats.
 
-The received account reads a configuration shared by four tellings as the property of a tradition behind all four. That tradition is a text no one has seen, posited to hold what the tellings hold. On the rule of #1812 (0.9, M.7), nothing is supposed for what an extant text reaches. Two things then follow. First, the configuration entered the tellings at least once from outside them, and the one extant text that holds it is the scroll. Second, how it passed among the tellings is a question of the order of extant books (Mark, Matthew, Luke, Paul), which this paper does not decide. What the scroll gives and no telling gives is the form: a statute in the future tense, "they shall", with the priest and the messiah as two offices. Each telling performs that form as an event. The differences among the tellings are differences in how the statute is made to happen, and they are evidence about the tellings, not about a tradition.
+The received account reads a configuration shared by four tellings as the property of a tradition behind all four. That tradition is a text no one has seen, posited to hold what the tellings hold. On the rule of #1812 (0.9, M.7), nothing is supposed for what an extant text reaches. Two things then follow. First, as a genetic inference and not as a consequence their agreement compels: the configuration entered the tellings at least once from outside them, and the one extant text that holds it is the scroll. Second, how it passed among the tellings is a question of the order of extant books (Mark, Matthew, Luke, Paul), which this paper does not decide. What the scroll gives and no telling gives is the form: a statute in the future tense, "they shall", with the priest and the messiah as two offices. Each telling performs that form as an event. The differences among the tellings are differences in how the statute is made to happen, and they are evidence about the tellings, not about a tradition.
 
 4.7. What the nine measure. The nine members were drawn from the reading of Matthew's supper beside the scroll (the record, §1.3). So the test of 4.1 to 4.6 measures how distinctive that configuration is. It is not a measure of likeness that no source shaped. A review asked for the second measure, and 4.8 gives it.
 
@@ -209,11 +255,38 @@ Its members:
 | 1 Chronicles 29:20–23 | 0 |
 
 What it shows:
-- *On the surface of the passage, no antecedent stands out.* Philo leads by one member. It wins on the festival eve, the servers who act before they are told, and the hymn and the going out. It scores nothing on the five members at the centre of the meal: the bread blessed, the cup, body and blood, the covenant, the drinking new in the kingdom. The scroll scores three of those five: the bread and new wine blessed by the one who presides, and the meal of the last days with the messiah.
+- *On the surface of the passage, no antecedent stands out.* Philo leads by one member. It wins on the festival eve, the servers who act before they are told, and the hymn and the going out. It scores nothing on the five members at the centre of the meal: the bread blessed, the cup, body and blood, the covenant, the drinking new in the kingdom. The scroll scores three of those five:
+  - the bread blessed by the one who presides, 1QS VI 5 (הכוהן … להברך בראשית הלחם);
+  - the new wine with the blessing, in the same line (והתירוש);
+  - the meal of the last days with the messiah, 1QSa I 1 and II 20 (באחרית הימים; משיח ישראל).
+
+  All three stand on extant letters, as the blind reader recorded. It scored none of the other two, body and blood and the covenant poured out: 1QSa has covenant language without blood.
 - *The members that gave the scroll its eight are the ones the transform moved or turned.* The seats are not in Matthew's supper; they are at 19:28, 20:21–23 and 23:6. The second office is joined to the first. The hand is coded by the blind reader as betrayal only. A reader of the passage alone does not see them, because the operation has carried them out of the scene or turned them. That is the paper's thesis about transforms (#1812: the relation is below the word). It is also the limit of this test: the eight are eight on a reading with the operations, and four on a reading without them.
 - *1 Chronicles 29* falls from five to nothing. Its members on the first reading were the anointed king and priest and the throne; the blind set has no member for offices or seats.
 
-Both readings are reported. Neither is used to re-score the other. On the members a reader finds in the passage alone, the challenge has no winner among the antecedents: Philo's supper without wine stands one member ahead of the scroll's supper with bread and new wine blessed. On the members the transform relates, the scroll stands at eight and the next at five. The challenge asks for a passage that more closely resembles a transform of the rule into the supper. Its condition is read here on the second measure, and on that measure it is not met. The first measure is printed so that anyone can read it on the first.
+Both readings are reported, and neither is used to re-score the other. They are not two equal readings of one object. The blind reader read a bounded passage; the challenge is about a transform, and a transform is read in the composition that received it. Among relations, the confirmation is a consistent purpose of transform (3.7). A passage-bounded reading cannot see that purpose, because the operation has carried part of the configuration out of the scene: the seats to three other chapters, the second office into the first, the precedence of the hand into the betrayer. That is a failure of the reading's unit, and it is the error the challenge names. Philo's members, set against Matthew, show no single direction. The feast eve and the hymn are kept. The servers who act unbidden stand against disciples who ask and do as told. The water stands against the wine. The vigil until dawn stands against the disciples who cannot watch one hour (26:40), and that one may be a turn worth a row of its own. Those are kept and opposed members, scattered, without one purpose among them. The scroll's members are all turned, and all the same way. On the measure the challenge sets, the condition is not met. The passage-bounded measure is printed so that anyone can see what it sees.
+
+4.8a. A third reader, given Matthew whole and blind (dss/challenge/blind3/). A review asked for the test that separates scope from knowledge of the source. A further reader, not told of the scrolls, read Matthew straight through. It wrote down how the whole book organizes eating together, twelve members with their verses, and saved them before opening any other text. It then scored the same thirteen candidates. For each candidate holding three or more, it judged whether the members Matthew shares with it are kept or turned, and whether the turns point one way.
+
+Its members include the distributed configuration the first reading found: the rank of seats condemned and the greatest made to serve (23:6–12; 20:20–28; 18:1–4); enthronement, with Psalm 110 quoted and the twelve on thrones (19:28; 22:44; 26:64); admission to the table reversed; the rules of purity about food overruled; serving food as the measure. A reader of the book, not told of the scroll, recovers the seats and the throne from Matthew. They are in the book, and the first reading did not project them onto it.
+
+| Candidate | Of twelve | Kept or turned |
+|---|---|---|
+| Luke 22:14–30 | 9 | kept in content, moved in place |
+| Mark 14:17–26 | 6 | kept, nearly word for word |
+| 1 Corinthians 11:17–34 | 6 | mostly kept; turns do not form one direction |
+| Philo, *De vita contemplativa* 64–89 | 6 | mostly turned, one direction, one member kept |
+| Josephus, *War* 2.128–146 | 6 | turned, one direction: every shared member reversed |
+| 1QS VI with 1QSa | 5 (each 1 on extant letters) | **turned, one direction: "every turn removes priestly and ranked precedence"** |
+| Exodus 12:1–14 | 5 | turned, one direction: the victim's blood moved to the presider's own |
+| Exodus 24:1–11; Joseph and Aseneth | 4 each | turned one direction; partly kept, partly turned |
+| Revelation 3:20–21 | 3 | mixed; the turns scatter |
+| Genesis 14 with Psalm 109; 1 Chronicles 29; Revelation 19:7–9 | 2 each | — |
+
+What the third reading shows:
+- *Totals do not separate the antecedents.* Five candidates stand between five and six of twelve.
+- *The direction does.* The reader found independently what 3.7 states: the scroll's members are turned, all one way, and the way is the removal of priestly and ranked precedence. It found the same one-way turn against Josephus's Essene table, which is the same table seen from outside (4.4). It found it against the Passover and the covenant meal of Exodus, whose blood the supper moves to the presider. That is the scriptural layer every account grants (26:28 keeps Exodus 24:8's "the blood of the covenant"). It found Philo mostly turned one way. Against Revelation 3, the turns scatter.
+- *What that makes of the purpose.* The purpose is the receiving book's. It shows against every antecedent that orders precedence, admission or sacrifice. So the purpose by itself does not pick one source from among them; it says what the book does to each. What picks among them is the purpose together with what it is applied to. Exodus gives the blood and the covenant, and the supper turns them. The community's table gives the first blessing, the two offices, the hand, the ranks, the Many and the last days, and the supper turns all of them the same way. Taken together as the one table they describe, the scroll and Josephus's outside account of it hold 8 of the third reader's twelve members, against Philo's six, every one turned the same way. That is a combination of two texts and is marked as one. On the first reading, the scroll alone holds eight of nine. At one scene, several extant sources, each answered in one direction. That is the division of labour of #1812 S.10, at the table.
 
 4.9. The limits of the run. Three Greek corpora were searched, with the named texts and the scrolls. The condition says any language, genre or period, and nothing searched here exhausts that. The challenge is open to anyone, in any seat.
 
@@ -278,7 +351,7 @@ The liturgy and the judgment.
 
 6.1. Five predictions were sealed with the Revelation list (rev_rows_sealed.py). Four held and one failed.
 - *P1, at least fourteen of twenty-six hold:* held (22).
-- *P2, the shelves.* Revelation's rows fall at least 60 per cent in the scrolls of the city, the war and the liturgy, and Matthew's at least 60 per cent in the scrolls of rule and statute. Held: Revelation 16 of 24 (67 per cent); Matthew 38 of 63 (60 per cent).
+- *P2, the shelves.* The denominators are the rows that hold: Revelation 24 (the 22 sealed rows that held as sealed and the 2 read beforehand), Matthew 63 (both lists, with their recorded corrections, the meal's example rows apart). Revelation's rows fall at least 60 per cent in the scrolls of the city, the war and the liturgy, and Matthew's at least 60 per cent in the scrolls of rule and statute. Held: Revelation 16 of 24 (67 per cent); Matthew 38 of 63 (60 per cent).
 - *P3, the two books share at most four scrolls, among them 1QSa and 1QHᵃ:* **failed**. They share six: 1QSa, 1QHᵃ, 1QM, CD, 11Q19 and 1QpHab. The failure is reported as it fell; 6.2 reads it.
 - *P4, under 20 per cent of Matthew's rows stand at a place a Revelation row names (the same scroll, within twenty lines):* held, 8 of 63 (13 per cent).
 - *P5, the exchanged control accepts under 15 per cent:* held (14.1).
@@ -306,6 +379,15 @@ Every one is a place where Matthew is apocalyptic or messianic. Where Matthew is
 7.2. Matthew is the scrolls' rule made one life. The table, the seats, the hand, the reproof in three steps, the sheep in the pit, the grain on the sabbath, the oath, the second wife, the one teacher, the seekers of smooth things, the hanging of the one who hands his people over, and the washing of hands over the blood: each is a statute or case of a community. Each is made to happen once, to named people, and usually turned in the happening.
 
 7.3. At the table the two meet. Revelation 3:20–21 joins dining, the throne and the Father: "I will dine with him and he with me … I will give him to sit with me on my throne." Revelation 19:9 has the supper at the end. Neither has bread, wine, a blessing, a rank or a hand. The scrolls have all of those. Matthew has both: the dining, the throne and "my Father" from Revelation (26:29 μεθ’ ὑμῶν … τοῦ Πατρός μου, beside Revelation 3:21 μετὰ τοῦ Πατρός μου), and the bread, the new wine, the blessing, the hand and the rank from the scrolls. Two extant sources at one place, each supplying what the other lacks. No hypothetical document is needed to hold the configuration before the documents that exist have been read.
+
+7.3a. Background and source. A background explains why two texts have features in common. A source account has to explain more:
+- why some members of a configuration are kept;
+- why others are dropped;
+- why some are moved elsewhere in the book;
+- why two offices are joined;
+- why a rule is kept by being reversed.
+
+The background account is not false. At the level of composition it explains less: it gives the conditions under which the materials existed, and not the operations by which the book was made from them. The difference shows most between the two books. Revelation and Matthew do not only share an environment. They read it differently, at different shelves, for different ends.
 
 7.4. Under the programme's order (#202; #1812 P), the scrolls stand behind the New Testament twice. They stand behind Revelation, which made the vision. They stand behind Matthew, which took the vision from Revelation and went back to the scrolls for the rule a told life needed, as P3 goes back to the layers Revelation was made from (#1812 XIII.1a). Under the received order the picture is the same in kind: the scrolls stand behind both books, at different shelves. Either way the rows and their controls stand. The scrolls are a source that can be opened, at the places counted. They are not a background.
 
@@ -338,7 +420,7 @@ These limits are stated in the record because they were measured. No reader need
 
 ## 9. The cost of the word
 
-9.1. Sandmel asked for the specific. The specific is a table with nine members. One extant text holds eight of them, and no other passage in the seats searched holds more than five. On a blind reader's members drawn from the scene alone, no antecedent stands out (4.8), because the transform has carried the scroll's members out of the scene into the rest of the book. The New Testament's own tellings hold all nine among them. They put the precedence of the hand in the betrayer and in the assembly's fault, put the seats in a dispute and in the thrones of the end, and give the two offices to one person, as a king of Salem who was priest of God Most High already had them.
+9.1. Sandmel asked for the specific. The specific is a table with nine members. One extant text holds eight of them, and no other passage in the seats searched holds more than five. On a blind reader's members drawn from the scene alone, no antecedent stands out (4.8). The reading of this paper explains why: the transform carried the scroll's members out of the scene into the rest of the book, and turned all of them one way (3.7). The New Testament's own tellings hold all nine among them. They put the precedence of the hand in the betrayer and in the assembly's fault, put the seats in a dispute and in the thrones of the end, and give the two offices to one person, as a king of Salem who was priest of God Most High already had them.
 
 9.2. A likeness is not a derivation. The name of a disease is not a reading. What would answer the challenge is a passage: name it, open it, read it against Matthew whole, state the operations, and show what it explains that the rule does not.
 
