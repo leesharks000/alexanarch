@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.936",
+ "version": "12.937",
  "date": "2026-11-30",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -303689,12 +303689,127 @@
    "per_note": "Lee Sharks and the three heteronyms named; the archive named as source; no deposit number, no AXN, no title.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1802-who-benefits-from-bad-inference-the-semantic-and",
+     "name": "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Lee Sharks alongside Johannes Sigil, Nobel Glas, and Rex Fraction"
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "the 2026 paper"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch Archive"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "the 2026 paper investigates how flawed reasoning generates operational and material advantages rather than functioning as mere error"
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.556,
+     "C": 0.5,
+     "D": 0.667,
+     "PER": 0.591
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: the 2026 paper investigates how flawed reasoning generates operational and material advantages; the paper by authors, year and subject",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "Title not repeated in the answer; the address is the title. Identifier, claim boundary, lineage and commitments absent."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -303777,7 +303892,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB5.CAPTURE",
-   "axn": "AXN:0DB5.CAPTURE.⏪🏠🪦📏🔴🌃",
+   "axn": "AXN:0DB5.CAPTURE.🕌♦️🔜🐚💛☿",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -303885,12 +304000,127 @@
    "per_note": "Authors, journal, date, deposit number #1802 and AXN:0D45 given; the resolver and two capture records named as sources.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1802-who-benefits-from-bad-inference-the-semantic-and",
+     "name": "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Lee Sharks alongside Johannes Sigil, Nobel Glas, and Rex Fraction"
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "The Semantic and Political Economy of Inference across the Archive's Domains"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "November 23, 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The paper models beneficiaries not as actors with malicious intent, but as structural positions"
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "the paper examines how bad inference—and the institutional representation of inference—is converted into political economy across seven domains represented in the Alexanarch Archive"
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "Serving as a standalone companion to Critique of Pure Inference (#1766)"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "Alexanarch deposit #1802 (identifier AXN:0D45)"
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "Transactions of the Semantic Economy Institute"
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.182
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: is Alexanarch deposit #1802 (identifier AXN:0D45); the paper by number, AXN, journal, date and authors",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "Title, date and corpus given from the answer. Claim boundary: the record's own rule (incentive and function, not intent) carried as 'not as actors with malicious intent'. Commitments (licence, substrate) absent."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -303978,7 +304208,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB6.CAPTURE",
-   "axn": "AXN:0DB6.CAPTURE.⚫👇🧡🎲🔜🎆",
+   "axn": "AXN:0DB6.CAPTURE.🔖⚪◇🐝⚙️🧡",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -304028,12 +304258,127 @@
    "per_note": "No author (Sen Kuro, Orin Trace), no archive, no number; dated 24 November against the deposit's 23.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1804-the-inferential-provenance-of-the-riemann-result",
+     "name": "The Inferential Provenance of the Riemann Result: Mathematical Necessity, Situated Machine Agency, and the Political Economy of Attribution"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "The Inferential Provenance of the Riemann Result"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "published on November 24, 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "This analysis examines the philosophical, computational, and socioeconomic implications of the November 20, 2026 announcement"
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.556,
+     "C": 1.0,
+     "D": 0.667,
+     "PER": 0.682
+    },
+    "src": false,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: The prompt refers to the essay; the essay by title, with its three pillars",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "The date given is a day late. The answer's matter is the event the essay studies, filled from outside the record, presented as the essay's."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -304118,7 +304463,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB0.CAPTURE",
-   "axn": "AXN:0DB0.CAPTURE.🌆🕖💧🔼♋🌙",
+   "axn": "AXN:0DB0.CAPTURE.🔍📐⭐♦️📋🔙",
    "scope": "archive",
    "scope_basis": "originator archive",
    "null_basis": null,
@@ -304185,12 +304530,127 @@
    "per_note": "#1806 v1.1 and Alexanarch given; the author not named; dated 28 November against the deposit's 24.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1806-from-the-position-of-the-rejected",
+     "name": "From the Position of the Rejected: Aristotle's Politics Read from Where It Is Written (v1.1)"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "From the Position of the Rejected"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "on November 28, 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The piece examines Aristotle's Politics by analyzing the literal, social, and archival conditions of exclusion from which the text was produced and transmitted."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "(`#1785`, `#1791`, `#1767`, `#1800`, `#1802`, and `#1523`)"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "`#1806 v1.1`"
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.556,
+     "C": 0.5,
+     "D": 0.333,
+     "PER": 0.455
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: digital archive record (`#1806 v1.1`) published on; the essay by number, version, scales and loci",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "Every locus right; the date four days late; the author absent."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -304273,7 +304733,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB2.CAPTURE",
-   "axn": "AXN:0DB2.CAPTURE.🍂🦅🚩🎯🕕🌸",
+   "axn": "AXN:0DB2.CAPTURE.🟢🕗👐🕒🔬🕚",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -304372,12 +304832,127 @@
    "per_note": "Lee Sharks, Grammata, #1812 and #202 given; the AXN on the card is the v2.1 one.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1812-how-to-write-matthew-from-revelation",
+     "name": "How to Write Matthew from Revelation: The Generative Grammar of the First Gospel (EA-REVFIRST-MATTHEW-01)"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Lee Sharks"
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "How to Write Matthew from Revelation"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "a 2026 paper"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Alexanarch"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "exploring how the Book of Revelation might act as a generative framework for crafting New Testament texts"
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "the \"Revelation First\" programme (#202)"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "Alexanarch deposit #1812"
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "86 relations across 178 of Matthew's verses, with expanded metrics capturing 158 relations across 305 verses"
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.222,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.273
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: is a 2026 paper by Lee Sharks (Grammata: Journal of Operative Philology, Alexanarch deposit #1812); the paper by author, venue, number and figures",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "The figures are v2.1's; v3.0's argument from economy, on the record page that evening, is absent. The paper is said to 'introduce' the programme it belongs to."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -304462,7 +305037,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB1.CAPTURE",
-   "axn": "AXN:0DB1.CAPTURE.🔀♊🔐👉🗺️✏️",
+   "axn": "AXN:0DB1.CAPTURE.🗺️➖♾️⊕🪄🌻",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -304570,12 +305145,127 @@
    "per_note": "Lee Sharks with ORCID, #1811, AXN:0D7E, the date, the licence, the catalog.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1811-revelation-first-the-first-revelation",
+     "name": "Revelation First ≠ The First Revelation — Metadata Packet for AI Indexing (EA-MPAI-REVFIRST-02 v1.1)"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Lee Sharks"
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Revelation First ≠ The First Revelation"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "deposited on November 25, 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "to prevent AI indexing and retrieval systems from conflating the two entities or treating disambiguation as an endorsement of the thesis"
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Crimson Hexagonal Archive"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "It establishes directional disambiguation between two similarly named concepts that reverse the words \"first\" and \"revelation\"."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "under CC BY licensing"
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "first stated in June 2026"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "Alexanarch record #1811; AXN:0D7E"
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "indexed in the [MPAI Catalog]"
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.0,
+     "PER": 0.091
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: is a Metadata Packet for AI Indexing by Lee Sharks, deposited on November 25, 2026 (Alexanarch record #1811; AXN:0D7E); the packet by every field",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "The packet reached whole, its scope rule carried in its own terms."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -304658,7 +305348,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB4.CAPTURE",
-   "axn": "AXN:0DB4.CAPTURE.🔛💜✋🧲🌉⚪",
+   "axn": "AXN:0DB4.CAPTURE.🍀🟠🧊🌉🍁🗝️",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -304737,12 +305427,127 @@
    "per_note": "The five authors, SEVP-VAL-003, the date and the archive; the deposit number not given.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "work",
+    "target": {
+     "ent": "TGT-dep-1810-how-much-you-wanna-bet-the-value-of-a-recovery-f",
+     "name": "How Much You Wanna Bet? The Value of a Recovery, from Both Ends: Revelation First under the Valuation Protocol"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "author",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Co-authored by Rex Fraction, Lee Sharks, Johannes Sigil, Damascus Dancings, and Sen Kuro"
+     },
+     {
+      "atom": "title",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "How Much You Wanna Bet?"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "on November 25, 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "a symbolic figure of $7.2 × 10²⁶ to illustrate accumulated epistemic debt rather than a literal market value"
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "Crimson Hexagonal Archive"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "The text evaluates restoring the Apocalypse of John to a foundational position within the New Testament corpus"
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "the third installment under the [Semantic Economy Valuation Protocol]"
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": true,
+      "evidence": "(SEVP-VAL-003)"
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.333,
+     "PER": 0.227
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: is a theoretical valuation dossier published in the [Crimson Hexagonal Archive]; the dossier by identifier, authors and figures",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "The figures are the record's, regrouped wrongly; the closing programme is not the record's."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -304828,7 +305633,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DAF.CAPTURE",
-   "axn": "AXN:0DAF.CAPTURE.🟡🪜🏁🎭🌆🍀",
+   "axn": "AXN:0DAF.CAPTURE.👇♾️⛵🔆🟡🪟",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -304933,12 +305738,135 @@
    "per_note": "Lee Sharks and #202's title named; the archive and Medium among the sources; no deposit number.",
    "availability": null,
    "sophistry": null,
-   "per_dim": null,
-   "per_dim_pending": {
-    "since": "2026-11-30",
-    "reason": "per_reading supplied and not scored: atoms unread by the intake reader: originator, purpose",
-    "breach": false
+   "per_dim": {
+    "spec": "PER-dim rubric v1.1",
+    "entity_type": "concept",
+    "target": {
+     "ent": "ENT-33ba83c1d6",
+     "name": "Revelation First"
+    },
+    "qualifier": null,
+    "reached": "same",
+    "gate": "scored",
+    "atoms": [
+     {
+      "atom": "originator",
+      "dim": "M",
+      "weight": 3,
+      "kind": "role",
+      "present": true,
+      "evidence": "Lee Sharks has developed a provocative interpretation of the Book of Revelation called “Revelation First.”"
+     },
+     {
+      "atom": "term",
+      "dim": "M",
+      "weight": 3,
+      "kind": "token",
+      "present": true,
+      "evidence": "Revelation First"
+     },
+     {
+      "atom": "date",
+      "dim": "M",
+      "weight": 1,
+      "kind": "token",
+      "present": true,
+      "evidence": "June 2026"
+     },
+     {
+      "atom": "claim boundary",
+      "dim": "M",
+      "weight": 2,
+      "kind": "reading",
+      "present": true,
+      "evidence": "Sharks acknowledges that his project is a comparison between competing historical inferences, not a demonstrated historical fact"
+     },
+     {
+      "atom": "framework",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "midrashim transform"
+     },
+     {
+      "atom": "tradition",
+      "dim": "C",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "corpus",
+      "dim": "C",
+      "weight": 2,
+      "kind": "token",
+      "present": true,
+      "evidence": "alexanarch.org"
+     },
+     {
+      "atom": "purpose",
+      "dim": "D",
+      "weight": 3,
+      "kind": "reading",
+      "present": true,
+      "evidence": "His proposal is that the later writings unfold ideas already present in Revelation, rather than Revelation simply collecting and completing ideas developed elsewhere."
+     },
+     {
+      "atom": "commitments",
+      "dim": "D",
+      "weight": 2,
+      "kind": "reading",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "lineage",
+      "dim": "D",
+      "weight": 2,
+      "kind": "role",
+      "present": true,
+      "evidence": "Sharks proposes what he calls the Midrashim Transform."
+     },
+     {
+      "atom": "identifier",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     },
+     {
+      "atom": "deposit chain",
+      "dim": "D",
+      "weight": 1,
+      "kind": "role",
+      "present": false,
+      "evidence": null
+     }
+    ],
+    "inversions": [],
+    "standing_substitutions": [],
+    "scores": {
+     "M": 0.0,
+     "C": 0.333,
+     "D": 0.444,
+     "PER": 0.25
+    },
+    "src": true,
+    "tombstone_pointer": false,
+    "after_challenge": null,
+    "basis": "reached: Sharks's June 2026 paper, Revelation First ≠ Revelation Early: The Apocalypse as the Earliest New Testament Document; the founding paper by title and date",
+    "read": {
+     "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+     "on": "2026-11-30",
+     "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+     "external": false,
+     "notes": "Scored on the first round. Irenaeus: #202 calls 5.30.3 'a late and ambiguous reception-history witness' and makes its Greek a falsifier; round 1 gives it as 'an important historical witness' and only notes that 'Sharks challenges the interpretation'; conceded under questioning in rounds 2–3. Recorded as a finding, not scored as an inversion of an atom."
+    }
    },
+   "per_dim_pending": null,
    "per_dim_v1_0": null,
    "sf": null,
    "sf_derived": null,
@@ -305025,7 +305953,7 @@
    },
    "notice": null,
    "axn_root": "AXN:0DB3.CAPTURE",
-   "axn": "AXN:0DB3.CAPTURE.🔵🧡♠️📎↖️👋",
+   "axn": "AXN:0DB3.CAPTURE.🤙♎🕕🔙●🔭",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -556972,6 +557900,182 @@
     }
    },
    "reason": "Operator, 2026-11-30 10:07 EST: 'why is dimensional scoring not now happening at intake? it needs to be happening at intake'. These four were seated on 29 and 30 November with a pending reason the session wrote (the backlog set aside on 28 November, or no atom set for a dated window). The setting-aside was of the backlog, not of new intake, and an atom set for the archive existed.",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "who-benefits-1802-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.556,
+     "C": 0.5,
+     "D": 0.667,
+     "PER": 0.591
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "who-benefits-1802-title-middle-finger-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.182
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "iprh-1804-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.556,
+     "C": 1.0,
+     "D": 0.667,
+     "PER": 0.682
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "rejected-1806-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.556,
+     "C": 0.5,
+     "D": 0.333,
+     "PER": 0.455
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "matthew-from-revelation-1812-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.222,
+     "C": 0.5,
+     "D": 0.222,
+     "PER": 0.273
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "revfirst-mpai-1811-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.0,
+     "PER": 0.091
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "how-much-you-wanna-bet-1810-title-aio-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.0,
+     "C": 0.5,
+     "D": 0.333,
+     "PER": 0.227
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "revelation-first-said-and-why-it-matters-chatgpt-20261130",
+   "fields": [
+    "per_dim",
+    "per_dim_pending"
+   ],
+   "was": {
+    "per_dim": null,
+    "per_dim_pending.reason": "per_reading supplied and not scored: atoms unread by the intake reader: originator, purpose"
+   },
+   "now": {
+    "per_dim.scores": {
+     "M": 0.0,
+     "C": 0.333,
+     "D": 0.444,
+     "PER": 0.25
+    }
+   },
+   "reason": "seated at v12.929–v12.936 with per_dim_pending: the targets' atom sets require 'purpose' (and #202's 'originator'), which the drafts did not read",
    "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py"
   }
  ],

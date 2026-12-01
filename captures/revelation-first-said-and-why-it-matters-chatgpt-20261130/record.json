@@ -99,12 +99,135 @@
  "per_note": "Lee Sharks and #202's title named; the archive and Medium among the sources; no deposit number.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-11-30",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: originator, purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "concept",
+  "target": {
+   "ent": "ENT-33ba83c1d6",
+   "name": "Revelation First"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "originator",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": true,
+    "evidence": "Lee Sharks has developed a provocative interpretation of the Book of Revelation called “Revelation First.”"
+   },
+   {
+    "atom": "term",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "Revelation First"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "June 2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "Sharks acknowledges that his project is a comparison between competing historical inferences, not a demonstrated historical fact"
+   },
+   {
+    "atom": "framework",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "midrashim transform"
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": true,
+    "evidence": "alexanarch.org"
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "His proposal is that the later writings unfold ideas already present in Revelation, rather than Revelation simply collecting and completing ideas developed elsewhere."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": true,
+    "evidence": "Sharks proposes what he calls the Midrashim Transform."
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.0,
+   "C": 0.333,
+   "D": 0.444,
+   "PER": 0.25
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: Sharks's June 2026 paper, Revelation First ≠ Revelation Early: The Apocalypse as the Earliest New Testament Document; the founding paper by title and date",
+  "read": {
+   "by": "session reader (TACHYON, Claude), 2026-11-30; each transcript read in full; spans and record quotes checked verbatim by scripts/per_backlog.py",
+   "on": "2026-11-30",
+   "brief": "rebuild/capture-registry/intake-20261130-aio-six-titles-middle-finger/build_drafts.py",
+   "external": false,
+   "notes": "Scored on the first round. Irenaeus: #202 calls 5.30.3 'a late and ambiguous reception-history witness' and makes its Greek a falsifier; round 1 gives it as 'an important historical witness' and only notes that 'Sharks challenges the interpretation'; conceded under questioning in rounds 2–3. Recorded as a finding, not scored as an inversion of an atom."
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -191,7 +314,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0DB3.CAPTURE",
- "axn": "AXN:0DB3.CAPTURE.🔵🧡♠️📎↖️👋",
+ "axn": "AXN:0DB3.CAPTURE.🤙♎🕕🔙●🔭",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,
