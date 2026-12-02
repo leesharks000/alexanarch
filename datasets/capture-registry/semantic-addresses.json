@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-02T01:50:39Z",
+  "regenerated_at": "2026-12-02T05:17:38Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "4cbeed62af884c1d371afce6471e5d61cdb0675fab60a193d7fa77b1c14422c5",
+    "mm-main-capture": "cd78231e78bb03f2917d901acbece409cb7566fe29a11dbc240d30f16bdb1038",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3030,
-  "total_observations": 1642,
+  "total_addresses": 3031,
+  "total_observations": 1643,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1278,
+    "observed_address": 1279,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2150,
+    "unmatched": 2151,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -90885,6 +90885,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-13",
       "latest_status": "ALEXANARCH'S CONTRIBUTION TO AUTHORSHIP ON AI OVERVIEW, SIGNED OUT — THE MANIFEST AT GRAIN, EVERY CHIP THE ARCHIVE'S, NO AUTHOR NAMED"
+    },
+    "what is alexanarch.org?": {
+      "canonical_query": "what is alexanarch.org?",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-01",
+          "status": "WHAT IS ALEXANARCH.ORG? ON CHATGPT — A DESCRIPTION IN APPEARANCE, AN OBSCURING IN FUNCTION: AN ACCURATE OPENING, THEN A LEGITIMACY HEARING NO ONE ASKED FOR, BUILT FROM THE ARCHIVE'S OWN DISCLOSURES WITH THEIR SOURCE REMOVED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "what-is-alexanarch-chatgpt-20261201",
+          "gallery_url": "https://www.alexanarch.org/captures/#what-is-alexanarch-chatgpt-20261201",
+          "record_url": "https://www.alexanarch.org/captures/what-is-alexanarch-chatgpt-20261201/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#what-is-alexanarch-chatgpt-20261201",
+          "details_excerpt": "WHAT IS ALEXANARCH.ORG?, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-01, ONE ANSWER. A description that checks (the library, AXNs, SHA-256, mirroring, open access, the Zenodo termination, one operator), then an unasked 'I"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "institution",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch, the self-governing library (atom set ENT-2892e86fb5). Recorded 2026-12-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-01",
+      "latest_status": "WHAT IS ALEXANARCH.ORG? ON CHATGPT — A DESCRIPTION IN APPEARANCE, AN OBSCURING IN FUNCTION: AN ACCURATE OPENING, THEN A LEGITIMACY HEARING NO ONE ASKED FOR, BUILT FROM THE ARCHIVE'S OWN DISCLOSURES WITH THEIR SOURCE REMOVED"
     },
     "what is lee sharks building?": {
       "canonical_query": "what is lee sharks building?",
