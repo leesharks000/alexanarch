@@ -723,7 +723,10 @@ def stage_surfaces(args):
     # this list, so from #1631 on no deposit reached them. s/browse/month/2026-09/ listed 58 of
     # the month's 74 deposits, and a Grok composition ranked "the month" from exactly those 58.
     surfaces = ("state,browse,browse-sections,browse-index,api-index,search-index,"
-                "search-static,homepage-noscript,entity")
+                "search-static,homepage-noscript,entity,feed")
+    # feed added 2026-12-01: /feed.xml was never in this list, so it moved only when a session ran
+    # a manual surfaces pass; it stopped at #1816 while #1817–#1821 stood in the sitemap and on the
+    # home page, and an outside composer reading the feed saw nothing after 30 November.
     # entity added 2026-10-13: the library's machine self-description (/api/entity.json,
     # from #1678's attached builder) carries counts, so it is brought to head with the rest.
     sh([sys.executable, SCRIPTS / "regenerate_surfaces.py", "--only", surfaces],
