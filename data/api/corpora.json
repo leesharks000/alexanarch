@@ -1,9 +1,9 @@
 {
  "_note": "EA-CORPORA-01 — the seated primary source corpora. Each seat is a directory under data/corpora/ holding as-fetched originals, flat ref-tagged normalized text, a commit-pinned source.json, and a SHA-256 manifest. INDEX COMPLETENESS (2026-08-28): this index had drifted to 17 of 39 seats — the second and third seatings never reached it. It is now complete against data/corpora/ and gated by scripts/seat_corpus_postflight.py, which fails when any of the four surfaces of a seat disagree: the seat directory, this index, a seating deposit, and the rendered card at traininglayerliterature.org/originals/<name>/.",
  "_source": "https://www.alexanarch.org/api/corpora.json",
- "_generated": "2026-11-28T07:38:06.335785Z",
- "seats": 322,
- "lines_total": 13269514,
+ "_generated": "2026-12-02T15:59:24.359097Z",
+ "seats": 383,
+ "lines_total": 19173337,
  "principle": "Originals wherever they exist. Where only a translation is available the seat is not taken; where a licence cannot be verified at the file the seat is not taken. Absences are declared, dated and reasoned.",
  "corpora": [
   {
@@ -37614,7 +37614,2908 @@
    "scope": "Thirteen articles by authors more than seventy years dead, and the essay list of each volume. The volumes themselves, and every article by an author still in copyright, are pinned by address, size and SHA-256 and not carried.",
    "data": "https://www.alexanarch.org/data/corpora/zeitschrift-fuer-sozialforschung/",
    "axn": "AXN:0D8F.ORIGINAL.🚩🪐⚓🗿🎹☀️"
+  },
+  {
+   "seat": "EA-CORPORA-45/01",
+   "corpus": "chrysostom-pauline-migne-pg60-63",
+   "edition": "Patrologiae Cursus Completus - Series Graeca - Volume 60 (1862); Patrologiae Cursus Completus - Series Graeca - Volume 61 (1862); Patrologiae Cursus Completus - Series Graeca - Volume 62 (1860); Patrologiae Cursus Completus - Series Graeca - Volume 63 (1862) — the Archive's text layers",
+   "license": {
+    "payload": "John Chrysostom (d. 407); the printing(s) of 1860, 1862. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_gr_vol_060",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_060",
+      "files": [
+       "patrologiae_cursus_completus_gr_vol_060_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Series Graeca - Volume 60",
+       "date": "1862",
+       "creator": "Google Books",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_gr_vol_061",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_061",
+      "files": [
+       "patrologiae_cursus_completus_gr_vol_061_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Series Graeca - Volume 61",
+       "date": "1862",
+       "creator": "Google Books",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_gr_vol_062",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_062",
+      "files": [
+       "patrologiae_cursus_completus_gr_vol_062_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Series Graeca - Volume 62",
+       "date": "1860",
+       "creator": "Google Books",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_gr_vol_063",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_063",
+      "files": [
+       "patrologiae_cursus_completus_gr_vol_063_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Series Graeca - Volume 63",
+       "date": "1862",
+       "creator": "Google Books",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 449389,
+   "verified_loci": [
+    "In epistulam ad Galatas commentarius, the Latin title — 'Commontarius in Epistolam δὰ Galatas' (text/patrologiae_cursus_completus_gr_vol_061.ocr.txt)",
+    "Gal 1:12, the lemma (PG 61:614) — 'θρωπον. Οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρ' (text/patrologiae_cursus_completus_gr_vol_061.ocr.txt)",
+    "Gal 1:12, the comment (PG 61:614) — 'ἀποκαλύψαι τὴν γνῶσιν' (text/patrologiae_cursus_completus_gr_vol_061.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Chrysostom on the Pauline letters and Hebrews: PG 60 (Romans, with Acts), 61 (1–2 Corinthians, Galatians), 62 (Ephesians to Philemon), 63 (Hebrews).",
+   "data": "https://www.alexanarch.org/data/corpora/chrysostom-pauline-migne-pg60-63/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/02",
+   "corpus": "theodoret-pauline-migne-pg82",
+   "edition": "Patrologiae Cursus Completus - Series Graeca - Volume 82 (1864) — the Archive's text layers",
+   "license": {
+    "payload": "Theodoret of Cyrrhus (d. c. 466); the printing(s) of 1864. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_gr_vol_082",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_gr_vol_082",
+      "files": [
+       "patrologiae_cursus_completus_gr_vol_082_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Series Graeca - Volume 82",
+       "date": "1864",
+       "creator": "Google Books",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 125593,
+   "verified_loci": [
+    "Gal 1:12, the lemma — 'Οὐδὲ γὰρ ἐγὼ παρ᾽ ἀνθρώπου παρέλαθον' (text/patrologiae_cursus_completus_gr_vol_082.ocr.txt)",
+    "Gal 1:12, the comment — 'αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεχαλύφθη' (text/patrologiae_cursus_completus_gr_vol_082.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Theodoret's Interpretatio on the fourteen letters (PG 82).",
+   "data": "https://www.alexanarch.org/data/corpora/theodoret-pauline-migne-pg82/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/03",
+   "corpus": "jerome-commentarii-migne-pl26",
+   "edition": "Sancti Eusebii Hieronymi stridonensis presbyteri Opera omnia, 7 (1865) — the Archive's text layers",
+   "license": {
+    "payload": "Jerome (d. 420); the printing(s) of 1865. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "sanctieusebiihie07jero",
+      "url": "https://archive.org/details/sanctieusebiihie07jero",
+      "files": [
+       "sanctieusebiihie07jero_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Sancti Eusebii Hieronymi stridonensis presbyteri Opera omnia",
+       "date": "1865",
+       "creator": "Jerome, Saint, d. 419 or 20",
+       "volume": "7"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 106982,
+   "verified_loci": [
+    "The volume's number — 'TOMUS    XXVL' (text/sanctieusebiihie07jero.ocr.txt)",
+    "Gal 1:12, the lemma — 'ego  ab  homine  acccpi  illud,  ncquc  didici' (text/sanctieusebiihie07jero.ocr.txt)",
+    "Gal 1:12, the comment (against Ebion and Photinus) — 'et  Photini  dogma  conteritur' (text/sanctieusebiihie07jero.ocr.txt)",
+    "Gal 1:12, on the word (PL 26:387) — 'Scripturarum  est,  et  a  nullo  sapientum' (text/sanctieusebiihie07jero.ocr.txt)",
+    "Gal 1:12, the editor's note naming John's Apocalypse — 'relegatum  scripsisse  Apocalypsin' (text/sanctieusebiihie07jero.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Jerome on Galatians, Ephesians, Titus and Philemon (PL 26, 1865 printing).",
+   "data": "https://www.alexanarch.org/data/corpora/jerome-commentarii-migne-pl26/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/04",
+   "corpus": "victorinus-pauline-migne-pl8",
+   "edition": "patrologiae_cursus_completus_lat_vol_008 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Marius Victorinus (d. after 363); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_lat_vol_008",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_008",
+      "files": [
+       "patrologiae_cursus_completus_lat_vol_008_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "patrologiae_cursus_completus_lat_vol_008",
+       "date": "1844",
+       "creator": "Google Books",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 120701,
+   "verified_loci": [
+    "Gal 1:12, the lemma — 'Neque enim ego ab homine excepi' (text/patrologiae_cursus_completus_lat_vol_008.ocr.txt)",
+    "Gal 1:12, the comment — 'ipsarum rerum visio est' (text/patrologiae_cursus_completus_lat_vol_008.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Victorinus on Galatians, Philippians and Ephesians (PL 8).",
+   "data": "https://www.alexanarch.org/data/corpora/victorinus-pauline-migne-pl8/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/05",
+   "corpus": "ambrosiaster-pauline-migne-pl17",
+   "edition": "Patrologiae Cursus Completus - Latin - Volume 17 (1845) — the Archive's text layers",
+   "license": {
+    "payload": "Ambrosiaster (fl. 366–384); the printing(s) of 1845. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_lat_vol_017",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_017",
+      "files": [
+       "patrologiae_cursus_completus_lat_vol_017_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Latin - Volume 17",
+       "date": "1845",
+       "creator": "Google Books",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 79332,
+   "verified_loci": [
+    "Gal 1:12, the lemma — 'neque  enim  ego  ab  hombte' (text/patrologiae_cursus_completus_lat_vol_017.ocr.txt)",
+    "Gal 1:12, the comment — 'a Dei  Filio  dicit  se  didicisse' (text/patrologiae_cursus_completus_lat_vol_017.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Ambrosiaster on the thirteen letters (PL 17).",
+   "data": "https://www.alexanarch.org/data/corpora/ambrosiaster-pauline-migne-pl17/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/06",
+   "corpus": "theodore-mopsuestia-pauline-swete-1880",
+   "edition": "theodori episcopi mopsuesteni in epistolas b. pauli commentarii, 1 (1880); theodori episcopi mopsuesteni in epistolas b. pauli commentarii, 2 (1880) — the Archive's text layers",
+   "license": {
+    "payload": "Theodore of Mopsuestia (d. 428), ed. H. B. Swete; the printing(s) of 1880. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "theodoriepiscopi0001hbsw",
+      "url": "https://archive.org/details/theodoriepiscopi0001hbsw",
+      "files": [
+       "theodoriepiscopi0001hbsw_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "theodori episcopi mopsuesteni in epistolas b. pauli commentarii",
+       "date": "1880",
+       "creator": "h.b. swete",
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "theodoriepiscopi0002hbsw",
+      "url": "https://archive.org/details/theodoriepiscopi0002hbsw",
+      "files": [
+       "theodoriepiscopi0002hbsw_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "theodori episcopi mopsuesteni in epistolas b. pauli commentarii",
+       "date": "1880",
+       "creator": "h.b. swete",
+       "volume": "2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc",
+   "lines": 73755,
+   "verified_loci": [
+    "Gal 1:12, the lemma — 'nec enim ego ab homine suscepti illud' (text/theodoriepiscopi0001hbsw.ocr.txt)",
+    "Gal 1:12, the comment — 'per illam reuelationem quae de caelo' (text/theodoriepiscopi0001hbsw.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Theodore on the minor Pauline letters, the Latin version with the Greek fragments (Swete 1880–1882).",
+   "data": "https://www.alexanarch.org/data/corpora/theodore-mopsuestia-pauline-swete-1880/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/07",
+   "corpus": "augustine-exegetica-migne-pl35",
+   "edition": "Patrologiae cursus completus sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque eccelesiasticorum qui ab aevo apostolico ad usque Innocentii III tempora floruerunt .., 35 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Augustine (d. 430); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecurs07saingoog",
+      "url": "https://archive.org/details/patrologiaecurs07saingoog",
+      "files": [
+       "patrologiaecurs07saingoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque eccelesiasticorum qui ab aevo apostolico ad usque Innocentii III tempora floruerunt ..",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "35"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 91286,
+   "verified_loci": [
+    "Gal 1:11–12, the comment (Expositio) — 'Evangelium  quod  secundum  homioem  est,  menda-' (text/patrologiaecurs07saingoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Augustine's exegetical works of PL 35, among them the Expositio of Galatians and the Romans expositions.",
+   "data": "https://www.alexanarch.org/data/corpora/augustine-exegetica-migne-pl35/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/08",
+   "corpus": "pelagius-pauline-migne-pl30",
+   "edition": "Patrologiae Cursus Completus - Latin - Volume 30 (1846) — the Archive's text layers",
+   "license": {
+    "payload": "Pelagius (d. after 418), printed among the spuria of Jerome; the printing(s) of 1846. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiae_cursus_completus_lat_vol_030",
+      "url": "https://archive.org/details/patrologiae_cursus_completus_lat_vol_030",
+      "files": [
+       "patrologiae_cursus_completus_lat_vol_030_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae Cursus Completus - Latin - Volume 30",
+       "date": "1846",
+       "creator": "Google Books",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 79941,
+   "verified_loci": [
+    "Gal 1:12, the comment — 'Neque  a me  confluxi' (text/patrologiae_cursus_completus_lat_vol_030.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Pelagius on the thirteen letters, as printed under Jerome's name (PL 30).",
+   "data": "https://www.alexanarch.org/data/corpora/pelagius-pauline-migne-pl30/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/09",
+   "corpus": "oecumenius-migne-pg118-119",
+   "edition": "Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ..., 118 (1857); Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ..., 119 (1857) — the Archive's text layers",
+   "license": {
+    "payload": "Oecumenius (the commentaries under his name); the printing(s) of 1857. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologicursus21migngoog",
+      "url": "https://archive.org/details/patrologicursus21migngoog",
+      "files": [
+       "patrologicursus21migngoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ...",
+       "date": "1857",
+       "creator": "Jacques Paul Migne",
+       "volume": "118"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologicursus33migngoog",
+      "url": "https://archive.org/details/patrologicursus33migngoog",
+      "files": [
+       "patrologicursus33migngoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ...",
+       "date": "1857",
+       "creator": "Jacques Paul Migne",
+       "volume": "119"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 181357,
+   "verified_loci": [
+    "Gal 1:11–12, the comment — 'τουτέστι, χατὰ Θεοῦ ἀποχάλυψιν' (text/patrologicursus21migngoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "The commentaries under Oecumenius' name on Acts, the Pauline and the catholic letters (PG 118–119).",
+   "data": "https://www.alexanarch.org/data/corpora/oecumenius-migne-pg118-119/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/10",
+   "corpus": "theophylact-pauline-migne-pg124",
+   "edition": "Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ..., 124 (1857) — the Archive's text layers",
+   "license": {
+    "payload": "Theophylact of Ohrid (d. c. 1107); the printing(s) of 1857. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologicursus37migngoog",
+      "url": "https://archive.org/details/patrologicursus37migngoog",
+      "files": [
+       "patrologicursus37migngoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiæ cursus completus [Series Græca] : ... omnium ss. patrum, doctorum, scriptorumque ecclasiasticorum sive Latinorum sive Græcorum ...",
+       "date": "1857",
+       "creator": "Jacques Paul Migne",
+       "volume": "124"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 100108,
+   "verified_loci": [
+    "Gal 1:12, the comment — 'Φησὶν οὖν, ὅτι Αὐτὸς ἐχεῖνος ἀπε-' (text/patrologicursus37migngoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Theophylact on the Pauline letters (PG 124).",
+   "data": "https://www.alexanarch.org/data/corpora/theophylact-pauline-migne-pg124/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/11",
+   "corpus": "cramer-catenae-epistles-1841-1844",
+   "edition": "Catenae graecorum patrum in Novum Testamentum (1844); Catenæ græcorum patrum in novum testamentum, 5 (1844); Catenae Graecorum patrum in Novum Testamentum, 6 (1844); Catenae Graecorum patrum in Novum Testamentum, 7 (1844); Catenae Graecorum patrum in Novum Testamentum, 8 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "the catena authors, ed. J. A. Cramer; the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "catengrcorumpat02cramgoog",
+      "url": "https://archive.org/details/catengrcorumpat02cramgoog",
+      "files": [
+       "catengrcorumpat02cramgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Catenae graecorum patrum in Novum Testamentum",
+       "date": "1844",
+       "creator": "Cramer, J. A. (John Anthony), 1793-1848",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "catengrcorumpat01cramgoog",
+      "url": "https://archive.org/details/catengrcorumpat01cramgoog",
+      "files": [
+       "catengrcorumpat01cramgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Catenæ græcorum patrum in novum testamentum",
+       "date": "1844",
+       "creator": "John Anthony Cramer",
+       "volume": "5"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "catenaegraecorum06cramuoft",
+      "url": "https://archive.org/details/catenaegraecorum06cramuoft",
+      "files": [
+       "catenaegraecorum06cramuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Catenae Graecorum patrum in Novum Testamentum",
+       "date": "1844",
+       "creator": "Cramer, J. A. (John Anthony), 1793-1848",
+       "volume": "6"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "catenaegraecorum07cramuoft",
+      "url": "https://archive.org/details/catenaegraecorum07cramuoft",
+      "files": [
+       "catenaegraecorum07cramuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Catenae Graecorum patrum in Novum Testamentum",
+       "date": "1844",
+       "creator": "Cramer, J. A. (John Anthony), 1793-1848",
+       "volume": "7"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "catenaegraecorum08cramuoft",
+      "url": "https://archive.org/details/catenaegraecorum08cramuoft",
+      "files": [
+       "catenaegraecorum08cramuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Catenae Graecorum patrum in Novum Testamentum",
+       "date": "1844",
+       "creator": "Cramer, J. A. (John Anthony), 1793-1848",
+       "volume": "8"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 213698,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Cramer's catenae on Romans (IV), Corinthians (V), Galatians to Thessalonians (VI: no Greek in the text layer), Timothy to Hebrews (VII), the catholic letters and the Apocalypse (VIII).",
+   "data": "https://www.alexanarch.org/data/corpora/cramer-catenae-epistles-1841-1844/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/12",
+   "corpus": "bede-migne-pl93",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 93 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Bede (d. 735); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0093mign",
+      "url": "https://archive.org/details/patrologiaecursu0093mign",
+      "files": [
+       "patrologiaecursu0093mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "93"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 102552,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Bede's PL 93, with the exposition of the seven catholic letters.",
+   "data": "https://www.alexanarch.org/data/corpora/bede-migne-pl93/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/13",
+   "corpus": "sedulius-scotus-migne-pl103",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 103 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Sedulius Scottus (fl. 840–860); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0103mign",
+      "url": "https://archive.org/details/patrologiaecursu0103mign",
+      "files": [
+       "patrologiaecursu0103mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "103"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 168838,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "PL 103, with Sedulius' Collectanea on the Pauline letters.",
+   "data": "https://www.alexanarch.org/data/corpora/sedulius-scotus-migne-pl103/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/14",
+   "corpus": "rabanus-maurus-pauline-migne-pl111-112",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 111 (1844); Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 112 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Hrabanus Maurus (d. 856); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0111mign",
+      "url": "https://archive.org/details/patrologiaecursu0111mign",
+      "files": [
+       "patrologiaecursu0111mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "111"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0112mign",
+      "url": "https://archive.org/details/patrologiaecursu0112mign",
+      "files": [
+       "patrologiaecursu0112mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "112"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 262334,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Hrabanus' Enarrationes on the Pauline letters (PL 111–112).",
+   "data": "https://www.alexanarch.org/data/corpora/rabanus-maurus-pauline-migne-pl111-112/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/15",
+   "corpus": "glossa-ordinaria-migne-pl114",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 114 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "the Glossa ordinaria (as printed under Walafrid Strabo); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0114mign",
+      "url": "https://archive.org/details/patrologiaecursu0114mign",
+      "files": [
+       "patrologiaecursu0114mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "114"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 95451,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "The Glossa ordinaria on the New Testament (PL 114).",
+   "data": "https://www.alexanarch.org/data/corpora/glossa-ordinaria-migne-pl114/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/16",
+   "corpus": "haymo-pauline-migne-pl117",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 117 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Haymo (Haimo of Auxerre, printed as Haymo of Halberstadt); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0117mign",
+      "url": "https://archive.org/details/patrologiaecursu0117mign",
+      "files": [
+       "patrologiaecursu0117mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "117"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 87936,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "The Expositio on the Pauline letters under Haymo's name (PL 117).",
+   "data": "https://www.alexanarch.org/data/corpora/haymo-pauline-migne-pl117/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/17",
+   "corpus": "lanfranc-migne-pl150",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 150 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Lanfranc (d. 1089); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0150mign",
+      "url": "https://archive.org/details/patrologiaecursu0150mign",
+      "files": [
+       "patrologiaecursu0150mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "150"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 124706,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "PL 150, with Lanfranc's commentary on the Pauline letters.",
+   "data": "https://www.alexanarch.org/data/corpora/lanfranc-migne-pl150/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/18",
+   "corpus": "bruno-carthusian-pauline-migne-pl153",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 153 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Bruno the Carthusian (d. 1101); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0153mign",
+      "url": "https://archive.org/details/patrologiaecursu0153mign",
+      "files": [
+       "patrologiaecursu0153mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "153"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 89702,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Bruno's Expositio on the Pauline letters (PL 153).",
+   "data": "https://www.alexanarch.org/data/corpora/bruno-carthusian-pauline-migne-pl153/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/19",
+   "corpus": "hervaeus-pauline-migne-pl181",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 181 (1844) — the Archive's text layers",
+   "license": {
+    "payload": "Hervaeus of Bourg-Dieu (d. 1150); the printing(s) of 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0181mign",
+      "url": "https://archive.org/details/patrologiaecursu0181mign",
+      "files": [
+       "patrologiaecursu0181mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "181"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 148337,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Hervaeus' commentary on the Pauline letters (PL 181).",
+   "data": "https://www.alexanarch.org/data/corpora/hervaeus-pauline-migne-pl181/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/20",
+   "corpus": "lombard-collectanea-migne-pl191-192",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 191 (1844); Patrologiae cursus completus : Series latina, 192 (1800) — the Archive's text layers",
+   "license": {
+    "payload": "Peter Lombard (d. 1160); the printing(s) of 1800, 1844. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0191mign",
+      "url": "https://archive.org/details/patrologiaecursu0191mign",
+      "files": [
+       "patrologiaecursu0191mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "191"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecur192mign",
+      "url": "https://archive.org/details/patrologiaecur192mign",
+      "files": [
+       "patrologiaecur192mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus : Series latina",
+       "date": "1800",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875",
+       "volume": "192"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 245668,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Lombard's Collectanea on the Pauline letters (PL 191–192).",
+   "data": "https://www.alexanarch.org/data/corpora/lombard-collectanea-migne-pl191-192/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/21",
+   "corpus": "luther-galatians-weimar",
+   "edition": "Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.], 2 (1883); Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.], 40 part 1 (1883); Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.], 40 part 2 (1883) — the Archive's text layers",
+   "license": {
+    "payload": "Martin Luther (d. 1546); the Weimar edition; the printing(s) of 1883. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "werkekritischege02luthuoft",
+      "url": "https://archive.org/details/werkekritischege02luthuoft",
+      "files": [
+       "werkekritischege02luthuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.]",
+       "date": "1883-",
+       "creator": [
+        "Luther, Martin, 1483-1546",
+        "Knaake, Joachim Karl Friedrich, 1835-1904"
+       ],
+       "volume": "2"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "werkekritischege40luthuoft",
+      "url": "https://archive.org/details/werkekritischege40luthuoft",
+      "files": [
+       "werkekritischege40luthuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.]",
+       "date": "1883-",
+       "creator": [
+        "Luther, Martin, 1483-1546",
+        "Knaake, Joachim Karl Friedrich, 1835-1904"
+       ],
+       "volume": "40 part 1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "pt2werkekritisch40luthuoft",
+      "url": "https://archive.org/details/pt2werkekritisch40luthuoft",
+      "files": [
+       "pt2werkekritisch40luthuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Werke. Kritische Gesamtausgabe. [Hrsg. von J.K.F. Knaake et al.]",
+       "date": "1883-",
+       "creator": [
+        "Luther, Martin, 1483-1546",
+        "Knaake, Joachim Karl Friedrich, 1835-1904"
+       ],
+       "volume": "40 part 2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 118316,
+   "verified_loci": [
+    "The 1535 commentary on Gal 2:7–8, 'immediate' — 'accepi  a  Deo,  idque  immediate' (text/werkekritischege40luthuoft.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Luther on Galatians: the commentary of 1519 (WA 2) and the lectures of 1531, printed 1535 (WA 40.1–2).",
+   "data": "https://www.alexanarch.org/data/corpora/luther-galatians-weimar/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/22",
+   "corpus": "luther-galatas-1843",
+   "edition": "D. Martini Lutheri Commentarium in Epistolam S. Pauli ad Galatas (1843) — the Archive's text layers",
+   "license": {
+    "payload": "Martin Luther (d. 1546); the printing(s) of 1843. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "dmartinilutheri06luthgoog",
+      "url": "https://archive.org/details/dmartinilutheri06luthgoog",
+      "files": [
+       "dmartinilutheri06luthgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "D. Martini Lutheri Commentarium in Epistolam S. Pauli ad Galatas",
+       "date": "1843",
+       "creator": "Martin Luther",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 22427,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "The 1535 Galatians commentary in the 1843 edition.",
+   "data": "https://www.alexanarch.org/data/corpora/luther-galatas-1843/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/23",
+   "corpus": "calvin-commentarii-tholuck-1831-1834",
+   "edition": "Iohannis Calvini in omnes Pauli apostoli epistolas atque etiam in epistolam ad Hebraeos commentarii : ad ed. R. Steph. accuratissime exscripti (1831); Johannis Calvini in omnes Pauli apostoli Epistolas atque etiam in Epistolam ad Hebraeos commentarii (1831); Iohannis Calvini in Epistolas Novi Testamenti catholicas commentarii ad ed. R. Steph. accuratissime exscripti accedunt indices duo quorum prior ad epistolas catholicas, alter ad omnes Novi Testamenti epistolas pertinet  (1832) — the Archive's text layers",
+   "license": {
+    "payload": "John Calvin (d. 1564), ed. A. Tholuck; the printing(s) of 1831, 1832. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "bub_gb_eDY7AAAAcAAJ",
+      "url": "https://archive.org/details/bub_gb_eDY7AAAAcAAJ",
+      "files": [
+       "bub_gb_eDY7AAAAcAAJ_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Iohannis Calvini in omnes Pauli apostoli epistolas atque etiam in epistolam ad Hebraeos commentarii : ad ed. R. Steph. accuratissime exscripti",
+       "date": "1831",
+       "creator": [
+        "Calvin, Jean",
+        "Tholuck, August, 1799-1877"
+       ],
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "johanniscalvini00calvgoog",
+      "url": "https://archive.org/details/johanniscalvini00calvgoog",
+      "files": [
+       "johanniscalvini00calvgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Johannis Calvini in omnes Pauli apostoli Epistolas atque etiam in Epistolam ad Hebraeos commentarii",
+       "date": "1831",
+       "creator": "Jean Calvin",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "bub_gb_qQczeZlSSFEC",
+      "url": "https://archive.org/details/bub_gb_qQczeZlSSFEC",
+      "files": [
+       "bub_gb_qQczeZlSSFEC_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Iohannis Calvini in Epistolas Novi Testamenti catholicas commentarii ad ed. R. Steph. accuratissime exscripti accedunt indices duo quorum prior ad epistolas catholicas, alter ad omnes Novi Testamenti epistolas pertinet ",
+       "date": "1832",
+       "creator": "Jean Calvin",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 106450,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Calvin's Latin commentaries on the Pauline letters, Hebrews and the catholic letters, in Tholuck's edition.",
+   "data": "https://www.alexanarch.org/data/corpora/calvin-commentarii-tholuck-1831-1834/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/24",
+   "corpus": "calvin-opera-co55",
+   "edition": "Ioannis Calvini Opera quae supersunt omnia : ad fidem editionum principum et authenticarum ex parte etiam codicum manu scriptorum, additis prolegomenis literariis annotationibus criticis, annalibus Calvinianis indicibusque novis et copiosissimis, 55 (1882) — the Archive's text layers",
+   "license": {
+    "payload": "John Calvin (d. 1564); the printing(s) of 1882. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "ioanniscalviniop55calv",
+      "url": "https://archive.org/details/ioanniscalviniop55calv",
+      "files": [
+       "ioanniscalviniop55calv_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Ioannis Calvini Opera quae supersunt omnia : ad fidem editionum principum et authenticarum ex parte etiam codicum manu scriptorum, additis prolegomenis literariis annotationibus criticis, annalibus Calvinianis indicibusque novis et copiosissimis",
+       "date": "1882",
+       "creator": [
+        "Calvin, Jean, 1509-1564",
+        "Baum, G., 1809-1878",
+        "Cunitz, Eduard, 1812-1886",
+        "Reuss, Eduard, 1804-1891"
+       ],
+       "volume": "55"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 31682,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Calvini Opera 55: Hebrews and the catholic letters.",
+   "data": "https://www.alexanarch.org/data/corpora/calvin-opera-co55/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/25",
+   "corpus": "beza-novum-testamentum-1588",
+   "edition": "1588 Beza Greek Latin New Testament Testamentum Novum, Sive Novum Foedus Jesu Christi (1588) — the Archive's text layers",
+   "license": {
+    "payload": "Theodore Beza (d. 1605); the printing(s) of 1588. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "1588-beza-greek-latin-new-testament",
+      "url": "https://archive.org/details/1588-beza-greek-latin-new-testament",
+      "files": [
+       "1588 Beza Greek Latin New Testament - Testamentum novum, sive novum foedus Jesu Christi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "1588 Beza Greek Latin New Testament Testamentum Novum, Sive Novum Foedus Jesu Christi",
+       "date": "1588",
+       "creator": "Theodore Beza",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 281614,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Beza's Greek–Latin New Testament of 1588 with the annotations.",
+   "data": "https://www.alexanarch.org/data/corpora/beza-novum-testamentum-1588/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/26",
+   "corpus": "estius-in-epistolas-1858",
+   "edition": "Guilielmi Estii ... In omnes D. Pauli epistolas, item in Catholicas commentarii : ad optimorum fidem accuratissime recudi (1858); Guilielmi Estii ... In omnes D. Pauli epistolas, item in Catholicas commentarii : ad optimorum fidem accuratissime recudi (1858) — the Archive's text layers",
+   "license": {
+    "payload": "Willem Hessels van Est (Estius, d. 1613); the printing(s) of 1858. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "guilielmiestiii00estigoog",
+      "url": "https://archive.org/details/guilielmiestiii00estigoog",
+      "files": [
+       "guilielmiestiii00estigoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Guilielmi Estii ... In omnes D. Pauli epistolas, item in Catholicas commentarii : ad optimorum fidem accuratissime recudi",
+       "date": "1858",
+       "creator": "Estius, Guilielmus, 1542-1613",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "guilielmiestiii01estigoog",
+      "url": "https://archive.org/details/guilielmiestiii01estigoog",
+      "files": [
+       "guilielmiestiii01estigoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Guilielmi Estii ... In omnes D. Pauli epistolas, item in Catholicas commentarii : ad optimorum fidem accuratissime recudi",
+       "date": "1858",
+       "creator": "Estius, Guilielmus, 1542-1613",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 178888,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Estius on all the Pauline and the catholic letters (1858 edition).",
+   "data": "https://www.alexanarch.org/data/corpora/estius-in-epistolas-1858/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/27",
+   "corpus": "grotius-annotationes-nt-1826-1834",
+   "edition": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1826); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1827); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1828); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1827); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1829); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1834); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1830); Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot]. (1828) — the Archive's text layers",
+   "license": {
+    "payload": "Hugo Grotius (d. 1645), ed. P. Hofstede de Groot; the printing(s) of 1826, 1827, 1828, 1829, 1830, 1834. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian00grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian00grotgoog",
+      "files": [
+       "hugonisgrotiian00grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1826",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian01grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian01grotgoog",
+      "files": [
+       "hugonisgrotiian01grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1827",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian02grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian02grotgoog",
+      "files": [
+       "hugonisgrotiian02grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1828",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian03grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian03grotgoog",
+      "files": [
+       "hugonisgrotiian03grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1827",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian04grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian04grotgoog",
+      "files": [
+       "hugonisgrotiian04grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1829",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian05grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian05grotgoog",
+      "files": [
+       "hugonisgrotiian05grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1834",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian06grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian06grotgoog",
+      "files": [
+       "hugonisgrotiian06grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1830",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "hugonisgrotiian07grotgoog",
+      "url": "https://archive.org/details/hugonisgrotiian07grotgoog",
+      "files": [
+       "hugonisgrotiian07grotgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Hugonis Grotii Annotationes in Novum Testamentum. Emendatius ed. [by P. Hofstede de Groot].",
+       "date": "1828",
+       "creator": "Hugo Grotius",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 237658,
+   "verified_loci": [
+    "Gal 1:12, the annotation — 'Non hoc me Gamaliel docuit' (text/hugonisgrotiian07grotgoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Grotius' Annotationes on the New Testament, the Groningen edition.",
+   "data": "https://www.alexanarch.org/data/corpora/grotius-annotationes-nt-1826-1834/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/28",
+   "corpus": "a-lapide-commentaria-epistolae-1866",
+   "edition": "Commentaria in scripturam sacram, v.18 (1866); Commentaria in scripturam sacram, v.19 (1866); Commentaria in scripturam sacram, v.20 (1866) — the Archive's text layers",
+   "license": {
+    "payload": "Cornelius a Lapide (d. 1637); the printing(s) of 1866. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentariainscr18lapi",
+      "url": "https://archive.org/details/commentariainscr18lapi",
+      "files": [
+       "commentariainscr18lapi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentaria in scripturam sacram",
+       "date": "1866",
+       "creator": "Lapide, Cornelius Cornelii a, 1567-1637",
+       "volume": "v.18"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "commentariainscr19lapi",
+      "url": "https://archive.org/details/commentariainscr19lapi",
+      "files": [
+       "commentariainscr19lapi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentaria in scripturam sacram",
+       "date": "1866",
+       "creator": "Lapide, Cornelius Cornelii a, 1567-1637",
+       "volume": "v.19"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "commentariainscr20lapi",
+      "url": "https://archive.org/details/commentariainscr20lapi",
+      "files": [
+       "commentariainscr20lapi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentaria in scripturam sacram",
+       "date": "1866",
+       "creator": "Lapide, Cornelius Cornelii a, 1567-1637",
+       "volume": "v.20"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 333469,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "A Lapide on the Pauline and catholic letters (Vivès 1866, vols. 18–20).",
+   "data": "https://www.alexanarch.org/data/corpora/a-lapide-commentaria-epistolae-1866/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/29",
+   "corpus": "bengel-gnomon-1860",
+   "edition": "Gnomon novi testamenti : in quo ex nativa verborum vi simplicitas, profunditas, concinnitas, salubritas sensuum coelestium indicatur (1860) — the Archive's text layers",
+   "license": {
+    "payload": "J. A. Bengel (d. 1752); the printing(s) of 1860. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "gnomonnovitestam00beng_0",
+      "url": "https://archive.org/details/gnomonnovitestam00beng_0",
+      "files": [
+       "gnomonnovitestam00beng_0_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Gnomon novi testamenti : in quo ex nativa verborum vi simplicitas, profunditas, concinnitas, salubritas sensuum coelestium indicatur",
+       "date": "1860",
+       "creator": "Bengel, Johann Albrecht, 1687-1752, author",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc",
+   "lines": 84782,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Bengel's Gnomon Novi Testamenti (1860 edition).",
+   "data": "https://www.alexanarch.org/data/corpora/bengel-gnomon-1860/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/30",
+   "corpus": "winer-galatas-1828",
+   "edition": "Pauli ad Galatas epistola : Graece, perpetua annotatione illustravit.. (1828) — the Archive's text layers",
+   "license": {
+    "payload": "G. B. Winer (d. 1858); the printing(s) of 1828. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "pauliadgalatasep00wine",
+      "url": "https://archive.org/details/pauliadgalatasep00wine",
+      "files": [
+       "pauliadgalatasep00wine_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Pauli ad Galatas epistola : Graece, perpetua annotatione illustravit..",
+       "date": "1828",
+       "creator": "Winer, Georg Benedikt, 1789-1858",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc",
+   "lines": 8037,
+   "verified_loci": [
+    "Gal 1:12, the genitive — 'esse.genitivüm subiecti' (text/pauliadgalatasep00wine.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Winer, Pauli ad Galatas epistola (1828).",
+   "data": "https://www.alexanarch.org/data/corpora/winer-galatas-1828/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/31",
+   "corpus": "rueckert-galater-1833",
+   "edition": "Commentar über den Brief Pauli an die Galater (1833) — the Archive's text layers",
+   "license": {
+    "payload": "L. I. Rückert (d. 1871); the printing(s) of 1833. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentarberden00rcgoog",
+      "url": "https://archive.org/details/commentarberden00rcgoog",
+      "files": [
+       "commentarberden00rcgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentar über den Brief Pauli an die Galater",
+       "date": "1833",
+       "creator": "Leopold Immanuel Rückert",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 18020,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Rückert, Commentar über den Brief Pauli an die Galater (1833).",
+   "data": "https://www.alexanarch.org/data/corpora/rueckert-galater-1833/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/32",
+   "corpus": "usteri-galater-1833",
+   "edition": "Commentar über den Brief Pauli an die Galater : nebst einer Belage, in Beziehung auf Hermann's Programm De Pauli Epistolae ad Galatas tribus primis capitibus, und einigen Excursen (1833) — the Archive's text layers",
+   "license": {
+    "payload": "L. Usteri (d. 1833); the printing(s) of 1833. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentarberdenb00uste",
+      "url": "https://archive.org/details/commentarberdenb00uste",
+      "files": [
+       "commentarberdenb00uste_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentar über den Brief Pauli an die Galater : nebst einer Belage, in Beziehung auf Hermann's Programm De Pauli Epistolae ad Galatas tribus primis capitibus, und einigen Excursen",
+       "date": "1833",
+       "creator": "Usteri, Leonhard, 1799-1833, author",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 11831,
+   "verified_loci": [
+    "Gal 1:12, the genitive — 'ist Genitivus subjectivus' (text/commentarberdenb00uste.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Usteri, Commentar über den Brief Pauli an die Galater (1833).",
+   "data": "https://www.alexanarch.org/data/corpora/usteri-galater-1833/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/33",
+   "corpus": "schott-thessalonicenses-galatas-1834",
+   "edition": "Epistolae Pauli ad Thessalonicenses et Galatas (1834) — the Archive's text layers",
+   "license": {
+    "payload": "H. A. Schott (d. 1835); the printing(s) of 1834. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistolaepaulia00schogoog",
+      "url": "https://archive.org/details/epistolaepaulia00schogoog",
+      "files": [
+       "epistolaepaulia00schogoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Epistolae Pauli ad Thessalonicenses et Galatas",
+       "date": "1834",
+       "creator": "Schott, Heinrich August, 1780-1835",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc",
+   "lines": 28443,
+   "verified_loci": [
+    "Gal 1:12, the genitive — 'atque genit. obiecti, Theodoreto praeeunte' (text/epistolaepaulia00schogoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Schott, Epistolae Pauli ad Thessalonicenses et Galatas (1834).",
+   "data": "https://www.alexanarch.org/data/corpora/schott-thessalonicenses-galatas-1834/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/34",
+   "corpus": "meyer-galater-1841",
+   "edition": "Kritisch-exegetisches Handbuch über den Brief an die Galater. 7 (1841) — the Archive's text layers",
+   "license": {
+    "payload": "H. A. W. Meyer (d. 1873); the printing(s) of 1841. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "10271631bsb",
+      "url": "https://archive.org/details/10271631bsb",
+      "files": [
+       "10271631bsb_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Kritisch-exegetisches Handbuch über den Brief an die Galater. 7",
+       "date": "1841",
+       "creator": "Meyer, Heinrich August Wilhelm",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu, grc",
+   "lines": 13702,
+   "verified_loci": [
+    "Gal 1:12, the genitive — 'nicht Genit. odjecti (Theodoret., Malthies, Schott)' (text/10271631bsb.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Meyer, Kritisch-exegetisches Handbuch über den Brief an die Galater (1841).",
+   "data": "https://www.alexanarch.org/data/corpora/meyer-galater-1841/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/35",
+   "corpus": "windischmann-galater-1843",
+   "edition": "Erklärung des Briefes an die Galater (1843) — the Archive's text layers",
+   "license": {
+    "payload": "F. H. Windischmann (d. 1861); the printing(s) of 1843. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "a614851800winduoft",
+      "url": "https://archive.org/details/a614851800winduoft",
+      "files": [
+       "a614851800winduoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Erklärung des Briefes an die Galater",
+       "date": "1843",
+       "creator": "Windischmann, Friedrich Heinrich Hugo, 1811-1861",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 7446,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Windischmann, Erklärung des Briefes an die Galater (1843).",
+   "data": "https://www.alexanarch.org/data/corpora/windischmann-galater-1843/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/36",
+   "corpus": "bisping-galater-1863",
+   "edition": "Erklärung des zweiten Briefes an die Korinther und des Briefes an die Galater (1863) — the Archive's text layers",
+   "license": {
+    "payload": "A. Bisping (d. 1884); the printing(s) of 1863. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "erklrungdeszwe00bispuoft",
+      "url": "https://archive.org/details/erklrungdeszwe00bispuoft",
+      "files": [
+       "erklrungdeszwe00bispuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Erklärung des zweiten Briefes an die Korinther und des Briefes an die Galater",
+       "date": "1863",
+       "creator": "Bisping, Aug. (August), 1811-1884",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 13987,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Bisping on 2 Corinthians and Galatians (1863).",
+   "data": "https://www.alexanarch.org/data/corpora/bisping-galater-1863/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/37",
+   "corpus": "reithmayr-galater-1865",
+   "edition": "Commentar zum briefe an die galater (1865) — the Archive's text layers",
+   "license": {
+    "payload": "F. X. Reithmayr (d. 1872); the printing(s) of 1865. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentarzumbri00reitgoog",
+      "url": "https://archive.org/details/commentarzumbri00reitgoog",
+      "files": [
+       "commentarzumbri00reitgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentar zum briefe an die galater",
+       "date": "1865",
+       "creator": "Reithmayr, Fr. X",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 23189,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Reithmayr, Commentar zum Briefe an die Galater (1865).",
+   "data": "https://www.alexanarch.org/data/corpora/reithmayr-galater-1865/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/38",
+   "corpus": "ellicott-pauline-1866-1883",
+   "edition": "A critical and grammatical commentary on St. Paul's Epistle to the Galatians : with a revised translation ... (1867); St. Paul's epistle to the Ephesians : with a critical and grammatical commentary, and a revised translation (1868); A critical and grammatical commentary on St. Paul's epistles to the Philippians, Colossians, and to Philemon, with a revised translation (1872); St. Paul's epistles to the Thessalonians : with a critical and grammatical commentary, and a revised translation (1866); The pastoral epistles of St Paul : with a critical and grammatical commentary, and a revised translation (1883) — the Archive's text layers",
+   "license": {
+    "payload": "C. J. Ellicott (d. 1905); the printing(s) of 1866, 1867, 1868, 1872, 1883. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalgrammel00elli",
+      "url": "https://archive.org/details/criticalgrammel00elli",
+      "files": [
+       "criticalgrammel00elli_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and grammatical commentary on St. Paul's Epistle to the Galatians : with a revised translation ...",
+       "date": "1867",
+       "creator": "Ellicott, Charles John, Bp. of Gloucester, 1819-1905",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "stpaulsepistleto01elli",
+      "url": "https://archive.org/details/stpaulsepistleto01elli",
+      "files": [
+       "stpaulsepistleto01elli_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "St. Paul's epistle to the Ephesians : with a critical and grammatical commentary, and a revised translation",
+       "date": "1868",
+       "creator": [
+        "Ellicott, C. J. (Charles John), 1819-1905",
+        "Longmans, Green, Reader, and Dyer",
+        "Massachusetts Bible Society"
+       ],
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalgrammati00elliuoft",
+      "url": "https://archive.org/details/criticalgrammati00elliuoft",
+      "files": [
+       "criticalgrammati00elliuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and grammatical commentary on St. Paul's epistles to the Philippians, Colossians, and to Philemon, with a revised translation",
+       "date": "1872",
+       "creator": "Ellicott, C. J. (Charles John), 1819-1905",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "stpaulsepistles00elliuoft",
+      "url": "https://archive.org/details/stpaulsepistles00elliuoft",
+      "files": [
+       "stpaulsepistles00elliuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "St. Paul's epistles to the Thessalonians : with a critical and grammatical commentary, and a revised translation",
+       "date": "1866",
+       "creator": "Ellicott, C. J. (Charles John), 1819-1905",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "pastoralepistles00elli",
+      "url": "https://archive.org/details/pastoralepistles00elli",
+      "files": [
+       "pastoralepistles00elli_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The pastoral epistles of St Paul : with a critical and grammatical commentary, and a revised translation",
+       "date": "1883",
+       "creator": "Ellicott, C. J. (Charles John), 1819-1905",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 120326,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Ellicott's critical and grammatical commentaries: Galatians, Ephesians, Philippians–Colossians–Philemon, Thessalonians, the Pastorals.",
+   "data": "https://www.alexanarch.org/data/corpora/ellicott-pauline-1866-1883/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/39",
+   "corpus": "lightfoot-pauline-1873-1890",
+   "edition": "Saint Paul's Epistle to the Galatians; a revised text with introd., notes, and dissertations (1890); St. Paul's Epistle to the Philippians; with introduction, notes, and dissertations (1873); Saint Paul's Epistles to the Colossians and to Philemon : a revised text with introductions, notes and dissertations (1879) — the Archive's text layers",
+   "license": {
+    "payload": "J. B. Lightfoot (d. 1889); the printing(s) of 1873, 1879, 1890. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "saintpaulsepistl00lighuoft",
+      "url": "https://archive.org/details/saintpaulsepistl00lighuoft",
+      "files": [
+       "saintpaulsepistl00lighuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Saint Paul's Epistle to the Galatians; a revised text with introd., notes, and dissertations",
+       "date": "1890",
+       "creator": "Lightfoot, Joseph Barber, 1828-1889",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "stpaulsepistleto00lighuoft",
+      "url": "https://archive.org/details/stpaulsepistleto00lighuoft",
+      "files": [
+       "stpaulsepistleto00lighuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "St. Paul's Epistle to the Philippians; with introduction, notes, and dissertations",
+       "date": "1873",
+       "creator": "Lightfoot, Joseph Barber, 1828-1889",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "a590776900lighuoft",
+      "url": "https://archive.org/details/a590776900lighuoft",
+      "files": [
+       "a590776900lighuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Saint Paul's Epistles to the Colossians and to Philemon : a revised text with introductions, notes and dissertations",
+       "date": "1879",
+       "creator": "Lightfoot, Joseph Barber, 1828-1889",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 114922,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Lightfoot on Galatians, Philippians, Colossians and Philemon.",
+   "data": "https://www.alexanarch.org/data/corpora/lightfoot-pauline-1873-1890/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/40",
+   "corpus": "eadie-greek-text-1859-1883",
+   "edition": "Commentary on the Greek text of the epistle of Paul to the Galatians (1869); A commentary on the Greek text of the Epistle of Paul to the Ephesians (1883); A commentary on the Greek text of the Epistle of Paul to the Philippians .. (1859); A commentary on the Greek text of the Epistles of Paul to the Thessalonians (1877) — the Archive's text layers",
+   "license": {
+    "payload": "John Eadie (d. 1876); the printing(s) of 1859, 1869, 1877, 1883. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentaryontheg00eadiuoft",
+      "url": "https://archive.org/details/commentaryontheg00eadiuoft",
+      "files": [
+       "commentaryontheg00eadiuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentary on the Greek text of the epistle of Paul to the Galatians",
+       "date": "1869",
+       "creator": "Eadie, John, 1810-1876",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "acommentaryonthe00eadiuoft",
+      "url": "https://archive.org/details/acommentaryonthe00eadiuoft",
+      "files": [
+       "acommentaryonthe00eadiuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A commentary on the Greek text of the Epistle of Paul to the Ephesians",
+       "date": "1883",
+       "creator": "Eadie, John, 1810-1876",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "commentaryongreekphil00eadi",
+      "url": "https://archive.org/details/commentaryongreekphil00eadi",
+      "files": [
+       "commentaryongreekphil00eadi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A commentary on the Greek text of the Epistle of Paul to the Philippians ..",
+       "date": "1859",
+       "creator": "Eadie, John, 1810-1876",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "commentaryongree1877eadi",
+      "url": "https://archive.org/details/commentaryongree1877eadi",
+      "files": [
+       "commentaryongree1877eadi_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A commentary on the Greek text of the Epistles of Paul to the Thessalonians",
+       "date": "1877",
+       "creator": [
+        "Eadie, John, 1810-1876",
+        "Young, William. d. 1907"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 94788,
+   "verified_loci": [
+    "Gal 1:12, the genitive — 'the genitive being that of author' (text/commentaryontheg00eadiuoft.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Eadie on the Greek text of Galatians, Ephesians, Philippians and Thessalonians.",
+   "data": "https://www.alexanarch.org/data/corpora/eadie-greek-text-1859-1883/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/41",
+   "corpus": "jowett-epistles-1859",
+   "edition": "The Epistles of St. Paul to the Thessalonians, Galatians, Romans : with critical notes and dissertations, 1 (1859) — the Archive's text layers",
+   "license": {
+    "payload": "Benjamin Jowett (d. 1893); the printing(s) of 1859. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistlesofstpaul01joweuoft",
+      "url": "https://archive.org/details/epistlesofstpaul01joweuoft",
+      "files": [
+       "epistlesofstpaul01joweuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistles of St. Paul to the Thessalonians, Galatians, Romans : with critical notes and dissertations",
+       "date": "1859",
+       "creator": "Jowett, Benjamin, 1817-1893",
+       "volume": "1"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 39931,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Jowett, The Epistles of St. Paul to the Thessalonians, Galatians, Romans (1859), vol. 1.",
+   "data": "https://www.alexanarch.org/data/corpora/jowett-epistles-1859/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/42",
+   "corpus": "alford-greek-testament",
+   "edition": "The Greek Testament : with a critically revised text, a digest of various readings, marginal references to verbal and idiomatic usage, prolegomena, and a critical and exegetical commentary : for the use of theological students and ministers, 2 (1856); The Greek Testament : with a critically revised text, a digest of various readings, marginal references to verbal and idiomatic usage, prolegomena, and a critical and exegetical commentary : for the use of theological students and ministers, 3 (1856); The Greek Testament : with a critically revised text : a digest of various readings : marginal references to verbal and idiomatic usage : prolegomena : and a critical and exegetical commentary, 4 (1874) — the Archive's text layers",
+   "license": {
+    "payload": "Henry Alford (d. 1871); the printing(s) of 1856, 1874. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "greektestamentwi02alfo",
+      "url": "https://archive.org/details/greektestamentwi02alfo",
+      "files": [
+       "greektestamentwi02alfo_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Greek Testament : with a critically revised text, a digest of various readings, marginal references to verbal and idiomatic usage, prolegomena, and a critical and exegetical commentary : for the use of theological students and ministers",
+       "date": "1856",
+       "creator": "Alford, Henry, 1810-1871",
+       "volume": "2"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "greektestamentwi03alfo",
+      "url": "https://archive.org/details/greektestamentwi03alfo",
+      "files": [
+       "greektestamentwi03alfo_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Greek Testament : with a critically revised text, a digest of various readings, marginal references to verbal and idiomatic usage, prolegomena, and a critical and exegetical commentary : for the use of theological students and ministers",
+       "date": "1856",
+       "creator": "Alford, Henry, 1810-1871",
+       "volume": "3"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "greektestamentwi04alfo",
+      "url": "https://archive.org/details/greektestamentwi04alfo",
+      "files": [
+       "greektestamentwi04alfo_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Greek Testament : with a critically revised text : a digest of various readings : marginal references to verbal and idiomatic usage : prolegomena : and a critical and exegetical commentary",
+       "date": "1874",
+       "creator": "Alford, Henry, 1810-1871",
+       "volume": "4"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 321565,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Alford's Greek Testament, vols. 2–4 (Acts to Revelation).",
+   "data": "https://www.alexanarch.org/data/corpora/alford-greek-testament/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/43",
+   "corpus": "zoeckler-paulusbriefe-1887",
+   "edition": "Die Briefe Pauli an die Thessalonicher, Galater, Korinther und Römer (1887) — the Archive's text layers",
+   "license": {
+    "payload": "O. Zöckler (d. 1906); the printing(s) of 1887. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "diebriefepaulidi00zckl",
+      "url": "https://archive.org/details/diebriefepaulidi00zckl",
+      "files": [
+       "diebriefepaulidi00zckl_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Die Briefe Pauli an die Thessalonicher, Galater, Korinther und Römer",
+       "date": "1887",
+       "creator": "Zöckler, Otto, 1833-1906",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 42094,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Zöckler, Die Briefe Pauli an die Thessalonicher, Galater, Korinther und Römer (1887).",
+   "data": "https://www.alexanarch.org/data/corpora/zoeckler-paulusbriefe-1887/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/44",
+   "corpus": "lipsius-galater-1891",
+   "edition": "Briefe an die Galater, Römer, Philipper, v.2 (1892) — the Archive's text layers",
+   "license": {
+    "payload": "R. A. Lipsius (d. 1892); the printing(s) of 1892. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "briefediegalater02lips",
+      "url": "https://archive.org/details/briefediegalater02lips",
+      "files": [
+       "briefediegalater02lips_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Briefe an die Galater, Römer, Philipper",
+       "date": "1892",
+       "creator": "Lipsius, Richard Adelbert, 1830-1892",
+       "volume": "v.2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 15260,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Lipsius, Briefe an die Galater, Römer, Philipper (Hand-Commentar, 1891).",
+   "data": "https://www.alexanarch.org/data/corpora/lipsius-galater-1891/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/45",
+   "corpus": "sieffert-galater-1899",
+   "edition": "Der Brief an die Galater : von der 6. Aufl. an neu bearb. .. (1899) — the Archive's text layers",
+   "license": {
+    "payload": "F. Sieffert (d. 1911), in Meyer's commentary; the printing(s) of 1899. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "derbriefdiegalat00sief",
+      "url": "https://archive.org/details/derbriefdiegalat00sief",
+      "files": [
+       "derbriefdiegalat00sief_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Brief an die Galater : von der 6. Aufl. an neu bearb. ..",
+       "date": "1899",
+       "creator": "Sieffert, Friedrich, 1843-1911",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu, grc",
+   "lines": 20631,
+   "verified_loci": [
+    "Gal 1:12, the genitive, with Apk 1:1 — 'als gen. obj. zu erklären (Theodoret, Matthies, Schott' (text/derbriefdiegalat00sief.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Sieffert, Der Brief an die Galater (Meyer's Kritisch-exegetischer Kommentar, 1899).",
+   "data": "https://www.alexanarch.org/data/corpora/sieffert-galater-1899/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/46",
+   "corpus": "perowne-galatians-1890",
+   "edition": "The Epistle to the Galatians; with introduction and notes (1890) — the Archive's text layers",
+   "license": {
+    "payload": "E. H. Perowne (d. 1906); the printing(s) of 1890. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistletogalatia00perouoft",
+      "url": "https://archive.org/details/epistletogalatia00perouoft",
+      "files": [
+       "epistletogalatia00perouoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle to the Galatians; with introduction and notes",
+       "date": "1890",
+       "creator": "Perowne, Edward Henry, d. 1906",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 7628,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Perowne, The Epistle to the Galatians (1890).",
+   "data": "https://www.alexanarch.org/data/corpora/perowne-galatians-1890/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/47",
+   "corpus": "findlay-galatians-1893",
+   "edition": "The Epistle to the Galatians, v.48 (1893) — the Archive's text layers",
+   "license": {
+    "payload": "G. G. Findlay (d. 1919); the printing(s) of 1893. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistletogalatia48find",
+      "url": "https://archive.org/details/epistletogalatia48find",
+      "files": [
+       "epistletogalatia48find_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle to the Galatians",
+       "date": "1893",
+       "creator": "Findlay, George Gillanders, 1848-1919",
+       "volume": "v.48"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 17875,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Findlay, The Epistle to the Galatians (The Expositor's Bible, 1893).",
+   "data": "https://www.alexanarch.org/data/corpora/findlay-galatians-1893/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/48",
+   "corpus": "ramsay-galatians-1900",
+   "edition": "A historical commentary on St. Paul's Epistle to the Galatians (1900) — the Archive's text layers",
+   "license": {
+    "payload": "W. M. Ramsay (d. 1939); the printing(s) of 1900. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "historicalcommen00rams",
+      "url": "https://archive.org/details/historicalcommen00rams",
+      "files": [
+       "historicalcommen00rams_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A historical commentary on St. Paul's Epistle to the Galatians",
+       "date": "1900",
+       "creator": "Ramsay, William Mitchell, Sir, 1851-1939",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 19040,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Ramsay, A Historical Commentary on St. Paul's Epistle to the Galatians (1900).",
+   "data": "https://www.alexanarch.org/data/corpora/ramsay-galatians-1900/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/49",
+   "corpus": "beet-galatians-1903",
+   "edition": "A commentary on St. Paul's Epistle to the Galatians (1903) — the Archive's text layers",
+   "license": {
+    "payload": "J. A. Beet (d. 1924); the printing(s) of 1903. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "acommentaryonst05beetgoog",
+      "url": "https://archive.org/details/acommentaryonst05beetgoog",
+      "files": [
+       "acommentaryonst05beetgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A commentary on St. Paul's Epistle to the Galatians",
+       "date": "1903",
+       "creator": "Joseph Agar Beet",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 16359,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Beet, A Commentary on St. Paul's Epistle to the Galatians (1903).",
+   "data": "https://www.alexanarch.org/data/corpora/beet-galatians-1903/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/50",
+   "corpus": "zahn-kommentar-1907-1922",
+   "edition": "Der Brief des Paulus an die Galater (1907); Der Brief des Paulus an die Galater;, 09 (1922); Der Brief des Paulus an die Römer (1910) — the Archive's text layers",
+   "license": {
+    "payload": "Theodor Zahn (d. 1933); the printing(s) of 1907, 1910, 1922. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "derbriefdespaul00zahngoog",
+      "url": "https://archive.org/details/derbriefdespaul00zahngoog",
+      "files": [
+       "derbriefdespaul00zahngoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Brief des Paulus an die Galater",
+       "date": "1907",
+       "creator": "Theodor Zahn",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "derbriefdespaulu09zahnuoft",
+      "url": "https://archive.org/details/derbriefdespaulu09zahnuoft",
+      "files": [
+       "derbriefdespaulu09zahnuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Brief des Paulus an die Galater;",
+       "date": "1922",
+       "creator": "Zahn, Theodor, 1838-1933",
+       "volume": "09"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "derbriefdespaulu00zahnuoft",
+      "url": "https://archive.org/details/derbriefdespaulu00zahnuoft",
+      "files": [
+       "derbriefdespaulu00zahnuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Brief des Paulus an die Römer",
+       "date": "1910",
+       "creator": "Zahn, Theodor, 1838-1933",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 69961,
+   "verified_loci": [
+    "Gal 1:12, the comment — 'eine Selbstoffenbarung Christi das Ev bekommen habe' (text/derbriefdespaul00zahngoog.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Zahn on Galatians (1907, 1922) and Romans (1910).",
+   "data": "https://www.alexanarch.org/data/corpora/zahn-kommentar-1907-1922/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/51",
+   "corpus": "bacon-galatians-1909",
+   "edition": "Commentary on the Epistle of Paul to the Galatians (1909) — the Archive's text layers",
+   "license": {
+    "payload": "B. W. Bacon (d. 1932); the printing(s) of 1909. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentaryonepis00baco",
+      "url": "https://archive.org/details/commentaryonepis00baco",
+      "files": [
+       "commentaryonepis00baco_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentary on the Epistle of Paul to the Galatians",
+       "date": "1909",
+       "creator": "Bacon, Benjamin Wisner, 1860-1932",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 7351,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Bacon, Commentary on the Epistle of Paul to the Galatians (1909).",
+   "data": "https://www.alexanarch.org/data/corpora/bacon-galatians-1909/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/52",
+   "corpus": "koehler-galater-1910",
+   "edition": "Der Brief Pauli an die Galater (1910) — the Archive's text layers",
+   "license": {
+    "payload": "A. Köhler; the printing(s) of 1910. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "derbriefpaulidie00koeh",
+      "url": "https://archive.org/details/derbriefpaulidie00koeh",
+      "files": [
+       "derbriefpaulidie00koeh_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Brief Pauli an die Galater",
+       "date": "1910",
+       "creator": "Koehler, John Philipp, 1859-1951. [from old catalog]",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 6496,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Köhler, Der Brief Pauli an die Galater (1910).",
+   "data": "https://www.alexanarch.org/data/corpora/koehler-galater-1910/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/53",
+   "corpus": "burton-galatians-icc-1920",
+   "edition": "A critical and exegetical commentary on the Epistle to the Galatians, 35 (1920) — the Archive's text layers",
+   "license": {
+    "payload": "E. D. Burton (d. 1925); the printing(s) of 1920. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic0035burt",
+      "url": "https://archive.org/details/criticalexegetic0035burt",
+      "files": [
+       "criticalexegetic0035burt_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Epistle to the Galatians",
+       "date": "1920",
+       "creator": "Burton, Ernest DeWitt, 1856-1925",
+       "volume": "35"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 34132,
+   "verified_loci": [
+    "Gal 1:12, the comment — 'but of a personal experience' (text/criticalexegetic0035burt.ocr.txt)"
+   ],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Burton, A Critical and Exegetical Commentary on the Epistle to the Galatians (ICC, 1920).",
+   "data": "https://www.alexanarch.org/data/corpora/burton-galatians-icc-1920/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/54",
+   "corpus": "icc-epistles-1895-1924",
+   "edition": "A critical and exegetical commentary on the Epistle to the Romans (1902); A critical and exegetical commentary on the first epistle of St. Paul to the Corinthians (1911); A critical and exegetical commentary on the Second Epistle of St. Paul to the Corinthians (1915); A critical and exegetical commentary on the Epistles to the Philippians and to Philemon ([190); A critical and exegetical commentary on the Pastoral epistles (I & II Timothy and Titus) (1924); A critical and exegetical commentary on the Epistle of St. James (1916); A critical and exegetical commentary on the epistles of St. Peter and St. Jude (1903); A Critical And Exegetical Commentary On The Johannine Epistles (1912); A critical and exegetical commentary on the Epistle to the Hebrews (1924) — the Archive's text layers",
+   "license": {
+    "payload": "the International Critical Commentary; the printing(s) of 1902, 1903, 1911, 1912, 1915, 1916, 1924, [190. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic00sanduoft",
+      "url": "https://archive.org/details/criticalexegetic00sanduoft",
+      "files": [
+       "criticalexegetic00sanduoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Epistle to the Romans",
+       "date": "1902",
+       "creator": [
+        "Sanday, W. (William), 1843-1920",
+        "Headlam, Arthur C. (Arthur Cayley), 1862-1947"
+       ],
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic33robeuoft",
+      "url": "https://archive.org/details/criticalexegetic33robeuoft",
+      "files": [
+       "criticalexegetic33robeuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the first epistle of St. Paul to the Corinthians",
+       "date": "1911",
+       "creator": [
+        "Robertson, Archibald, 1853-1931",
+        "Plummer, Alfred, 1841-1926"
+       ],
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexesecep00plumuoft",
+      "url": "https://archive.org/details/criticalexesecep00plumuoft",
+      "files": [
+       "criticalexesecep00plumuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Second Epistle of St. Paul to the Corinthians",
+       "date": "1915",
+       "creator": "Plummer, Alfred, 1841-1926",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic00vincuoft",
+      "url": "https://archive.org/details/criticalexegetic00vincuoft",
+      "files": [
+       "criticalexegetic00vincuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Epistles to the Philippians and to Philemon",
+       "date": "[1902]",
+       "creator": "Vincent, Marvin Richardson, 1834-1922",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic39lockuoft",
+      "url": "https://archive.org/details/criticalexegetic39lockuoft",
+      "files": [
+       "criticalexegetic39lockuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Pastoral epistles (I & II Timothy and Titus)",
+       "date": "1924",
+       "creator": "Lock, Walter, 1846-1933",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "acriticalandexeg00ropeuoft",
+      "url": "https://archive.org/details/acriticalandexeg00ropeuoft",
+      "files": [
+       "acriticalandexeg00ropeuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Epistle of St. James",
+       "date": "1916",
+       "creator": "Ropes, James Hardy, 1866-1933",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic00bigguoft",
+      "url": "https://archive.org/details/criticalexegetic00bigguoft",
+      "files": [
+       "criticalexegetic00bigguoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the epistles of St. Peter and St. Jude",
+       "date": "1903",
+       "creator": "Bigg, Charles, 1840-1908",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "in.ernet.dli.2015.150804",
+      "url": "https://archive.org/details/in.ernet.dli.2015.150804",
+      "files": [
+       "2015.150804.A-Critical-And-Exegetical-Commentary-On-The-Johannine-Epistles_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A Critical And Exegetical Commentary On The Johannine Epistles",
+       "date": "1912",
+       "creator": "A. E. Brooke",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "criticalexegetic40moffuoft",
+      "url": "https://archive.org/details/criticalexegetic40moffuoft",
+      "files": [
+       "criticalexegetic40moffuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "A critical and exegetical commentary on the Epistle to the Hebrews",
+       "date": "1924",
+       "creator": "Moffatt, James, 1870-1944",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng",
+   "lines": 211036,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "The ICC on the other letters: Romans (Sanday–Headlam), 1 Corinthians (Robertson–Plummer), 2 Corinthians (Plummer), Philippians–Philemon (Vincent), the Pastorals (Lock), James (Ropes), Peter–Jude (Bigg), the Johannine letters (Brooke), Hebrews (Moffatt).",
+   "data": "https://www.alexanarch.org/data/corpora/icc-epistles-1895-1924/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/55",
+   "corpus": "westcott-hebrews-john-1886-1892",
+   "edition": "The Epistle to the Hebrews : the Greek text with notes and essays (1892); The Epistles of St. John: the Greek text, with notes and essays (1886) — the Archive's text layers",
+   "license": {
+    "payload": "B. F. Westcott (d. 1901); the printing(s) of 1886, 1892. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistletohebrew00westgoog",
+      "url": "https://archive.org/details/epistletohebrew00westgoog",
+      "files": [
+       "epistletohebrew00westgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle to the Hebrews : the Greek text with notes and essays",
+       "date": "1892",
+       "creator": "Brooke Foss Westcott",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "epistlesofstjohn00westuoft",
+      "url": "https://archive.org/details/epistlesofstjohn00westuoft",
+      "files": [
+       "epistlesofstjohn00westuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistles of St. John: the Greek text, with notes and essays",
+       "date": "1886",
+       "creator": "Westcott, Brooke Foss, 1825-1901",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 98649,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Westcott on Hebrews (1892) and the Epistles of St. John (1886).",
+   "data": "https://www.alexanarch.org/data/corpora/westcott-hebrews-john-1886-1892/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/56",
+   "corpus": "mayor-james-jude-1892-1907",
+   "edition": "The Epistle of St. James : the Greek text with introduction, notes and comments (1892); The Epistle of St. Jude and the Second epistle of St. Peter (1907) — the Archive's text layers",
+   "license": {
+    "payload": "J. B. Mayor (d. 1916); the printing(s) of 1892, 1907. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "epistleofstjames00mayo",
+      "url": "https://archive.org/details/epistleofstjames00mayo",
+      "files": [
+       "epistleofstjames00mayo_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle of St. James : the Greek text with introduction, notes and comments",
+       "date": "1892",
+       "creator": "Mayor, Joseph B. (Joseph Bickersteth), 1828-1911",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "cu31924029294984",
+      "url": "https://archive.org/details/cu31924029294984",
+      "files": [
+       "cu31924029294984_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle of St. Jude and the Second epistle of St. Peter",
+       "date": "1907",
+       "creator": "Mayor, Joseph B. (Joseph Bickersteth), 1828-1916",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 54219,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Mayor on James (1892) and on Jude and 2 Peter (1907).",
+   "data": "https://www.alexanarch.org/data/corpora/mayor-james-jude-1892-1907/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/57",
+   "corpus": "hort-peter-james-1898-1909",
+   "edition": "The First Epistle of St. Peter, I. 1-II. 17; the Greek text with introductory lecture, commentary, and additional notes (1898); The Epistle of St. James : the Greek text with introduction, commentary as far as chapter IV, verse 7, and additional notes (1909) — the Archive's text layers",
+   "license": {
+    "payload": "F. J. A. Hort (d. 1892); the printing(s) of 1898, 1909. Every volume was published before 1931 and is public domain in the United States; outside the United States the author's term may run longer. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "firstepistleofst00hortuoft",
+      "url": "https://archive.org/details/firstepistleofst00hortuoft",
+      "files": [
+       "firstepistleofst00hortuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The First Epistle of St. Peter, I. 1-II. 17; the Greek text with introductory lecture, commentary, and additional notes",
+       "date": "1898",
+       "creator": "Hort, Fenton John Anthony, 1828-1892",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "epistleofstjames00hortuoft",
+      "url": "https://archive.org/details/epistleofstjames00hortuoft",
+      "files": [
+       "epistleofstjames00hortuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Epistle of St. James : the Greek text with introduction, commentary as far as chapter IV, verse 7, and additional notes",
+       "date": "1909",
+       "creator": "Hort, Fenton John Anthony, 1828-1892",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 35958,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Hort on 1 Peter 1:1–2:17 (1898) and James (1909).",
+   "data": "https://www.alexanarch.org/data/corpora/hort-peter-james-1898-1909/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/58",
+   "corpus": "godet-romains-1879",
+   "edition": "Commentaire sur l'Épitre aux Romains (1880) — the Archive's text layers",
+   "license": {
+    "payload": "F. Godet (d. 1900); the printing(s) of 1880. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "commentairesurl03godegoog",
+      "url": "https://archive.org/details/commentairesurl03godegoog",
+      "files": [
+       "commentairesurl03godegoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Commentaire sur l'Épitre aux Romains",
+       "date": "1880",
+       "creator": "Godet, Frédéric Louis, 1812-1900",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "fra",
+   "lines": 24617,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Godet, Commentaire sur l'Épître aux Romains.",
+   "data": "https://www.alexanarch.org/data/corpora/godet-romains-1879/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/59",
+   "corpus": "tholuck-roemer-1856",
+   "edition": "Kommentar zum Briefe Pauli an die Römer. Neue Ausarbeitung. 5e, ausgearbeitete Ausg (1856) — the Archive's text layers",
+   "license": {
+    "payload": "A. Tholuck (d. 1877); the printing(s) of 1856. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "kommentarzumbri01tholgoog",
+      "url": "https://archive.org/details/kommentarzumbri01tholgoog",
+      "files": [
+       "kommentarzumbri01tholgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Kommentar zum Briefe Pauli an die Römer. Neue Ausarbeitung. 5e, ausgearbeitete Ausg",
+       "date": "1856",
+       "creator": "Friedrich August G . Tholuck",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 34057,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Tholuck, Kommentar zum Briefe Pauli an die Römer (1856).",
+   "data": "https://www.alexanarch.org/data/corpora/tholuck-roemer-1856/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/60",
+   "corpus": "huther-petrus-judas-1859",
+   "edition": "Kritisch exegetisches Handbuch über den 1. Brief des Petrus, den Brief des Judas und den 2 ... (1859) — the Archive's text layers",
+   "license": {
+    "payload": "J. E. Huther (d. 1880); the printing(s) of 1859. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "kritischexegeti01huthgoog",
+      "url": "https://archive.org/details/kritischexegeti01huthgoog",
+      "files": [
+       "kritischexegeti01huthgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Kritisch exegetisches Handbuch über den 1. Brief des Petrus, den Brief des Judas und den 2 ...",
+       "date": "1859",
+       "creator": "Johann Eduard Huther",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 17983,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "Huther, on 1 Peter, Jude and 2 Peter (Meyer's commentary, 1859).",
+   "data": "https://www.alexanarch.org/data/corpora/huther-petrus-judas-1859/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-45/61",
+   "corpus": "weiss-johannesbriefe-1888",
+   "edition": "Kritisch exegetisches Handbuch über die drei Briefe des Apostel Johannes (1888) — the Archive's text layers",
+   "license": {
+    "payload": "B. Weiss (d. 1918); the printing(s) of 1888. Public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "kritischexegetis00weis",
+      "url": "https://archive.org/details/kritischexegetis00weis",
+      "files": [
+       "kritischexegetis00weis_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Kritisch exegetisches Handbuch über die drei Briefe des Apostel Johannes",
+       "date": "1888",
+       "creator": "Weiss, Bernhard, 1827-1918",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 11338,
+   "verified_loci": [],
+   "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+   "scope": "B. Weiss, on the three letters of John (Meyer's commentary, 1888).",
+   "data": "https://www.alexanarch.org/data/corpora/weiss-johannesbriefe-1888/",
+   "axn": null
   }
  ],
- "count": 322
+ "count": 383
 }

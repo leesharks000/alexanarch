@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """EA-CORPORA-45, the epistolary reception and commentary corpus: build the seats.
 
-    python3 -I build_seats45.py <stage-dir> <seats-dir>
+    python3 -I build_seats45.py <stage-dir> <seats-dir> [corpus ...]
 
 <stage-dir> holds the Internet Archive text layers as fetched, one folder per identifier, each file saved as
 <id>/<id>_djvu.txt (from https://archive.org/download/<id>/<file>, where <file> is the item's _djvu.txt as named in
@@ -159,8 +159,11 @@ def seat(n, name, language, author, idents, scope):
         print("   MISSING", missing)
 
 
+ONLY = sys.argv[3:]  # optional: build only the named corpora
 for line in (H / "seats45.tsv").read_text(encoding="utf-8").splitlines():
     if not line.strip():
         continue
     n, name, language, author, ids, scope = line.split("|")
+    if ONLY and name not in ONLY:
+        continue
     seat(int(n), name, language, author, ids.split(), scope)
