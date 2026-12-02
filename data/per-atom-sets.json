@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 615,
- "with_atom_set": 611,
+ "count": 616,
+ "with_atom_set": 612,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -199778,6 +199778,270 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-01",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-01"
+  },
+  {
+   "id": "TGT-dep-1823-erasing-the-reader",
+   "name": "Erasing the Reader: How to Write Paul from Revelation (EA-REVFIRST-PAUL-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); philological demonstration': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1823,
+     "title_quote": "Erasing the Reader: How to Write Paul from Revelation (EA-REVFIRST-PAUL-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Erasing the Reader",
+      "Erasing the Reader: How to Write Paul from Revelation (EA-REVFIRST-PAUL-01)",
+      "EA-REVFIRST-PAUL-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Erasing the Reader: How to Write Paul from Revelation (EA-REVFIRST-PAUL-01)",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-02",
+      "2 December 2026",
+      "December 2, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-02",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A reader of Gal 1:12 before the modern period who takes ἀποκάλυψις Ἰησοῦ Χριστοῦ to name the book (the reception claim is over the readers read); a seated text outside the New Testament that carries the greeting χάρις ὑμῖν καὶ εἰρήνη or the closing grace; a control letter whose frame scores with the nine on the fourteen elements of Rev 1:4–6 and 22:21; a configuration instrument that finds Galatians' bands of Revelation no denser than the same reader's bands in a control letter; or a blind second generation of Galatians from Revelation whose sourced verses do not overlap the first's above chan",
+     "evidence": [
+      {
+       "record_quote": "A reader of Gal 1:12 before the modern period who takes ἀποκάλυψις Ἰησοῦ Χριστοῦ to name the book (the reception claim is over the readers read); a seated text outside the New Testament that carries the greeting χάρις ὑμῖν καὶ εἰρήνη or the closing grace; a",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); philological demonstration",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); philological demonstration",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1822",
+      "EA-CORPORA-45",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1820",
+      "He Was Seen",
+      "#1819",
+      "Parallelomania Is Reefer Madness",
+      "#1821",
+      "Be Passersby",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "How to Write Matthew from Revelation (#1812), EA-CORPORA-45 (#1822), And the Last Shall Be First (#1755), He Was Seen (#1820), Parallelomania Is Reefer Madness (#1819), Be Passersby (#1821), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "#1822",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "#1820",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "#1819",
+       "locus": "data/registry.json #1823"
+      },
+      {
+       "record_quote": "#1821",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1823",
+      "AXN:0DC4",
+      "deposit 1823",
+      "0DC4"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DC4.PHILOLOGICAL.💧🫵🎹♆🕑🌀",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1823"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1823 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-02",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-02"
   }
  ],
  "entity_pass": {
@@ -200299,6 +200563,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1821-be-passersby"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-02",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1823-erasing-the-reader"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
