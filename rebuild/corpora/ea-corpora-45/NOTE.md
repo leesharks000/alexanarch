@@ -1,54 +1,70 @@
 # EA-CORPORA-45 — the epistolary reception and commentary corpus
 
-Assembled at the operator's words of 2026-12-02: at 10:09 EST, "i think we probably need to gather and seat an epistolary reception & commentary ea-corpora", and at 10:12, "lets begin". Research occasion: *Erasing the Reader: How to Write Paul from Revelation* (revelationfirst.com, `unfolding/notebook/work/paul/PAUL-WORKING.md`, P23). The first question is Gal 1:12.
+Assembled at the operator's words of 2026-12-02 (EST):
+- 10:09: "i think we probably need to gather and seat an epistolary reception & commentary ea-corpora";
+- 10:12: "lets begin";
+- 10:36: "lets look for more commentaries, and on the other epistles as well - this should be a solid sweep, and contemporary and 19th cent material too where available".
 
-It is assembled, not seated and not deposited. The seat folders are built into a staging folder. They go to `data/corpora/` when the operator says seat. After that come the index, the EA-CORPORA-45 deposit and the shelf (scripts/seat_corpus_postflight.py).
+Research occasion: *Erasing the Reader: How to Write Paul from Revelation* (revelationfirst.com, `unfolding/notebook/work/paul/PAUL-WORKING.md`, P23–P24).
 
-## The first draw: six seats
+The corpus is assembled, not seated and not deposited. It holds sixty-one seats and 111 volumes. The seat folders are built into a staging folder. They go to `data/corpora/` when the operator says seat. After that come the index, the EA-CORPORA-45 deposit and the shelf (scripts/seat_corpus_postflight.py).
 
-The draw is done in this order:
-1. Fetch the Internet Archive text layers, one folder per identifier: `https://archive.org/download/<id>/<id>_djvu.txt`.
-2. Run `build_seats45.py <stage> <seats-dir>`.
+## Files
 
-| Seat | Corpus | Identifier(s) |
-|---|---|---|
-| 45/01 | chrysostom-pauline-migne-pg61 | patrologiae_cursus_completus_gr_vol_061 |
-| 45/02 | theodoret-pauline-migne-pg82 | patrologiae_cursus_completus_gr_vol_082 |
-| 45/03 | jerome-commentarii-migne-pl26 | sanctieusebiihie07jero (PL 26, the 1865 printing) |
-| 45/04 | victorinus-pauline-migne-pl8 | patrologiae_cursus_completus_lat_vol_008 |
-| 45/05 | ambrosiaster-pauline-migne-pl17 | patrologiae_cursus_completus_lat_vol_017 |
-| 45/06 | theodore-mopsuestia-pauline-swete-1880 | theodoriepiscopi0001hbsw, theodoriepiscopi0002hbsw |
+| File | What it is |
+|---|---|
+| `seats45.tsv` | The seat table: number, corpus, language, author, Archive identifiers, scope |
+| `ia-metadata.json` | The Archive's catalogue record of every identifier, fetched in session (title, date, creator, volume, and the name of its `_djvu.txt`) |
+| `build_seats45.py <stage> <seats-dir>` | Builds every seat from the text layers. The stage holds `<id>/<id>_djvu.txt`, fetched from `https://archive.org/download/<id>/<djvu name>`. The builder verifies the loci it carries: Gal 1:12 in twenty seats |
 
-The builder verified every locus it was given: Gal 1:12, lemma and comment, in each seat.
+## Coverage
 
-## Found and not yet seated
+The corpus covers the Pauline and catholic letters across seven periods:
+- **The Greek fathers and Byzantines:** Chrysostom, Theodoret, Oecumenius, Theophylact, and Cramer's catenae.
+- **The Latin fathers:** Victorinus, Ambrosiaster, Jerome, Pelagius, Augustine, and Theodore in Latin.
+- **The Latin middle ages:** Bede, Sedulius, Hrabanus, the Glossa ordinaria, Haymo, Lanfranc, Bruno, Hervaeus and Lombard.
+- **The Reformation and after:** Luther (WA 2, 40.1–2), Calvin, Beza 1588, Estius, Grotius, a Lapide and Bengel.
+- **The German nineteenth century:**
+  - on Galatians: Winer, Rückert, Usteri, Schott, Meyer 1841, Windischmann, Bisping, Reithmayr, Zöckler, Lipsius and Sieffert;
+  - on the other letters: Tholuck (Romans), Huther (Peter and Jude) and B. Weiss (John's letters).
+- **The English and French nineteenth century:**
+  - on the Pauline letters: Ellicott, Lightfoot, Eadie, Jowett and Alford;
+  - on Hebrews and the catholic letters: Westcott, Mayor and Hort;
+  - on Romans: Godet;
+  - on Galatians: Perowne and Findlay.
+- **To 1930:** Ramsay, Beet, Zahn, Bacon, Köhler, Burton (ICC) and the ICC on the other letters.
 
-**Cramer, *Catenae Graecorum Patrum in Novum Testamentum* (Oxford, 1838–1844).**
-- Vol. VI (Galatians to Thessalonians) has no Greek in any of the Archive's text layers checked (catenaegraecorum06cramuoft, catenaegraecorum0006cram).
-- Its Greek is owed from the Archive's page images, by tesseract with tessdata_best grc, as 38/01's Fraktur was made.
-- Vol. V (catengrcorumpat01cramgoog) has Greek in its text layer. At 1 Cor 15:3 it carries a fragment headed for Cyril that quotes Gal 1:12.
-- Vol. IV (Romans) is catengrcorumpat02cramgoog.
+## Not seated
 
-**Field's Chrysostom (*Interpretatio omnium epistolarum Paulinarum*, Oxford, 1849–1862).** The Archive's text layers have no Greek. PG 61 stands for it here.
+**Translations, where the original is seated or owed:**
+- Meyer in English (criticalexeget09meye);
+- Olshausen, Delitzsch and Lünemann in English;
+- Luther and Calvin in English.
 
-**Searched for and not found** on the Archive under the identifiers tried:
-- Oecumenius (PG 118) and Theophylact (PG 124);
-- Augustine's *Expositio* (PL 35);
-- Pelagius in Souter's edition.
+**No Greek in the Archive's text layer:**
+- Cramer vol. VI (catenaegraecorum06cramuoft, catenaegraecorum0006cram), seated as it is;
+- Field's Chrysostom;
+- the Greek inside the English commentaries (Lightfoot, Eadie, Burton).
+
+The Greek is owed by OCR from the page images (tesseract, tessdata_best grc), as 38/01's Fraktur was made.
+
+**Searched for and not found** under the identifiers tried:
+- John of Damascus on Paul (PG 95);
+- Theophylact on Hebrews (PG 125);
+- Calvini Opera 49–52 (the Tholuck Latin edition stands for them);
+- Aquinas *Super epistolas* (Parma/Vivès volumes not identified);
+- Hilgenfeld, Holsten, Wieseler and Hofmann on Galatians;
+- Lietzmann's Handbuch.
 
 **Not public domain, declared and not pursued:**
+- the contemporary commentaries (after 1930);
 - the CSEL editions of Victorinus (83), Ambrosiaster (81) and Augustine (84);
-- Locher's Teubner Victorinus (1972);
-- Betz, Martyn and Longenecker on Galatians.
+- Locher's Victorinus (1972);
+- Staab's *Pauluskommentare* (1933);
+- Betz, Martyn and Longenecker.
 
-**Already seated, and read with this draw:**
+The one open contemporary item the search found is a Greek reader on Galatians under CC BY-NC-SA. It is not a commentary.
+
+**Already seated elsewhere and read with this corpus:**
 - Erasmus, *Annotationes* 1535 (34/09);
 - the September Testament 1522 (34/08).
-
-**Still to draw:**
-- Luther, Galatians 1535 (WA 40.I);
-- Calvin (CO 50);
-- Bengel, *Gnomon*;
-- Ellicott, Lightfoot, Burton (ICC), Meyer, Zahn and Lietzmann;
-- Aquinas *Super Galatas*;
-- and the same readers on the other letters, as the notebook opens them.

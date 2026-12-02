@@ -1,21 +1,29 @@
 #!/usr/bin/env python3
-"""EA-CORPORA-45, the epistolary reception and commentary corpus: build the seats of the first draw.
+"""EA-CORPORA-45, the epistolary reception and commentary corpus: build the seats.
 
     python3 -I build_seats45.py <stage-dir> <seats-dir>
 
-<stage-dir> holds the Internet Archive text layers as fetched, one folder per identifier
-(https://archive.org/download/<id>/<id>_djvu.txt). <seats-dir> is where the seat folders are written:
-a staging folder while the seating is assembled, data/corpora/ when the operator says seat.
-"""
-import hashlib, json, pathlib, shutil, sys
+<stage-dir> holds the Internet Archive text layers as fetched, one folder per identifier, each file saved as
+<id>/<id>_djvu.txt (from https://archive.org/download/<id>/<file>, where <file> is the item's _djvu.txt as named in
+ia-metadata.json). <seats-dir> is where the seat folders are written: a staging folder while the seating is
+assembled, data/corpora/ when the operator says seat.
 
+seats45.tsv is the table of seats: number | corpus | language | author | identifiers | scope.
+ia-metadata.json is the Archive's catalogue record of each identifier, fetched in session, kept as provenance.
+LOCI below are the places verified in each seat: Gal 1:12, read for Erasing the Reader (P23–P24).
+"""
+import hashlib, json, pathlib, re, shutil, sys
+
+H = pathlib.Path(__file__).resolve().parent
 ST = pathlib.Path(sys.argv[1])
 SEATS = pathlib.Path(sys.argv[2])
+META = json.loads((H / "ia-metadata.json").read_text(encoding="utf-8"))
 TODAY = "2026-12-02"
 TRANSPORT = "in-session fetch (Transport D); No-Double-Draw"
 RULING = ("Lee Sharks, 2026-12-02 10:09 EST: \"i think we probably need to gather and seat an epistolary reception & "
-          "commentary ea-corpora\"; 10:12, \"lets begin\"; the standing rule for originals-library seatings, 2026-10-18: "
-          "\"original language where available always\".")
+          "commentary ea-corpora\"; 10:12, \"lets begin\"; 10:36, \"lets look for more commentaries, and on the other "
+          "epistles as well - this should be a solid sweep, and contemporary and 19th cent material too where available\"; "
+          "the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".")
 RESEARCH = {
     "study": "Erasing the Reader: How to Write Paul from Revelation (revelationfirst.com, unfolding/notebook/work/paul/PAUL-WORKING.md)",
     "for": "the reception of the Pauline and catholic letters in commentary, beginning with Gal 1:12 (δι' ἀποκαλύψεως Ἰησοῦ "
@@ -25,114 +33,134 @@ SPINE = "EA-CORPORA-45 (assembled 2026-12-02, not seated, not deposited)"
 DJVU_NORM = ("The Internet Archive's own text layer (_djvu.txt) as served, under original/<identifier>/, copied to "
              "text/<slug>.ocr.txt with line endings normalized. The scan is held by reference at its Archive URL and not "
              "copied. No text was corrected by hand; the loci keep the OCR's readings.")
-PD = "{} are public domain. The archive asserts no licence over the payload."
 SEAT_REC = "CC-BY-4.0 applies to this seat record only."
+
+LOCI = {  # corpus: [(label, identifier, needle)]
+    "chrysostom-pauline-migne-pg60-63": [
+        ("In epistulam ad Galatas commentarius, the Latin title", "patrologiae_cursus_completus_gr_vol_061", "Commontarius in Epistolam δὰ Galatas"),
+        ("Gal 1:12, the lemma (PG 61:614)", "patrologiae_cursus_completus_gr_vol_061", "θρωπον. Οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρ"),
+        ("Gal 1:12, the comment (PG 61:614)", "patrologiae_cursus_completus_gr_vol_061", "ἀποκαλύψαι τὴν γνῶσιν")],
+    "theodoret-pauline-migne-pg82": [
+        ("Gal 1:12, the lemma", "patrologiae_cursus_completus_gr_vol_082", "Οὐδὲ γὰρ ἐγὼ παρ᾽ ἀνθρώπου παρέλαθον"),
+        ("Gal 1:12, the comment", "patrologiae_cursus_completus_gr_vol_082", "αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεχαλύφθη")],
+    "jerome-commentarii-migne-pl26": [
+        ("The volume's number", "sanctieusebiihie07jero", "TOMUS    XXVL"),
+        ("Gal 1:12, the lemma", "sanctieusebiihie07jero", "ego  ab  homine  acccpi  illud,  ncquc  didici"),
+        ("Gal 1:12, the comment (against Ebion and Photinus)", "sanctieusebiihie07jero", "et  Photini  dogma  conteritur"),
+        ("Gal 1:12, on the word (PL 26:387)", "sanctieusebiihie07jero", "Scripturarum  est,  et  a  nullo  sapientum"),
+        ("Gal 1:12, the editor's note naming John's Apocalypse", "sanctieusebiihie07jero", "relegatum  scripsisse  Apocalypsin")],
+    "victorinus-pauline-migne-pl8": [
+        ("Gal 1:12, the lemma", "patrologiae_cursus_completus_lat_vol_008", "Neque enim ego ab homine excepi"),
+        ("Gal 1:12, the comment", "patrologiae_cursus_completus_lat_vol_008", "ipsarum rerum visio est")],
+    "ambrosiaster-pauline-migne-pl17": [
+        ("Gal 1:12, the lemma", "patrologiae_cursus_completus_lat_vol_017", "neque  enim  ego  ab  hombte"),
+        ("Gal 1:12, the comment", "patrologiae_cursus_completus_lat_vol_017", "a Dei  Filio  dicit  se  didicisse")],
+    "theodore-mopsuestia-pauline-swete-1880": [
+        ("Gal 1:12, the lemma", "theodoriepiscopi0001hbsw", "nec enim ego ab homine suscepti illud"),
+        ("Gal 1:12, the comment", "theodoriepiscopi0001hbsw", "per illam reuelationem quae de caelo")],
+    "augustine-exegetica-migne-pl35": [
+        ("Gal 1:11–12, the comment (Expositio)", "patrologiaecurs07saingoog", "Evangelium  quod  secundum  homioem  est,  menda-")],
+    "pelagius-pauline-migne-pl30": [
+        ("Gal 1:12, the comment", "patrologiae_cursus_completus_lat_vol_030", "Neque  a me  confluxi")],
+    "oecumenius-migne-pg118-119": [
+        ("Gal 1:11–12, the comment", "patrologicursus21migngoog", "τουτέστι, χατὰ Θεοῦ ἀποχάλυψιν")],
+    "theophylact-pauline-migne-pg124": [
+        ("Gal 1:12, the comment", "patrologicursus37migngoog", "Φησὶν οὖν, ὅτι Αὐτὸς ἐχεῖνος ἀπε-")],
+    "luther-galatians-weimar": [
+        ("The 1535 commentary on Gal 2:7–8, 'immediate'", "werkekritischege40luthuoft", "accepi  a  Deo,  idque  immediate")],
+    "grotius-annotationes-nt-1826-1834": [
+        ("Gal 1:12, the annotation", "hugonisgrotiian07grotgoog", "Non hoc me Gamaliel docuit")],
+    "winer-galatas-1828": [
+        ("Gal 1:12, the genitive", "pauliadgalatasep00wine", "esse.genitivüm subiecti")],
+    "usteri-galater-1833": [
+        ("Gal 1:12, the genitive", "commentarberdenb00uste", "ist Genitivus subjectivus")],
+    "schott-thessalonicenses-galatas-1834": [
+        ("Gal 1:12, the genitive", "epistolaepaulia00schogoog", "atque genit. obiecti, Theodoreto praeeunte")],
+    "meyer-galater-1841": [
+        ("Gal 1:12, the genitive", "10271631bsb", "nicht Genit. odjecti (Theodoret., Malthies, Schott)")],
+    "sieffert-galater-1899": [
+        ("Gal 1:12, the genitive, with Apk 1:1", "derbriefdiegalat00sief", "als gen. obj. zu erklären (Theodoret, Matthies, Schott")],
+    "eadie-greek-text-1859-1883": [
+        ("Gal 1:12, the genitive", "commentaryontheg00eadiuoft", "the genitive being that of author")],
+    "zahn-kommentar-1907-1922": [
+        ("Gal 1:12, the comment", "derbriefdespaul00zahngoog", "eine Selbstoffenbarung Christi das Ev bekommen habe")],
+    "burton-galatians-icc-1920": [
+        ("Gal 1:12, the comment", "criticalexegetic0035burt", "but of a personal experience")],
+}
 
 
 def sha(p):
     return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 
 
+def years(ids):
+    ys = sorted({str(META[i].get("date") or "")[:4] for i in ids if META[i].get("date")})
+    return ys
+
+
+def payload(author, ids):
+    ys = years(ids)
+    late = [y for y in ys if y.isdigit() and int(y) >= 1900]
+    base = f"{author}; the printing(s) of {', '.join(ys) if ys else 'the dates the Archive records'}."
+    if late:
+        return (base + " Every volume was published before 1931 and is public domain in the United States; outside the "
+                "United States the author's term may run longer. The archive asserts no licence over the payload.")
+    return base + " Public domain. The archive asserts no licence over the payload."
+
+
 def ia(ident):
+    m = META[ident]
     return {"source": "Internet Archive", "identifier": ident, "url": f"https://archive.org/details/{ident}",
-            "files": [f"{ident}_djvu.txt"]}
+            "files": [m.get("djvu") or f"{ident}_djvu.txt"], "catalogue": {k: m.get(k) for k in ("title", "date", "creator", "volume")}}
 
 
-def seat(n, name, title, edition, language, payload, idents, works, scope, why, loci):
+def seat(n, name, language, author, idents, scope):
     d = SEATS / name
     if d.exists():
         shutil.rmtree(d)
     (d / "text").mkdir(parents=True)
-    rows = []
+    rows, lst = [], []
     for ident in idents:
         src = ST / ident / f"{ident}_djvu.txt"
-        rel = f"original/{ident}/{ident}_djvu.txt"
+        fname = META[ident].get("djvu") or f"{ident}_djvu.txt"
+        rel = f"original/{ident}/{fname}"
         (d / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(src, d / rel)
         rows.append(rel)
-    lst = []
-    for slug, ident, work in works:
-        raw = (ST / ident / f"{ident}_djvu.txt").read_bytes().decode("utf-8")
-        rel = f"text/{slug}.ocr.txt"
-        (d / rel).write_text(raw.replace("\r\n", "\n").replace("\r", "\n"), encoding="utf-8")
-        rows.append(rel)
-        lst.append({"slug": slug, "work": work, "text": rel, "originals": [f"original/{ident}/{ident}_djvu.txt"],
-                    "lines": (d / rel).read_text(encoding="utf-8").count("\n")})
+        raw = src.read_bytes().decode("utf-8")
+        trel = f"text/{ident}.ocr.txt"
+        (d / trel).write_text(raw.replace("\r\n", "\n").replace("\r", "\n"), encoding="utf-8")
+        rows.append(trel)
+        m = META[ident]
+        lst.append({"slug": ident, "work": str(m.get("title")), "volume": m.get("volume"), "date": m.get("date"),
+                    "text": trel, "originals": [rel], "lines": (d / trel).read_text(encoding="utf-8").count("\n")})
     (d / "MANIFEST.sha256").write_text("".join(f"{sha(d / r)}  {r}\n" for r in sorted(rows)))
     found, missing = [], []
-    for label, rel, needle in loci:
+    for label, ident, needle in LOCI.get(name, []):
+        rel = f"text/{ident}.ocr.txt"
         t = (d / rel).read_text(encoding="utf-8")
         (found if needle in t else missing).append(f"{label} — '{needle}' ({rel})")
-    meta = {"corpus": name, "seat": f"EA-CORPORA-45/{n:02d}", "title": title, "edition": edition, "language": language,
-            "license": {"payload": PD.format(payload), "record": SEAT_REC},
+    meta = {"corpus": name, "seat": f"EA-CORPORA-45/{n:02d}", "title": scope, "author": author, "language": language,
+            "edition": "; ".join(f"{w['work']}" + (f", {w['volume']}" if w['volume'] else "") + (f" ({str(w['date'])[:4]})" if w['date'] else "") for w in lst)
+                       + " — the Archive's text layers",
+            "license": {"payload": payload(author, idents), "record": SEAT_REC},
             "origin": {"items": [ia(i) for i in idents], "transport": TRANSPORT},
             "works": {"count": len(lst), "units": "one text file per volume", "list": lst},
-            "normalization": DJVU_NORM, "scope": scope, "why_seated": why, "fetched": TODAY,
-            "verified_loci": found, "loci_not_found": missing,
+            "normalization": DJVU_NORM, "scope": scope,
+            "why_seated": "The reception of the Pauline and catholic letters in commentary, for Erasing the Reader (P23–P24).",
+            "fetched": TODAY, "verified_loci": found, "loci_not_found": missing,
+            "loci_note": None if LOCI.get(name) else "No locus read in this seat yet.",
             "lines_total": sum(w["lines"] for w in lst),
             "ruling": RULING, "research": RESEARCH, "spine": SPINE, "axn": None,
             "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat"}
     (d / "source.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{meta['seat']} {name:44} lines {meta['lines_total']:>7}  loci {len(found)}  missing {len(missing)}")
+    print(f"{meta['seat']} {name:42} vols {len(lst):2}  lines {meta['lines_total']:>8}  loci {len(found)}  missing {len(missing)}")
     if missing:
         print("   MISSING", missing)
 
 
-WHY = "The reception of Gal 1:12 (Erasing the Reader, PF.2: the received reading, to be checked against the commentaries)."
-
-seat(1, "chrysostom-pauline-migne-pg61",
-     "John Chrysostom, the homilies on 1–2 Corinthians and the commentary on Galatians, in Patrologiae cursus completus, series Graeca 61, ed. J.-P. Migne (Paris, 1862)",
-     "Migne PG 61 (Chrysostom, tomus decimus), Greek with Latin translation; the Archive's text layer",
-     "grc, lat", "Chrysostom (d. 407) and Migne 1862", ["patrologiae_cursus_completus_gr_vol_061"],
-     [("pg61", "patrologiae_cursus_completus_gr_vol_061", "PG 61, the volume whole")],
-     "The volume whole.", WHY,
-     [("In epistulam ad Galatas commentarius, the Latin title", "text/pg61.ocr.txt", "Commontarius in Epistolam δὰ Galatas"),
-      ("Gal 1:12, the lemma (PG 61:614)", "text/pg61.ocr.txt", "θρωπον. Οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρ"),
-      ("Gal 1:12, the comment (PG 61:614)", "text/pg61.ocr.txt", "ἀποκαλύψαι τὴν γνῶσιν")])
-
-seat(2, "theodoret-pauline-migne-pg82",
-     "Theodoret of Cyrrhus, Interpretatio in XIV epistolas S. Pauli, in Patrologiae cursus completus, series Graeca 82, ed. J.-P. Migne (Paris, 1864)",
-     "Migne PG 82 (Theodoret III), Greek with Latin translation; the Archive's text layer",
-     "grc, lat", "Theodoret (d. c. 466) and Migne 1864", ["patrologiae_cursus_completus_gr_vol_082"],
-     [("pg82", "patrologiae_cursus_completus_gr_vol_082", "PG 82, the volume whole")],
-     "The volume whole: Theodoret on the fourteen letters of Paul.", WHY,
-     [("Gal 1:12, the lemma", "text/pg82.ocr.txt", "Οὐδὲ γὰρ ἐγὼ παρ᾽ ἀνθρώπου παρέλαθον"),
-      ("Gal 1:12, the comment", "text/pg82.ocr.txt", "αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεχαλύφθη")])
-
-seat(3, "jerome-commentarii-migne-pl26",
-     "Jerome, the commentaries on Matthew and on Galatians, Ephesians, Titus and Philemon, in Sancti Eusebii Hieronymi Opera omnia VII = Patrologiae cursus completus, series Latina 26, ed. J.-P. Migne (Paris, 1865)",
-     "Migne PL 26 (Jerome VII), the 1865 printing; the Archive's text layer",
-     "lat", "Jerome (d. 420) and Migne 1865", ["sanctieusebiihie07jero"],
-     [("pl26", "sanctieusebiihie07jero", "PL 26, the volume whole")],
-     "The volume whole.", WHY,
-     [("The volume's number", "text/pl26.ocr.txt", "TOMUS    XXVL"),
-      ("Gal 1:12, the lemma", "text/pl26.ocr.txt", "ego  ab  homine  acccpi  illud,  ncquc  didici"),
-      ("Gal 1:12, the comment (against Ebion and Photinus)", "text/pl26.ocr.txt", "et  Photini  dogma  conteritur")])
-
-seat(4, "victorinus-pauline-migne-pl8",
-     "Marius Victorinus, the commentaries on Galatians, Philippians and Ephesians (with the other works of the volume), in Patrologiae cursus completus, series Latina 8, ed. J.-P. Migne (Paris, 1844)",
-     "Migne PL 8, after A. Mai's edition of the commentaries; the Archive's text layer",
-     "lat", "Marius Victorinus (d. after 363), Mai and Migne 1844", ["patrologiae_cursus_completus_lat_vol_008"],
-     [("pl8", "patrologiae_cursus_completus_lat_vol_008", "PL 8, the volume whole")],
-     "The volume whole. The Archive's text layer reads the title page's number as \"TOMUS VI.\"; the identifier and the contents are PL 8.", WHY,
-     [("Gal 1:12, the lemma", "text/pl8.ocr.txt", "Neque enim ego ab homine excepi"),
-      ("Gal 1:12, the comment", "text/pl8.ocr.txt", "ipsarum rerum visio est")])
-
-seat(5, "ambrosiaster-pauline-migne-pl17",
-     "Ambrosiaster, Commentaria in XIII epistolas beati Pauli (printed among the works of Ambrose), in Patrologiae cursus completus, series Latina 17, ed. J.-P. Migne (Paris, 1845)",
-     "Migne PL 17 (Ambrose, the appendix), the Archive's text layer",
-     "lat", "Ambrosiaster (fl. 366–384) and Migne 1845", ["patrologiae_cursus_completus_lat_vol_017"],
-     [("pl17", "patrologiae_cursus_completus_lat_vol_017", "PL 17, the volume whole")],
-     "The volume whole.", WHY,
-     [("Gal 1:12, the lemma", "text/pl17.ocr.txt", "neque  enim  ego  ab  hombte"),
-      ("Gal 1:12, the comment", "text/pl17.ocr.txt", "a Dei  Filio  dicit  se  didicisse")])
-
-seat(6, "theodore-mopsuestia-pauline-swete-1880",
-     "Theodore of Mopsuestia, In epistolas B. Pauli commentarii: the Latin version with the Greek fragments, ed. H. B. Swete, 2 vols. (Cambridge, 1880–1882)",
-     "Swete 1880–1882; the Archive's text layers (the Latin; the Greek fragments are not in the text layer)",
-     "lat, grc", "Theodore (d. 428) and Swete 1880–1882", ["theodoriepiscopi0001hbsw", "theodoriepiscopi0002hbsw"],
-     [("swete1", "theodoriepiscopi0001hbsw", "Vol. I: Galatians, Ephesians, Philippians, Colossians"),
-      ("swete2", "theodoriepiscopi0002hbsw", "Vol. II: Thessalonians, the Pastorals, Philemon")],
-     "The edition whole.", WHY,
-     [("Gal 1:12, the lemma", "text/swete1.ocr.txt", "nec enim ego ab homine suscepti illud"),
-      ("Gal 1:12, the comment", "text/swete1.ocr.txt", "per illam reuelationem quae de caelo")])
+for line in (H / "seats45.tsv").read_text(encoding="utf-8").splitlines():
+    if not line.strip():
+        continue
+    n, name, language, author, ids, scope = line.split("|")
+    seat(int(n), name, language, author, ids.split(), scope)
