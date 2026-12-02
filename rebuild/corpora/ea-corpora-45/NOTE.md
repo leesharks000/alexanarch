@@ -7,7 +7,9 @@ Assembled at the operator's words of 2026-12-02 (EST):
 
 Research occasion: *Erasing the Reader: How to Write Paul from Revelation* (revelationfirst.com, `unfolding/notebook/work/paul/PAUL-WORKING.md`, P23–P24).
 
-The corpus is assembled, not seated and not deposited. It holds sixty-one seats and 111 volumes. The seat folders are built into a staging folder. They go to `data/corpora/` when the operator says seat. After that come the index, the EA-CORPORA-45 deposit and the shelf (scripts/seat_corpus_postflight.py).
+Seated and deposited at the operator's word of 10:56 ("lets seat, build the deposit, and the tll spine and card"): sixty-one seats, 110 volumes, in `data/corpora/`, indexed in `data/api/corpora.json` and `datasets/corpora/corpora.json`, deposited as #1822 (AXN:0DC3.DATASET), each seat with its AXN:0DC3.ORIGINAL identifier, and carded on the shelf of traininglayerliterature.org (tll45.py). Frame's ICC Thessalonians (1912; the author died 1958) is pinned in 45/54 by address and hash, not carried.
+
+The order: build_seats45.py (staging, then data/corpora); finish45.py; index45.py; body45.py; the deposit (scripts/deposit_pipeline.py --issue-body data/issue-bodies/EA-CORPORA-45-issue.md --issue-number 0, then apply_internal_deposit_packet.py with EA-CORPORA-45-packet.json, then --from-stage validate); seat_axns45.py 1822 --apply; the citation, reference and concept passes; regenerate_surfaces.py; tll45.py on the shelf checkout; seat_corpus_postflight.py.
 
 ## Files
 

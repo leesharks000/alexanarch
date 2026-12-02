@@ -1,35 +1,35 @@
 {
  "deposit_number": 1593,
- "axn": "AXN:0686.OPERATIVE.🔥🌉◇👆⭐🤙",
+ "axn": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲",
  "hex": "0686",
  "family": "OPERATIVE",
- "emoji": "🔥🌉◇👆⭐🤙",
- "hash": "102b9ab608be382d215ec868afc9e0d02318532d895f5eab7be47f4a79c8a5eb",
- "title": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.4, with reference implementation)",
+ "emoji": "🔜🔥🌀🏴🛤️🧲",
+ "hash": "f6105f525b359d1f813be5d061f7922ad408ebbf1200b6d282379767604ac86a",
+ "title": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.5, with reference implementation)",
  "creator": "Sharks, Lee",
  "date": "2026-09-07",
- "description": "Computational authorship attribution normally asks which of several candidates wrote a text, presupposing that the candidates are authors and that the corpus divides among them. This protocol specifies the prior question — does a corpus's stylistic structure follow its author-names at all? — and the controls without which any answer is worthless. The instrument is deliberately ordinary (short-word, character-trigram and morphological-ending profiles on fixed blocks; unsupervised PC1 and k-means; leave-one-TEXT-out nearest-centroid with vocabulary and scaling fitted inside each fold). What is not ordinary is the requirement: a bounded single-author control; distinct authors sharing a genre; a documented attribution projected out of sample; blind labels from a second reader; and a text-level label-permutation null in place of a majority baseline, because a nearest-centroid classifier will separate almost any partition of any corpus. Two referee rounds are recorded in the paper with their corrections applied and two of the author's own claims withdrawn: that the Aristotle/Theophrastus names sit at chance (false — supervised attribution recovers them at 0.798 balanced, outside the null), and that an assumed authorial voice cannot split from its own author (false — Chatterton's Rowley forgery separates from his acknowledged verse at 0.864, numerically similar to three genuinely distinct tragedians at 0.872). The surviving claims are comparative and stated with their dependencies: operation partitions the corpus better than the names on identical folds (0.860 vs 0.798, with a null for the difference itself and a bootstrap CI that leaves the ordering descriptive); name recovery falls to 0.564 when botanical and zoological works are removed, which a 120-draw matched-removal test places in the lower 15% of equivalent removals — suggestive of subject dependence, not a demonstration of it. The protocol's hardest limit, stated as its own finding: no supervised separation, however strong, licenses an inference to distinct makers, in either direction. […abridged for the catalogue; full description in this deposit's record]",
+ "description": "Computational authorship attribution normally asks which of several candidates wrote a text, presupposing that the candidates are authors and that the corpus divides among them. This protocol specifies the prior question — does a corpus's stylistic structure follow its author-names at all? — and the controls without which any answer is worthless. The instrument is deliberately ordinary (short-word, character-trigram and morphological-ending profiles on fixed blocks; unsupervised PC1 and k-means; leave-one-TEXT-out nearest-centroid with vocabulary and scaling fitted inside each fold). What is not ordinary is the requirement: a bounded single-author control; distinct authors sharing a genre; a documented attribution projected out of sample; blind labels from a second reader; and a text-level label-permutation null in place of a majority baseline, because a nearest-centroid classifier will separate almost any partition of any corpus. Two referee rounds are recorded in the paper with their corrections applied and two of the author's own claims withdrawn: that the Aristotle/Theophrastus names sit at chance (false — supervised attribution recovers them at 0.798 balanced, outside the null), and that an assumed authorial voice cannot split from its own author (false — Chatterton's Rowley forgery separates from his acknowledged verse at 0.864, numerically similar to three genuinely distinct tragedians at 0.872). The surviving claims are comparative and stated with their dependencies: operation partitions the corpus better than the names on identical folds (0.860 vs 0.798, with a null for the difference itself and a bootstrap CI that leaves the ordering descriptive); name recovery falls to 0.564 when botanical and zoological works are removed, which a 120-draw matched-removal test places in the lower 15% of equivalent removals — suggestive of subject dependence, not a demonstration of it. The protocol's hardest limit, stated as its own finding: no supervised separation, however strong, licenses an inference to distinct makers, in either direction. […abridged for the catalogue; full description in this deposit's record] Version 0.5 (reissued in place 30 November 2026) carries the third referee round of 8 September 2026: the test previously reported as a null for the difference between partitions is withdrawn as invalid, so the ordering of operation over names is descriptive only; p-values are (b+1)/(n+1); four defects of the reference file are repaired. The v0.5 reference implementation and rigor.py, the working file of the second round, are attached.",
  "content_type": "Methodology specification",
  "license": "CC-BY-4.0",
  "substrate": "Human–machine collaborative. Written and computed in-session by TACHYON (Claude, Anthropic) at MANUS (Lee Sharks) direction; the requirement of a documented-forgery ground truth before circulation, and the principle that an authorship determination is not arrived at by a mere mean, are Lee Sharks's; two referee rounds by a second reader (ChatGPT, 2026-09-07) produced the corrections recorded in §5c, adopted on their terms, including the withdrawal of two of the author's claims. The protocol and its errors are Lee Sharks's.",
  "root_axn": "AXN:0686.OPERATIVE",
  "axn_schema_version": "v2",
  "protocol_version": "alexanarch-deposit-protocol/v1",
- "axn_canonical": "102b9ab608be382d215ec868afc9e0d02318532d895f5eab7be47f4a79c8a5eb",
+ "axn_canonical": "f6105f525b359d1f813be5d061f7922ad408ebbf1200b6d282379767604ac86a",
  "clusters": [
+  "Terminal",
   "Elemental",
-  "Architectural",
-  "Mathematical",
-  "Gestural",
-  "Celestial",
-  "Gestural"
+  "Navigational",
+  "Navigational",
+  "Navigational",
+  "Instrumental"
  ],
- "axn_reading": "Force -> Foundation -> Proof -> Touch -> Origin -> Touch",
+ "axn_reading": "Closure -> Force -> Search -> Search -> Search -> Method",
  "minted_at": "2026-09-07T22:26:43Z",
  "status": "ACTIVE",
  "status_authorial": "SELF_SERVE_MINTED",
  "full_text_path": "/data/texts/AXN-0686-text.md",
- "wiki_article": "\"Measuring the Operation, Not the Name\" is a methodological protocol by Lee Sharks (v0.4, 7 September 2026) for the question prior to authorship attribution: whether a corpus's stylistic structure follows its author-names at all. Its instrument is ordinary — short-word, trigram and ending profiles on fixed blocks, unsupervised PC1 and k-means, leave-one-text-out nearest-centroid with vocabulary and scaling fitted inside each fold — and its substance is the control series: a bounded single-author corpus, distinct authors sharing a genre, a documented attribution projected out of sample, blind labels from a second reader, and a text-level permutation null in place of a majority baseline, because a nearest-centroid classifier will separate almost any partition of any corpus. Two referee rounds are recorded with their corrections applied and two of the author's own claims withdrawn: that the Aristotle/Theophrastus names sit at chance, and that an assumed authorial voice cannot split from its own author — Chatterton's Rowley forgery separates from his acknowledged verse at 0.864, numerically similar to three distinct tragedians at 0.872. The protocol's hardest limit follows from that and is stated as its own finding: no supervised separation, however strong, licenses an inference to distinct makers, in either direction. The surviving claims are comparative and carry their dependencies. A CC0 reference implementation is included in the body and as an attachment.",
+ "wiki_article": "\"Measuring the Operation, Not the Name\" is a methodological protocol by Lee Sharks (v0.4, 7 September 2026) for the question prior to authorship attribution: whether a corpus's stylistic structure follows its author-names at all. Its instrument is ordinary — short-word, trigram and ending profiles on fixed blocks, unsupervised PC1 and k-means, leave-one-text-out nearest-centroid with vocabulary and scaling fitted inside each fold — and its substance is the control series: a bounded single-author corpus, distinct authors sharing a genre, a documented attribution projected out of sample, blind labels from a second reader, and a text-level permutation null in place of a majority baseline, because a nearest-centroid classifier will separate almost any partition of any corpus. Two referee rounds are recorded with their corrections applied and two of the author's own claims withdrawn: that the Aristotle/Theophrastus names sit at chance, and that an assumed authorial voice cannot split from its own author — Chatterton's Rowley forgery separates from his acknowledged verse at 0.864, numerically similar to three distinct tragedians at 0.872. The protocol's hardest limit follows from that and is stated as its own finding: no supervised separation, however strong, licenses an inference to distinct makers, in either direction. The surviving claims are comparative and carry their dependencies. A CC0 reference implementation is included in the body and as an attachment. Version 0.5, reissued in place on 30 November 2026 from the author's files, adds the third referee round: the test once reported as a null for the difference between the two partitions is withdrawn as invalid, leaving the ordering of operation over names descriptive, and four defects of the reference implementation are repaired. The repaired file and rigor.py, in which the second round's repairs were first made, are printed and attached.",
  "wiki_status": "AUTHORED_IN_SESSION",
  "entities": [
   {
@@ -91,7 +91,12 @@
   "Aristotle",
   "Theophrastus",
   "reproducibility",
-  "reference implementation"
+  "reference implementation",
+  "rigor.py",
+  "third referee round",
+  "difference test",
+  "bootstrap over texts",
+  "p-value estimator"
  ],
  "mint_source": {
   "kind": "github_issue",
@@ -156,9 +161,10 @@
   "Lee Sharks",
   "Marx's",
   "Methodology",
-  "TACHYON"
+  "TACHYON",
+  "Verified by"
  ],
- "references_concept_count": 5,
+ "references_concept_count": 6,
  "citations": [],
  "wikidata_candidates": [],
  "cha_cross_references": [],
@@ -255,7 +261,8 @@
    "now": "The repaired attribute() returns block_accuracy and majority_baseline; report() as delivered raises a KeyError.",
    "reason": "Lee Sharks, 2026-11-10: \"lets just add errata notes at the bottom of those records, i dont want to reversion everything\"; \"in the metadata i mean\"",
    "raised_by": "reader of 2026-11-10 (the argument-layer reading for #1754 v1.3), checked against the seated text",
-   "status": "open"
+   "status": "resolved",
+   "resolved": "2026-11-30: v0.5's report() reads attribute()'s balanced accuracy and both weightings; run without error on a probe corpus."
   },
   {
    "date": "2026-11-10",
@@ -266,6 +273,56 @@
    "reason": "Lee Sharks, 2026-11-10: \"lets just add errata notes at the bottom of those records, i dont want to reversion everything\"; \"in the metadata i mean\"",
    "raised_by": "reader of 2026-11-10 (the argument-layer reading for #1754 v1.3), checked against the seated text",
    "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "code",
+   "locus": "Appendix R, tokenize() and GREEK_ELISION",
+   "was": "Elision normalized for Greek (δ → δε and the rest of the table)",
+   "now": "The Greek class [\\u0370-\\u03FF\\u1F00-\\u1FFF] contains U+1FBD (᾽), so in an edition that writes the elision mark as U+1FBD the mark stays on the token ('δ᾽') and the table never matches; probe: tokenize('λόγος δ᾽ ἐστίν') returns ['λογοσ', 'δ᾽', 'εστι']. Only editions using a typographic apostrophe are normalized. The First Draft v1.1 records the same defect as defect 16, with §18.11's elision control never actually run and a rerun moving nothing more than 0.015.",
+   "reason": "Lee Sharks, 2026-11-30: 19:30 \"here is i believe the missing code for the theophrastus notebook\" (the v0.5 paper, operation_axis.py v0.5 and rigor.py, from his records); 19:41 \"adopted.\" (to reissuing #1593 in place as v0.5 with both files, the elision defect as an erratum).",
+   "raised_by": "reissue of 2026-11-30 (v0.5), checked against the delivered files by probe",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "reference",
+   "locus": "Abstract, '(§5d)'",
+   "was": "the test previously reported as a null for the difference was invalid (§5d)",
+   "now": "There is no §5d; the withdrawal is in §5c, under 'Third referee round'.",
+   "reason": "Lee Sharks, 2026-11-30: 19:30 \"here is i believe the missing code for the theophrastus notebook\" (the v0.5 paper, operation_axis.py v0.5 and rigor.py, from his records); 19:41 \"adopted.\" (to reissuing #1593 in place as v0.5 with both files, the elision defect as an erratum).",
+   "raised_by": "reissue of 2026-11-30 (v0.5), checked against the delivered files by probe",
+   "status": "open"
+  }
+ ],
+ "reissue_history": [
+  {
+   "date": "2026-11-30",
+   "from_version": "v0.4",
+   "to_version": "v0.5",
+   "hash_before_reissue": "102b9ab608be382d215ec868afc9e0d02318532d895f5eab7be47f4a79c8a5eb",
+   "axn_before_reissue": "AXN:0686.OPERATIVE.🔥🌉◇👆⭐🤙",
+   "title_before_reissue": "Measuring the Operation, Not the Name: a protocol for asking whether a corpus's stylistic structure follows its author-names, with the controls that make the answer mean something (v0.4, with reference implementation)",
+   "reason": "Lee Sharks, 2026-11-30: 19:30 \"here is i believe the missing code for the theophrastus notebook\" (the v0.5 paper, operation_axis.py v0.5 and rigor.py, from his records); 19:41 \"adopted.\" (to reissuing #1593 in place as v0.5 with both files, the elision defect as an erratum).",
+   "changes": "The third referee round (2026-09-08) added to §5c: the difference test withdrawn as invalid (subtracting a constant is a no-op), the p-value estimator corrected to (b+1)/(n+1), four defects of the reference file repaired (NFD Greek split at the accent, the long s, the <app> lemma, report()'s KeyError), the matched-removal test labelled as matching counts, and two notebook overclaims corrected. The abstract's ordering of operation over names made descriptive. Appendix R now prints operation_axis.py v0.5; Appendix S prints rigor.py; both are attached beside the record. The v0.4 file is kept at its old address."
+  }
+ ],
+ "axn_prior": [
+  {
+   "axn": "AXN:0686.OPERATIVE.🔥🌉◇👆⭐🤙",
+   "hash": "102b9ab608be382d215ec868afc9e0d02318532d895f5eab7be47f4a79c8a5eb",
+   "until": "2026-11-30",
+   "why": "reissued in place as v0.5 (the third referee round; operation_axis.py v0.5 and rigor.py)"
+  }
+ ],
+ "version": "v0.5 (supersedes v0.4 in place, 2026-11-30)",
+ "date_modified": "2026-11-30",
+ "modifications": [
+  {
+   "date": "2026-11-30",
+   "field": "text",
+   "reason": "reissued in place as v0.5 at the author's word; prior hash and AXN in reissue_history",
+   "now": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲"
   }
  ],
  "_projection": {
