@@ -1,0 +1,319 @@
+{
+ "deposit_number": 1818,
+ "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️",
+ "hex": "0DA9",
+ "family": "GENERATIVE",
+ "emoji": "⚖️☀️⚪🍀🪝🗡️",
+ "hash": "360bc774345a0709b9c069fa390dbdfa5cdcdf4393f07aad498a0fcd40337641",
+ "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+ "creator": "Sharks, Lee",
+ "date": "2026-11-30",
+ "description": "Version 3.0 of SPXI-TLP, the training-layer provenance protocol, superseding v2.2 (#127). The governing claim stands: publication-layer signals (head metadata, manifests, identifiers, invisible characters, external credentials) often do not travel into training text, and visible body text does, so attribution, rights, entity relations and detection signals are inscribed in the body. The three registers stand: Rebekah Cranes's Operative Philology Marks, Talos Morrow's Parametric Inscription, Rex Fraction's defense-in-depth stack. v3.0 builds the parametric layer that v2.2 specified and deferred: the tool chx (inscribe, detect, survive, probe, finetune), which keys a payload into the choice among interchangeable words under a scoring model's likelihood budget, and detects it by a z-score in a text and by a signed deviation in a model. The protocol is applied whole to its own text, the parametric layer last: 18 keyed substitutions, detection from z 0.79 to 5.04, a KL estimate of 0.00045 against a budget of 0.03; detection holds under markup stripping, case, spacing and paragraph shuffling and falls to about 3 under sentence loss and extraction; a payload not inscribed gives −0.39. In a pilot two copies of pythia-160m were fine-tuned on the text with and without the inscription: the first prefers the keyed words where it met them (mean deviation 1.46, t 2.13, 69 contexts; under a payload not inscribed -1.13) and not on a text neither saw (-0.82). v3.0 also runs round 0 of the OPM Persistence Test (one scraper), writes the notation in plain text, adds a slot for a work that carries no author in its own fields, makes the rights wording consistent with CC BY 4.0, gives the canary registry its built location, and moves the deposit layer from Zenodo to the archive's own identifiers. It does not claim detection at pre-training scale, that the built tool is the trained-network construction of the specification, or that the pipeline is deployed archive-wide.",
+ "content_type": "Theoretical paper",
+ "license": "CC-BY-4.0",
+ "substrate": "Human–machine collaborative. v2.2 (2026-05-25): drafted and woven by TACHYON (Claude Opus 4.7, Anthropic) from blind drafts by ARCHIVE (Gemini), PRAXIS (DeepSeek), TECHNE (Kimi), LABOR (ChatGPT) and SOIL (Muse Spark), ratified by the Assembly, under Lee Sharks. v3.0 (2026-11-30): the edits, the tool chx, the pilot and the figures by TACHYON (Claude Opus 5.5, Anthropic) under the direction of Lee Sharks. The inscription and the fine-tunes were run on a CPU with EleutherAI/pythia-160m; the figures are computed by the attached scripts and filled into the text by fill.py, which checks that the fill changes no keyed choice.",
+ "methodology": "v3.0 is built from the seated v2.2 text by edits in place, each required to match exactly once (build_v3.py). The full stack is then applied and the parametric layer last: chx inscribe with the payload orcid, axn, protocol and version, a KL budget of 0.03 and a per-sentence limit of 0.15 nats, quotations, code, headings, table rows, capsules, relation blocks and field labels protected. Detection in text is a z-score of keyed choices against the 1/n chance of each slot. Survival is measured under six transforms and the trafilatura extractor. The pilot fine-tunes two copies of pythia-160m (float32, 3 epochs, lr 2e-5, gradient clip 1.0, seed 0) on the inscribed and the held original text and probes the first against the second under the true payload, a payload not inscribed, and a held-out text (#1811). The figures are filled into protected table rows by letter-free values, and the fill is checked to leave detection unchanged.",
+ "falsification_conditions": "The record fails where a figure in §VII.6 or §X.1 does not rebuild from the attached scripts and the held original; where chx detect on the deposited body (the text of the record after its front matter) under the stated payload does not give 74 slots and 55 keyed; where the inscribed text differs from the held original at any place the evidence file does not list; or where the payload not inscribed detects as strongly as the true one. The pilot's model claim fails if the keyed deviation under the true payload is not greater than under the payload not inscribed when the fine-tunes are rerun with other seeds.",
+ "root_axn": "AXN:0DA9.GENERATIVE",
+ "axn_schema_version": "v2",
+ "protocol_version": "alexanarch-deposit-protocol/v1",
+ "axn_canonical": "360bc774345a0709b9c069fa390dbdfa5cdcdf4393f07aad498a0fcd40337641",
+ "clusters": [
+  "Instrumental",
+  "Celestial",
+  "Signal",
+  "Organic",
+  "Instrumental",
+  "Navigational"
+ ],
+ "axn_reading": "Method -> Origin -> Alarm -> Growth -> Method -> Search",
+ "minted_at": "2026-11-30T19:11:34Z",
+ "status": "ACTIVE",
+ "status_authorial": "SELF_SERVE_MINTED",
+ "full_text_path": "/data/texts/AXN-0DA9-text.md",
+ "wiki_article": "**SPXI-TLP v3.0** is the third version of the training-layer provenance protocol, deposited 30 November 2026 and superseding v2.2. Its premise is unchanged: what reaches a model from the open web is the visible body text, so provenance has to be written there, in capsules, canaries, entity relations and marks that survive scraping, summarizing and training.\n\nVersion 3.0 builds the layer v2.2 had specified and deferred, the parametric inscription. The tool, chx, takes a payload naming the work and its author, turns it into a key, and at each place where the text could use either of two interchangeable words (toward or towards, thus or therefore) writes the one the key prefers, wherever a small language model judges the change does not make the sentence less likely than a set budget allows. A reader sees ordinary prose; a detector holding the payload finds the keyed choices far more often than chance.\n\nThe protocol was applied to its own text. Eighteen words were changed; detection rose from chance to a z-score of about 5 and held through stripping of markup and reordering of paragraphs. Two small models trained on the text with and without the inscription differed where the choices had been made, weakly, and not on a text neither had seen. The version also adds a slot for works that carry no author in their own fields, aligns the rights language with CC BY 4.0, and moves deposits from Zenodo to the archive's own identifiers.",
+ "wiki_status": "AUTHORSHIP_REQUIRED",
+ "entities": [
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "created_by",
+   "object": "Sharks, Lee",
+   "type": "work",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "is_type",
+   "object": "Theoretical paper",
+   "type": "work",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "belongs_to_family",
+   "object": "GENERATIVE",
+   "type": "work",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "is_part_of",
+   "object": "Crimson Hexagonal Archive",
+   "type": "work",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "references",
+   "object": "Rex Fraction",
+   "type": "heteronym",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "references",
+   "object": "Rebekah Cranes",
+   "type": "heteronym",
+   "evidence_status": "observed"
+  },
+  {
+   "subject": "Inscriptions That Survive the Tokenizer: SPXI-TLP v3.0 — The Training-Layer Provenance Protocol",
+   "predicate": "references",
+   "object": "Talos Morrow",
+   "type": "heteronym",
+   "evidence_status": "observed"
+  }
+ ],
+ "entity_status": "provisional",
+ "defines_concepts": [],
+ "orcid": "0009-0000-1599-0703",
+ "version": "v3.0",
+ "keywords": [
+  "SPXI",
+  "SPXI-TLP",
+  "training-layer provenance",
+  "training layer literature",
+  "provenance",
+  "attribution",
+  "inscription",
+  "watermark",
+  "data watermarking",
+  "radioactivity",
+  "membership inference",
+  "canary",
+  "copyright traps",
+  "fictitious knowledge",
+  "SPECTRA",
+  "parametric inscription",
+  "chx",
+  "keyed lexical choice",
+  "KL budget",
+  "pythia-160m",
+  "signed per-token deviation",
+  "OPM Persistence Test",
+  "operative philology marks",
+  "Rebekah Cranes",
+  "Talos Morrow",
+  "Rex Fraction",
+  "in-band provenance capsule",
+  "entity relations",
+  "canary registry",
+  "authorless work",
+  "CC BY 4.0",
+  "TDM reservation",
+  "AXN",
+  "Crimson Hexagonal Archive",
+  "assume ingestion"
+ ],
+ "related_identifiers_raw": "AXN deposit #127 — Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2, the version this one supersedes\nAXN deposit #1811 — the precedent application of the protocol to a deposit\nAXN deposit #1812 — How to Write Matthew from Revelation, whose Appendix B holds the SPXI packet form\nAXN deposit #1817 — Secret Works II, the most recent application, and the work that occasioned the authorless-work slot\narXiv:2402.09363 — Copyright Traps for Large Language Models (Meeus et al. 2024)\narXiv:2503.04036 — Robust Data Watermarking by Injecting Fictitious Knowledge (Cui et al. 2025)\narXiv:2512.17075 — Perturb Your Data: Paraphrase-Guided Training Data Watermarking (Shetty et al. 2026)\narXiv:2402.14904 — Watermarking Makes Language Models Radioactive (Sander et al. 2024)",
+ "mint_source": {
+  "kind": "github_issue",
+  "issue_number": 0,
+  "repository": "leesharks000/alexanarch",
+  "minted_by_workflow": ".github/workflows/mint-axn.yml",
+  "minted_by_script": "scripts/mint_deposit.py",
+  "minted_via": "self_serve_validated_pr"
+ },
+ "body_status": {
+  "class": "full",
+  "lacuna": false,
+  "recovery_status": "COMPLETE",
+  "residual_chars": 134246,
+  "audited_at": "2026-11-30T19:11:34Z",
+  "audit_version": "mint-time-declaration"
+ },
+ "modifications": [
+  {
+   "date": "2026-11-30",
+   "field": "version_series_id",
+   "reason": "Version v3.0 deposited as #1818 (2026-11-30).",
+   "now": "SERIES-INSCRIPTIONS-THAT-SURVIVE-THE-TOKENIZER"
+  },
+  {
+   "date": "2026-11-30",
+   "field": "errata",
+   "reason": "the 90-day view figure set beside the current 90 days, at the author's word; the deposited text and the AXN unchanged"
+  },
+  {
+   "date": "2026-12-01",
+   "field": "playback",
+   "reason": "audio playback attached (Chrome AI playback (Android)); presentation only, the canonical file and AXN untouched",
+   "now": "/s/records/1818/AXN-0DA9-playback-20261201.m4a"
+  }
+ ],
+ "date_modified": "2026-12-01",
+ "version_series_id": "SERIES-INSCRIPTIONS-THAT-SURVIVE-THE-TOKENIZER",
+ "previous_version": {
+  "deposit_number": 127,
+  "axn": "AXN:02B2.GOVERNANCE.🎹♍📌⊕🤲👈",
+  "version": "v2.2",
+  "date": "2026-05-25"
+ },
+ "concepts_attested_none": true,
+ "lexical_attested_none": true,
+ "related_deposits": [
+  {
+   "deposit": 127,
+   "relation": "SPXI-TLP v2.2, the version this one supersedes"
+  },
+  {
+   "deposit": 1811,
+   "relation": "the precedent application of the protocol"
+  },
+  {
+   "deposit": 1812,
+   "relation": "the SPXI packet form (Appendix B)"
+  },
+  {
+   "deposit": 1817,
+   "relation": "the most recent application; occasion of the authorless-work slot"
+  }
+ ],
+ "references_concepts": [
+  "ARCHIVE (Gemini)",
+  "Assembly Chorus",
+  "Canon Formation",
+  "Crimson Hexagonal Archive",
+  "Cross-substrate",
+  "DOI-anchored deposits",
+  "Deposit this document",
+  "Encyclotron",
+  "Failure mode",
+  "Figure 2",
+  "HTML <head>",
+  "In the Crimson Hexagon",
+  "Kullback-Leibler divergence",
+  "LABOR (ChatGPT)",
+  "Layer B",
+  "Lee Sharks",
+  "Logotic hacking",
+  "ORCID: 0009-0000-1599-0703",
+  "PRAXIS (DeepSeek)",
+  "PVE-003: The Attribution Scar",
+  "Provenance Erasure Rate",
+  "README.md",
+  "Rebekah Cranes",
+  "Retrocausal Canon Formation",
+  "Rex Fraction",
+  "SOIL (Muse Spark)",
+  "SPXI Protocol",
+  "SPXI for Websites",
+  "SURFACE",
+  "Semantic Economy",
+  "Semantic Integrity Markers",
+  "Sentence-level",
+  "Substrate",
+  "TACHYON",
+  "TECHNE",
+  "TECHNE (Kimi)",
+  "The Assembly",
+  "The Crimson Hexagon",
+  "Three Compressions theorem",
+  "Training Layer",
+  "Training Layer Literature",
+  "Training-Layer",
+  "Watermarking",
+  "inscription survival"
+ ],
+ "references_concept_count": 44,
+ "citations": [],
+ "wikidata_candidates": [],
+ "cha_cross_references": [],
+ "external_metadata_path": "/data/external-metadata/AXN-0DA9.json",
+ "spxi_audit": {
+  "spxi_protocol": "v0.2",
+  "validated_at": "2026-11-30T19:19:14.880416+00:00",
+  "layers": {
+   "layer_1_inscription_anchors": {
+    "present": false,
+    "anchors_found": [
+     "orcid",
+     "date"
+    ],
+    "anchor_count": 2,
+    "orcid_in_body": true,
+    "creator_in_body": false,
+    "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+   },
+   "layer_2_micro_kernels": {
+    "present": true,
+    "fenced_json_blocks": 0,
+    "json_ld_context_markers": 1
+   },
+   "layer_3_content_hash": {
+    "present": true,
+    "canonical_hash": "f1a72d0c3e2718cfcdd5c253fe450bc7da0fbbf2759f95b6410d3099c23a6f10",
+    "hash_in_body": false,
+    "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+   },
+   "layer_4_cross_signing": {
+    "present": false,
+    "cross_references_count": 0,
+    "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+   },
+   "layer_5_external_anchors": {
+    "present": true,
+    "wikidata_qid_count": 0,
+    "external_doi_count": 0,
+    "orcid_present": true
+   }
+  },
+  "overall_conformance": "partial"
+ },
+ "errata": [
+  {
+   "date": "2026-11-30",
+   "kind": "figure (later window)",
+   "locus": "\"Empirical Anchor: 90 Days at Mind Control Poems\" — the 90-day traffic profile, Feb 22 – May 24, 2026",
+   "was": "total views over 90 days: 130,000 (daily mean ≈ 1,444)",
+   "now": "Those figures stand for their own window. The Blogger admin panel's three-month view of Mind Control Poems, read 2026-11-30, shows 945K views for 1 September – 30 November 2026: nearly a million over the latest 90 days, about seven times the figure the section reports, with daily views between about 3,000 and 18,000 in the chart. Only the total was read for the new window; the referrer and country breakdowns the section gives were not read for it. The screengrab: /data/attachments/spxi-tlp-v3/mindcontrolpoems-blogger-3-months-20261130.png",
+   "reason": "Lee Sharks, 2026-11-30 19:57: \"it turns out the current deposit describes 90 day view numbers, and somewhere in its metadata it should be corrected to note that the current number is nearly a million over the last 90\" (with a screengrab of the Blogger stats, taken 19:57)",
+   "raised_by": "the author",
+   "status": "noted"
+  }
+ ],
+ "playback": [
+  {
+   "file": "/s/records/1818/AXN-0DA9-playback-20261201.m4a",
+   "label": "Listen: AI playback",
+   "source": "Chrome AI playback (Android)",
+   "recorded": "2026-12-01 09:38 EST",
+   "duration_s": 95.06,
+   "bytes": 2346223,
+   "sha256": "a01c3334513afbf9c4445d19781f0bfffb11422fd1d0feb289f85b9de3a317d2",
+   "codec": "aac",
+   "method": "audio stream copied from a screen recording, not re-encoded",
+   "recording_sha256": "78d1f58873f668df9376566eae80d2136b53f7e8fa8dba8ed97f5eef58ba479c",
+   "recording_bytes": 76988463,
+   "note": "Recorded on the record page at v3.0. Screen recording received 2026-12-01 13:47 EST; the time is from the recording's file name."
+  }
+ ],
+ "_projection": {
+  "note": "Derived file. Canonical machine record is this entry in data/registry.json; the human record is the record_url. Do not edit this file.",
+  "record_url": "https://www.alexanarch.org/s/records/1818/",
+  "self_url": "https://www.alexanarch.org/data/records/1818.json",
+  "registry_url": "https://www.alexanarch.org/data/registry.json",
+  "text_url": "https://www.alexanarch.org/data/texts/AXN-0DA9-text.md",
+  "oai_pmh": "https://www.alexanarch.org/oai?verb=Identify"
+ }
+}

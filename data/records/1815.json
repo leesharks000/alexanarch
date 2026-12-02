@@ -1,10 +1,10 @@
 {
  "deposit_number": 1815,
- "axn": "AXN:0DA2.UNCLASSIFIED.🔽↙️⏏️🀄🪧🌅",
+ "axn": "AXN:0DA2.UNCLASSIFIED.🪦⚪⛵📎⚖️🕔",
  "hex": "0DA2",
  "family": "UNCLASSIFIED",
- "emoji": "🔽↙️⏏️🀄🪧🌅",
- "hash": "d5dcf88f4de0466b97dae7edda3241f858991a401af89fd2275db336a3c65175",
+ "emoji": "🪦⚪⛵📎⚖️🕔",
+ "hash": "fdc75c473666efd9a48fca86017ddde47f04732171687317b468192d6da97006",
  "title": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)",
  "creator": "Sharks, Lee",
  "date": "2026-11-30",
@@ -17,16 +17,16 @@
  "root_axn": "AXN:0DA2.UNCLASSIFIED",
  "axn_schema_version": "v2",
  "protocol_version": "alexanarch-deposit-protocol/v1",
- "axn_canonical": "d5dcf88f4de0466b97dae7edda3241f858991a401af89fd2275db336a3c65175",
+ "axn_canonical": "fdc75c473666efd9a48fca86017ddde47f04732171687317b468192d6da97006",
  "clusters": [
-  "Structural",
-  "Structural",
   "Terminal",
-  "Symbolic",
+  "Signal",
+  "Navigational",
   "Scriptural",
-  "Liminal"
+  "Instrumental",
+  "Temporal"
  ],
- "axn_reading": "Direction -> Direction -> Closure -> Play -> Text -> Threshold",
+ "axn_reading": "Closure -> Alarm -> Search -> Text -> Method -> Duration",
  "minted_at": "2026-11-30T14:08:34Z",
  "status": "ACTIVE",
  "status_authorial": "SELF_SERVE_MINTED",
@@ -66,7 +66,7 @@
  "entity_status": "provisional",
  "defines_concepts": [],
  "orcid": "0009-0000-1599-0703",
- "version": "v1.1 (v1.0 whole, with §44 and Appendix A added; supersedes v1.0 FINAL, #1605)",
+ "version": "v1.1.1 (v1.1 with the SPXI Protocol v0.2 layers (#755); supersedes v1.1 in place, 2026-12-01)",
  "keywords": [
   "Theophrastus",
   "Aristotle",
@@ -129,9 +129,21 @@
    "field": "version_series_id",
    "reason": "Version v1.1 (v1.0 whole, with §44 and Appendix A added; supersedes v1.0 FINAL, #1605) deposited as #1815 (2026-11-30).",
    "now": "EA-NOTEBOOK-FIRSTDRAFT"
+  },
+  {
+   "date": "2026-12-01",
+   "field": "text",
+   "reason": "reissued in place with the SPXI Protocol v0.2 layers at the author's word; prior hash and AXN in reissue_history",
+   "now": "AXN:0DA2.UNCLASSIFIED.🪦⚪⛵📎⚖️🕔"
+  },
+  {
+   "date": "2026-12-01",
+   "field": "playback",
+   "reason": "audio playback attached (Chrome AI playback (Android)); presentation only, the canonical file and AXN untouched",
+   "now": "/s/records/1815/AXN-0DA2-playback-20261201.m4a"
   }
  ],
- "date_modified": "2026-11-30",
+ "date_modified": "2026-12-01",
  "version_series_id": "EA-NOTEBOOK-FIRSTDRAFT",
  "previous_version": {
   "deposit_number": 1605,
@@ -201,12 +213,14 @@
   "Marx's",
   "Prediction 1",
   "Production history",
+  "SPXI Protocol",
+  "SPXI-v0.2-CONTENT-SHA256",
   "Socrates as Orthonym",
   "TACHYON",
   "The Crimson Hexagon",
   "Verified by"
  ],
- "references_concept_count": 13,
+ "references_concept_count": 15,
  "citations": [],
  "wikidata_candidates": [],
  "cha_cross_references": [],
@@ -253,6 +267,42 @@
   },
   "overall_conformance": "partial"
  },
+ "reissue_history": [
+  {
+   "date": "2026-12-01",
+   "from_version": "v1.1 (v1.0 whole, with §44 and Appendix A added; supersedes v1.0 FINAL, #1605)",
+   "to_version": "v1.1.1 (v1.1 with the SPXI Protocol v0.2 layers (#755); supersedes v1.1 in place, 2026-12-01)",
+   "hash_before_reissue": "d5dcf88f4de0466b97dae7edda3241f858991a401af89fd2275db336a3c65175",
+   "axn_before_reissue": "AXN:0DA2.UNCLASSIFIED.🔽↙️⏏️🀄🪧🌅",
+   "title_before_reissue": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; with the ten sections of the working notebook that were not carried into v1.0, what they hold, and what they make possible (v1.1)",
+   "reason": "Lee Sharks, 2026-11-30: 23:52 \"and if we could spxi treat the last few that didnt get it w a version in place in the same bundle\"; 23:55 \"check the spxi protocol doc in addition to recent deposits - theyre not all.necessarily according to spec\".",
+   "changes": "SPXI Protocol v0.2 layers added (#755): an inscription anchor and a JSON micro-kernel in each of 2 sections, and a closing signature section with the Layer-3 hash 167152aa6e3c44e9eeed0546bb01f37060d1c68e987e485c928699d232bfc245 and the spxi:verifies array. The author's text is unchanged. Nothing is set inside the 2 spans this deposit prints whole; each was checked byte-identical."
+  }
+ ],
+ "axn_prior": [
+  {
+   "axn": "AXN:0DA2.UNCLASSIFIED.🔽↙️⏏️🀄🪧🌅",
+   "hash": "d5dcf88f4de0466b97dae7edda3241f858991a401af89fd2275db336a3c65175",
+   "until": "2026-12-01",
+   "why": "reissued in place with the SPXI Protocol v0.2 layers"
+  }
+ ],
+ "playback": [
+  {
+   "file": "/s/records/1815/AXN-0DA2-playback-20261201.m4a",
+   "label": "Listen: AI playback",
+   "source": "Chrome AI playback (Android)",
+   "recorded": "2026-12-01 12:45 EST",
+   "duration_s": 124.51,
+   "bytes": 3072646,
+   "sha256": "16cd15e368563128a5378447ac372e7aac51ce39fc29b903bef430afd1f936cf",
+   "codec": "aac",
+   "method": "audio stream copied from a screen recording, not re-encoded",
+   "recording_sha256": "6b3a7247b041491edc4678b58cc6a7d02d9314f1debff206bd6107f1f267cb96",
+   "recording_bytes": 67347927,
+   "note": "Recorded on the record page at v1.1.1 (v1.1 with the SPXI v0.2 layers). Screen recording received 2026-12-01 13:47 EST; the time is from the recording's file name."
+  }
+ ],
  "_projection": {
   "note": "Derived file. Canonical machine record is this entry in data/registry.json; the human record is the record_url. Do not edit this file.",
   "record_url": "https://www.alexanarch.org/s/records/1815/",
