@@ -8,7 +8,7 @@ the note says so and the check uses the layer's form (LAYER). Every quotation li
 """
 import glob, pathlib, sys, unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[2]; C = ROOT / "data/corpora"
-DRAFT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).parent / "candidate-second-custody-v0.2.md"
+DRAFT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).parent / "candidate-second-custody-v1.0.md"
 N = lambda s: " ".join(unicodedata.normalize("NFC", s).split())
 def seat(*globs):
     return N(" ".join(pathlib.Path(f).read_text(encoding="utf-8", errors="ignore") for g in globs for f in glob.glob(str(C / g))))
