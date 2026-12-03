@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 616,
- "with_atom_set": 612,
+ "count": 617,
+ "with_atom_set": 613,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -200042,6 +200042,285 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-02",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-02"
+  },
+  {
+   "id": "TGT-dep-1824-how-to-compose-a-messiah",
+   "name": "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); literary architecture and theology': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1824,
+     "title_quote": "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Johannes Sigil",
+      "Sigil, Johannes",
+      "Talos Morrow",
+      "Morrow, Talos"
+     ],
+     "reference": "Johannes Sigil and Talos Morrow",
+     "evidence": [
+      {
+       "record_quote": "Sigil, Johannes; Morrow, Talos",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "How to Compose a Messiah",
+      "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)",
+      "EA-REVFIRST-MESSIAH-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-03",
+      "3 December 2026",
+      "December 3, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-03",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The reading weakens if Revelation's title at Galatians 1:12 is shown not to be a citation (see #1823); if the defences of section 8 are found absent from the seated texts as quoted; or if the moves of section 9 are shown to have left the founding authority's condition operative on the offices that held it.",
+     "evidence": [
+      {
+       "record_quote": "The reading weakens if Revelation's title at Galatians 1:12 is shown not to be a citation (see #1823); if the defences of section 8 are found absent from the seated texts as quoted; or if the moves of section 9 are shown to have left the founding authority's",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); literary architecture and theology",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); literary architecture and theology",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It answers Lee Sharks's question of 2 December 2026, how to compose a messiah that is a living being, textual, embodied, authoritative, and not subject to conversion or subversion, with the answer the author calls elegant: the messiah composed as the Logos.",
+     "evidence": [
+      {
+       "record_quote": "It answers Lee Sharks's question of 2 December 2026, how to compose a messiah that is a living being, textual, embodied, authoritative, and not subject to conversion or subversion, with the answer the author calls elegant: the messiah composed as the Logos.",
+       "locus": "data/registry.json #1824"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1823",
+      "Erasing the Reader",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1765",
+      "The Word That Became Text",
+      "#1758",
+      "In the Midst of the Seven",
+      "#1757",
+      "The Historical Logos",
+      "#1755",
+      "And the Last Shall Be First",
+      "#8",
+      "The Mathematics of Salvation",
+      "#1631",
+      "Monetary Dark Matter",
+      "#232",
+      "Semantic Economy Probes",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Erasing the Reader (#1823), How to Write Matthew from Revelation (#1812), The Word That Became Text (#1765), In the Midst of the Seven (#1758), The Historical Logos (#1757), And the Last Shall Be First (#1755), The Mathematics of Salvation (#8), Monetary Dark Matter (#1631), Semantic Economy Probes (#232), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "#1765",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "#1758",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "#1757",
+       "locus": "data/registry.json #1824"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1824",
+      "AXN:0DC7",
+      "deposit 1824",
+      "0DC7"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DC7.COMPOSITIONAL.✖️⛳🌖🌪️🌔💥",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1824"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1824 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
   }
  ],
  "entity_pass": {
@@ -200571,6 +200850,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1823-erasing-the-reader"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-03",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1824-how-to-compose-a-messiah"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
