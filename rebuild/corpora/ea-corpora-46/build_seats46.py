@@ -118,7 +118,7 @@ S = [
   "The printing of 1893 is public domain."),
  ("tertullian-oehler-1853-1854", "lat", "Tertullian; F. Oehler (ed.)",
   ["ia:quintiseptimiifl0001fanc", "ia:quintiseptimiifl0003fran", "ia:quaesupersuntom01oehlgoog", "ia:quintiseptimiif04tertgoog", "ia:quaesupersuntom00oehlgoog"],
-  "Oehler, Tertulliani quae supersunt omnia (Leipzig, 1853–54), the Archive's copies as catalogued: tom. I, tom. III (two copies) and two copies the catalogue does not number; tom. II not among them",
+  "Oehler, Tertulliani quae supersunt omnia (Leipzig, 1853–54): tom. I (quintiseptimiifl0001fanc); tom. II (quaesupersuntom00oehlgoog, with De praescriptione, Adversus Marcionem, Adversus Valentinianos and Adversus Praxean, identified by content at v1.1); tom. III (quintiseptimiifl0003fran and quaesupersuntom01oehlgoog); and one copy the catalogue does not number (quintiseptimiif04tertgoog)",
   "Oehler died 1904; the printings of 1853–54 are public domain."),
  ("tertullian-migne-pl2", "lat", "Tertullian", ["ia:patrologiaecursu0002mign"], "Patrologia Latina 2 (Migne, 1844): Tertullian, the second volume",
   "The printing of 1844 is public domain."),

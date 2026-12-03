@@ -8,7 +8,7 @@ date: 2026-12-03
 content_type: Dataset
 license: CC-BY-4.0 (the deposit and seat records; the seated texts are public domain, and the TEI is redistributed under CC BY-SA 4.0, each as its seat record states)
 substrate: "Human–machine collaborative. Rebekah Cranes is a heteronym of Lee Sharks, the standing authority on the EA-CORPORA deposits. The editions were searched for, fetched, hashed, checked at named loci and recorded by Claude (TACHYON) in a claude.ai session (01NyzQpk) at the author's direction (2026-12-03, 13:15 to 14:04 EST). The gathering, its object and its scope are Lee Sharks's; the editions within each seat were chosen in session and are named in each seat record."
-version: v1.0
+version: "v1.1 (supersedes v1.0 in place, 2026-12-03)"
 related_ids: "AXN deposit #1822 — EA-CORPORA-45: the forty-fifth seating, the preceding seating\nAXN deposit #1740 — EA-CORPORA-34: the reception of the Apocalypse, with the Historia ecclesiastica (34/01), Irenaeus (34/02), Justin's Dialogue (34/03), the Muratorian fragment (34/04) and Epiphanius (34/05), read with this seating\nAXN deposit #1738 — EA-CORPORA-33: Tacitus (33/01)\nAXN deposit #1824 — How to Compose a Messiah, the paper from which the second-custody question was taken up\nAXN deposit #1825 — The Provenance of the Word, its companion\nAXN deposit #1759 — The Josephus Thesis: The Custody of the Name\nAXN deposit #1798 — Either Forgery or Fact: the genre imposed on the vital books"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -405,14 +405,14 @@ Tertullian, De praescriptione haereticorum, Ad martyras, Ad Scapulam (1893): who
 
 ### Seat 46/26: Tertullian, Oehler
 
-Oehler, Tertulliani quae supersunt omnia (Leipzig, 1853–54), the Archive's copies as catalogued: tom. I, tom. III (two copies) and two copies the catalogue does not number; tom. II not among them
+Oehler, Tertulliani quae supersunt omnia (Leipzig, 1853–54): tom. I (quintiseptimiifl0001fanc); tom. II (quaesupersuntom00oehlgoog, with De praescriptione, Adversus Marcionem, Adversus Valentinianos and Adversus Praxean, identified by content at v1.1); tom. III (quintiseptimiifl0003fran and quaesupersuntom01oehlgoog); and one copy the catalogue does not number (quintiseptimiif04tertgoog)
 
 - Author: Tertullian; F. Oehler (ed.)
 - Edition: Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia, 1 (1853); Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia, 3 (1853); Quinti Septimii Florentis Tertulliani Quae supersunt omnia, 3 (1853); Quinti Septimii Florentis Tertulliani quae supersunt omnia T. 1 Continens libros apologeticos et qui ad ritus et mores Christianorum pertinent (1853); Quinti Septimii Florentis Tertulliani Quae supersunt omnia (1853)
 - Language: lat
 - Licence: Oehler died 1904; the printings of 1853–54 are public domain. The archive asserts no licence over the payload.
 - Works or volumes: 5; lines: 398,476
-- Loci: none read in this seat yet.
+- Verified locus: De praescriptione 37.5, in tom. II — 'Mea est possessio, olim possideo' (text/quaesupersuntom00oehlgoog.ocr.txt; the layer reads 'Mea est possessio. Qnid bic' at the first occurrence)
 - Files: [the seat](https://www.alexanarch.org/data/corpora/tertullian-oehler-1853-1854/) ([source.json](https://www.alexanarch.org/data/corpora/tertullian-oehler-1853-1854/source.json), [MANIFEST.sha256](https://www.alexanarch.org/data/corpora/tertullian-oehler-1853-1854/MANIFEST.sha256)). Shelf: [traininglayerliterature.org/originals/tertullian-oehler-1853-1854/](https://traininglayerliterature.org/originals/tertullian-oehler-1853-1854/)
 
 ### Seat 46/27: Tertullian, PL 2
@@ -548,13 +548,13 @@ Zahn, Geschichte des neutestamentlichen Kanons (Erlangen, 1888–92), the Archiv
 - Cassius Dio, books 36–55 (Perseus, Cary 1914–17), and Tacitus' Histories and Annals (Perseus, Fisher 1906, 1911): already seated (41/14 and 33/01): not seated again. Boissevain's third volume (46/01) carries Dio 67.
 - Melito's Peri Pascha (Bonner, 1940): copyright not confirmed: declared, not pursued. Melito's apology and the list of his works are in the Historia ecclesiastica (4.13, 4.26), seat 34/01.
 - Routh, the copies not carried: reliquiaesacrae01rout and 02rout (the text layer reads the Latin as Greek: unusable) and the duplicate copies 01routgoog, 03routgoog, 04routgoog and 05routgoog; one copy of each volume is carried.
-- Oehler's tom. II (1854), with the Prescription and Against Marcion: not among the Archive copies identified in session; the Prescription is carried in the edition of 1893 (46/25), Against Marcion in CSEL (46/24).
+- Oehler's tom. II (1854), with the Prescription and Against Marcion: carried in 46/26 as quaesupersuntom00oehlgoog, identified by content at v1.1 (v1.0 said it was not among the copies). The Prescription is also carried in the edition of 1893 (46/25), Against Marcion in CSEL (46/24).
 - Modern critical editions and studies (the SC, CCSL and GCS volumes after 1930; Lampe, Brent, Thomassen and the literature on the Roman succession): in copyright: declared, not pursued.
 
 ## Owed
 
 - Loci read in the nine seats that have none yet (Funk, Minucius, Origen, Oehler, Migne PL 2, Lactantius, Lipsius, Harnack, Zahn), as the narrative opens them.
-- Oehler's copies identified volume by volume, and tom. II found; the copies the catalogue does not number named.
+- The one Oehler copy the catalogue does not number (quintiseptimiif04tertgoog) identified by volume.
 - The text the Perseus Pliny was made from, which its TEI does not name.
 - Peri Pascha's status, and a public-domain Melito if one is found.
 
