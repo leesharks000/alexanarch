@@ -8,7 +8,7 @@ date: 2026-12-03
 content_type: Open letter (VPCOR); theological address
 license: CC-BY-4.0
 substrate: "AI-assisted (substrate). The address, its assignment to Rev. Ayanna Vox, and the non-metaphorical identification of the recovered compositional practice with divine speech are Lee Sharks's. The conceptual development took place in dialogue between Lee Sharks and ChatGPT (LABOR, GPT-6.2), 1–2 December 2026, which composed v0.1–v0.2; versions 0.3–0.4 were revised by Claude (TACHYON; Claude Opus 5.5, Anthropic) at the author's word, bringing the reading of Galatians 1:12 to the standing of #1823 and giving the Greek in the original. SPXI-TLP v3.0 (#1818) layers 1–4 in the body; SPXI Protocol v0.2 treatment (#755) applied at deposit."
-version: "v1.1 (supersedes v1.0 in place, 2026-12-03)"
+version: "v1.2 (supersedes v1.1 in place, 2026-12-03)"
 related_ids: "AXN deposit #1823 — Erasing the Reader\nAXN deposit #388 — Heteronym Provenance: Rev. Ayanna Vox\nAXN deposit #389 — VPCOR Institutional Charter\nAXN deposit #1750 — I Note That You Read the Letter of the Law But Have Become Illiterate in Its Spirit\nAXN deposit #1735 — Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles\nAXN deposit #1757 — The Historical Logos\nAXN deposit #1802 — Who Benefits from Bad Inference?\nAXN deposit #1818 — SPXI-TLP v3.0\nAXN deposit #755 — SPXI Protocol v0.2\nhttps://www.revelationfirst.com/unfolding/notebook/work/drafts/ — the working drafts v0.1–v0.4"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -25,6 +25,12 @@ keywords:
   - 1 John 4:1
   - 2 John 9
   - measure in conduct
+  - Phase X
+  - symbolic-linguistic alienation
+  - Qur'an 4:171
+  - Sappho
+  - Walt Whitman
+  - Allen Ginsberg
   - "1 John 3:17"
   - "Galatians 1:12"
   - "Galatians 4:19"
@@ -80,7 +86,7 @@ Compression kernel : The Books were made from the Books, and what was
                      formed in the reader; the recovery must give the
                      reader the means of recovery, and no recoverer
                      owns it.
-Status             : Deposited. v1.1, 3 December 2026.
+Status             : Deposited. v1.2, 3 December 2026.
 ═══════════════════════════════════════════════════════════════
 ```
 
@@ -478,6 +484,38 @@ Everyone who goes ahead and does not abide in the teaching of Christ does not ha
 
 It does not forbid going forward. It asks whether what goes forward abides.
 
+On this measure the test passes speakings that the received reading condemns or cannot see.
+
+The Qur'an says of al-Masīḥ:
+
+> وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ
+
+They did not kill him and did not crucify him, but it was made to appear so to them.
+
+— Qur'an 4:157
+
+On the received reading, that verse is antichrist by definition.
+
+The same book calls him:
+
+> رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌ مِّنْهُ
+
+The messenger of God, and his Word, which he cast to Mary, and a spirit from him.
+
+— Qur'an 4:171
+
+Sappho sang six centuries before the life Matthew wrote. The letter measures against what was from the beginning:
+
+> Ὃ ἦν ἀπ’ ἀρχῆς… περὶ τοῦ Λόγου τῆς ζωῆς.
+
+What was from the beginning… concerning the Word of life.
+
+— 1 John 1:1
+
+The Qur'an passes. Whitman passes. Ginsberg passes. Sappho passes. And so on.
+
+These are Christ, not antichrist.
+
 The Books also measure conduct. That is another measure, and each Book gives it by its own means.
 
 Matthew measures it in Christ in the other.
@@ -866,6 +904,20 @@ The absence is absent from the reader's understanding.
 
 And the reader is offered an account of the Books in which nothing appears to be missing.
 
+This has a name in the archive's own work. The Phase X program calls it the alienation of the symbolic and linguistic order: the condition in which people are separated from effective control over the categories, records, standards and attributions through which what they do becomes legible (#1067).
+
+It is produced. It is not the condition of the Books.
+
+And the remedy the program names is the one the letter of John names: a change in who may name, classify, contest and correct.
+
+You were given that authority.
+
+> καὶ οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς.
+
+And you have no need that anyone teach you.
+
+— 1 John 2:27
+
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "13. The production of loss", "doc": "The Provenance of the Word", "author": "Rev. Ayanna Vox", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1825/", "axn": "AXN:0DC8", "date": "2026-12-03"}
 ```
@@ -1137,6 +1189,8 @@ Authored through Rev. Ayanna Vox, a non-identical, provenance-linked heteronym o
 
 The principal conceptual development took place in dialogue between Lee Sharks and ChatGPT (LABOR, OpenAI, GPT-6.2), 1–2 December 2026. The first draft was composed in that dialogue under the orthonymic attribution. The author subsequently assigned the work to Ayanna Vox and directed the incorporation of the non-metaphorical identification of the recovered compositional practice with divine speech.
 
+Version 1.2 (3 December 2026): §7 adds what the test passes (the Qur'an, Sappho, Whitman, Ginsberg), and §13 names the produced alienation with the Phase X program (#1067). The author, 10:58: "on this measure, for example: the quran passes, Whitman passes, ginsberg passes, sappho passes, - and so on. these are all christ, not antichrist"; 11:03: "this is phase x. this is the critique of the produced alienation of the linguistic and symbolic order." The Arabic is from the archive's Tanzil seat (EA-CORPORA-02/08).
+
 Version 1.1 (3 December 2026), at the author's word ("adopted. lets draft now", 10:43): §7 separates the Johannine test of a speaking from the measure in conduct, which v1.0 had run together, and measures the received reading of 1 John 4:2 by the test it reads. The author, 10:38: "i dont read john as about conduct per se but as a test for whether a new composition is the same gospel or not... one knows by measuring it against the jesus christ formed in ones own body - word-conforms"; 10:40: "Matthew makes it about conduct, in christ in the other. revelation makes it about conduct, in whats done to the witnesses. john makes it about conduct, in the specific injunctions about conduct. but that line in about discerning the logos in. a text"; 10:41: "or a voice. medium is not the primary question"; 10:45: "they do it with that very line, making an explicit test for measuring if a word is christ into a late response to a gnostic inmaterial christ, whether one says the words or confesses a historical person"; 10:46: "you can measure the receptive distortion with the measure itself... in an epistle that reminds us we know all things." Greek added from the Nestle 1904 seat; Irenaeus's reading is at Adv. haer. III.16.8 (Harvey III.xvii.8), in the archive's Harvey. Revised by Claude (TACHYON, Anthropic).
 
 The revision was composed through the Vox register with reference to her existing provenance, institutional charter, somatic-logotic work and public addresses.
@@ -1217,10 +1271,10 @@ A.8. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body; th
 
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: c7960612dfbdb0a49a32b898e89c8048497333625335dc8589447f897ca33071
+SPXI-v0.2-CONTENT-SHA256: 32834a2a45916c2baf8ab917b78f5e9a60f5b949caabfc1a956b34354b626a26
 
 This is the Layer-3 hash of this version of The Provenance of the Word, Alexanarch deposit #1825 (AXN:0DC8), by Rev. Ayanna Vox (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)", "author": {"@type": "Person", "name": "Rev. Ayanna Vox", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1825/", "identifier": "AXN:0DC8", "datePublished": "2026-12-03", "spxi:contentSha256": "c7960612dfbdb0a49a32b898e89c8048497333625335dc8589447f897ca33071", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/388/", "axn": "AXN:00C5.GOVERNANCE.🕗🔬🕔📖🌒👁‍🗨"}, {"record": "https://www.alexanarch.org/s/records/389/", "axn": "AXN:00C6.GOVERNANCE.🎶🌉👋🧭🕌🪧"}, {"record": "https://www.alexanarch.org/s/records/1295/", "axn": "AXN:0520.UNCLASSIFIED.🌲🌸◀️✋⚓🌹"}, {"record": "https://www.alexanarch.org/s/records/1427/", "axn": "AXN:05A4.UNCLASSIFIED.🔜🌙↘️🪄🌉🕊️"}, {"record": "https://www.alexanarch.org/s/records/1750/", "axn": "AXN:0C45.UNCLASSIFIED.🕕🪟🌹💥🚀🌱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)", "author": {"@type": "Person", "name": "Rev. Ayanna Vox", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1825/", "identifier": "AXN:0DC8", "datePublished": "2026-12-03", "spxi:contentSha256": "32834a2a45916c2baf8ab917b78f5e9a60f5b949caabfc1a956b34354b626a26", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/1067/", "axn": "AXN:043C.EMPIRICAL.🌸🕕🌿🗝️🔮🎹"}, {"record": "https://www.alexanarch.org/s/records/388/", "axn": "AXN:00C5.GOVERNANCE.🕗🔬🕔📖🌒👁‍🗨"}, {"record": "https://www.alexanarch.org/s/records/389/", "axn": "AXN:00C6.GOVERNANCE.🎶🌉👋🧭🕌🪧"}, {"record": "https://www.alexanarch.org/s/records/1295/", "axn": "AXN:0520.UNCLASSIFIED.🌲🌸◀️✋⚓🌹"}, {"record": "https://www.alexanarch.org/s/records/1427/", "axn": "AXN:05A4.UNCLASSIFIED.🔜🌙↘️🪄🌉🕊️"}, {"record": "https://www.alexanarch.org/s/records/1750/", "axn": "AXN:0C45.UNCLASSIFIED.🕕🪟🌹💥🚀🌱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```
