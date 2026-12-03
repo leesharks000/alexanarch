@@ -1,9 +1,9 @@
 {
  "_note": "EA-CORPORA-01 — the seated primary source corpora. Each seat is a directory under data/corpora/ holding as-fetched originals, flat ref-tagged normalized text, a commit-pinned source.json, and a SHA-256 manifest. INDEX COMPLETENESS (2026-08-28): this index had drifted to 17 of 39 seats — the second and third seatings never reached it. It is now complete against data/corpora/ and gated by scripts/seat_corpus_postflight.py, which fails when any of the four surfaces of a seat disagree: the seat directory, this index, a seating deposit, and the rendered card at traininglayerliterature.org/originals/<name>/.",
  "_source": "https://www.alexanarch.org/api/corpora.json",
- "_generated": "2026-12-02T15:59:24.359097Z",
- "seats": 383,
- "lines_total": 19173337,
+ "_generated": "2026-12-03T19:19:58.110917Z",
+ "seats": 419,
+ "lines_total": 21051065,
  "principle": "Originals wherever they exist. Where only a translation is available the seat is not taken; where a licence cannot be verified at the file the seat is not taken. Absences are declared, dated and reasoned.",
  "corpora": [
   {
@@ -40515,7 +40515,1720 @@
    "scope": "B. Weiss, on the three letters of John (Meyer's commentary, 1888).",
    "data": "https://www.alexanarch.org/data/corpora/weiss-johannesbriefe-1888/",
    "axn": "AXN:0DC3.ORIGINAL.🕗🔅🔧❌🪜⭕"
+  },
+  {
+   "seat": "EA-CORPORA-46/01",
+   "corpus": "cassius-dio-boissevain-iii",
+   "edition": "Cassii Dionis Cocceiani Historiarvm romanarvm qvae svpersvnt vol. III",
+   "license": {
+    "payload": "Boissevain's edition (Berlin, 1901; Boissevain died 1927) is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "cassii-dionis-historiarum-romanarum-quae-supersunt-3",
+      "url": "https://archive.org/details/cassii-dionis-historiarum-romanarum-quae-supersunt-3",
+      "files": [
+       "Cassii Dionis Historiarum Romanarum quae supersunt 3_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Cassii Dionis Cocceiani Historiarvm romanarvm qvae svpersvnt vol. III",
+       "date": null,
+       "creator": null,
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 64332,
+   "verified_loci": [
+    "67.14, Flavius Clemens — 'Κλήμεντα' (text/cassii-dionis-historiarum-romanarum-quae-supersunt-3.ocr.txt)",
+    "67.14, Domitilla — 'Δομιτίλλαν' (text/cassii-dionis-historiarum-romanarum-quae-supersunt-3.ocr.txt)",
+    "67.14, the charge — 'ἀθεότητος' (text/cassii-dionis-historiarum-romanarum-quae-supersunt-3.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Cassius Dio, Historiae Romanae, ed. U. P. Boissevain, vol. III (books 61–80 in the epitomes), with the epitome of 67.14: Flavius Clemens, Domitilla and the charge of ἀθεότης",
+   "data": "https://www.alexanarch.org/data/corpora/cassius-dio-boissevain-iii/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/02",
+   "corpus": "suetonius-claudius-to-domitian",
+   "edition": "Suetonius, Divus Claudius; Suetonius, Nero; Suetonius, Divus Vespasianus; Suetonius, Divus Titus; Suetonius, Domitianus",
+   "license": {
+    "payload": "Ihm's edition (Leipzig, 1908; Ihm died 1913) is public domain. The TEI is Perseus Digital Library, canonical-latinLit's, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1348/abo015/phi1348.abo015.perseus-lat2.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1348/abo015/phi1348.abo015.perseus-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1348/abo016/phi1348.abo016.perseus-lat2.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1348/abo016/phi1348.abo016.perseus-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1348/abo020/phi1348.abo020.perseus-lat2.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1348/abo020/phi1348.abo020.perseus-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1348/abo021/phi1348.abo021.perseus-lat2.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1348/abo021/phi1348.abo021.perseus-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1348/abo022/phi1348.abo022.perseus-lat2.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1348/abo022/phi1348.abo022.perseus-lat2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 962,
+   "verified_loci": [
+    "Claudius 25.4, Chrestus — 'Chresto' (text/suetonius-claudius.txt)",
+    "Nero 16.2, the Christiani — 'Christiani' (text/suetonius-nero.txt)",
+    "Domitian 15.1, Flavius Clemens — 'Clementem' (text/suetonius-domitian.txt)",
+    "Domitian 17.1, Domitilla — 'Domitill' (text/suetonius-domitian.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Suetonius, the lives from Claudius to Domitian (Claudius, Nero, Vespasian, Titus, Domitian), ed. M. Ihm (Teubner, 1908): Chrestus, the Christiani, Flavius Clemens",
+   "data": "https://www.alexanarch.org/data/corpora/suetonius-claudius-to-domitian/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/03",
+   "corpus": "clement-of-rome-greek",
+   "edition": "Clement of Rome, 1 Clement; (under Clement's name), 2 Clement; (under Clement's name), tlg1271.tlg003",
+   "license": {
+    "payload": "Lake's text (1912; Lake died 1946) and Schwegler's (1847) are public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg001/tlg1271.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1271/tlg001/tlg1271.tlg001.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg003/tlg1271.tlg003.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1271/tlg003/tlg1271.tlg003.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 1131,
+   "verified_loci": [
+    "1 Clem. 47.1, Paul's letter taken up — 'Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου' (text/1-clement.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "1 Clement and 2 Clement (ed. K. Lake, 1912), and the Epistle of Peter to James that opens the Clementine Homilies (ed. A. Schwegler, 1847)",
+   "data": "https://www.alexanarch.org/data/corpora/clement-of-rome-greek/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/04",
+   "corpus": "ignatius-greek",
+   "edition": "Ignatius, Epistulae (tlg001); Ignatius, Epistulae (tlg002)",
+   "license": {
+    "payload": "Lake's text (1912; died 1946) and Funk–Diekamp (1913; Funk died 1907, Diekamp 1943) are public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1443/tlg001/tlg1443.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1443/tlg001/tlg1443.tlg001.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 1617,
+   "verified_loci": [
+    "the bishop, through the letters — 'ἐπισκόπ' (text/ignatius-epistulae.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "The seven letters of Ignatius (ed. K. Lake, 1912), and the long recension with the spurious letters (ed. F. X. Funk and F. Diekamp, 1913)",
+   "data": "https://www.alexanarch.org/data/corpora/ignatius-greek/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/05",
+   "corpus": "polycarp-and-martyrium",
+   "edition": "Polycarp, To the Philippians; (the church of Smyrna), Martyrdom of Polycarp",
+   "license": {
+    "payload": "Lake's text (1912, 1917; died 1946) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1622/tlg001/tlg1622.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1622/tlg001/tlg1622.tlg001.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1484/tlg001/tlg1484.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1484/tlg001/tlg1484.tlg001.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 234,
+   "verified_loci": [
+    "Phil. 13.2, the letters of Ignatius sent — 'ἐπιστολὰς Ἰγνατίου' (text/polycarp-philippians.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Polycarp to the Philippians (ed. K. Lake, 1912), with the collection of Ignatius' letters it sends, and the Martyrdom of Polycarp (ed. Lake, 1917)",
+   "data": "https://www.alexanarch.org/data/corpora/polycarp-and-martyrium/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/06",
+   "corpus": "hermas-pastor",
+   "edition": "Hermas, The Shepherd",
+   "license": {
+    "payload": "Lake's text (1917; died 1946) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1419/tlg001/tlg1419.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1419/tlg001/tlg1419.tlg001.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 1596,
+   "verified_loci": [
+    "Vis. 2.4.3, Clement and the cities abroad — 'πέμψει οὖν Κλήμης εἰς τὰς ἔξω πόλεις, ἐκείνῳ γὰρ ἐπιτέτραπται' (text/hermas-pastor.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "The Shepherd of Hermas (ed. K. Lake, 1917), with Vis. 2.4.3: Clement charged with sending to the cities abroad",
+   "data": "https://www.alexanarch.org/data/corpora/hermas-pastor/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/07",
+   "corpus": "didache",
+   "edition": "(anonymous), Didache",
+   "license": {
+    "payload": "Lake's text (1912; died 1946) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1311/tlg001/tlg1311.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1311/tlg001/tlg1311.tlg001.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 217,
+   "verified_loci": [
+    "2.1, the second commandment of the teaching — 'Δευτέρα δὲ ἐντολὴ τῆς διδαχῆς' (text/didache.txt)",
+    "11, the apostles and prophets — 'προφήτ' (text/didache.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "The Didache, the Teaching of the Twelve Apostles (ed. K. Lake, 1912): the church order, its apostles and prophets, and the instruction on whom to receive",
+   "data": "https://www.alexanarch.org/data/corpora/didache/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/08",
+   "corpus": "barnabas",
+   "edition": "(under Barnabas' name), Epistle of Barnabas",
+   "license": {
+    "payload": "Lake's text (1912; died 1946) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1216/tlg001/tlg1216.tlg001.opp-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1216/tlg001/tlg1216.tlg001.opp-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 410,
+   "verified_loci": [
+    "4.3, the writing of Enoch — 'περὶ οὖ γέγραπται, ὡς Ἐνὼχ' (text/barnabas.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "The Epistle of Barnabas (ed. K. Lake, 1912)",
+   "data": "https://www.alexanarch.org/data/corpora/barnabas/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/09",
+   "corpus": "lightfoot-apostolic-fathers-1889-1890",
+   "edition": "The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations, 1: 1 (1890); The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations, 1: 2 (1890); The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations, 2: 1 (1889); The apostolic fathers ... by the late J.B. Lightfoot, 2, Pt.2 (1889); The apostolic fathers ... by the late J.B. Lightfoot, part 2 vol 3 (1889)",
+   "license": {
+    "payload": "Lightfoot died 1889; the printings of 1889–1890 are public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "apostolicfathers0101clem",
+      "url": "https://archive.org/details/apostolicfathers0101clem",
+      "files": [
+       "apostolicfathers0101clem_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations",
+       "date": "1890",
+       "creator": [
+        "Clement I, Pope",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+        "Polycarp, Saint, Bishop of Smyrna",
+        "Lightfoot, Joseph Barber, 1828-1889"
+       ],
+       "volume": "1: 1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "apostolicfathers0102clem",
+      "url": "https://archive.org/details/apostolicfathers0102clem",
+      "files": [
+       "apostolicfathers0102clem_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations",
+       "date": "1890",
+       "creator": [
+        "Clement I, Pope",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+        "Polycarp, Saint, Bishop of Smyrna",
+        "Lightfoot, Joseph Barber, 1828-1889"
+       ],
+       "volume": "1: 2"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "apostolicfathers0201clem",
+      "url": "https://archive.org/details/apostolicfathers0201clem",
+      "files": [
+       "apostolicfathers0201clem_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Apostolic Fathers : a revised text with introductions, notes, dissertations, and translations",
+       "date": "1889",
+       "creator": [
+        "Clement I, Pope",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+        "Polycarp, Saint, Bishop of Smyrna",
+        "Lightfoot, Joseph Barber, 1828-1889"
+       ],
+       "volume": "2: 1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "p2apostolicfathe02clemuoft",
+      "url": "https://archive.org/details/p2apostolicfathe02clemuoft",
+      "files": [
+       "p2apostolicfathe02clemuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The apostolic fathers ... by the late J.B. Lightfoot",
+       "date": "1889-90",
+       "creator": [
+        "Clement I, Pope",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+        "Polycarp, Saint, Bishop of Smyrna",
+        "Lightfoot, Joseph Barber, 1828-1889"
+       ],
+       "volume": "2, Pt.2"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "apostolicfathep2v3clemuoft",
+      "url": "https://archive.org/details/apostolicfathep2v3clemuoft",
+      "files": [
+       "apostolicfathep2v3clemuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The apostolic fathers ... by the late J.B. Lightfoot",
+       "date": "1889-90",
+       "creator": [
+        "Clement I, Pope",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110",
+        "Polycarp, Saint, Bishop of Smyrna",
+        "Lightfoot, Joseph Barber, 1828-1889"
+       ],
+       "volume": "part 2 vol 3"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat, eng",
+   "lines": 238606,
+   "verified_loci": [
+    "Part I, Flavius Clemens — 'Flavius Clemens' (text/apostolicfathers0101clem.ocr.txt)",
+    "Part I, Domitilla — 'Domitilla' (text/apostolicfathers0101clem.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Lightfoot, The Apostolic Fathers, Part I: S. Clement of Rome (2 vols, 1890), with the essay on Flavius Clemens and Domitilla, and Part II: S. Ignatius, S. Polycarp (3 vols, 1889)",
+   "data": "https://www.alexanarch.org/data/corpora/lightfoot-apostolic-fathers-1889-1890/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/10",
+   "corpus": "lightfoot-harmer-apostolic-fathers-1891",
+   "edition": "The Apostolic fathers : comprising the Epistles (genuine and spurious) of Clement of Rome, the Epistles of S. Ignatius, the Epistles of S. Polycarp, the Martyrdom of S. Polycarp, the Teaching of the Apostles, the Epistle of Barnabas, the Shepherd of Hermas, the Epistle to Diognetus, the Fragments of Papias, the Reliques of the elders preserved in Irenaeus : revised texts (1891)",
+   "license": {
+    "payload": "Lightfoot died 1889, Harmer 1944; the printing of 1891 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "apostolicfathers00lighuoft",
+      "url": "https://archive.org/details/apostolicfathers00lighuoft",
+      "files": [
+       "apostolicfathers00lighuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Apostolic fathers : comprising the Epistles (genuine and spurious) of Clement of Rome, the Epistles of S. Ignatius, the Epistles of S. Polycarp, the Martyrdom of S. Polycarp, the Teaching of the Apostles, the Epistle of Barnabas, the Shepherd of Hermas, the Epistle to Diognetus, the Fragments of Papias, the Reliques of the elders preserved in Irenaeus : revised texts",
+       "date": "1891",
+       "creator": [
+        "Lightfoot, Joseph Barber, 1828-1889",
+        "Harmer, J. R. (John Reginald), 1857-1944"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, eng",
+   "lines": 41091,
+   "verified_loci": [
+    "the contents, Diognetus and Papias — 'the Epistle to Diognetus' (text/apostolicfathers00lighuoft.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Lightfoot and Harmer, The Apostolic Fathers (1891): the texts in one volume, with Papias' fragments and the Epistle to Diognetus",
+   "data": "https://www.alexanarch.org/data/corpora/lightfoot-harmer-apostolic-fathers-1891/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/11",
+   "corpus": "funk-patres-apostolici-1901",
+   "edition": "Patres apostolici, 1 (1901); Patres apostolici, 2 vols; Patres apostolici, 2 vols",
+   "license": {
+    "payload": "Funk died 1907; the printing of 1901 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patresapostolic00piongoog",
+      "url": "https://archive.org/details/patresapostolic00piongoog",
+      "files": [
+       "patresapostolic00piongoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patres apostolici",
+       "date": "1901",
+       "creator": [
+        "Clement I, Pope. Epistola ad Corinthios. I",
+        "Clement I, Pope. Epistola ad Corinthios. II",
+        "Ignatius, Saint, Bishop of Antioch, d. ca. 110. Epistolae",
+        "Polycarp, Saint, Bishop of Smyrna. Epistola ad Phillippenses",
+        "Papias, Saint, bp. of Hierapolis, 2nd cent",
+        "Quadratus",
+        "Irenaeus, Saint, Bishop of Lyon",
+        "Hermas, 2nd cent",
+        "Clement I, Pope, supposed author. Epistolae de virginitate",
+        "Polycarp, Saint, Bishop of Smyrna. Fragmenta",
+        "Pionius, supposed author. Vita Polycarpi",
+        "Funk, F. X. von (Franz Xaver), 1840-1907"
+       ],
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "patres-apostolici",
+      "url": "https://archive.org/details/patres-apostolici",
+      "files": [
+       "Funk1_djvu.txt",
+       "Funk2_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patres apostolici, 2 vols",
+       "date": null,
+       "creator": null,
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 143433,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Funk, Patres apostolici (Tübingen, 1901): vol. 1, and a second copy of both volumes (Funk1, Funk2), the texts with the Latin facing",
+   "data": "https://www.alexanarch.org/data/corpora/funk-patres-apostolici-1901/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/12",
+   "corpus": "pliny-epistulae",
+   "edition": "Pliny the Younger, Epistulae; Epistularum libri novem, epistularum ad Traianum liber, Panegyricus (1886)",
+   "license": {
+    "payload": "Keil's edition (1886; Keil died 1894) is public domain; the Perseus TEI does not name its source edition. The TEI is Perseus Digital Library, canonical-latinLit's, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/73723c273e0a3da6189d0fe09c0e6d724d87376b/data/phi1318/phi001/phi1318.phi001.perseus-lat1.xml",
+      "source": "Perseus Digital Library, canonical-latinLit",
+      "repository": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "73723c273e0a3da6189d0fe09c0e6d724d87376b",
+      "file": "data/phi1318/phi001/phi1318.phi001.perseus-lat1.xml"
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "epistularumlibr00plingoog",
+      "url": "https://archive.org/details/epistularumlibr00plingoog",
+      "files": [
+       "epistularumlibr00plingoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Epistularum libri novem, epistularum ad Traianum liber, Panegyricus",
+       "date": "1886",
+       "creator": "C. Plinius Caecilius Secundus,  Heinrich Keil ,  Pliny",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 22393,
+   "verified_loci": [
+    "10.96, the hymn to Christ — 'carmenque Christo quasi deo' (text/pliny-epistulae.txt)",
+    "10.96, twenty years before — 'ante viginti' (text/pliny-epistulae.txt)",
+    "10.96 in Keil — 'Christo quasi deo' (text/epistularumlibr00plingoog.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Pliny's letters, with Book 10 and the letter on the Christians (10.96) and Trajan's reply (10.97): the Perseus TEI, and Keil's edition (Leipzig, 1886)",
+   "data": "https://www.alexanarch.org/data/corpora/pliny-epistulae/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/13",
+   "corpus": "lucian-peregrinus-alexander",
+   "edition": "Lucianus; recognovit Immanuel Bekker, 1 (1853); Lucianus; recognovit Immanuel Bekker, 2 (1853); Lucian, Alexander",
+   "license": {
+    "payload": "Bekker's edition (1853; Bekker died 1871) and Harmon's vol. IV (1925; Harmon died 1950) are public domain. The Perseus Peregrinus (Harmon, Loeb V, 1936) is not carried: published after 1930. The TEI is Perseus Digital Library, canonical-greekLit's, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "lucianus01luci",
+      "url": "https://archive.org/details/lucianus01luci",
+      "files": [
+       "lucianus01luci_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Lucianus; recognovit Immanuel Bekker",
+       "date": "1853",
+       "creator": [
+        "Lucian, of Samosata",
+        "Bekker, Immanuel, 1785-1871"
+       ],
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "lucianus02luci",
+      "url": "https://archive.org/details/lucianus02luci",
+      "files": [
+       "lucianus02luci_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Lucianus; recognovit Immanuel Bekker",
+       "date": "1853",
+       "creator": [
+        "Lucian, of Samosata",
+        "Bekker, Immanuel, 1785-1871"
+       ],
+       "volume": "2"
+      }
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0062/tlg038/tlg0062.tlg038.perseus-grc2.xml",
+      "source": "Perseus Digital Library, canonical-greekLit",
+      "repository": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "cc8a039fd0cecbf2d03738b8bf013f0335595303",
+      "file": "data/tlg0062/tlg038/tlg0062.tlg038.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 60220,
+   "verified_loci": [
+    "Peregrinus 11, the wisdom of the Christians — 'σοφίαν τῶν χριστιανῶν' (text/lucianus02luci.ocr.txt)",
+    "Peregrinus 11, the books — 'καὶ τῶν βίβλων τὰς' (text/lucianus02luci.ocr.txt)",
+    "Alexander 25, Pontus full of Christians — 'χριστιανῶν τὸν Πόντον' (text/lucianus02luci.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Lucian, ed. I. Bekker (Leipzig, 1853, 2 vols), with the Peregrinus (the Christians of Palestine and their books, 11–16) and the Alexander (Pontus 'full of Christians', 25, 38); the Alexander also in Harmon's text (Loeb IV, 1925)",
+   "data": "https://www.alexanarch.org/data/corpora/lucian-peregrinus-alexander/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/14",
+   "corpus": "marcus-aurelius-ad-se-ipsum",
+   "edition": "Marcus Aurelius, Ad se ipsum",
+   "license": {
+    "payload": "Leopold's edition (1908) is public domain. The TEI is Perseus Digital Library, canonical-greekLit's, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0562/tlg001/tlg0562.tlg001.perseus-grc2.xml",
+      "source": "Perseus Digital Library, canonical-greekLit",
+      "repository": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "cc8a039fd0cecbf2d03738b8bf013f0335595303",
+      "file": "data/tlg0562/tlg001/tlg0562.tlg001.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 1677,
+   "verified_loci": [
+    "11.3, as the Christians — 'ὡς οἱ Χριστιανοί' (text/marcus-aurelius.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Marcus Aurelius, Ad se ipsum, ed. J. H. Leopold (Teubner, 1908), with 11.3 on the Christians",
+   "data": "https://www.alexanarch.org/data/corpora/marcus-aurelius-ad-se-ipsum/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/15",
+   "corpus": "justin-apologiae",
+   "edition": "Justin, Apologies",
+   "license": {
+    "payload": "Rauschen's edition (1911; Rauschen died 1917) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0645/tlg001/tlg0645.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0645/tlg001/tlg0645.tlg001.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 139,
+   "verified_loci": [
+    "1 Apol. 67.3, the memoirs and the prophets — 'τὰ ἀπομνημονεύματα τῶν ἀποστόλων ἢ τὰ συγγράμματα τῶν προφητῶν ἀναγινώσκεται' (text/justin-apologiae.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Justin, the two Apologies, ed. G. Rauschen (Florilegium Patristicum 2, 1911): the memoirs of the apostles read with the prophets (1 Apol. 67) (the Dialogue is seat 34/03)",
+   "data": "https://www.alexanarch.org/data/corpora/justin-apologiae/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/16",
+   "corpus": "tatian-oratio",
+   "edition": "Tatian, Oratio ad Graecos",
+   "license": {
+    "payload": "Otto's edition (1851; Otto died 1897) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1766/tlg001/tlg1766.tlg001.perseus-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1766/tlg001/tlg1766.tlg001.perseus-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 86,
+   "verified_loci": [
+    "18, Justin named — 'ὁ θαυμασιώτατος Ἰουστῖνος' (text/tatian-oratio.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Tatian, Oratio ad Graecos, ed. J. C. T. Otto (Corpus apologetarum 6, 1851)",
+   "data": "https://www.alexanarch.org/data/corpora/tatian-oratio/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/17",
+   "corpus": "athenagoras",
+   "edition": "Athenagoras, Legatio; Athenagoras, De resurrectione",
+   "license": {
+    "payload": "The edition of 1876 is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc2.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1205/tlg001/tlg1205.tlg001.perseus-grc2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1205/tlg002/tlg1205.tlg002.perseus-grc2.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1205/tlg002/tlg1205.tlg002.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 664,
+   "verified_loci": [
+    "Legatio, the address to Marcus Aurelius and Commodus — 'Αὐτοκράτορσιν Μάρκῳ Αὐρηλίῳ Ἀντωνίνῳ καὶ Λουκίῳ Αὐρηλίῳ Κομμόδῳ' (text/athenagoras-legatio.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Athenagoras, Legatio and De resurrectione (ed. F. A. March and W. B. Owen, New York, 1876)",
+   "data": "https://www.alexanarch.org/data/corpora/athenagoras/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/18",
+   "corpus": "theophilus-ad-autolycum",
+   "edition": "Theophilus of Antioch, Ad Autolycum",
+   "license": {
+    "payload": "Otto's edition (1861; died 1897) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc2.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg1725/tlg001/tlg1725.tlg001.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 168,
+   "verified_loci": [
+    "2.22, John named — 'ἐξ ὧν Ἰωάννης λέγει' (text/theophilus-autolycum.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Theophilus, Ad Autolycum, ed. J. C. T. Otto (Corpus apologetarum 8, 1861)",
+   "data": "https://www.alexanarch.org/data/corpora/theophilus-ad-autolycum/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/19",
+   "corpus": "minucius-felix-csel-02",
+   "edition": "Minucius Felix, CSEL 2 (Halm, 1867)",
+   "license": {
+    "payload": "Halm's edition (1867; Halm died 1882) is public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL02.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL02.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 2157,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "CSEL 2 (ed. K. Halm, 1867): Minucius Felix, Octavius, with Firmicus Maternus, De errore profanarum religionum",
+   "data": "https://www.alexanarch.org/data/corpora/minucius-felix-csel-02/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/20",
+   "corpus": "routh-reliquiae-sacrae-1846",
+   "edition": "Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit (1846); Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit (1846); Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit (1846); Reliquiae Sacrae, sive, Auctorum fere jam perditorum secundi tertiique saeculi post Christum natum quae supersunt; accedunt Synodi, et Epistolae canonicae, Nicaeno concilio antiquiores, 4 (1846); Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit (1846)",
+   "license": {
+    "payload": "Routh died 1854; the printings of 1846–48 are public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "reliquiaesacrae07routgoog",
+      "url": "https://archive.org/details/reliquiaesacrae07routgoog",
+      "files": [
+       "reliquiaesacrae07routgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit",
+       "date": "1846",
+       "creator": "Routh, Martin Joseph, 1755-1854",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "reliquiaesacrae06routgoog",
+      "url": "https://archive.org/details/reliquiaesacrae06routgoog",
+      "files": [
+       "reliquiaesacrae06routgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit",
+       "date": "1846",
+       "creator": "Routh, Martin Joseph, 1755-1854",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "reliquiaesacrae08routgoog",
+      "url": "https://archive.org/details/reliquiaesacrae08routgoog",
+      "files": [
+       "reliquiaesacrae08routgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit",
+       "date": "1846",
+       "creator": "Routh, Martin Joseph, 1755-1854",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "reliquiaesacraes04rout",
+      "url": "https://archive.org/details/reliquiaesacraes04rout",
+      "files": [
+       "reliquiaesacraes04rout_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Reliquiae Sacrae, sive, Auctorum fere jam perditorum secundi tertiique saeculi post Christum natum quae supersunt; accedunt Synodi, et Epistolae canonicae, Nicaeno concilio antiquiores",
+       "date": "1846",
+       "creator": [
+        "Routh, Martin Joseph, 1755-1854",
+        "Agrippa Castor",
+        "Alexander, of Jerusalem, Bishop",
+        "Ambrosius, Alexandrinus",
+        "Apollinaris, Claudius",
+        "Apollinius",
+        "Archelaus, Bp. of Mesopotamia",
+        "Aristides",
+        "Ariston Pellaeus",
+        "Caius, Presbyter Romanus",
+        "Cornelius, Bp. of Rome",
+        "Dionysius, Corinthius, Bp",
+        "Dionysius Alexandrinus, \"the Great\"",
+        "Gregory, Thaumaturgus, Saint, ca. 213-ca. 270",
+        "Dionysius, Romanus",
+        "Hegesippus",
+        "Julius Africanus",
+        "Lucianus, Presbyter of Antioch",
+        "Maximus",
+        "Melito, Saint, Bishop of Sardis, 2nd cent",
+        "Pantaenus",
+        "Papias",
+        "Petrus, Alexandrinus",
+        "Pierius",
+        "Pintyus",
+        "Phileas Thmuetanus",
+        "Quadrates, Atheniensis",
+        "Rhodon",
+        "Theognostus",
+        "Victorinus",
+        "Augustine, Saint, Bishop of Hippo",
+        "Serapion, Bp. of Antioch, 192-211",
+        "Polycrates, Bp. of Ephesus",
+        "Thomas, Bp. of Alexandria"
+       ],
+       "volume": "4"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "reliquiaesacrae02routgoog",
+      "url": "https://archive.org/details/reliquiaesacrae02routgoog",
+      "files": [
+       "reliquiaesacrae02routgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Reliquiae sacrae, sive, auctorum fere jam perditorum : secundi Tertiique saeculi post christum natum quae supersunt. Accedunt synodi, et epistolae canonicae, Nicaeno Concilio antiquiores. Ad codices mss. recensuit, notisque illustravit",
+       "date": "1846",
+       "creator": "Routh, Martin Joseph, 1755-1854",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 138310,
+   "verified_loci": [
+    "vol. I, Papias — 'PAPIAS' (text/reliquiaesacrae07routgoog.ocr.txt)",
+    "vol. I, Hegesippus — 'HEGESIPP' (text/reliquiaesacrae07routgoog.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Routh, Reliquiae sacrae, the second edition (Oxford, 1846–48), five volumes, one copy of each as identified by its running heads: I (Papias, Hegesippus, Melito, Dionysius of Corinth, Polycrates), II, III, IV, V",
+   "data": "https://www.alexanarch.org/data/corpora/routh-reliquiae-sacrae-1846/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/21",
+   "corpus": "clement-of-alexandria",
+   "edition": "Clement of Alexandria, Protrepticus; Clement of Alexandria, Paedagogus; Clement of Alexandria, Stromateis; Clement of Alexandria, tlg0555.tlg005; Clement of Alexandria, tlg0555.tlg006; Clement of Alexandria, tlg0555.tlg007",
+   "license": {
+    "payload": "Stählin's edition (1905–09; Stählin died 1949) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The TEI is Perseus Digital Library, canonical-greekLit's, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0555/tlg001/tlg0555.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0555/tlg001/tlg0555.tlg001.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0555/tlg002/tlg0555.tlg002.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0555/tlg002/tlg0555.tlg002.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/cc8a039fd0cecbf2d03738b8bf013f0335595303/data/tlg0555/tlg004/tlg0555.tlg004.perseus-grc2.xml",
+      "source": "Perseus Digital Library, canonical-greekLit",
+      "repository": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "cc8a039fd0cecbf2d03738b8bf013f0335595303",
+      "file": "data/tlg0555/tlg004/tlg0555.tlg004.perseus-grc2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0555/tlg005/tlg0555.tlg005.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0555/tlg005/tlg0555.tlg005.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0555/tlg006/tlg0555.tlg006.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0555/tlg006/tlg0555.tlg006.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0555/tlg007/tlg0555.tlg007.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg0555/tlg007/tlg0555.tlg007.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 3220,
+   "verified_loci": [
+    "Strom. 4.17, Clement of Rome's letter named — 'ὁ Κλήμης ἐν τῇ πρὸς Κορινθίους ἐπιστολῇ' (text/clement-alexandria-stromateis.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Clement of Alexandria, ed. O. Stählin (GCS, 1905–09): Protrepticus, Paedagogus, Stromateis, Eclogae propheticae, Quis dives salvetur, Excerpta ex Theodoto",
+   "data": "https://www.alexanarch.org/data/corpora/clement-of-alexandria/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/22",
+   "corpus": "origen-contra-celsum",
+   "edition": "Origen, Contra Celsum",
+   "license": {
+    "payload": "Koetschau's edition (1899; died 1939) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2042/tlg001/tlg2042.tlg001.perseus-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg2042/tlg001/tlg2042.tlg001.perseus-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 1600,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Origen, Contra Celsum, ed. P. Koetschau (GCS, 1899)",
+   "data": "https://www.alexanarch.org/data/corpora/origen-contra-celsum/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/23",
+   "corpus": "hippolytus-refutatio",
+   "edition": "Hippolytus, Refutatio omnium haeresium",
+   "license": {
+    "payload": "Wendland's edition (1916; Wendland died 1915) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2115/tlg060/tlg2115.tlg060.opp-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg2115/tlg060/tlg2115.tlg060.opp-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 3157,
+   "verified_loci": [
+    "9, Callistus — 'Καὶ πῶς Κάλλιστος' (text/hippolytus-refutatio.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Refutatio omnium haeresium, ed. P. Wendland (GCS, 1916)",
+   "data": "https://www.alexanarch.org/data/corpora/hippolytus-refutatio/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/24",
+   "corpus": "tertullian-csel",
+   "edition": "Tertullian, Adversus Marcionem; Tertullian, Adversus Valentinianos; Tertullian, Adversus Praxean; Tertullian, Ad nationes; Tertullian, De pudicitia; Tertullian, Scorpiace; Tertullian, De carnis resurrectione",
+   "license": {
+    "payload": "Reifferscheid–Wissowa (1890; died 1887 and 1931) and Kroymann (1906; died 1951) are public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa006/stoa0275.stoa006.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa006/stoa0275.stoa006.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa008/stoa0275.stoa008.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa008/stoa0275.stoa008.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa007/stoa0275.stoa007.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa007/stoa0275.stoa007.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa002/stoa0275.stoa002.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa002/stoa0275.stoa002.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa025/stoa0275.stoa025.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa025/stoa0275.stoa025.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa030/stoa0275.stoa030.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa030/stoa0275.stoa030.opp-lat2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0275/stoa026/stoa0275.stoa026.opp-lat2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0275/stoa026/stoa0275.stoa026.opp-lat2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 743,
+   "verified_loci": [
+    "Adv. Marc. 4.7, Capharnaum — 'in ciuitatem Galilaeae Capharnaum' (text/tertullian-adv-marcionem.txt)",
+    "De pud. 1.6, the edict — 'pontifex scilicet maximus' (text/tertullian-de-pudicitia.txt)",
+    "De pud. 1.6, bishop of bishops — 'episcopus episcoporum' (text/tertullian-de-pudicitia.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Tertullian from CSEL 20 (Reifferscheid and Wissowa, 1890) and 47 (Kroymann, 1906): Adversus Marcionem, Adversus Valentinianos, Adversus Praxean, Ad nationes, De pudicitia, Scorpiace, De carnis resurrectione",
+   "data": "https://www.alexanarch.org/data/corpora/tertullian-csel/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/25",
+   "corpus": "tertullian-de-praescriptione-1893",
+   "edition": "De praescriptione haereticorum ad martyras, Ad scapulam (1893)",
+   "license": {
+    "payload": "The printing of 1893 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "depraescription00tertgoog",
+      "url": "https://archive.org/details/depraescription00tertgoog",
+      "files": [
+       "depraescription00tertgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "De praescriptione haereticorum ad martyras, Ad scapulam",
+       "date": "1893",
+       "creator": "Tertullian",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 10889,
+   "verified_loci": [
+    "the incipit — 'praesentium temporum' (text/depraescription00tertgoog.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Tertullian, De praescriptione haereticorum, Ad martyras, Ad Scapulam (1893): who may read the scriptures, and whose they are",
+   "data": "https://www.alexanarch.org/data/corpora/tertullian-de-praescriptione-1893/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/26",
+   "corpus": "tertullian-oehler-1853-1854",
+   "edition": "Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia, 1 (1853); Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia, 3 (1853); Quinti Septimii Florentis Tertulliani Quae supersunt omnia, 3 (1853); Quinti Septimii Florentis Tertulliani quae supersunt omnia T. 1 Continens libros apologeticos et qui ad ritus et mores Christianorum pertinent (1853); Quinti Septimii Florentis Tertulliani Quae supersunt omnia (1853)",
+   "license": {
+    "payload": "Oehler died 1904; the printings of 1853–54 are public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "quintiseptimiifl0001fanc",
+      "url": "https://archive.org/details/quintiseptimiifl0001fanc",
+      "files": [
+       "quintiseptimiifl0001fanc_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia",
+       "date": "1853",
+       "creator": "Fanciscus Oehler",
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "quintiseptimiifl0003fran",
+      "url": "https://archive.org/details/quintiseptimiifl0003fran",
+      "files": [
+       "quintiseptimiifl0003fran_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Quinti Septimii Florentis: Tertulliani Quae Supersunt Omnia",
+       "date": "1853",
+       "creator": "Franciscus Oehler",
+       "volume": "3"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "quaesupersuntom01oehlgoog",
+      "url": "https://archive.org/details/quaesupersuntom01oehlgoog",
+      "files": [
+       "quaesupersuntom01oehlgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Quinti Septimii Florentis Tertulliani Quae supersunt omnia",
+       "date": "1853",
+       "creator": "Tertullian, approximately 160-approximately 230",
+       "volume": "3"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "quintiseptimiif04tertgoog",
+      "url": "https://archive.org/details/quintiseptimiif04tertgoog",
+      "files": [
+       "quintiseptimiif04tertgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Quinti Septimii Florentis Tertulliani quae supersunt omnia T. 1 Continens libros apologeticos et qui ad ritus et mores Christianorum pertinent",
+       "date": "1853",
+       "creator": "Tertullianus, Quintus Septimius Florens 150-230",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "quaesupersuntom00oehlgoog",
+      "url": "https://archive.org/details/quaesupersuntom00oehlgoog",
+      "files": [
+       "quaesupersuntom00oehlgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Quinti Septimii Florentis Tertulliani Quae supersunt omnia",
+       "date": "1853",
+       "creator": "Tertullian, approximately 160-approximately 230",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 398476,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Oehler, Tertulliani quae supersunt omnia (Leipzig, 1853–54), the Archive's copies as catalogued: tom. I, tom. III (two copies) and two copies the catalogue does not number; tom. II not among them",
+   "data": "https://www.alexanarch.org/data/corpora/tertullian-oehler-1853-1854/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/27",
+   "corpus": "tertullian-migne-pl2",
+   "edition": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...], 2 (1844)",
+   "license": {
+    "payload": "The printing of 1844 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu0002mign",
+      "url": "https://archive.org/details/patrologiaecursu0002mign",
+      "files": [
+       "patrologiaecursu0002mign_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus, sive biblioteca universalis, integra, uniformis, commoda, oeconomica, omnium SS. Patrum, doctorum scriptorumque ecclesiasticorum ... : [Series Latina ...]",
+       "date": "1844",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875, compiler",
+       "volume": "2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 130552,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Patrologia Latina 2 (Migne, 1844): Tertullian, the second volume",
+   "data": "https://www.alexanarch.org/data/corpora/tertullian-migne-pl2/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/28",
+   "corpus": "cyprian-csel-03",
+   "edition": "Cyprian, CSEL 3.1 (Hartel, 1868); Cyprian, CSEL 3.2, the letters (Hartel, 1871); Cyprian, CSEL 3.3 (Hartel, 1871)",
+   "license": {
+    "payload": "Hartel's edition (1868–71; Hartel died 1907) is public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_1/CSEL03_1.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL03_1/CSEL03_1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_2.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL03_2.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_3/CSEL03_3.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL03_3/CSEL03_3.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 7934,
+   "verified_loci": [
+    "De unitate 4, on one he builds the church — 'super unum aedificat ecclesiam' (text/cyprian-csel-03-1.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Cyprian, CSEL 3.1–3.3 (ed. W. Hartel, 1868–71): the treatises, among them De catholicae ecclesiae unitate, the letters, and the works under his name",
+   "data": "https://www.alexanarch.org/data/corpora/cyprian-csel-03/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/29",
+   "corpus": "eusebius-vc-pe-de",
+   "edition": "Eusebius, Vita Constantini; Eusebius, Praeparatio evangelica; Eusebius, Demonstratio evangelica",
+   "license": {
+    "payload": "Heikel (1902; died 1926) and Dindorf (1867; died 1883) are public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2018/tlg020/tlg2018.tlg020.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg2018/tlg020/tlg2018.tlg020.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2018/tlg001/tlg2018.tlg001.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg2018/tlg001/tlg2018.tlg001.1st1K-grc1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg2018/tlg005/tlg2018.tlg005.1st1K-grc1.xml",
+      "source": "First Thousand Years of Greek (Open Greek and Latin)",
+      "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "file": "data/tlg2018/tlg005/tlg2018.tlg005.1st1K-grc1.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 16668,
+   "verified_loci": [
+    "VC 4.36, the fifty copies — 'πεντήκοντα σωμάτια ἐν διφθέραις' (text/eusebius-vita-constantini.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Eusebius, Vita Constantini (ed. I. A. Heikel, 1902), with 4.36, the fifty copies; Praeparatio and Demonstratio evangelica (ed. W. Dindorf, 1867) (the Historia ecclesiastica is seat 34/01)",
+   "data": "https://www.alexanarch.org/data/corpora/eusebius-vc-pe-de/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/30",
+   "corpus": "lactantius",
+   "edition": "Lactantius, De mortibus persecutorum; Lactantius, CSEL 19, Divinae institutiones (Brandt, 1890); Lactantius, CSEL 27 (Brandt and Laubmann, 1893–97)",
+   "license": {
+    "payload": "Brandt–Laubmann (1890–97; Brandt died 1938, Laubmann 1896) is public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0171/stoa002/stoa0171.stoa002.opp-lat1.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "data/stoa0171/stoa002/stoa0171.stoa002.opp-lat1.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL19/CSEL19.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL19/CSEL19.xml"
+     },
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL27.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL27.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 18178,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Lactantius, De mortibus persecutorum, and CSEL 19 and 27 (ed. S. Brandt and G. Laubmann, 1890–97): the Divinae institutiones and the shorter works",
+   "data": "https://www.alexanarch.org/data/corpora/lactantius/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/31",
+   "corpus": "optatus-csel-26",
+   "edition": "Optatus, CSEL 26 (Ziwsa, 1893)",
+   "license": {
+    "payload": "Ziwsa's edition (1893) is public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL26/CSEL26.xml",
+      "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+      "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "file": "Volumes/CSEL26/CSEL26.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 3475,
+   "verified_loci": [
+    "2.3, the one chair and its list — 'sedit prior Petrus, cui successit Linus, Lino successit Clemens' (text/optatus-csel-26.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Optatus, Contra Parmenianum Donatistam, with the appendix of documents, CSEL 26 (ed. K. Ziwsa, 1893): the Roman list from Peter (2.3)",
+   "data": "https://www.alexanarch.org/data/corpora/optatus-csel-26/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/32",
+   "corpus": "duchesne-liber-pontificalis-i",
+   "edition": "Le Liber pontificalis; texte, introduction et commentaire par L. Duchesne (Volume 1) (1886)",
+   "license": {
+    "payload": "Duchesne died 1922; the printing of 1886 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "duchesne01",
+      "url": "https://archive.org/details/duchesne01",
+      "files": [
+       "duchesne1_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Le Liber pontificalis; texte, introduction et commentaire par L. Duchesne (Volume 1)",
+       "date": "1886",
+       "creator": "Louis Marie Olivier Duchesne (1843-1922)",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, fra",
+   "lines": 212129,
+   "verified_loci": [
+    "the catalogues compared, Peter to Clement — 'Petrus ann. XXV' (text/duchesne01.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Duchesne, Le Liber pontificalis, I (Paris, 1886): the text, the catalogues and the commentary",
+   "data": "https://www.alexanarch.org/data/corpora/duchesne-liber-pontificalis-i/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/33",
+   "corpus": "mommsen-chronica-minora-i",
+   "edition": "Chronica minora saec, 9 (1892)",
+   "license": {
+    "payload": "Mommsen died 1903; the printing of 1892 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "chronicaminorasa09momm",
+      "url": "https://archive.org/details/chronicaminorasa09momm",
+      "files": [
+       "chronicaminorasa09momm_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Chronica minora saec",
+       "date": "1892",
+       "creator": "Mommsen, Theodor",
+       "volume": "9"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 82535,
+   "verified_loci": [
+    "the Liberian catalogue, its heading — 'BEATISSIMVS PETRVS EPISCOPATVM SVSCEPIT' (text/chronicaminorasa09momm.ocr.txt)",
+    "the Liberian catalogue, the succession — 'PER SVCCESSIONEIM DISPOSITVM' (text/chronicaminorasa09momm.ocr.txt)"
+   ],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Mommsen, Chronica minora I (MGH AA IX, 1892): the Chronograph of 354, with the Liberian catalogue of the Roman bishops",
+   "data": "https://www.alexanarch.org/data/corpora/mommsen-chronica-minora-i/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/34",
+   "corpus": "lipsius-chronologie-1869",
+   "edition": "Chronologie der römischen Bischöfe bis zur Mitte des vierten Jahrhunderts (1869)",
+   "license": {
+    "payload": "Lipsius died 1892; the printing of 1869 is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "chronologiederr00lipsgoog",
+      "url": "https://archive.org/details/chronologiederr00lipsgoog",
+      "files": [
+       "chronologiederr00lipsgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Chronologie der römischen Bischöfe bis zur Mitte des vierten Jahrhunderts",
+       "date": "1869",
+       "creator": "Richard Adalbert Lipsius",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 18483,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Lipsius, Chronologie der römischen Bischöfe bis zur Mitte des vierten Jahrhunderts (Kiel, 1869)",
+   "data": "https://www.alexanarch.org/data/corpora/lipsius-chronologie-1869/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/35",
+   "corpus": "harnack-altchristliche-litteratur-1893",
+   "edition": "Geschichte der altchristlichen Litteratur bis Eusebius , 1 (1893); Geschichte der altchristlichen Litteratur bis Eusebius, 2, pt.1 (1893); Geschichte der altchristlichen Litteratur bis Eusebius, 2, pt.2 (1893)",
+   "license": {
+    "payload": "Harnack died 1930; the printings of 1893–1904 are public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "geschichtederalt0001harn_a8t0",
+      "url": "https://archive.org/details/geschichtederalt0001harn_a8t0",
+      "files": [
+       "geschichtederalt0001harn_a8t0_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte der altchristlichen Litteratur bis Eusebius ",
+       "date": "1893",
+       "creator": "Harnack, Adolf von, 1851-1930",
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "p1geschichtedera02harnuoft",
+      "url": "https://archive.org/details/p1geschichtedera02harnuoft",
+      "files": [
+       "p1geschichtedera02harnuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte der altchristlichen Litteratur bis Eusebius",
+       "date": "1893",
+       "creator": "Harnack, Adolf von, 1851-1930",
+       "volume": "2, pt.1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "p2geschichtedera02harnuoft",
+      "url": "https://archive.org/details/p2geschichtedera02harnuoft",
+      "files": [
+       "p2geschichtedera02harnuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte der altchristlichen Litteratur bis Eusebius",
+       "date": "1893",
+       "creator": "Harnack, Adolf von, 1851-1930",
+       "volume": "2, pt.2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 116432,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Harnack, Geschichte der altchristlichen Litteratur bis Eusebius (Leipzig, 1893–1904): I, Die Überlieferung und der Bestand, and II.1–2, Die Chronologie",
+   "data": "https://www.alexanarch.org/data/corpora/harnack-altchristliche-litteratur-1893/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-46/36",
+   "corpus": "zahn-geschichte-kanons-1888-1892",
+   "edition": "Geschichte des neutestamentlichen Kanons (1888); Geschichte des neutestamentlichen Kanons, 2 (1888); Geschichte des neutestamentlichen Kanons, 2, Pt. 1 (1888)",
+   "license": {
+    "payload": "Zahn died 1933; the printings of 1888–92 are public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "geschichtedesneu0000zahn",
+      "url": "https://archive.org/details/geschichtedesneu0000zahn",
+      "files": [
+       "geschichtedesneu0000zahn_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte des neutestamentlichen Kanons",
+       "date": "1888",
+       "creator": "Zahn, Theodor, 1838-1933",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "geschichtedesneu0002zahn",
+      "url": "https://archive.org/details/geschichtedesneu0002zahn",
+      "files": [
+       "geschichtedesneu0002zahn_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte des neutestamentlichen Kanons",
+       "date": "1888",
+       "creator": "Zahn, Theodor, 1838-1933",
+       "volume": "2"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "p1geschichtedesn02zahnuoft",
+      "url": "https://archive.org/details/p1geschichtedesn02zahnuoft",
+      "files": [
+       "p1geschichtedesn02zahnuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Geschichte des neutestamentlichen Kanons",
+       "date": "1888-1892",
+       "creator": "Zahn, Theodor, 1838-1933",
+       "volume": "2, Pt. 1"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu",
+   "lines": 133814,
+   "verified_loci": [],
+   "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+   "scope": "Zahn, Geschichte des neutestamentlichen Kanons (Erlangen, 1888–92), the Archive's copies as catalogued",
+   "data": "https://www.alexanarch.org/data/corpora/zahn-geschichte-kanons-1888-1892/",
+   "axn": null
   }
  ],
- "count": 383
+ "count": 419
 }

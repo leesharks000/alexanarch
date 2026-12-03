@@ -1,0 +1,91 @@
+{
+ "corpus": "cyprian-csel-03",
+ "seat": "EA-CORPORA-46/28",
+ "title": "Cyprian, CSEL 3.1–3.3 (ed. W. Hartel, 1868–71): the treatises, among them De catholicae ecclesiae unitate, the letters, and the works under his name",
+ "author": "Cyprian",
+ "language": "lat",
+ "edition": "Cyprian, CSEL 3.1 (Hartel, 1868); Cyprian, CSEL 3.2, the letters (Hartel, 1871); Cyprian, CSEL 3.3 (Hartel, 1871)",
+ "license": {
+  "payload": "Hartel's edition (1868–71; Hartel died 1907) is public domain. The TEI is Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+  "record": "CC-BY-4.0 applies to this seat record only."
+ },
+ "origin": {
+  "items": [
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_1/CSEL03_1.xml",
+    "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+    "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+    "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+    "file": "Volumes/CSEL03_1/CSEL03_1.xml"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_2.xml",
+    "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+    "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+    "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+    "file": "Volumes/CSEL03_2.xml"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL03_3/CSEL03_3.xml",
+    "source": "Corpus Scriptorum Ecclesiasticorum Latinorum (Open Greek and Latin, csel-dev)",
+    "repository": "https://github.com/OpenGreekAndLatin/csel-dev",
+    "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+    "file": "Volumes/CSEL03_3/CSEL03_3.xml"
+   }
+  ],
+  "transport": "in-session fetch (Transport D); No-Double-Draw"
+ },
+ "works": {
+  "count": 3,
+  "units": "one text file per TEI work or per Archive volume",
+  "list": [
+   {
+    "slug": "cyprian-csel-03-1",
+    "work": "Cyprian, CSEL 3.1 (Hartel, 1868)",
+    "text": "text/cyprian-csel-03-1.txt",
+    "originals": [
+     "original/csel-dev/Volumes/CSEL03_1/CSEL03_1.xml"
+    ],
+    "lines": 1973
+   },
+   {
+    "slug": "cyprian-csel-03-2",
+    "work": "Cyprian, CSEL 3.2, the letters (Hartel, 1871)",
+    "text": "text/cyprian-csel-03-2.txt",
+    "originals": [
+     "original/csel-dev/Volumes/CSEL03_2.xml"
+    ],
+    "lines": 989
+   },
+   {
+    "slug": "cyprian-csel-03-3",
+    "work": "Cyprian, CSEL 3.3 (Hartel, 1871)",
+    "text": "text/cyprian-csel-03-3.txt",
+    "originals": [
+     "original/csel-dev/Volumes/CSEL03_3/CSEL03_3.xml"
+    ],
+    "lines": 4972
+   }
+  ]
+ },
+ "normalization": "Originals as fetched under original/<repository>/, pinned to the commit named in origin.items. text/<slug>.txt is the TEI reduced to plain text by seat.py (rebuild/corpora/ea-corpora-27), notes and apparatus dropped, divisions kept. No text was corrected by hand.",
+ "scope": "Cyprian, CSEL 3.1–3.3 (ed. W. Hartel, 1868–71): the treatises, among them De catholicae ecclesiae unitate, the letters, and the works under his name",
+ "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+ "fetched": "2026-12-03",
+ "verified_loci": [
+  "De unitate 4, on one he builds the church — 'super unum aedificat ecclesiam' (text/cyprian-csel-03-1.txt)"
+ ],
+ "loci_not_found": [],
+ "loci_note": null,
+ "lines_total": 7934,
+ "ruling": "Lee Sharks, 2026-12-03 EST: 13:13, \"standalone on the second custody, altho it can be a Wells piece, too - this is about projection of a narrative, i.e. historical narrative, rather than fictiveness or speculation\"; 13:15, \"lets gather up what we need for the seating - gather more rather than less, we like a comprehensive library\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".",
+ "research": {
+  "study": "Sparrow Wells, The Second Custody: How the Books Came to Be Held (working title; a standalone narrative, not yet drafted)",
+  "for": "the history the received account projects onto the books, from the Flavian household and the letters from Rome to the Roman list and Constantine's copies: who held the books, by what office, and how the holding was narrated"
+ },
+ "spine": "EA-CORPORA-46 (seated 2026-12-03, deposit pending)",
+ "axn": null,
+ "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat",
+ "seated": "2026-12-03",
+ "seating": "pending the EA-CORPORA-46 deposit"
+}

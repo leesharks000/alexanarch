@@ -1,0 +1,91 @@
+{
+ "corpus": "clement-of-rome-greek",
+ "seat": "EA-CORPORA-46/03",
+ "title": "1 Clement and 2 Clement (ed. K. Lake, 1912), and the Epistle of Peter to James that opens the Clementine Homilies (ed. A. Schwegler, 1847)",
+ "author": "Clement of Rome; works under his name",
+ "language": "grc",
+ "edition": "Clement of Rome, 1 Clement; (under Clement's name), 2 Clement; (under Clement's name), tlg1271.tlg003",
+ "license": {
+  "payload": "Lake's text (1912; Lake died 1946) and Schwegler's (1847) are public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+  "record": "CC-BY-4.0 applies to this seat record only."
+ },
+ "origin": {
+  "items": [
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg001/tlg1271.tlg001.1st1K-grc1.xml",
+    "source": "First Thousand Years of Greek (Open Greek and Latin)",
+    "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+    "file": "data/tlg1271/tlg001/tlg1271.tlg001.1st1K-grc1.xml"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml",
+    "source": "First Thousand Years of Greek (Open Greek and Latin)",
+    "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+    "file": "data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1271/tlg003/tlg1271.tlg003.1st1K-grc1.xml",
+    "source": "First Thousand Years of Greek (Open Greek and Latin)",
+    "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+    "file": "data/tlg1271/tlg003/tlg1271.tlg003.1st1K-grc1.xml"
+   }
+  ],
+  "transport": "in-session fetch (Transport D); No-Double-Draw"
+ },
+ "works": {
+  "count": 3,
+  "units": "one text file per TEI work or per Archive volume",
+  "list": [
+   {
+    "slug": "1-clement",
+    "work": "Clement of Rome, 1 Clement",
+    "text": "text/1-clement.txt",
+    "originals": [
+     "original/First1KGreek/data/tlg1271/tlg001/tlg1271.tlg001.1st1K-grc1.xml"
+    ],
+    "lines": 867
+   },
+   {
+    "slug": "2-clement",
+    "work": "(under Clement's name), 2 Clement",
+    "text": "text/2-clement.txt",
+    "originals": [
+     "original/First1KGreek/data/tlg1271/tlg002/tlg1271.tlg002.1st1K-grc1.xml"
+    ],
+    "lines": 257
+   },
+   {
+    "slug": "clement-tlg003",
+    "work": "(under Clement's name), tlg1271.tlg003",
+    "text": "text/clement-tlg003.txt",
+    "originals": [
+     "original/First1KGreek/data/tlg1271/tlg003/tlg1271.tlg003.1st1K-grc1.xml"
+    ],
+    "lines": 7
+   }
+  ]
+ },
+ "normalization": "Originals as fetched under original/<repository>/, pinned to the commit named in origin.items. text/<slug>.txt is the TEI reduced to plain text by seat.py (rebuild/corpora/ea-corpora-27), notes and apparatus dropped, divisions kept. No text was corrected by hand.",
+ "scope": "1 Clement and 2 Clement (ed. K. Lake, 1912), and the Epistle of Peter to James that opens the Clementine Homilies (ed. A. Schwegler, 1847)",
+ "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+ "fetched": "2026-12-03",
+ "verified_loci": [
+  "1 Clem. 47.1, Paul's letter taken up — 'Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου' (text/1-clement.txt)"
+ ],
+ "loci_not_found": [],
+ "loci_note": null,
+ "lines_total": 1131,
+ "ruling": "Lee Sharks, 2026-12-03 EST: 13:13, \"standalone on the second custody, altho it can be a Wells piece, too - this is about projection of a narrative, i.e. historical narrative, rather than fictiveness or speculation\"; 13:15, \"lets gather up what we need for the seating - gather more rather than less, we like a comprehensive library\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".",
+ "research": {
+  "study": "Sparrow Wells, The Second Custody: How the Books Came to Be Held (working title; a standalone narrative, not yet drafted)",
+  "for": "the history the received account projects onto the books, from the Flavian household and the letters from Rome to the Roman list and Constantine's copies: who held the books, by what office, and how the holding was narrated"
+ },
+ "spine": "EA-CORPORA-46 (seated 2026-12-03, deposit pending)",
+ "axn": null,
+ "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat",
+ "seated": "2026-12-03",
+ "seating": "pending the EA-CORPORA-46 deposit"
+}
