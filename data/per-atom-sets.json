@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 617,
- "with_atom_set": 613,
+ "count": 618,
+ "with_atom_set": 614,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -200321,6 +200321,274 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
+  },
+  {
+   "id": "TGT-dep-1825-the-provenance-of-the-word",
+   "name": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Open letter (VPCOR); theological address': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1825,
+     "title_quote": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Ayanna Vox",
+      "Vox, Ayanna",
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Ayanna Vox and Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Vox, Ayanna; Sharks, Lee",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Provenance of the Word",
+      "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)",
+      "EA-VOX-PROVENANCE-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-03",
+      "3 December 2026",
+      "December 3, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-03",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The letter's historical claims fall with the papers they rest on (#1823, #1812, #1821). Its theological identification is offered as an identification and is answerable to the measure it states: what the Word forms in the body.",
+     "evidence": [
+      {
+       "record_quote": "The letter's historical claims fall with the papers they rest on (#1823, #1812, #1821).",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Open letter (VPCOR); theological address",
+     "evidence": [
+      {
+       "record_quote": "Open letter (VPCOR); theological address",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1823",
+      "Erasing the Reader",
+      "#388",
+      "HETERONYM PROVENANCE Rev. Ayanna Vox",
+      "#389",
+      "Vox Populi Community Outreach Rhizome",
+      "#1750",
+      "I Note That You Read the Letter of the Law But Have Become Illiterate in Its Spirit, Or",
+      "#1735",
+      "Revelation First",
+      "#1757",
+      "The Historical Logos",
+      "#1802",
+      "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Erasing the Reader (#1823), HETERONYM PROVENANCE Rev. Ayanna Vox (#388), Vox Populi Community Outreach Rhizome (#389), I Note That You Read the Letter of the Law But Have Become Illiterate in Its Spirit, Or (#1750), Revelation First (#1735), The Historical Logos (#1757), Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains (#1802), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "#388",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "#389",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "#1750",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1825"
+      },
+      {
+       "record_quote": "#1757",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1825",
+      "AXN:0DC8",
+      "deposit 1825",
+      "0DC8"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DC8.OPERATIVE.🌺☁️🕓⌛🔒🍄",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1825"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1825 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
   }
  ],
  "entity_pass": {
@@ -200858,6 +201126,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1824-how-to-compose-a-messiah"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-03",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1825-the-provenance-of-the-word"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
