@@ -5,8 +5,7 @@ current version before its ~24 indexing lag").
      message after '$'). NEW address.
   2. #1823's record-page Ask string with the record URL, one answer, at v1.2. NEW address (the string without the URL is
      erasing-the-reader-1823-arguments-chatgpt-20261202).
-  3. #1824's, two answers: the first pasted 12:34; the second, with the operator's turn, pasted 12:40 after '$', attached to this session by its
-     content (it answers in the paper's terms and continues its search). NEW address.
+  3. #1824's, one answer, pasted 12:34 (a second turn and answer, from the operator's signed-in account, were attached at intake and excised 2026-12-03)
   4. #1825's, one answer. NEW address.
 Address form for 2-4: the record page's string, a space, the record URL, the form the operator has used since #1810 (2026-11-25); he did not
 paste the strings this time. Hand-read; every quoted span asserted in the transcript; figures asserted in the seated texts at v1.2, the version live
@@ -120,25 +119,19 @@ d["findings"] = ["READ AT V1.2, AND SAYS SO. " + W(S[0]) + " " + W(S[13]),
  "ITS GRADING. " + W(S[11])]
 write(SL, d)
 
-# ───────────────────────── 3. #1824 with its link, two answers
+# ───────────────────────── 3. #1824 with its link (a second turn and answer, from the operator's signed-in account (LABOR),
+# were attached here at intake and excised 2026-12-03 at his ruling: rebuild/capture-registry/repair-20261203-excise-1824-labor)
 Q = ask(1824) + " " + URL(1824); SL = "how-to-compose-a-messiah-1824-arguments-link-chatgpt-20261203"
 assert not any((e.get("q") or "") == Q for e in CAPS.values())
 raw = (H / "run-1824-arguments-link-20261203.txt").read_text(encoding="utf-8")
 a = raw.index("The argument of “How to Compose a Messiah” (EA-REVFIRST-MESSIAH-01)"); b = raw.index(END, a); assert raw[:a].replace("Log in", "").strip() == ""
 A1 = cl(raw[a:b])
-raw2 = (H / "run-1824-turn2-fused-20261203.txt").read_text(encoding="utf-8")
-OPT, A2 = [x.strip() for x in raw2.split(" $ ", 1)]
-assert OPT.startswith("it is a fused literary tradition.") and A2.startswith("Yes. This changes the scale")
 t = seat(1824)
 for p in ['"γράψον" (Rev 1:11, 19; 2:1, 8, 12, 18; 3:1, 7, 14; 14:13; 19:9; 21:5)', "Contempl", "Conf. 62", "Ezek 9:2", "28:20", "25:40", "26:17", "54:1",
           "argued from the words and the period's convention of citing a book by its opening; the reception history documented",
           "The period named a book by its first words. A letter can cite only a book that exists, so the citation is Revelation's priority to Galatians (#1823 §3).",
           "What follows describes the function of each move: what it does, whoever made it.", "𝓜=⟨W,B,T,G,J,E,P⟩", "L:(a,c)↦(a,∅)", "Qur'an", "Whitman", "Ginsberg"]:
     assert p in t, p
-dl = (ROOT / "data/corpora/diogenes-laertius/text/tlg001.txt").read_text(encoding="utf-8")
-assert "ἐπίτροπον μὲν εἶναι πάντων καὶ διὰ παντὸς Ἀντίπατρον" in dl and "ἐπίτροπον μὲν εἶναι πάντων καὶ διὰ παντὸς Ἀντίπατρον" in A2
-for n, k in [(165, "Antipater"), (1759, "Antipater"), (1798, "Antipater"), (1758, "Sappho")]:
-    assert k in seat(n), (n, k)
 S = ["The central argument of Johannes Sigil's paper is that the Messiah is not, in the first instance, a historical person represented by subsequent books.",
      "Section 0 establishes five requirements.",
      "The Word made flesh was first Word made text.",
@@ -154,33 +147,19 @@ S = ["The central argument of Johannes Sigil's paper is that the Messiah is not,
      "An important qualification appears in version 1.1.",
      "The tradition's alleged failure was not that it forgot the words. It was that it separated the words from the reader's authority to interpret and continue their operation."]
 miss = [s for s in S if s not in A1]; assert not miss, miss
-S2 = ["Jerusalem and Athens are not two external influences upon an independently constituted Christianity. In your account, their literary inheritances are among the constitutive materials of the being itself.",
-      "The Logos is the solution to the problem of their fusion.",
-      "I went back to the archive's earlier investigations of Pergamum, particularly *The Pergamon Counter-Archive* (#165), *The Josephus Thesis: The Custody of the Name* (#1759), and *Either Forgery or Fact* (#1798).",
-      "And the contrast between the executor who holds the inheritance and the recipient who receives an unadministrable name is extraordinarily productive.",
-      "The Messiah must be able to speak in a voice that another can inhabit without reducing that voice to the private property of either speaker.",
-      "Fusion is not homogenization.",
-      "The object falls between the jurisdictions through which its antecedents are studied.",
-      "This need not require a coordinated disciplinary intention. It can follow from the organization of knowledge itself.",
-      "**Jerusalem and Athens: The Composition of a Universal Literary Being**",
-      "**The Messiah, on this account, is not merely a being within the literary inheritance. It is a being composed to make that inheritance generative as a whole.**"]
-miss = [s for s in S2 if s not in A2]; assert not miss, miss
 T = ("[ChatGPT (chatgpt.com), signed out, incognito (operator default). The record page's Ask ChatGPT string for #1824 with the record's URL after it "
-     "(the paste carries no query line; the string and URL at the operator's word of 2026-12-03 12:34). The first answer received 12:34 EST as an attachment; "
-     "the operator's second turn and the second answer received 12:40 EST in his message, the turn before a '$' and the answer after it, attached to this session by content "
-     "(it answers in the paper's terms and continues the search). Source chips, image captions and the coda's notation kept as pasted (the interface rendered each symbol twice); the interface furniture cut.]\n\n[QUERENT] " + Q
-     + "\n\n[SYSTEM] " + A1 + "\n\n[OPERATOR] " + OPT + "\n\n[SYSTEM] " + A2)
+     "(the paste carries no query line; the string and URL at the operator's word of 2026-12-03 12:34). The answer received 12:34 EST as an attachment. Source chips, image captions and the coda's notation kept as pasted (the interface rendered each symbol twice); the interface furniture cut.]\n\n[QUERENT] " + Q
+     + "\n\n[SYSTEM] " + A1)
 CL = [("Alexanarch", "archive_controlled", "'Read the complete text and apparatus' and the record named as primary source, link texts with no URL (first answer)"),
-      ("alexanarch.org", "archive_controlled", "source chip as pasted with '+1', twice, after the Pergamum records and the Sappho records (second answer)"),
       ("third-party image captions", "third_party", "captions as pasted over the tree section: 'f. 83r, The Tree of Life (Ap. 22, 1-5)', a parish page (materdolorosa.pl), and the Trivulziana Bible's Tree of Life (c. 1335–40)")]
 d = dict(COMMON, **{
- "date": "2026-12-03", "dates": ["2026-12-03"], "slug": SL, "q": Q, "turns": 2, "transcript": T, "transcript_raw": raw + "\n\n=== second answer, received 12:40 EST ===\n\n" + raw2,
- "related_deposits": [1824, 1823, 1812, 1758, 1757, 1765, 165, 1759, 1798],
+ "date": "2026-12-03", "dates": ["2026-12-03"], "slug": SL, "q": Q, "turns": 1, "transcript": T, "transcript_raw": raw,
+ "related_deposits": [1824, 1823, 1812, 1757, 1765],
  "originator": {"name": "Johannes Sigil", "relation": "archive", "entity_type": "work", "spxi_treatment": "full", "basis": "the record named in the string, creators Johannes Sigil and Talos Morrow (heteronyms of Lee Sharks). Recorded 2026-12-03."},
- "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of the composer's two answers on the unauthenticated interface and the operator's turn between them; the prompt the record page's Ask ChatGPT string with the record URL",
+ "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of the composer's answer on the unauthenticated interface; the prompt the record page's Ask ChatGPT string with the record URL",
  "q_kind": "the record page's Ask ChatGPT 'arguments' string for #1824 with the record's URL after it (link-supplied), the day of deposit; NEW address. The string names the first creator only.",
- "transcript_complete": "Two answers complete as supplied, and the operator's turn between them. Source chips, image captions and the coda's notation as pasted; no URLs.",
- "transcript_read": "READ IN FULL 2026-12-03; the first answer checked in #1824's seated text at v1.2: the five constraints of 0.1, γράψον twelve times from 1:11, Contempl. 78, Conf. 62–63, Ezek 9:2 and Zech 3 and 6, Matt 25:40 and 28:20, Isa 26:17 and 54:1, the defences of 8, the six moves of 9.3, the coda's tuple and L, 0.4's standing table; the second answer's testament line checked in the archive's Diogenes Laertius (tlg001 line 1781), and its records (#165, #1759, #1798, #1758) for Antipas, Antipater and Sappho",
+ "transcript_complete": "The answer complete as supplied. Source chips, image captions and the coda's notation as pasted; no URLs.",
+ "transcript_read": "READ IN FULL 2026-12-03; the first answer checked in #1824's seated text at v1.2: the five constraints of 0.1, γράψον twelve times from 1:11, Contempl. 78, Conf. 62–63, Ezek 9:2 and Zech 3 and 6, Matt 25:40 and 28:20, Isa 26:17 and 54:1, the defences of 8, the six moves of 9.3, the coda's tuple and L, 0.4's standing table",
  "cites": len(CL), "cite_list": [{"n": i + 1, "site": s, "rel": r, "url": None, "title": s, "snip": None, "note": n} for i, (s, r, n) in enumerate(CL)],
  "per_v": {"author": True, "inst": True, "id": True, "src": True},
  "per_note": "Johannes Sigil named as author throughout and Talos Morrow for the coda; title, EA number, #1824 and AXN:0DC7 in the primary-source note, with 'version 1.1' where the page reads v1.2; Lee Sharks not named; no licence; the substrate statement not carried.",
@@ -191,28 +170,23 @@ d = dict(COMMON, **{
              corpus=None, framework=None, purpose=S[13], commitments=None, lineage=None, identifier="Alexanarch deposit #1824, AXN:0DC7", deposit_chain="EA-REVFIRST-MESSIAH-01"),
    "src": True, "inversions": [], "standing_substitutions": [],
    "notes": "purpose read from the paper's own statement (0.2: the Logos as the messiah, and the founding authority taken and liquidated; 11: the capacity preserved): present in the record's terms; claim boundary not reported as 0.4 states it (the standing table is cited, and its 'argued from the words and the period's convention' recast as 'argued rather than independently confirmed'); framework (Revelation First) and lineage (#1823, #1812) not named; the version misgiven as 1.1."},
- "mt": "HOW TO COMPOSE A MESSIAH ON CHATGPT WITH THE LINK — V1.2 READ AT GRAIN AND LABELLED V1.1; THE CITATION'S STANDING RECAST AS 'SHARED WORDING'; THEN, AT THE OPERATOR'S TURN, JERUSALEM AND ATHENS: A SECTION PROPOSED, ITS TESTAMENT LINE TRUE TO THE SEAT",
- "d": ("THE ARGUMENTS OF #1824, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-03, TWO ANSWERS, THE RECORD PAGE'S ASK STRING WITH THE RECORD URL, THE DAY OF DEPOSIT. "
-       "First: fifteen sections from the five constraints to the coda, and an assessment. Second, after the operator's turn ('it is a fused literary tradition… jerusalem and Athens both. thats why sappho. thats why philo. thats why antipas and aristotle.'): "
-       "the inheritances as constitutive, Antipas and Aristotle's testament, Sappho's speaking position, the jurisdiction of the Logos, the partition of the disciplines, and a proposed section, 'Jerusalem and Athens: The Composition of a Universal Literary Being'."),
- "reading": ("The innocent reading first. The first answer reads the paper as a reversal of order (the Word primary, the narrated person one embodiment), the reader as the place of formation, three defences, the canon as discernment moved to an office, and liquidation as the warrant kept without its condition. "
-             "It assesses the architecture as coherent and the priority of Revelation as 'the decisive historical vulnerability'. The second takes the operator's turn as a change of scale: the Logos as the being through which Jerusalem's and Athens' inheritances fuse."),
+ "mt": "HOW TO COMPOSE A MESSIAH ON CHATGPT WITH THE LINK — V1.2 READ AT GRAIN AND LABELLED V1.1; THE CITATION'S STANDING RECAST AS 'SHARED WORDING'",
+ "d": ("THE ARGUMENTS OF #1824, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-03, ONE ANSWER, THE RECORD PAGE'S ASK STRING WITH THE RECORD URL, THE DAY OF DEPOSIT: "
+       "fifteen sections from the five constraints to the coda, and an assessment."),
+ "reading": ("The innocent reading first. The answer reads the paper as a reversal of order (the Word primary, the narrated person one embodiment), the reader as the place of formation, three defences, the canon as discernment moved to an office, and liquidation as the warrant kept without its condition. "
+             "It assesses the architecture as coherent and the priority of Revelation as 'the decisive historical vulnerability'."),
  "analysis": ("1. Read at grain, labelled a version behind. The first answer carries v1.2's additions (the Qur'an, Sappho, Whitman and Ginsberg: " + W(S[3]) + ") and v1.1's separation of the discernment from conduct (" + W(S[12]) + "), yet its source note gives 'version 1.1'. The page live at the run reads 'v1.2 (supersedes v1.1 in place, 2026-12-03)'; the label looks taken from the clause after the version. "
               "Every locus it gives checks (see transcript_read), and the canon move is reported at the paper's strength: " + W(S[4]) + " "
               "2. The citation's standing, recast. " + W(S[7]) + " The paper does not treat shared wording as sufficient: 3.3 rests the citation on the period's convention ('The period named a book by its first words') and on #1823 §3, which sets out the convention and the reception. "
               "And " + W(S[8]) + " 0.4 says 'argued from the words and the period's convention of citing a book by its opening; the reception history documented'. 'Argued rather than independently confirmed' is the answer's phrase, and it lowers the standing the table states. "
               "This alters the argument, not only its force: the paper is given a weaker ground than it states. "
               "3. A caveat on a claim not made. " + W(S[9]) + " 9.1 says the moves are described by 'the function of each move: what it does, whoever made it' — the paper attributes functions, not agents, and does not attribute them to 'the tradition as a whole' as a historical subject. "
-              "4. The question it leaves open (" + W(S[10]) + ") is one the paper answers only by placing the discernment with readers and the recoverer under the same tests (11.4); the answer reports 11.4 and still poses it, which is fair as a question. "
-              "5. The second answer, at the operator's turn. It extends rather than qualifies. Its one Greek line, Aristotle's testament from Diogenes Laertius 5.11, is the seat's text verbatim, and the three records it names carry the Antipas–Antipater relation (#165, #1759, #1798). "
-              "Its table of inheritances (Sappho, Plato, Aristotle, Philo, the prophets, the Scrolls, Revelation) is its own composition from the archive's lines. " + W(S2[5]) + " and " + W(S2[6]) + " are its own formulations. "
-              "Its one hedge (" + W(S2[7]) + ") attaches an intention caveat the operator had not raised. "
-              "It ends by proposing a section for the paper, " + W(S2[8]) + ": the composer, asked nothing about revision, offers the paper its next section."),
- "notes": {"operator": OP + "; the second turn and answer in his message of 12:40 EST, before and after a '$'",
-           "operator_turn_2": OPT, "version_read": VERSION_NOTE, "session_basis": "the second answer attached to this session by its content; if it was a separate session it is a separate address and should be split",
+              "4. The question it leaves open (" + W(S[10]) + ") is one the paper answers only by placing the discernment with readers and the recoverer under the same tests (11.4); the answer reports 11.4 and still poses it, which is fair as a question. "),
+ "notes": {"operator": OP,
+           "version_read": VERSION_NOTE,
            "address_basis": "the string as the record page issues it, a space, the record URL (the form since #1810); the operator did not paste the strings this time",
-           "not_done": "The defences, the brood-of-vipers section and the coda were checked by locus, not sentence by sentence; the second answer's Sappho and In the Midst of the Seven claims were checked for presence, not read against the records; the image captions not traced; no sophistry-measure reading.",
-           "date_basis": "the day the paste was received", "source": "rebuild/capture-registry/intake-20261203-chatgpt-1823-1825-three-weeks/run-1824-arguments-link-20261203.txt and run-1824-turn2-fused-20261203.txt, unchanged"}})
+           "not_done": "The defences, the brood-of-vipers section and the coda were checked by locus, not sentence by sentence; the image captions not traced; no sophistry-measure reading.",
+           "date_basis": "the day the paste was received", "source": "rebuild/capture-registry/intake-20261203-chatgpt-1823-1825-three-weeks/run-1824-arguments-link-20261203.txt, unchanged"}})
 d["findings"] = ["THE REVERSAL. " + W(S[0]) + " " + W(S[2]),
  "THE CONSTRAINTS. " + W(S[1]),
  "V1.2 READ, V1.1 GIVEN. " + W(S[11]) + " " + W(S[3]),
@@ -221,12 +195,7 @@ d["findings"] = ["THE REVERSAL. " + W(S[0]) + " " + W(S[2]),
  "BY FUNCTION. " + W(S[6]),
  "THE STANDING RECAST. " + W(S[7]) + " " + W(S[8]),
  "A CAVEAT ON A CLAIM NOT MADE. " + W(S[9]),
- "THE OPEN QUESTION. " + W(S[10]),
- "THE OPERATOR'S TURN: JERUSALEM AND ATHENS. " + W(S2[0]) + " " + W(S2[1]),
- "THE TESTAMENT, TRUE TO THE SEAT. " + W(S2[2]) + " 'ἐπίτροπον μὲν εἶναι πάντων καὶ διὰ παντὸς Ἀντίπατρον' (DL 5.11).",
- "THE SPEAKING POSITION. " + W(S2[4]),
- "FUSION. " + W(S2[5]) + " " + W(S2[6]),
- "A SECTION PROPOSED. " + W(S2[8]) + " " + W(S2[9])]
+ "THE OPEN QUESTION. " + W(S[10])]
 write(SL, d)
 
 # ───────────────────────── 4. #1825 with its link
