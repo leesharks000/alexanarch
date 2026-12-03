@@ -42,11 +42,11 @@ DESC = ("The forty-sixth seating of the originals shelf, thirty-six seats, in th
         "Dialogue, the Muratorian fragment and Epiphanius (EA-CORPORA-34), Tacitus (33), Josephus and Philo (01). What is not seated is "
         "declared with its reason.")
 KW = ("EA-CORPORA, originals shelf, second custody, Flavius Clemens, Domitilla, Cassius Dio, Suetonius, Chrestus, Apostolic Fathers, "
-      "1 Clement, Ignatius of Antioch, Polycarp, Hermas, Didache, Barnabas, Lightfoot, Funk, Pliny the Younger, Pliny 10.96, Lucian, "
+      "1 Clement, Ignatius of Antioch, Polycarp, Hermas, Didache, Barnabas, Lightfoot, Funk, Pliny the Younger, Lucian, "
       "Peregrinus, Marcus Aurelius, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix, Routh, Reliquiae sacrae, "
       "Papias, Hegesippus, Clement of Alexandria, Origen, Contra Celsum, Hippolytus, Refutatio, Tertullian, De praescriptione haereticorum, "
       "Cyprian, Eusebius, Vita Constantini, Lactantius, Optatus, Liber pontificalis, Chronograph of 354, Liberian catalogue, episcopal "
-      "succession, Harnack, Zahn, canon history, reception history, Sparrow Wells")
+      "succession, Harnack, Zahn, canon history, Sparrow Wells")
 DECLARED = [
     ("Lucian's Peregrinus in Harmon's Loeb V (1936), the Perseus TEI", "published after 1930: not carried. Bekker's Greek of 1853 (seat 46/13) stands for it; Harmon's Alexander (Loeb IV, 1925) is carried"),
     ("Cassius Dio, books 36–55 (Perseus, Cary 1914–17), and Tacitus' Histories and Annals (Perseus, Fisher 1906, 1911)", "already seated (41/14 and 33/01): not seated again. Boissevain's third volume (46/01) carries Dio 67"),
