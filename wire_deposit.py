@@ -1049,7 +1049,11 @@ def _authorship(d):
                     f'<a href="https://orcid.org/{_SHARKS_ORCID}" style="color:var(--accent)">{_SHARKS_ORCID}</a></div>')
     sub = str(d.get('substrate') or '').strip()
     if sub:
-        rows.append(f'<div><strong>Substrate:</strong> {e(sub)}</div>')
+        # 2026-12-03 (MANUS): the substrate disclosure is kept whole, in the apparatus after the work; the byline
+        # carries a pointer to it. Shown in full above the title, it told a reader how the work was made before
+        # the reader knew what the work was ("80 metadata layers before the work itself").
+        rows.append('<div><strong>Substrate:</strong> disclosed in full with the record\'s apparatus, '
+                    '<a href="#substrate" style="color:var(--accent)">after the work</a></div>')
     # 2026-10-28 (MANUS): a work composed years before its deposit carries its composition date apart from the
     # deposit date, and the edition points to its original — readers had been dating 2014–2015 texts by their
     # 2026 deposit and calling them AI-assisted from an undivided substrate line.
@@ -1231,7 +1235,7 @@ def text_pointer_html(d):
     line = (f'<p class="plain-text" style="font-size:.82em;color:#555;margin:0 0 10px">Full text as plain markdown: '
             f'<a href="/{path}">{path.split("/")[-1]}</a> ({kb} KB) · '
             f'<a href="/data/records/{d["deposit_number"]}.json">record JSON</a>. '
-            f'On this page the full text follows the description, wiki article and concepts.</p>')
+            f'On this page the full text follows the description and the record\'s relations.</p>')
     return head, line
 
 
@@ -1613,6 +1617,8 @@ def regenerate_static_page(d, eidx, registry=None):
     # Lee Sharks is never written in as the heteronym's identity (orthonym_relation.identity_equivalence
     # is false on every card).
     _author_html, _hets, _acct = _authorship(d)
+    _sub = str(d.get('substrate') or '').strip()
+    _substrate_html = (f'<h2 id="substrate">Substrate</h2><p style="font-size:.86em;color:#555">{esc(_sub)}</p>' if _sub else '')
     if len(_hets) == 1 and _hets[0][1]:
         _ld["author"] = {"@type": "Person", "name": d['creator'], "url": _hets[0][1]}
     if _acct:
@@ -2388,6 +2394,7 @@ def regenerate_static_page(d, eidx, registry=None):
     # whose work exists elsewhere must SAY SO on the page.
     _bs = d.get('body_status') or {}
     rel_block = ''
+    held_block = ''   # 2026-12-03 (MANUS): files held by the record render after the work, with its attachments
     _ri = _bs.get('related_instances') if isinstance(_bs, dict) else None
     if _ri and _ri.get('instances'):
         _items = ''.join(
@@ -2468,7 +2475,7 @@ def regenerate_static_page(d, eidx, registry=None):
                 + (f'<div style="color:#666;font-size:.88em;margin-top:2px">'
                    f'{esc(str(a.get("role", "")))}</div>' if a.get('role') else '')
                 + '</div>')
-        rel_block += (
+        held_block += (
             '<div style="background:var(--surface);border-left:4px solid var(--accent);'
             'padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.9em">'
             '<div style="font-weight:600;margin-bottom:2px">Held artifacts &mdash; '
@@ -2479,7 +2486,7 @@ def regenerate_static_page(d, eidx, registry=None):
 
     _pt = _bs.get('primary_text_attachment') if isinstance(_bs, dict) else None
     if _pt and _pt.get('attachment'):
-        rel_block += (
+        held_block += (
             '<div style="background:var(--surface);border-left:4px solid var(--teal);padding:10px 14px;'
             'border-radius:6px;margin:12px 0;font-size:.9em">'
             '<div style="font-weight:600;margin-bottom:4px">Primary text — downloadable</div>'
@@ -2552,32 +2559,36 @@ def regenerate_static_page(d, eidx, registry=None):
 <style>@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");:root{{--bg:#fafafa;--fg:#1a1a1a;--accent:#1a3a5c;--accent2:#c23b22;--dim:#777;--teal:#0a7c6a;--border:#e0e0e0;--surface:#fff;--sans:"IBM Plex Sans",sans-serif;--mono:"IBM Plex Mono",monospace}}*{{margin:0;padding:0;box-sizing:border-box}}body{{font-family:var(--sans);background:var(--bg);color:var(--fg);line-height:1.8;font-size:15px}}.wrap{{max-width:720px;margin:0 auto;padding:60px 24px}}a{{color:var(--accent);text-decoration:none}}a:hover{{color:var(--accent2)}}h1{{font-size:1.3em;font-weight:600;color:var(--accent);margin-bottom:8px}}h2{{font-size:1em;font-weight:500;color:var(--accent);margin-top:20px;margin-bottom:6px;border-bottom:1px solid var(--border);padding-bottom:3px}}p{{margin-bottom:10px;color:#333}}.nav{{display:flex;gap:12px;margin-bottom:24px;font-size:.85em;overflow-x:auto;white-space:nowrap}}.nav a{{color:#777;font-weight:500;text-decoration:none}}.nav a:hover{{color:var(--accent)}}.ft{{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:20px;max-height:600px;overflow-y:auto;font-size:.88em;line-height:1.75;margin:8px 0;color:#333}}.ft h1,.ft h2,.ft h3{{color:var(--accent);margin:12px 0 6px}}.ft h1{{font-size:1.1em}}.ft h2{{font-size:1em;border-bottom:none}}.ft h3{{font-size:.95em}}.ft strong{{color:var(--fg)}}.ft blockquote{{border-left:3px solid var(--teal);padding-left:12px;color:#555;margin:8px 0}}.ft hr{{border:none;border-top:1px solid var(--border);margin:12px 0}}.footer{{margin-top:40px;padding-top:12px;border-top:1px solid var(--border);font-size:.75em;color:var(--dim)}}</style>
 </head><body><div class="wrap">
 {render_navbar()}
-<div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
-{version_banner}
-{rel_block}
 <h1>{esc(d["title"])}</h1>
 <div style="font-size:.85em;color:#777;margin-bottom:10px">{esc(d["creator"])} · {esc(d["date"])} · {esc(d.get("content_type",""))}{f' · <span style="color:var(--accent);font-weight:500">{esc(version)}</span>' if (version and (version != 'v1.0' or series_id)) else ''}</div>
-{playback_html(d)}
-{_text_ptr[1]}
 {_author_html}
-<a style="display:inline-block;background:var(--teal);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0" href="/data/deposits/AXN-{hex_id}.md" download>↓ Download MD</a> <a style="display:inline-block;background:var(--accent);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0 6px 4px" href="/s/records/{dn}/AXN-{hex_id.zfill(4)}.pdf">↓ PDF</a>
+<div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
+{version_banner}
+{_corr_html}
 <div style="margin:8px 0">{kw_html}</div>
-{_corr_html}{_surf_html}{_seat_html}{_ident_html}{_search_html}
+{_search_html}
+<a style="display:inline-block;background:var(--teal);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0" href="/data/deposits/AXN-{hex_id}.md" download>↓ Download MD</a> <a style="display:inline-block;background:var(--accent);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0 6px 4px" href="/s/records/{dn}/AXN-{hex_id.zfill(4)}.pdf">↓ PDF</a>
+{_text_ptr[1]}
+{playback_html(d)}
 <h2>Description</h2>
 <p style="font-size:.9em">{_render_inline(d.get("description",""))}</p>
 {wiki_html}
+{rel_block}
+{_surf_html}{_seat_html}{_ident_html}
 {concepts_html}
 {triples_html}
 <h2>Full Text</h2>
 {apparatus_html}
 <div class="ft">{_kernel_html}{fulltext_marked}</div>
-{files_html}
+{('<h2 id="files">Files</h2>' if (held_block and not files_html) else '')}{files_html}
+{held_block}
 {lifted_apparatus_html}
 {_read_in_composition_html}
 <!-- APPARATUS BLOC — everything below records how this record was processed,
      not what the work says. It follows the work because a reader came for the
      work. (MANUS standing rule, 2026-08-06: recording of method or modification
      does not appear in body text.) -->
+{_substrate_html}
 {errata_html}
 {forward_html}
 {external_metadata_html}
