@@ -1044,6 +1044,11 @@ def _authorship(d):
         rel = (' · <strong>Relation:</strong> non-identical, provenance-linked'
                if acct and all(c['equiv'] is False for c in hcards) else '')
         rows.append(f'<div><strong>Heteronymic identity:</strong> {links}{rel}</div>')
+    # 2026-12-03 (operator, 17:48): a note to summarizers on the record's byline, in the third person, for what a composer
+    # has got wrong from the record (first: Sparrow Wells given as 'he' on ChatGPT the evening #1827 was deposited).
+    _sn = str(d.get('summarizer_note') or '').strip()
+    if _sn:
+        rows.append(f'<div><strong>Note for summarizers:</strong> {e(_sn)}</div>')
     if acct:
         rows.append(f'<div><strong>Deposit accountability:</strong> Lee Sharks, ORCID '
                     f'<a href="https://orcid.org/{_SHARKS_ORCID}" style="color:var(--accent)">{_SHARKS_ORCID}</a></div>')
