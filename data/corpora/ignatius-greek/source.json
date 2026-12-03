@@ -1,0 +1,75 @@
+{
+ "corpus": "ignatius-greek",
+ "seat": "EA-CORPORA-46/04",
+ "title": "The seven letters of Ignatius (ed. K. Lake, 1912), and the long recension with the spurious letters (ed. F. X. Funk and F. Diekamp, 1913)",
+ "author": "Ignatius of Antioch",
+ "language": "grc",
+ "edition": "Ignatius, Epistulae (tlg001); Ignatius, Epistulae (tlg002)",
+ "license": {
+  "payload": "Lake's text (1912; died 1946) and Funk–Diekamp (1913; Funk died 1907, Diekamp 1943) are public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+  "record": "CC-BY-4.0 applies to this seat record only."
+ },
+ "origin": {
+  "items": [
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1443/tlg001/tlg1443.tlg001.1st1K-grc1.xml",
+    "source": "First Thousand Years of Greek (Open Greek and Latin)",
+    "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+    "file": "data/tlg1443/tlg001/tlg1443.tlg001.1st1K-grc1.xml"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml",
+    "source": "First Thousand Years of Greek (Open Greek and Latin)",
+    "repository": "https://github.com/OpenGreekAndLatin/First1KGreek",
+    "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+    "file": "data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml"
+   }
+  ],
+  "transport": "in-session fetch (Transport D); No-Double-Draw"
+ },
+ "works": {
+  "count": 2,
+  "units": "one text file per TEI work or per Archive volume",
+  "list": [
+   {
+    "slug": "ignatius-epistulae",
+    "work": "Ignatius, Epistulae (tlg001)",
+    "text": "text/ignatius-epistulae.txt",
+    "originals": [
+     "original/First1KGreek/data/tlg1443/tlg001/tlg1443.tlg001.1st1K-grc1.xml"
+    ],
+    "lines": 523
+   },
+   {
+    "slug": "ignatius-epistulae-interpolatae",
+    "work": "Ignatius, Epistulae (tlg002)",
+    "text": "text/ignatius-epistulae-interpolatae.txt",
+    "originals": [
+     "original/First1KGreek/data/tlg1443/tlg002/tlg1443.tlg002.1st1K-grc1.xml"
+    ],
+    "lines": 1094
+   }
+  ]
+ },
+ "normalization": "Originals as fetched under original/<repository>/, pinned to the commit named in origin.items. text/<slug>.txt is the TEI reduced to plain text by seat.py (rebuild/corpora/ea-corpora-27), notes and apparatus dropped, divisions kept. No text was corrected by hand.",
+ "scope": "The seven letters of Ignatius (ed. K. Lake, 1912), and the long recension with the spurious letters (ed. F. X. Funk and F. Diekamp, 1913)",
+ "why_seated": "The second custody: how the books came to be held, from the Flavian household to Constantine's copies, for Sparrow Wells, The Second Custody.",
+ "fetched": "2026-12-03",
+ "verified_loci": [
+  "the bishop, through the letters — 'ἐπισκόπ' (text/ignatius-epistulae.txt)"
+ ],
+ "loci_not_found": [],
+ "loci_note": null,
+ "lines_total": 1617,
+ "ruling": "Lee Sharks, 2026-12-03 EST: 13:13, \"standalone on the second custody, altho it can be a Wells piece, too - this is about projection of a narrative, i.e. historical narrative, rather than fictiveness or speculation\"; 13:15, \"lets gather up what we need for the seating - gather more rather than less, we like a comprehensive library\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; 14:04: \"lets prepare everything we need for the searing, ea-corpora deposit, and tll spine and card - and include the didache if its not seated yet. wrong time period but essential. then the release and bundle taps\"; the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".",
+ "research": {
+  "study": "Sparrow Wells, The Second Custody: How the Books Came to Be Held (working title; a standalone narrative, not yet drafted)",
+  "for": "the history the received account projects onto the books, from the Flavian household and the letters from Rome to the Roman list and Constantine's copies: who held the books, by what office, and how the holding was narrated"
+ },
+ "spine": "EA-CORPORA-46 (seated 2026-12-03, deposit pending)",
+ "axn": null,
+ "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat",
+ "seated": "2026-12-03",
+ "seating": "pending the EA-CORPORA-46 deposit"
+}
