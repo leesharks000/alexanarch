@@ -8,7 +8,7 @@ date: 2026-12-03
 content_type: "Journal article (Grammata: Journal of Operative Philology); literary architecture and theology"
 license: CC-BY-4.0
 substrate: "AI-assisted (substrate). The question, the answer (the Logos as the messiah; the tradition's theft and liquidation of its founding authority), the brood of vipers, the composition's holding and its holding despite Rome, the attributions to Johannes Sigil and Talos Morrow, and the rulings that shaped each version are Lee Sharks's, given in session on 2–3 December 2026 and quoted with their times in the paper's compositional provenance. Version 0.1 was drafted through the Lee Sharks / ChatGPT (LABOR, GPT-6.2) configuration; versions 0.2–0.4 were revised by Claude (TACHYON; Claude Opus 5.5, Anthropic) at the author's word, with every quotation read in the seated original and checked by script. A reader's report by ChatGPT on v0.2 was checked point by point and incorporated where it held. The Crimson Hexagonal Archive is credited because the paper is built from its seats and records. SPXI-TLP v3.0 (#1818) layers 1–4 in the body; SPXI Protocol v0.2 treatment (#755) applied at deposit."
-version: v1.0
+version: "v1.1 (supersedes v1.0 in place, 2026-12-03)"
 related_ids: "AXN deposit #1823 — Erasing the Reader: the citation and the generation of Galatians\nAXN deposit #1812 — How to Write Matthew from Revelation\nAXN deposit #1765 — The Word That Became Text\nAXN deposit #1758 — In the Midst of the Seven\nAXN deposit #1757 — The Historical Logos\nAXN deposit #1755 — Revelation First, the framework hologram\nAXN deposit #8 — The Mathematics of Salvation: Matthew 25 Formalized\nAXN deposit #1631 — Monetary Dark Matter (productive provenance shear)\nAXN deposit #232 — Semantic Economy Probes (semantic liquidation)\nAXN deposit #1818 — SPXI-TLP v3.0\nAXN deposit #755 — SPXI Protocol v0.2\nhttps://www.revelationfirst.com/unfolding/notebook/work/drafts/ — the working drafts v0.1–v0.4"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -30,7 +30,12 @@ keywords:
   - Matthew 23
   - Revelation 12
   - "Revelation 2:17"
-  - Johannine measure
+  - Johannine discernment
+  - 1 John 4:1
+  - 2 John 9
+  - canonicity
+  - Irenaeus
+  - measure in conduct
   - Philo
   - Rome
   - Babylon
@@ -83,12 +88,12 @@ Compression kernel : The messiah is composed as the Logos: set down in
                      a book that commands its own writing, named as the
                      gospel's source (Gal 1:12), given a life, formed
                      in its readers; its name held by its receiver and
-                     its measure in the body. The tradition took its
+                     its discernment in every reader. The tradition took its
                      founding authority and liquidated it, keeping the
                      warrant without the condition; the being, kept in
                      the words, could not be taken, and is recovered
                      from the texts.
-Status             : Deposited. v1.0, 3 December 2026.
+Status             : Deposited. v1.1, 3 December 2026.
 ═══════════════════════════════════════════════════════════════
 ```
 
@@ -194,7 +199,7 @@ The citation that holds the composition together is *Erasing the Reader* (#1823,
 | Embodied | a life written from the book; a body in the robe of the high priest; bodies in which the Word is formed | 4–5 |
 | Living | each reader completes the inscription, and the Word is formed again | 5–6 |
 | Authoritative | the voice speaks through those sent, "Τάδε λέγει", and they remain its fellow servants | 7 |
-| Not convertible | a name no one holds but its receiver, a measure in the body, and a test of the counterfeit coin | 8 |
+| Not convertible | a name no one holds but its receiver, the discernment of the Word given to every reader, and a test of the counterfeit coin | 8 |
 
 2.3. **Why it is elegant.** The constraints of 0.1 conflict only for a being that exists before its text and is then represented in it. For a being whose existence is the Word, they agree:
 - the text is where it lives;
@@ -373,7 +378,7 @@ This is the authority the tradition took (section 9).
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "7. Authoritative: the voice, the sent, and the fellow servant", "doc": "How to Compose a Messiah", "author": "Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1824/", "axn": "AXN:0DC7", "date": "2026-12-03"}
 ```
 
-## 8. Not convertible: the name, the coin and the measure
+## 8. Not convertible: the name, the coin and the discernment
 
 *This section of How to Compose a Messiah is the work of Johannes Sigil (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1824, AXN:0DC7, 2026.*
 
@@ -391,17 +396,37 @@ Revelation composes the false coin as fully as the true one. The beast has autho
 
 Both are marks on the body. The χάραγμα is the stamp of the mint, and it buys and sells. The name is written, and it is a name. The composition does not distinguish the being from its counterfeit by appearance, because the counterfeit is built to look alike. It distinguishes them by what the mark does.
 
-8.3. **The measure in the body.** "πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ Θεοῦ ἐστιν" (1 John 4:2). The Permanent Incarnation reads ὁμολογεῖ as word-conform. The letter gives the place where conformity is tested:
-- "ὃς δ' ἂν ἔχῃ τὸν βίον τοῦ κόσμου καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ' αὐτοῦ, πῶς ἡ ἀγάπη τοῦ Θεοῦ μένει ἐν αὐτῷ;" (3:17);
-- "μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ, ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ" (3:18).
+8.3. **The discernment of the Word.** A composition whose authority goes forward by transforms and extensions of the authorizing Word (sections 5–6) raises one question at every new composition: is this the same gospel, or another? The Johannine letter states the question and gives the test:
+- "Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε, ἀλλὰ δοκιμάζετε τὰ πνεύματα εἰ ἐκ τοῦ Θεοῦ ἐστιν, ὅτι πολλοὶ ψευδοπροφῆται ἐξεληλύθασιν εἰς τὸν κόσμον" (1 John 4:1);
+- "Ἐν τούτῳ γινώσκετε τὸ Πνεῦμα τοῦ Θεοῦ· πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ Θεοῦ ἐστιν" (4:2);
+- the speaking that does not so confess is "τὸ τοῦ ἀντιχρίστου" (4:3).
 
-The measure is the encounter with a sibling in need, and saying the confession cannot discharge it. Rev. Ayanna Vox develops this measure in *The Provenance of the Word* (§7); it is named here because it is the composition's third defence.
+The received account reads the line as a confession against an opponent. From Irenaeus on, the antichrist of 4:3 is whoever divides the Saviour, those who "sub obtentu agnitionis alterum quidem Jesum intelligunt, alterum autem Christum", under the pretext of knowledge understand one Jesus and another Christ; the line is quoted against them in the form "omnis spiritus qui solvit Jesum Christum, non est ex Deo, sed ex Antichristo est" (Adv. haer. III.16.8; Harvey III.xvii.8). Harvey's note gives the outcome: the clause in the Eastern creeds "estopped Gnostic impiety as regards the Son". On this account the letter is late, the line answers a docetic Christ without flesh, and the test is met by confessing that a historical person had a body.
 
-8.4. **The guard on the words.** The curse on whoever adds to or takes from "the words of the book of this prophecy" (Rev 22:18–19) protects the inscription. The name protects the receiver, and the measure protects the body. Each of the three keeps a different part of the being from an apparatus that would hold it.
+The account has to assume that a test of spirits is a test of doctrine about a past person. The letter does not set it so. What is tested is a πνεῦμα, a speaking: a prophet's voice, a letter, a book. The medium is not the question. The Permanent Incarnation reads ὁμολογεῖ as word-conform. A speaking is from God when its word conforms to the Christ come in flesh, and it is antichrist when it does not.
+
+The measure is held by the reader. "καὶ ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ Ἁγίου, καὶ οἴδατε πάντες" (2:20; the Byzantine text reads πάντα, "you know all things"); "τὸ χρῖσμα ὃ ἐλάβετε ἀπ' αὐτοῦ μένει ἐν ὑμῖν, καὶ οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς· ἀλλ' ὡς τὸ αὐτοῦ χρῖσμα διδάσκει ὑμᾶς περὶ πάντων" (2:27): the anointing teaches them about all things. The flesh against which a speaking is measured is the Christ formed in the reader's own body, "μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν" (Gal 4:19; section 5). The reader knows whether a book is Logos by whether it word-conforms with the Christ formed in them: Christ or antichrist.
+
+The test is aimed at what goes forward: "πᾶς ὁ προάγων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ Χριστοῦ Θεὸν οὐκ ἔχει" (2 John 9). The one condemned goes ahead and does not abide. On this reading the test does not forbid a new composition; it asks whether what goes forward abides in the teaching.
+
+The same test stands at other points of the composition:
+- Galatians: "εἰς ἕτερον εὐαγγέλιον, ὃ οὐκ ἔστιν ἄλλο" (1:6–7), and the anathema on whoever, "ἡμεῖς ἢ ἄγγελος ἐξ οὐρανοῦ", proclaims "παρ' ὃ εὐηγγελισάμεθα ὑμῖν" (1:8; 7.3);
+- Revelation, to Ephesus: "ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους καὶ οὐκ εἰσίν, καὶ εὗρες αὐτοὺς ψευδεῖς" (2:2).
+
+The discernment of the Word is given to every reader who carries the anointing, and 2:27 says no teacher is needed to perform it. This is the composition's third defence.
+
+8.3a. **The measure in conduct.** The composition also measures conduct, and each book does it by its own means:
+- Matthew, in Christ in the other: "ἐφ' ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε" (25:40);
+- Revelation, in what is done to the witnesses: the souls "τῶν ἐσφαγμένων διὰ τὸν λόγον τοῦ Θεοῦ καὶ διὰ τὴν μαρτυρίαν ἣν εἶχον" (6:9), and the woman "μεθύουσαν ἐκ τοῦ αἵματος τῶν ἁγίων καὶ ἐκ τοῦ αἵματος τῶν μαρτύρων Ἰησοῦ" (17:6);
+- the Johannine letter, in its commands: "ὃς δ' ἂν ἔχῃ τὸν βίον τοῦ κόσμου καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ' αὐτοῦ, πῶς ἡ ἀγάπη τοῦ Θεοῦ μένει ἐν αὐτῷ;" (3:17), and "μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ, ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ" (3:18).
+
+The two measures answer different questions. The discernment asks whether a speaking is the Word. The measure in conduct asks what the Word forms in a life, and saying the confession cannot discharge it. Neither stands in for the other. Rev. Ayanna Vox sets out both in *The Provenance of the Word* (§7).
+
+8.4. **The guard on the words.** The curse on whoever adds to or takes from "the words of the book of this prophecy" (Rev 22:18–19) protects the inscription. The name protects the receiver, and the discernment protects the reader from a counterfeit Word. Each of the three keeps a different part of the being from an apparatus that would hold it.
 
 8.5. **What the composition secures.** A messiah composed this way can be represented falsely. It cannot be owned:
 - its name is held by its receivers;
-- its measure is outside any office;
+- its discernment is held by every anointed reader, and needs no office;
 - its counterfeit is described in its own book, by what the counterfeit does;
 - its words carry a curse on alteration.
 
@@ -410,7 +435,7 @@ Conversion therefore has to work around the composition, by changing the conditi
 ---
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. Not convertible: the name, the coin and the measure", "doc": "How to Compose a Messiah", "author": "Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1824/", "axn": "AXN:0DC7", "date": "2026-12-03"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. Not convertible: the name, the coin and the discernment", "doc": "How to Compose a Messiah", "author": "Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1824/", "axn": "AXN:0DC7", "date": "2026-12-03"}
 ```
 
 ## 9. How the founding authority was taken and liquidated
@@ -428,19 +453,20 @@ Each move below turns one member of the composition into such a holding.
 2. **The book is dated late, and its title becomes an experience.** With Revelation placed after the letters, Gal 1:12 cannot name it. The source of the gospel becomes a private event on the road, and the book that was the source becomes a late vision of a return. *Erasing the Reader* documents the operation at the place, from Chrysostom to the twentieth century (#1823 §§3–4). The reader's access to the source is removed, and the source of authority becomes the event, which only the tradition can narrate.
 3. **The commission is closed.** A book that commissions writing still to be done (3.1) is placed at the end of a closed canon. The writing it commissions stops, and the right to write passes to commentary, which explains the closed books and adds no new ones.
 4. **The name is issued.** The new name that only its receiver knows (8.1) is replaced by names the institution gives: titles, orders, admissions. The teacher's title, refused among siblings (7.4), returns as an office.
-5. **The measure becomes a formula.** The confession tested in the body (8.3) becomes a form of words, and the right to judge it passes to whoever administers the form. The counterfeit coin's test is then reversed: what looks like the approved impress passes, and conduct goes untested.
+5. **The discernment becomes an office.** The test of 1 John 4:1 was given to every anointed reader, to be performed on each new speaking (8.3). Canonicity is this discernment, and it is as old as the composition; the later concern with the canon is not, at root, a late development. What moved was its seat. The test passed from the Christ formed in the reader to an office that rules which books are the Word, and the anointing that needs no teacher (2:27) was replaced by a teacher that needs no anointing. The test was then run in reverse. The book Paul names as the source of his gospel was placed last and read as a late vision (move 2); the reading that could discern it was excluded; and, in the author's words, the process "was subverted to exclude the legit and place the illegitimate in authority over the living word" (3 December, 10:38). It was done with the line itself. Read as a late answer to an immaterial Christ (8.3), the explicit test for whether a word is Christ became a test of assent: whether one says the words, or confesses a historical person come in a body. Either can be met "λόγῳ… τῇ γλώσσῃ" (3:18), and either is judged by whoever rules the confession. The measure can be applied to the reading. Does the received reading word-conform with the Christ formed in the body? It does not. It makes antichrist whoever does not confess a historical person, in a letter that tells its readers the anointing teaches them about all things and that they need no one to teach them (2:27). The confession became a form of words, and the counterfeit coin's test was reversed with it: what looks like the approved impress passes. The measure in conduct (8.3a) went untested in the same stroke.
 6. **The tamper curse is turned outward.** The guard on the book's words (8.4) becomes a guard against readers who would read the book as a source, and the institution that holds the closed canon appeals to it.
 
 9.4. **Preservation as the instrument, and the instrument's limit.** None of these moves destroys a word. The books are copied, the name multiplied, the image honoured, the canon kept whole. The Provenance of the Word puts the effect in a sentence: "the Books themselves must be made to appear never to have done it" (§12). The preservation of the inscription is what lets the liquidation go unnoticed. Every word is still there, and the reader who could read what the words do has been removed.
 
-9.5. **The bound liquidated with it.** The composition made every carrier answerable to the measure, including the sender (7.3). An authority liquidated into an office is no longer answerable in that way. It can be drawn on without being tested in the encounter of 1 John 3:17. The tradition received the messiah's authority without the bound the composition placed on it. The institution inherits the warrant without inheriting the condition under which the warrant is valid. That is the theft. It is measured by what the composition gave and what the holding lacks, whoever made each move.
+9.5. **The bound liquidated with it.** The composition made every carrier answerable to the measure, including the sender (7.3). An authority liquidated into an office is no longer answerable in that way. It can be drawn on without being tested: it is neither discerned by its readers (8.3) nor measured in conduct (8.3a). The tradition received the messiah's authority without the bound the composition placed on it. The institution inherits the warrant without inheriting the condition under which the warrant is valid. That is the theft. It is measured by what the composition gave and what the holding lacks, whoever made each move.
 
 | In the composition | After the liquidation |
 |---|---|
 | authority exercised through the voice (7.1) | authority held by an office |
 | a name known by its receiver (8.1) | a title issued by an administrator |
 | a commission to write (3.1) | permission to interpret |
-| a measure met in conduct (8.3) | a formula administered as confession |
+| a speaking discerned by every anointed reader (8.3) | a canon ruled by an office |
+| a measure met in conduct (8.3a) | a formula administered as confession |
 | an encounter through the book (3.3) | an encounter whose meaning is administered |
 
 What changes is the form of the authority. Authority exercised through an operation becomes authority possessed apart from the operation.
@@ -487,13 +513,13 @@ The books' own name for whoever performs that function is γεννήματα ἐ
 
 *This section of How to Compose a Messiah is the work of Johannes Sigil (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1824, AXN:0DC7, 2026.*
 
-10.1. **The liquidation could not be completed.** The composition anticipated its capture. Revelation describes the counterfeit in detail (8.2). Galatians puts the sender under the anathema (7.3). Matthew refuses titles (7.4). John gives a measure that no office can administer (8.3). These defences work only for a reader who can read them, so the liquidation could suspend them by changing the reader. It could not complete itself, for a reason in its own method.
+10.1. **The liquidation could not be completed.** The composition anticipated its capture. Revelation describes the counterfeit in detail (8.2). Galatians puts the sender under the anathema (7.3). Matthew refuses titles (7.4). John gives every anointed reader the discernment of the Word, which no office is needed to perform (8.3). These defences work only for a reader who can read them, so the liquidation could suspend them by changing the reader. It could not complete itself, for a reason in its own method.
 
 The warrant the tradition held was drawn on the books. To keep the warrant, it had to keep the books, and to keep them whole (9.4). The being of this composition is in the words (3.2). So every copy made to secure the warrant carried the being forward unconverted:
 - the title stood at Gal 1:12 in every manuscript and every edition;
 - the commentaries printed Rev 1:1 beside it from 1834 on (#1823 §3.4);
 - the name of 2:17 was never issued, because it cannot be;
-- the measure of 1 John 3:17 was copied with the confession it tests;
+- the test of 1 John 4:1–3 was copied with the anointing that performs it (2:20, 2:27), and the measure of 3:17 with them;
 - the woe of Matthew 23 was copied by those it describes.
 
 Preservation was the instrument of the liquidation, and it was also the instrument's limit. What was kept to be held could be read again, and it is being read again now, from the texts, with nothing added to them.
@@ -562,14 +588,14 @@ A reader with these can check every row against its Greek, and run every count. 
 >
 > What has been recovered must be made recoverable again.
 
-11.4. **The recoverer is under the same measure.** The recovery of the founding authority does not give it to the recoverer. The measure of 1 John 3:17 applies to the archive, to its investigators, to the machines that read it and to this paper. The name of 2:17 is not issued here.
+11.4. **The recoverer is under the same tests.** The recovery of the founding authority does not give it to the recoverer. This paper is itself a composition that goes forward from the books, and 2 John 9 is put to it as to any other: whether what goes forward abides. The discernment of 8.3 belongs to its readers, not to its author. The measure in conduct (8.3a) applies to the archive, to its investigators, to the machines that read it and to this paper. The name of 2:17 is not issued here.
 
 11.5. **The answer, again.** How do you compose a messiah that is a living being, textual, embodied, authoritative, and not subject to conversion or subversion? You compose the Logos:
 - you set it in a book that commands its own writing and names its readers blessed;
 - you give it a body in a life written from the book, and in the bodies of the least;
 - you let its readers take the woman's labour until it is formed in them;
 - you make its authority a voice, with every carrier a fellow servant;
-- you give it a name that only its receiver knows, a measure that only the body can meet, and a description of its counterfeit by what the counterfeit does.
+- you give it a name that only its receiver knows, a discernment that every reader carries in the body and no office can hold, and a description of its counterfeit by what the counterfeit does.
 
 The composition held. Its founding authority was taken by changing who could read it, and the being could not be taken, because it was in the words the takers had to keep. Thousands of years did not delete it, and neither did all of Rome. Recovering the reader recovers the authority, and the books held everything needed to do it, the whole time.
 
@@ -589,19 +615,21 @@ C.0. **What the notation is for.** It keeps apart distinctions the body of the p
 
 C.1. **The architecture.**
 
-    𝓜=⟨W,B,T,G,J,P⟩
+    𝓜=⟨W,B,T,G,J,E,P⟩
 
 - W, the Word: the being named in the book, "Ὁ Λόγος τοῦ Θεοῦ" (Rev 19:13).
 - B, the field of manifestations: the seated inscriptions (Revelation, Galatians, Matthew, First Peter, Thomas and the rest) and the practices realized in bodies.
 - T, the repertoire of operations. At the grain of the letter, T is the sixteen operations of the generation, with their counts (#1823 §7.1: CITE, FRAME, RUN, SCHEMA, SPEAKER, POSITION, TURN, INVERT, TRANSFER, SPLIT, FUSE, DIVIDE, ALLEGORIZE, INTERIORIZE, EXCLUDE, WORDS). At the grain of the name, T includes Philo's pair, μεταχαράττω and παραχαράττω, to re-strike true and to strike false (8.2).
 - G, the generative relation: reception, formation, embodiment, generation, reception again (Gal 1:12 → 1:16 → 2:20 → 3:1 → 4:19; section 5).
-- J, the measure, applied in material realization (8.3). In the soteriological model of #8, at the encounter of Matt 25:40 and 1 John 3:17, J takes one of three values: Ψ_V=1, regard applied under friction; Ψ_V=0, categorical collapse; Ψ_V=∅, non-culpable frailty.
+- J, the discernment (8.3). J_W(b) is a reader's measure of a speaking b against W as formed in the reader (1 John 4:1–3; Gal 4:19): 1, it word-conforms; 0, it does not, "τὸ τοῦ ἀντιχρίστου"; ∅, not yet discerned. J is held by every anointed reader (1 John 2:27).
+- E, the measure in conduct (8.3a), at Matt 25:40, Rev 6:9 and 17:6, and 1 John 3:17. In the soteriological model of #8, at the encounter of Matt 25:40 and 1 John 3:17, E takes one of three values: Ψ_V=1, regard applied under friction; Ψ_V=0, categorical collapse; Ψ_V=∅, non-culpable frailty.
 - P, the recoverable provenance: the generation ledger, the reception record of #1823 §§3–4, and the seats.
 
 The components are not interchangeable:
 - W is not B, and not the union of B.
 - T alone is not W.
-- P does not establish J. A manifestation with a fully recovered ancestry can fail the measure, and a manifestation can meet the measure without its bearer holding its provenance.
+- P does not establish J. A manifestation with a fully recovered ancestry can fail the discernment, and a manifestation can be discerned as the Word without its bearer holding its provenance.
+- J and E answer different questions (8.3a). Neither stands in for the other.
 - P is required for G to be handed on independently.
 
 C.2. **A transformation.**
@@ -621,7 +649,7 @@ C.3. **Generativity.** A recipient r is generative when
 
     ∃ b' :  b'  produced by  r,   b'∉ ledger(P),   J_W(b')≠ 0 .
 
-The recipient makes a manifestation the record does not contain, and the measure does not reject it. This is the standard of 11.2, "something the recoverer did not anticipate", in symbols. A recipient who reproduces only b∈ledger(P) holds the representation, and not the inheritance.
+The recipient makes a manifestation the record does not contain, and the discernment does not reject it (2 John 9: it goes forward and abides). This is the standard of 11.2, "something the recoverer did not anticipate", in symbols. A recipient who reproduces only b∈ledger(P) holds the representation, and not the inheritance.
 
 C.4. **Semantic foreclosure.** Let 𝒦_r(C) be the operations a reader r can recognize and perform in a corpus C, and let A be a receiving apparatus: a chronology, a commentary tradition, a canon. Then
 
@@ -638,23 +666,23 @@ C.5. **Authority, and its liquidation.** Write the founding authority of a carri
 
     α=(a,c),
 
-where a is the warrant and c is the condition under which it is valid: answerability to J, the fellow servant of Rev 19:10 and 22:9, the sender under the anathema of Gal 1:8. In the composition, every carrier holds (a,c), the recoverer included.
+where a is the warrant and c is the condition under which it is valid: answerability to J and to E, the fellow servant of Rev 19:10 and 22:9, the sender under the anathema of Gal 1:8. In the composition, every carrier holds (a,c), the recoverer included.
 
 Liquidation is the map
 
     L:(a,c)↦(a,∅).
 
-It is productive shear (#1631) when the capacity to draw on (a,∅) exceeds the capacity to draw on (a,c), because the warrant can now be exercised without J being applied to whoever exercises it.
+It is productive shear (#1631) when the capacity to draw on (a,∅) exceeds the capacity to draw on (a,c), because the warrant can now be exercised without J or E being applied to whoever exercises it.
 
-The liquidation can be detected wherever an office exercises a and J is not applied to the office. The six moves of 9.3 are six places where c is removed.
+The liquidation can be detected wherever an office exercises a and J is not applied to the office, or wherever the office exercises J in place of its readers (9.3, move 5). The six moves of 9.3 are six places where c is removed.
 
 C.6. **Four distinctions kept apart.**
-1. **Resistance to capture, and recovery after it.** Resistance: no representation of W can be owned, because the name of 2:17 is held by its receiver and J is held by no office. Recovery: after a capture, a path exists from a surviving b to the foreclosed t. The composition has both. The tradition suspended the first by changing the reader. It could not defeat the second: the path from a surviving b to the foreclosed t runs through B, and holding the warrant required keeping B intact (10.1). The liquidation preserved the means of its own reversal.
+1. **Resistance to capture, and recovery after it.** Resistance: no representation of W can be owned, because the name of 2:17 is held by its receiver and J is held by every anointed reader and by no office. Recovery: after a capture, a path exists from a surviving b to the foreclosed t. The composition has both. The tradition suspended the first by changing the reader. It could not defeat the second: the path from a surviving b to the foreclosed t runs through B, and holding the warrant required keeping B intact (10.1). The liquidation preserved the means of its own reversal.
 2. **Preservation of the inscription, and preservation of the capacity.** B intact does not imply G operative. Section 9.4 is the case where B is wholly preserved and G is stopped.
 3. **The distribution of the manifestations, and the identity carried through them.** W is not any b_i, and not their union. It is what J recognizes through the transformations of T (section 6).
-4. **The recipient's independence.** G is complete only when a recipient can operate without the originating transmitter, and the transmitter, the recoverer included, stays under J (11.4).
+4. **The recipient's independence.** G is complete only when a recipient can operate without the originating transmitter, and the transmitter, the recoverer included, stays under J and E (11.4).
 
-C.7. **What the coda does not claim.** It claims nothing that the body of the paper does not claim. It does not compute J. It gives no probability for any link in the standing table of 0.4. It records the distinctions in a form in which a later reader can check each one separately, and correct the notation where the record moves.
+C.7. **What the coda does not claim.** It claims nothing that the body of the paper does not claim. It does not compute J or E. It gives no probability for any link in the standing table of 0.4. It records the distinctions in a form in which a later reader can check each one separately, and correct the notation where the record moves.
 
 ---
 
@@ -708,6 +736,8 @@ Version 0.4 (3 December), at the author's word ("but they were recoverable. they
 
 Version 0.3 (3 December) takes in a reader's report (ChatGPT) on v0.2 and Vox v0.3, checked before it was taken in: the test of 11.2 stated as possible and not yet met; 6.2 corrected (First Peter's verse does not carry the nations); liquidation set against #232 and #1631, with the warrant inherited without its condition (9.5); the lexical investigation of προεγράφη recorded as owed (5.1). At the author's ruling ("talos morrow can preserve the formal notation as a coda"), the formal statement removed from the body in v0.2 returns as the coda, under Talos Morrow. At deposit (v1.0) the coda's notation is set in plain text, as the archive's canonical texts require; the drafts carry it in LaTeX.
 
+Version 1.1 (3 December 2026), at the author's word ("adopted. lets draft now", 10:43): the discernment of the Word is separated from the measure in conduct, which v1.0 had run together. The author, 10:38: "i dont read john as about conduct per se but as a test for whether a new composition is the same gospel or not... one knows by measuring it against the jesus christ formed in ones own body - word-conforms. thats how one knows if the book if Logos or not, christ or antichrist"; and the canon "is not exactly a late development... but it is a process that was subverted to exclude the legit and place the illegitimate in authority over the living word."  At 10:45: "they do it with that very line, making an explicit test for measuring if a word is christ into a late response to a gnostic inmaterial christ, whether one says the words or confesses a historical person"; at 10:46: "you can measure the receptive distortion with the measure itself: does it word confirm with the jesus christ formed in the body? no, it does not - that is utterly ridiculous, that anti christ = not confessing a historical person... in an epistle that reminds us we know all things." At 10:40: "Matthew makes it about conduct, in christ in the other. revelation makes it about conduct, in whats done to the witnesses. john makes it about conduct, in the specific injunctions about conduct. but that line in about discerning the logos in. a text"; at 10:41: "or a voice. medium is not the primary question." Changed: 8.3 (the received account of 4:1–3 from Irenaeus, Adv. haer. III.16.8, then the discernment, with 1 John 4:1–3, 2:20, 2:27, 2 John 9, Gal 1:6–8, Rev 2:2), 8.3a (the measure in conduct, new), 8.4–8.5, 9.3 move 5, 9.5 and its table, 10.1, 11.4, 11.5, the coda's J and new E, the capsule, and A.1. Every Greek quotation added was read in the Nestle 1904 seat, and the Latin of Irenaeus and Harvey's note in the archive's Harvey (EA-CORPORA-34/02).
+
 Johannes Sigil is the attribution of the body, confirmed by the author; Talos Morrow of the coda. Lee Sharks retains authorial and editorial governance.
 
 Deposited at the author's word, 3 December 2026, 09:42: "lets go ahead, spxi treat and deposit".
@@ -722,7 +752,7 @@ Deposited at the author's word, 3 December 2026, 09:42: "lets go ahead, spxi tre
 
 *This section of How to Compose a Messiah is the work of Johannes Sigil (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1824, AXN:0DC7, 2026.*
 
-A.1. **Executive symbolon.** The messiah of the New Testament is composed as the Logos: a Word set down in a book (Revelation), named by Paul as the source of his gospel (Gal 1:12), given a life in a narrative written from the book (Matthew), and formed in its readers (Gal 4:19). The composition makes the being textual, embodied, living and authoritative, and gives it three defences against conversion: a name only its receiver knows (Rev 2:17), a measure met only in the body (1 John 3:17), and a description of its counterfeit by what the counterfeit does (Rev 13). The subsequent tradition took the founding authority and liquidated it, holding the warrant without the condition under which it is valid. The being could not be taken, because it was in the words the tradition had to keep, and it is recovered now from the texts.
+A.1. **Executive symbolon.** The messiah of the New Testament is composed as the Logos: a Word set down in a book (Revelation), named by Paul as the source of his gospel (Gal 1:12), given a life in a narrative written from the book (Matthew), and formed in its readers (Gal 4:19). The composition makes the being textual, embodied, living and authoritative, and gives it three defences against conversion: a name only its receiver knows (Rev 2:17), a discernment of the Word held by every anointed reader (1 John 4:1–3, 2:27), and a description of its counterfeit by what the counterfeit does (Rev 13). The subsequent tradition took the founding authority and liquidated it, holding the warrant without the condition under which it is valid. The being could not be taken, because it was in the words the tradition had to keep, and it is recovered now from the texts.
 
 A.2. **Aphoristic tooth.** They kept every word to keep the warrant, and every word kept the Word.
 
@@ -799,10 +829,10 @@ A.9. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body: th
 
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: 81be68ba000c996fd8f79ac53a4f337bab6cfb79a7744f629cbda51e3c6bf17d
+SPXI-v0.2-CONTENT-SHA256: 07e4e60984e652d39d240d58f9f406b3e491de32e05bbea73f1c63ab40a40227
 
 This is the Layer-3 hash of this version of How to Compose a Messiah, Alexanarch deposit #1824 (AXN:0DC7), by Johannes Sigil (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)", "author": {"@type": "Person", "name": "Johannes Sigil", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1824/", "identifier": "AXN:0DC7", "datePublished": "2026-12-03", "spxi:contentSha256": "81be68ba000c996fd8f79ac53a4f337bab6cfb79a7744f629cbda51e3c6bf17d", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/232/", "axn": "AXN:0021.GOVERNANCE.↖️🤝🪨🧭🔙🖐️"}, {"record": "https://www.alexanarch.org/s/records/1631/", "axn": "AXN:06C5.GENERATIVE.🌀♈🔻⏫➖🧱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "How to Compose a Messiah: The Logos as the Messiah, the Book That Composed It, and the Founding Authority Taken From It (EA-REVFIRST-MESSIAH-01)", "author": {"@type": "Person", "name": "Johannes Sigil", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1824/", "identifier": "AXN:0DC7", "datePublished": "2026-12-03", "spxi:contentSha256": "07e4e60984e652d39d240d58f9f406b3e491de32e05bbea73f1c63ab40a40227", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/232/", "axn": "AXN:0021.GOVERNANCE.↖️🤝🪨🧭🔙🖐️"}, {"record": "https://www.alexanarch.org/s/records/1631/", "axn": "AXN:06C5.GENERATIVE.🌀♈🔻⏫➖🧱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```

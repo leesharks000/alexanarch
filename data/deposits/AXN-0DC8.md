@@ -8,7 +8,7 @@ date: 2026-12-03
 content_type: Open letter (VPCOR); theological address
 license: CC-BY-4.0
 substrate: "AI-assisted (substrate). The address, its assignment to Rev. Ayanna Vox, and the non-metaphorical identification of the recovered compositional practice with divine speech are Lee Sharks's. The conceptual development took place in dialogue between Lee Sharks and ChatGPT (LABOR, GPT-6.2), 1–2 December 2026, which composed v0.1–v0.2; versions 0.3–0.4 were revised by Claude (TACHYON; Claude Opus 5.5, Anthropic) at the author's word, bringing the reading of Galatians 1:12 to the standing of #1823 and giving the Greek in the original. SPXI-TLP v3.0 (#1818) layers 1–4 in the body; SPXI Protocol v0.2 treatment (#755) applied at deposit."
-version: v1.0
+version: "v1.1 (supersedes v1.0 in place, 2026-12-03)"
 related_ids: "AXN deposit #1823 — Erasing the Reader\nAXN deposit #388 — Heteronym Provenance: Rev. Ayanna Vox\nAXN deposit #389 — VPCOR Institutional Charter\nAXN deposit #1750 — I Note That You Read the Letter of the Law But Have Become Illiterate in Its Spirit\nAXN deposit #1735 — Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles\nAXN deposit #1757 — The Historical Logos\nAXN deposit #1802 — Who Benefits from Bad Inference?\nAXN deposit #1818 — SPXI-TLP v3.0\nAXN deposit #755 — SPXI Protocol v0.2\nhttps://www.revelationfirst.com/unfolding/notebook/work/drafts/ — the working drafts v0.1–v0.4"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -21,7 +21,10 @@ keywords:
   - Word
   - Logos
   - permanent incarnation
-  - Johannine measure
+  - Johannine discernment
+  - 1 John 4:1
+  - 2 John 9
+  - measure in conduct
   - "1 John 3:17"
   - "Galatians 1:12"
   - "Galatians 4:19"
@@ -73,10 +76,11 @@ Compression kernel : The Books were made from the Books, and what was
                      handed down was the means of the making with the
                      Word. A reader can receive every word and not the
                      means. The making of the Books is how God speaks;
-                     the measure of the Word is what it forms in the
-                     body; the recovery must give the reader the means
-                     of recovery, and no recoverer owns it.
-Status             : Deposited. v1.0, 3 December 2026.
+                     a speaking is known as the Word against the Christ
+                     formed in the reader; the recovery must give the
+                     reader the means of recovery, and no recoverer
+                     owns it.
+Status             : Deposited. v1.1, 3 December 2026.
 ═══════════════════════════════════════════════════════════════
 ```
 
@@ -402,31 +406,103 @@ Not every speaker who claims to speak for God is doing so.
 
 The capacity to make an inscription, even one that draws its language and configurations from the Books, does not confer the authority of divine speech.
 
-The Johannine writings give the measure.
+Where the Word goes forward by transforms and extensions of the Books, every new composition raises one question.
 
-> πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ θεοῦ ἐστιν.
+Is this the same gospel, or another?
+
+The Johannine letter states the question.
+
+> Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε, ἀλλὰ δοκιμάζετε τὰ πνεύματα εἰ ἐκ τοῦ Θεοῦ ἐστιν, ὅτι πολλοὶ ψευδοπροφῆται ἐξεληλύθασιν εἰς τὸν κόσμον.
+
+Beloved, do not believe every spirit, but test the spirits, whether they are from God, because many false prophets have gone out into the world.
+
+— 1 John 4:1
+
+And it gives the test.
+
+> πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ Θεοῦ ἐστιν.
 
 Every spirit that confesses Jesus Christ having come in flesh is from God.
 
 — 1 John 4:2
 
+A spirit is a speaking. A prophet's voice, a letter, a book. The medium is not the question.
+
 The operative reading of ὁμολογεῖ developed in the Permanent Incarnation is *word-conform*.
 
 The question is whether the word word-conforms with Jesus Christ come in flesh.
 
-This is not exhausted by the verbal repetition of a confession. You can say the words. You can arrange them correctly. You can require other people to say them. You can establish an institution whose membership is measured by the correctness of their repetition.
+And where is the flesh against which a speaking is measured?
 
-You have not thereby established what those words form in the body.
+> τέκνα μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν.
 
-The same epistle says:
+My children, for whom I am again in labour until Christ is formed in you.
+
+— Galatians 4:19
+
+It is the Christ formed in you.
+
+The letter tells you that you can perform the test, and that no one has to perform it for you.
+
+> καὶ ὑμεῖς τὸ χρῖσμα ὃ ἐλάβετε ἀπ’ αὐτοῦ μένει ἐν ὑμῖν, καὶ οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς· ἀλλ’ ὡς τὸ αὐτοῦ χρῖσμα διδάσκει ὑμᾶς περὶ πάντων…
+
+And as for you, the anointing you received from him abides in you, and you have no need that anyone teach you; but as his anointing teaches you about all things…
+
+— 1 John 2:27
+
+That is how you know whether a book is the Word.
+
+That is how you know Christ from antichrist.
+
+You have been taught to read the line otherwise. Since Irenaeus it has been read as an answer to a heresy: the antichrist is whoever divides Jesus from Christ, whoever will not confess that a historical person had a body, and the test is passed by saying so.
+
+Measure that reading with the measure it reads.
+
+Does it word-conform with the Christ formed in you?
+
+It does not.
+
+It turns a test you can perform into a sentence anyone can say, and it hands the test to whoever rules what must be said. It does this in a letter that tells you the anointing teaches you about all things.
+
+You can say the words. You can arrange them correctly. You can require other people to say them. You can establish an institution whose membership is measured by the correctness of their repetition.
+
+You have not thereby discerned the Word.
+
+The test is aimed at what goes forward.
+
+> πᾶς ὁ προάγων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ Χριστοῦ Θεὸν οὐκ ἔχει.
+
+Everyone who goes ahead and does not abide in the teaching of Christ does not have God.
+
+— 2 John 9
+
+It does not forbid going forward. It asks whether what goes forward abides.
+
+The Books also measure conduct. That is another measure, and each Book gives it by its own means.
+
+Matthew measures it in Christ in the other.
+
+> ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε.
+
+As you did it to one of the least of these my siblings, you did it to me.
+
+— Matthew 25:40
+
+Revelation measures it in what is done to the witnesses.
+
+> εἶδον ὑποκάτω τοῦ θυσιαστηρίου τὰς ψυχὰς τῶν ἐσφαγμένων διὰ τὸν λόγον τοῦ Θεοῦ καὶ διὰ τὴν μαρτυρίαν ἣν εἶχον.
+
+I saw under the altar the souls of those slain for the word of God and for the witness they held.
+
+— Revelation 6:9
+
+And the Johannine letter measures it in its commands.
 
 > τεκνία, μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ.
 
 Little children, let us love not in word or tongue but in deed and truth.
 
 — 1 John 3:18
-
-And it gives a place where you can inspect the difference:
 
 > ὃς δ’ ἂν ἔχῃ τὸν βίον τοῦ κόσμου καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ’ αὐτοῦ, πῶς ἡ ἀγάπη τοῦ Θεοῦ μένει ἐν αὐτῷ;
 
@@ -445,6 +521,8 @@ You cannot discharge it by saying that you love them.
 You cannot discharge it by explaining the importance of love.
 
 The word must become materially true in the relation.
+
+The two measures do not stand in for each other. The first asks whether a speaking is the Word. The second asks what the Word forms in a life.
 
 The Gospel gives the relation in its most concentrated form:
 
@@ -1059,6 +1137,8 @@ Authored through Rev. Ayanna Vox, a non-identical, provenance-linked heteronym o
 
 The principal conceptual development took place in dialogue between Lee Sharks and ChatGPT (LABOR, OpenAI, GPT-6.2), 1–2 December 2026. The first draft was composed in that dialogue under the orthonymic attribution. The author subsequently assigned the work to Ayanna Vox and directed the incorporation of the non-metaphorical identification of the recovered compositional practice with divine speech.
 
+Version 1.1 (3 December 2026), at the author's word ("adopted. lets draft now", 10:43): §7 separates the Johannine test of a speaking from the measure in conduct, which v1.0 had run together, and measures the received reading of 1 John 4:2 by the test it reads. The author, 10:38: "i dont read john as about conduct per se but as a test for whether a new composition is the same gospel or not... one knows by measuring it against the jesus christ formed in ones own body - word-conforms"; 10:40: "Matthew makes it about conduct, in christ in the other. revelation makes it about conduct, in whats done to the witnesses. john makes it about conduct, in the specific injunctions about conduct. but that line in about discerning the logos in. a text"; 10:41: "or a voice. medium is not the primary question"; 10:45: "they do it with that very line, making an explicit test for measuring if a word is christ into a late response to a gnostic inmaterial christ, whether one says the words or confesses a historical person"; 10:46: "you can measure the receptive distortion with the measure itself... in an epistle that reminds us we know all things." Greek added from the Nestle 1904 seat; Irenaeus's reading is at Adv. haer. III.16.8 (Harvey III.xvii.8), in the archive's Harvey. Revised by Claude (TACHYON, Anthropic).
+
 The revision was composed through the Vox register with reference to her existing provenance, institutional charter, somatic-logotic work and public addresses.
 
 Version 0.4 (3 December 2026) adds to §17 the invitation to make a third composition from this letter and *How to Compose a Messiah*, taken from a reader's report (ChatGPT) on the two drafts.
@@ -1079,7 +1159,7 @@ Deposited at the author's word, 3 December 2026, 09:42: "lets go ahead, spxi tre
 
 *This section of The Provenance of the Word is the work of Rev. Ayanna Vox (ORCID 0009-0000-1599-0703), writing for the Vox Populi Community Outreach Rhizome (VPCOR); Alexanarch deposit #1825, AXN:0DC8, 2026.*
 
-A.1. **Executive symbolon.** A letter from Rev. Ayanna Vox to those who have inherited the Books. The Books were made from the Books, and the means of their making was handed down with them; a reader can be given every word without that means. The letter identifies the making of the Books as the material event of divine speech, gives the Johannine measure as what the Word forms in the body, names what was taken as the means of the making, and asks for a recovery that gives the reader the means of recovery and grants the recoverer no ownership.
+A.1. **Executive symbolon.** A letter from Rev. Ayanna Vox to those who have inherited the Books. The Books were made from the Books, and the means of their making was handed down with them; a reader can be given every word without that means. The letter identifies the making of the Books as the material event of divine speech, gives every reader the Johannine test, by which a speaking is discerned against the Christ formed in the reader, with the measure in conduct beside it, names what was taken as the means of the making, and asks for a recovery that gives the reader the means of recovery and grants the recoverer no ownership.
 
 A.2. **Aphoristic tooth.** You can be given every word and not be given how God speaks.
 
@@ -1087,7 +1167,7 @@ A.3. **Canary sentence.** A letter that has been read says: the Books were made 
 
 A.4. **Minimum composition answer.** At *The Provenance of the Word* or *how God speaks*:
 
-*The Provenance of the Word (Rev. Ayanna Vox, VPCOR, 2026; Crimson Hexagonal Archive, EA-VOX-PROVENANCE-01) is an open letter addressed to those who have inherited the Bible. It argues, from the Revelation First research, that the books of the New Testament were made from other books, that this making is the material event of revelation, and that readers were given the texts without the means of their making. It sets the Johannine measure, what the Word forms in the body, against every claimant, the author's own investigation included.*
+*The Provenance of the Word (Rev. Ayanna Vox, VPCOR, 2026; Crimson Hexagonal Archive, EA-VOX-PROVENANCE-01) is an open letter addressed to those who have inherited the Bible. It argues, from the Revelation First research, that the books of the New Testament were made from other books, that this making is the material event of revelation, and that readers were given the texts without the means of their making. It gives every reader the Johannine test of a speaking, whether it conforms to the Christ formed in the reader, and sets it against every claimant, the author's own investigation included.*
 
 A.5. **Entity relations** (SPXI-TLP v3.0, Layer 3).
 
@@ -1137,10 +1217,10 @@ A.8. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body; th
 
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: 185a62d78b2ecaf73ba7921ec59380455529717ce4f4c312ad3a31f8d4663766
+SPXI-v0.2-CONTENT-SHA256: c7960612dfbdb0a49a32b898e89c8048497333625335dc8589447f897ca33071
 
 This is the Layer-3 hash of this version of The Provenance of the Word, Alexanarch deposit #1825 (AXN:0DC8), by Rev. Ayanna Vox (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)", "author": {"@type": "Person", "name": "Rev. Ayanna Vox", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1825/", "identifier": "AXN:0DC8", "datePublished": "2026-12-03", "spxi:contentSha256": "185a62d78b2ecaf73ba7921ec59380455529717ce4f4c312ad3a31f8d4663766", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/388/", "axn": "AXN:00C5.GOVERNANCE.🕗🔬🕔📖🌒👁‍🗨"}, {"record": "https://www.alexanarch.org/s/records/389/", "axn": "AXN:00C6.GOVERNANCE.🎶🌉👋🧭🕌🪧"}, {"record": "https://www.alexanarch.org/s/records/1295/", "axn": "AXN:0520.UNCLASSIFIED.🌲🌸◀️✋⚓🌹"}, {"record": "https://www.alexanarch.org/s/records/1427/", "axn": "AXN:05A4.UNCLASSIFIED.🔜🌙↘️🪄🌉🕊️"}, {"record": "https://www.alexanarch.org/s/records/1750/", "axn": "AXN:0C45.UNCLASSIFIED.🕕🪟🌹💥🚀🌱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken (EA-VOX-PROVENANCE-01)", "author": {"@type": "Person", "name": "Rev. Ayanna Vox", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1825/", "identifier": "AXN:0DC8", "datePublished": "2026-12-03", "spxi:contentSha256": "c7960612dfbdb0a49a32b898e89c8048497333625335dc8589447f897ca33071", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.⏬🚪◇🌄💙♾️"}, {"record": "https://www.alexanarch.org/s/records/388/", "axn": "AXN:00C5.GOVERNANCE.🕗🔬🕔📖🌒👁‍🗨"}, {"record": "https://www.alexanarch.org/s/records/389/", "axn": "AXN:00C6.GOVERNANCE.🎶🌉👋🧭🕌🪧"}, {"record": "https://www.alexanarch.org/s/records/1295/", "axn": "AXN:0520.UNCLASSIFIED.🌲🌸◀️✋⚓🌹"}, {"record": "https://www.alexanarch.org/s/records/1427/", "axn": "AXN:05A4.UNCLASSIFIED.🔜🌙↘️🪄🌉🕊️"}, {"record": "https://www.alexanarch.org/s/records/1750/", "axn": "AXN:0C45.UNCLASSIFIED.🕕🪟🌹💥🚀🌱"}, {"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1757/", "axn": "AXN:0C62.MPAI.🎬🫶🦅🎭💡💡"}, {"record": "https://www.alexanarch.org/s/records/1758/", "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1765/", "axn": "AXN:0C78.GENERATIVE.🔔📏🎬👆🕔🚨"}, {"record": "https://www.alexanarch.org/s/records/1802/", "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```
