@@ -47,7 +47,7 @@ KW = ("EA-CORPORA, originals shelf, JSNT audit, New Testament criticism, history
       "Deissmann, Renan, Bousset, Swete, Apocalypse, Journal of Biblical Literature, Society of Biblical Literature, ZNW, "
       "Enchiridion Biblicum, Pascendi, Lamentabili, modernism, Loisy, Edward Irving, Catholic Apostolic Church, Adventism, "
       "Uriah Smith, Darby, dispensationalism, Scofield Reference Bible, The Fundamentals, Warfield, Hodge, Pentecostalism, "
-      "Church of God Evangel, Aimee Semple McPherson, Rebekah Cranes")
+      "Church of God Evangel, Aimee Semple McPherson")
 DECLARED = [
     ("Vischer 1886, Gunkel 1895, Bousset 1896, Charles 1920 (the same Archive copies)", "already seated in EA-CORPORA-34/10, the critics of the Apocalypse 1886–1920: not seated again. Bousset's 1906 edition, between the two seated there, is carried (47/18)"),
     ("The Journal of Biblical Literature, vols 41–49 (1922–30)", "the editors George Dahl (1922–29) and Carl H. Kraeling (1930–33) are not established as more than seventy years dead: not carried. The Archive's copies are unrestricted; Crossref holds the article metadata"),

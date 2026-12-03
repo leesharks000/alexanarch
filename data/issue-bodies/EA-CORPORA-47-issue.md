@@ -36,7 +36,7 @@ Human–machine collaborative. Rebekah Cranes is a heteronym of Lee Sharks, the 
 
 ### Keywords
 
-EA-CORPORA, originals shelf, JSNT audit, New Testament criticism, history of biblical criticism, Right Hegelians, Hegel, Philosophie der Religion, Gottmensch, Daub, Marheineke, Göschel, Gabler, Rosenkranz, David Friedrich Strauss, Leben Jesu, Streitschriften, Bruno Bauer, Feuerbach, Dorner, Ferdinand Christian Baur, Tübingen School, Wrede, Messiasgeheimnis, Deissmann, Renan, Bousset, Swete, Apocalypse, Journal of Biblical Literature, Society of Biblical Literature, ZNW, Enchiridion Biblicum, Pascendi, Lamentabili, modernism, Loisy, Edward Irving, Catholic Apostolic Church, Adventism, Uriah Smith, Darby, dispensationalism, Scofield Reference Bible, The Fundamentals, Warfield, Hodge, Pentecostalism, Church of God Evangel, Aimee Semple McPherson, Rebekah Cranes
+EA-CORPORA, originals shelf, JSNT audit, New Testament criticism, history of biblical criticism, Right Hegelians, Hegel, Philosophie der Religion, Gottmensch, Daub, Marheineke, Göschel, Gabler, Rosenkranz, David Friedrich Strauss, Leben Jesu, Streitschriften, Bruno Bauer, Feuerbach, Dorner, Ferdinand Christian Baur, Tübingen School, Wrede, Messiasgeheimnis, Deissmann, Renan, Bousset, Swete, Apocalypse, Journal of Biblical Literature, Society of Biblical Literature, ZNW, Enchiridion Biblicum, Pascendi, Lamentabili, modernism, Loisy, Edward Irving, Catholic Apostolic Church, Adventism, Uriah Smith, Darby, dispensationalism, Scofield Reference Bible, The Fundamentals, Warfield, Hodge, Pentecostalism, Church of God Evangel, Aimee Semple McPherson
 
 ### Related Identifiers
 
