@@ -4,7 +4,8 @@
   SCHEMA   every entry validates against rebuild/capture-registry/EA-WG-CAPTURES-01.schema.json
            (additionalProperties false — a new field is a schema change first).
   NO-LOSS  against the last committed registry (git HEAD or --base <rev>): no entry loses or shortens its
-           transcript, loses an image path, or loses an image URL. This is the defect the registry was rebuilt
+           transcript, loses an image path, or loses an image URL. One exception: an excision recorded in
+           `_excisions` at the operator's ruling, both hashes matching (2026-12-03). This is the defect the registry was rebuilt
            from the ground up to end — transcripts and images were being discarded on repair.
   ORDER    entries are grouped by section `s` with sections alphabetical (file order is meaningful).
 
@@ -27,7 +28,15 @@ def main():
             p = pb.get(e["slug"])
             if not p: continue
             pt, ct = (p.get("transcript") or ""), (e.get("transcript") or "")
-            if len(ct) < len(pt): fails.append(f"NO-LOSS {e['slug']}: transcript shortened {len(pt)} → {len(ct)}")
+            if len(ct) < len(pt):
+                # An excision at the operator's ruling (2026-12-03, the LABOR turn of #1824's capture) is admitted
+                # only where `_excisions` names the slug and its hashes match the base transcript and this one.
+                x = (P.get("_excisions") or {}).get(e["slug"]) or {}
+                sh = lambda s: __import__("hashlib").sha256(s.encode()).hexdigest()
+                if not (x.get("prior_sha256") == sh(pt) and x.get("sha256") == sh(ct)):
+                    fails.append(f"NO-LOSS {e['slug']}: transcript shortened {len(pt)} → {len(ct)}")
+                else:
+                    print(f"no-loss: {e['slug']} shortened {len(pt)} → {len(ct)} by the excision recorded in _excisions ({x.get('date')})")
             for k in ("imgs", "img_urls"):
                 lost = set(p.get(k) or []) - set(e.get(k) or [])
                 if lost: fails.append(f"NO-LOSS {e['slug']}: {k} lost {sorted(lost)[:2]}")
