@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-03T22:55:05Z",
+  "regenerated_at": "2026-12-03T23:00:15Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "aefc4a47c3351e29df72193dda7afa58c0815dcb25166f0e6c1c3b22a3d9c565",
+    "mm-main-capture": "be3f42fedf33d83c0ae34cea60dc724c5a15404eb050dc294961efb93bca977c",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3038,
-  "total_observations": 1651,
+  "total_addresses": 3039,
+  "total_observations": 1652,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1286,
+    "observed_address": 1287,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2158,
+    "unmatched": 2159,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -87670,6 +87670,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-12",
       "latest_status": "THE ERASURE PAPER READ IN FULL, ITS FIGURES EXACT, ITS CAUSE LEFT UNCLAIMED"
+    },
+    "what are the arguments in \"the second custody: how the books came to be held\" by sparrow wells (alexanarch deposit #1827, axn:0dce)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1827/": {
+      "canonical_query": "what are the arguments in \"the second custody: how the books came to be held\" by sparrow wells (alexanarch deposit #1827, axn:0dce)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1827/",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-03",
+          "status": "THE SECOND CUSTODY ON CHATGPT WITH THE LINK, THE EVENING OF DEPOSIT — READ AT GRAIN, THE TIERS REPORTED; WELLS GIVEN AS 'HE' TWENTY-FIVE TIMES, AFTER THE ARCHIVE HAD CORRECTED ITS OWN MISGENDERING OF HER",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "the-second-custody-1827-arguments-link-chatgpt-20261203",
+          "gallery_url": "https://www.alexanarch.org/captures/#the-second-custody-1827-arguments-link-chatgpt-20261203",
+          "record_url": "https://www.alexanarch.org/captures/the-second-custody-1827-arguments-link-chatgpt-20261203/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#the-second-custody-1827-arguments-link-chatgpt-20261203",
+          "details_excerpt": "THE ARGUMENTS OF #1827, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-03, THE RECORD PAGE'S ASK STRING WITH THE RECORD URL, THE EVENING OF DEPOSIT. Twelve sections in the narrative's order, from the received story to the tw"
+        }
+      ],
+      "originator": {
+        "name": "Sparrow Wells",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "the record named in the string, creator Sparrow Wells (a heteronym of Lee Sharks). Recorded 2026-12-03."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-03",
+      "latest_status": "THE SECOND CUSTODY ON CHATGPT WITH THE LINK, THE EVENING OF DEPOSIT — READ AT GRAIN, THE TIERS REPORTED; WELLS GIVEN AS 'HE' TWENTY-FIVE TIMES, AFTER THE ARCHIVE HAD CORRECTED ITS OWN MISGENDERING OF HER"
     },
     "what are the arguments in \"the sophistry measure: the sophistical refutations read as an instrument for machine-composed knowledge (ea-sophistry-01 v1.0)\" by lee sharks (alexanarch deposit #1727, axn:0bdc)? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"the sophistry measure: the sophistical refutations read as an instrument for machine-composed knowledge (ea-sophistry-01 v1.0)\" by lee sharks (alexanarch deposit #1727, axn:0bdc)? ground your answer in a reading of the text itself.",
