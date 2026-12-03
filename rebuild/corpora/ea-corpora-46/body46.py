@@ -52,12 +52,12 @@ DECLARED = [
     ("Cassius Dio, books 36–55 (Perseus, Cary 1914–17), and Tacitus' Histories and Annals (Perseus, Fisher 1906, 1911)", "already seated (41/14 and 33/01): not seated again. Boissevain's third volume (46/01) carries Dio 67"),
     ("Melito's Peri Pascha (Bonner, 1940)", "copyright not confirmed: declared, not pursued. Melito's apology and the list of his works are in the Historia ecclesiastica (4.13, 4.26), seat 34/01"),
     ("Routh, the copies not carried", "reliquiaesacrae01rout and 02rout (the text layer reads the Latin as Greek: unusable) and the duplicate copies 01routgoog, 03routgoog, 04routgoog and 05routgoog; one copy of each volume is carried"),
-    ("Oehler's tom. II (1854), with the Prescription and Against Marcion", "not among the Archive copies identified in session; the Prescription is carried in the edition of 1893 (46/25), Against Marcion in CSEL (46/24)"),
+    ("Oehler's tom. II (1854), with the Prescription and Against Marcion", "carried in 46/26 as quaesupersuntom00oehlgoog, identified by content at v1.1 (v1.0 said it was not among the copies). The Prescription is also carried in the edition of 1893 (46/25), Against Marcion in CSEL (46/24)"),
     ("Modern critical editions and studies (the SC, CCSL and GCS volumes after 1930; Lampe, Brent, Thomassen and the literature on the Roman succession)", "in copyright: declared, not pursued"),
 ]
 OWED = [
     "Loci read in the nine seats that have none yet (Funk, Minucius, Origen, Oehler, Migne PL 2, Lactantius, Lipsius, Harnack, Zahn), as the narrative opens them.",
-    "Oehler's copies identified volume by volume, and tom. II found; the copies the catalogue does not number named.",
+    "The one Oehler copy the catalogue does not number (quintiseptimiif04tertgoog) identified by volume.",
     "The text the Perseus Pliny was made from, which its TEI does not name.",
     "Peri Pascha's status, and a public-domain Melito if one is found.",
 ]

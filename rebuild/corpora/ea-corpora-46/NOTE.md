@@ -81,6 +81,6 @@ The Perseus Dio (books 36–55) is in appian-dio-sulla-catiline (41/14). Tacitus
 ## Owed
 
 - Loci in the nine seats without them.
-- Oehler's copies identified volume by volume, and tom. II.
+- The unnumbered Oehler copy (quintiseptimiif04tertgoog) identified by volume. Tom. II was identified at #1826 v1.1: quaesupersuntom00oehlgoog (reissue46_v11.py).
 - The source edition of the Perseus Pliny.
 - A public-domain Melito.
