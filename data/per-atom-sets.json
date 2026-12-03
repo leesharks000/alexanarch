@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 618,
- "with_atom_set": 614,
+ "count": 619,
+ "with_atom_set": 615,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -200589,6 +200589,275 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
+  },
+  {
+   "id": "TGT-dep-1827-the-second-custody",
+   "name": "The Second Custody: How the Books Came to Be Held",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Narrative (The Second Custody); journal article (Provenance: Journal of Forensic Semiotics); held claims marked in the notes': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1827,
+     "title_quote": "The Second Custody: How the Books Came to Be Held"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Sparrow Wells",
+      "Wells, Sparrow"
+     ],
+     "reference": "Sparrow Wells",
+     "evidence": [
+      {
+       "record_quote": "Wells, Sparrow",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Second Custody",
+      "The Second Custody: How the Books Came to Be Held"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Second Custody: How the Books Came to Be Held",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-03",
+      "3 December 2026",
+      "December 3, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-03",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The narrative weakens where a quoted locus is absent from its seat or misread there; where a move it describes can be shown not to do what the text shows it doing; where the received story's documents are shown to require a recording function the moves cannot account for; or where Revelation's priority (#1823, #1820), on which its frame rests, falls.",
+     "evidence": [
+      {
+       "record_quote": "The narrative weakens where a quoted locus is absent from its seat or misread there; where a move it describes can be shown not to do what the text shows it doing; where the received story's documents are shown to require a recording function the moves cannot",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Narrative (The Second Custody); journal article (Provenance: Journal of Forensic Semiotics); held claims marked in the notes",
+     "evidence": [
+      {
+       "record_quote": "Narrative (The Second Custody); journal article (Provenance: Journal of Forensic Semiotics); held claims marked in the notes",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1759",
+      "The Josephus Thesis",
+      "#1826",
+      "EA-CORPORA-46",
+      "#1740",
+      "EA-CORPORA-34",
+      "#1824",
+      "How to Compose a Messiah",
+      "#1825",
+      "The Provenance of the Word",
+      "#1823",
+      "Erasing the Reader",
+      "#1820",
+      "He Was Seen",
+      "#1798",
+      "Either Forgery or Fact",
+      "#1758",
+      "In the Midst of the Seven",
+      "#1755",
+      "And the Last Shall Be First",
+      "#165",
+      "The Pergamon Counter-Archive"
+     ],
+     "reference": "The Josephus Thesis (#1759), EA-CORPORA-46 (#1826), EA-CORPORA-34 (#1740), How to Compose a Messiah (#1824), The Provenance of the Word (#1825), Erasing the Reader (#1823), He Was Seen (#1820), Either Forgery or Fact (#1798), In the Midst of the Seven (#1758), And the Last Shall Be First (#1755), The Pergamon Counter-Archive (#165)",
+     "evidence": [
+      {
+       "record_quote": "#1759",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "#1826",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "#1740",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "#1824",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "#1825",
+       "locus": "data/registry.json #1827"
+      },
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1827",
+      "AXN:0DCE",
+      "deposit 1827",
+      "0DCE"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DCE.GENERATIVE.🏰↖️▲🏔️🌸🕌",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1827"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1827 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
   }
  ],
  "entity_pass": {
@@ -201134,6 +201403,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1825-the-provenance-of-the-word"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-03",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1827-the-second-custody"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
