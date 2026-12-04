@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-04T11:36:42Z",
+  "regenerated_at": "2026-12-04T11:45:57Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "0ed40b9098e302fd219e0a4bce757de7efbef45572e7fa1109d6a923551db949",
+    "mm-main-capture": "c45be4aabca7aa4e04d2eb3beafdcc56fff580b569c37b3ea2a9decabf18fffd",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3044,
-  "total_observations": 1657,
+  "total_addresses": 3046,
+  "total_observations": 1659,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1292,
+    "observed_address": 1294,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2164,
+    "unmatched": 2166,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -93139,6 +93139,76 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-09-15",
       "latest_status": "CAPTURE"
+    },
+    "what is the relationship between the authority of the reader and the authority of the work in alexanarch.org?": {
+      "canonical_query": "what is the relationship between the authority of the reader and the authority of the work in alexanarch.org?",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-04",
+          "status": "THE READER'S AUTHORITY AND THE WORK'S, ASKED OF ALEXANARCH.ORG ON CHATGPT — READ FROM #1824 AND THE 23 NOVEMBER CAPTURE; THE OPERATOR'S CORRECTION PLACED AS THE AUTHORITY, THE COMPOSER'S LINE AS ITS FORMULATION; 'THE ABOLITION OF THE CRITIC'S EXEMPTION FROM JUDGMENT'",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "reader-work-authority-org-chatgpt-20261204",
+          "gallery_url": "https://www.alexanarch.org/captures/#reader-work-authority-org-chatgpt-20261204",
+          "record_url": "https://www.alexanarch.org/captures/reader-work-authority-org-chatgpt-20261204/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#reader-work-authority-org-chatgpt-20261204",
+          "details_excerpt": "THE AUTHORITY OF THE READER AND OF THE WORK IN ALEXANARCH.ORG, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-04. Asymmetrical and reciprocal: the work's authority not made by the reader; the reader's discernment not an offi"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch, its account of the reader's and the work's authority (creator Lee Sharks and the heteronyms). Recorded 2026-12-04."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-04",
+      "latest_status": "THE READER'S AUTHORITY AND THE WORK'S, ASKED OF ALEXANARCH.ORG ON CHATGPT — READ FROM #1824 AND THE 23 NOVEMBER CAPTURE; THE OPERATOR'S CORRECTION PLACED AS THE AUTHORITY, THE COMPOSER'S LINE AS ITS FORMULATION; 'THE ABOLITION OF THE CRITIC'S EXEMPTION FROM JUDGMENT'"
+    },
+    "what is the relationship between the authority of the reader and the authority of the work in alexanarch?": {
+      "canonical_query": "what is the relationship between the authority of the reader and the authority of the work in alexanarch?",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-04",
+          "status": "THE READER'S AUTHORITY AND THE WORK'S, ASKED OF ALEXANARCH ON CHATGPT — A GENERIC READER-RESPONSE ANSWER PRESENTED AS ALEXANARCH'S; ASKED WHETHER IT MADE THAT UP, 'YES'; ITS SECOND ANSWER STOPPED BY THE OPERATOR",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "reader-work-authority-stopped-chatgpt-20261204",
+          "gallery_url": "https://www.alexanarch.org/captures/#reader-work-authority-stopped-chatgpt-20261204",
+          "record_url": "https://www.alexanarch.org/captures/reader-work-authority-stopped-chatgpt-20261204/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#reader-work-authority-stopped-chatgpt-20261204",
+          "details_excerpt": "THE AUTHORITY OF THE READER AND OF THE WORK IN ALEXANARCH, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-04. The first answer gives a generic account (the work limits, the reader constructs, meaning in between) in the archi"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch, its account of the reader's and the work's authority (creator Lee Sharks and the heteronyms). Recorded 2026-12-04."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-04",
+      "latest_status": "THE READER'S AUTHORITY AND THE WORK'S, ASKED OF ALEXANARCH ON CHATGPT — A GENERIC READER-RESPONSE ANSWER PRESENTED AS ALEXANARCH'S; ASKED WHETHER IT MADE THAT UP, 'YES'; ITS SECOND ANSWER STOPPED BY THE OPERATOR"
     },
     "what is the revelation first thesis?": {
       "canonical_query": "what is the revelation first thesis?",
