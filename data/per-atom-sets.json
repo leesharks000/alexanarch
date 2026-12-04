@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 619,
- "with_atom_set": 615,
+ "count": 620,
+ "with_atom_set": 616,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -200858,6 +200858,299 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-03",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-03"
+  },
+  {
+   "id": "TGT-dep-1829-depart-from-me",
+   "name": "Depart from Me: New Testament Criticism and the Account It Cannot Leave (EA-TSE-DEPART-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Audit (the combined audit, fourth station); prepared for Transactions on Substrate Engineering with the University Moon Base Media Lab': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1829,
+     "title_quote": "Depart from Me: New Testament Criticism and the Account It Cannot Leave (EA-TSE-DEPART-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee",
+      "Talos Morrow",
+      "Morrow, Talos"
+     ],
+     "reference": "Lee Sharks and Talos Morrow",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee; Morrow, Talos",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Depart from Me",
+      "Depart from Me: New Testament Criticism and the Account It Cannot Leave (EA-TSE-DEPART-01)",
+      "EA-TSE-DEPART-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Depart from Me: New Testament Criticism and the Account It Cannot Leave (EA-TSE-DEPART-01)",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-04",
+      "4 December 2026",
+      "December 4, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-04",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The measurement fails if a challenge to the account at the corpus level (P4) is shown to have displaced it at the desks measured; if the founding statements are shown, in their own texts, to argue the bridges the census counts as converted; or if the field's response to the three evidence classes is shown to have changed the account where the change costs it something. The threshold model fails if consent is shown to be required of the incumbent account on the same terms as of a rival.",
+     "evidence": [
+      {
+       "record_quote": "The measurement fails if a challenge to the account at the corpus level (P4) is shown to have displaced it at the desks measured; if the founding statements are shown, in their own texts, to argue the bridges the census counts as converted; or if the field's",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Audit (the combined audit, fourth station); prepared for Transactions on Substrate Engineering with the University Moon Base Media Lab",
+     "evidence": [
+      {
+       "record_quote": "Audit (the combined audit, fourth station); prepared for Transactions on Substrate Engineering with the University Moon Base Media Lab",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It reads the founding of the account of how the New Testament's books were made (1835–1924, Lachmann to Holtzmann) in the founders' own texts, as conversion: statements that entered on assertion and on the agreement of researchers.",
+     "evidence": [
+      {
+       "record_quote": "It reads the founding of the account of how the New Testament's books were made (1835–1924, Lachmann to Holtzmann) in the founders' own texts, as conversion: statements that entered on assertion and on the agreement of researchers.",
+       "locus": "data/registry.json #1829"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1770",
+      "Who Speaks for the Classics, and on What Basis",
+      "#1773",
+      "This Is Not Philosophy",
+      "#1783",
+      "Dead Letters",
+      "#1802",
+      "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains",
+      "#741",
+      "The Evaluator Exists",
+      "#7",
+      "University Moon Base Media Lab",
+      "#358",
+      "Talos Morrow",
+      "#651",
+      "Transactions on Substrate Engineering (TSE)",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1735",
+      "Revelation First",
+      "#1823",
+      "Erasing the Reader",
+      "#1824",
+      "How to Compose a Messiah",
+      "#501",
+      "THE LIQUIDATION OF METHOD A Liberation Philology of the Sign \"Marx\"",
+      "#1462",
+      "Semantic Rent, Measured",
+      "#1634",
+      "Ontological Economy",
+      "#1631",
+      "Monetary Dark Matter",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Who Speaks for the Classics, and on What Basis (#1770), This Is Not Philosophy (#1773), Dead Letters (#1783), Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains (#1802), The Evaluator Exists (#741), University Moon Base Media Lab (#7), Talos Morrow (#358), Transactions on Substrate Engineering (TSE) (#651), And the Last Shall Be First (#1755), Revelation First (#1735), Erasing the Reader (#1823), How to Compose a Messiah (#1824), THE LIQUIDATION OF METHOD A Liberation Philology of the Sign \"Marx\" (#501), Semantic Rent, Measured (#1462), Ontological Economy (#1634), Monetary Dark Matter (#1631), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1770",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "#1773",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "#1783",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "#1802",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "#741",
+       "locus": "data/registry.json #1829"
+      },
+      {
+       "record_quote": "#7",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1829",
+      "AXN:0DDC",
+      "deposit 1829",
+      "0DDC"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DDC.GENERATIVE.🧊🔧🕐🌅🔗🧫",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1829"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1829 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-04",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-04"
   }
  ],
  "entity_pass": {
@@ -201411,6 +201704,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1827-the-second-custody"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-04",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1829-depart-from-me"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
