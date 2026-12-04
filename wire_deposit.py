@@ -1323,7 +1323,9 @@ def playback_html(d):
     """AUDIO PLAYBACK (operator, 2026-11-21 21:54): "the audio gets embedded on the record page ... play button,
     nothing that changes the axn." 22:00: "somewhere prominent and visually pleasing". Recordings of machine
     read-alouds of the record (e.g. Chrome's AI playback), held in the registry's `playback` list and served
-    beside the page; presentation only — the canonical file, and so the AXN, is untouched."""
+    beside the page; presentation only — the canonical file, and so the AXN, is untouched.
+    Placement (operator, 2026-12-04 10:01): "consistency on location of the playbacks has not been maintained. i think
+    the sooner placement is be[st]" — directly under the byline, as on the pages rendered before the reflow of 2026-12-03."""
     esc = lambda x: htmlmod.escape(str(x)) if x else ''
     pbs = [p for p in (d.get("playback") or []) if isinstance(p, dict) and p.get("file")]
     if not pbs:
@@ -2566,6 +2568,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {render_navbar()}
 <h1>{esc(d["title"])}</h1>
 <div style="font-size:.85em;color:#777;margin-bottom:10px">{esc(d["creator"])} · {esc(d["date"])} · {esc(d.get("content_type",""))}{f' · <span style="color:var(--accent);font-weight:500">{esc(version)}</span>' if (version and (version != 'v1.0' or series_id)) else ''}</div>
+{playback_html(d)}
 {_author_html}
 <div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
 {version_banner}
@@ -2574,7 +2577,6 @@ def regenerate_static_page(d, eidx, registry=None):
 {_search_html}
 <a style="display:inline-block;background:var(--teal);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0" href="/data/deposits/AXN-{hex_id}.md" download>↓ Download MD</a> <a style="display:inline-block;background:var(--accent);color:#fff;padding:6px 14px;border-radius:4px;font-size:.82em;text-decoration:none;margin:6px 0 6px 4px" href="/s/records/{dn}/AXN-{hex_id.zfill(4)}.pdf">↓ PDF</a>
 {_text_ptr[1]}
-{playback_html(d)}
 <h2>Description</h2>
 <p style="font-size:.9em">{_render_inline(d.get("description",""))}</p>
 {wiki_html}
