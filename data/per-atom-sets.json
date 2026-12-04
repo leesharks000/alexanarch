@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 620,
- "with_atom_set": 616,
+ "count": 621,
+ "with_atom_set": 617,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -201151,6 +201151,281 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-04",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-04"
+  },
+  {
+   "id": "TGT-dep-1830-what-if-the-synoptic-problem-is-completely-made",
+   "name": "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (EA-REVFIRST-SYNOPTIC-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Thought experiment; journal article (Provenance: Journal of Forensic Semiotics)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1830,
+     "title_quote": "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (EA-REVFIRST-SYNOPTIC-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Johannes Sigil",
+      "Sigil, Johannes"
+     ],
+     "reference": "Johannes Sigil",
+     "evidence": [
+      {
+       "record_quote": "Sigil, Johannes",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment",
+      "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (EA-REVFIRST-SYNOPTIC-01)",
+      "EA-REVFIRST-SYNOPTIC-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (EA-REVFIRST-SYNOPTIC-01)",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-04",
+      "4 December 2026",
+      "December 4, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-04",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The one-corpus reading fails if the sequential models predict held-out correspondences better than coordinated composition under the sealed constraints; if the joint distributions of style and theology discriminate in favour of separate production (6.3); or if a gospel is attested in circulation on its own before the set, or a community is attested outside the texts (9.5).",
+     "evidence": [
+      {
+       "record_quote": "The one-corpus reading fails if the sequential models predict held-out correspondences better than coordinated composition under the sealed constraints; if the joint distributions of style and theology discriminate in favour of separate production (6.3); or",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Thought experiment; journal article (Provenance: Journal of Forensic Semiotics)",
+     "evidence": [
+      {
+       "record_quote": "Thought experiment; journal article (Provenance: Journal of Forensic Semiotics)",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A thought experiment in Provenance: Journal of Forensic Semiotics, by Johannes Sigil, in the line of I Know You Are, But What Am I?",
+     "evidence": [
+      {
+       "record_quote": "A thought experiment in Provenance: Journal of Forensic Semiotics, by Johannes Sigil, in the line of I Know You Are, But What Am I?",
+       "locus": "data/registry.json #1830"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1829",
+      "Depart from Me",
+      "#1746",
+      "I Know You Are, But What Am I?",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1759",
+      "The Josephus Thesis",
+      "#1813",
+      "Revelation to the New Testament",
+      "#1773",
+      "This Is Not Philosophy",
+      "#1593",
+      "Measuring the Operation, Not the Name",
+      "#1735",
+      "Revelation First",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Depart from Me (#1829), I Know You Are, But What Am I? (#1746), And the Last Shall Be First (#1755), The Josephus Thesis (#1759), Revelation to the New Testament (#1813), This Is Not Philosophy (#1773), Measuring the Operation, Not the Name (#1593), Revelation First (#1735), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1829",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "#1746",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "#1759",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "#1813",
+       "locus": "data/registry.json #1830"
+      },
+      {
+       "record_quote": "#1773",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1830",
+      "AXN:0DDD",
+      "deposit 1830",
+      "0DDD"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DDD.GENERATIVE.📦🌖♃🟠⚡🟡",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1830"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1830 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-04",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-04"
   }
  ],
  "entity_pass": {
@@ -201712,6 +201987,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1829-depart-from-me"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-04",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1830-what-if-the-synoptic-problem-is-completely-made"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
