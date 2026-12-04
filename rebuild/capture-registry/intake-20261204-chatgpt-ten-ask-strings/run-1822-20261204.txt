@@ -1,0 +1,402 @@
+
+Log in
+
+EA-CORPORA-45: what it is and how it works
+EA-CORPORA-45 is a curated digital research corpus of historical Christian commentary on the Pauline and Catholic Epistles of the New Testament. It was deposited by Rebekah Cranes under Alexanarch deposit #1822, identifier AXN:0DC3, on December 2, 2026.
+
+Its subtitle is:
+
+The Forty-Fifth Seating: The Epistolary Reception and Commentary Corpus.
+
+The central idea is to assemble a historically broad, traceable collection of primary commentary sources so that readers can investigate how biblical letters—particularly Galatians—have been interpreted across different periods, languages, and theological traditions.
+
+This is not simply a bibliography, a modern scholarly commentary, or an AI-generated synthesis. It is an organized collection of digitized editions, divided into what the deposit calls seats.
+
+The deposit describes its scale as:
+
+61 seats
+
+110 volumes
+
+5,903,823 lines of text
+
+Sources spanning the early Church, Byzantine scholarship, medieval Latin commentary, the Reformation, and nineteenth- and early twentieth-century biblical criticism.
+
+Source: Original Alexanarch deposit #1822 .
+
+1. What is actually inside the corpus?
+The collection is arranged chronologically and intellectually, rather than simply alphabetically.
+
+Its major groupings are:
+
+Historical period
+
+Representative commentators
+
+Greek Fathers and Byzantines
+
+Chrysostom, Theodoret, Oecumenius, Theophylact
+
+Latin Fathers
+
+Victorinus, Ambrosiaster, Jerome, Augustine, Pelagius
+
+Latin Middle Ages
+
+Bede, Sedulius Scottus, Hrabanus Maurus, Lanfranc, Bruno, Peter Lombard
+
+Reformation
+
+Luther, Calvin, Beza
+
+Early modern scholarship
+
+Estius, Grotius, Cornelius a Lapide, Bengel
+
+German nineteenth century
+
+Winer, Meyer and Sieffert, among others
+
+English nineteenth century
+
+Ellicott, Lightfoot, Eadie, Jowett, Alford
+
+Early twentieth century
+
+Zahn, Bacon, Burton and the International Critical Commentary
+
+The collection is multilingual. It includes Greek, Latin, German, English and French material.
+
+An important editorial principle is that the corpus generally preserves works in their original languages rather than substituting English translations.
+
+For example:
+
+Chrysostom is represented through the Greek and Latin text layers of the Patrologia Graeca.
+
+Jerome and Augustine are represented through Latin editions.
+
+Luther's Galatians commentary is represented through the Weimar edition.
+
+Calvin is represented through Latin editions.
+
+German nineteenth-century commentaries are retained in German.
+
+This matters because the project is interested in the actual historical reception of Paul's letters, not merely how later English translations describe that reception.
+
+2. Why was it assembled?
+The document gives a particularly important explanation of its intellectual purpose.
+
+The immediate occasion was an investigation of Galatians 1:12:
+
+δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ
+
+This is the phrase commonly translated as "through a revelation of Jesus Christ."
+
+The corpus was gathered in connection with a larger work titled Erasing the Reader: How to Write Paul from Revelation, particularly its discussion of Galatians 1:12 (pages P23–P24).
+
+The underlying research question concerns Paul's statement that his gospel was received through revelation rather than from human instruction.
+
+The corpus allows the researcher to investigate how successive generations of commentators understood that statement.
+
+For example, the deposit identifies interpretations and textual loci in:
+
+Chrysostom, on Galatians 1:12.
+
+Theodoret, on Galatians 1:12.
+
+Jerome, on Galatians 1:12.
+
+Marius Victorinus, on Galatians 1:12.
+
+Ambrosiaster, on Galatians 1:12.
+
+Theodore of Mopsuestia, on Galatians 1:12.
+
+Grotius, on Galatians 1:12.
+
+Eadie, on the Greek genitive construction.
+
+Sieffert, on the genitive and its relationship to Revelation 1:1.
+
+Zahn and Burton, on the meaning of Paul's experience.
+
+The deposit specifically states that twenty seats carry Galatians 1:12 as a verified locus.
+
+This is significant: the corpus is not just gathering famous books. It is also identifying places within those books where a particular interpretive question can be investigated.
+
+The broader ambition is to extend the same method to the other Pauline and Catholic letters as the associated Revelation First notebook proceeds through them.
+
+3. How does the seating system work?
+The term seating is the organizing metaphor of the project.
+
+A seat is an individual, formally registered source or collection of related volumes.
+
+Each seat has its own bibliographic and documentary record.
+
+Example: Seat 45/01 — Chrysostom
+
+449,389
+Recorded text lines
+
+Author: John Chrysostom (d. 407).
+
+Editions: Patrologia Graeca, volumes 60–63.
+
+Language: Greek and Latin.
+
+Coverage: Romans, Corinthians, Galatians, other Pauline letters and Hebrews.
+
+Verified passages: Galatians 1:12.
+
+Associated files: source.json and MANIFEST.sha256.
+
+Shelf location: the corresponding originals-shelf directory.
+
+Source: seat 45/01 in the deposit.
+
+A seat therefore does several jobs simultaneously:
+
+Identifies the author and work.
+
+Specifies the particular printed edition used.
+
+Records the language and volume count.
+
+Records the available text-layer size.
+
+Identifies verified passages when available.
+
+Provides the files and location through which the source can be retrieved.
+
+Records licensing and provenance information.
+
+This makes the collection more auditable than a simple list of books.
+
+A researcher can move from the corpus entry to a specific seat, identify the edition, inspect its source record, and check its manifest.
+
+4. How the technical system works
+The document describes a reproducible, script-based construction process.
+
+Corpus construction pipeline
+Source acquisition
+
+Editions are located and fetched from available digital collections, principally the Internet Archive.
+
+Text-layer preparation
+
+The digitized editions are represented by OCR text layers, which make their contents searchable.
+
+Seat construction
+
+build_seats45.py creates individual seats according to the source table seats45.tsv.
+
+Verification and manifests
+
+finish45.py records the seating and re-verifies the manifests.
+
+Corpus indexing
+
+index45.py registers the seats in the two corpus indexes.
+
+Document generation
+
+body45.py produces the deposit's main textual body.
+
+Identifier assignment
+
+seat_axns45.py assigns identifiers to the seats after the deposit.
+
+Shelf presentation
+
+tll45.py places the cards and spines on the originals shelf.
+
+Source: the deposit's section, "How the seats were made."
+The process is important because the deposit is not claiming that all its texts have been newly transcribed or critically edited.
+
+It explicitly says that the text layers are the Internet Archive's uncorrected OCR.
+
+The document makes a crucial distinction:
+
+The OCR layers make the words findable; they are not reading texts.
+
+In other words, the OCR is a discovery and indexing mechanism, not an authoritative scholarly transcription.
+
+A researcher should check the underlying scanned edition whenever exact wording, Greek morphology, punctuation or textual accuracy matters.
+
+5. How does it establish reliability and provenance?
+This is one of the more interesting features of the deposit.
+
+Each seat has a source.json record and a MANIFEST.sha256 file.
+
+These serve different purposes:
+
+source.json records the source and its bibliographic identity.
+
+MANIFEST.sha256 provides cryptographic checksums for the recorded files.
+
+The seat record identifies the edition and its associated text layers.
+
+Verified loci provide specific places where the source has been checked for relevant content.
+
+A SHA-256 manifest is particularly useful because it allows a researcher to check whether a file has changed since the recorded version.
+
+The deposit also explains its human–machine provenance.
+
+It identifies Rebekah Cranes as a heteronym of Lee Sharks, who is the standing authority on the EA-CORPORA deposits.
+
+The document attributes the gathering, research purpose and scope to Lee Sharks. It says that Claude (identified as TACHYON) assisted with searching, fetching, hashing, checking named loci and recording the editions.
+
+Thus, the attribution is deliberately differentiated:
+
+Rebekah Cranes: the published heteronymic identity.
+
+Lee Sharks: the accountable human authority and intellectual organizer.
+
+Claude/TACHYON: the documented research and technical assistant.
+
+This is a human–machine collaborative deposit, not a claim that an AI independently authored the historical commentaries or originated the collection.
+
+The deposit is licensed CC BY 4.0. Its individual source texts have separate licensing statements, generally identifying the editions as public domain. Some pre-1931 publications are specifically described as public domain in the United States, with possible differences in other jurisdictions.
+
+6. What is deliberately excluded?
+The document is unusually explicit about its omissions.
+
+It has a section called Declared, not seated.
+
+This is important because it distinguishes between material that does not exist, material that could not be located, and material that was deliberately excluded.
+
+Examples include:
+
+Excluded material
+
+Reason
+
+Post-1930 commentaries
+
+Copyright and paywalls
+
+Betz, Martyn and Longenecker on Galatians
+
+In copyright
+
+English translations of certain seated originals
+
+Original-language-first policy
+
+Aquinas's commentary on the Epistles
+
+Not located in the searches documented
+
+Certain editions of Calvin
+
+Not located
+
+James Everett Frame's ICC Thessalonians
+
+Pinned by address and checksum, but not carried
+
+The Frame example is particularly revealing. The book is described as public domain in the United States, but its author has not been dead for seventy years. The corpus therefore records its location, size and SHA-256 rather than carrying the text itself.
+
+There is also a section titled Owed, which records unfinished work.
+
+Three examples are:
+
+Recovering missing Greek from Cramer's sixth volume and Greek passages embedded in English commentaries.
+
+Reading and verifying Galatians 1:12 in the remaining seats.
+
+Adding earlier German commentaries on Galatians, including works by Koppe, Morus, Flatt and Matthies.
+
+Consequently, the deposit is a versioned research undertaking, not a claim of complete coverage.
+
+7. How would someone actually use it?
+A practical research workflow would look like this:
+
+Ephesians: Outline and relation to other Pauline epistles.
+ 
+Step 1. Identify the biblical passage
+
+Start with Galatians 1:12, or another passage in the Pauline and Catholic letters.
+
+Patrologia Graeca of Migne
+ 
+Step 2. Find the relevant seats
+
+Locate commentators and editions that address the passage.
+
+Dionysius Carthusianus, In quatuor Evangelistas enarrationes, Cologne, 1543, blind-tooled calf with an early fore-edge painting on artnet
+ 
+Step 3. Compare interpretations
+
+Read the Greek, Latin, German and English commentaries in their historical contexts.
+
+Universität Leipzig: Historische Fragestellungen mit Hilfe von Künstlicher Intelligenz erforschen
+ 
+Step 4. Verify the original
+
+Use the seat's source information to locate the scanned edition and check the actual page images against OCR.
+
+Phonogramm-Archiv Berlin – Berlin.de
+ 
+Step 5. Document the interpretation
+
+Record the edition, passage, author, relevant wording and source provenance so that the comparison can be reproduced.
+
+For example, a study of Galatians 1:12 could compare Chrysostom, Jerome, Augustine, Luther, Calvin, Grotius, Eadie, Sieffert and Burton.
+
+Rather than asking simply what each commentator believes, one could investigate how the understanding of revelation, apostolic authority and the grammatical construction develops across the centuries.
+
+That is precisely the sort of historical comparison this collection makes possible.
+
+8. What is its larger significance?
+I would distinguish three contributions.
+
+First: preservation. It assembles a substantial body of historical commentary into a documented, organized digital collection.
+
+Second: comparative scholarship. It makes it possible to examine the reception of biblical passages across languages, periods and interpretive traditions without relying exclusively on modern summaries of earlier scholarship.
+
+Third: research infrastructure. Its seats, identifiers, source records, manifests and indexes make the material independently locatable and provide a framework for extending the collection.
+
+There is also an important limitation: the existence of a seat does not mean that every passage in that source has been read, verified or critically transcribed. The corpus itself acknowledges this distinction.
+
+Overall assessment
+EA-CORPORA-45 is best understood as a provenance-conscious digital research infrastructure for the historical reception of the New Testament Epistles.
+
+Its particular intellectual focus is Galatians 1:12 and Paul's claim that his gospel came through revelation. Its broader purpose is to provide a substantial historical commentary foundation for investigating the reception of Paul's letters and the Catholic Epistles.
+
+What makes it distinctive is the combination of:
+
+Historical breadth.
+
+Original-language preservation.
+
+Individually registered source collections.
+
+Passage-level verification.
+
+Cryptographic file manifests.
+
+Explicit documentation of omissions and unfinished work.
+
+Human–machine research provenance.
+
+It is not yet a complete critical edition or a fully verified searchable scholarly database. It is a carefully documented, extensible corpus whose underlying sources can be independently examined.
+
+The most important conceptual distinction: the corpus does not tell the reader what the history of interpretation means. It assembles and organizes the historical evidence from which that interpretation can be investigated.
+
+Primary document and further reading
+EA-CORPORA-45 — complete original deposit #1822 .
+
+AXN:0DC3 — encyclopedic identifier page .
+
+Alexanarch archive .
+
+All the specific descriptions above are grounded in the deposit's own description, seat records, declared omissions, technical construction notes and provenance statement.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

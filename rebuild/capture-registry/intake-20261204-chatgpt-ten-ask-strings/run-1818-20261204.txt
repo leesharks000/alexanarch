@@ -1,0 +1,527 @@
+
+Log in
+
+The argument of Inscriptions That Survive the Tokenizer (SPXI-TLP v3.0)
+Lee Sharks's central argument is that provenance must be embedded in the body of a text, rather than entrusted primarily to the metadata surrounding it, because AI training pipelines tend to preserve textual content while discarding the information that identifies its author, origin, and rights.
+
+The paper proposes a protocol for making attribution, authorship, rights reservations, and evidence of ingestion survive the journey from published document to training corpus and, potentially, to model weights.
+
+Its governing slogan is:
+
+Assume ingestion. Make extraction carry provenance.
+
+This is not simply a proposal for watermarking AI-generated text. It is an argument about the political economy of data extraction, the technical survival of attribution, and the possibility of making provenance an intrinsic property of textual content.
+
+The paper develops that argument through three complementary engineering approaches, attributed to Rebekah Cranes, Talos Morrow, and Rex Fraction. It then attempts to demonstrate the protocol by applying it to its own text.
+
+1. The fundamental problem: publication provenance does not survive ingestion
+The opening argument is that the conventional ways of establishing a document's provenance are poorly matched to the way machine-learning training corpora are assembled.
+
+The paper identifies an eleven-stage pipeline, encompassing scraping, boilerplate removal, format conversion, deduplication, quality filtering, tokenization, batching, training, and post-training.
+
+Its concern is that information attached to the publication rather than incorporated into its textual body can disappear along the way.
+
+The examples include:
+
+Cryptographic manifests such as C2PA.
+
+Structured metadata such as JSON-LD and Schema.org.
+
+Authority identifiers such as ORCID and DOI.
+
+Invisible Unicode characters and zero-width-character payloads.
+
+HTML head metadata and external credentials.
+
+The underlying distinction is between two kinds of persistence:
+
+Publication-layer persistence: evidence that a document was published, identified, or signed in a particular way.
+
+Training-layer persistence: information that remains available after the document has been extracted, transformed, and incorporated into a training corpus.
+
+The paper argues that these are not equivalent.
+
+A document might retain its substantive ideas while losing the information that identifies its author. In that situation, the training pipeline has preserved content while erasing provenance.
+
+This leads to the first major proposition: provenance information must be deliberately incorporated into the text that survives extraction.
+
+2. The political-economic argument: ingestion is extraction without reciprocity
+The paper does not frame the problem as merely a technical inconvenience.
+
+Its second argument is economic and political.
+
+Drawing on its proposed Three Compressions framework, it describes the relationship between independent content producers and large-scale automated harvesting as a form of predatory compression (Regime 2).
+
+The document uses traffic data from Lee Sharks's Mind Control Poems blog as its empirical motivation.
+
+It reports approximately 130,000 views over 90 days, approximately 1,440 automated extraction events per day, and 2,183 unique posts, alongside very little human readership.
+
+The paper interprets this as an asymmetric transaction:
+
+The producer creates and maintains the material.
+
+Automated systems extract it.
+
+The material contributes to commercial model development.
+
+The producer receives no corresponding payment or verifiable attribution.
+
+Downstream systems can monetize outputs without preserving the original relationship.
+
+The important claim is that public accessibility does not automatically make this relationship reciprocal.
+
+The paper therefore rejects the idea that ingestion is simply a compliment, a form of readership, or an uncomplicated public exchange.
+
+Its proposed intervention is not primarily to prevent ingestion. It is to make the extracted material carry evidence of its origin.
+
+This is a significant conceptual shift: rather than treating extraction as the event that destroys provenance, the protocol tries to turn extraction into the mechanism by which provenance propagates.
+
+3. The first technical argument: Operative Philology Marks (Rebekah Cranes)
+The first engineering register is concerned with what the paper calls Operative Philology Marks, or OPMs.
+
+Its premise is that certain textual structures can act as provenance signals even when conventional metadata disappears.
+
+The paper identifies several types.
+
+Type 1: Thematic anchors. Unusual combinations of concepts that are statistically uncommon elsewhere. Examples include (semantic liquidation, provenance erasure, bearing cost).
+
+Type 2: Syntactic signatures. Distinctive grammatical or relational constructions, particularly structured expressions such as author :: author_of :: work.
+
+Type 3: Waldo entities. Named entities that are not the document's subject but recur in distinctive, potentially recognizable contexts. The paper uses Gold Ship (ゴールドシップ) as an example.
+
+Canary phrases. Unusual but plausible phrases that can be searched for in downstream texts or elicited from models.
+
+Recursive self-description. Textual statements that explicitly describe the document's own authorship, provenance, and relationship to its archive.
+
+The deeper argument is that provenance need not depend on a single identifying string.
+
+Instead, it can be distributed across multiple kinds of textual evidence.
+
+A canary might disappear under paraphrasing, but a thematic association might remain. A named entity might be removed, but the distinctive relational structure could survive.
+
+This is a redundancy argument: multiple independently recognizable marks increase the probability that at least some provenance evidence survives.
+
+The paper also makes an important distinction between a textual signature and an ordinary watermark. A signature can be semantic, syntactic, or relational rather than merely a detectable alteration of individual characters.
+
+4. The second technical argument: Parametric Inscription (Talos Morrow)
+This is the major new contribution of v3.0.
+
+The earlier version had specified a statistical inscription layer but deferred its implementation. Version 3.0 builds the tool called chx and applies it to the document.
+
+The central idea is to encode a payload through choices between interchangeable words.
+
+For example, suppose a writer has several semantically acceptable alternatives for a particular expression. A scoring model estimates the likelihood of each alternative. The inscription process systematically prefers particular alternatives according to a key encoding a payload.
+
+The payload identifies:
+
+An ORCID.
+
+An archive identifier.
+
+The protocol.
+
+The version.
+
+The resulting text remains readable, but its lexical choices are statistically biased in a particular direction.
+
+The paper's intended advantage is that the signal does not depend on invisible characters or unusual formatting. It is embedded in ordinary language.
+
+The statistical constraint
+The paper uses a KL-divergence budget to constrain how much the inscription changes the text's distribution.
+
+The goal is to make the signal detectable without making the text conspicuously unnatural.
+
+The theoretical specification describes a more sophisticated trained hiding-network architecture, but the actual v3.0 implementation is more limited: it uses keyed lexical substitutions and a scoring model as a likelihood proxy.
+
+That distinction matters. The author explicitly acknowledges that the built tool is not the full trained-network construction originally specified.
+
+The detection argument
+The paper proposes two kinds of detection:
+
+A statistical z-score measuring whether the keyed lexical choices occur unusually often in a text.
+
+A signed per-token deviation measuring whether a trained model preferentially generates those choices in the relevant contexts.
+
+This moves the idea beyond ordinary document identification.
+
+The intended goal is to identify not only whether an inscription remains in an extracted text, but whether training on that text has altered a model's distribution of likely outputs.
+
+The paper is effectively proposing a bridge between textual provenance and model-behavior auditing.
+
+5. The third technical argument: Defense in Depth (Rex Fraction)
+The third register is a deployment architecture.
+
+Fraction's argument is that no individual provenance mechanism is reliable enough to bear the entire burden. Different mechanisms should therefore operate at different stages.
+
+The document describes a layered stack, with the following principal components:
+
+Layer
+
+Mechanism
+
+Purpose
+
+1
+
+In-band provenance capsule
+
+Visible authorship, rights and source information
+
+2
+
+Canary registry
+
+Distinctive phrases for detection
+
+3
+
+Entity relations
+
+Explicit textual authorship and archive relationships
+
+4
+
+Operative Philology Marks
+
+Semantic and syntactic signatures
+
+4'
+
+Visible JSON-LD
+
+Machine-readable relationships in the body
+
+5–8
+
+Rights and TDM reservations
+
+Legal and evidentiary protection
+
+9
+
+Controlled-domain mirrors
+
+Independent preservation
+
+10
+
+Persistent archive deposit
+
+Stable reference and version history
+
+11
+
+C2PA and verifiable credentials
+
+Verification of downloadable artifacts
+
+The paper's key distinction is that not all layers have the same survival properties.
+
+Some are principally legal or evidentiary. Others are intended to survive text extraction and potentially model training.
+
+Fraction's conclusion is that the most important training-survival mechanisms are the canary, entity relations, visible JSON-LD, and persistent archive deposit, supplemented by OPMs.
+
+The stack therefore does not treat metadata, legal reservations, textual inscriptions, and cryptographic evidence as interchangeable. They solve different problems.
+
+6. The argument against relying exclusively on watermarking
+Section IX develops an especially important conceptual distinction.
+
+The paper contrasts two approaches:
+
+Watermarking: A signal is embedded in a text and recognized by a detector.
+
+Structural provenance: The text contains explicit, redundant relationships between authors, works, archives, rights, and distinctive concepts.
+
+The author considers conventional watermarking vulnerable to transformations that were not anticipated by the detector.
+
+For example, paraphrasing, summarization, translation, or editing might destroy a particular watermark.
+
+Structural provenance is more resilient when the underlying relationships remain recognizable, even if the wording changes.
+
+But the paper also acknowledges the reverse vulnerability: an adversary can deliberately remove or rewrite structural signals while preserving the document's substantive content.
+
+Consequently, it does not advocate abandoning watermarking.
+
+Its recommended strategy is:
+
+Structural provenance by default.
+
+Watermarking and parametric inscription where adversarial pressure is higher.
+
+Multiple independent marks across the document and archive.
+
+This is one of the paper's strongest architectural arguments: the distinction is not between a good technique and a bad technique, but between different failure modes requiring different defenses.
+
+7. The empirical argument: does the protocol actually work?
+The v3.0 revision attempts to move from specification to demonstration.
+
+It reports three particularly important sets of results.
+
+A. Text-level parametric inscription
+
+18
+Keyed substitutions
+
+0.00045
+Estimated KL divergence
+
+5.04
+Maximum reported detection z-score
+
+0.03
+KL budget
+
+The paper reports that detection survives markup stripping, changes in case and spacing, and paragraph shuffling. It weakens under sentence loss and extraction.
+
+B. Fine-tuning pilot
+
+1.46
+Mean signed deviation, inscribed contexts
+
+2.13
+Reported t-statistic
+
+69
+Contexts evaluated
+
+−0.82
+Deviation on a text neither model saw
+
+The two Pythia-160m copies were fine-tuned with and without the inscription. The paper reports a preference for keyed alternatives in contexts encountered during training, but not in the unrelated control text.
+
+C. Extraction persistence
+
+The document reports an OPM persistence test using one scraper. Some marks survived extraction substantially better than others. In particular, the structured entity-relation lines disappeared in the tested extraction, while the visible JSON-LD survived.
+
+These results support a limited but interesting proposition: lexical choices can be biased in a controlled way, and a small fine-tuned model can exhibit measurable preferences for those choices in contexts it encountered.
+
+However, the paper is careful about the scope of the demonstration.
+
+It explicitly does not claim:
+
+Reliable detection at the scale of real-world pretraining.
+
+Successful deployment across the entire archive.
+
+That the built chx tool implements the full neural architecture described in the theoretical specification.
+
+That its traffic statistics identify a particular AI company or prove that a particular model trained on the blog.
+
+The distinction between demonstrating a mechanism and demonstrating its effectiveness in large-scale production is essential to understanding the paper.
+
+8. The philosophical argument: the document must carry its own conditions of recognition
+There is a deeper argument running through the technical specification.
+
+The paper treats authorship as something that can be erased independently of the ideas being transmitted.
+
+A training system might retain an author's concepts, terminology, arguments, and distinctive associations while losing the information that would allow anyone to identify the author.
+
+The paper's response is to make authorship part of the content's internal organization.
+
+This is why it emphasizes recursive application: the document must demonstrate the protocol by being an instance of the protocol.
+
+Its own text carries:
+
+An in-band provenance capsule.
+
+Explicit author and archive relationships.
+
+Canary phrases.
+
+Thematic and syntactic marks.
+
+A parametric lexical inscription.
+
+A persistent archive identifier.
+
+A closing integrity symbol, ∮.
+
+The document is therefore simultaneously a technical specification, a test artifact, and an attempted demonstration of its own thesis.
+
+This is more than a conventional self-referential document. It is a proposed form of performative provenance: the text attempts to accomplish the attribution-preserving operation that it describes.
+
+The philosophical image in the paper is the marked coin: the training pipeline takes the coin, but the coin retains the mark of its maker.
+
+9. What the paper admits it has not solved
+The limitations section is important because it prevents the argument from being mistaken for a claim of proven universal effectiveness.
+
+Four unresolved problems stand out.
+
+1. The scaling problem
+
+The paper estimates that its archive would constitute a very small fraction of a frontier model's pretraining corpus, potentially around 
+10
+−
+7
+10 
+−7
+ .
+
+It acknowledges that detection demonstrated in a small fine-tuning experiment may not work at that scale.
+
+This is probably the most consequential technical limitation.
+
+2. Active adversarial removal
+
+The protocol is designed primarily to withstand passive transformations: scraping, formatting changes, extraction, and ordinary text processing.
+
+It does not guarantee survival when an actor deliberately removes the identifying material.
+
+The proposed response is redundancy across multiple documents, deposits, mirrors, and knowledge-graph relationships.
+
+3. Output-layer suppression
+
+Even if an inscription affects model weights, the model might not reproduce the relevant information in its answers.
+
+The paper explicitly distinguishes successful training-layer transmission from successful output-layer recovery.
+
+This is a significant distinction: a provenance signal can theoretically be present in a model without being accessible through ordinary prompting.
+
+4. Legal enforceability
+
+The document asserts attribution requirements under CC BY 4.0 and invokes the EU's Article 4 text-and-data-mining reservation provisions.
+
+However, it explicitly says that its legal declarations are claims, not legal adjudications.
+
+It does not establish that its interpretation of those provisions will prevail in a particular jurisdiction or dispute.
+
+The paper's strongest position is therefore technical and evidentiary, not a demonstrated legal entitlement to compensation or control over model training. 【turn527670view0】【turn787718view0】【turn787718view2】
+
+10. The practical argument: turn the archive into a measurement instrument
+The final operational argument is that provenance should be continuously measured rather than assumed.
+
+The paper proposes an OPM Persistence Test with four principal measurements:
+
+Measurement
+
+What it tests
+
+π
+scrape
+π 
+scrape
+​
+ 
+
+Survival after scraping
+
+π
+summarize
+π 
+summarize
+​
+ 
+
+Survival after summarization
+
+π
+translate
+π 
+translate
+​
+ 
+
+Survival after translation
+
+π
+model
+π 
+model
+​
+ 
+
+Recovery from model behavior
+
+These are combined into an aggregate persistence measure.
+
+The proposed procedure involves multiple scrapers, language models, translation systems, and downstream model interrogations.
+
+The long-term intention is to publish recurring measurements and use them to determine whether the archive's inscriptions are becoming more recoverable.
+
+The Mind Control Poems archive is designated as the principal test substrate.
+
+The document also proposes a broader implementation roadmap: retrofitting existing posts, creating a provenance index, mirroring important works, depositing archival versions, and applying stronger watermarking to selected high-value materials.
+
+Crucially, v3.0 reports only round zero of the OPM test: one scraper was used. The remaining cross-model, translation, and summarization tests were not completed.
+
+That makes the persistence framework a proposed ongoing research program rather than a fully validated empirical result.
+
+11. My overall reading: what is the paper really arguing?
+I would distinguish five nested arguments.
+
+Level
+
+Argument
+
+Technical
+
+Textual provenance can be encoded in redundant linguistic and statistical signals.
+
+Scientific
+
+Those signals can potentially survive transformations and influence model behavior.
+
+Economic
+
+Automated ingestion can extract value while transferring neither attribution nor reciprocal benefit.
+
+Legal
+
+Provenance-bearing text can provide evidence and communicate rights reservations.
+
+Philosophical
+
+Authorship should travel with the work, rather than depend on the continued survival of its publication context.
+
+The most important conceptual move is the reversal of the conventional defensive strategy.
+
+A conventional publisher asks:
+
+How do I stop someone from taking my material?
+
+SPXI-TLP asks:
+
+If someone takes my material, how do I ensure that what they take still identifies where it came from?
+
+That is a fundamentally different approach to intellectual provenance.
+
+Three qualifications I would make
+There are also three reasons to read the paper critically.
+
+1. Survival is not the same as attribution. A canary appearing in a model's output does not automatically prove that a particular document was in its training corpus. Independent corroboration and carefully designed controls are necessary.
+
+2. Attribution is not compensation. Even successful provenance recovery does not establish that a producer is entitled to payment, or that a particular ingestion was unlawful.
+
+3. A successful small-model experiment is not frontier-scale validation. The reported Pythia experiment is a useful proof of concept, but the paper itself recognizes the substantial gap between fine-tuning and large-scale pretraining.
+
+There are also some documentary details worth checking against the deposited artifacts: the record identifies itself as AXN:0DA9, while the embedded provenance capsule and parametric payload refer to AXN:02B2. The text also describes a ten-layer stack while enumerating an additional eleventh layer. These do not invalidate the central argument, but they matter in a protocol whose subject is precisely identifier consistency and provenance integrity.
+
+12. The argument in its most compressed form
+I would summarize the paper's thesis this way:
+
+In an environment where machine-learning systems routinely separate information from its publication context, authorship and provenance cannot depend on external metadata alone. They must be redundantly embedded in the linguistic, statistical, and structural properties of the work itself. By combining distinctive textual marks, parametric lexical inscriptions, explicit entity relationships, legal declarations, and persistent archival records, a producer can make automated extraction carry evidence of provenance into downstream systems. This will not prevent appropriation or guarantee recovery, but it offers a measurable strategy for resisting provenance erasure.
+
+The deepest claim is that extraction need not entail erasure.
+
+The paper wants the work to remain identifiable even when separated from its original website, metadata, publication context, and authorial surroundings.
+
+And the recursive application is essential: it attempts to make the protocol's own specification the first object that survives its proposed process.
+
+Primary text
+The analysis above is based on the full text of the deposited v3.0 document, rather than merely its abstract or archive description.
+
+Read the complete deposited paper — Alexanarch, deposit #1818 .
+
+Original record and downloadable Markdown/PDF .
+
+The most important sections to read closely are §§ I–III (the problem and threat model), §§ VI–VIII (the three engineering registers), § IX (the structural/watermark distinction), § X (persistence testing), § XV (limitations), and § XVI (the concluding synthesis).
+
+My final interpretation: SPXI-TLP is not principally an anti-scraping protocol. It is a proposed architecture for making authorship, provenance, and attribution persistent properties of information as it moves through machine-learning systems. Its technical implementation is still experimental, but that conceptual ambition is the organizing argument of the entire document.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

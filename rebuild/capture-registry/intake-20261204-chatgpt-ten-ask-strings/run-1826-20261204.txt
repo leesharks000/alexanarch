@@ -1,0 +1,428 @@
+
+Log in
+
+EA-CORPORA-46: The Forty-Sixth Seating: The Second Custody
+EA-CORPORA-46 is a documentary archival deposit by Rebekah Cranes, identified as Alexanarch deposit #1826, with identifier AXN:0DCD.
+
+It is not a historical treatise arguing for a particular account of early Christianity. It is an organized, machine-assisted collection of historical editions, primary texts, scholarly reference works, and documentary witnesses concerning the formation, transmission, custody, and recognition of early Christian literature.
+
+Its central organizing metaphor is a series of 36 seats: each seat represents a defined documentary grouping, containing particular editions, works, textual witnesses, and records of verification.
+
+The deposit covers the period from the Flavian household through Constantine, with particular attention to the early Christian writers, the circulation of their writings, the question of who could read or authorize books, and the development of ecclesiastical succession and received textual authority. 
+
+alexanarch.org
+
+The primary source is the Alexanarch deposit itself .
+
+1. What does “the second custody” mean?
+The key to understanding the document is its opening explanation:
+
+“The occasion is the history the received account tells of the books after they were written: who held them, by what office, and how the holding was narrated.” 
+
+Alexanarch
+
+This is the central thesis of the project.
+
+The document is concerned not simply with which Christian writings existed, but with what happened to those writings after their composition:
+
+Who possessed them?
+
+Who transmitted them to other communities?
+
+Who was authorized to read, interpret, or preserve them?
+
+What institutional offices became associated with their custody?
+
+How did later writers describe and justify that custody?
+
+How did the resulting historical narrative become the received account?
+
+The word custody therefore has a documentary and institutional meaning. It concerns the preservation, transmission, possession, and authorization of texts.
+
+The second custody is the subsequent historical account of that process: the account reconstructed through the surviving witnesses and the scholarship that interpreted them.
+
+Importantly, Cranes distinguishes historical narrative from invention. The author's own working note says that the project concerns the projection of a historical narrative, rather than fictiveness or speculation.
+
+2. How the 36 seats are organized
+The document arranges its materials in a historical and argumentative sequence.
+
+The documentary architecture
+Rome and the Flavian household
+
+Cassius Dio and Suetonius. Flavius Clemens, Domitilla, and the Roman imperial setting.
+
+Letters from Rome and to Asia
+
+Clement, Ignatius, Polycarp, Hermas, the Didache, Barnabas, and the scholarly editions of the Apostolic Fathers.
+
+The governor and the satirist
+
+Pliny the Younger, Trajan, Lucian, and Marcus Aurelius. External testimony concerning Christians and their writings.
+
+The apologists
+
+Justin, Tatian, Athenagoras, Theophilus, and Minucius Felix.
+
+The fragments
+
+Routh's collection of surviving fragments, including material associated with Papias, Hegesippus, and Melito.
+
+Alexandria and the refutations
+
+Clement of Alexandria, Origen, and Hippolytus.
+
+Africa: who may read the books
+
+Tertullian and Cyprian, especially the question of scriptural ownership and ecclesiastical authority.
+
+Constantine
+
+Eusebius, Lactantius, and Optatus, including the account of Constantine's fifty copies of Scripture.
+
+The Roman list
+
+Duchesne, Mommsen, and Lipsius, examining episcopal catalogues and succession.
+
+The received account in its own scholarship
+
+Harnack and Zahn, whose histories of early Christian literature and the New Testament canon are included as documentary witnesses to the established historical interpretation.
+
+Sequence reconstructed from the deposit's description and seat records. 
+
+Alexanarch
++1
+There is an important structural choice here: the project does not put all its sources into one undifferentiated collection.
+
+It groups them according to the historical role they play in the story of textual transmission.
+
+For example:
+
+Pliny supplies the perspective of Roman government.
+
+Lucian supplies a satirical outsider's perspective.
+
+Justin documents the reading of apostolic memoirs alongside prophetic writings.
+
+Hermas provides evidence of Clement's assigned responsibility for sending material to external cities.
+
+Tertullian addresses the question of who has legitimate possession of Scripture.
+
+Eusebius provides the account of Constantine's commission for fifty copies.
+
+Optatus provides a succession list beginning with Peter.
+
+The arrangement makes these sources speak to a common historical question without pretending they are all the same kind of evidence.
+
+3. How the system actually works
+This is where the deposit becomes particularly interesting. It is not merely a bibliography or a conventional digital library.
+
+It has a defined archival production system.
+
+A. Gathering the source material
+The archive collects editions of historical texts, principally older editions whose copyright status permits their inclusion.
+
+The sources are preserved in their respective languages:
+
+Greek (grc)
+
+Latin (lat)
+
+German (deu)
+
+English (eng)
+
+French (fra)
+
+The deposit identifies the edition, author, language, works or volumes, licensing status, and source location for each seat.
+
+For instance, the Pliny seat includes both a Perseus TEI text and an 1886 edition by Keil. The deposit identifies the relevant passage in Book 10, section 96, concerning Christian worship, and checks the corresponding passage in both representations.
+
+B. Creating the seats
+Each seat is a structured documentary unit.
+
+Its record identifies the material being held and provides information necessary to locate and inspect it.
+
+A typical seat contains:
+
+Bibliographic identification.
+
+Author and edition information.
+
+Language.
+
+Licensing information.
+
+Number of works or volumes.
+
+Textual length.
+
+Verified passages (called loci).
+
+Links to source files.
+
+A source manifest.
+
+This allows the reader to move from the overall historical narrative to the actual documentary material.
+
+C. Verifying the contents
+One of the most important features is the use of verified loci.
+
+A locus is a specific location in a text used to establish that the relevant material is present.
+
+Examples include:
+
+Seat
+
+Verified location
+
+What it establishes
+
+Pliny
+
+Epistles 10.96
+
+Reference to Christians worshipping Christ
+
+Justin
+
+First Apology 67.3
+
+Apostolic memoirs read alongside prophetic writings
+
+Hermas
+
+Vision 2.4.3
+
+Clement's responsibility for sending material abroad
+
+Tertullian
+
+De pudicitia 1.6
+
+The contested episcopal authority
+
+Eusebius
+
+Vita Constantini 4.36
+
+Constantine's fifty copies
+
+Optatus
+
+Against Parmenian 2.3
+
+Roman episcopal succession
+
+These are not simply references supplied to make the bibliography look scholarly. They are explicit verification points associated with the source records.
+
+D. Building and indexing the archive
+The deposit actually documents the scripts used to construct it.
+
+The process is:
+
+
+text
+
+Staged TEI and text layers
+          |
+          v
+build_seats46.py
+          |
+          v
+Individual documentary seats
+          |
+          v
+finish46.py
+          |
+          v
+Seating records and manifest verification
+          |
+          v
+index46.py
+          |
+          v
+Two corpus indexes
+          |
+          v
+body46.py
+          |
+          v
+Deposit document
+          |
+          v
+seat_axns46.py
+          |
+          v
+Individual AXN identifiers
+          |
+          v
+tll46.py
+          |
+          v
+Library shelf cards and spines
+The scripts are specifically named in the deposit under How the seats were made.
+
+This is significant because the author is documenting not only the sources, but also the process by which the documentary collection itself was assembled.
+
+4. What makes the historical argument work?
+The most consequential feature is that the collection follows the changing relationship between books and institutions.
+
+Consider four examples.
+
+Example 1: The movement of books
+In the Shepherd of Hermas, Vision 2.4.3, Clement is described as having responsibility for sending material to cities abroad.
+
+The deposit highlights the Greek:
+
+πέμψει οὖν Κλήμης εἰς τὰς ἔξω πόλεις
+
+The importance of this passage is that it supplies an early representation of delegated responsibility for communication between Christian communities.
+
+The question becomes: who was entrusted with transmitting the writings, and what authority accompanied that responsibility?
+
+Example 2: The reading of books
+Justin's First Apology 67.3 describes the reading of apostolic memoirs alongside the writings of the prophets.
+
+This gives the project evidence for a practice of communal reading.
+
+It is relevant to the history of how Christian writings acquired authority through their use in worship and teaching.
+
+Example 3: The ownership of Scripture
+Tertullian's De praescriptione haereticorum is particularly important.
+
+The deposit explicitly identifies its subject as:
+
+who may read the scriptures, and whose they are.
+
+This moves the inquiry beyond the physical preservation of documents.
+
+It introduces the question of legitimate interpretive authority: who has the right to claim these writings as belonging to their tradition?
+
+Tertullian's De pudicitia adds another dimension through its reference to the controversial title episcopus episcoporum (bishop of bishops).
+
+Example 4: Institutional reproduction
+Eusebius, Vita Constantini 4.36, supplies the account of Constantine's order for fifty copies of Scripture.
+
+This is a particularly important endpoint.
+
+The collection moves from the circulation of individual writings and letters to an imperial commission for the production of multiple copies.
+
+The historical question has now expanded to include the relationship between ecclesiastical textual preservation and imperial resources.
+
+These four examples demonstrate the logic of the seating: transmission, reading, authorization, and reproduction.
+
+
+Alexanarch
++1
+5. What does the deposit contain quantitatively?
+36
+Seats
+
+Documentary groupings
+83
+Works and volumes
+
+Collected editions and texts
+1,877,728
+Lines of text
+
+Total reported by the deposit
+These numbers are the archive's own reported totals, not an independent measurement. 
+
+Alexanarch
+
+6. What are its limitations?
+The document is unusually transparent about incompleteness.
+
+There are several important qualifications.
+
+First, not every seat has been fully read.
+
+The deposit identifies nine seats for which the reading and verification of specific loci remain outstanding. These include Funk, Minucius Felix, Origen, Oehler, Migne, Lactantius, Lipsius, Harnack, and Zahn.
+
+This means that inclusion in the collection does not necessarily mean that every relevant passage has already been examined.
+
+Second, OCR is not the same as a reliable reading text.
+
+The document explicitly distinguishes edited TEI texts from Internet Archive OCR layers.
+
+The OCR is used to make material searchable, but the author warns that it is uncorrected and should not be treated as a dependable reading edition.
+
+Third, some materials are deliberately excluded.
+
+The deposit declares materials that were not seated, with explanations including:
+
+Copyright restrictions.
+
+Unusable OCR.
+
+Duplicate copies.
+
+Materials already included in other EA-CORPORA deposits.
+
+Unresolved bibliographic identification.
+
+This is an important methodological distinction: the archive records exclusions instead of silently concealing them.
+
+Fourth, the collection is not itself proof of every historical proposition.
+
+For example, including a Roman episcopal succession list establishes that the historical witness exists and can be examined. It does not independently establish that every succession detail in that witness is historically accurate.
+
+Likewise, assembling the sources in a particular sequence creates a historical framework, but the framework must still be critically evaluated against the actual texts.
+
+
+Alexanarch
+7. Who made it, and how?
+The deposit has an explicitly disclosed human–machine production history.
+
+Its metadata identifies Rebekah Cranes as a heteronym of Lee Sharks, with Lee Sharks retaining accountability for the deposit.
+
+The substrate statement explains that:
+
+The historical scope and gathering were determined by Lee Sharks.
+
+The editions were searched for, fetched, hashed, checked at named textual locations, and recorded with Claude (identified as TACHYON).
+
+The work took place on December 3, 2026, in a Claude.ai session.
+
+The archive's construction scripts generated the seats, indexes, document body, identifiers, and library shelf records.
+
+The deposit is also marked CC BY 4.0 for its documentary record and seat records, while the underlying texts have their own licensing statements.
+
+Its metadata records a subsequent v1.1 reissue on December 3, 2026, with the earlier hash and AXN identifier retained in the reissue history. 
+
+Alexanarch
++1
+
+8. The larger significance
+I would distinguish three levels of what EA-CORPORA-46 accomplishes.
+
+1. Archival: It assembles a substantial documentary collection of early Christian writings and the editions through which they can be studied.
+
+2. Historical: It organizes those materials around the development of textual custody: who possessed, circulated, read, interpreted, reproduced, and claimed authority over Christian books.
+
+3. Historiographical: It includes Harnack and Zahn as the final two seats, making the scholarship that constructed the received historical account part of the documentary object being examined.
+
+That third level is particularly interesting.
+
+The archive does not stop with the ancient witnesses. It also preserves the later scholarly works through which those witnesses were organized into a history of Christian literature and canon formation.
+
+In other words, it makes the history of the historical account itself available for examination.
+
+My reading of its central proposition: The history of Christian books cannot be understood solely by tracing their composition or deciding which texts eventually entered the canon. It also requires investigating the institutions, people, offices, transmission practices, and subsequent historical interpretations through which those books came to be held and recognized.
+
+That is what the title's Second Custody is getting at.
+
+It is simultaneously a collection of historical sources and an attempt to document how the received history of those sources was constructed.
+
+One important qualification: This is my interpretation of the deposit's declared structure and purpose, not a claim that all its historical arguments have been independently demonstrated. The author explicitly leaves further textual reading and verification outstanding.
+
+Primary document: EA-CORPORA-46 — Alexanarch deposit #1826 (AXN:0DCD) . The full text, individual seat records, source manifests, and production notes are accessible from that record.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
