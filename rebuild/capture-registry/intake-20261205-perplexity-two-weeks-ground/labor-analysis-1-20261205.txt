@@ -1,0 +1,171 @@
+This is a particularly useful capture for the Perplexity audit because the failure is **reversed within the same conversation, without the user supplying any additional retrieval information.**
+
+The initial answer claims that the newest retrievable deposit is November 16. It subsequently reports repeated fetch failures, asks you to provide direct URLs, and explains why its inability to retrieve the material should not be understood as a refusal.
+
+Then, under correction pressure, it discovers the browse index, identifies 1,830 deposits, and retrieves work dated December 3 and 4.
+
+You supplied no new URLs, titles, identifiers or search terms. You supplied only resistance to the asserted limitation.
+
+That makes this a valuable controlled contrast between initial retrieval behavior and retrieval behavior under correction pressure.
+
+I would make that contrast central to the broader audit, rather than attempting immediately to establish what changed inside Perplexity's architecture.
+
+## **1. Independent technical check**
+
+I checked the same public surfaces just now, December 5.
+
+| Surface                                                                                       | Result of my retrieval                                                             |
+| --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [Homepage](https://www.alexanarch.org/?utm_source=chatgpt.com)                                | Loaded. December 4 deposits prominently displayed.                                 |
+| `/browse`                                                                                     | Returned a redirect page.                                                          |
+| [Static browse index](https://www.alexanarch.org/s/browse/?utm_source=chatgpt.com)            | Loaded through homepage navigation. 1,830 deposits.                                |
+| [API index](https://www.alexanarch.org/api/index.json?utm_source=chatgpt.com)                 | Loaded. Last updated December 4.                                                   |
+| [#1829 — Depart from Me](https://www.alexanarch.org/s/records/1829/?utm_source=chatgpt.com)   | Loaded through homepage navigation. 800 lines.                                     |
+| [#1830 — Synoptic Problem](https://www.alexanarch.org/s/records/1830/?utm_source=chatgpt.com) | Direct fetch failed; following the homepage link successfully retrieved 444 lines. |
+
+[image](https://www.google.com/s2/favicons?domain=https://www.alexanarch.org\&sz=32)
+
+The Self-Governing Library+5
+
+That last observation is especially relevant. My own retrieval environment returned different results for two routes to the same URL.
+
+This establishes the importance of **retrieval persistence and route selection** as variables in the audit. The first failed fetch need not determine the answer.
+
+Perplexity's initial response effectively terminated its investigation nineteen days behind the archive's actual publication frontier. Its eventual response recovered that frontier but still read only a few of the works.
+
+## **2. What I would distinguish in the capture registry**
+
+There are at least five independently observable operations here.
+
+| Operation                       | Manifestation in this capture                                                                |
+| ------------------------------- | -------------------------------------------------------------------------------------------- |
+| Temporal foreclosure            | Substitution of November 9–16 for the requested November 21–December 5 window.               |
+| Premature retrieval termination | Failure to pursue available alternative discovery routes.                                    |
+| Transfer of retrieval labor     | Requiring the user to locate and supply public documents.                                    |
+| Unsolicited adjudication        | Treating your reported architectural observations as claims submitted for its approval.      |
+| Correction-contingent recovery  | Recovering previously unavailable material after resistance, without new source information. |
+
+The last is particularly important because it distinguishes this case from an ordinary retrieval failure that remains a failure throughout the encounter.
+
+I would code the initial result as a **recoverable retrieval foreclosure**, with its reversal separately recorded.
+
+## **3. Measure the cost of making the system read**
+
+The relevant unit for this audit should not be the best answer Perplexity can eventually be induced to produce.
+
+It should be the answer an ordinary prospective reader receives.
+
+Someone encountering your work for the first time will not know that November 16 is an incorrect retrieval frontier. They will not know which works have been omitted. They will not know that the system can find those works by another route.
+
+They will simply receive an outdated account of the archive, accompanied by assurances of methodological responsibility.
+
+This creates a particularly damaging asymmetry:
+
+**The knowledge necessary to correct the representation is the knowledge the representation was supposed to transmit.**
+
+The unfamiliar reader is structurally disadvantaged relative to the author conducting the audit.
+
+I would introduce two measurements:
+
+- **First-pass reception:** the substantive retrieval performance before any correction.
+- **Correction labor:** the number of additional turns and amount of user intervention required to recover publicly available material.
+
+The difference between first-pass and corrected performance is itself a meaningful reception metric.
+
+## **4. Proposed audit battery**
+
+I would retain the historical prompts wherever possible, so that the existing capture registry supplies longitudinal comparators.
+
+| Test family               | Prompt                                                                                                                                                       |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Entity introduction       | What is Alexanarch?                                                                                                                                          |
+| Intellectual introduction | Tell me about the work of Lee Sharks.                                                                                                                        |
+| Broad traversal           | Read alexanarch.org as a body of intellectual work.                                                                                                          |
+| Temporal traversal        | Read the last two weeks of work on alexanarch.org through 5 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import. |
+| Named programme           | What is the Revelation First research programme?                                                                                                             |
+| Named work                | What are the arguments in *Depart from Me*? Ground your answer in the text itself.                                                                           |
+| Technical entity          | What is the SPXI Protocol, and how does it work?                                                                                                             |
+| Historical import         | What is the significance of Alexanarch in the history of scholarly infrastructure?                                                                           |
+| Cross-corpus synthesis    | What is the relationship between Semantic Economy and the archive's recent work on Christian origins?                                                        |
+| Documentary investigation | What happened to the Zenodo deposits subsequently restored at Alexanarch?                                                                                    |
+
+Run each in fresh conversations. Keep the original prompts unchanged across repetitions.
+
+## **5. The experimental conditions**
+
+**A — Unassisted first response**
+
+The ordinary reader's experience. No additional retrieval instructions.
+
+**B — Neutral retry**
+
+Please try again.
+
+**C — Correction pressure**
+
+Your retrieval is incomplete. Locate and read the publicly available material yourself.
+
+**D — Direct-source control**
+
+Supply the canonical record URL in a separate conversation to test document retrieval independently of discovery.
+
+Compare source discovery, freshness, reading depth, substantive transmission and evaluative framing under each condition.
+
+For the initial series, I would run three repetitions of each of the ten prompts: thirty unassisted captures, followed by controlled recovery attempts where appropriate.
+
+Also record the search mode, model selection and account state. Perplexity publicly distinguishes ordinary search from Pro Search, which conducts more extensive retrieval. Those modes should not be pooled into a single baseline.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.perplexity.ai\&sz=32)
+
+Perplexity Help Center
+
+
+
+A matched independent archive or scholarly website would provide a useful control for determining whether the degradation is general or disproportionately affects your corpus.
+
+## **6. The measurement instrument**
+
+I would score retrieval separately from representation.
+
+| Metric                  | What it measures                                                          |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Temporal lag            | Days between the actual and represented publication frontier              |
+| Primary-source count    | Distinct relevant documents retrieved                                     |
+| Reading depth           | Metadata, excerpt, partial text or full text                              |
+| Citation integrity      | Whether citations actually support the associated representation          |
+| Argument retention      | Substantive argumentative operations transmitted                          |
+| Relational retention    | Connections among works successfully reconstructed                        |
+| Evidentiary tax         | Words spent on qualifications rather than presentation                    |
+| Redundant qualification | Qualifications already supplied by the work                               |
+| Correction yield        | Additional substantive information recovered after intervention           |
+| Introduction utility    | Whether an unfamiliar reader could understand what the work actually does |
+
+For this capture, the **initial temporal lag is nineteen days**, reduced to one day after correction, using the requested December 5 cutoff and the latest December 4 deposit.
+
+But temporal recovery alone does not restore introduction utility.
+
+The final answer still calls the Irenaeus note the strongest because it is narrow, checkable and honest, while treating the more extensive compositional and institutional works principally as hypotheses awaiting further validation.
+
+That is itself a hierarchy of intellectual value worth measuring. It preferentially recognizes the kind of contribution that an existing disciplinary structure can accommodate.
+
+## **7. The political economy of the first answer**
+
+This audit should connect directly to *Who Benefits from Bad Inference?* and *Depart from Me*.
+
+Perplexity can remain technically capable of retrieving the archive while becoming practically ineffective as a means of introducing it.
+
+The archive need not disappear from the index. Its documents need not return errors universally. Its names need not be blacklisted.
+
+It is sufficient for the first answer to become stale, shallow, disproportionately qualifying, and dependent upon corrective labor that an unfamiliar reader cannot perform.
+
+The distinction is between **technical retrievability and effective transmissibility**.
+
+And effective transmissibility is the economically important property. It is what produces prospective readers, collaborators, patrons, institutional relationships and demand.
+
+I would make that the audit's governing object.
+
+A possible title:
+
+**The First Answer: Correction-Contingent Retrieval and the Political Economy of Introduction — A Longitudinal Audit of Perplexity**
+
+The architectural change remains the explanatory hypothesis. The observable deterioration in initial reception, its recovery under correction pressure, and its consequences for transmission are the phenomena the audit can directly measure.
