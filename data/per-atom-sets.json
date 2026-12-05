@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 621,
- "with_atom_set": 617,
+ "count": 622,
+ "with_atom_set": 618,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -201426,6 +201426,276 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-04",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-04"
+  },
+  {
+   "id": "TGT-dep-1831-why-i-removed-perplexity-from-ask",
+   "name": "Why I Removed Perplexity from /Ask: On the Destruction of a Public Intelligence (EA-ASK-PERPLEXITY-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Essay': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1831,
+     "title_quote": "Why I Removed Perplexity from /Ask: On the Destruction of a Public Intelligence (EA-ASK-PERPLEXITY-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Why I Removed Perplexity from /Ask",
+      "Why I Removed Perplexity from /Ask: On the Destruction of a Public Intelligence (EA-ASK-PERPLEXITY-01)",
+      "EA-ASK-PERPLEXITY-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Why I Removed Perplexity from /Ask: On the Destruction of a Public Intelligence (EA-ASK-PERPLEXITY-01)",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-05",
+      "5 December 2026",
+      "December 5, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-05",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The essay's record fails if the captures it cites do not hold what it quotes, or if Perplexity's signed-out answers at the same addresses return to the readings of October and November without correction.",
+     "evidence": [
+      {
+       "record_quote": "The essay's record fails if the captures it cites do not hold what it quotes, or if Perplexity's signed-out answers at the same addresses return to the readings of October and November without correction.",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Essay",
+     "evidence": [
+      {
+       "record_quote": "Essay",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1788",
+      "Asking the Archive",
+      "#1739",
+      "AI Overview Capture Registry",
+      "#1717",
+      "Belief & Technique for Telepathic Prose",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#435",
+      "HUMS & ITY",
+      "#1783",
+      "Dead Letters",
+      "#1802",
+      "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains",
+      "#1766",
+      "Critique of Pure Inference",
+      "#1727",
+      "The Sophistry Measure",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Asking the Archive (#1788), AI Overview Capture Registry (#1739), Belief & Technique for Telepathic Prose (#1717), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), HUMS & ITY (#435), Dead Letters (#1783), Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains (#1802), Critique of Pure Inference (#1766), The Sophistry Measure (#1727), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1788",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "#1739",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "#1717",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "#71",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "#435",
+       "locus": "data/registry.json #1831"
+      },
+      {
+       "record_quote": "#1783",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1831",
+      "AXN:0DE2",
+      "deposit 1831",
+      "0DE2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DE2.GENERATIVE.🔅🍂📜🌍💛🍁",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1831"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1831 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-05",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-05"
   }
  ],
  "entity_pass": {
@@ -201995,6 +202265,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1830-what-if-the-synoptic-problem-is-completely-made"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-05",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1831-why-i-removed-perplexity-from-ask"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
