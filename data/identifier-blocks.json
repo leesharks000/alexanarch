@@ -1,0 +1,24 @@
+{
+ "schema": "alexanarch-identifier-blocks/v1",
+ "description": "Allocation of deposit numbers and AXN positions among sister archives. Each archive mints only inside its own block, on its own schedule, and keeps its records where it likes; the content-hash part of every AXN is global and never collides. Blocks are allocated here, on main of leesharks000/alexanarch, and nowhere else. See SISTER-ARCHIVES.md.",
+ "ruled": "2026-12-04, Lee Sharks: \"i do think there should be a shared registry - the identifier system cant overlap\"; 22:20: \"it should allow broad adaptation without breaking the identifier registry\"",
+ "blocks": [
+  {
+   "archive": "Alexanarch (Crimson Hexagonal Archive)",
+   "custodian": "Lee Sharks",
+   "repository": "https://github.com/leesharks000/alexanarch",
+   "record_url": "https://www.alexanarch.org/s/records/{n}/",
+   "deposit_numbers": [1, 99999],
+   "positions": ["0000", "7FFF"]
+  },
+  {
+   "archive": "Living Architecture Lab",
+   "custodian": "Alice Thornburgh",
+   "repository": null,
+   "record_url": null,
+   "deposit_numbers": [100000, 199999],
+   "positions": ["8000", "9FFF"]
+  }
+ ],
+ "unallocated": {"deposit_numbers": [200000, null], "positions": ["A000", "FFFF"]}
+}

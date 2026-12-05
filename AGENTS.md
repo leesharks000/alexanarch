@@ -13,7 +13,7 @@ You are about to operate on Alexanarch infrastructure. Before any action:
 
 6. **INTAKE AND REPAIR ARE DIFFERENT MODES.** Adding an observation is safe; touching an existing record is not. On 2026-08-13 forty captures were seated without incident and **every destructive act that day was a *fix*** — a projector that reintroduced doubling the projection had already resolved, a reseat in a schema 406 records do not use, six cards rendered blank, and a correct citation note destroyed by a "correction." If you are about to improve something, you are in the dangerous mode: state what you believe is broken and the evidence, **search the archive against that belief**, keep it in its own commit, and verify against the rendered artifact rather than the data.
 
-7. **If you work in a fork or for another custodian**, read **[`SISTER-ARCHIVES.md`](./SISTER-ARCHIVES.md)** before minting anything. Every sister archive draws deposit numbers and AXN positions from the one registry on `main`; a fork never issues identifiers of its own.
+7. **If you work in a fork or for another custodian**, read **[`SISTER-ARCHIVES.md`](./SISTER-ARCHIVES.md)** before minting anything. A fork may adapt everything else, but it mints only inside the block of deposit numbers and AXN positions that `data/identifier-blocks.json` on `main` allocates to it.
 
 **Why this exists:** new instances arriving without familiarization, hand-editing protocols, and propagating drift was the single largest source of regressions in this infrastructure. The central index + bootstrap + update tool is the structural fix. Behavioral exhortation does not work; mechanical verification does.
 
