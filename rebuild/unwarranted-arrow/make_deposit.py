@@ -1,6 +1,6 @@
 """Issue body and session packet for the deposit of The Unwarranted Arrow (Talos Morrow; EA-ARROW-01), with the SPXI Protocol v0.2 (#755)
 treatment applied by scripts/spxi_v02_treat.py before mint (the pattern of rebuild/synoptic-made-up/). The author's word, 2026-12-06 14:12:
-"lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit". Minted after #1832
+"lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit". Minted as #1834, the methods capstone of the sequence, after #1833 The Johannine Aperture (author, 2026-12-06 16:04: "john should go before the arrow with methods as the sequence capstone"); after #1832
 is live (the capability gate).
     python3 rebuild/unwarranted-arrow/prepare_candidate.py
     python3 rebuild/unwarranted-arrow/make_deposit.py <number> <hex>
