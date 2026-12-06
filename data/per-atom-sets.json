@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 622,
- "with_atom_set": 618,
+ "count": 623,
+ "with_atom_set": 619,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -201696,6 +201696,274 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-05",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-05"
+  },
+  {
+   "id": "TGT-dep-1832-the-new-testament-and-its-extended-literature",
+   "name": "The New Testament and Its Extended Literature: The Relations Hologram (EA-HK-REVFIRST-02)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1832,
+     "title_quote": "The New Testament and Its Extended Literature: The Relations Hologram (EA-HK-REVFIRST-02)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Damascus Dancings",
+      "Dancings, Damascus"
+     ],
+     "reference": "Damascus Dancings",
+     "evidence": [
+      {
+       "record_quote": "Dancings, Damascus",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The New Testament and Its Extended Literature",
+      "The New Testament and Its Extended Literature: The Relations Hologram (EA-HK-REVFIRST-02)",
+      "EA-HK-REVFIRST-02"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The New Testament and Its Extended Literature: The Relations Hologram (EA-HK-REVFIRST-02)",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-06",
+      "6 December 2026",
+      "December 6, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-06",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A cell is wrong if its layer, rerun from the builder at the commit, gives another count; the map is wrong if the verifier's tests fail at the commit. A relation licenses what its standing names and nothing above it; a relation is not an order of composition.",
+     "evidence": [
+      {
+       "record_quote": "A cell is wrong if its layer, rerun from the builder at the commit, gives another count; the map is wrong if the verifier's tests fail at the commit.",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+     "evidence": [
+      {
+       "record_quote": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1813",
+      "Revelation to the New Testament",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1753",
+      "The Framework Holographic Kernel",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#202",
+      "Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document",
+      "#1821",
+      "Be Passersby",
+      "#1823",
+      "Erasing the Reader",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#1817",
+      "Secret Works II",
+      "#1830",
+      "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment"
+     ],
+     "reference": "Revelation to the New Testament (#1813), And the Last Shall Be First (#1755), The Framework Holographic Kernel (#1753), How to Write Matthew from Revelation (#1812), Revelation First ≠ Revelation Early The Apocalypse as the Earliest New Testament Document (#202), Be Passersby (#1821), Erasing the Reader (#1823), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), Secret Works II (#1817), What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (#1830)",
+     "evidence": [
+      {
+       "record_quote": "#1813",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "#1753",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "#202",
+       "locus": "data/registry.json #1832"
+      },
+      {
+       "record_quote": "#1821",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1832",
+      "AXN:0DE5",
+      "deposit 1832",
+      "0DE5"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DE5.MPAI.■🌅🔅🔮🪄⏹️",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v2.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v2.0",
+       "locus": "data/registry.json #1832"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1832 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-06",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-06"
   }
  ],
  "entity_pass": {
@@ -202273,6 +202541,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1831-why-i-removed-perplexity-from-ask"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-06",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1832-the-new-testament-and-its-extended-literature"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
