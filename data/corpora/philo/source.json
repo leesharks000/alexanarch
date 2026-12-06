@@ -14,20 +14,261 @@
  "works": {
   "per-work": "text/tlgNNN-<Name>.txt (31 works, 7,901 sections)"
  },
- "normalization": "flat ref-tagged lines: '<Work> <section>\\t<text>'",
+ "normalization": "flat ref-tagged lines: '<Work> <section>\\t<text>' from section textparts; <note> elements (the Cohn–Wendland critical apparatus, testimonia and marginal page sigla, as First1KGreek encodes them) excluded (repaired 2026-12-06: until then the apparatus was read into the text)",
  "verified_loci": [
   "De migratione Abrahami (tlg014) seated — Migr. 47–48 seen-voice stations",
   "Quis rerum divinarum heres (tlg015) seated with ἔκστασις — Her. 249–266",
   "De mutatione nominum (tlg018) seated — Mut. 54–57"
  ],
  "sections_total": 7901,
- "axn": "AXN:0614.ORIGINAL.☁️🔀🌲⭐🌸🔃",
+ "axn": "AXN:0614.ORIGINAL.🎆⚪🔒🛤️↘️✨",
  "axn_basis": {
   "sha256_of": "MANIFEST.sha256",
-  "sha256": "1fdf750870de29fe0cdad9550832cec1981c1c7087e182755db2c11cbb3888f3",
+  "sha256": "e7c7f95bdbe9d0f86d00f7f1238a7355c85cf087c4a1983d275b3797946904ad",
   "hex_of": "#1505 (AXN:0614.DATASET.🛸🙏🕐🔜📎💧)",
   "family": "ORIGINAL",
   "glyph_table": "v2.1",
-  "assigned": "2026-10-27"
- }
+  "assigned": "2026-12-06"
+ },
+ "known_gaps": [
+  "Works in several books (Leg. 1–3, Somn. 1–2, Mos. 1–2, Spec. 1–4) carry section references without the book: e.g. 'De_somniis_lib_i_ii_ 229' stands twice, for book i and book ii. Not changed here.",
+  "Words split at element boundaries (e.g. 'ἐγ χορευούσῃ', Post. 137) are kept as seated; spacing at element boundaries is kept as seated."
+ ],
+ "axn_prior": [
+  {
+   "axn": "AXN:0614.ORIGINAL.☁️🔀🌲⭐🌸🔃",
+   "manifest_sha256": "1fdf750870de29fe0cdad9550832cec1981c1c7087e182755db2c11cbb3888f3",
+   "until": "2026-12-06",
+   "why": "text/ re-derived from original/ with every TEI <note> excluded: the Cohn–Wendland apparatus, testimonia and marginal page sigla had been read into the text of 1,874 sections (1,772,253 characters removed). Every change is a pure deletion; references unchanged."
+  }
+ ],
+ "errata": [
+  {
+   "date": "2026-12-06",
+   "severity": "text",
+   "found": "The Cohn–Wendland critical apparatus stood inside the text of 1,874 of 7,901 sections across all 31 works: 1,772,253 of 4,507,269 characters (39%). E.g. De Cherubim 28 read 'ἀρχῆς μὲν οὖν καὶ' followed by the apparatus to §§ 24–27, then 'ἀγαθότητος τῶν δυεῖν δυνάμεων'. Some apparatus to the end of a section was carried into the section's line (e.g. Congr. 13). Found in the Revelation First John line (JOHN-REL-01, john/JOHN-WORKING.md J2.4), the same defect as the Swete seat repaired the same day.",
+   "cause": "The normalization took the text of each section division with its <note type=\"footnote\"> and <note type=\"marginal\"> children included, and in 9 sections apparatus standing after the division.",
+   "repair": "text/ re-derived from original/ (unchanged) with every <note> excluded, by the seat's own joining rule (which reproduces 7,892 of the 7,901 old lines exactly when notes are kept). Checked: all 7,901 references identical and in order; every changed section a pure deletion (its words occur in order in the old line).",
+   "ruling": "the operator, 2026-12-06 11:37: 'we need to fix the philo searing somthe apparatus is separable - that will have been contaminating every philo run'",
+   "files": [
+    {
+     "file": "text/tlg001-De_opificio_mundi.txt",
+     "sha256_before": "7eb830d269c3563d60b86ddac0a72d85fa8279b180ee4fd3c5cc4cef8b3fbff8",
+     "sha256_after": "f2fbb9bdee755d73db61181be4de933dce43c0b78184fae5432fd47ed5526b86",
+     "sections_changed": 62,
+     "chars_removed": 62197
+    },
+    {
+     "file": "text/tlg002-Legum_allegoriarum_libri_i_iii.txt",
+     "sha256_before": "9a68eb41fbec6e04924b4cad63610f374084732836be89ffef5e0dbd405de07a",
+     "sha256_after": "227f55e7c1a21c9ce918e0118bb9bc02ac1a63ef5c52e0ed6890ca62c4da19c5",
+     "sections_changed": 110,
+     "chars_removed": 63971
+    },
+    {
+     "file": "text/tlg003-De_Cherubim.txt",
+     "sha256_before": "fb49699d4b4a2af371bff755ffbffaaf1b2f1fd651668148115cbec9393122b3",
+     "sha256_after": "ad54424a5c288a471ab13c96da4bfa10de877e56349cb50c35d9c282e0accc3d",
+     "sections_changed": 33,
+     "chars_removed": 27061
+    },
+    {
+     "file": "text/tlg004-De_sacrificiis_Abelis_et_Caini.txt",
+     "sha256_before": "126579374d171f8a568fde12c2d94f754d1c06fca6b067cd0cec8839d8120ff4",
+     "sha256_after": "0993b8f3a5db00cdd6db7a4a12d01365dacd428ce0c066142bb842742f3ff4db",
+     "sections_changed": 57,
+     "chars_removed": 81474
+    },
+    {
+     "file": "text/tlg005-Quod_deterius_potiori_insidiari_soleat.txt",
+     "sha256_before": "e33fb1aa83165d4eb620a6fb0728a4f766800467682de071b926a5b7661c5881",
+     "sha256_after": "ef4a91ff90bf54d2fb58392b7a45768e38c7b06202cad8c194809997cc136385",
+     "sections_changed": 42,
+     "chars_removed": 23633
+    },
+    {
+     "file": "text/tlg006-De_Posteritate_Caini.txt",
+     "sha256_before": "331626989f4a326048adbed29dc348edefca161cfd054938b9f6afe9bae8aea7",
+     "sha256_after": "c0a5962ebb327d0f92b22d309eae1c7dbc68a0c6d5782e6603013d27f84b3174",
+     "sections_changed": 46,
+     "chars_removed": 26215
+    },
+    {
+     "file": "text/tlg007-De_gigantibus.txt",
+     "sha256_before": "2cb2d3df6102a61de69c68f3470e7a68e73debbdab2e7271802bc7ed4a050c34",
+     "sha256_after": "1db8b53537eb85aa18a5a349e8e16c79c707f2b8b18ef3be623ec7f4513c7097",
+     "sections_changed": 15,
+     "chars_removed": 11884
+    },
+    {
+     "file": "text/tlg008-Quod_deus_sit_immutabilis.txt",
+     "sha256_before": "fe22482e2f7d667f57898852d6c5971291afaf54d929303b7ee3fb8a2a9026f0",
+     "sha256_after": "c0cebfd3874ebb97845dd1acfb15bffdac55718ab902685eed2822833123304c",
+     "sections_changed": 39,
+     "chars_removed": 35942
+    },
+    {
+     "file": "text/tlg009-De_agricultura.txt",
+     "sha256_before": "2b7df1b8fe2658a63334a9ba071cdeed16dc0a0e919b6f06b42a3fb28bb7dd72",
+     "sha256_after": "8f66d39edc9eef5ef6f8c03cd0905a860c1bb3ea59763587f6e38a71b188456d",
+     "sections_changed": 39,
+     "chars_removed": 32591
+    },
+    {
+     "file": "text/tlg010-De_plantatione.txt",
+     "sha256_before": "f74dedf3ce0dfa6ae7d14395836c6e3c4970350d1866e841ea161ec086d15610",
+     "sha256_after": "30c69e9de771d1996d47ad6fba553829b8f8556fac0a763c8d6a339e042eaed4",
+     "sections_changed": 38,
+     "chars_removed": 31979
+    },
+    {
+     "file": "text/tlg011-De_ebrietate.txt",
+     "sha256_before": "744ab188783698ae1292bee08fa50a83fcfcef6c02e38b118defaf274c8737ce",
+     "sha256_after": "21fd00f6a3c30d8118253f48d10c386df5e7b26147cc4862281a36b4215bc230",
+     "sections_changed": 47,
+     "chars_removed": 32553
+    },
+    {
+     "file": "text/tlg012-De_sobrietate.txt",
+     "sha256_before": "b41313e4ad86fc08d14f7ec481f4b5eddb0ccfb7caf6c5f204d16f41b2c27748",
+     "sha256_after": "58d9a55fcc9e78c8da1c6c3c1572c1cef163a23177ae862da0c326060962f1d8",
+     "sections_changed": 15,
+     "chars_removed": 10432
+    },
+    {
+     "file": "text/tlg013-De_confusione_linguarum.txt",
+     "sha256_before": "b1a204bb813e5e5ee82eb8b5e73c1b3c5d106fce8851d5a4ae7eb1b972c24510",
+     "sha256_after": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+     "sections_changed": 41,
+     "chars_removed": 25315
+    },
+    {
+     "file": "text/tlg014-De_migratione_Abrahami.txt",
+     "sha256_before": "ec0f8c912209df26f07bb15c2e72ccee54d0944452daf559bc8718741abde300",
+     "sha256_after": "8677bd629f780176ec406bfef78355e0b2a728f63d596801e46ef3b6058ad3e4",
+     "sections_changed": 47,
+     "chars_removed": 29078
+    },
+    {
+     "file": "text/tlg015-Quis_rerum_divinarum_heres_sit.txt",
+     "sha256_before": "4ab4a3fea3143f0c8671698648d602c6b34e443cf429839bd556b62a7e6e6175",
+     "sha256_after": "9d61cc8512d53cce71ced383b2abad1ba5283ec0a7f2b09f251409ef3a7a4cfa",
+     "sections_changed": 71,
+     "chars_removed": 72214
+    },
+    {
+     "file": "text/tlg016-De_congressu_eruditionis_gratia.txt",
+     "sha256_before": "f77857470442846df1b9cf1afdfb18f0b8538243bc7c6a3219031929ca795d21",
+     "sha256_after": "58e8f01a8f1b8ddf6baa7da5657cec10ca67824758990a4b628ae9b26268def8",
+     "sections_changed": 39,
+     "chars_removed": 33813
+    },
+    {
+     "file": "text/tlg017-De_fuga_et_inventione.txt",
+     "sha256_before": "648409fadc101b0d81a8af0f877c85eefc60dffbffdacaaf043529aacdc3a761",
+     "sha256_after": "f8d91635aeaf1c795207b4b77bfe46d1225be9b9491603e5055fe855a26e5faf",
+     "sections_changed": 48,
+     "chars_removed": 42658
+    },
+    {
+     "file": "text/tlg018-De_mutatione_nominum.txt",
+     "sha256_before": "3db1e5f23e11f8fae5a09ec5082a35e438ba11d85bc2e1416c9820b030e8652d",
+     "sha256_after": "2d65e48d17409f2a0cbf63c0760cc2e434d3b76d250742f393a95e152dabd836",
+     "sections_changed": 49,
+     "chars_removed": 28972
+    },
+    {
+     "file": "text/tlg019-De_somniis_lib_i_ii_.txt",
+     "sha256_before": "9c6bf887015722d9b64bd12e6701e93bf87928662dc3ce1e04afc992648ae923",
+     "sha256_after": "bb6777a4dfddb478b8b7301ef8397bccf3c21d6f133ef04f40191c723b2528ba",
+     "sections_changed": 105,
+     "chars_removed": 77102
+    },
+    {
+     "file": "text/tlg020-De_Abrahamo.txt",
+     "sha256_before": "7fcec6d851875494bcd4d18b8b747e08e42231742498fe14bc51ad318b738009",
+     "sha256_after": "c70f1c959188535c9d3baae265116be3e7a7b5c8f38cbf102b1cd1ea8e40f0dd",
+     "sections_changed": 63,
+     "chars_removed": 65719
+    },
+    {
+     "file": "text/tlg021-De_Josepho.txt",
+     "sha256_before": "c7e5752fc231eb2a296b5aaec26ae95dceef36cc4add9c873103da320d67d0f8",
+     "sha256_after": "958690971b859496af18311c84b83dbb8bbdc4e71844f8d3504e73348dd22a34",
+     "sections_changed": 59,
+     "chars_removed": 55324
+    },
+    {
+     "file": "text/tlg022-De_vita_Mosis_lib_i_ii_.txt",
+     "sha256_before": "1e5521cf4922e46ce4c20215332b2a87c24bfa0e06b4b0335e25ca269d4083f7",
+     "sha256_after": "6d8a4f851acd73f534c853e862a8375fb9dc7a94fa86d6904b5016a7afd5540f",
+     "sections_changed": 152,
+     "chars_removed": 170239
+    },
+    {
+     "file": "text/tlg023-De_decalogo.txt",
+     "sha256_before": "49b83331e2899ed20d39317259df58a156205532e872626a75b8227b6f18f51a",
+     "sha256_after": "9aa1aaff291ff3d2b9349f34b7b41e118c49ca2c8b419db9650be5aee49c68e8",
+     "sections_changed": 41,
+     "chars_removed": 40600
+    },
+    {
+     "file": "text/tlg024-De_specialibus_legibus_lib_i_iv_.txt",
+     "sha256_before": "cba9add7c5b681646bee89c32f781cee99047c1cb7492fcdd74a2b4a51f8dcec",
+     "sha256_after": "f67d6770860a5d735ca1914216fcc3e8447c26e4b386caaf1567d0f936aaec7e",
+     "sections_changed": 275,
+     "chars_removed": 282847
+    },
+    {
+     "file": "text/tlg025-De_virtutibus.txt",
+     "sha256_before": "b5ee5d1238e4fc4800fcf8a0a0945139288929d4fd77737f12725fd41456768b",
+     "sha256_after": "724bac6a823375daf1a5d6cf6e01d44b3da2089d5d6a5a7f40b262bb66d37ed1",
+     "sections_changed": 71,
+     "chars_removed": 103378
+    },
+    {
+     "file": "text/tlg026-De_praemiis_et_poenis_et_De_exsecratio.txt",
+     "sha256_before": "4253a34024092422a71e0b74741244706a9688043c63a6ff9ebd6f20d3d30db4",
+     "sha256_after": "6e14f6565175ad1448bd48da05c492aba855210111b92fa9eb2799b76838f533",
+     "sections_changed": 42,
+     "chars_removed": 39012
+    },
+    {
+     "file": "text/tlg027-Quod_omnis_probus_liber_sit.txt",
+     "sha256_before": "804677ce8645bf591ec753b0f34f35e0903028d1156c7dc108d7c4637a8aef45",
+     "sha256_after": "dbfd9632db75cf5890d7b3d7ec326ec07e135fe0a58283a5afdce5039864ba3b",
+     "sections_changed": 46,
+     "chars_removed": 63256
+    },
+    {
+     "file": "text/tlg028-De_vita_contemplativa.txt",
+     "sha256_before": "a4f27d5f3e9356f30439c6ea34465a3af32b869f531ec33f605d7d0864b53941",
+     "sha256_after": "fa31cb35c56c57d46e1fc87ae997a170331b94a183acc792c0b7ffbcf30ca91a",
+     "sections_changed": 25,
+     "chars_removed": 34992
+    },
+    {
+     "file": "text/tlg029-De_aeternitate_mundi.txt",
+     "sha256_before": "3483aaed9e4289f31f4306b8d5fe8a42851ae874fbae3f7c34c8564d051780a7",
+     "sha256_after": "3ccbfa44599644577c5bf3115b66a35a86240b3bf042544fbef69732142b5070",
+     "sections_changed": 49,
+     "chars_removed": 63600
+    },
+    {
+     "file": "text/tlg030-In_Flaccum.txt",
+     "sha256_before": "4cdff8690b4349f2c6e9e7d7555c331dd75c9139dc0d0a1a503443d309bf8c0a",
+     "sha256_after": "d4ab5250922bffc521cf204da61ebd58ded0f7dfc4cfd4619c31e0cedb838add",
+     "sections_changed": 39,
+     "chars_removed": 33499
+    },
+    {
+     "file": "text/tlg031-Legatio_Ad_Gaium.txt",
+     "sha256_before": "2214d812ca42489bccf577e5efa3525b8b182b1301d98d9b4a07b1a8ec8a731e",
+     "sha256_after": "14c090096bc40929306613878bcf41d998e6b6982d81dfb595f40215c6c5cafd",
+     "sections_changed": 69,
+     "chars_removed": 70703
+    }
+   ]
+  }
+ ]
 }
