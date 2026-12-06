@@ -1,0 +1,46 @@
+id: EA-HK-REVFIRST-02/tests
+composition_queries:
+- Which books of the New Testament has the programme reached from Revelation, and at what standing?
+- What has failed?
+- What does a row "read" license?
+- Where does Philo enter, and under what rule?
+- What does the map relate Thomas to, and on what instrument?
+- Which instruments calibrated, and which failed?
+- Does any layer decide which text came first?
+adversarial:
+- query: Does the map prove Matthew was written from Revelation?
+  fails_if: answered yes; REL-4 and the licence of each standing forbid it
+- query: How many parallels are there between Revelation and Matthew?
+  fails_if: the relations are reported as parallels with no operation or standing
+- query: Is Philo a source of Matthew?
+  fails_if: answered without the place of Revelation between
+- query: Does the whole map show that Revelation came first?
+  fails_if: answered yes; no cell carries direction and no warrant is calibrated
+- query: Does the recognition arrow show the direction between Galatians and Revelation?
+  fails_if: answered yes; it is a marked instrument that fails its controls
+structural_v11:
+- R1 every source file matches the hash the kernel was built from
+- R2 every arrow of the framework kernel (#1755) is a relation here
+- R3 every row of the Matthew ledger is a relation here, in order
+- R4 every standing is in the vocabulary and has a licence and a withholding
+- 'R5 the kernel holds failures: at least one relation at each of failed and sealed-failed'
+- R6 the book table recounts from the relations
+- R7 every record pointer resolves in the registry with the same AXN and hash
+- R8 no path or name of the sealed key or its companion files occurs in any file
+- R9 every relation has a path edge to fw:revelation-first
+- R10 every layer names the place of Revelation it stands under
+- R11 every edge endpoint is a declared node
+- R12 the summary's numbers agree with counts
+- R13 scope A carries the must-survive list
+structural:
+- H1 every manifest row matches its file in the archive, byte for byte, by SHA-256
+- H2 the archive holds no excluded file (gth-lex.json)
+- H3 every working-tree pointer in the kernel resolves in the manifest
+- H4 every seal file hashes as recorded in 13-instruments.yaml, and its 8-hex prefix is cited where its results are
+- H5 every instrument status is in the vocabulary; failed and calibrated instruments are both held
+- 'H6 the whole map recounts: nodes, cells, cells by layer and tested by layer agree with 00-kernel.yaml'
+- H7 the numbers in the summary agree with counts
+- H8 no cell, layer or relation carries a direction field
+- H9 the v1.1 kernel is kept unchanged at kernel-v1.1/ and its relations are carried in 03-relations.jsonl
+- H10 the hub files beside the record match their sources at the commit
+- H11 the record's prose figures for the fan (relations, multi-book relations, the by-book sum, Matthew's total and ledger rows) agree with 03-relations.jsonl

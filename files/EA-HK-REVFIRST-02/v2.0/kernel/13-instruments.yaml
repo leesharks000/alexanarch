@@ -1,0 +1,306 @@
+id: EA-HK-REVFIRST-02/instruments
+rule: sealed before the run; the script asserts the seal hash; results kept whether they hold or fail; build-time deviations get an addendum before
+  any reader runs; thresholds set after a result are stated as such
+addenda:
+- file: unfolding/notebook/work/ledger/arrow/ctl/SEAL-RA-CTL-01-ADDENDUM.md
+  sha256: d9e6712a89f1d488fd2aefee37cd31397e755907329989ca2afe0b3960826300
+instruments:
+- id: COMP-01
+  kind: test
+  status: did-not-reach
+  note: 'complementarity of Revelation and Galatians on Septuagint fields: did not reach its test; the rare-word fields could not see Galatians''
+    Septuagint, which is carried in words common across the corpus (a diagnosis of the instrument)'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-01.md
+    sha256: 7b0e4dbc9a55c5b0b8eebeee07383b4a90e0741189e120a6148e3a5b4af74dd7
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-01-RESULTS.md
+- id: COMP-02
+  kind: test
+  status: result
+  note: 'received fields: C1 (dependence, overlap below the null) fails, for power; C2 (specificity) holds'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-02.md
+    sha256: 2a3faafdb990fca737500dc5fe0607afe07f28f4c75638828651a8b4771cf9bc
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-02-RESULTS.md
+- id: COMP-03
+  kind: test
+  status: result
+  note: 'the full map: C1 fails; C2 holds'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-03.md
+    sha256: 3a09a761957d322c16918f4f3089f4b39f45c4de6989defc5d01bf748d5e0516
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-03-RESULTS.md
+- id: COMP-04
+  kind: test
+  status: result
+  note: 'clause grain: C1 fails; C2 holds'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-04.md
+    sha256: c6b64b93506556ac02b48b10e5d8aac65f8b2f3a59b12774ba76e25c0b2189fc
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-04-RESULTS.md
+- id: COMP-05
+  kind: test
+  status: result
+  note: 'the episode (Masoretic paragraph): C1 fails at E1 and E2; C2 holds'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-05.md
+    sha256: 8be4a43d783e8566b3f7bf077161d5dd2426cd975c5ed1bb5e4ff305973e853c
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-05-RESULTS.md
+- id: COMP-06
+  kind: test
+  status: result
+  note: 'role, two blind coders: C1 fails (holds on one coder only); C2 holds on both; C3 narrowed after COMP-AUDIT-01'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMP-06.md
+    sha256: 2710d7b3b15887a281821a0f9f40d7a4649a35f7d289d6f584413b5834327131
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMP-06-RESULTS.md
+- id: COMMON-01
+  kind: test
+  status: result
+  note: 'Revelation''s episodes are entered by others beyond chance (P1 holds) but every book''s are (P2 fails): one common stock; Revelation
+    singular by breadth'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-COMMON-01.md
+    sha256: 6818d09d9b35a5f5b2017bf7fbdf4c2febf07c5a8d32cba6e3ca8c378db55ece
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/COMMON-01-RESULTS.md
+- id: CFG-01
+  kind: instrument
+  status: failed
+  note: 'configuration finder, NT internal: the OPP class failed (P3); superseded by CFG-02'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-CFG-01.md
+    sha256: 0c36816f34c7b477ec0b608084e5cc66992b794173b883d618b5dae282ef1fc6
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/CFG-01-RESULTS.md
+- id: CFG-02
+  kind: instrument
+  status: layer
+  note: 'configuration grain across corpora, every pair of the seated texts: layer CFG of the whole map; rerun on the repaired Swete and Philo
+    seats'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-CFG-02.md
+    sha256: 5248b16113f9876e3adae23ff546670549081703435b88073ddf25e57d78823b
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/CFG-02-RESULTS.md
+- id: PHR-01
+  kind: instrument
+  status: failed
+  note: 'phrase grain: formula citations 6 of 12; OPP contaminated; repaired as PHR-02'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-PHR-01.md
+    sha256: 70a62b8a9e8a1d982b5d75f28698888fd93cfff57c4707a4d29484b715ef217d
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/PHR-01-RESULTS.md
+- id: PHR-02
+  kind: instrument
+  status: layer
+  note: 'phrase grain, repaired, calibrated across modes of use: sees quotation; layer PHR; rerun on the repaired Swete and Philo seats'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-PHR-02.md
+    sha256: 7dd2db98e99677d84c48909970d870a830b37e8a426fddb4e8fb6951de168a3e
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/PHR-02-RESULTS.md
+- id: REL-02
+  kind: instrument
+  status: layer
+  note: 'frame grain (KEEP, EXCHANGE, TURN, INVERT), NT books: layer REL; held-out recall of the Revelation relations failed (L3, L4). Post hoc
+    layers: RELr (names barred; applies the two-Johns distinction as a cleaning rule, §4.3) and RELn (the name in its roles, the corrected layer,
+    §4.4)'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-REL-02.md
+    sha256: 350c03b0988e7b406e62abdec8074a08ddc03a4f4d394376c7e8a62cc016bf62
+    prefix_cited_in_record: true
+    sha256_as_sealed_and_run: a4c82293bbcaad5a1bde9eddee8e26ed25c27e5ae4a1b658ed4e54f6bc352a3b
+    edited_after_run: spelling of the author's quoted ruling corrected at the author's request (5 December, 18:36); no other change; stated in
+      the results file
+  results: unfolding/notebook/work/ledger/configs/REL-02-RESULTS.md
+- id: REV-01
+  kind: instrument
+  status: failed
+  note: 'an instrument calibrated to recover the Revelation relations: V1-V3 failed; the relation lives in single words in changed senses'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-REV-01.md
+    sha256: 7dbb83962dfa4c03dad19bba1ce25a5501e61fcf8221792471c8095c4fbdb1f9
+    prefix_cited_in_record: true
+    sha256_as_sealed_and_run: a7fed9ec2fa870d4f7a0ff7b7facd09ffa1133cce82311eef31f956dbf661983
+    edited_after_run: spelling of the author's quoted ruling corrected at the author's request (5 December, 18:36); no other change; stated in
+      the results file
+  results: unfolding/notebook/work/ledger/configs/REV-01-RESULTS.md
+- id: ANCHOR-01
+  kind: test
+  status: result
+  note: 'verbatim anchors at the self-referential joints: rare single words avoid them'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-ANCHOR-01.md
+    sha256: ce2968ab3c4ae6234bdb5aff0d635795c0e96898d3bce1d2127cc48a78cb61b9
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/ANCHOR-RESULTS.md
+- id: ANCHOR-02
+  kind: test
+  status: result
+  note: 'anchors as sequences: rare ordered pairs lean toward the joints, short of significance'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-ANCHOR-02.md
+    sha256: 72297ea3e20226cb811cfea1217fd74d1b91729190261809fa62cc61864d8d75
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/ANCHOR-RESULTS.md
+- id: GTH-01
+  kind: instrument
+  status: failed
+  note: 'a Greek Thomas by rule: leave-one-saying-out recall 0.298, threshold 0.30'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-GTH-01.md
+    sha256: ac7f8ae30495757951b187a4d6f64e431529617eac96b2d07ee880f85a752911
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/GTH-RESULTS.md
+- id: GTH-02
+  kind: instrument
+  status: calibrated
+  note: 'Thomas''s own Greek-Coptic correspondences learned: recall 0.421; the text read by THO-01 to THO-03'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-GTH-02.md
+    sha256: 0e94abf3c32a61ed0ee72598b116fe919cad8243f33be31f414b38310b5db315
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/GTH-RESULTS.md
+- id: MAP-TS-01
+  kind: instrument
+  status: failed
+  note: 'Thomas and the scrolls against every text: neither calibrates'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-01.md
+    sha256: 9f1b8ce9312f4a44f1d285a5b1802bb66b625af72177371e5ea849997c8c1a44
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md
+- id: MAP-TS-02
+  kind: instrument
+  status: failed
+  note: 'the scrolls, statistic chosen out of sample: does not calibrate; the redeal null removed the signal'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-02.md
+    sha256: ee9b05934c4e3ac0518a6c975d4065dff21ae9e16c56bab76956c9e6062fdd86
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md
+- id: MAP-TS-03
+  kind: instrument
+  status: calibrated
+  note: 'the scrolls against every Greek text: 8 of 10 pesharim on their own books (sealed threshold 7); 88 of 108 biblical scrolls; layer TS3'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-03.md
+    sha256: 7b1200489fdc6f792c0167da701a911fc87cd1ffcbbd37151b4f9f0f7891a7fc
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md
+- id: THO-01
+  kind: instrument
+  status: failed
+  note: 'the Greek Thomas against every text: precise and nearly blind, 4 of 116 sayings link'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-THO-01.md
+    sha256: 89d82e458f6a3faab5a43a886740ad0d1d4457464cf92a3c8280970421ed1275
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md
+- id: THO-02
+  kind: instrument
+  status: calibrated
+  note: 'by weight and rank: 55 of 77 named loci in the top 100; the text map carried by the speech frame'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-THO-02.md
+    sha256: 17c3440189a8030a556c1b8ffcf25bd69d1c891034403aee07d4f887de9d1619
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md
+- id: THO-03
+  kind: instrument
+  status: calibrated
+  note: 'speech frame removed: 58 of 77 named loci in the top 100 (null 4.4% on the repaired Philo seat; 4.0% before), median rank 7; layer THO3;
+    Revelation stands at the entry line: 15 against 12.2 with every root (under the rule), 15 against 11.9 without the NT-derived roots (over
+    it); the first run, before the Philo repair, had them the other way round'
+  seal:
+    file: unfolding/notebook/work/ledger/configs/SEAL-THO-03.md
+    sha256: 09680064cb6b6f720d7d24789738c7e8160bcd9fb9cb86210fbaf33d087eae5d
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md
+- id: FRAME-01
+  kind: instrument
+  status: failed
+  note: 'a relation extractor by surface rules: failed acceptance on held-out NT books'
+  seal:
+    file: unfolding/notebook/work/ledger/frames/SEAL-FRAME-01.md
+    sha256: c7dd6a7b3f062b73afb83b70a5ea676761a0e31af245c4305a9316974771ada1
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md
+- id: FRAME-02
+  kind: instrument
+  status: failed
+  note: 'repaired after diagnosis: failed'
+  seal:
+    file: unfolding/notebook/work/ledger/frames/SEAL-FRAME-02.md
+    sha256: c70c90a302e2715f0ca9cb1bc8735962a3ff70ed76815bc7115609d5cd83d682
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md
+- id: FRAME-03
+  kind: instrument
+  status: failed
+  note: 'a learned tagger on MACULA: failed; MACULA''s frames are deep roles no surface extractor reaches'
+  seal:
+    file: unfolding/notebook/work/ledger/frames/SEAL-FRAME-03.md
+    sha256: 93004e4f5d2524441d03916cbd3d12c9974cd9a020a0b53f08cce5c5502941c5
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md
+- id: RA-CAL-01
+  kind: instrument
+  status: marked
+  note: 'the recognition arrow on pairs of known direction (Paralipomena and Josephus from Kingdoms; Daniel OG/Theodotion control): agreement
+    +0.10 at saturation'
+  seal:
+    file: unfolding/notebook/work/ledger/arrow/SEAL-RA-CAL-01.md
+    sha256: 408a971ffb1ce3aeff4ef7f38e264a570575a0af807de3a17d54c7696be02461
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/arrow/RA-CAL-01-RESULTS.md
+- id: RA-GR-01
+  kind: instrument
+  status: marked
+  note: 'the arrow on the whole Galatians-Revelation mapping (389 edges): decoy confound found'
+  seal:
+    file: unfolding/notebook/work/ledger/arrow/SEAL-RA-GR-01.md
+    sha256: 8072dc54dce6ec6433659b3e6eae4c7d71d1b21b68cea501daad2803b2ea5ec1
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/arrow/RA-GR-RESULTS.md
+- id: RA-GR-02
+  kind: instrument
+  status: marked
+  note: 'arm A rerun with matched decoys: agreement +0.054; recovery at hit@1 +0.18, unexplained'
+  seal:
+    file: unfolding/notebook/work/ledger/arrow/SEAL-RA-GR-02.md
+    sha256: f0c1ada08d795a5b6c074310836b2a3d73161b22008b975ce34bdf2734b0c9a1
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/arrow/RA-GR-RESULTS.md
+- id: RA-CTL-01
+  kind: control
+  status: marked
+  note: 'controls and randoms: Feist reciprocal pair, query side dominates; Josephus off the ceiling goes the wrong way; a random map reproduces
+    the agreement gap. The arrow is not calibrated'
+  seal:
+    file: unfolding/notebook/work/ledger/arrow/ctl/SEAL-RA-CTL-01.md
+    sha256: e648f71d54e7d29a4d2f51971efe3749afa85bfc5f78eb741291b8fd751bc28d
+    prefix_cited_in_record: true
+  results: unfolding/notebook/work/ledger/arrow/ctl/RA-CTL-01-RESULTS.md
+- id: RECOGNITION-ARROW-02
+  kind: control
+  status: marked
+  note: 'LABOR''s protocol (commit 789edb07), run here with twelve blind readers: Antioch from Thomas, 114 x 114; recovery about two-thirds both
+    ways; +0.03 in the known direction within the top 3'
+  protocol: unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/
+  results: unfolding/notebook/work/ledger/arrow/antioch/RA02-ANTIOCH-RESULTS.md
+- id: NOVEL-LOGIA-01
+  kind: control
+  status: result
+  note: 'LABOR''s request answered from the blind run: 10, 4 and 15 recovered (false negatives in the apparatus); off-number convergences Antioch
+    97 from Thomas 57/96, 57 from 109, 76 from 97'
+  protocol: unfolding/notebook/work/methods-notebook/chatgpt-originals/NOVEL-LOGIA-01-v0.1/
+  results: unfolding/notebook/work/ledger/arrow/antioch/NOVEL-LOGIA-READERS.md

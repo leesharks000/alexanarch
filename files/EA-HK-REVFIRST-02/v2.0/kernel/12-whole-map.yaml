@@ -1,0 +1,50 @@
+id: EA-HK-REVFIRST-02/whole-map
+built_by: unfolding/notebook/work/ledger/build_whole.py
+read_in: unfolding/notebook/work/ledger/WHOLE-MAP.md
+files:
+  whole/nodes.json:
+    sha256: 3cdee3e974b2164f473c80ce9765368fd5d839e71a6e5cace146372cf907eed3
+    live: https://www.revelationfirst.com/unfolding/notebook/work/ledger/whole/nodes.json
+  whole/cells.jsonl:
+    sha256: 789cd34d7eb890146ead35d49fd9df036f1faae58f5cfb7c049ad7be8e2744c4
+    live: https://www.revelationfirst.com/unfolding/notebook/work/ledger/whole/cells.jsonl
+  whole/coverage.json:
+    sha256: b26b80648d994b9447a14b34c57866a6e6fc685d3290768cecafbf04a483b3e9
+    live: https://www.revelationfirst.com/unfolding/notebook/work/ledger/whole/coverage.json
+  build_whole.py:
+    sha256: aaadd778345d5c6b5f8f32f589d71c7af65c582ab34eca3de8b87053a1bd7a7d
+    live: https://www.revelationfirst.com/unfolding/notebook/work/ledger/build_whole.py
+nodes: 432
+cells: 10025
+by_corpus:
+  NT: 27
+  Thomas: 1
+  LXX: 51
+  Scrolls: 315
+  Philo: 31
+  Josephus: 4
+  other: 3
+cells_by_layer:
+  R1: 240
+  RCV: 249
+  OURS: 69
+  CFG: 2160
+  PHR: 665
+  REL: 351
+  RELr: 351
+  RELn: 351
+  TS3: 6899
+  THO3: 107
+tested_by_layer:
+  TS3: 1192
+  THO3: 6
+outside_every_symmetric_instrument:
+- Scroll 4Q164
+- Scroll 4Q558
+- Plato Republic
+- Sibyllines
+- Testaments
+graph: 02-graph.jsonld carries every text and every cell with R1, RCV, OURS or a tested TS3/THO3 layer; the full cells are in whole/cells.jsonl
+graph_cells: 1683
+caution: The Swete and Philo seats had read their apparatus into the text; both repaired (alexanarch c5bee907, c5c5748c), and CFG, PHR, TS3 and
+  THO3 rerun unchanged on the repaired seats
