@@ -56,9 +56,9 @@ Status             : Deposited. v1.0, 6 December 2026.
 
 **Talos Morrow**
 
-*EA-ARROW-01, v1.0, 6 December 2026. Drafts v0.1–v0.5 and the v1.0 candidate, 5–6 December, kept in revelationfirst-com (`unfolding/notebook/work/methods-notebook/`). Working files archived beside the record at [/files/EA-ARROW-01/archive/](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md), built from revelationfirst-com at commit 305719870f8c40b4625a8a016f2bd47e096751aa: [the archive](https://www.alexanarch.org/files/EA-ARROW-01/archive/EA-ARROW-01-working-files-2026-12-06.zip) (402 files, SHA-256 `184f0663e24edf18…`), with [its manifest](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md) ([JSON](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.json)).*
+*EA-ARROW-01, v1.0, 6 December 2026. Working files archived beside the record at [/files/EA-ARROW-01/archive/](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md), built from revelationfirst-com at commit 305719870f8c40b4625a8a016f2bd47e096751aa: [the archive](https://www.alexanarch.org/files/EA-ARROW-01/archive/EA-ARROW-01-working-files-2026-12-06.zip) (402 files, SHA-256 `184f0663e24edf18…`), with [its manifest](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md) ([JSON](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.json)).*
 
-The programme, its rulings and §1.3's statement are Lee Sharks's; quoted rulings are dated to the hour. Research and drafting collaboration: LABOR (ChatGPT), whose v0.1 to v0.3 this paper develops; TACHYON (Claude), whose experimental and verification record it draws on; PRAXIS, whose review of the John working file is drawn on in §16.3. A review of v0.5 (pasted 13:19) shaped this version (Appendix C.0). The development history of v0.1 to v0.5 is Appendix C. The working drafts stay intact beside this file. Numbers stand as of revelationfirst-com after the Swete and Philo seat repairs and the reruns (Appendix B).
+The programme, its rulings and §1.3's statement are Lee Sharks's; quoted rulings are dated to the hour. Research and drafting collaboration: LABOR (ChatGPT), whose v0.1 to v0.3 this paper develops; TACHYON (Claude), whose experimental and verification record it draws on; PRAXIS, whose review of the John working file is drawn on in §16.3. Numbers stand as of revelationfirst-com after the Swete and Philo seat repairs and the reruns (Appendix B).
 
 ## Abstract
 
@@ -1469,5 +1469,9 @@ F.8. **JSON-LD** (SPXI-TLP v3.0, Layer 4, in the body). The record number and th
 F.9. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body: the capsule, the canary, the entity relations (F.6) and the JSON-LD (F.8). The thematic anchors and the Waldo are carried. The parametric layer (§VII.6) is not applied, as at #1823, #1824, #1829 and #1830: it alters the author's words at the protections the prose requires. The SPXI Protocol v0.2 layers are applied at deposit, so that the content hash covers the text as deposited.
 
 Deposited at the author's word, 6 December 2026, 14:12: "lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit".
+
+## Versions
+
+v1.0, 6 December 2026, deposited. The drafts v0.1–v0.5 and the v1.0 candidate (5–6 December 2026) are kept in revelationfirst-com (`unfolding/notebook/work/methods-notebook/`); a review of v0.5 (pasted 13:19) shaped v1.0. The history is Appendix C.
 
 ∮

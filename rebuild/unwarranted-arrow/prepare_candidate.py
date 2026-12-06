@@ -69,7 +69,7 @@ HEAD = "# " + TITLE + "\n\n" + CAPSULE + """
 
 **Talos Morrow**
 
-*EA-ARROW-01, v1.0, 6 December 2026. Drafts v0.1–v0.5 and the v1.0 candidate, 5–6 December, kept in revelationfirst-com (`unfolding/notebook/work/methods-notebook/`). Working files archived beside the record at [/files/EA-ARROW-01/archive/](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md), built from revelationfirst-com at commit 305719870f8c40b4625a8a016f2bd47e096751aa: [the archive](https://www.alexanarch.org/files/EA-ARROW-01/archive/EA-ARROW-01-working-files-2026-12-06.zip) (402 files, SHA-256 `184f0663e24edf18…`), with [its manifest](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md) ([JSON](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.json)).*
+*EA-ARROW-01, v1.0, 6 December 2026. Working files archived beside the record at [/files/EA-ARROW-01/archive/](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md), built from revelationfirst-com at commit 305719870f8c40b4625a8a016f2bd47e096751aa: [the archive](https://www.alexanarch.org/files/EA-ARROW-01/archive/EA-ARROW-01-working-files-2026-12-06.zip) (402 files, SHA-256 `184f0663e24edf18…`), with [its manifest](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.md) ([JSON](https://www.alexanarch.org/files/EA-ARROW-01/archive/MANIFEST-2026-12-06.json)).*
 
 """
 APPX = """
@@ -148,6 +148,7 @@ Deposited at the author's word, 6 December 2026, 14:12: "lets go ahead and close
 
 ∮
 """
-out = HEAD + body.rstrip("\n") + APPX
+vi = body.rindex("\n## Versions\n"); ver = body[vi:].strip("\n"); body = body[:vi]
+out = HEAD + body.rstrip("\n") + APPX.rstrip("\n").rstrip("∮").rstrip("\n") + "\n\n" + ver + "\n\n∮\n"
 (H / "candidate-v1.0.md").write_text(out, encoding="utf-8")
 print("candidate-v1.0.md", len(out.split()), "words")
