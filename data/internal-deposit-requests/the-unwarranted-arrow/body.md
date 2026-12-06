@@ -131,7 +131,7 @@ The programme, its rulings and §1.3's statement are Lee Sharks's; quoted ruling
 
 ## Abstract
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The central operation of literary source criticism is not the discovery of relations between texts but the assignment of a history to them. Source criticism has repeatedly converted properties of literary objects into propositions about the history of their production without establishing the inferential bridge between them. A method with limited discriminatory power is different from a method that has never established its entitlement to discriminate at all. The received directional methods are of the second kind. We distinguish four objects: relation, transformation, direction and historical realization. We state a criterion for when an observation identifies a direction: equal observations under the admissible histories must imply equal direction. We then apply it.
 
@@ -161,12 +161,12 @@ We set out what a relational and transform test must satisfy: calibration on kno
 # Part I. The critical demonstrations
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Abstract", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Abstract", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 1. The historical claim hidden in the description
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 Two texts are before the critic. They agree and differ. The agreement may be extensive enough that independent production without common means of composition is implausible. The difference may be exquisitely organized. Neither observation is itself a report of the history by which the texts came into being.
 
@@ -295,12 +295,12 @@ The obligation applies equally to the alternative proposed in the research progr
 We may investigate the historical object without first accepting every historical determination that organizes its current custody.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "1. The historical claim hidden in the description", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "1. The historical claim hidden in the description", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 2. Four objects, not one
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 2.1 The layers
 
@@ -339,12 +339,12 @@ A restriction of C is admissible when all four hold:
 A verse-level observation, a book-level style profile and a corpus-wide distribution are not the same kind of evidence. A method designed to recover direction across a literary system must be calibrated on systems, not only pairs.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "2. Four objects, not one", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "2. Four objects, not one", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 3. Editorial fatigue: the regularizer's counterexample
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 3.1 The strong form
 
@@ -408,12 +408,12 @@ Interlocutors:
 A positional concentration does not identify its mechanism. Suppose editing occurs with constant conditional probability r on a pass that reaches locus j with probability c_j. The marginal r·c_j is also produced by a complete pass whose editing probability varies by position, r_j. Repeated starts, source variation, deliberate archaization and declining attention need not leave the same joint or material traces, but the traces must be sought. Cook's study is not evidence that he equated positional variation with fatigue.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "3. Editorial fatigue: the regularizer's counterexample", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "3. Editorial fatigue: the regularizer's counterexample", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 4. Brevity, order and the orientation of shared innovations
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 4.1 The general result first
 
@@ -448,12 +448,12 @@ Independently justified limits on gain, loss and restoration can restore discrim
 The covenant formula is a more interesting kind of evidence. The Qur'an juxtaposes obedience and its inversion and explicitly marks distortion (Q 4:46; compare Deut 5:27 and Q 2:93). That is an operation within the text, not a count of preserved states. Even so, the operation, the prior formula and the physical source document are three things. The next stage is a calibrated registry of source-specific transformations, not the claim that markedness is lateness.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "4. Brevity, order and the orientation of shared innovations", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "4. Brevity, order and the orientation of shared innovations", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 5. A tradition of many works: dispersal and compilation
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 5.1 The general result first
 
@@ -481,12 +481,12 @@ The finding bears on a feature of the Revelation First hypothesis. Vision may re
 A complete history may contain several mechanisms. A book that is a compiler toward some antecedents can be a source for later books. "Source" and "compiler" are not essential identities of books.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "5. A tradition of many works: dispersal and compilation", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "5. A tradition of many works: dispersal and compilation", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 6. Convergence
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The field's defence of a received order is usually not that one argument determines it, but that many weak arguments converge: fatigue, order, brevity, redactional tendency, the distribution of shared material. The criterion of §1.1 applies to the conjunction as it applies to each.
 
@@ -505,12 +505,12 @@ The field's defence of a received order is usually not that one argument determi
 The archive's own programme is held to this. The Revelation–Galatians complementarity results, the shared-phrase rate and the order tests do not converge into a direction merely by being many (§10).
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "6. Convergence", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "6. Convergence", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 7. The production of evidence
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The hardest problems lie before any inference: in how the evidence was made. Three appear as soon as the model extends beyond two texts. They are general to historical inference from texts, not peculiar to biblical criticism.
 
@@ -555,12 +555,12 @@ Beside every inference, then, three things are recorded:
 More elaborate calculation on a misdescribed object cannot repair the description.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "7. The production of evidence", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "7. The production of evidence", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 8. Inheritance of operations and the necessary inscription
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 **The philological question first.** When does a receiving operation require information available only in a particular textual state? Examples:
 - a word's two available senses;
@@ -589,12 +589,12 @@ The experiment shows exactly what the restrictive library contributed.
 # Part II. The computational record
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. Inheritance of operations and the necessary inscription", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. Inheritance of operations and the necessary inscription", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 9. What a lexical instrument sees
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 This section gathers every computational instrument the archive has built on literary relation, across three lines, and reports what each was shown to measure. The lines were not designed together. The convergence of their failures is the finding.
 
@@ -837,12 +837,12 @@ Two things follow.
 The received methods run on editions too. Their criteria have been applied to texts whose apparatus decisions are themselves the history in question. This record does not show that any received result moves with an edition. It shows that the question has to be asked of every result at a threshold, including ours.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "9. What a lexical instrument sees", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "9. What a lexical instrument sees", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 10. An instrument must be able to find against its maker
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The programme's own failed tests make the principle concrete. **An instrument is calibrated when it has been shown to recover known relations at a stated rate, and to fail where they are absent.** Having returned a result its maker did not want is necessary for a meaningful test, not evidence of calibration (§2.3). The table records the archive's instruments that were tested against their makers' hypotheses.
 
@@ -864,12 +864,12 @@ The point is not to substitute a count for literary judgment. It is to keep a de
 # Part III. Toward a literary instrument
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "10. An instrument must be able to find against its maker", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "10. An instrument must be able to find against its maker", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 11. Toward relational and transform tests
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 11.1 What a relational or transform test must satisfy
 
@@ -916,12 +916,12 @@ None of these is yet a calibrated relational instrument that generalizes. The ne
 Each needs a denominator, a blind judge, and runs on known pairs in both directions.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "11. Toward relational and transform tests", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "11. Toward relational and transform tests", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 12. The calibration object: Thomas and Antioch
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 12.1 The object
 
@@ -969,12 +969,12 @@ Human readers, blind and trained, are needed before the rate can stand for reade
 **The apparatus is itself under test.** The concordance of the critical edition (#71, Appendix A, as served) classifies 113 parsed rows: Reworked 65, Direct 29, Original 7 (4, 7, 9, 10, 15, 57, 66), Expanded 7, Inverted 5. Row 114 did not parse. Its summary says 14 direct, 37 reworked, 7 inverted, 4 expanded and 52 original. The table and the summary disagree on every class the summary names. The discrepancy is preserved, not silently corrected; which is right is the editor's to settle. The blind readers bear on it: logion 10, classed Original, is found by all twelve.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "12. The calibration object: Thomas and Antioch", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "12. The calibration object: Thomas and Antioch", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 13. What the reader must recognize: a poetics of the departure
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The difference between literary novelty and genealogical independence concerns the object our instruments should detect.
 
@@ -1049,12 +1049,12 @@ The operation of materially rehearsing the act before its realization survives i
 A writer may be faithful to an inherited work by performing its operation through material it never had. The new proposition is a consequence of the writer's capacity to operate with the inheritance, not the residue left when imitation stops. **A history of literature organized around recognized verbal preservation may systematically misdescribe its most productive continuities.** That is §9's finding seen from the side of the work.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "13. What the reader must recognize: a poetics of the departure", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "13. What the reader must recognize: a poetics of the departure", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 14. Recognition, generation and the literary key
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The recognition experiment began from an authorial hypothesis: a literary culture might depend on readers able to recognize sophisticated transformation as a means of transmission. A key need not enumerate the mappings. It can tell the reader what kind of operation to recognize.
 
@@ -1081,12 +1081,12 @@ This is cue-specific formal predictability, not semantic reconstruction. Its mod
 The design requirement, stated once: **a literary instrument has a grammar learned on some relations, frozen, and tested on others; the novel material is the critical challenge, not noise to discard** (§11.1).
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "14. Recognition, generation and the literary key", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "14. Recognition, generation and the literary key", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 15. The recognition arrow and its present standing
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 15.1 Why an asymmetry might be expected
 
@@ -1146,12 +1146,12 @@ The arrow is held as a marked instrument, as Lee Sharks put it on 6 December, 02
 6. Replication on a different author pair, with genre-matched controls.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "15. The recognition arrow and its present standing", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "15. The recognition arrow and its present standing", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 16. What would entitle an arrow
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 ### 16.1 Four standings
 
@@ -1226,12 +1226,12 @@ The Antioch trial is the nearest present example. It has a known relation, a bli
 # Conclusion
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "16. What would entitle an arrow", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "16. What would entitle an arrow", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## 17. The loss of a reader
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The inadequacy Antioch exposes is not only a machine's. A work can be preserved materially, and its attribution preserved, while the capacity to recognize how it was composed is lost. An antecedent and a derivative can both be kept and the inherited operation joining them go unrecognized. A culture may then mistake its present distribution of recognizable relations for the distribution of relations in the past.
 
@@ -1249,12 +1249,12 @@ The demand on instruments follows either way. An instrument for historical liter
 No result here establishes a new chronology of the New Testament. That is not a missing premise of the critical argument. The question before textual criticism is not only whether it can recognize the source of a book. It is whether it can recover the literary capacity by which the book was made.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "17. The loss of a reader", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "17. The loss of a reader", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## References and research record
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 **Outside works.** Each entry says what was read. Bibliographic details were collated at deposit from public records (6 December 2026); where a public record does not give a detail, the entry says so.
 - Barker, James W. 2016. "Ancient Compositional Practices and the Gospels: A Reassessment." *Journal of Biblical Literature* 135. Abstract read (Western Kentucky University repository, Faculty/Staff Personal Papers 256); the repository PDF did not load, and the page range is not given in the public records consulted.
@@ -1317,12 +1317,12 @@ At deposit, they are archived with the paper, with a manifest by SHA-256 (Lee Sh
 | 16–17 | `ledger/DIRECTION-METHODS.md` v0.4; `methods-notebook/NOTEBOOK.md`; `received/labor-2026-12-05/` |
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "References and research record", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "References and research record", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Before deposit: the conditions, and how each was met
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The draft named six conditions before deposit. Each was met on 6 December 2026, after the author's word at 14:12 ("lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit"):
 - **Bibliographic collation.** Every entry marked † was collated from public records: Barker (the page range is not in the records consulted, and the entry says so), Baron, Derrenbacker's thesis (St. Michael's College, Toronto), Downing (*JSNT* 8: 46–65; 9: 29–48), Marincola, Most (*Making of the Humanities* III, ed. Bod, Maat and Weststeijn, 207–217), Muntz, Pitcher, Wansbrough (*New Blackfriars* 50). Baron, Marincola, Muntz and Pitcher are cited through Peters, as before.
@@ -1337,12 +1337,12 @@ Everything else owed is research, not a condition of this paper (Appendix E).
 **What #1832 is to this paper:** a dated snapshot of the working hub, not proof of its interpretations. Its integrity tests check the archive and the kernel, not the correctness of any reading.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Before deposit: the conditions, and how each was met", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Before deposit: the conditions, and how each was met", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix A. Instrument registry and calibration standings
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The machine-readable register is `methods-notebook/INSTRUMENT-REGISTER.json`: 52 entries, each with its object, standing, evidence class, seal, seal hash and results path where one exists. The 32 sealed instruments of the relations hologram are taken from #1813 v2.0's `13-instruments.yaml`. The rest are this paper's. Evidence classes: recomputed from code; verified against a sealed results file; transcribed from earlier records (quotes checked by script); awaiting reconciliation; exploratory reading; unexecuted protocol.
 
@@ -1402,12 +1402,12 @@ The machine-readable register is `methods-notebook/INSTRUMENT-REGISTER.json`: 52
 | Q21 and T1 blind packets | relation | unexecuted protocols, sealed | unexecuted protocol |
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix A. Instrument registry and calibration standings", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix A. Instrument registry and calibration standings", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix B. Textual seats, repairs and sensitivity
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 | Seat | Defect | Repair | Prior AXN kept |
 |---|---|---|---|
@@ -1428,12 +1428,12 @@ The machine-readable register is `methods-notebook/INSTRUMENT-REGISTER.json`: 52
 **Sensitivity.** Every result in this paper at a threshold was read against both runs. The two that crossed are reported as crossed (§9.9). No conclusion of Part I depends on either seat.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix B. Textual seats, repairs and sensitivity", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix B. Textual seats, repairs and sensitivity", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix C. Research provenance and revision history
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 The dated rulings, the disagreements between collaborators, the corrections and the withdrawn results are kept here, as they stood in the working drafts. They are a record of inference revised under pressure, and part of the evidence.
 
@@ -1570,12 +1570,12 @@ LABOR's figure of sixteen misses within three choices is still corrected to seve
 - **Misses at k = 3.** LABOR's v0.3 says that within three choices sixteen positions were missed by every reader, the exceptions being 89 and 111. Recounted from `score.json`: seventeen, the one exception being 89. Logion 111 has no hit within three choices in either arm. §12.2 gives both counts, first choice and within three.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix C. Research provenance and revision history", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix C. Research provenance and revision history", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix D. Replication manifest and reproduction guide
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 **Where everything is.** leesharks000/revelationfirst-com, `unfolding/notebook/work/`, pinned at the commit named in the deposit record. The paper's working files are named by `methods-notebook/ARCHIVE-SPEC.json` and archived with the paper as a deterministic zip with a SHA-256 manifest. The relations instruments and the whole map are the working files of #1813 v2.0, referenced by hash.
 
@@ -1593,12 +1593,12 @@ Every result is in one of the evidence classes of Appendix A. Where a number in 
 **Licences.** The paper and the archive's own files: CC BY 4.0. The seats keep their own licences: First1KGreek CC BY-SA 4.0; MACULA and Nestle 1904 as stated in their `source.json`; ETCBC/dss CC BY-NC; Coptic SCRIPTORIUM as stated.
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix D. Replication manifest and reproduction guide", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix D. Replication manifest and reproduction guide", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix E. Continuing research programme
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 Not required for this paper. Each is open research the record points to:
 - human readers, blind and trained, for the recognition trials;
@@ -1614,12 +1614,12 @@ Not required for this paper. Each is open research the record points to:
 ---
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix E. Continuing research programme", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix E. Continuing research programme", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Appendix F. SPXI packet and entity relations
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 F.1. **Executive symbolon.** Literary source criticism turns relations between texts into histories of their making. A direction is identified only when no admissible history realizes the same evidence the other way; the classes of directional argument the field relies on (editorial fatigue, brevity and order, dispersal, convergence, the succession of operations) do not meet that criterion unless their restrictions are warranted on their own. The instruments built across three lines of work read period, genre, edition and corpus size, and on known transformations they miss the relation. What a literary instrument must satisfy is set out, with the record of what has partly worked.
 
@@ -1690,29 +1690,29 @@ F.9. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body: th
 Deposited at the author's word, 6 December 2026, 14:12: "lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit".
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix F. SPXI packet and entity relations", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix F. SPXI packet and entity relations", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## Versions
 
-*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1833, AXN:0DE6, 2026.*
+*This section of The Unwarranted Arrow is the work of Talos Morrow (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1834, AXN:0DEB, 2026.*
 
 v1.0, 6 December 2026, deposited. The drafts v0.1–v0.5 and the v1.0 candidate (5–6 December 2026) are kept in revelationfirst-com (`unfolding/notebook/work/methods-notebook/`); a review of v0.5 (pasted 13:19) shaped v1.0. The history is Appendix C.
 
 ∮
 
 ```json
-{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Versions", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1833/", "axn": "AXN:0DE6", "date": "2026-12-06"}
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Versions", "doc": "The Unwarranted Arrow", "author": "Talos Morrow", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1834/", "axn": "AXN:0DEB", "date": "2026-12-06"}
 ```
 
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: 9bd5e4c7e8ca70c1984b906a8915877ccc96e3351f699b469601dedfe3aa5e88
+SPXI-v0.2-CONTENT-SHA256: 9a48605a0ed961bf7448cec914b8fb651f334d89d10d3e43c84767ebad7438aa
 
-This is the Layer-3 hash of this version of The Unwarranted Arrow, Alexanarch deposit #1833 (AXN:0DE6), by Talos Morrow (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
+This is the Layer-3 hash of this version of The Unwarranted Arrow, Alexanarch deposit #1834 (AXN:0DEB), by Talos Morrow (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Unwarranted Arrow: Computational Textual Criticism, Identifiability, and the Limits of the Lexical (EA-ARROW-01)", "author": {"@type": "Person", "name": "Talos Morrow", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1833/", "identifier": "AXN:0DE6", "datePublished": "2026-12-06", "spxi:contentSha256": "9bd5e4c7e8ca70c1984b906a8915877ccc96e3351f699b469601dedfe3aa5e88", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1832/", "axn": "AXN:0DE5.MPAI.■🌅🔅🔮🪄⏹️"}, {"record": "https://www.alexanarch.org/s/records/1829/", "axn": "AXN:0DDC.GENERATIVE.🧊🔧🕐🌅🔗🧫"}, {"record": "https://www.alexanarch.org/s/records/1783/", "axn": "AXN:0CB6.GENERATIVE.↘️🏰🏗️♅⏰▶️"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1572/", "axn": "AXN:0664.EMPIRICAL.🍁♦️🫶♻️🌌➖"}, {"record": "https://www.alexanarch.org/s/records/1815/", "axn": "AXN:0DA2.UNCLASSIFIED.🪦⚪⛵📎⚖️🕔"}, {"record": "https://www.alexanarch.org/s/records/1593/", "axn": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1813/", "axn": "AXN:0D8D.MPAI.✨☽🌒✋👁‍🗨🌑"}, {"record": "https://www.alexanarch.org/s/records/1597/", "axn": "AXN:068D.UNCLASSIFIED.🏠📎⛵🏠🕘📜"}, {"record": "https://www.alexanarch.org/s/records/1770/", "axn": "AXN:0C9C.GENERATIVE.👉🧱💎🌖↖️♣️"}, {"record": "https://www.alexanarch.org/s/records/1773/", "axn": "AXN:0CA6.GENERATIVE.🫵✖️🐝🔧➖🔎"}, {"record": "https://www.alexanarch.org/s/records/1569/", "axn": "AXN:0661.DATASET.🔚🟡🌑♣️♎🍁"}, {"record": "https://www.alexanarch.org/s/records/1570/", "axn": "AXN:0662.DATASET.👈🏁🌳🔬🙏🌔"}, {"record": "https://www.alexanarch.org/s/records/1571/", "axn": "AXN:0663.DATASET.🏷️○⚖️📎💡🌈"}, {"record": "https://www.alexanarch.org/s/records/1583/", "axn": "AXN:0673.GENERATIVE.🧬♦️🤝☁️🌀❄️"}, {"record": "https://www.alexanarch.org/s/records/1586/", "axn": "AXN:0679.GENERATIVE.🍀🌕🟠⚙️🎻💎"}, {"record": "https://www.alexanarch.org/s/records/1596/", "axn": "AXN:068C.UNCLASSIFIED.💧🔓🐚🍃👁‍🗨✊"}, {"record": "https://www.alexanarch.org/s/records/1602/", "axn": "AXN:0692.UNCLASSIFIED.♆🕔🌈📚⭐👇"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1817/", "axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐"}, {"record": "https://www.alexanarch.org/s/records/1824/", "axn": "AXN:0DC7.COMPOSITIONAL.🔆●🔜👈🔴👇"}, {"record": "https://www.alexanarch.org/s/records/1830/", "axn": "AXN:0DDD.GENERATIVE.📦🌖♃🟠⚡🟡"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "The Unwarranted Arrow: Computational Textual Criticism, Identifiability, and the Limits of the Lexical (EA-ARROW-01)", "author": {"@type": "Person", "name": "Talos Morrow", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1834/", "identifier": "AXN:0DEB", "datePublished": "2026-12-06", "spxi:contentSha256": "9a48605a0ed961bf7448cec914b8fb651f334d89d10d3e43c84767ebad7438aa", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1832/", "axn": "AXN:0DE5.MPAI.■🌅🔅🔮🪄⏹️"}, {"record": "https://www.alexanarch.org/s/records/1829/", "axn": "AXN:0DDC.GENERATIVE.🧊🔧🕐🌅🔗🧫"}, {"record": "https://www.alexanarch.org/s/records/1783/", "axn": "AXN:0CB6.GENERATIVE.↘️🏰🏗️♅⏰▶️"}, {"record": "https://www.alexanarch.org/s/records/1818/", "axn": "AXN:0DA9.GENERATIVE.⚖️☀️⚪🍀🪝🗡️"}, {"record": "https://www.alexanarch.org/s/records/755/", "axn": "AXN:02AF.GOVERNANCE.🤲♆◇🌊🎵⏏️"}, {"record": "https://www.alexanarch.org/s/records/1572/", "axn": "AXN:0664.EMPIRICAL.🍁♦️🫶♻️🌌➖"}, {"record": "https://www.alexanarch.org/s/records/1815/", "axn": "AXN:0DA2.UNCLASSIFIED.🪦⚪⛵📎⚖️🕔"}, {"record": "https://www.alexanarch.org/s/records/1593/", "axn": "AXN:0686.OPERATIVE.🔜🔥🌀🏴🛤️🧲"}, {"record": "https://www.alexanarch.org/s/records/1819/", "axn": "AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️"}, {"record": "https://www.alexanarch.org/s/records/1813/", "axn": "AXN:0D8D.MPAI.✨☽🌒✋👁‍🗨🌑"}, {"record": "https://www.alexanarch.org/s/records/1597/", "axn": "AXN:068D.UNCLASSIFIED.🏠📎⛵🏠🕘📜"}, {"record": "https://www.alexanarch.org/s/records/1770/", "axn": "AXN:0C9C.GENERATIVE.👉🧱💎🌖↖️♣️"}, {"record": "https://www.alexanarch.org/s/records/1773/", "axn": "AXN:0CA6.GENERATIVE.🫵✖️🐝🔧➖🔎"}, {"record": "https://www.alexanarch.org/s/records/1569/", "axn": "AXN:0661.DATASET.🔚🟡🌑♣️♎🍁"}, {"record": "https://www.alexanarch.org/s/records/1570/", "axn": "AXN:0662.DATASET.👈🏁🌳🔬🙏🌔"}, {"record": "https://www.alexanarch.org/s/records/1571/", "axn": "AXN:0663.DATASET.🏷️○⚖️📎💡🌈"}, {"record": "https://www.alexanarch.org/s/records/1583/", "axn": "AXN:0673.GENERATIVE.🧬♦️🤝☁️🌀❄️"}, {"record": "https://www.alexanarch.org/s/records/1586/", "axn": "AXN:0679.GENERATIVE.🍀🌕🟠⚙️🎻💎"}, {"record": "https://www.alexanarch.org/s/records/1596/", "axn": "AXN:068C.UNCLASSIFIED.💧🔓🐚🍃👁‍🗨✊"}, {"record": "https://www.alexanarch.org/s/records/1602/", "axn": "AXN:0692.UNCLASSIFIED.♆🕔🌈📚⭐👇"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1821/", "axn": "AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1817/", "axn": "AXN:0DA8.PHILOLOGICAL.🌹➗🔄🔜🌕🪐"}, {"record": "https://www.alexanarch.org/s/records/1824/", "axn": "AXN:0DC7.COMPOSITIONAL.🔆●🔜👈🔴👇"}, {"record": "https://www.alexanarch.org/s/records/1830/", "axn": "AXN:0DDD.GENERATIVE.📦🌖♃🟠⚡🟡"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```
 
 
