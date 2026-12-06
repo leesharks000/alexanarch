@@ -1,6 +1,6 @@
 """Issue body and session packet for the deposit of The Johannine Aperture (Lee Sharks; EA-REVFIRST-JOHN-01), with the SPXI Protocol v0.2 (#755)
 treatment applied by scripts/spxi_v02_treat.py before mint. The author's word, 2026-12-06 14:41: "big pass. then lets spxi treat and deposit".
-Minted after #1833 (The Unwarranted Arrow) is live (the capability gate).
+Minted as #1833, after #1832 is live (the capability gate); The Unwarranted Arrow follows as #1834, the sequence capstone (author, 2026-12-06 16:04: "john should go before the arrow with methods as the sequence capstone").
     python3 rebuild/johannine-aperture/prepare_candidate.py
     python3 rebuild/johannine-aperture/make_deposit.py <number> <hex>
     python3 scripts/deposit_pipeline.py --issue-body data/internal-deposit-requests/the-johannine-aperture/body.md --issue-number 0 --family GENERATIVE --no-push

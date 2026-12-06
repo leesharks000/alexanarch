@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 623,
- "with_atom_set": 619,
+ "count": 624,
+ "with_atom_set": 620,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -201964,6 +201964,275 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-06",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-06"
+  },
+  {
+   "id": "TGT-dep-1833-the-johannine-aperture",
+   "name": "The Johannine Aperture: How to Write the Gospel of John from Revelation (EA-REVFIRST-JOHN-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Construction paper; generative grammar': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1833,
+     "title_quote": "The Johannine Aperture: How to Write the Gospel of John from Revelation (EA-REVFIRST-JOHN-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Johannine Aperture",
+      "The Johannine Aperture: How to Write the Gospel of John from Revelation (EA-REVFIRST-JOHN-01)",
+      "EA-REVFIRST-JOHN-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Johannine Aperture: How to Write the Gospel of John from Revelation (EA-REVFIRST-JOHN-01)",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-06",
+      "6 December 2026",
+      "December 6, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-06",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A row fails if its loci, read in the seat, do not carry the members it names; the flicker as directional fails if a sealed reader, not told the hypothesis, finds the Gospel's narrative to presuppose only a genre difference and not Revelation's configuration (V.5); the position fails if a member classed Synoptic-required is generated from Revelation, Thomas or a layer by a stated operator, or if John's marked corrections are shown to hold objects Revelation holds.",
+     "evidence": [
+      {
+       "record_quote": "A row fails if its loci, read in the seat, do not carry the members it names; the flicker as directional fails if a sealed reader, not told the hypothesis, finds the Gospel's narrative to presuppose only a genre difference and not Revelation's configuration",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Construction paper; generative grammar",
+     "evidence": [
+      {
+       "record_quote": "Construction paper; generative grammar",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1832",
+      "The New Testament and Its Extended Literature",
+      "#1813",
+      "Revelation to the New Testament",
+      "#1217",
+      "Revelation First",
+      "#1216",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1823",
+      "Erasing the Reader",
+      "#1821",
+      "Be Passersby",
+      "#1830",
+      "What If the Synoptic Problem Is Completely Made Up? A Thought Experiment",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "How to Write Matthew from Revelation (#1812), The New Testament and Its Extended Literature (#1832), Revelation to the New Testament (#1813), Revelation First (#1217), Revelation First (#1216), And the Last Shall Be First (#1755), Erasing the Reader (#1823), Be Passersby (#1821), What If the Synoptic Problem Is Completely Made Up? A Thought Experiment (#1830), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "#1832",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "#1813",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "#1217",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "#1216",
+       "locus": "data/registry.json #1833"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1833",
+      "AXN:0DEA",
+      "deposit 1833",
+      "0DEA"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DEA.GENERATIVE.⚫🧭💡💥🏰☿",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1833"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1833 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-06",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-06"
   }
  ],
  "entity_pass": {
@@ -202549,6 +202818,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1832-the-new-testament-and-its-extended-literature"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-06",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1833-the-johannine-aperture"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
