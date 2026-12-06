@@ -1,0 +1,185 @@
+id: EA-HK-REVFIRST-02/questions
+rule: each line of research names its instrument, what to read first, and the result that would advance or retreat the map
+questions:
+- id: Q1-inverse
+  question: Can the inverse rule (parable to saying; epistle to letter) be written, sealed and run with cuts?
+  bears_on:
+  - rel:q-thief
+  - rel:mt-*
+  instrument: a pack on the model of the labourers pack, direction reversed
+  read_first:
+  - the paper I.6, VII
+  - 1735
+  advances: the inverse fails to place the sayings in the letters, each fitted to its assembly
+  retreats: the inverse yields the sayings where they stand
+- id: Q2-control-source
+  question: Does the same procedure, run from another source of like length, reach as much of Matthew?
+  bears_on:
+  - rel:mt-*
+  instrument: T_Μ with the source swapped (1 Enoch; Daniel with Ezekiel 40-48)
+  read_first:
+  - the paper XIV.1
+  advances: reach well below 305 verses
+  retreats: like reach
+- id: Q3-clustering
+  question: Do Philo's places cluster by treatise more than chance?
+  bears_on:
+  - rel:layer-*
+  instrument: a permutation control over Philo's sections
+  read_first:
+  - 1758
+  - the paper XIV.5c
+  advances: clustering beyond the control
+  retreats: no clustering
+- id: Q4-luke
+  question: What transform takes Revelation to Luke, and does Matthew's carry over?
+  bears_on:
+  - rel:plan-luke
+  instrument: T_Μ applied to Luke; the ledger rebuilt
+  read_first:
+  - the notebook 2AT
+  advances: rules shared with a stated difference
+  retreats: no rule carries
+- id: Q5-john
+  question: Do the seven plagues reverse into John's signs under a stated rule?
+  bears_on:
+  - rel:plan-john
+  instrument: a sealed pack per sign
+  read_first:
+  - the notebook
+  advances: signs produced from plagues and the rule
+  retreats: no sign produced
+- id: Q6-seven-in-seven
+  question: Does the Pauline seven-church formation transform Revelation's seven, and do the named epistolary positions map to it?
+  bears_on:
+  - rel:plan-seven-in-seven
+  - rel:letter-*
+  instrument: the letters slate extended; the Muratorian order as testimony
+  read_first:
+  - 1735
+  - 1415
+  advances: a mapping with stated residue for each position
+  retreats: positions that fit no letter
+- id: Q7-mark
+  question: What of the 458 verses Matthew shares with Mark does Revelation reach, and by what rule?
+  bears_on:
+  - rel:plan-mark
+  instrument: the ledger restricted to shared verses; a synopsis in seat
+  read_first:
+  - the paper XIV.1a
+  advances: a rule for the sea stories and the passion shared
+  retreats: reach stays at 100
+- id: Q9-scripture-index
+  question: Do the scripture counts hold on a published index of quotations and allusions and a lemmatized Septuagint?
+  bears_on:
+  - rel:scripture
+  instrument: the counts of the notebook 2BG-2BI rerun on lists not made from memory
+  read_first:
+  - the paper S.7, XIV.5e
+  advances: the enrichment at tacit scripture holds; the order nulls hold
+  retreats: the enrichment falls to the base rate
+- id: Q10-sense-blind
+  question: Read in each direction, does a row keep the source's judgment, and what does the receiving passage do with it?
+  bears_on:
+  - rel:fail-direction-count
+  - rel:mt-*
+  instrument: each row coded for event, judgment and function in both directions by a reader who does not know the thesis
+  read_first:
+  - the paper S.3, S.8, XIV.7
+  - the notebook 2BI.3
+  advances: an asymmetry the blind coder finds
+  retreats: none found
+- id: Q11-heldout
+  question: Does a frozen grammar, with a stated law, reach the unsearched verses of Matthew 11-12?
+  bears_on:
+  - rel:plan-heldout
+  instrument: T_Μ frozen and run on the block; the two fixed measures of the notebook 2BB rerun
+  read_first:
+  - the notebook 2BB.4, 2BF
+  advances: reach in the block like the reach elsewhere
+  retreats: the block stays near its present 20 of 80
+- id: Q8-reading
+  question: What do Vos (1965) and Bauckham (1977, 1983) say in full of each saying the ledger keeps?
+  bears_on:
+  - rel:q-thief
+  - rel:q-confession
+  instrument: the works themselves
+  read_first:
+  - the paper I.6 and Works cited
+  advances: their lists contain the rows kept under M1
+  retreats: their lists show sayings the ledger cannot place
+- id: Q12-repaired-seat
+  question: Do CFG-02 and PHR-02 stand when rerun on the repaired Septuagint and Philo seats?
+  instrument: 'answered 6 December: CFG-02 and PHR-02 rerun unchanged on the repaired seats (alexanarch c5bee907, c5c5748c); NT partners and the
+    main results hold (CFG-02-RESULTS and PHR-02-RESULTS, appended sections). Still owed: the same reruns under new seals, and cfg04-score regenerated'
+  read_first:
+  - unfolding/notebook/work/ledger/WHOLE-MAP.md
+  advances: the Septuagint cells keep their partners
+  retreats: partners that were apparatus
+- id: Q13-own-null
+  question: Which cells stand against a null of their own size in every layer?
+  instrument: one per-pair null across layers
+  read_first:
+  - unfolding/notebook/work/ledger/WHOLE-MAP.md
+  advances: the small-letter ratios and the unread Acts relations stand as tested
+  retreats: they fall to size
+- id: Q14-arrow-range
+  question: Does the recognition arrow agree with known direction across a further range of texts?
+  instrument: the arrow on new known pairs off the ceiling, with reciprocal and random controls
+  read_first:
+  - unfolding/notebook/work/ledger/arrow/ctl/RA-CTL-01-RESULTS.md
+  advances: a consistent sign on known pairs, absent on randoms
+  retreats: the sign stays inconsistent
+- id: Q15-mapping-side
+  question: Does the Galatians-Revelation recovery gap follow the side the mapping was read from?
+  instrument: an independent mapping drawn from the Revelation side, blind to the generation, run both ways
+  read_first:
+  - unfolding/notebook/work/ledger/arrow/ctl/RA-CTL-01-RESULTS.md
+  advances: the gap persists under the independent mapping
+  retreats: the gap follows the side of reading
+- id: Q16-ts3-places
+  question: What do the strongest scroll-NT pairs hold verse by verse?
+  instrument: reading of the verse-line links behind TS3
+  read_first:
+  - unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md
+  advances: 4Q225 with Romans 4 and Galatians 3, 4Q521 with Galatians, the Sabbath Songs with Revelation read as transforms
+  retreats: shared scripture only
+- id: Q17-thomas-revelation
+  question: What do the Revelation units in Thomas sayings' top fives hold?
+  instrument: reading of Th 1, 2, 16, 19, 85, 96, 108 against Rev 9:6, 12:8, 2:16, 22:14, 5:12, 13:9, 14:5
+  read_first:
+  - unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md
+  advances: content relations beyond the frame
+  retreats: common vocabulary
+- id: Q18-antioch-convergences
+  question: What do the off-number convergences of the blind Antioch run hold?
+  instrument: reading of Antioch 97 with Thomas 57 and 96; 57 with 109; 76 with 97
+  read_first:
+  - unfolding/notebook/work/ledger/arrow/antioch/NOVEL-LOGIA-READERS.md
+  advances: transforms the apparatus did not number
+  retreats: reader error
+- id: Q19-pseudepigrapha
+  question: Where do the Testaments and the Sibyllines stand when read against every text?
+  instrument: CFG and PHR on their Greek seats
+  read_first:
+  - unfolding/notebook/work/ledger/WHOLE-MAP.md
+  advances: partners found symmetrically
+  retreats: nothing above expectation
+- id: Q21-john-frames
+  question: What carries the frame excess between Revelation and John (514 observed against 173 expected, mostly EXCHANGE; RELn 203 against 121.0),
+    the largest partner of Revelation at frame grain, and what relation does the shared name carry, which the within-book null cannot test (REL-02-RESULTS
+    4.4; JOHN-WORKING J2.0)?
+  instrument: the frames behind the excess, coded blind by operation, read against the Thomas-John reversals and the plagues-signs line (Q5);
+    then John against Thomas, the scrolls and Philo on the same terms
+  read_first:
+  - unfolding/notebook/work/ledger/configs/REL-02-RESULTS.md
+  - unfolding/notebook/work/ledger/WHOLE-MAP.md
+  advances: a John-Revelation relation by operation, not only by count
+  retreats: shared narrative furniture of who acts on whom
+- id: Q20-hebrew-frames
+  question: Can the Septuagint's relations be read at frame grain?
+  instrument: MACULA Hebrew frames aligned to the Septuagint
+  read_first:
+  - unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md
+  advances: a frame layer beyond the NT
+  retreats: alignment too thin

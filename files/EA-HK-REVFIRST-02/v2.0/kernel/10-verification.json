@@ -1,0 +1,67 @@
+{
+ "kernel": "EA-HK-REVFIRST-02",
+ "version": "2.0",
+ "run": "2026-12-06T13:50:25",
+ "commit": "a0593c4c72df427623c6329792a0e284a1b5bb27",
+ "tests": {
+  "H1": {
+   "passed": true,
+   "note": "269 attached, 231 referenced; 0 mismatched; 0 unlisted"
+  },
+  "H2": {
+   "passed": true,
+   "note": "gth-lex.json absent"
+  },
+  "H3": {
+   "passed": true,
+   "note": "73 pointers; unresolved: []"
+  },
+  "H4": {
+   "passed": true,
+   "note": "30 seals; failing: []"
+  },
+  "H5": {
+   "passed": true,
+   "note": {
+    "did-not-reach": 1,
+    "result": 9,
+    "failed": 10,
+    "layer": 3,
+    "calibrated": 4,
+    "marked": 5
+   }
+  },
+  "H6": {
+   "passed": true,
+   "note": "432 nodes, 10025 cells, tested {'TS3': 1192, 'THO3': 6}"
+  },
+  "H7": {
+   "passed": true,
+   "note": "missing: []"
+  },
+  "H8": {
+   "passed": true,
+   "note": "no direction field in cells or R1"
+  },
+  "H9": {
+   "passed": true,
+   "note": "kernel-v1.1 matches its own integrity file"
+  },
+  "H10": {
+   "passed": true,
+   "note": "RELATIONS-LEDGER, WHOLE-MAP, UNFOLDING-MAP"
+  },
+  "H11": {
+   "passed": true,
+   "note": "by-book table sums to 243 (kernel 243); missing: []"
+  }
+ },
+ "passed": 11,
+ "of": 11,
+ "not_checked": [
+  "whether a reading is right",
+  "whether a cell above expectation is a transform",
+  "back-projection (a reader given the summary alone): not run",
+  "captures: none exist at the record addresses"
+ ]
+}
