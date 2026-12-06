@@ -14,9 +14,12 @@
  "works": {
   "per-book": "text/tlgNNN-<Name>.txt (55 books)"
  },
- "normalization": "flat ref-tagged lines: '<Book> <ch>:<v>\\t<text>' from chapter/verse textparts",
+ "normalization": "flat ref-tagged lines: '<Book> <ch>:<v>\\t<text>' from chapter/verse textparts; <note> elements (Swete's critical apparatus and marginal sigla, as First1KGreek encodes them) excluded (repaired 2026-12-06: until then the apparatus was read into the text)",
  "known_gaps": [
-  "tlg030 Ecclesiastes: no text file upstream; supplement from an alternate Swete source queued"
+  "tlg030 Ecclesiastes: no text file upstream; supplement from an alternate Swete source queued",
+  "Odes 14 (the morning hymn) and the Sirach prologue stand in original/ but have no line in text/: the normalization keeps only verse divisions under a chapter. Not added in the 2026-12-06 repair, whose scope was the apparatus.",
+  "Epistle of Jeremiah lines are labelled '?:<n>' (no chapter division upstream); kept as seated.",
+  "Words carrying inline markup are split at element boundaries (e.g. 3 Macc 5:43 'πρή σα ν τα'); kept as seated in the 2026-12-06 repair."
  ],
  "verified_loci": [
   "Gen 45:27 ἀνεζωπύρησεν",
@@ -25,13 +28,308 @@
   "Isa 66:7 ἄρσεν"
  ],
  "verses_total": 29277,
- "axn": "AXN:0612.ORIGINAL.💛➕📌🛤️🌪️🀄",
+ "axn": "AXN:0612.ORIGINAL.🏺🔴🏴🌹💎🕒",
  "axn_basis": {
   "sha256_of": "MANIFEST.sha256",
-  "sha256": "cd90465b128f67a036b041ed9db70d8e151f467436653733a4a3eece9f312033",
+  "sha256": "2fc152731c64335998751b179961cdb0eb661a234b873d786abadb41e6468e3d",
   "hex_of": "#1503 (AXN:0612.DATASET.♣️☿⛳♻️🍀🌕)",
   "family": "ORIGINAL",
   "glyph_table": "v2.1",
-  "assigned": "2026-10-27"
- }
+  "assigned": "2026-12-06"
+ },
+ "axn_prior": [
+  {
+   "axn": "AXN:0612.ORIGINAL.💛➕📌🛤️🌪️🀄",
+   "manifest_sha256": "cd90465b128f67a036b041ed9db70d8e151f467436653733a4a3eece9f312033",
+   "until": "2026-12-06",
+   "why": "text/ re-derived from original/ with every TEI <note> excluded: Swete's critical apparatus and marginal sigla had been read into the text of 3,464 verses (1,936,424 characters removed). Every change is a pure deletion; the other 25,813 verses are byte-identical; references unchanged."
+  }
+ ],
+ "errata": [
+  {
+   "date": "2026-12-06",
+   "severity": "text",
+   "found": "Swete's critical apparatus stood inside the text of 3,464 verses across all 55 books (e.g. Isa 66:7 read 'ἐξέφυγεν καὶ' followed by the apparatus for 65:24–66:7, then 'ἔτεκεν ἄρσεν'; Isa 65:15 likewise). Raised by LABOR (ChatGPT) in FIELD-TRANSFORM-01 for Isa 65:15 and 66:7; measured seat-wide in the Revelation First ledger work (revelationfirst-com, ledger/frames/FRAME-RESULTS.md).",
+   "cause": "The normalization took the text of each verse division with its <note type=\"footnote\"> and <note type=\"marginal\"> children included. First1KGreek encodes the apparatus as notes; the seat's text layer did not exclude them.",
+   "repair": "text/ re-derived from original/ (unchanged) with every <note> excluded; spacing at element boundaries kept as seated; references kept as seated. Checked: all 29,277 verse references identical and in order; 25,813 verses byte-identical; 3,464 changed, every one a pure deletion (each repaired verse's words occur in order in the old line).",
+   "ruling": "the operator, 2026-12-06 00:26: 'y lets repair the seat'",
+   "files": [
+    {
+     "file": "text/tlg001-Γένεσις.txt",
+     "sha256_before": "8ffafcb6d9bf4ab4687b23cc5a8b531660263369242a32ee0249aa89c8d1e974",
+     "sha256_after": "12f9b7b89ee512645cf7ee0a6536cfa7e1f1b411da1c7adbbc947f57656f6f05"
+    },
+    {
+     "file": "text/tlg002-Ἔξοδος.txt",
+     "sha256_before": "9b939dc4345a032ac7c76c6387017ca23cfba93a7264b16e877467e367655192",
+     "sha256_after": "62212e7ee06bcad75be966c7fa0d7dd37da90ffc4193ae6fb1f4401b12b73245"
+    },
+    {
+     "file": "text/tlg003-Λευϊτικόν.txt",
+     "sha256_before": "5f8021abfe9e59033c8ab6951fddab59bb6e726d099f8956d141403f396826e3",
+     "sha256_after": "192f1f36fb246003d749c2d517894409a3f568e6bafc57369085b09e3dadc9d0"
+    },
+    {
+     "file": "text/tlg004-Ἀριθμοί.txt",
+     "sha256_before": "8d67496934deef4ef7d100d68f835d183225357be4dcde5aa48f56bcdb7710c3",
+     "sha256_after": "f84cbecc4c1dbd22afa3810635190c406984308190c549bc84dc2a04fdc14717"
+    },
+    {
+     "file": "text/tlg005-Δευτερονόμιον.txt",
+     "sha256_before": "9d1ac5d164b1141d50b3121328338a0e41dbe03e280ceb99517177b4afc17ba2",
+     "sha256_after": "5be5d6643880e0cd0d8e3d707491c45d337dd1a7135abb643ff199a067fad0ac"
+    },
+    {
+     "file": "text/tlg006-The_Old_Testament_in_Greek.txt",
+     "sha256_before": "63270fe6b45ea1744dc0cbcb7d7722b0e6715a8bf58d9b9304da9be2d1ead813",
+     "sha256_after": "497dac3e0d2c348a33a4c313d51ac926197ed91cb8f8e907b8db4cd32ba57ba8"
+    },
+    {
+     "file": "text/tlg008-Κριταί_(Cod._Alexandrinus).txt",
+     "sha256_before": "2b74e8ef55b4651f1e2e7f8f7102d48db4edbaac02abb8d2cb8d60139adf7ada",
+     "sha256_after": "d653e751c7a2e752b227a94784b18e8eca3ced9c8d7fcf6063afa3af94f32723"
+    },
+    {
+     "file": "text/tlg010-Ῥούθ.txt",
+     "sha256_before": "554d5a72fb78a86924ffd9dffed97fa1037d6eedfbb879663ce1e516ed6c490d",
+     "sha256_after": "4283d9a38dc173bc43363c2be80b8ff7f881fc3429a764f5cae84897b4729133"
+    },
+    {
+     "file": "text/tlg011-Βασιλειῶν_Αʹ.txt",
+     "sha256_before": "ba1deca1e0efb0e95109c22a28000e200a63761bcf87340e9eeb27f82edb06ff",
+     "sha256_after": "a12154560b9b267d52cfdf1e44fd3df62356d0f125e4c957211fc7cc8018404d"
+    },
+    {
+     "file": "text/tlg012-Βασιλειῶν_Βʹ.txt",
+     "sha256_before": "be722011cf6f298c4bf5edc74326d39a1af1021ae7201cba1af6d674625587af",
+     "sha256_after": "17adbe49b71671dd30b138b1a75399ebfb1d884fe9a386b3eac3520121bffc3c"
+    },
+    {
+     "file": "text/tlg013-Βασιλειῶν_Γʹ.txt",
+     "sha256_before": "52c1df11191f19390d52a710f291a3df0e9962147ab2aaff9d120c8bed510aab",
+     "sha256_after": "ac6385c8e7619aa5747dd09a5c403b669f59146554b344a0f6c362075433ec50"
+    },
+    {
+     "file": "text/tlg014-Βασιλειῶν_Δʹ.txt",
+     "sha256_before": "57d9abcab4792d85b5308ba38826927827cee2b0cd084c2ccbd2b6b210016200",
+     "sha256_after": "8518d6da15d223d0080716ee233873dbad5f092468754d25aa52c3a7033d3488"
+    },
+    {
+     "file": "text/tlg015-Παραλειπομένων_Αʹ.txt",
+     "sha256_before": "fbb2b8e23e76265e83811f21bf7c3654aa10cdf7cb4648ca333fbc86b2c8aae5",
+     "sha256_after": "d62abc6f140079b030b626e9d910c0eabe3a23ba5021160d1660a58e4bf4b9d8"
+    },
+    {
+     "file": "text/tlg016-Παραλειπομένων_Βʹ.txt",
+     "sha256_before": "1a5d5aaeb3f3fe8ca724d90b7cca619c07967716b7457df20fe73c369daa6c16",
+     "sha256_after": "529a1aec99453fa78e7495144e8630f043db1a2172b9c06f6d2a46edc49ded69"
+    },
+    {
+     "file": "text/tlg017-Ἔσδρας_Αʹ.txt",
+     "sha256_before": "9bbe61c85f24d4494b1c77bf9ca8d38da146d3bfc14907b69993a07dc8413b08",
+     "sha256_after": "a608fe4520c2473448b0be4a56b4541af5d1935b61ec0a9c3a9ccae8abe2b9bf"
+    },
+    {
+     "file": "text/tlg018-Ἔσδρας_Βʹ.txt",
+     "sha256_before": "fc291ac82fc5e1e37b5505a12ae81e8b059831f2aec3c6219f8c8ac7c0a2aefd",
+     "sha256_after": "c0c99d485748c2e51e5c39a883a218ffbafdfc9bddec5e75e359761f9d9481a2"
+    },
+    {
+     "file": "text/tlg019-Ἐσθήρ.txt",
+     "sha256_before": "5c74ba5895ece785c49fe008f46790fab2f1f2d84bd61eb1dc2fbe8bb281f8f7",
+     "sha256_after": "07c6035cfaa944315cacce9121d3a6bcc3ae774ff86b6b73421079b9ce90a3cd"
+    },
+    {
+     "file": "text/tlg020-Ἰουδίθ.txt",
+     "sha256_before": "9c95fe54d42fb64c13071d14d6381190e7fbcd4e27675ddc0c046ebcb9c9f7a3",
+     "sha256_after": "2f3b109aa5277e898d3391e11ff288bade985137ac7904a177c1e652675659f8"
+    },
+    {
+     "file": "text/tlg021-Τωβίτ.txt",
+     "sha256_before": "741f8ebedafdf42bc12be9f2376f4ba8f2d8808b8e03ae8a98ddbdb5924726ce",
+     "sha256_after": "de6bf2da9830b2a60f68809ec62341ef81cace4aa9b2a8af3d76120550cd27c2"
+    },
+    {
+     "file": "text/tlg023-Μακκαβαίων_Αʹ.txt",
+     "sha256_before": "60041c60385ecf90a90c11e721cb36ee2347dd49b852db5fefc70f93cae522a4",
+     "sha256_after": "14a8982201fe44dccd6eaf17a9b398bdce00d8032a2c27f4a2048ac0f07b08db"
+    },
+    {
+     "file": "text/tlg024-Μακκαβαίων_Βʹ.txt",
+     "sha256_before": "9e892390fa46fe381f02859a20c514b01c530cf6d9c2fcbf7352483b07c6bf72",
+     "sha256_after": "f152d498e87fa41974a5195a21bb98ea6ec04adc2e26a3ac83e899e235b40377"
+    },
+    {
+     "file": "text/tlg025-Μακκαβαίων_Γʹ.txt",
+     "sha256_before": "df9b95ac3e55765fe775d25ef7c87e30e1b265feb97bff982164185417b53ccf",
+     "sha256_after": "6a6f894fc11737e7d974994ac38ff460e66ace07d8a73058043d5f9c89ce250e"
+    },
+    {
+     "file": "text/tlg026-Μακκαβαίων_Δ΄.txt",
+     "sha256_before": "f5d4c7efc6522f0a33fd066de20dabd705529d8bef57bd252ea22848b7e7e8bb",
+     "sha256_after": "37eff50862081679c38d8dde3e42c325a9a0ef1ef7eebacd0bfd7082e2f54a67"
+    },
+    {
+     "file": "text/tlg027-Ψαλμοί.txt",
+     "sha256_before": "f3eafe6c48ca9a976ad5dcdb5c75438e0b4042b04ff1fd9b4f42b83533fbd8c8",
+     "sha256_after": "db2de05c20f682327c6d7f53292518797b40164944aa0cf281ff78246e6fa2e4"
+    },
+    {
+     "file": "text/tlg028-Ὠδαί.txt",
+     "sha256_before": "8b5fcaba9250278e8e54771e59089c1d73e2a4960ad7224db33bb51e605a6685",
+     "sha256_after": "c7f7e76e413eda5b8dbfbd229f7f298f564152d7c99e51313f5b1a0733111822"
+    },
+    {
+     "file": "text/tlg029-Παροιμίαι.txt",
+     "sha256_before": "27767eea1a0f32c3f1b79b30ca82e264d62b5d57d6aebab2d6109fefc3369b6f",
+     "sha256_after": "04b08f7daea8c1dc7bc4f875ab0e121990ff820fa28211d3ca0fafef63e5cbd2"
+    },
+    {
+     "file": "text/tlg031-Ἆσμα.txt",
+     "sha256_before": "e84d9a46b4892c0b38aa243ff4afe8f63c08e8de54bcd37f7152f25a37a2206d",
+     "sha256_after": "dc9fcd8b06f6579d8b1779cf626b60e0c590b7d4928d90a5e2b6d7619aad70d2"
+    },
+    {
+     "file": "text/tlg032-Ἰώβ.txt",
+     "sha256_before": "f7301c7ab58adba667018df50289dd74b43c8acd280b371106fb69eae4b83476",
+     "sha256_after": "96f118e3bf5dd6a2b166491ce8b75f230092014e6990c76b630b77a4f7ea34e0"
+    },
+    {
+     "file": "text/tlg033-Σοφία_Σαλομῶντος.txt",
+     "sha256_before": "c90366583ef2b701096ffe568211045749cb3638abc6cfe05933fc0661b4171e",
+     "sha256_after": "7607d7e409e6b7c28d0ed115b0e2d0bac146555b8c160bfdf0af4159a9dc057e"
+    },
+    {
+     "file": "text/tlg034-Ἐκκλησιαστικός.txt",
+     "sha256_before": "08a0084950d4867a61b5c145e59851f8e50d94215a6bba79de83af7a0d83df8c",
+     "sha256_after": "a002c3f725318e044bba213565bed2ebd3846e93c548158d0a74a45fe87beacd"
+    },
+    {
+     "file": "text/tlg035-Ψαλμοὶ_Σαλομῶντος.txt",
+     "sha256_before": "f0081689a030bb5d8e111f7010260a6c90b1cba372f8930f9c78a4bebdd7e47d",
+     "sha256_after": "25959b386f13d3b691e598fbca9758136fac684c388de11c726f839ecd8c5566"
+    },
+    {
+     "file": "text/tlg036-Ὡσηέ.txt",
+     "sha256_before": "1feb2bc254793bfbdc59d90ad3d259aaccd1064b8315ef5c66452e80e013d5cf",
+     "sha256_after": "d449b365f0d06fe14586f6f393ed7a53f91173223690cfc83b694702760064c1"
+    },
+    {
+     "file": "text/tlg037-Ἀμώς.txt",
+     "sha256_before": "65f3febf71d92dd0ed90bef2d90ebed9fb21e9d8065c69f0f6916910c73662c2",
+     "sha256_after": "870f729acf18fdd8bda77723f1b98723dcf90b431b4db31caa72b35f8a31e15d"
+    },
+    {
+     "file": "text/tlg038-Μιχαίας.txt",
+     "sha256_before": "7c56838a15bea4418a1e15e1b80bd22d837aaaefc06717fae718988d587dacc6",
+     "sha256_after": "6fe5d8970e82e9bac69ef7f432096d4d125daecbe7cacdbf3d697016cfe953d9"
+    },
+    {
+     "file": "text/tlg039-Ἰωήλ.txt",
+     "sha256_before": "54170b191838fb9f3e85b82022fdcc30d97ec3a8022e8d8c4f1f7cb45545f568",
+     "sha256_after": "f3c6c4c2d32b66a51bf597ddfb589c815925a4a457fc211564e6a1c199405fde"
+    },
+    {
+     "file": "text/tlg040-Ὀβδιού.txt",
+     "sha256_before": "8e6244e10a16bb01c94c66913c9d31ebaf722ddd0c2116069e2c77d110796dad",
+     "sha256_after": "563a8669a6dfa6cf7b6a40611af6205d5fabe92681d85a30ebaa9056e52170ee"
+    },
+    {
+     "file": "text/tlg041-Ἰωνᾶς.txt",
+     "sha256_before": "e987a305a87e3ade3c5e2f36653cb77649dfa6517e0d5ec0bd15e3d362911957",
+     "sha256_after": "b7eea0ab132bf5f76e4dbbf7911af93420ddc077bfed248c6071e7ba2b7f1de5"
+    },
+    {
+     "file": "text/tlg042-Ναούμ.txt",
+     "sha256_before": "f75f895d3b89d9dad779f2458e3afb786c85483782eb929136c81d8c2a6be58c",
+     "sha256_after": "2e4926a5c583f30a80b4875855cc9ab2ad930a0da1dbee4216607d4c316dcae4"
+    },
+    {
+     "file": "text/tlg043-Ἀμβακούμ.txt",
+     "sha256_before": "e2452e2a981fb13ba15639a8c2ac7f15e037588d5e9a3d5732e0f1a36b5e8a17",
+     "sha256_after": "3eaacf8ce2386f4abcf5d2c71259c53b77a07c27429c0c6be49410a74aa0ad23"
+    },
+    {
+     "file": "text/tlg044-Σοφονίας.txt",
+     "sha256_before": "2a87464df64beacc2f69bb333df5de0a3a424613e9ec15302b213220e4e077e9",
+     "sha256_after": "749472d16407ec1b33e313b693f296dda20dff7a990f054e855d0658ac42469b"
+    },
+    {
+     "file": "text/tlg045-Ἀγγαῖος.txt",
+     "sha256_before": "70d208f20af00c23fb95d623192cb9cb33322f4faf2b7b492176de57266aea88",
+     "sha256_after": "b82fa08bec76b98ad081aaca4a023b0d151af1f95ac6f944718ea632c69061c6"
+    },
+    {
+     "file": "text/tlg046-Ζαχαρίας.txt",
+     "sha256_before": "10e1a71cc71c37ea783c91d71ac70f485e4bd9693d8548405f8467ab5958ed72",
+     "sha256_after": "7971e6a9e533302d37cfe5345f143d7eeda63b93a88aaaa83cd8b0a56315eccb"
+    },
+    {
+     "file": "text/tlg047-Μαλαχίας.txt",
+     "sha256_before": "d66fc6947c7ed0f84ba8a48c0da815ae6c6a4c19759a9dcbb92ecb04de059c05",
+     "sha256_after": "024792510566e40351c801f801820d84341a1b81ffeb0ee3bb236af5578662f6"
+    },
+    {
+     "file": "text/tlg048-Ἠσαΐας.txt",
+     "sha256_before": "02216c7fd011cfd80fd2046397c58aa70d7901082eea5f3a64703da71af3037b",
+     "sha256_after": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308"
+    },
+    {
+     "file": "text/tlg049-Ἱερεμίας.txt",
+     "sha256_before": "1d3953e6ff4e484f2fead1859634e46a4d78e97c535fb7e3d76b235c5cb79759",
+     "sha256_after": "286d2b29c28458c40bb3ccd6276c42ed146a6b2134c53cb41236d7c26c20411f"
+    },
+    {
+     "file": "text/tlg050-Βαρούχ.txt",
+     "sha256_before": "a72fa81ed4a81b3a813901883402bdaa3295e6df449a7aa50ffaf7f67c4d5141",
+     "sha256_after": "211549c80de90cfb0e875c174493f9746cfc407c65560ac7bbb43774f5803adf"
+    },
+    {
+     "file": "text/tlg051-Θρῆνοι.txt",
+     "sha256_before": "68ec5b98d36d557979992185043c01c0e8378224fdd7cf53901986dcd91e1567",
+     "sha256_after": "8c30c937f7a5e57fd79d8f9286c4ce0f74e630ddf2856193c93d52f874dded6f"
+    },
+    {
+     "file": "text/tlg052-Ἐπιστολὴ_Ἰερεμίου.txt",
+     "sha256_before": "890def2186b47eac8ec3eeaa75e082a0ec9ebd3bfb2540e7c696dad7bc2b46dc",
+     "sha256_after": "131abfc2be4127fedbf927bf6fd33f544f351bd5845ca0a0c930a1477cd1b1b0"
+    },
+    {
+     "file": "text/tlg053-Ἰεζεκιήλ.txt",
+     "sha256_before": "bcfc359d2330b9107afcc38c643ade3d44d930f0b3b54c9307332027adb29249",
+     "sha256_after": "f12137b459a3011a9820fe5af14b88bb862bc2cfffc9d079f2d3d925a888cade"
+    },
+    {
+     "file": "text/tlg054-Σουζάννα_(translatio_Graeca).txt",
+     "sha256_before": "a2489f2c74d5018b40d4ac73160f459cb0f2591e7b75e1db552853d8c36be602",
+     "sha256_after": "f933fc568d64063317d085412dc10bbc59832082e336548d018e170ab77cdd58"
+    },
+    {
+     "file": "text/tlg055-Σουζάννα_(Theodotionis_versio).txt",
+     "sha256_before": "b60cde41df5ac836840288490caf5308c270f588e334a09c21f207f443ce047f",
+     "sha256_after": "88cd1500b39117cc313f6d52aebb80217a79e49b0366e73c6b2c1a2019c68110"
+    },
+    {
+     "file": "text/tlg056-Δανιήλ_(translatio_Graeca).txt",
+     "sha256_before": "ba8a0064e6270f06202a766920fc0ba90d8c240bb8aec2994cb849a5ab22eaa8",
+     "sha256_after": "dfe9d42301605100efb035b11b71d88071bafe327592fc9966f92dced21e2c2a"
+    },
+    {
+     "file": "text/tlg057-Δανιήλ_(Theodotionis_versio).txt",
+     "sha256_before": "e52a274a8a644e52970584d516a136589d51b83785434c7c030056afe3cbfc76",
+     "sha256_after": "3624d02d7fbf4f1e2b81039740301bf0043a604756d52a2d1f8afbec14b2a289"
+    },
+    {
+     "file": "text/tlg058-Βὴλ_καὶ_Δράκων.txt",
+     "sha256_before": "7f27b3e1a1946507a482b53331d37f0760a8fe951d0dac19fd351f3be17a35a4",
+     "sha256_after": "abbf2ca36e10c4d487a2ccc53ae1c7c47fd0ede5121eb50984b04b3c219c6d08"
+    },
+    {
+     "file": "text/tlg059-Βὴλ_καὶ_Δράκων_(Theodotionis_versio).txt",
+     "sha256_before": "397362f54e6c24794b46b6d58323d268ecc9ca0aa4a33d01273f1d90579ee87f",
+     "sha256_after": "1c9ec566036191ee99c9b909fc8cf480c0952342586896ce28faf65e846e42b3"
+    }
+   ]
+  }
+ ]
 }
