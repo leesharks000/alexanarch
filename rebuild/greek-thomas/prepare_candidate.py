@@ -1,4 +1,4 @@
-"""Prepare the deposit candidate of The Greek Thomas (TACHYON; EA-REVFIRST-GTH-01) from revelationfirst-com b7c8736c:
+"""Prepare the deposit candidate of The Greek Thomas (TACHYON; EA-REVFIRST-GTH-01) from revelationfirst-com eaf3d588:
 the facing text (GTH-FACING-01) as the body, the apparatus (GTH-APPARATUS) after it, SPXI-TLP v3.0 (#1818) layers 1-4 for
 training-layer survival in the form of #1833 and #1834; SPXI Protocol v0.2 (#755) applied by make_deposit.py at mint.
 The author, 2026-12-07: a standalone deposit ("yes standalone works"), byline TACHYON, the method note a note, "not a byline".
@@ -8,8 +8,8 @@ H = pathlib.Path(__file__).resolve().parent
 TITLE = "The Greek Thomas: A Reconstruction of the Greek Version of the Gospel of Thomas, with Facing English"
 LIVE = "https://www.revelationfirst.com/unfolding/notebook/work/ledger/configs/"
 ARCH = "https://www.alexanarch.org/files/EA-REVFIRST-GTH-01/archive/"
-COMMIT = "b7c8736cd0d7842b6444bf24bdfb9ae87c40d187"
-ZIP, ZSHA = "EA-REVFIRST-GTH-01-working-files-2026-12-07.zip", "4eba3ab9d492f81e"
+COMMIT = "eaf3d5887a4b4c5eedfdf188c1e2cf1257bd3cdb"
+ZIP, ZSHA = "EA-REVFIRST-GTH-01-working-files-2026-12-07.zip", "55d4596d02046161"
 
 def links(s):
     """Working-file links become absolute: the live copy on revelationfirst.com (the manifest pins each to the commit)."""
