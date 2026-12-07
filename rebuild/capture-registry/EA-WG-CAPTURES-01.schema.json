@@ -1401,6 +1401,7 @@
     "reason",
     "breach"
    ]
-  }
+  },
+  "cross_surface": {"type": ["array", "null"], "items": {"type": "string"}, "description": "The slugs of the other addresses that carry the same issued string on other surfaces. An address is one string on one surface (the operator, 2026-12-07: 'one address, one surface, one capture... tho they should be tagged for easy cross surface comparison'). This tags; it does not merge. The string is compared as the address key compares it (NFC, trimmed, case and punctuation preserved), so case variants are not tagged together while case-folding is held (2026-12-07). Derived at intake, on the new entry and on each entry it names; null when the string is on no other surface."}
  }
 }

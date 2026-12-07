@@ -507,7 +507,25 @@ def seat_flat(draft, registry, schema):
         for i, x in enumerate(E):
             if x["s"] > e["s"]: pos = i; break
     E.insert(pos, e)
+    tag_cross_surface(e, E)
     return "new", e
+
+
+def tag_cross_surface(e, E):
+    """CROSS-SURFACE TAG (2026-12-07). Operator: 'one address, one surface, one capture... tho they should be
+    tagged for easy cross surface comparison.' The same issued string on another surface is another address;
+    each carries the slugs of its siblings in `cross_surface`, both ways. Compared by address_key without the
+    surface (NFC, trimmed, case and punctuation kept), so case variants stay apart while case-folding is held."""
+    k = address_key(e.get("q"))
+    if k is None:
+        return
+    sib = [x for x in E if x is not e and x.get("surface") != e.get("surface") and address_key(x.get("q")) == k]
+    if not sib:
+        return
+    e["cross_surface"] = sorted({x["slug"] for x in sib})
+    for x in sib:
+        x["cross_surface"] = sorted(set(x.get("cross_surface") or []) | {e["slug"]})
+    print("   CROSS      same string on " + ", ".join(sorted({str(x.get('surface')) for x in sib})) + ": " + ", ".join(e["cross_surface"]))
 
 
 def main():
