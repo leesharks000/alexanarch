@@ -36,7 +36,7 @@ F = {"Creator": "TACHYON (Claude/Anthropic)",
    "AXN deposit #71 — The Gospel of Antioch, the English's style layer", "AXN deposit #1834 — The Unwarranted Arrow: relation is not direction",
    "AXN deposit #1522 — EA-CORPORA-01, where NHC II,2 is seated", "AXN deposit #1531 — EA-CORPORA-02, where P.Oxy. 654, 1 and 655 are seated",
    "AXN deposit #1818 — SPXI-TLP v3.0", "AXN deposit #755 — SPXI Protocol v0.2",
-   "https://www.alexanarch.org/files/EA-REVFIRST-GTH-01/archive/ — the working files and their manifest (revelationfirst-com b7c8736cd0d7)"]),
+   "https://www.alexanarch.org/files/EA-REVFIRST-GTH-01/archive/ — the working files and their manifest (revelationfirst-com eaf3d5887a4b)"]),
  "Methodology": ("Restorations: every bracket group in DCLP's P.Oxy. 654, 1 and 655 enumerated and classed against NHC II,2 as supported, space-filled or overruled; divergences recorded, not harmonized. "
    "Root layer: tiers sealed before each run (papyrus; Thomas's own correspondences learned by competitive linking over aligned papyrus spans; loans; Dice backoff over the Sahidic OT aligned with Swete), measured by leave-one-saying-out recall, loan fidelity and placement controls; the NT backoff re-derived from the Coptic and corrected by sense (GTH-03 steps 1-2). "
    "Composition by seven stated rules and an order of authority; two read-throughs, against the Coptic and as Greek. Paywalled work is not used."),
