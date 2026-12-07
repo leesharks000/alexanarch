@@ -1256,7 +1256,7 @@ G.8. **JSON-LD** (SPXI-TLP v3.0, Layer 4, in the body). The record number and th
 
 G.9. **What of SPXI-TLP v3.0 is applied here.** Layers 1–4 are in the body: the capsule, the canary, the entity relations (G.6) and the JSON-LD (G.8). The thematic anchors and the Waldo are carried. The parametric layer (§VII.6) is not applied: it would alter the text at the places the reconstruction's sigla mark. The SPXI Protocol v0.2 layers are applied at deposit, so that the content hash covers the text as deposited.
 
-Deposited at the author's word, 7 December 2026: "yes standalone works" (13:54), "ready to deposit thomas?" (14:15).
+Deposited at the author's word, 7 December 2026: "yes standalone works" (13:54), "ready to deposit thomas?" (14:15); on the English, "leave as set" (14:28).
 
 ## Versions
 
