@@ -209,6 +209,18 @@ def concept_block(e, deps, defs=None):
     return html, ld
 
 
+def cross_surface_line(e, reg):
+    """2026-12-07: the same string issued to other surfaces is another address; link them for comparison."""
+    sl = e.get("cross_surface") or []
+    if not sl:
+        return ""
+    by = {x.get("slug"): x for x in reg.get("entries") or []}
+    items = [f'<a href="/captures/{esc(s)}/">{esc(str((by.get(s) or {}).get("surface") or s))}</a>'
+             + (f' ({esc(str((by.get(s) or {}).get("date") or ""))})' if by.get(s) else "") for s in sl]
+    return ('<p class="sub" style="font-size:.85em">The same string on other surfaces (other addresses, for comparison): '
+            + " · ".join(items) + "</p>\n")
+
+
 def related_line(e, titles):
     nums = [n for n in (e.get("related_deposits") or []) if isinstance(n, int)]
     if not nums:
@@ -311,7 +323,7 @@ def page(e, reg, style, addr_url, titles=None, deps=None):
         f'<p class="sub" style="font-size:.85em">One record of the canonical Capture Registry (EA-WG-CAPTURES-01), '
         f'cited at <code>{url}</code>. ' + " · ".join(links) + ".</p>\n"
         + (f'<p class="cap-lead-notice" style="border-left:3px solid #b08;padding:4px 10px;margin:8px 0">{esc(lead)}</p>\n' if lead else "")
-        + _axhtml + cblock + related_line(e, titles or {}) + CJ.observation_block(e)
+        + _axhtml + cblock + related_line(e, titles or {}) + cross_surface_line(e, reg) + CJ.observation_block(e)
         + G.card(e, record=True) + "\n" + COPY_JS + "\n</body></html>\n")
 
 
