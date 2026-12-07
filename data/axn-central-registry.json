@@ -1,10 +1,10 @@
 {
  "description": "Central AXN registry: every allocated position across all mint routes, position- and kernel-keyed.",
- "generated": "2026-12-07T12:04:40Z",
- "positions_count": 3530,
+ "generated": "2026-12-07T14:12:14Z",
+ "positions_count": 3532,
  "symbolon_entries": 86,
  "non_entries": 150,
- "capture_positions": 1384,
+ "capture_positions": 1386,
  "release_positions": 60,
  "panel_positions": 28,
  "contested_count": 6,
@@ -27650,7 +27650,9 @@
     "AXN:0A39.RELEASE.🌠🔮🛸♍🎲🏗️",
     "AXN:0A39.RELEASE.🗂️🔽🔼🟢⛳🌉",
     "AXN:0A39.RELEASE.↘️♍🟤🌘🛤️🌌",
-    "AXN:0A39.RELEASE.🎯🌔🏠🔝◇■"
+    "AXN:0A39.RELEASE.🎯🌔🏠🔝◇■",
+    "AXN:0A39.RELEASE.🟡🌠🔚🔥♍🔝",
+    "AXN:0A39.RELEASE.♦️🎬🟤🧪📐🏷️"
    ]
   },
   "0A3A": {
@@ -39469,6 +39471,30 @@
    "allocated": "2026-12-07",
    "observations": {
     "johannine-aperture-1833-ask-arguments-chatgpt-20261207": "AXN:0DEE.CAPTURE.🪨🏠↘️🔺🎭♠️"
+   }
+  },
+  "0DEF": {
+   "axn": "AXN:0DEF.CAPTURE",
+   "root": "AXN:0DEF.CAPTURE",
+   "source": "capture",
+   "family": "CAPTURE",
+   "record": "https://www.alexanarch.org/captures/alexanarch-last-week-living-body-of-thought-chatgpt-20261207/",
+   "q": "Read the last week of work on alexanarch.org through 7 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+   "allocated": "2026-12-07",
+   "observations": {
+    "alexanarch-last-week-living-body-of-thought-chatgpt-20261207": "AXN:0DEF.CAPTURE.🤝⭐🎻○🎬✨"
+   }
+  },
+  "0DF0": {
+   "axn": "AXN:0DF0.CAPTURE",
+   "root": "AXN:0DF0.CAPTURE",
+   "source": "capture",
+   "family": "CAPTURE",
+   "record": "https://www.alexanarch.org/captures/alexanarch-last-two-weeks-structured-erasure-chatgpt-20261207/",
+   "q": "Read the last two weeks of work on alexanarch.org through 7 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+   "allocated": "2026-12-07",
+   "observations": {
+    "alexanarch-last-two-weeks-structured-erasure-chatgpt-20261207": "AXN:0DF0.CAPTURE.📌🌳✋⌛🕊️🔖"
    }
   }
  },
@@ -59044,9 +59070,7 @@
    "status": "deposited"
   },
   "c8503ceb27a2e3057b6b024669232a3699f0ae10e72cf8ed8bdd664c090fea3b": {
-   "role": "axn0-prior",
-   "prior_axn": "AXN:0DEA.GENERATIVE.⚫🧭💡💥🏰☿",
-   "until": "2026-12-07",
+   "role": "axn0",
    "axn": "AXN:0DEA.GENERATIVE.🧊💙🧫🎪🌖💛",
    "source": "deposit",
    "deposit_number": 1833,
@@ -66164,6 +66188,26 @@
    "sealed": "/data/captures/sealed/alexanarch-josephus-20260813-1857.json",
    "date": "2026-08-13",
    "surface": "Google AI Overview"
+  },
+  "4676bc607e48b22b0c99348722bdcf22b00b2980896777ea41ab8c194420ffa2": {
+   "role": "capture-observation",
+   "axn": "AXN:0DF0.CAPTURE.📌🌳✋⌛🕊️🔖",
+   "root": "AXN:0DF0.CAPTURE",
+   "source": "capture",
+   "observation": "alexanarch-last-two-weeks-structured-erasure-chatgpt-20261207",
+   "sealed": "/data/captures/sealed/alexanarch-last-two-weeks-structured-erasure-chatgpt-20261207.json",
+   "date": "2026-12-07",
+   "surface": "ChatGPT"
+  },
+  "b5088a9bf1e9b2e8f0c2b34fe0fb358c80cc29727a0ab8b2df9eebfd686c4396": {
+   "role": "capture-observation",
+   "axn": "AXN:0DEF.CAPTURE.🤝⭐🎻○🎬✨",
+   "root": "AXN:0DEF.CAPTURE",
+   "source": "capture",
+   "observation": "alexanarch-last-week-living-body-of-thought-chatgpt-20261207",
+   "sealed": "/data/captures/sealed/alexanarch-last-week-living-body-of-thought-chatgpt-20261207.json",
+   "date": "2026-12-07",
+   "surface": "ChatGPT"
   },
   "35d549259f8c7132023ab3d0380b5ae62a30f2f64602ac3e56399d51b452fa3f": {
    "role": "capture-observation",
@@ -89312,6 +89356,26 @@
    "label": "12.989",
    "basis": "manifest",
    "manifest": "/data/releases/manifests/capture-registry/12.989.sha256"
+  },
+  "c3eaf210aef54e3fae092e377390c9cf3872470449035f0e8cbf43f1c92a4834": {
+   "role": "release",
+   "axn": "AXN:0A39.RELEASE.🟡🌠🔚🔥♍🔝",
+   "root": "AXN:0A39.RELEASE",
+   "source": "release",
+   "object": "capture-registry",
+   "label": "12.990",
+   "basis": "manifest",
+   "manifest": "/data/releases/manifests/capture-registry/12.990.sha256"
+  },
+  "82f1c9394e4c0369dec369ddaa8a58a122a2c3c6e5f6be9dc55f19ea5a943d66": {
+   "role": "release",
+   "axn": "AXN:0A39.RELEASE.♦️🎬🟤🧪📐🏷️",
+   "root": "AXN:0A39.RELEASE",
+   "source": "release",
+   "object": "capture-registry",
+   "label": "12.991",
+   "basis": "manifest",
+   "manifest": "/data/releases/manifests/capture-registry/12.991.sha256"
   },
   "d522f0a689f1353ba899def27376c198827452d879b45fe0bc5f1f71275e67a9": {
    "role": "release",
