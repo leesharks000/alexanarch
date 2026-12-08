@@ -1,0 +1,689 @@
+
+Log in
+
+The argument of The Unwarranted Arrow (EA-ARROW-01)
+Talos Morrow's central argument is that textual resemblance, even when measured computationally and supported by several converging observations, does not by itself establish the historical direction of dependence between texts.
+
+The paper challenges a fundamental habit of textual criticism: moving from an observation about two literary works to a claim about which work came first, which borrowed from which, and how the relationship arose.
+
+Its objection is not that literary relationships cannot be detected computationally. It is that detecting a relationship and identifying its historical direction are different inferential tasks.
+
+The paper's governing principle is:
+
+A direction between two texts is identified only if no admissible history realizes the same evidence the other way.
+
+This is an identifiability criterion. It provides the standard against which Morrow evaluates traditional source-critical arguments, statistical methods, computational instruments, and even the author's own proposed alternative.
+
+I have located the deposited record, including its full-text Markdown attachment. The following analysis follows the paper's own argumentative structure rather than treating its abstract as a sufficient account. Primary text: Alexanarch deposit #1834 .
+
+1. The fundamental distinction: relation is not direction
+The paper begins by separating four objects that textual criticism too often collapses:
+
+Object
+
+Question
+
+What it establishes
+
+Relation (R)
+
+What do the texts share or differ in?
+
+A textual relationship
+
+Transformation (T)
+
+What operations could produce one configuration from another?
+
+Possible compositional processes
+
+Direction (D)
+
+What independently warranted evidence distinguishes the orientations?
+
+A possible directional constraint
+
+Historical realization (H)
+
+What actually happened in the production of the texts?
+
+A historical account
+
+The distinction is consequential.
+
+Suppose text A and text B share an unusual narrative structure, but B contains a rearrangement and additional material.
+
+One can describe B as:
+
+A with additions and rearrangements; or
+
+A text from which B's features were removed and whose remaining material was rearranged.
+
+The descriptions are not equivalent historical hypotheses, but the observed difference does not decide between them.
+
+Morrow makes a particularly important philological point: addition and omission are descriptions from opposite starting positions. Calling something an addition already presupposes an antecedent. Similarly, calling a feature a correction presupposes a prior state and a judgment about its status.
+
+This is the hidden historical claim in ordinary critical vocabulary.
+
+The paper therefore demands that the historical inference be independently justified rather than smuggled into the description of the evidence.
+
+2. The critique of traditional directional arguments
+Part I is the paper's principal logical demonstration. Morrow does not merely say that familiar arguments are weak. He constructs counterexamples in which the same observations arise under histories with opposite directions.
+
+2.1 Editorial fatigue
+Editorial fatigue is the argument that a writer begins by modifying an earlier text but subsequently lapses into details inherited from that earlier text.
+
+The classic reasoning is:
+
+A writer changes an element in an initial passage.
+
+The writer subsequently behaves as though the original element were still present.
+
+The resulting inconsistency is evidence that the writer was adapting an antecedent.
+
+Morrow accepts that such a pattern can be observed. His objection concerns its direction.
+
+The same configuration can arise through subsequent regularization: a later writer may modify an earlier, initially coherent text and fail to carry the modification consistently through the remainder.
+
+Thus the observation identifies a discontinuity in the compositional history, not necessarily the direction of that history.
+
+He also challenges the accompanying motive argument. The claim that a writer would have had no reason to create a particular inconsistency is not an independently established historical constraint.
+
+Conclusion: editorial fatigue, even in its stronger form, does not uniquely identify priority.
+
+2.2 Brevity, expansion and shared innovations
+Morrow next addresses the tendency to regard shorter readings as earlier and longer readings as later, or to use the preservation of narrative order as an indication of priority.
+
+His mathematical argument is particularly important.
+
+An unrestricted model of textual change involving feature gains and losses is reversible. Given a forward model with a particular initial distribution and probabilities of gaining or losing features, one can construct a reverse model with the same observable joint distribution.
+
+In other words, the statistical evidence does not distinguish the direction.
+
+The same problem applies to order preservation. If two texts preserve a strikingly similar sequence of narrative events, their order relationship is established. But the order relationship does not tell us which text supplied the sequence.
+
+The paper illustrates this with the Joseph material in its EXT-QUR-01 investigation:
+
+Sixteen narrative anchors align between the two traditions.
+
+Their Kendall rank correlation is 1.
+
+Including a displaced removal-and-sale anchor produces 135 concordant pairs and one discordance.
+
+This is compelling evidence of structural correspondence. It is not, by itself, evidence of an arrow.
+
+Morrow's point is that even an exceptionally strong measurement of similarity cannot answer a question that the measurement does not encode.
+
+2.3 Dispersal across multiple works
+This section challenges the argument that a text must be a source because its distinctive features are distributed across several other texts.
+
+The intuition is that multiple works preserve material from a common source, making that source the natural explanation for their relationship.
+
+Morrow constructs two models:
+
+A source model: a common text produces the features found in several other works.
+
+A compilation model: several works produce a composite text that contains their distributed features.
+
+For unrestricted probability models, these can generate exactly the same joint distribution.
+
+The number of related works does not resolve the problem. Adding more works can increase the apparent strength of the relationship without identifying its direction.
+
+The paper also discusses restricted alternatives, including common-milieu models and dispersal models. These can become distinguishable under stipulated conditions, but that is a result about the restrictions imposed on the models, not a general proof that a hub must be the source.
+
+An especially important methodological observation follows: if the exact reverse model is excluded from a competition, a classifier's success within that competition cannot establish directional identification.
+
+2.4 Genre-conditioned partition
+The paper also examines the idea that genre distribution can establish literary dependence or partition a corpus into source-related groups.
+
+The problem is that genre is not necessarily independent of the hypothesis being tested.
+
+If a researcher first classifies material according to an assumed source relationship and then uses that classification to establish the relationship, the procedure risks circularity.
+
+A genre distinction can be real and informative without being directional.
+
+2.5 The succession of compositional operations
+Morrow further questions whether identifying a plausible sequence of compositional operations establishes that this sequence actually occurred.
+
+An account might describe a text as having undergone adaptation, rearrangement, supplementation and redaction.
+
+Those operations may be executable and may explain the resulting configuration. But demonstrating that a sequence could produce a text is different from establishing that it did produce it.
+
+This is another application of the distinction between transformation (T) and historical realization (H).
+
+The broader conclusion of Part I is that the conventional directional arguments repeatedly confuse a plausible account of textual difference with an identifiable account of textual history.
+
+3. Why the convergence of arguments does not solve the problem
+Section 6 is one of the paper's most consequential sections.
+
+A common defence of a received chronology is that no single argument establishes it, but several arguments collectively do:
+
+Editorial fatigue.
+
+Brevity.
+
+Narrative order.
+
+Redactional tendencies.
+
+Distribution of shared material.
+
+Stylistic and lexical observations.
+
+Morrow asks whether combining underdetermined observations necessarily produces a determined conclusion.
+
+His answer is no.
+
+There are three distinct problems.
+
+First, logical convergence. A conjunction identifies direction only if it excludes some admissible historical explanation that the individual observations do not exclude. That additional exclusion must be demonstrated.
+
+Second, dependence between observations. Several apparent arguments may be traces of one compositional act. Counting them as independent evidence artificially multiplies the evidentiary weight.
+
+Morrow makes a useful distinction between:
+
+Joint identifiability: whether the combined observations eliminate additional historical possibilities.
+
+Statistical independence: whether observations can legitimately be counted as independent draws.
+
+The former is what the historical argument needs. The latter is a property of the statistical model and must not simply be assumed.
+
+Third, inherited orientation. Arguments can agree because they were all described from the same assumed historical position.
+
+For example, if a difference is repeatedly called an addition, an omission, a correction or a redactional improvement, the descriptions may already presuppose the same direction.
+
+Their apparent agreement is then partly an agreement of vocabulary and assumptions.
+
+Morrow does not rule out convergence as a legitimate method. He requires that the restrictions shared by the arguments be independently justified and that their dependence be modelled.
+
+His criticism is therefore more precise than saying that multiple weak arguments cannot make a strong argument. They can. But the additional identifying power must be demonstrated rather than presumed.
+
+4. The deeper problem: how evidence is produced
+Section 7 shifts the focus from inference to the construction of the evidence itself.
+
+Morrow identifies three problems.
+
+4.1 Selection
+The researcher may select features because they fit the proposed source model.
+
+The selected feature universe is therefore not an independent sample of the literary evidence.
+
+Morrow discusses co-information:
+
+I
+(
+A
+;
+B
+)
+−
+I
+(
+A
+;
+B
+∣
+R
+)
+I(A;B)−I(A;B∣R)
+This can discriminate particular fork and collider models, but it can be misleading when common environments or correlated antecedents are present.
+
+More strikingly, if the features are selected only because they occur in the proposed hub 
+R
+R, then 
+R
+R is constant in the selected ledger. The statistic becomes zero by construction.
+
+The problem is not necessarily that the statistic is mathematically incorrect. It is that the process generating the dataset has made the intended inference unavailable.
+
+4.2 Dependence
+A single act of composition can generate several observable traces.
+
+Those traces may look like independent pieces of evidence when they are actually manifestations of the same underlying event.
+
+This is especially important in literary criticism, where a single compositional decision can affect wording, sequence, narrative structure and characterization simultaneously.
+
+4.3 Model adequacy
+A comparison among several possible histories is not meaningful if all the candidate histories are inadequate.
+
+The method must be allowed to return the answer that none of its models explains the evidence.
+
+Morrow's proposed reporting discipline is consequently threefold:
+
+Record the conditions that made the observations available.
+
+Identify the unit of independent support.
+
+Establish the adequacy of the model family.
+
+This is a major methodological claim: more sophisticated mathematics cannot compensate for a badly constituted dataset or an inadequate description of the historical possibilities.
+
+5. The central computational argument: lexical similarity is not literary continuity
+Part II turns from logical counterexamples to the archive's actual computational experiments.
+
+This is where the paper's subtitle, Limits of the Lexical, becomes especially important.
+
+Morrow's recurring formulation is:
+
+A transformation keeps the relation and replaces the material.
+
+The distinction is between the words that happen to survive a transformation and the underlying literary operation that connects the works.
+
+5.1 Stylometry cannot determine the number of authors
+The Plato–Aristotle investigation tests whether stylistic clustering can distinguish individual makers.
+
+Morrow reports an important counterexample: a single documented author writing under a constructed persona can produce stylistic separation comparable to that between different authors.
+
+The Chatterton case is particularly relevant. Thomas Chatterton's writing as Rowley separates from his own verse with a reported score of 0.864.
+
+The implication is straightforward:
+
+Stylistic separation can be real.
+
+Statistical classification can be strong.
+
+Neither necessarily establishes distinct authorship.
+
+A computational instrument may identify register, genre, persona or mode rather than maker identity.
+
+This also undermines attempts to infer a sequence of authorship from stylistic differences alone.
+
+5.2 Lexical statistics measure confounding variables
+The paper tests lexical instruments against relationships whose direction is independently documented, including Albert–Aquinas, Freud–Jung and Wundt–Titchener.
+
+The reported results are revealing.
+
+Statistics that initially appeared discriminatory were sensitive to period, dialect, genre, subject and corpus size.
+
+Controlling corpus size removed much of their apparent discriminatory power.
+
+The forward-minus-reverse asymmetry statistic produced signs of +5.7, +1.5 and −5.0 across three documented master–pupil pairs.
+
+The statistic therefore did not reliably recover the known direction.
+
+Morrow's point is not that lexical statistics have no value. They can measure lexical relationships, historical vocabulary, register and other features.
+
+The problem is treating those measurements as if they were automatically measurements of literary descent.
+
+5.3 The Aristotle–Theophrastus experiment
+The paper examines the relationship between Theophrastus's On First Principles and Aristotle's Metaphysics Lambda.
+
+Here, sentence-level argumentation appears more informative than frequency-based measurement.
+
+Morrow identifies connective structures, interrogative sequences and completion markers that establish relationships between argumentative passages.
+
+But he carefully refuses to turn an order of argument into an order of historical production.
+
+One instrument, directed rare-term uptake, performs well on documented continuations:
+
+Fragment to Lambda: +5.04.
+
+Lambda to fragment: +2.17.
+
+AUC on documented continuations: 0.937 in Greek and 0.971 in Pessoa.
+
+Yet even this result has limitations. A school closely reading its founder could generate the same pattern. The measure establishes continuation, not necessarily priority.
+
+That qualification exemplifies the paper's methodological discipline: a successful instrument must be described according to what it actually measures.
+
+5.4 The Revelation–New Testament experiments
+This is the largest and most important computational case study.
+
+Morrow examines rare words, shared phrases, lexical roots, semantic frames and relational configurations.
+
+The results repeatedly show that lexical instruments miss literary relationships when transformations alter the vocabulary.
+
+For example, the paper identifies fourteen Revelation–Matthew relationships in which a lexical root is retained but its grammatical form changes:
+
+Nouns become verbs.
+
+States become actions.
+
+Objects are exchanged while their roles remain.
+
+A bearer is replaced.
+
+An underlying textual member is restored.
+
+The lemma instrument misses all fourteen.
+
+This is not simply a technical problem with one particular algorithm. It demonstrates a conceptual limitation: an instrument that searches for retained words cannot reliably identify an operation whose purpose is to transform those words.
+
+Another striking example is the Galatians–Revelation mapping. Of 389 proposed correspondences, 184 share no content lemma.
+
+The relationship, as interpreted in the paper, is carried through transformed literary configurations rather than simple verbal repetition.
+
+Morrow also reports that rare-word and phrase instruments frequently find as many apparent connections under null models as in the actual texts. Their apparent successes therefore fail the relevant controls.
+
+The paper's broader distinction is:
+
+Instrument
+
+What it can see
+
+What it may miss
+
+Word frequency
+
+Vocabulary distribution
+
+Semantic transformation
+
+Rare-word overlap
+
+Unusual shared terminology
+
+Changed terminology
+
+Phrase matching
+
+Preserved sequences
+
+Reordered or rewritten sequences
+
+Frame analysis
+
+Shared semantic roles
+
+Deeply transformed configurations
+
+Relational analysis
+
+Who does what to whom
+
+Relations not captured by its representation
+
+The crucial insight is that the form in which a literary relationship is realized determines whether an instrument can detect it.
+
+6. The proposed alternative: relational and transformation-based criticism
+The paper does not stop at criticizing existing instruments.
+
+Section 11 proposes what a more adequate computational textual criticism would need to do.
+
+Its central recommendation is to move from lexical comparison toward the comparison of literary relations and operations.
+
+Instead of asking only whether two texts share words, a relational instrument should ask:
+
+Who acts?
+
+Upon whom or what?
+
+In what role?
+
+What changes?
+
+What remains?
+
+What is exchanged, inverted, restored or transformed?
+
+Morrow uses operational categories such as KEEP, EXCHANGE, TURN and INVERT.
+
+This is a fundamentally different conception of literary evidence.
+
+Consider two texts in which the same narrative configuration survives, but the participants and vocabulary have changed. A word-matching algorithm may find little correspondence. A relational instrument might recognize that the same literary operation has been carried into a new realization.
+
+However, Morrow insists on three requirements:
+
+Calibration on known transformations. An instrument must be tested on examples where the relationship and its direction are independently established.
+
+Testing against incorrect alternatives. A proposed transformation grammar must be tested against held-out examples and matched wrong keys, not merely the examples used to construct it.
+
+Ability to find against its maker. The instrument must be capable of rejecting the researcher's preferred interpretation.
+
+These are not optional refinements. They are the conditions for claiming that an instrument has demonstrated discriminatory power.
+
+7. The Gospel of Antioch as the calibration experiment
+The Gospel of Thomas: Manuscripts, Texts, and Early Citations - Owlcation
+ 
+John 1.14: Καὶ ὁ λόγος σὰρξ ἐγένετο . . . | The Island Parson
+ 
+Papyrus Egerton 2, fragment 2 (recto) | Judaism and Rome
+ 
+Did Matthew, Mark, Luke and John REALLY Write the Gospels? Short Conversations | by Street Theologian | Medium
+ 
+File:Papyrus 66 (GA).jpg - Wikimedia Commons
+ 
+File:Papyrus 1 - recto.jpg - Wikimedia Commons
+ 
+Sections 12–14 introduce the paper's most unusual experimental object: the Gospel of Antioch.
+
+The Gospel of Antioch is a modern sayings gospel composed by the present author under the name Jack Feist, using the Gospel of Thomas as its antecedent.
+
+Both works contain 114 numbered sayings.
+
+Crucially, the direction of dependence is independently known through the living maker, compositional design and declared provenance.
+
+This makes the pair useful as a calibration object. Unlike disputed ancient texts, it does not require the computational instrument to establish the historical direction it is being tested against.
+
+7.1 Why this example matters
+Morrow demonstrates that transformations can preserve a literary operation while substantially changing the words and meaning.
+
+For instance, Thomas 4 presents an exchange involving an older person, an infant, the first and the last, and the many becoming one.
+
+Antioch 4 reworks this into an epistemic and ethical configuration: an intelligent person acknowledges error even when the interlocutor is wrong, and the last becomes first.
+
+The surface wording and immediate argument differ. Yet Morrow reads an inherited relational operation in the transformation.
+
+Thomas 7 and Antioch 7 provide another example. The former uses the lion and human in a paradoxical relationship of consumption, blessing and curse. The latter reworks the structure around hearing, death and life.
+
+The purpose is to show that literary continuity need not consist of preserved phrases or propositions.
+
+7.2 Recognition is not reconstruction
+Section 14 distinguishes three capacities:
+
+Preserving a configuration.
+
+Recognizing a correspondence.
+
+Generating a new realization from an inherited grammar.
+
+These capacities should not be confused.
+
+A reader might recognize that two passages share an operation without being able to reconstruct exactly how one was produced from the other.
+
+Equally, a generative grammar might produce multiple legitimate realizations from the same source.
+
+This is an important qualification to the relational approach: even when the underlying transformation is identifiable, its precise historical realization may remain underdetermined.
+
+8. The recognition arrow—and the paper's self-criticism
+Section 15 proposes a potentially useful directional phenomenon.
+
+Morrow reasons that a derivative text preserves some relations from its source but adds its own specificity.
+
+Consequently:
+
+Starting from the derivative, a reader may be able to identify the source through the preserved relationships.
+
+Starting from the source, a reader faces many possible derivatives.
+
+This suggests that readers querying from the derivative should localize and converge on the source more successfully than readers querying from the source should localize the derivative.
+
+The paper calls this the recognition arrow.
+
+But its experiments do not establish the effect.
+
+The initial results looked promising. The apparent asymmetry survived an initial correction for confounding. Further controls, however, showed that the original result was not reliable.
+
+The paper explicitly retains the instrument as a promising but uncalibrated method.
+
+It specifies six kinds of further validation, including:
+
+Consistent results across known-direction pairs that are not already at a measurement ceiling.
+
+Negative controls using random and degree-preserving maps.
+
+Reciprocal designs controlling for genre and query direction.
+
+Independently established alignments.
+
+More than one model family and human readers.
+
+Replication on different author pairs with genre-matched controls.
+
+This section is especially important for understanding the paper's intellectual position.
+
+Morrow is not simply proposing a new computational method to replace old ones. He is showing how an apparently successful new method can reproduce the same inferential mistake that the paper criticizes.
+
+The willingness to withdraw the initial directional interpretation is part of the argument, not an incidental experimental detail.
+
+9. What would actually justify a historical arrow?
+Section 16 provides the paper's final methodological framework.
+
+Morrow distinguishes four possible standings for a directional method:
+
+Standing
+
+Meaning
+
+Identified
+
+Every admissible history consistent with the evidence has the same direction
+
+Statistically discriminating
+
+The method changes the relative support for directions, with known error rates in a calibrated domain
+
+Underdetermined
+
+Admissible histories disagree about direction
+
+Systematically misleading
+
+The method produces the wrong direction under a specified alternative
+
+This is a useful distinction because it prevents the vague statement that a method simply "works."
+
+A method can be statistically useful without identifying a unique historical direction.
+
+The proposed validation procedure
+Morrow calls for a validation population that includes documented examples of:
+
+Adaptation and repair.
+
+Translation and paraphrase.
+
+Dispersal and compilation.
+
+Mixed histories and independent sibling texts.
+
+The validation should use both orientations of each proposed mechanism, independently selected samples, blind readers, matched alternatives and held-out literary families.
+
+Most importantly, the procedure must permit abstention and absolute model failure.
+
+Joint necessity
+The positive proposal in §16.3 is particularly significant.
+
+Morrow proposes:
+
+Enumerate the competing historical explanations.
+
+Constrain them with independently warranted observations.
+
+Retain mixed histories and common compositional practices as possibilities.
+
+Report the directions shared by every surviving history, together with minimal certificates explaining why.
+
+This is a more demanding standard than choosing the explanation with the highest relative likelihood.
+
+A hypothetical source can be a legitimate historical possibility. But it should not be treated as an observed document simply because it helps explain the surviving texts.
+
+10. The philosophical conclusion: the loss of a reader
+Section 17 gives the paper a broader intellectual significance.
+
+Morrow argues that literary traditions may be connected not merely by the propositions they transmit but by the operations through which they transform inherited material.
+
+A tradition can preserve its texts while losing the ability to recognize how those texts were composed.
+
+This produces a paradox:
+
+The material evidence survives.
+
+The textual relationships may survive.
+
+The inherited compositional operations become unrecognizable.
+
+Later readers consequently mistake the relationships they can recognize for the totality of historical relationships.
+
+The Gospel of Antioch serves as the demonstration of this possibility.
+
+A work can be faithful to an antecedent precisely by changing its vocabulary, characters, genre, rhetorical function and propositions.
+
+The literary difference can be evidence of continuity rather than evidence against it.
+
+Morrow's proposed future research is to test this hypothesis across documented transformations, using trained human readers as well as computational instruments.
+
+He does not claim to have established that the historical New Testament emerged through the proposed Revelation-first sequence. Indeed, he explicitly says that no new New Testament chronology is established by the paper.
+
+That qualification is essential.
+
+11. What the paper establishes—and what it does not
+My reading suggests that the argument operates on three levels.
+
+Established within the paper's formal demonstrations
+1. The logical critique
+
+Several familiar arguments for textual direction are reversible under unrestricted historical models. Their observations do not uniquely identify an arrow.
+
+Documented experimental findings
+2. The computational critique
+
+The archive's lexical and stylometric instruments often measure period, genre, register, edition, corpus size or preserved vocabulary rather than historical direction. Known transformations expose substantial blind spots.
+
+Research programme, not established conclusion
+3. The positive proposal
+
+Relational and transformation-based instruments may recover literary continuity that lexical methods miss. The Antioch experiment provides a known-provenance calibration object, but the recognition arrow remains uncalibrated.
+
+There are also important limitations to bear in mind when evaluating the paper critically.
+
+Formal possibility is not historical frequency. Showing that two directions can produce identical observations does not demonstrate that both occurred equally often in ancient literary production.
+
+The unrestricted model is deliberately demanding. A useful historical method may work within a narrower class of histories, provided its restrictions are independently warranted.
+
+The calibration corpus is limited. A modern, documented rewriting is valuable, but it cannot automatically represent every ancient practice of composition, transmission and compilation.
+
+Relational interpretation remains difficult. Recognizing a shared literary operation can itself depend on interpretive judgments. The paper acknowledges that recognition and exact source reconstruction are different capacities.
+
+The archive's own research programme remains provisional. Its positive historical hypothesis must satisfy the same standards imposed on competing chronologies.
+
+These qualifications are not external objections that the paper overlooks. Several are explicitly incorporated into its research design.
+
+12. My overall interpretation
+The deepest argument of The Unwarranted Arrow is not simply that computational textual criticism needs better algorithms.
+
+It is that textual criticism needs a more rigorous account of what constitutes historical evidence.
+
+The paper challenges three assumptions:
+
+That a distinctive textual relationship automatically reveals its direction.
+
+That several mutually reinforcing observations necessarily provide independent historical confirmation.
+
+That the words preserved between texts are an adequate representation of the literary operations connecting them.
+
+Its alternative is a form of computational philology that studies relations, transformations and compositional operations, calibrated against known histories and tested against rival explanations.
+
+There is also a productive tension in the work. It argues that the history of literature may be more continuous than our lexical methods allow us to see, while refusing to claim that its own preferred account of that continuity has been established.
+
+That restraint is arguably the paper's most important methodological achievement.
+
+The title's unwarranted arrow is the arrow assigned to a textual relationship before the evidence has earned the right to assign it.
+
+The paper does not demand that scholars stop making historical arguments. It demands that they distinguish what they have observed, what their models can explain, and what they have actually identified.
+
+Primary source
+Talos Morrow, The Unwarranted Arrow: Computational Textual Criticism, Identifiability, and the Limits of the Lexical (EA-ARROW-01), v1.0, 6 December 2026, Alexanarch deposit #1834, AXN:0DEB.
+
+Read the complete deposited text 
+
+Download the full Markdown text 
+
+The analysis above draws principally on §§1–8 (the formal critique), §§9–10 (the computational record), §§11–16 (the proposed methodology and calibration), and §17 (the concluding intellectual hypothesis). I have also preserved the distinction the author makes between demonstrated results and claims that remain under investigation.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
