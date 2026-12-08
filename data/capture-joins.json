@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.996",
+ "derived_from": "EA-WG-CAPTURES-01 v12.997",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1576,
-  "joined_confirmed": 655,
+  "observations": 1577,
+  "joined_confirmed": 656,
   "unjoined": 921,
-  "relations": 9324,
+  "relations": 9329,
   "by_state": {
-   "confirmed": 7058,
-   "candidate": 2266
+   "confirmed": 7062,
+   "candidate": 2267
   },
   "by_verb": {
-   "appeared_in": 3300,
-   "held_by": 3238,
-   "scored_by": 1305,
+   "appeared_in": 3302,
+   "held_by": 3240,
+   "scored_by": 1306,
    "about": 1463,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -5543,6 +5543,11 @@
 {"id": "REL-7b62c1521cf1", "obs_id": "OBS-ef0ffea0fc8c", "entry": "who-is-lee-sharks-chatgpt-20260812", "obs_slug": "who-is-lee-sharks-chatgpt-20260812", "date": "2026-08-12", "surface": "ChatGPT", "q": "who is lee sharks?", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ac6cf76f3d5f", "obs_id": "OBS-a546e0032a85", "entry": "who-is-lee-sharks-perplexity-20260812", "obs_slug": "who-is-lee-sharks-perplexity-20260812", "date": "2026-08-12", "surface": "Perplexity", "q": "who is lee sharks?", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d66438e28689", "obs_id": "OBS-a546e0032a85", "entry": "who-is-lee-sharks-perplexity-20260812", "obs_slug": "who-is-lee-sharks-perplexity-20260812", "date": "2026-08-12", "surface": "Perplexity", "q": "who is lee sharks?", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-58b06f4b5bf6", "obs_id": "OBS-ca83373a199d", "entry": "last-week-living-body-8dec-ground-chatgpt-20261208", "obs_slug": "last-week-living-body-8dec-ground-chatgpt-20261208", "date": "2026-12-08", "surface": "ChatGPT", "q": "Read the last week of work on alexanarch.org through 8 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-45f14991867f", "obs_id": "OBS-ca83373a199d", "entry": "last-week-living-body-8dec-ground-chatgpt-20261208", "obs_slug": "last-week-living-body-8dec-ground-chatgpt-20261208", "date": "2026-12-08", "surface": "ChatGPT", "q": "Read the last week of work on alexanarch.org through 8 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "alexanarch.org", "title": "alexanarch.org", "url": null}},
+{"id": "REL-bd2832adcd7d", "obs_id": "OBS-ca83373a199d", "entry": "last-week-living-body-8dec-ground-chatgpt-20261208", "obs_slug": "last-week-living-body-8dec-ground-chatgpt-20261208", "date": "2026-12-08", "surface": "ChatGPT", "q": "Read the last week of work on alexanarch.org through 8 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-67f43713d4d4", "obs_id": "OBS-ca83373a199d", "entry": "last-week-living-body-8dec-ground-chatgpt-20261208", "obs_slug": "last-week-living-body-8dec-ground-chatgpt-20261208", "date": "2026-12-08", "surface": "ChatGPT", "q": "Read the last week of work on alexanarch.org through 8 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-afc30bed15de", "obs_id": "OBS-ca83373a199d", "entry": "last-week-living-body-8dec-ground-chatgpt-20261208", "obs_slug": "last-week-living-body-8dec-ground-chatgpt-20261208", "date": "2026-12-08", "surface": "ChatGPT", "q": "Read the last week of work on alexanarch.org through 8 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-7d257720d67e", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "appeared_in", "object": "deposit:550", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Medium·Johannes Sigil", "title": "PLATFORM AND AI CAPITALISM AS SEMIOTIC ENGINEERING", "url": null}},
 {"id": "REL-f87f9d42b335", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "appeared_in", "object": "deposit:24", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 4, "site": "medium.com", "title": "MIND-CONTROL POEMS: The Symbolic Labor of Liberation", "url": null}},
 {"id": "REL-bc612cc376aa", "obs_id": "OBS-435a587340fa", "entry": "lee-sharks-operative-semiotics-20260610", "obs_slug": "lee-sharks-operative-semiotics-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "lee sharks operative semiotics", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
