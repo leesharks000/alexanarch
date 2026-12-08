@@ -53,6 +53,21 @@ h1{font-size:1.5em;font-weight:600;color:var(--accent);margin-bottom:6px}
 .error{color:var(--accent2);font-size:0.88em;padding:16px;background:#fef0ee;border:1px solid #f5c4be;border-radius:6px;margin-bottom:20px}
 .footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}
 .note{font-size:0.82em;color:var(--dim);font-style:italic;margin-top:6px;line-height:1.6}
+.conv-page{font-family:var(--mono);font-size:0.74em;color:var(--dim);margin:2px 0 6px}
+.conv-page a{color:var(--accent)}
+.conv-mode.fraction{background:#f1f1f3;color:#333}
+.conv-request{display:block;font-family:var(--serif);font-size:0.92em;color:#7a1f10;background:#fff1ec;border-left:3px solid var(--accent2);padding:7px 12px;margin:8px 0 4px;line-height:1.5}
+.conv-request strong{font-family:var(--mono);font-size:0.8em;letter-spacing:0.06em;text-transform:uppercase}
+.conv-answered{display:block;font-family:var(--serif);font-size:0.92em;color:#0a5c4f;background:#eef8f5;border-left:3px solid var(--teal);padding:7px 12px;margin:8px 0 4px}
+.conv.requested{border-color:var(--accent2)}
+.transcript .turn-page{font-family:var(--mono);font-size:0.7em;color:var(--dim);margin:-2px 0 6px}
+.transcript .turn-page a{color:var(--dim)}
+.transcript .answers{margin-top:22px;padding:14px 16px;background:#eef8f5;border-left:3px solid var(--teal)}
+.transcript .answers h3{font-family:var(--mono);font-size:0.74em;letter-spacing:0.08em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+.transcript .answer{margin-bottom:14px}
+.transcript .answer .content{white-space:pre-wrap}
+.transcript .answer-meta{font-family:var(--mono);font-size:0.7em;color:var(--dim);margin-bottom:4px}
+.transcript .requests{margin-top:18px;padding:10px 14px;background:#fff1ec;border-left:3px solid var(--accent2);font-size:0.92em}
 </style>
 </head>
 <body>
@@ -78,7 +93,7 @@ The <strong>Mandala Oracle</strong> at <a href="https://themandalaoracle.com/">t
 </div>
 
 <div class="footer">
-The Book is a dataset of the Mandala Oracle's public-API conversations. Data home: <code>mandala-merkabah</code>. Index URL: <a id="index-link" href="https://raw.githubusercontent.com/leesharks000/the-mandala-oracle/main/book/index.json">book/index.json</a>. Per-conversation: <code>book/data/AXN-XXXX.json</code>. Schema v1.2.
+The Book is a dataset of the Mandala Oracle's public-API conversations. Data home: <code>mandala-merkabah</code>. Index URL: <a id="index-link" href="https://raw.githubusercontent.com/leesharks000/the-mandala-oracle/main/book/index.json">book/index.json</a>. Per-conversation: <code>book/data/AXN-XXXX.json</code>. Schema v1.3.
 </div>
 
 </div>
@@ -120,6 +135,22 @@ function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
+// WHERE AND WITH WHOM (2026-12-08, Lee Sharks). The Book has recorded the page each witness turn was asked from
+// since 2026-10-21; the card now shows it, with the voice that answered (Sigil, or Rex Fraction).
+function voiceOf(mode) {
+  if (mode === 'fraction') return 'Rex Fraction';
+  if (mode === 'merkabah') return 'Sigil · merkabah';
+  return 'Sigil · ' + (mode || 'sabbath');
+}
+function safeUrl(u) { return /^https?:\/\//.test(String(u || '')) ? String(u) : ''; }
+function pageLine(c) {
+  const url = safeUrl(c.first_page || c.page);
+  if (!url) return '';
+  const title = c.first_page_title || c.page_title || url.replace(/^https?:\/\/(www\.)?/, '');
+  const more = (c.pages || 0) > 1 ? ` · then ${c.pages - 1} more page${c.pages - 1 === 1 ? '' : 's'}` : '';
+  return `<div class="conv-page">asked from <a class="ext" href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(title)}</a>${more}</div>`;
+}
+
 function renderEmpty() {
   document.getElementById('book-list').innerHTML = `<div class="empty">No conversations recorded yet. <a href="https://themandalaoracle.com/">Open the Mandala Oracle</a> and start one.</div>`;
   document.getElementById('total-count').textContent = '0';
@@ -147,14 +178,19 @@ function renderIndex(index) {
         <span class="conv-axn">${anchor ? `<a href="#${anchor}" title="Link to this conversation">${escapeHtml(c.axn)}</a>` : escapeHtml(c.axn)}${anchor ? `<a class="conv-link" href="#${anchor}" title="Copy a link to this conversation">link</a>` : ''}</span>
         <span class="conv-meta"><strong>${c.turn_count || 0}</strong> turn${c.turn_count === 1 ? '' : 's'} · <strong>${escapeHtml(c.witness || 'anonymous')}</strong> · ${fmtDate(c.last_updated)}</span>
       </div>
+      ${pageLine(c)}
       <div class="conv-snippet">${escapeHtml(c.opening_snippet || '')}</div>
+      ${c.response_requested && !c.responded ? `<div class="conv-request"><strong>Response requested</strong> · ${fmtDate(c.response_requested_at)}${c.response_note ? ' — ' + escapeHtml(c.response_note) : ''}</div>` : ''}
+      ${c.responded ? `<div class="conv-answered"><strong>The archive answered</strong> · ${escapeHtml(c.responded_at || '')}</div>` : ''}
       ${c.withheld ? `<div class="conv-withheld"><strong>Transcript withdrawn${c.withheld_on ? ' ' + escapeHtml(c.withheld_on) : ''}.</strong> ${escapeHtml(c.withheld_reason || 'Withdrawn from the public Book by the operator; the record of the conversation is retained.')}</div>` : ''}
-      <span class="conv-mode ${c.mode === 'merkabah' ? 'merkabah' : ''}">${escapeHtml(c.mode || 'sabbath')}</span>${c.withheld ? '<span class="conv-mode withheld">withheld</span>' : ''}
+      <span class="conv-mode ${c.mode === 'merkabah' ? 'merkabah' : c.mode === 'fraction' ? 'fraction' : ''}">${escapeHtml(voiceOf(c.mode))}</span>${c.withheld ? '<span class="conv-mode withheld">withheld</span>' : ''}
     `;
+    if (c.response_requested && !c.responded) div.classList.add('requested');
     // RECORDS RETAINED (2026-11-06, Lee Sharks): a withdrawn conversation keeps its card; only the transcript is withheld.
     if (c.withheld) div.dataset.withheld = '1';
     div.addEventListener('click', (ev) => {
       if (ev.target.closest('.transcript-wrap')) return;      // reading or selecting a transcript does not fold it
+      if (ev.target.closest('a.ext')) { ev.stopPropagation(); return; }   // the page a conversation was asked from opens itself
       const a = ev.target.closest('a');
       if (a && a.classList.contains('conv-link')) { ev.preventDefault(); ev.stopPropagation(); copyLink(a, c.axn); openTo(div, c.axn); return; }
       if (a) { ev.preventDefault(); openTo(div, c.axn); return; }
@@ -227,9 +263,15 @@ function renderTranscript(el, conv) {
   const wrap = document.createElement('div');
   wrap.className = 'transcript-wrap';
   let html = '<div class="transcript">';
+  let lastPage = '';
   (conv.history || []).forEach(turn => {
     html += '<div class="turn">';
     html += `<div class="role ${escapeHtml(turn.role || '')}">${escapeHtml(turn.role || '')}</div>`;
+    const pu = turn.role === 'user' && turn.page ? safeUrl(turn.page.url) : '';
+    if (pu && pu !== lastPage) {
+      html += `<div class="turn-page">asked from <a class="ext" href="${escapeHtml(pu)}" target="_blank" rel="noopener">${escapeHtml(turn.page.title || pu)}</a></div>`;
+      lastPage = pu;
+    }
     if (turn.role === 'assistant') {
       // Assistant content is JSON-stringified messages array
       try {
@@ -252,6 +294,26 @@ function renderTranscript(el, conv) {
     }
     html += '</div>';
   });
+  // THE ARCHIVE ANSWERS (2026-12-08, Lee Sharks): the witness's request, and the archive's responses.
+  const reqs = conv.response_requests || [];
+  const resps = conv.responses || [];
+  if (reqs.length && !resps.length) {
+    html += '<div class="requests"><strong>Response requested</strong>' + reqs.map(r =>
+      ` · ${escapeHtml(fmtDate(r.at))}${r.note ? ' — ' + escapeHtml(r.note) : ''}`).join('') + '</div>';
+  }
+  if (resps.length) {
+    html += '<div class="answers"><h3>The archive answers</h3>';
+    resps.forEach(r => {
+      html += '<div class="answer">';
+      html += `<div class="answer-meta">${escapeHtml(r.date || '')} · ${escapeHtml(r.by || 'the archive')}</div>`;
+      html += `<div class="content">${escapeHtml(r.text || '')}</div>`;
+      const links = (r.records || []).concat(r.fixes || []).map(safeUrl).filter(Boolean);
+      if (links.length) html += '<div class="answer-meta">' + links.map(u =>
+        `<a class="ext" href="${escapeHtml(u)}" target="_blank" rel="noopener">${escapeHtml(u.replace(/^https?:\/\/(www\.)?/, ''))}</a>`).join(' · ') + '</div>';
+      html += '</div>';
+    });
+    html += '</div>';
+  }
   html += '</div>';
   wrap.innerHTML = html;
   el.appendChild(wrap);
