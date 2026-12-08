@@ -1,0 +1,72 @@
+{
+ "axn": "AXN:0DFD.ARCHIVAL.🗼✖️🕖🟤🤙🌀",
+ "position": "0DFD",
+ "family": "ARCHIVAL",
+ "registered": "2026-12-08T23:25:04.637Z",
+ "status": "witnessed-unverified",
+ "verified_at": null,
+ "last_verified_at": null,
+ "verification_method": null,
+ "core_stored": false,
+ "custody": {
+  "terms": "Stored cores live in this archive's public version-controlled repository and are served without account, login, or expiry. Any change or removal appears as a dated commit; nothing is silently deleted.",
+  "single_point_of_failure": "One administrator, one code host, one serving platform. Durable against link rot, accidental overwrite and quiet editing; NOT durable against a platform decision — this archive was itself terminated elsewhere in June 2026. A registry entry is a record, not a promise of perpetual hosting.",
+  "mirror_freely": "Listed with hash and length in /resourcesync/resourcelist.xml and /data/symbolon-registry/MANIFEST.json, and checksummed in /SHA256SUMS.txt. Fetch, hash, compare — copying requires no permission and verification requires no trust in this archive. Independent custody means a copy held by someone who is not this archive's administrator, on a platform it does not use.",
+  "depositor_holds": "The depositor's own original plus the Seed A sidecar can prove the work anywhere, with or without this archive. That is the point of splitting the identifier in two."
+ },
+ "retrieval": null,
+ "note": "The registry witnesses the tuple and its internal consistency (glyphs recomputed from hashes at ingest). Seed B was not seen; verification against bytes is a separate act per SPEC §9.",
+ "spec": "AXN-SYMBOLON-SPEC v0.2 · https://www.alexanarch.org/s/records/1432/",
+ "tuple": {
+  "axn0": {
+   "glyphs": "🗼✖️🕖🟤🤙🌀",
+   "sha256": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b"
+  },
+  "axn1": {
+   "glyphs": "🌒🪞🟢⚪🌠➕",
+   "sha256": "0159c4c7ea90fecba774325f78180f7503dbb1204ee0df597c2c7efc1054be00"
+  }
+ },
+ "glyph_table": "v2.1",
+ "position_note": "The hex position is a registry address allocated from the shared AXN sequence (data/symbolon-registry/allocation.json). An address is not a verification.",
+ "seed_a": {
+  "axn_spec": "AXN-SYMBOLON-SPEC v0.2",
+  "spec_record": "https://www.alexanarch.org/s/records/1432/",
+  "spec_axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "reconstruction_class": "content-addressed",
+  "stamp_generation": 1,
+  "axn0": {
+   "glyphs": "🗼✖️🕖🟤🤙🌀",
+   "sha256": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b",
+   "role": "identity kernel of the sealed core (the original, pre-stamp bytes)"
+  },
+  "axn1": {
+   "glyphs": "🌒🪞🟢⚪🌠➕",
+   "sha256": "0159c4c7ea90fecba774325f78180f7503dbb1204ee0df597c2c7efc1054be00",
+   "role": "kernel of the stamped file as it circulates (tamper witness; not a name)"
+  },
+  "manifest": [
+   {
+    "part": 1,
+    "filename": "README.md",
+    "sha256": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b",
+    "bytes": 2906
+   }
+  ],
+  "stamp_geometry": {
+   "format": "text",
+   "method": "suffix_comment_block",
+   "delimiters": [
+    "<!-- AXN-STAMP-BEGIN",
+    "AXN-STAMP-END -->"
+   ],
+   "stamp_bytes": 222,
+   "strip_stamp": "remove exactly stamp_bytes from the end (or delimiter block); byte-reversible",
+   "strip_reversible": true
+  },
+  "created": "2026-12-08T23:24:59.532Z",
+  "generator": "https://www.alexanarch.org/mint/stamp/ (client-side; WebCrypto)",
+  "family": "ARCHIVAL",
+  "registration": "kernel is authority-independent; registry witnessing via https://www.alexanarch.org/deposit/ or by sending this sidecar to the archive"
+ }
+}
