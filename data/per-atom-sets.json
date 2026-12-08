@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 627,
- "with_atom_set": 623,
+ "count": 628,
+ "with_atom_set": 624,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -203050,6 +203050,247 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-07",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-07"
+  },
+  {
+   "id": "TGT-dep-1837-erratum-to-erasing-the-reader-deposit-1823",
+   "name": "Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Erratum': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1837,
+     "title_quote": "Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Erratum to Erasing the Reader (Deposit #1823)",
+      "Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-08",
+      "8 December 2026",
+      "December 8, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-08",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The erratum is falsified if §3.6 of #1823 does not set the book's account of its origin after the citation; if the quoted reader objection does not appear in the preserved returns; or if the deposited text of #1823 has been altered.",
+     "evidence": [
+      {
+       "record_quote": "The erratum is falsified if §3.6 of #1823 does not set the book's account of its origin after the citation; if the quoted reader objection does not appear in the preserved returns; or if the deposited text of #1823 has been altered.",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Erratum",
+     "evidence": [
+      {
+       "record_quote": "Erratum",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1837"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1823",
+      "Erasing the Reader",
+      "#1824",
+      "How to Compose a Messiah",
+      "#1822",
+      "EA-CORPORA-45"
+     ],
+     "reference": "Erasing the Reader (#1823), How to Compose a Messiah (#1824), EA-CORPORA-45 (#1822)",
+     "evidence": [
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1837"
+      },
+      {
+       "record_quote": "#1824",
+       "locus": "data/registry.json #1837"
+      },
+      {
+       "record_quote": "#1822",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1837",
+      "AXN:0DFA",
+      "deposit 1837",
+      "0DFA"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1837"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1837 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-08",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-08"
   }
  ],
  "entity_pass": {
@@ -203667,6 +203908,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1836-the-new-testament-is-not-a-christian-book"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-08",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1837-erratum-to-erasing-the-reader-deposit-1823"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
