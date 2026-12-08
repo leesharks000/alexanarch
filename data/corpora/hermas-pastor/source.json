@@ -61,5 +61,18 @@
   "family": "ORIGINAL",
   "glyph_table": "v2.1",
   "assigned": "2026-12-03"
- }
+ },
+ "repairs": [
+  {
+   "date": "2026-12-08",
+   "kind": "mislabelled script, repaired mechanically",
+   "lines": "text/hermas-pastor.txt ll. 1521–1596 (Sim. 9.30.3 to the end of Sim. 10)",
+   "defect": "Where the Athos manuscript ends (Lake's note, l. 1520) Lake prints the Latin (L1). The First1KGreek TEI carries that Latin in Greek letters, a beta-code conversion applied to Latin (e.g. 'θυοδσι δε ξετερ μοντιβυς' for 'quodsi de ceter montibus', as the TEI spells it). The original XML is unchanged and still carries the defect; the seated text inherited it.",
+   "method": "Each unaccented word in those lines made only of plain Greek letters was transliterated back letter by letter (ξ→c, θ and #3→q, η→h, ϝ→v, χ→x, Ω→V, σ/ς→s, the rest one to one) by rebuild/corpora/repair_hermas_latin_20261208.py. Accented words (the Greek preserved in the Oxyrhynchus papyrus and Antiochus) and unaccented Greek enclitics standing among Greek words were left as they were. Lake's English notes were already in Latin letters and are unchanged. Nothing was corrected by hand: misreadings in the TEI (e.g. 'fanere', 'tarn', 'can didi') stand as the TEI has them.",
+   "prior_sha256": "e914c068f18229427a34e7db2c6abb8a8da70a82a3240149de4c4a3dd8d054e0",
+   "sha256": "3735a87082cff58b25e4a80726b3468b3913204f14b4d9fcc8dee643af97331b",
+   "ruling": "Lee Sharks, 2026-12-08 16:33: \"both, yes.\"",
+   "axn": "The seat's AXN (AXN:0DCD.ORIGINAL…) was assigned from the manifest as seated on 2026-12-03 (axn_basis.sha256, which matches the prior manifest) and is kept as the seat's identifier; the manifest now carries the repaired text's hash, 21283f3379a8fbb3035ce5c74ed24643880c9f61ef6a6a18acf71659d7b38564."
+  }
+ ]
 }
