@@ -619058,8 +619058,8 @@
           "deposit_number": 1837,
           "axn": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀",
           "relation": "corrected_by",
-          "note": "erratum — presentation of the citation (§3.6, §10.4): Gal 1:12 cites Revelation by its first line; the phrase names the book, not the figure of Jesus Christ in it or the chain of transmission it narrates; the book's account of its origin and the Logos reading are held and are not the citation's ground",
-          "severity": "presentation"
+          "note": "clarification of scope, not an error — §3.6 and §10.4 present the citation imprecisely: Gal 1:12 cites Revelation by its first line, and the phrase names the book, not the figure of Jesus Christ in it or the chain of transmission it narrates",
+          "severity": "clarification"
         }
       ],
       "references_concepts": [
@@ -619275,6 +619275,18 @@
           "field": "related_deposits",
           "reason": "corrected_by #1837 registered at the point of use, at the author's word (2026-12-08 01:28, 01:33); canonical bytes and AXN unchanged",
           "now": "corrected_by #1837"
+        },
+        {
+          "date": "2026-12-08",
+          "field": "remediation_note",
+          "reason": "at the author's word, 2026-12-08 02:37; canonical bytes and AXN unchanged",
+          "now": "set"
+        },
+        {
+          "date": "2026-12-08",
+          "field": "related_deposits",
+          "reason": "corrected_by #1837 re-typed as a clarification of scope, at the author's word 02:37",
+          "now": "severity clarification"
         }
       ],
       "playback": [
@@ -619291,7 +619303,8 @@
           "recording_sha256": "fb68364e72da480d51ed3273a037cca260356b0eceb1a11c4cffb187bfc2e3ad",
           "recording_bytes": 59911560
         }
-      ]
+      ],
+      "remediation_note": "2026-12-08: clarification of scope, not an error. At §3.6 and §10.4 the paper presents its central citation imprecisely: after the citation it gives the book's account of its origin (God, Jesus Christ, angel, John; Rev 1:1–2) and its reading of what is received in the book (the Logos of 19:13), and a reader can take these as what Paul's phrase names. Galatians 1:12 cites Revelation by its first line; Ἀποκάλυψις Ἰησοῦ Χριστοῦ is a title, cited under the convention collated in §3.7, and the phrase names the book, not the figure of Jesus Christ in it or the chain of transmission it narrates. The account of origin and the Logos reading are held; the citation rests on the form of the reference alone. Registered as #1837, which should have been issued as this remediation note (see #1837). Canonical bytes and AXN unchanged. Lee Sharks, 2026-12-08 02:37: \"its about scope - theres not really an error in the paper, this is clarifying an imprecise wording\""
     },
     {
       "deposit_number": 1824,
@@ -622949,7 +622962,16 @@
           }
         },
         "overall_conformance": "partial"
-      }
+      },
+      "remediation_note": "2026-12-08: this record should have been issued as a remediation note on #1823, not as a deposit. It clarifies the scope of an imprecise wording in #1823 (§3.6, §10.4); there is no error in that paper. The clarification is now also carried as #1823's remediation note. The record stands at its address with its bytes and AXN unchanged. Lee Sharks, 2026-12-08 02:37: \"its about scope - theres not really an error in the paper, this is clarifying an imprecise wording\"; 02:26: \"the erratum didnt need a deposit. there is a metadata field for it\".",
+      "modifications": [
+        {
+          "date": "2026-12-08",
+          "field": "remediation_note",
+          "reason": "at the author's word, 2026-12-08 02:37; canonical bytes and AXN unchanged",
+          "now": "set"
+        }
+      ]
     },
     {
       "deposit_number": 1838,
