@@ -1,0 +1,494 @@
+
+Log in
+
+What is The Greek Thomas (EA-REVFIRST-GTH-01)?
+It is a computationally assisted reconstruction of the Greek text of the Gospel of Thomas, accompanied by a new English translation and a detailed account of how the reconstruction was produced.
+
+The work was created by TACHYON (Claude, Anthropic) and deposited on 7 December 2026 in the Alexanarch archive as deposit #1835, identifier AXN:0DF5.
+
+It is not simply a translation of the Coptic Gospel of Thomas, nor is it a claim to have discovered a previously unknown Greek manuscript. It attempts something more specific: reconstructing a readable Greek version of Thomas by combining surviving ancient Greek manuscript evidence with carefully controlled reconstruction of the passages for which Greek evidence is missing.
+
+The document identifies itself as a critical text with:
+
+A reconstructed Greek text.
+
+An English translation facing the Greek.
+
+Source and witness labels for each textual unit.
+
+An editorial apparatus explaining restorations, decisions, computational procedures and uncertainties.
+
+Archived working files that allow readers to examine how the text was assembled.
+
+The document is published under a Creative Commons Attribution 4.0 (CC BY 4.0) licence.
+
+Primary source: Alexanarch deposit #1835 — The Greek Thomas (full document and apparatus) . 
+
+alexanarch.org
+
+1. The underlying textual problem
+The Gospel of Thomas survives through two different kinds of textual evidence.
+
+The Date of the New Oxyrhynchus Sayings of Jesus P.Oxy. 87.5575 | Variant Readings
+ 
+The Greek papyri
+
+Three ancient Greek witnesses:
+
+P.Oxy. 654
+
+P.Oxy. 1
+
+P.Oxy. 655
+
+These date approximately to 200–250 CE. They preserve portions of the Greek Gospel of Thomas.
+
+Oneness in the Gospel of Thomas — Integral Christian Network
+ 
+The Coptic manuscript
+
+Nag Hammadi Codex II, tractate 2 (NHC II,2), approximately 350 CE.
+
+This preserves a much more extensive version of Thomas in Coptic, including passages for which the Greek papyri provide no surviving text.
+
+The problem is that the Greek papyri are fragmentary. They cannot independently supply a complete Greek Gospel.
+
+The Coptic manuscript preserves the missing sayings, but it cannot simply be treated as though it were Greek. Reconstructing the Greek requires making decisions about vocabulary, morphology, syntax and idiom.
+
+This is the central task of the project.
+
+An important distinction in the document is that reconstructing a Greek version is not the same as establishing the original language in which Thomas was composed.
+
+The author explicitly declines to make that historical claim. Even though a Greek original is considered likely, the reconstruction does not use that likelihood as proof.
+
+
+
+alexanarch.org
+2. How the reconstruction works
+The project uses two different procedures depending on whether a Greek manuscript survives for a particular passage.
+
+A. Where Greek manuscripts survive: preserve and critically examine
+For surviving Greek passages, the project takes its text from the papyri, using the DCLP (Digital Corpus of Literary Papyri) EpiDoc editions.
+
+It does not simply accept every editorial restoration in those editions.
+
+Instead, it checks the restored Greek against the Coptic manuscript.
+
+The document reports the following results:
+
+Restoration measure
+
+Result
+
+Bracket groups examined
+
+166
+
+Restorations carrying content
+
+81
+
+Supported by the Coptic
+
+71
+
+Complete clauses absent from Coptic
+
+7
+
+Compatible with Coptic silence
+
+2
+
+Overruled, in logion 7
+
+1
+
+This is important because the Coptic is being used as a control on the reconstruction of damaged Greek, rather than as a reason to rewrite the Greek witnesses to make them agree.
+
+The project also preserves differences between the Greek and Coptic rather than automatically harmonizing them.
+
+B. Where Greek manuscripts are missing: compose Greek from Coptic
+For passages with no surviving Greek evidence, the project constructs Greek from the Coptic text.
+
+It calls these passages composed from the Coptic.
+
+The document describes a hierarchy of rules:
+
+Use attested Greek-Coptic correspondences first. Greek vocabulary and expressions already evidenced in the surviving papyri receive priority.
+
+Preserve Greek loanwords. Where the Coptic has borrowed Greek vocabulary, that evidence is retained.
+
+Use a controlled root layer. Content words are drawn from a lexicon developed specifically for the reconstruction.
+
+Apply Greek grammar. Particles, syntax and grammatical forms are supplied according to Greek linguistic rules.
+
+Prefer Thomas's Coptic wording over canonical parallels. The reconstruction does not simply import familiar Gospel formulations from Matthew, Mark or Luke.
+
+Represent Coptic asyndeton with καί (kai) where appropriate. This reflects the project's observation of how the surviving Greek papyri render comparable constructions.
+
+The purpose of this hierarchy is to prevent the reconstruction from becoming an exercise in making Thomas sound like other familiar Christian texts.
+
+It tries to reconstruct the Greek of this particular textual tradition.
+
+
+
+alexanarch.org
+3. How the computational method works
+This is one of the more distinctive aspects of the document. The reconstruction is not presented as a language model simply guessing what Greek might have sounded like.
+
+It uses a staged computational process, with explicit rules, recorded experiments and retained failures.
+
+The root-layer system
+The project builds a Greek lexical layer to help determine which Greek words are plausible equivalents for the Coptic vocabulary.
+
+Its working files include:
+
+gth_lex.py: builds lexical resources from aligned Greek and Coptic material.
+
+gth01.py: first reconstruction instrument.
+
+gth02.py: second reconstruction instrument.
+
+gth03_rederive.py: re-derives Greek roots that had initially depended on a restricted source.
+
+gth03_step2.py: applies further corrections to the root layer.
+
+The lexical resources use aligned biblical texts and a similarity measure called the Dice coefficient.
+
+In simplified terms, the process is:
+
+Coptic Thomas
+
+Words, lemmas and grammatical information
+
+Lexical alignment
+
+Compare Coptic vocabulary with aligned Greek material
+
+Candidate Greek roots
+
+Rank and evaluate possible lexical correspondences
+
+Controlled reconstruction
+
+Apply grammatical, lexical and textual rules
+
+Reconstructed Greek Thomas
+
+Greek text, English translation and apparatus
+
+The important feature is that the computational system does not independently establish what the ancient author wrote. It helps generate and constrain possible Greek equivalents.
+
+The three reconstruction experiments
+The apparatus documents three stages.
+
+Experiment
+
+Purpose
+
+Outcome
+
+GTH-01
+
+Initial lexical reconstruction
+
+Failed recall and loanword tests
+
+GTH-02
+
+Competitive lexical linking
+
+Recall of 0.421
+
+GTH-03
+
+Re-derivation and correction
+
+Removed dependence on restricted NT lexical material
+
+A particularly revealing decision concerns the use of Sahidica, a Sahidic New Testament resource associated with J. Warren Wells.
+
+The initial experiments used it as a secondary lexical resource. However, its academic-use-only terms made it unsuitable as a foundation for the publicly released reconstruction.
+
+The author therefore changed the method.
+
+Forty-two roots initially filled using that resource were re-derived from the Coptic material alone.
+
+Nineteen agreed with the earlier roots.
+
+Twenty-three differed, across five lemmas.
+
+The differences were treated as corrections.
+
+The final GTH-03 root layer sets the New Testament backoff contribution to zero.
+
+The document also records 56 occurrence-level corrections in the subsequent step.
+
+This matters because the project does not conceal an inconvenient methodological history. It retains the failed runs, describes their limitations and explains why the final lexical layer differs.
+
+The combined lexicon gth-lex.json is deliberately withheld from the public attachments because it contains Dice counts derived from the restricted Sahidica resource. The rebuilding script allows readers to reconstruct the lexical resources from their own copies of the source materials.
+
+
+
+alexanarch.org
+4. How to read the finished Greek text
+The document gives every textual unit one of three source classifications.
+
+P
+Papyrus
+
+Greek text actually preserved by the ancient papyrus witnesses, including editorially restored portions.
+P+C
+Papyrus plus Coptic
+
+A passage partly preserved in Greek, with its missing portion composed from the Coptic.
+C
+Coptic-derived composition
+
+A Greek passage composed from the Coptic because no usable Greek witness survives for that unit.
+The Greek typography also communicates editorial status:
+
+Notation
+
+Meaning
+
+Plain Greek letters
+
+Text of the papyrus
+
+[ ]
+
+Editorial restoration in a papyrus passage, or restoration within the Coptic manuscript
+
+⟨ ⟩
+
+Composition from the Coptic or an editorial overruling within a papyrus passage
+
+In wholly composed passages, the brackets are dropped.
+
+This is a useful feature: the reader can distinguish manuscript evidence from editorial intervention without having to consult a separate document for every sentence.
+
+Example: Logion 20
+The document presents logion 20 as:
+
+SOURCE CLASSIFICATION: C · NHC II,2
+
+λέγουσιν οἱ μαθηταὶ τῷ Ἰησοῦ· εἰπὲ ἡμῖν τίνι ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν.
+
+Its English rendering begins:
+
+The disciples said to Jesus, "Tell us what the kingdom of heaven is like."
+
+The full passage continues with the familiar mustard-seed image.
+
+The significance is not that the Greek sentence has been recovered from a surviving Greek manuscript. It has not. Its classification is C, meaning that it is a Greek composition based on NHC II,2.
+
+That distinction is essential when citing or using the work academically.
+
+Example: Logion 21
+Logion 21 is likewise marked C.
+
+It begins with Mary asking Jesus what his disciples are like. Jesus compares them to little children living in a field that does not belong to them.
+
+The reconstruction then continues through the parable of the field, the householder and the thief, concluding with the instruction to remain watchful.
+
+These examples demonstrate how the project converts the Coptic textual content into a continuous Greek literary text while maintaining a record of its evidential status.
+
+
+
+alexanarch.org
+5. Why the English translation is unusual
+The English is not translated directly from the Coptic manuscript.
+
+Instead, the workflow is:
+
+Coptic evidence → reconstructed Greek → English translation.
+
+This distinction is fundamental.
+
+The translation is intended to represent what the reconstructed Greek says, including the lexical and syntactical choices made during reconstruction.
+
+The document identifies the English as GTH-ENG-01 and describes it as the first English translation of this reconstructed Greek text.
+
+It also specifies two important translation principles:
+
+It follows the register of the Gospel of Antioch, associated with Lee Sharks.
+
+It does not borrow the wording of another published Gospel of Thomas translation.
+
+For example, the English rendering of logion 20 says:
+
+"It is like a mustard seed, the smallest of all seeds. But when it falls on worked ground, it puts out a great branch and becomes shelter for the birds of heaven."
+
+The wording "worked ground" is a translation of the reconstructed Greek expression, rather than an attempt to reproduce a familiar English translation.
+
+The translation also makes particular editorial choices explicit. For example, logion 43 retains "the Judeans" for οἱ Ἰουδαῖοι, and logion 65 retains the masculine pronoun for the servant, following the Greek.
+
+The English is therefore part of the project's reconstruction argument, not merely an accompanying convenience.
+
+
+
+alexanarch.org
+6. What the document actually delivers
+The deposited work contains 116 textual units, assembled into a facing Greek-English edition.
+
+Its architecture separates the readable text from the technical evidence supporting it.
+
+Component
+
+Function
+
+GTH-FACING-01
+
+Assembles the Greek and English texts
+
+GTH-RECON-01–06
+
+Six sections of the Greek reconstruction
+
+GTH-READ-01
+
+Editorial read-through and rulings
+
+GTH-ENG-01
+
+English translation
+
+GTH-APPARATUS
+
+Methodological and textual explanation
+
+GTH-03 files
+
+Lexical re-derivation and correction
+
+Python scripts
+
+Rebuilding and assembling the text
+
+The facing edition is assembled by scripts rather than manually retyped. The script reads the Greek from the six reconstruction files and the English from the translation file.
+
+This makes the deposited text reproducible in principle and reduces the risk of discrepancies between the working manuscripts and the published edition.
+
+7. What are the limitations?
+The document is unusually candid about what it has and has not established.
+
+There are several important qualifications.
+
+First: composed Greek is not manuscript evidence.
+
+Only passages marked P have direct Greek papyrus authority. P+C and C passages are reconstructions. They may be linguistically plausible and methodologically controlled, but they cannot be treated as newly discovered ancient Greek readings.
+
+Second: the reconstruction does not establish the original language of Thomas.
+
+The author explicitly separates the act of reconstructing Greek from the historical question of whether Thomas was originally composed in Greek, Syriac or another language.
+
+Third: the computational experiments have limitations.
+
+GTH-01 failed its tests, and GTH-02 achieved a reported recall of 0.421. The later GTH-03 corrections improve the lexical foundation, but the document does not claim that every reconstructed Greek word has been independently verified.
+
+Fourth: one surviving Greek witness remains unincorporated.
+
+The apparatus identifies an important outstanding issue: P.Oxy. 655 fragment d, associated with logion 24, was not included in the seated DCLP text and was not checked against the reconstruction.
+
+Consequently, logion 24 remains classified as composed from the Coptic, despite the existence of this surviving Greek witness.
+
+The document explicitly reserves this work for a subsequent version.
+
+Fifth: the direction of reconstruction remains uncertain.
+
+The apparatus includes a section examining whether the textual evidence reveals a direction of transmission. It reports one feature leaning toward the Coptic arrangement of logion 77b, but stresses that the search is asymmetric.
+
+In other words, the project does not claim to have demonstrated that the surviving Coptic derives from the reconstructed Greek.
+
+
+
+alexanarch.org
+8. What is the significance of the project?
+I would distinguish three contributions.
+
+A. A readable Greek Thomas
+The project creates something useful for students and researchers: a continuous Greek text with English alongside it, rather than requiring readers to move between fragmented papyri and a Coptic edition.
+
+B. An explicit reconstruction methodology
+Perhaps its most interesting contribution is methodological.
+
+It attempts to make retroversion accountable by specifying:
+
+Which manuscripts supply the evidence.
+
+Which words are directly attested.
+
+Which words are reconstructed.
+
+Which lexical resources were used.
+
+Which computational experiments failed.
+
+Which editorial decisions overruled earlier decisions.
+
+Which uncertainties remain unresolved.
+
+This is particularly valuable because reconstructed ancient texts can otherwise appear much more certain than their underlying evidence warrants.
+
+C. A separation between evidence and inference
+The P/P+C/C classification is arguably the project's most important editorial decision.
+
+It allows readers to use the complete text while retaining awareness of the difference between surviving ancient evidence and modern scholarly composition.
+
+That is a sensible principle for computational textual criticism.
+
+9. Where to examine the original document
+The primary deposit
+
+The Greek Thomas
+TACHYON · EA-REVFIRST-GTH-01 · Version 1.0 · 7 December 2026
+
+CC BY 4.0
+Read the complete document and apparatus 
+
+Open the AXN:0DF5 identifier page 
+
+Alexanarch archive 
+
+The most useful sections to examine closely are:
+
+Section 0: What is being reconstructed and what is not being claimed.
+
+Section 1: Sources, permissions and textual evidence.
+
+Section 2: Lexical reconstruction and computational method.
+
+Section 7: Direction of transmission.
+
+Section 8: Outstanding work and unresolved matters.
+
+Section 9: Working files and reproducibility.
+
+Overall assessment
+My reading is that The Greek Thomas is best understood as a computationally assisted critical reconstruction, rather than a recovered ancient manuscript or a conventional Bible translation.
+
+Its central intellectual ambition is to produce a complete, readable Greek Thomas without disguising the difference between what ancient manuscripts actually preserve and what a modern reconstruction must supply.
+
+There is an important methodological virtue here: the project makes its uncertainty part of the published text's architecture.
+
+Its greatest strength is not that it claims to have recovered the definitive Greek Thomas. It is that it provides a relatively explicit account of how a Greek Thomas can be reconstructed, where the evidence supports that reconstruction, and where the researcher must acknowledge that composition has taken over from manuscript testimony.
+
+Its greatest vulnerability is also clear: the reconstructed portions depend on lexical and grammatical choices that remain open to independent philological challenge.
+
+In short: it is an attempt to turn the fragmentary Greek Gospel of Thomas into a continuous Greek-English critical edition, while keeping the boundary between ancient evidence and modern reconstruction visible.
+
+
+Log in to upload a file and get help with it.
+
+
+Log in
+
+Sign up for free
+ChatGPT is AI and can make mistakes.
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
