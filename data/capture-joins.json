@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1009",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1011",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1589,
+  "observations": 1591,
   "joined_confirmed": 661,
-  "unjoined": 928,
-  "relations": 9400,
+  "unjoined": 930,
+  "relations": 9408,
   "by_state": {
-   "confirmed": 7121,
-   "candidate": 2279
+   "confirmed": 7127,
+   "candidate": 2281
   },
   "by_verb": {
    "appeared_in": 3329,
-   "held_by": 3264,
-   "scored_by": 1318,
-   "about": 1471,
+   "held_by": 3268,
+   "scored_by": 1320,
+   "about": 1473,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -3236,6 +3236,11 @@
 {"id": "REL-d183127c6698", "obs_id": "OBS-794c2260ae98", "entry": "spxi-what-and-development-ask-chatgpt-20261123", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261123", "date": "2026-11-23", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-6c3b3ab3a861", "obs_id": "OBS-794c2260ae98", "entry": "spxi-what-and-development-ask-chatgpt-20261123", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261123", "date": "2026-11-23", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:aeovision-geo-papers", "basis": "defining papers #660, #661", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-16fc333b72e4", "obs_id": "OBS-794c2260ae98", "entry": "spxi-what-and-development-ask-chatgpt-20261123", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261123", "date": "2026-11-23", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:spxi", "basis": "defining papers #61, #62, #63, #72, #660, #661", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-e5aefd67c8a8", "obs_id": "OBS-5e9252736ee2", "entry": "spxi-what-and-development-ask-chatgpt-20261209", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-ae6bb8e76df1", "obs_id": "OBS-5e9252736ee2", "entry": "spxi-what-and-development-ask-chatgpt-20261209", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-708c9dd009ad", "obs_id": "OBS-5e9252736ee2", "entry": "spxi-what-and-development-ask-chatgpt-20261209", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-d5da59b8b9a4", "obs_id": "OBS-5e9252736ee2", "entry": "spxi-what-and-development-ask-chatgpt-20261209", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:aeovision-geo-papers", "basis": "defining papers #660, #661", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-c780edd497fd", "obs_id": "OBS-5e9252736ee2", "entry": "spxi-what-and-development-ask-chatgpt-20261209", "obs_slug": "spxi-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is SPXI at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:spxi", "basis": "defining papers #61, #62, #63, #72, #660, #661", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-9cb0e4d7fdc2", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "appeared_in", "object": "surface:spxi.dev", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Semantic Packet for eXchange & Indexing", "title": "Semantic Packet for eXchange & Indexing", "url": null}},
 {"id": "REL-3cf964e2552b", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "appeared_in", "object": "deposit:705", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "Semantic Packet for eXchange & Indexing", "title": "Semantic Packet for eXchange & Indexing", "url": null}},
 {"id": "REL-f1749c42705e", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "appeared_in", "object": "deposit:1686", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "SPXI Protocol: Methods, Instruments, Evidence", "title": "SPXI Protocol: Methods, Instruments, Evidence", "url": null}},
@@ -4002,6 +4007,9 @@
 {"id": "REL-3ef516a0bc4a", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-8d2302084ad6", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-934ed5f6e2d0", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-84597ec7e70c", "obs_id": "OBS-b1ee445870b4", "entry": "maxim-lawful-in-jack-feist-chatgpt-20261209", "obs_slug": "maxim-lawful-in-jack-feist-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about this phrase, where it appears, how it functions, what is its context and effect: all things are now lawful to you in jack feist", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-30fe9b1bc3aa", "obs_id": "OBS-b1ee445870b4", "entry": "maxim-lawful-in-jack-feist-chatgpt-20261209", "obs_slug": "maxim-lawful-in-jack-feist-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about this phrase, where it appears, how it functions, what is its context and effect: all things are now lawful to you in jack feist", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-5c383ee2b84b", "obs_id": "OBS-b1ee445870b4", "entry": "maxim-lawful-in-jack-feist-chatgpt-20261209", "obs_slug": "maxim-lawful-in-jack-feist-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about this phrase, where it appears, how it functions, what is its context and effect: all things are now lawful to you in jack feist", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ffdba4a533de", "obs_id": "OBS-4a885237f990", "entry": "umbml", "obs_slug": "umbml", "date": "2026-06-13", "surface": "Google AI Overview", "q": "\"university moon base media lab\"", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ac36f6552efa", "obs_id": "OBS-4a885237f990", "entry": "umbml", "obs_slug": "umbml", "date": "2026-06-13", "surface": "Google AI Overview", "q": "\"university moon base media lab\"", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-6f001aa0bd45", "obs_id": "OBS-323a9b023c23", "entry": "cambridge-schizoanalytica", "obs_slug": "cambridge-schizoanalytica", "date": "2026-06-13", "surface": "Google AI Overview", "q": "cambridge schizoanalytica", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
