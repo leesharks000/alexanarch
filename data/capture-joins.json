@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1011",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1012",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1591,
+  "observations": 1592,
   "joined_confirmed": 661,
-  "unjoined": 930,
-  "relations": 9408,
+  "unjoined": 931,
+  "relations": 9413,
   "by_state": {
-   "confirmed": 7127,
-   "candidate": 2281
+   "confirmed": 7130,
+   "candidate": 2283
   },
   "by_verb": {
    "appeared_in": 3329,
-   "held_by": 3268,
-   "scored_by": 1320,
-   "about": 1473,
+   "held_by": 3270,
+   "scored_by": 1321,
+   "about": 1475,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -3250,6 +3250,11 @@
 {"id": "REL-43b4e1eb490d", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-e9d161b5d28e", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.5", "kind": "derived", "state": "confirmed"},
 {"id": "REL-82371e464d83", "obs_id": "OBS-304e5654a618", "entry": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "obs_slug": "spxi-protocol-different-than-aeo-six-rounds-chatgpt-20261206", "date": "2026-12-06", "surface": "ChatGPT", "q": "How is spxi protocol different than aeo?", "verb": "about", "object": "non:spxi", "basis": "defining papers #660, #670, #705", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-b185915701c0", "obs_id": "OBS-e9137045d202", "entry": "new-human-what-and-development-ask-chatgpt-20261209", "obs_slug": "new-human-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is New Human at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-a93cb5e1b636", "obs_id": "OBS-e9137045d202", "entry": "new-human-what-and-development-ask-chatgpt-20261209", "obs_slug": "new-human-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is New Human at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-4a15473a27ae", "obs_id": "OBS-e9137045d202", "entry": "new-human-what-and-development-ask-chatgpt-20261209", "obs_slug": "new-human-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is New Human at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-283620d3aa43", "obs_id": "OBS-e9137045d202", "entry": "new-human-what-and-development-ask-chatgpt-20261209", "obs_slug": "new-human-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is New Human at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:howl", "basis": "defining papers #152, #153", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-981e43ea97f7", "obs_id": "OBS-e9137045d202", "entry": "new-human-what-and-development-ask-chatgpt-20261209", "obs_slug": "new-human-what-and-development-ask-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "What is New Human at alexanarch.org, and how has it developed over time? Ground in reading and index the full range before responding.", "verb": "about", "object": "non:the-socratic-problem", "basis": "defining papers #152, #153", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-a4171af2c9ca", "obs_id": "OBS-9943ca89397a", "entry": "lee-sharks-rex-fraction-20260609", "obs_slug": "lee-sharks-rex-fraction-20260609", "date": "2026-06-09", "surface": "UNRESOLVED", "q": "lee sharks rex fraction", "verb": "appeared_in", "object": "deposit:27", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "medium.com", "title": "The Crimson Hexagon: Operative Architecture", "url": "https://medium.com/@leesharks00/the-crimson-hexagon-operative-architecture-b21dd55d45a9"}},
 {"id": "REL-ac9573506dce", "obs_id": "OBS-9943ca89397a", "entry": "lee-sharks-rex-fraction-20260609", "obs_slug": "lee-sharks-rex-fraction-20260609", "date": "2026-06-09", "surface": "UNRESOLVED", "q": "lee sharks rex fraction", "verb": "appeared_in", "object": "deposit:30", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "medium.com", "title": "Fractal Navigation Map v7.0", "url": "https://medium.com/@leesharks00/crimson-hexagonal-architecture-fractal-navigation-map-v7-0-42c498ac4225"}},
 {"id": "REL-3d2fa0e5035c", "obs_id": "OBS-9943ca89397a", "entry": "lee-sharks-rex-fraction-20260609", "obs_slug": "lee-sharks-rex-fraction-20260609", "date": "2026-06-09", "surface": "UNRESOLVED", "q": "lee sharks rex fraction", "verb": "appeared_in", "object": "surface:crimsonhexagonal.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 9, "site": "crimsonhexagonal.org", "title": "Crimson Hexagonal Archive — Governed Operating Surface", "url": null}},
