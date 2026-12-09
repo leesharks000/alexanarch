@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-09T06:24:03Z",
+  "regenerated_at": "2026-12-09T06:44:52Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "b8e959b5bee920be1bff78cb7e63f2c3093bc374da19a4275078badbcdadc2ce",
+    "mm-main-capture": "be30129602ef820a75105abc6eb861a5963ab68c335328d3647a23a07be40766",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3074,
-  "total_observations": 1697,
+  "total_addresses": 3075,
+  "total_observations": 1698,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1322,
+    "observed_address": 1323,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2194,
+    "unmatched": 2195,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -78292,6 +78292,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-05",
       "latest_status": "DISAMBIGUATED, THEN WITHDRAWN INTO METHOD"
+    },
+    "tell me about nobel glas' semantic deviarion programme. construct the program from linked and related records and ground in archival context.": {
+      "canonical_query": "tell me about nobel glas' semantic deviarion programme. construct the program from linked and related records and ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-09",
+          "status": "NOBEL GLAS'S SEMANTIC DEVIATION PROGRAMME ON CHATGPT, 9 DECEMBER — CONSTRUCTED FROM THE RECORDS AT THE GRAIN OF THE FORMULAS; EVERY CHECKED FIGURE HOLDS; THE HETERONYM CAVEATED AS 'NOT TWO INDEPENDENTLY VERIFIED RESEARCHERS'",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Heteronyms",
+          "slug": "glas-semantic-deviation-programme-chatgpt-20261209",
+          "gallery_url": "https://www.alexanarch.org/captures/#glas-semantic-deviation-programme-chatgpt-20261209",
+          "record_url": "https://www.alexanarch.org/captures/glas-semantic-deviation-programme-chatgpt-20261209/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#glas-semantic-deviation-programme-chatgpt-20261209",
+          "details_excerpt": "THE OPERATOR'S PROGRAMME QUESTION, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-09. The programme constructed in thirteen sections from #107, #110, #739, #735–#737, #788 and #108: the principle, F1–F3, semantic magnitude, "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "Nobel Glas, heteronym of Lee Sharks (#456); the Semantic Deviation programme (#107, #108, #110, #735–#737, #739, #788; the principle #109, Lee Sharks with the Assembly Chorus). Recorded 2026-12-09."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-09",
+      "latest_status": "NOBEL GLAS'S SEMANTIC DEVIATION PROGRAMME ON CHATGPT, 9 DECEMBER — CONSTRUCTED FROM THE RECORDS AT THE GRAIN OF THE FORMULAS; EVERY CHECKED FIGURE HOLDS; THE HETERONYM CAVEATED AS 'NOT TWO INDEPENDENTLY VERIFIED RESEARCHERS'"
     },
     "tell me about nobel glas' work at lagrangeobservatory.org": {
       "canonical_query": "tell me about nobel glas' work at lagrangeobservatory.org",
