@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1003",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1004",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1583,
-  "joined_confirmed": 656,
+  "observations": 1584,
+  "joined_confirmed": 657,
   "unjoined": 927,
-  "relations": 9356,
+  "relations": 9360,
   "by_state": {
-   "confirmed": 7080,
+   "confirmed": 7084,
    "candidate": 2276
   },
   "by_verb": {
-   "appeared_in": 3306,
-   "held_by": 3252,
-   "scored_by": 1312,
+   "appeared_in": 3307,
+   "held_by": 3254,
+   "scored_by": 1313,
    "about": 1468,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -3998,6 +3998,10 @@
 {"id": "REL-1534debcc13d", "obs_id": "OBS-aa4cadd33be9", "entry": "feist-interventions-word-by-word-ask-chatgpt-20261130", "obs_slug": "feist-interventions-word-by-word-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "How do Jack Feist's interventions relate to one another, and to the other heteronyms of alexanarch.org? Take one deposit it rests on and read that closely, word by word. Ground each claim in the deposits.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-4d505ab89565", "obs_id": "OBS-aa4cadd33be9", "entry": "feist-interventions-word-by-word-ask-chatgpt-20261130", "obs_slug": "feist-interventions-word-by-word-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "How do Jack Feist's interventions relate to one another, and to the other heteronyms of alexanarch.org? Take one deposit it rests on and read that closely, word by word. Ground each claim in the deposits.", "verb": "about", "object": "non:anne-carson", "basis": "defining papers #562, #626", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-330bd1579fca", "obs_id": "OBS-aa4cadd33be9", "entry": "feist-interventions-word-by-word-ask-chatgpt-20261130", "obs_slug": "feist-interventions-word-by-word-ask-chatgpt-20261130", "date": "2026-11-30", "surface": "ChatGPT", "q": "How do Jack Feist's interventions relate to one another, and to the other heteronyms of alexanarch.org? Take one deposit it rests on and read that closely, word by word. Ground each claim in the deposits.", "verb": "about", "object": "non:the-socratic-problem", "basis": "defining papers #849, #851, #902", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-1f5d06d4ca0e", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "appeared_in", "object": "deposit:455", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "Lagrange Observatory", "title": "Lagrange Observatory", "url": null}},
+{"id": "REL-3ef516a0bc4a", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-8d2302084ad6", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-934ed5f6e2d0", "obs_id": "OBS-ad9a89e4ae60", "entry": "glas-semantic-deviation-programme-chatgpt-20261209", "obs_slug": "glas-semantic-deviation-programme-chatgpt-20261209", "date": "2026-12-09", "surface": "ChatGPT", "q": "Tell me about Nobel Glas' semantic deviarion programme. Construct the program from linked and related records and ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ffdba4a533de", "obs_id": "OBS-4a885237f990", "entry": "umbml", "obs_slug": "umbml", "date": "2026-06-13", "surface": "Google AI Overview", "q": "\"university moon base media lab\"", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ac36f6552efa", "obs_id": "OBS-4a885237f990", "entry": "umbml", "obs_slug": "umbml", "date": "2026-06-13", "surface": "Google AI Overview", "q": "\"university moon base media lab\"", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-6f001aa0bd45", "obs_id": "OBS-323a9b023c23", "entry": "cambridge-schizoanalytica", "obs_slug": "cambridge-schizoanalytica", "date": "2026-06-13", "surface": "Google AI Overview", "q": "cambridge schizoanalytica", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
