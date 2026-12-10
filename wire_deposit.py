@@ -2218,6 +2218,18 @@ def regenerate_static_page(d, eidx, registry=None):
         )
 
     errata_html = _errata_html(d, dn, esc)
+    # 2026-12-10 REMEDIATION NOTE (MANUS, 12:30: "yes, display remediation notes. below the record"). The registry's
+    # `remediation_note` (a string) was recorded in the JSON and the modifications list only; it is shown here, below
+    # the record's text, ahead of the apparatus bloc. The deposited text and its AXN are unchanged.
+    remediation_html = ''
+    _rn = d.get('remediation_note')
+    if isinstance(_rn, str) and _rn.strip():
+        _rn_html = re.sub(r'(https?://[^\s<]+[^\s<.,;:)\]])', r'<a href="\1" style="color:var(--accent)">\1</a>', esc(_rn.strip()))
+        remediation_html = ('<section id="remediation" style="margin:1.4rem 0;padding:.8rem 1rem;border-left:3px solid var(--accent);font-size:.9em">'
+                            '<div style="font-weight:600;margin-bottom:.3rem">Remediation note</div>'
+                            f'<div style="line-height:1.6">{_rn_html}</div>'
+                            '<div style="opacity:.65;margin-top:.4rem;font-size:.92em">Recorded beside the record. The deposited text and its AXN are unchanged. '
+                            f'As data: <a href="/data/records/{dn}.json" style="color:var(--accent)">/data/records/{dn}.json</a>.</div></section>')
     forward_html = _forward_html(d, dn, esc, registry)
 
     mods = d.get('modifications') or []
@@ -2591,6 +2603,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {held_block}
 {lifted_apparatus_html}
 {_read_in_composition_html}
+{remediation_html}
 <!-- APPARATUS BLOC — everything below records how this record was processed,
      not what the work says. It follows the work because a reader came for the
      work. (MANUS standing rule, 2026-08-06: recording of method or modification
