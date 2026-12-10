@@ -4,7 +4,7 @@
   "title": "Alexanarch Protocol Index",
   "purpose": "Central machine-readable catalog of all Alexanarch protocols, schemas, and data registries. Single source of truth — every other document (AGENTS.md, DEPOSIT-FLOW.md, scripts, workflows) MUST pull from this index, not duplicate it. If this file disagrees with any other surface, this file wins and the other surface is wrong.",
   "index_version": "v1.1",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "operator_directive": {
     "for_new_instances": [
       "STOP before any action.",
@@ -177,7 +177,7 @@
       "name": "Deposit Registry (the AXN registry)",
       "canonical_path": "/data/registry.json",
       "purpose": "Canonical list of every deposit. Drives home-page Recent Deposits, browse page, sitemap, chunks. THE source of truth — all other surfaces are derived.",
-      "current_count": 1838,
+      "current_count": 1839,
       "validates_against": [
         "/api/schemas/deposit-entry.schema.json"
       ],
@@ -600,16 +600,16 @@
   "state": {
     "canonical_path": "/data/state.json",
     "description": "Canonical generated source for all displayed counts. Read this rather than hand-maintaining counts here.",
-    "content_sha256": "6f1798f6774ffed413d320b9739f2848e38e59b48469d839d2c1e6361bdcb8b2"
+    "content_sha256": "3808982afe139fe363ac05b031cc3b49a76916fff20260b7a7b83155dc6fb0c9"
   },
   "surface_hashes": {
     "algorithm": "sha256",
-    "hashed_at": "2026-12-08T07:20:17Z",
+    "hashed_at": "2026-12-10T17:49:40Z",
     "files": {
-      "data/registry.json": "c038dc097672e739ab9d58cec7ec1cb0485e1399479c40db4e8d4cc5cb6de3d9",
-      "data/api/search-index.json": "341a076805b1e92a2a3547f1e456b87e267682419f4e18232d4069908d2ab794",
-      "data/api/body-index.json": "2cdc2ca735709787011536348ad20a74610c6a4fb82b7dd1e9d639710a85b2eb",
-      "data/api/axn-index.json": "25f9dc3c2da509c34eef11b967cbb0e71fe94ee33a52b0f4726b22d9c77197e8",
+      "data/registry.json": "5da19879fa037214e9eadfd06a10e7aa9bacf9cf5b15bfa14932ad5d85e3a5ee",
+      "data/api/search-index.json": "823d37414040b3ab84c64458a318fa141005e1dadfe0417282b951eaf4e3f061",
+      "data/api/body-index.json": "7d59d832121376ad936cbb9c4591d1c56892cf95e55ce2e2ef0967be6aeb7d43",
+      "data/api/axn-index.json": "90907eae423ef242c01fd92ad7a8f9d31a9859b3094cbc99930d2e4e6412706a",
       "data/doi-resolution-index.json": "4c1afbebe6f98eb25684bb0753bfb0cb054c02dd27c1348707a02e334cf7acb3"
     }
   }

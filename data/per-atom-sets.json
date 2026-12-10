@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 629,
- "with_atom_set": 625,
+ "count": 630,
+ "with_atom_set": 626,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -203584,6 +203584,278 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-08",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-08"
+  },
+  {
+   "id": "TGT-dep-1839-does-the-way-we-read-the-epistles-make-sense",
+   "name": "Does the Way We Read the Epistles Make Sense? (EA-REVFIRST-EPISTLES-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); philological argument': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1839,
+     "title_quote": "Does the Way We Read the Epistles Make Sense? (EA-REVFIRST-EPISTLES-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Does the Way We Read the Epistles Make Sense?",
+      "Does the Way We Read the Epistles Make Sense? (EA-REVFIRST-EPISTLES-01)",
+      "EA-REVFIRST-EPISTLES-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Does the Way We Read the Epistles Make Sense? (EA-REVFIRST-EPISTLES-01)",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-10",
+      "10 December 2026",
+      "December 10, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-10",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A locus fails if the seated text does not say what it is reported to say. The census fails if an ἀποκάλυψις locus was omitted or miscoded; the Galatians trace fails at any unit whose named source does not supply its organization. The comparison fails if Alford's notes at the coded loci do not read as coded. The cosmic-Christ argument fails if the features of Revelation 1:13–18 are shown in the letters or gospels as a figure. The chronological argument fails if a witness independent of the narrative of Acts dates a Pauline letter. The general claim fails if the configurations of §7.5a are bette",
+     "evidence": [
+      {
+       "record_quote": "A locus fails if the seated text does not say what it is reported to say.",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); philological argument",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); philological argument",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1735",
+      "Revelation First",
+      "#1823",
+      "Erasing the Reader",
+      "#1837",
+      "Erratum to Erasing the Reader (Deposit #1823)",
+      "#1820",
+      "He Was Seen",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1821",
+      "Be Passersby",
+      "#1833",
+      "The Johannine Aperture",
+      "#1758",
+      "In the Midst of the Seven",
+      "#1770",
+      "Who Speaks for the Classics, and on What Basis",
+      "#1838",
+      "Wake Up or Go Back to Sleep",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Revelation First (#1735), Erasing the Reader (#1823), Erratum to Erasing the Reader (Deposit #1823) (#1837), He Was Seen (#1820), How to Write Matthew from Revelation (#1812), Be Passersby (#1821), The Johannine Aperture (#1833), In the Midst of the Seven (#1758), Who Speaks for the Classics, and on What Basis (#1770), Wake Up or Go Back to Sleep (#1838), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "#1837",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "#1820",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "#1812",
+       "locus": "data/registry.json #1839"
+      },
+      {
+       "record_quote": "#1821",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1839",
+      "AXN:0E0C",
+      "deposit 1839",
+      "0E0C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E0C.PHILOLOGICAL.🕑👁‍🗨⚡●❄️🔀",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1839"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1839 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-10",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-10"
   }
  ],
  "entity_pass": {
@@ -204217,6 +204489,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1838-wake-up-or-go-back-to-sleep"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-10",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1839-does-the-way-we-read-the-epistles-make-sense"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
