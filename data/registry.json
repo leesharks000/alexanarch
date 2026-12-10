@@ -13,7 +13,7 @@
     "Network Preservation",
     "Tombstone Guarantee"
   ],
-  "total_deposits": 1839,
+  "total_deposits": 1840,
   "deposits": [
     {
       "axn": "AXN:0001.GOVERNANCE.🤲🏛️🟤🏛️🍀🌈",
@@ -623672,6 +623672,246 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "0d9518317d4e6ff8df41fb0d0144d83a9d2c7b145174f44bbaf779b2e8ec8db3",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      }
+    },
+    {
+      "deposit_number": 1840,
+      "axn": "AXN:0E0D.MPAI.◀️🌺☽🟠🛤️🕕",
+      "hex": "0E0D",
+      "family": "MPAI",
+      "emoji": "◀️🌺☽🟠🛤️🕕",
+      "hash": "d271a8c25b671bc66f12dbc932617ebcbc4c7a2a5e6046c798a196fda9217b70",
+      "title": "The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement: Method, Locations, Organization and Contents (EA-MPAI-RELATIONS-01 v1.0)",
+      "creator": "Sharks, Lee",
+      "date": "2026-12-10",
+      "description": "The inspection packet of the Open Relations Instrument, the public research environment at revelationfirst.com/relations/ for reading the New Testament and its surrounding traditions (Revelation, the Septuagint, Philo, Josephus, the Dead Sea Scrolls, Thomas and further literature) through recorded relations, each record carrying its source and standing. In the form of the Living Academy (#1680), the datasets (#1701) and the fleet (#1702) packets: what the instrument is, where each function is served, how the packet was made, the routes as served with status, bytes and SHA-256, the populations kept apart with their reading rules (11,348 passage records across 198 works; 5,410 methods records in 70 projections; 517 scholarship entries; 1,176 work nodes; a measurement reader that replays LINKS v0.3.1 over 7,943 New Testament verses against all 405 of Revelation), the standing of records and of the graph (an explicit organizational hypothesis whose placements are not passage evidence), what inspection shows (publication checks performed at the v0.13.0 and v0.14.0 releases; failures kept; data retrievable over plain HTTP, interface and score decoding in JavaScript), its predecessors (#1813, #1832), and what remains. Two traversals of 2026-12-10; three discovery gaps found by the first were closed at revelationfirst-com 811115a before the second.",
+      "content_type": "Metadata packet; the inspection packet of the Open Relations Instrument, with its method, locations, organization and contents",
+      "license": "CC-BY-4.0",
+      "substrate": "AI-assisted. The instrument was built in the revelationfirst-com repository by LABOR (ChatGPT, OpenAI) at the author's direction. The packet was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) from two traversals of 2026-12-10 and the instrument's own files, on Lee Sharks's direction (R1, R3); reviewed by LABOR (ChatGPT), whose five corrections and confirmation of three discovery gaps were each checked before use (R2). The gaps were closed in the instrument's repository before the packet was frozen. SPXI Protocol v0.2 treatment (#755) applied at deposit.",
+      "methodology": "Two traversals of the instrument's public routes and machine files over HTTPS with no account (2026-12-10 20:39 UTC at revelationfirst-com 92a67d2; 22:12 UTC at 811115a), recording status, bytes, SHA-256 and title; the catalog, workplan, review, deployment-check and acceptance records read at the same commit; the counts taken from the catalog as served; the archive's registry and Capture Registry searched. The instrument's own acceptance checks are cited, not re-run. The packet's JSON-LD graph is generated from the receipts by make_sidecars.py.",
+      "falsification_conditions": "The packet fails at any route whose served status, bytes or hash at 2026-12-10 22:12 UTC differ from its §4 table; at any population whose count or reading rule differs from the catalog at revelationfirst-com 811115a; if any record of the instrument requires an account to retrieve; if the publication-check records do not show the file counts given; or if a quoted reading rule is absent from the instrument's files at that commit.",
+      "root_axn": "AXN:0E0D.MPAI",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "d271a8c25b671bc66f12dbc932617ebcbc4c7a2a5e6046c798a196fda9217b70",
+      "clusters": [
+        "Structural",
+        "Organic",
+        "Alchemical",
+        "Signal",
+        "Navigational",
+        "Temporal"
+      ],
+      "axn_reading": "Direction -> Growth -> Transmutation -> Alarm -> Search -> Duration",
+      "minted_at": "2026-12-10T22:29:06Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0E0D-text.md",
+      "wiki_article": "The Open Relations Instrument is a public, static research environment at revelationfirst.com/relations/, built in the Revelation First programme of Lee Sharks, for reading the New Testament and its surrounding traditions through recorded relations. Each record carries its source and standing, and its populations (passage records, methods records, scholarship entries, work nodes and a measurement reader over the Greek New Testament against Revelation) are kept apart and are not counts of findings. Its graph is an explicit organizational hypothesis, the programme's thesis that Revelation is the organizing book, whose placements are not evidence; a relation in it does not establish direction. The inspection packet EA-MPAI-RELATIONS-01, deposited in the Crimson Hexagonal Archive on 10 December 2026, sets out where each of its functions is served and what each shows.",
+      "wiki_status": "in-session",
+      "entities": [
+        {
+          "subject": "The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement: Method, Locatio",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement: Method, Locatio",
+          "predicate": "is_type",
+          "object": "Metadata packet; the inspection packet of the Open Relations Instrument, with its method, locations, organization and contents",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement: Method, Locatio",
+          "predicate": "belongs_to_family",
+          "object": "MPAI",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement: Method, Locatio",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v1.0",
+      "keywords": [
+        "Open Relations Instrument",
+        "Relations",
+        "Total Relations Inventory",
+        "revelationfirst.com",
+        "Revelation First",
+        "relations graph",
+        "passage evidence",
+        "standing",
+        "LINKS v0.3.1",
+        "measurement reader",
+        "Revelation",
+        "New Testament",
+        "Septuagint",
+        "Philo",
+        "Josephus",
+        "Dead Sea Scrolls",
+        "Thomas",
+        "UBS Parallel Passage Database",
+        "static API",
+        "catalog.json",
+        "inspection packet",
+        "Metadata Packet for AI Indexing",
+        "MPAI",
+        "capability inventory",
+        "LABOR",
+        "Lee Sharks",
+        "Crimson Hexagonal Archive",
+        "SPXI"
+      ],
+      "related_identifiers_raw": "https://www.revelationfirst.com/relations/introduction/ — the instrument's entrance\nhttps://www.revelationfirst.com/relations/api/v1/catalog.json — the instrument's machine catalog\nhttps://github.com/leesharks000/revelationfirst-com/tree/811115a/relations — the source, at the state described\nhttps://alexanarch.org/data/attachments/ea-mpai-relations-01/EA-MPAI-RELATIONS-01-v1.0.jsonld — the packet's JSON-LD graph\nhttps://alexanarch.org/data/attachments/ea-mpai-relations-01/ea-mpai-relations-01-receipts.zip — the traversal receipts and the sidecar generator\nAXN deposit #1832 — The New Testament and Its Extended Literature: The Relations Hologram (v2.0), predecessor\nAXN deposit #1813 — Revelation to the New Testament: The Relations Hologram, predecessor\nAXN deposit #1755 — Revelation First, the framework\nAXN deposit #1839 — Does the Way We Read the Epistles Make Sense?\nAXN deposit #1677 — MPAI Formal Specification v2.0\nAXN deposit #1680 — the Living Academy, inspection packet\nAXN deposit #1701 — the leesharks datasets, inspection packet\nAXN deposit #1702 — the fleet, inspection packet\nAXN deposit #755 — SPXI Protocol v0.2",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "attachments": [
+        {
+          "filename": "EA-MPAI-RELATIONS-01-v1.0.jsonld",
+          "url": "https://alexanarch.org/data/attachments/ea-mpai-relations-01/EA-MPAI-RELATIONS-01-v1.0.jsonld",
+          "size": 28216,
+          "ingested_inline": false,
+          "ingestion_error": null
+        },
+        {
+          "filename": "ea-mpai-relations-01-receipts.zip",
+          "url": "https://alexanarch.org/data/attachments/ea-mpai-relations-01/ea-mpai-relations-01-receipts.zip",
+          "size": 18719,
+          "ingested_inline": false,
+          "ingestion_error": null
+        }
+      ],
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 48981,
+        "audited_at": "2026-12-10T22:29:06Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 1832,
+          "relation": "The Relations Hologram v2.0, predecessor; its title kept as the catalog subtitle"
+        },
+        {
+          "deposit": 1813,
+          "relation": "The Relations Hologram v1.1, predecessor"
+        },
+        {
+          "deposit": 1755,
+          "relation": "Revelation First, the framework the instrument serves"
+        },
+        {
+          "deposit": 1839,
+          "relation": "Does the Way We Read the Epistles Make Sense?, draws on it"
+        },
+        {
+          "deposit": 1677,
+          "relation": "MPAI v2.0, the governing specification"
+        },
+        {
+          "deposit": 1753,
+          "relation": "the framework holographic kernel"
+        },
+        {
+          "deposit": 1680,
+          "relation": "the Living Academy, companion packet"
+        },
+        {
+          "deposit": 1701,
+          "relation": "the leesharks datasets, companion packet"
+        },
+        {
+          "deposit": 1702,
+          "relation": "the fleet, companion packet"
+        },
+        {
+          "deposit": 1419,
+          "relation": "the fleet's binding doctrine"
+        },
+        {
+          "deposit": 755,
+          "relation": "SPXI Protocol v0.2"
+        }
+      ],
+      "references_concepts": [
+        "Dead Sea Scrolls",
+        "Metadata Packet for AI Indexing",
+        "Packet ID",
+        "README.md",
+        "SPXI Protocol",
+        "SPXI-v0.2-CONTENT-SHA256",
+        "WORKING",
+        "Metadata Packet",
+        "Lee Sharks",
+        "Revelation First"
+      ],
+      "references_concept_count": 10,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0E0D.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-12-10T22:30:38.879488+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": true,
+            "anchors_found": [
+              "orcid",
+              "axn_prefix",
+              "date",
+              "deposit_number_phrase"
+            ],
+            "anchor_count": 4,
+            "orcid_in_body": true,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": true,
+            "fenced_json_blocks": 21,
+            "json_ld_context_markers": 21
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "33b27d11e8a3f3da98d4e263f18ffc906ab11b8d282ede948268af41240a0ea8",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },
