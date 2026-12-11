@@ -269,5 +269,41 @@
   "registry_url": "https://www.alexanarch.org/data/registry.json",
   "text_url": "https://www.alexanarch.org/data/texts/AXN-070D-text.md",
   "oai_pmh": "https://www.alexanarch.org/oai?verb=Identify"
- }
+ },
+ "snapshot_of": {
+  "surface": "the fleet of the Crimson Hexagonal Archive",
+  "date": "2026-10-24",
+  "living": [
+   {
+    "label": "alexanarch.org/fleet",
+    "url": "https://www.alexanarch.org/fleet/"
+   }
+  ],
+  "machine": [
+   {
+    "label": "fleet.json",
+    "url": "https://www.alexanarch.org/api/fleet.json"
+   },
+   {
+    "label": "fleet-domains.json",
+    "url": "https://www.alexanarch.org/data/fleet-domains.json"
+   }
+  ]
+ },
+ "modifications": [
+  {
+   "date": "2026-12-11",
+   "field": "snapshot_of",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
+  },
+  {
+   "date": "2026-12-11",
+   "field": "remediation_note",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
+  }
+ ],
+ "remediation_note": "2026-12-11: A frozen snapshot. This record describes the fleet as traversed on 24 October 2026: twenty-eight public surfaces, fleet.json at 31 entries, fleet-domains.json v2.1 at 30 domains. The fleet lives at https://www.alexanarch.org/fleet/. On 11 December 2026 fleet.json still has 31 entries and fleet-domains.json is still v2.1 with 30 domains, both dated 24 October 2026 (https://www.alexanarch.org/api/fleet.json, https://www.alexanarch.org/data/fleet-domains.json). The surfaces' own pages and machine files have changed since the traversal; the per-surface listings in this record are those of 24 October 2026. The record stays as deposited.",
+ "date_modified": "2026-12-11"
 }

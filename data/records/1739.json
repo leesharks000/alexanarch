@@ -309,5 +309,41 @@
   "registry_url": "https://www.alexanarch.org/data/registry.json",
   "text_url": "https://www.alexanarch.org/data/texts/AXN-0C01-text.md",
   "oai_pmh": "https://www.alexanarch.org/oai?verb=Identify"
- }
+ },
+ "snapshot_of": {
+  "surface": "the AI Overview Capture Registry (EA-WG-CAPTURES-01)",
+  "date": "2026-11-04",
+  "living": [
+   {
+    "label": "the Capture Registry, alexanarch.org/captures",
+    "url": "https://www.alexanarch.org/captures/"
+   }
+  ],
+  "machine": [
+   {
+    "label": "EA-WG-CAPTURES-01.json",
+    "url": "https://www.alexanarch.org/data/EA-WG-CAPTURES-01.json"
+   },
+   {
+    "label": "counts.json",
+    "url": "https://www.alexanarch.org/api/counts.json"
+   }
+  ]
+ },
+ "modifications": [
+  {
+   "date": "2026-12-11",
+   "field": "snapshot_of",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
+  },
+  {
+   "date": "2026-12-11",
+   "field": "remediation_note",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
+  }
+ ],
+ "remediation_note": "2026-12-11: A frozen snapshot. This record gives the registry at v12.559 on 4 November 2026: 1,001 addresses, 1,193 captures across 104 dates; 907 carry the historical PER scalar, at a mean of 0.429. The registry goes on accruing at https://www.alexanarch.org/captures/. On 11 December 2026, at v12.1012 (9 December 2026), the registry holds 1,408 addresses and 1,635 captures across 139 dates; 1,300 carry the historical PER scalar, at a mean of 0.333, and 1,050 are scored under the dimensional rubric v1.1, with a mean PER of 0.470 over the 1,049 that carry an overall figure (computed from https://www.alexanarch.org/data/EA-WG-CAPTURES-01.json on that date). The record stays as deposited.",
+ "date_modified": "2026-12-11"
 }

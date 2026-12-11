@@ -322,9 +322,21 @@
    "reason": "AXN re-derived from the canonical text (table_v2_1)",
    "was": "AXN:06FD.GOVERNANCE.🌉💙⌛⛩️🝊🏴",
    "now": "AXN:06FD.GOVERNANCE.🌉💙⏳⛩️🝊🏴"
+  },
+  {
+   "date": "2026-12-11",
+   "field": "snapshot_of",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
+  },
+  {
+   "date": "2026-12-11",
+   "field": "remediation_note",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
   }
  ],
- "date_modified": "2026-10-27",
+ "date_modified": "2026-12-11",
  "errata": [
   {
    "date": "2026-10-31",
@@ -344,5 +356,30 @@
   "registry_url": "https://www.alexanarch.org/data/registry.json",
   "text_url": "https://www.alexanarch.org/data/texts/AXN-06FD-text.md",
   "oai_pmh": "https://www.alexanarch.org/oai?verb=Identify"
- }
+ },
+ "snapshot_of": {
+  "surface": "the seat map of the Crimson Hexagon",
+  "date": "2026-10-18",
+  "living": [
+   {
+    "label": "crimsonhexagonal.org/enter",
+    "url": "https://www.crimsonhexagonal.org/enter"
+   },
+   {
+    "label": "the rooms, alexanarch.org/s/rooms",
+    "url": "https://www.alexanarch.org/s/rooms/"
+   }
+  ],
+  "machine": [
+   {
+    "label": "hexagon-seats.json",
+    "url": "https://www.alexanarch.org/data/hexagon-seats.json"
+   },
+   {
+    "label": "counts.json",
+    "url": "https://www.alexanarch.org/api/counts.json"
+   }
+  ]
+ },
+ "remediation_note": "2026-12-11: A frozen snapshot. This record gives the seat map as it stood on 18 October 2026: 1,451 records holding 3,450 seats across 63 places. The map lives at https://www.crimsonhexagonal.org/enter and in the rooms at https://www.alexanarch.org/s/rooms/; its data is https://www.alexanarch.org/data/hexagon-seats.json. On 11 December 2026 that file seats 1,470 records in 3,484 seats across 64 places, with 458 proposed seats (https://www.alexanarch.org/api/counts.json). It was last changed on 24 November 2026, so records deposited since then are not yet seated in it. The record stays as deposited."
 }
