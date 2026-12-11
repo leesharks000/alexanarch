@@ -3,17 +3,17 @@
   "name": "Concept Map — work-level identity and current-version resolution",
   "description": "Restores the concept-identifier function lost with the terminated Zenodo account. Alexanarch mints a fresh hex per deposit, so every version of a work is an independent object with no link to its siblings; a reader arriving at an old version cannot learn that a newer one exists. Each concept here names a work and points at its current version. Programme families — distinct works sharing an identifier — are listed separately and carry no version pointer, because conflating the two would resolve one work to another. Every family records the basis on which it was detected so any confidence tier can be discarded independently.",
   "generated_by": "scripts/build_concept_map.py",
-  "generated_at": "2026-12-11T00:29:20Z",
+  "generated_at": "2026-12-11T01:41:16Z",
   "totals": {
-    "deposits": 1841,
-    "concepts": 115,
-    "deposits_in_concepts": 285,
-    "singletons": 1556,
+    "deposits": 1842,
+    "concepts": 116,
+    "deposits_in_concepts": 287,
+    "singletons": 1555,
     "needs_review": 15,
     "program_families": 57
   },
   "basis_counts": {
-    "version/declared": 53,
+    "version/declared": 54,
     "version/implicit": 40,
     "version/explicit": 8,
     "version/superseded": 2,
@@ -2168,6 +2168,49 @@
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/922/"
+        }
+      ]
+    },
+    {
+      "concept_id": "series-the-unfinished-original",
+      "concept_url": "https://www.alexanarch.org/s/concept/series-the-unfinished-original/",
+      "title_base": "the unfinished original revelation and the generative architecture of the testament",
+      "basis": "version/declared",
+      "version_series_id": "SERIES-THE-UNFINISHED-ORIGINAL",
+      "root_axn_hex": "0E0E",
+      "ea_identifiers": [
+        "EA-REVFIRST-VISION-01"
+      ],
+      "member_count": 2,
+      "needs_review": false,
+      "current": {
+        "deposit_number": 1842,
+        "axn": "AXN:0E0F.GENERATIVE.💫🏰🌪️🧊🔓🔥",
+        "title": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+        "date": "2026-12-10",
+        "version": "1.2",
+        "record_url": "https://www.alexanarch.org/s/records/1842/"
+      },
+      "versions": [
+        {
+          "deposit_number": 1841,
+          "axn": "AXN:0E0E.GENERATIVE.♻️⚖️⛵👐♣️🧱",
+          "title": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+          "date": "2026-12-10",
+          "version": "1.0",
+          "superseded_marker": true,
+          "is_current": false,
+          "record_url": "https://www.alexanarch.org/s/records/1841/"
+        },
+        {
+          "deposit_number": 1842,
+          "axn": "AXN:0E0F.GENERATIVE.💫🏰🌪️🧊🔓🔥",
+          "title": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+          "date": "2026-12-10",
+          "version": "1.2",
+          "superseded_marker": false,
+          "is_current": true,
+          "record_url": "https://www.alexanarch.org/s/records/1842/"
         }
       ]
     },
