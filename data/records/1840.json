@@ -244,7 +244,7 @@
   },
   "overall_conformance": "partial"
  },
- "remediation_note": "2026-12-10: §7 and §§13, 18 sharpened. §7 said the instrument's organizational anchor was \"the Muratorian list's comparison of Paul's seven churches with John's seven, with historical direction bracketed.\" The bracketing is the instrument's, not the witness's. The Fragment states a direction: Paul, following the order of his predecessor John (sequens prodecessoris sui Iohannis ordinem), writes by name to seven churches, and John in the Apocalypse, though he writes to seven, speaks to all (Tregelles 1867). The instrument takes the relation between the two sevens as its calibration target, and its measurements decide direction in neither sense: not the direction the witness states, and not the received order that reverses it. The direction is the witness's, and the programme argues it at the level of the body (#1755, #1823, #1839). §13 and §18 called the thesis a hypothesis kept on the instrument's map. What the map holds as a hypothesis is the architecture, the arrangement of the books. The priority of Revelation is the author's position, stated by the oldest list and argued in #1755 and #1839; the instrument neither establishes it nor assumes it in its counts. The instrument's own introduction and calibration brief were corrected the same day (revelationfirst-com, relations/INTRODUCTION.md and relations/CALIBRATION-TARGET.md). 2026-12-11: a frozen snapshot. This record describes the Open Relations Instrument as two traversals found it on 10 December 2026 (interface v0.14.0, data populations v0.13.0). The instrument itself is where the data accumulates: https://www.revelationfirst.com/relations/ (entrance https://www.revelationfirst.com/relations/introduction/); its current state is in the catalog, https://www.revelationfirst.com/relations/api/v1/catalog.json. For what the instrument holds now, the instrument is the place to read; this record stays as deposited.",
+ "remediation_note": "2026-12-10: §7 and §§13, 18 sharpened. §7 said the instrument's organizational anchor was \"the Muratorian list's comparison of Paul's seven churches with John's seven, with historical direction bracketed.\" The bracketing is the instrument's, not the witness's. The Fragment states a direction: Paul, following the order of his predecessor John (sequens prodecessoris sui Iohannis ordinem), writes by name to seven churches, and John in the Apocalypse, though he writes to seven, speaks to all (Tregelles 1867). The instrument takes the relation between the two sevens as its calibration target, and its measurements decide direction in neither sense: not the direction the witness states, and not the received order that reverses it. The direction is the witness's, and the programme argues it at the level of the body (#1755, #1823, #1839). §13 and §18 called the thesis a hypothesis kept on the instrument's map. What the map holds as a hypothesis is the architecture, the arrangement of the books. The priority of Revelation is the author's position, stated by the oldest list and argued in #1755 and #1839; the instrument neither establishes it nor assumes it in its counts. The instrument's own introduction and calibration brief were corrected the same day (revelationfirst-com, relations/INTRODUCTION.md and relations/CALIBRATION-TARGET.md). 2026-12-11: a frozen snapshot. This record describes the Open Relations Instrument as two traversals found it on 10 December 2026 (interface v0.14.0, data populations v0.13.0). The instrument itself is where the data accumulates: https://www.revelationfirst.com/relations/ (entrance https://www.revelationfirst.com/relations/introduction/); its current state is in the catalog, https://www.revelationfirst.com/relations/api/v1/catalog.json. For what the instrument holds now, the instrument is the place to read; this record stays as deposited. The record describes interface v0.14.0. On 11 December 2026 the catalog stands at v0.15.0. Its populations of the hologram stand where v2.0 left them (R1 1,135 relations, R2 1,362 statements, 10,025 aggregate cells), and v0.15.0 adds the trace readings: 2,270 records (442 units, 1,713 borrowings and 115 generation units) across 28 works, naming 393 verses of Revelation, from the custody traces of the eastern letters, the Pauline letters and the four Gospels and the Thomas generation (https://www.revelationfirst.com/relations/api/v1/trace-readings.json).",
  "date_modified": "2026-12-11",
  "modifications": [
   {
@@ -258,6 +258,12 @@
    "field": "remediation_note",
    "reason": "at the author's word, 2026-12-11 15:01 (\"point the new testament relations hologram and the open relations instrument document to the instrument itself, clarifying that they are frozen snapshots of data accumulating there\"); canonical bytes and AXN unchanged",
    "now": "set"
+  },
+  {
+   "date": "2026-12-11",
+   "field": "snapshot_of",
+   "reason": "at the author's word, 2026-12-11 15:24 (\"we need to do the same thing for the other inspection document deposits, all of which are frozen snapshots and most of which present themselves as the thing itself\") and 15:27 (\"adopted on all, 1 2 3\"); canonical bytes and AXN unchanged",
+   "now": "set"
   }
  ],
  "_projection": {
@@ -267,5 +273,21 @@
   "registry_url": "https://www.alexanarch.org/data/registry.json",
   "text_url": "https://www.alexanarch.org/data/texts/AXN-0E0D-text.md",
   "oai_pmh": "https://www.alexanarch.org/oai?verb=Identify"
+ },
+ "snapshot_of": {
+  "surface": "the Open Relations Instrument",
+  "date": "2026-12-10",
+  "living": [
+   {
+    "label": "revelationfirst.com/relations",
+    "url": "https://www.revelationfirst.com/relations/"
+   }
+  ],
+  "machine": [
+   {
+    "label": "catalog.json",
+    "url": "https://www.revelationfirst.com/relations/api/v1/catalog.json"
+   }
+  ]
  }
 }

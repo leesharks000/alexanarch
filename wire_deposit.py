@@ -1078,6 +1078,21 @@ def _authorship(d):
             'border-left:3px solid var(--border)">' + ''.join(rows) + '</div>')
     return html, hets, acct
 
+def _snapshot_of(d):
+    """2026-12-11. A record's `snapshot_of` field: {surface, date, living: [{label,url}], machine: [{label,url}]}.
+    Returns {'surface','date','living':[(label,url)],'machine':[(label,url)]} or None. The living list must be non-empty."""
+    s = d.get('snapshot_of')
+    if not isinstance(s, dict) or not s.get('surface') or not s.get('date'):
+        return None
+    def _pairs(xs):
+        return [(str(x.get('label') or x.get('url')), str(x['url'])) for x in (xs or [])
+                if isinstance(x, dict) and str(x.get('url') or '').startswith(('http://', 'https://', '/'))]
+    living = _pairs(s.get('living'))
+    if not living:
+        return None
+    return {'surface': str(s['surface']), 'date': str(s['date']), 'living': living, 'machine': _pairs(s.get('machine'))}
+
+
 def _errata_entries(d):
     """Normalize the registry `errata` field to rows for rendering.
 
@@ -1511,6 +1526,17 @@ def regenerate_static_page(d, eidx, registry=None):
                                                         _e['now'] and f"now: {_e['now']}", _e['reason']) if x),
                          "isBasedOn": f"https://www.alexanarch.org/data/errata/{dn}.json"})
     if _corr_ld: _ld["correction"] = _corr_ld
+    # 2026-12-11 FROZEN SNAPSHOT (MANUS, 15:24: the inspection deposits "are frozen snapshots and most of which present
+    # themselves as the thing itself"; 15:27 "adopted on all"). A record whose `snapshot_of` names a living surface
+    # states, to the machine reader, the date it froze and where the surface goes on accruing.
+    _snap = _snapshot_of(d)
+    if _snap:
+        _ld["temporalCoverage"] = _snap['date']
+        _ld["isBasedOn"] = [{"@type": "WebSite" if not _u.endswith('.json') else "Dataset", "name": _l, "url": _u}
+                            for _l, _u in _snap['living'] + _snap['machine']]
+        _ld["disambiguatingDescription"] = (f"A frozen snapshot of {_snap['surface']} as it stood on {_snap['date']}. "
+                                            f"The surface goes on accruing at {_snap['living'][0][1]}; its figures in this record "
+                                            f"are those of {_snap['date']}, and its current figures are at the living surface.")
     # 2026-10-16 SEATED IN THE CRIMSON HEXAGON. crimsonhexagonal.org's room pages link to the records they seat; the
     # record page did not link back (Lee Sharks: "indexes connecting crimsonhexagonal rooms to alexanarch records and
     # vice versa"). data/hexagon-seats.json (scripts/build_hexagon_seats.py) holds the seats; the line names each room
@@ -2218,6 +2244,19 @@ def regenerate_static_page(d, eidx, registry=None):
         )
 
     errata_html = _errata_html(d, dn, esc)
+    # 2026-12-11 FROZEN SNAPSHOT banner, at the head of the record (see the JSON-LD block above).
+    snapshot_html = ''
+    if _snap:
+        _lv = ' · '.join(f'<a href="{esc(_u)}" style="color:var(--accent);font-weight:500">{esc(_l)}</a>' for _l, _u in _snap['living'])
+        _mc = ' · '.join(f'<a href="{esc(_u)}" style="color:var(--accent)">{esc(_l)}</a>' for _l, _u in _snap['machine'])
+        snapshot_html = (
+            '<div id="snapshot" style="background:#fff;border-left:4px solid var(--accent);padding:12px 16px;border-radius:6px;margin:12px 0;font-size:.92em">'
+            f'<div style="font-weight:600;margin-bottom:4px">Frozen snapshot of {esc(_snap["surface"])}, as of {esc(_snap["date"])}</div>'
+            f'<div>The figures and listings in this record are those of {esc(_snap["date"])}. The surface itself goes on accruing at {_lv}.</div>'
+            + (f'<div style="font-size:.9em;margin-top:4px">Current state, as data: {_mc}</div>' if _mc else '')
+            + ('<div style="font-size:.9em;margin-top:4px">The snapshot\'s figures against today\'s are in the <a href="#remediation" style="color:var(--accent)">remediation note</a> below the text.</div>'
+               if isinstance(d.get('remediation_note'), str) and d['remediation_note'].strip() else '')
+            + '<div style="opacity:.65;font-size:.85em;margin-top:6px">The deposited text and its AXN are unchanged.</div></div>')
     # 2026-12-10 REMEDIATION NOTE (MANUS, 12:30: "yes, display remediation notes. below the record"). The registry's
     # `remediation_note` (a string) was recorded in the JSON and the modifications list only; it is shown here, below
     # the record's text, ahead of the apparatus bloc. The deposited text and its AXN are unchanged.
@@ -2584,6 +2623,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {_author_html}
 <div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
 {version_banner}
+{snapshot_html}
 {_corr_html}
 <div style="margin:8px 0">{kw_html}</div>
 {_search_html}
