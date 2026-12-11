@@ -1,8 +1,8 @@
 {
   "chunk_number": 37,
   "first_deposit": 1832,
-  "last_deposit": 1840,
-  "count": 9,
+  "last_deposit": 1841,
+  "count": 10,
   "deposits": [
     {
       "deposit_number": 1832,
@@ -2336,6 +2336,331 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "33b27d11e8a3f3da98d4e263f18ffc906ab11b8d282ede948268af41240a0ea8",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      },
+      "remediation_note": "2026-12-10: §7 and §§13, 18 sharpened. §7 said the instrument's organizational anchor was \"the Muratorian list's comparison of Paul's seven churches with John's seven, with historical direction bracketed.\" The bracketing is the instrument's, not the witness's. The Fragment states a direction: Paul, following the order of his predecessor John (sequens prodecessoris sui Iohannis ordinem), writes by name to seven churches, and John in the Apocalypse, though he writes to seven, speaks to all (Tregelles 1867). The instrument takes the relation between the two sevens as its calibration target, and its measurements decide direction in neither sense: not the direction the witness states, and not the received order that reverses it. The direction is the witness's, and the programme argues it at the level of the body (#1755, #1823, #1839). §13 and §18 called the thesis a hypothesis kept on the instrument's map. What the map holds as a hypothesis is the architecture, the arrangement of the books. The priority of Revelation is the author's position, stated by the oldest list and argued in #1755 and #1839; the instrument neither establishes it nor assumes it in its counts. The instrument's own introduction and calibration brief were corrected the same day (revelationfirst-com, relations/INTRODUCTION.md and relations/CALIBRATION-TARGET.md).",
+      "date_modified": "2026-12-10",
+      "modifications": [
+        {
+          "date": "2026-12-10",
+          "field": "remediation_note",
+          "reason": "at the author's word, 2026-12-10 18:12; after a ChatGPT reading of the packet took the instrument's bracketing of direction for the Muratorian Fragment's; canonical bytes and AXN unchanged",
+          "now": "set"
+        }
+      ]
+    },
+    {
+      "deposit_number": 1841,
+      "axn": "AXN:0E0E.GENERATIVE.♻️⚖️⛵👐♣️🧱",
+      "hex": "0E0E",
+      "family": "GENERATIVE",
+      "emoji": "♻️⚖️⛵👐♣️🧱",
+      "hash": "fe365cb2832204871b01d53714ddcb5a08b553159b33255b4c4519d527d535ac",
+      "title": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+      "creator": "Sharks, Lee",
+      "date": "2026-12-10",
+      "description": "A vision of the New Testament as Revelation draws it, by Lee Sharks in the voice of Jack Feist, edited with notes by Johannes Sigil, with a coda by the Rev. Ayanna Vox and an appendix by Dr. Orin Trace. It walks the building of a proposed edition, Testament: Revelation in the midst, printed twice from the middle of the volume and read whole toward either front, every left-hand page in mirror and every right-hand page plain, with Thomas closed in the fold at the axis; to the west Paul's seven letters filed by place, then Luke and Mark; to the east the letters filed by name with three seats open (Philip and Barnabas marked speculative), then Matthew and John; the four Gospels at the poles or the corners; the lampstand and its two olive trees; twelve branches and two shafts. It gives the reasons for the architecture, names the closings that kept it from being seen (among them the goodbye to Josephus), sets Acts out of the main book and into an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi, and says where the particulars will differ. Sigil's 48 notes give the received reading at each locus, the seat of each word quoted, and the witnesses that are only reported. Vox's coda separates arrangement, approval, worship and binding for any church that might print it, and leaves canons unsaid. Trace's appendix gives the provenance of Acts by six clocks. Eight plates. The Unfinished Original is the work; Testament is the edition it describes.",
+      "content_type": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
+      "license": "CC-BY-4.0",
+      "substrate": "AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded in the author's words in the custody notebook of revelationfirst-com (rows 5.19dk onward): the topology (Revelation in the midst, the lampstand and olive trees, the two fronts, the Gospels at the poles or corners, the open seats), the voice (Jack Feist, carrying the heteronyms), Sigil's notes, Vox's coda, Trace's appendix on Acts, Acts out of the main book, the name Testament, canons left unsaid, and the mirror printing. The text was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) at the author's direction. Outside reviews (DeepSeek; ChatGPT) were checked point by point before any change, and what was taken and declined is recorded. Plate 1 is the author's image; Plates 1b to 7 were drawn in SVG by TACHYON. SPXI Protocol v0.2 treatment (#755) applied at deposit.",
+      "methodology": "Composed from the author's rulings over one working day, 10 December 2026, each recorded in the author's words in the custody notebook. Every Greek, Latin, Hebrew, Aramaic and Coptic text quoted was read at the archive's seated editions where seated (among them MACULA's Nestle 1904, Swete's Septuagint, Tregelles's Muratorian Fragment, Eusebius, Irenaeus in Harvey, Tertullian, Clement of Alexandria, 2 Clement, Josephus, Coptic SCRIPTORIUM's Thomas, 4Q554 and 11Q13); what was not read at a seat is marked in its note as read on the web or from memory. The notes keep the received reading at each locus. Two rounds of outside review were weighed point by point. The plates were drawn as SVG and rendered for checking.",
+      "falsification_conditions": "As an edition, the work fails at any locus whose quoted text differs from the seat its note names; at any note that reports a reading at a seat where the seat does not have it; and at any count (the sevens, the twelve branches and two shafts, the printer's count) that does not follow from the arrangement as stated. The architecture is offered as a vision: §12 names where its particulars will differ, and a different arrangement of those particulars does not falsify it.",
+      "root_axn": "AXN:0E0E.GENERATIVE",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "fe365cb2832204871b01d53714ddcb5a08b553159b33255b4c4519d527d535ac",
+      "clusters": [
+        "Terminal",
+        "Instrumental",
+        "Navigational",
+        "Gestural",
+        "Symbolic",
+        "Architectural"
+      ],
+      "axn_reading": "Closure -> Method -> Search -> Touch -> Play -> Foundation",
+      "minted_at": "2026-12-11T00:26:45Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0E0E-text.md",
+      "wiki_article": "The Unfinished Original: Revelation and the Generative Architecture of the Testament is a 2026 work by Lee Sharks, written in the voice of the heteronym Jack Feist, with notes by Johannes Sigil, a coda by Ayanna Vox and an appendix by Orin Trace. It describes a proposed edition of the New Testament, Testament, built around Revelation: Revelation is printed twice from the middle of the volume, toward the west in mirror and toward the east plain, with Thomas sewn into the spine at the axis; Paul's letters stand to the west, filed by place, the catholic letters to the east, filed by name with three open seats, and the four Gospels at the edges. Acts is set outside the main book, in an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi. The work presents the arrangement as a vision and leaves canonical standing to each church. It was deposited in the Crimson Hexagonal Archive on 10 December 2026.",
+      "wiki_status": "in-session",
+      "entities": [
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "created_by",
+          "object": "Sharks, Lee",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "is_type",
+          "object": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "belongs_to_family",
+          "object": "GENERATIVE",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "references",
+          "object": "Johannes Sigil",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "references",
+          "object": "Jack Feist",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "references",
+          "object": "Dr. Orin Trace",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "references",
+          "object": "Ayanna Vox",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VI",
+          "predicate": "references",
+          "object": "Lee Sharks",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v1.0",
+      "keywords": [
+        "The Unfinished Original",
+        "Testament",
+        "Revelation First",
+        "Revelation",
+        "New Testament",
+        "codex",
+        "mirror printing",
+        "Gospel of Thomas",
+        "Acts of the Apostles",
+        "Josephus",
+        "Philo",
+        "Dead Sea Scrolls",
+        "Nag Hammadi",
+        "Muratorian Fragment",
+        "catholic epistles",
+        "Pauline epistles",
+        "lampstand",
+        "olive trees",
+        "four Gospels",
+        "canon",
+        "Jack Feist",
+        "Johannes Sigil",
+        "Ayanna Vox",
+        "Orin Trace",
+        "Lee Sharks",
+        "Crimson Hexagonal Archive",
+        "SPXI"
+      ],
+      "related_identifiers_raw": "https://github.com/leesharks000/revelationfirst-com/blob/ca89ef6/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-VISION-draft.md — the working file at the deposited state\nhttps://www.revelationfirst.com/unfolding/notebook/work/custody/ — the custody notebook, with the author's rulings (rows 5.19dk onward)\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-1-the-first-opening.png — Plate 1, the first opening (the author's image)\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-1b-the-ink-through-the-leaf.svg — Plate 1b, the ink through the leaf\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-2-the-lampstand-and-the-olive-trees.svg — Plate 2, the lampstand and the olive trees\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-3-the-field-at-the-poles.svg — Plate 3, the field at the poles\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-4-the-field-at-the-corners.svg — Plate 4, the field at the corners\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-5-wheels-within-wheels.svg — Plate 5, wheels within wheels\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-6-the-building-read-as-a-row.svg — Plate 6, the building read as a row\nhttps://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-7-the-volume-and-the-field.svg — Plate 7, the volume and the field\nAXN deposit #1755 — Revelation First, the framework\nAXN deposit #1836 — The New Testament Is Not a Christian Book\nAXN deposit #1839 — Does the Way We Read the Epistles Make Sense?\nAXN deposit #1823 — Erasing the Reader: How to Write Paul from Revelation\nAXN deposit #1840 — The Open Relations Instrument\nAXN deposit #755 — SPXI Protocol v0.2",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "attachments": [
+        {
+          "filename": "plate-1-the-first-opening.png",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-1-the-first-opening.png",
+          "size": 2804945,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "d7f6d030d48ca3a3d66b03e303a6b62cf1bfe6c7df379b02293bf931de73baa5",
+          "note": "PART OF THE WORK. Plate 1, The first opening, set at the close of §0. The author's image."
+        },
+        {
+          "filename": "plate-1b-the-ink-through-the-leaf.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-1b-the-ink-through-the-leaf.svg",
+          "size": 14373,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "9d354a7c7fd710207e8db240f8b9889af3f392ebe7c9e0b82ba3c42407836137",
+          "note": "PART OF THE WORK. Plate 1b, The ink through the leaf, set in §0: the middle opening of Revelation (Rev 1:1–3 after Nestle 1904) with Thomas in the fold, a leaf turned each way, and the covers. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-2-the-lampstand-and-the-olive-trees.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-2-the-lampstand-and-the-olive-trees.svg",
+          "size": 5864,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "76470634708a1cb50b31e25d0f501fe2e3610b9688bac0c0ed4dfb444c91a66d",
+          "note": "PART OF THE WORK. Plate 2, The lampstand and the olive trees, set in §3. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-3-the-field-at-the-poles.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-3-the-field-at-the-poles.svg",
+          "size": 9055,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "7daaa7edf9259674885c767dc2a2a1e1f6f3a2cb417bed72549d6f697011a138",
+          "note": "PART OF THE WORK. Plate 3, The Testament around its centre: the Gospels at the poles, set at the close of §5. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-4-the-field-at-the-corners.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-4-the-field-at-the-corners.svg",
+          "size": 10197,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "322dadf6e28fc5ced7ab23435e9014bf2163de06d36be29e972f18936d54d07b",
+          "note": "PART OF THE WORK. Plate 4, The field opened: the Gospels at the corners, set in §6. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-5-wheels-within-wheels.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-5-wheels-within-wheels.svg",
+          "size": 7425,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "18c22912c3e817a0972720481eac49aab5171516c29a19aa4d16b802865f597c",
+          "note": "PART OF THE WORK. Plate 5, Wheels within wheels: one, two, twelve, four, set in §7. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-6-the-building-read-as-a-row.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-6-the-building-read-as-a-row.svg",
+          "size": 13059,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "7ca832b0a116dc103fa8cae812b19a9d4c21bfe0e95fa5fc9f5e0022d5525929",
+          "note": "PART OF THE WORK. Plate 6, The building read as a row, set in §10. Drawn in SVG by TACHYON."
+        },
+        {
+          "filename": "plate-7-the-volume-and-the-field.svg",
+          "url": "https://alexanarch.org/data/attachments/ea-revfirst-vision-01/plate-7-the-volume-and-the-field.svg",
+          "size": 3969,
+          "ingested_inline": false,
+          "ingestion_error": null,
+          "sha256": "f557f5c950b147c773f3480b28f6ca7e0a913a7df580a0bd9696462f7d78083e",
+          "note": "PART OF THE WORK. Plate 7, The volume and the field, set in §11. Drawn in SVG by TACHYON."
+        }
+      ],
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 112545,
+        "audited_at": "2026-12-11T00:26:45Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 1755,
+          "relation": "Revelation First, the framework the vision walks"
+        },
+        {
+          "deposit": 1836,
+          "relation": "The New Testament Is Not a Christian Book, where the case for the parts is made"
+        },
+        {
+          "deposit": 1839,
+          "relation": "Does the Way We Read the Epistles Make Sense?, where the case is measured"
+        },
+        {
+          "deposit": 1823,
+          "relation": "How to Write Paul from Revelation, cited"
+        },
+        {
+          "deposit": 1840,
+          "relation": "the Open Relations Instrument, the programme's research environment"
+        },
+        {
+          "deposit": 755,
+          "relation": "SPXI Protocol v0.2"
+        }
+      ],
+      "references_concepts": [
+        "Crimson Hexagonal Archive",
+        "Damascus Dancings",
+        "Dead Sea Scrolls",
+        "Johannes Sigil",
+        "John 1:1",
+        "John 9",
+        "Lee Sharks",
+        "Provenance erasure",
+        "Rebekah Cranes",
+        "Revelation First",
+        "SPXI Protocol",
+        "SPXI-v0.2-CONTENT-SHA256",
+        "TACHYON"
+      ],
+      "references_concept_count": 13,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0E0E.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-12-11T00:28:40.416124+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": true,
+            "anchors_found": [
+              "orcid",
+              "axn_prefix",
+              "date",
+              "deposit_number_phrase"
+            ],
+            "anchor_count": 4,
+            "orcid_in_body": true,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": true,
+            "fenced_json_blocks": 18,
+            "json_ld_context_markers": 18
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "1d6158564c08463d620e8447e2054551ae1df37a88e060e4f9efab8ecf79a79f",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },
