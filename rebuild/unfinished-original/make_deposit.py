@@ -43,9 +43,9 @@ F = {"Creator": "Sharks, Lee",
    "Sigil's 48 notes give the received reading at each locus, the seat of each word quoted, and the witnesses that are only reported. Vox's coda separates arrangement, approval, worship and binding for any church that might print it, and leaves canons unsaid. "
    "Trace's appendix gives the provenance of Acts by six clocks. Eight plates. The Unfinished Original is the work; Testament is the edition it describes."),
  "Content Type": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
- "Substrate Disclosure": ("AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded with his words in the custody notebook of revelationfirst-com (rows 5.19dk onward): "
+ "Substrate Disclosure": ("AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded in the author's words in the custody notebook of revelationfirst-com (rows 5.19dk onward): "
    "the topology (Revelation in the midst, the lampstand and olive trees, the two fronts, the Gospels at the poles or corners, the open seats), the voice (Jack Feist, carrying the heteronyms), Sigil's notes, Vox's coda, Trace's appendix on Acts, Acts out of the main book, the name Testament, canons left unsaid, and the mirror printing. "
-   "The text was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) at his direction. Outside reviews (DeepSeek; ChatGPT) were checked point by point before any change, and what was taken and declined is recorded. "
+   "The text was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) at the author's direction. Outside reviews (DeepSeek; ChatGPT) were checked point by point before any change, and what was taken and declined is recorded. "
    "Plate 1 is the author's image; Plates 1b to 7 were drawn in SVG by TACHYON. SPXI Protocol v0.2 treatment (#755) applied at deposit."),
  "Keywords": ("The Unfinished Original, Testament, Revelation First, Revelation, New Testament, codex, mirror printing, Gospel of Thomas, Acts of the Apostles, Josephus, Philo, Dead Sea Scrolls, Nag Hammadi, "
    "Muratorian Fragment, catholic epistles, Pauline epistles, lampstand, olive trees, four Gospels, canon, Jack Feist, Johannes Sigil, Ayanna Vox, Orin Trace, Lee Sharks, Crimson Hexagonal Archive, SPXI"),
@@ -56,7 +56,7 @@ F = {"Creator": "Sharks, Lee",
    + ["AXN deposit #1755 — Revelation First, the framework", "AXN deposit #1836 — The New Testament Is Not a Christian Book",
       "AXN deposit #1839 — Does the Way We Read the Epistles Make Sense?", "AXN deposit #1823 — Erasing the Reader: How to Write Paul from Revelation",
       "AXN deposit #1840 — The Open Relations Instrument", "AXN deposit #755 — SPXI Protocol v0.2"]),
- "Methodology": ("Composed from the author's rulings over one working day, 10 December 2026, each recorded with his words in the custody notebook. "
+ "Methodology": ("Composed from the author's rulings over one working day, 10 December 2026, each recorded in the author's words in the custody notebook. "
    "Every Greek, Latin, Hebrew, Aramaic and Coptic text quoted was read at the archive's seated editions where seated (among them MACULA's Nestle 1904, Swete's Septuagint, Tregelles's Muratorian Fragment, Eusebius, Irenaeus in Harvey, Tertullian, Clement of Alexandria, 2 Clement, Josephus, Coptic SCRIPTORIUM's Thomas, 4Q554 and 11Q13); "
    "what was not read at a seat is marked in its note as read on the web or from memory. The notes keep the received reading at each locus. Two rounds of outside review were weighed point by point. The plates were drawn as SVG and rendered for checking."),
  "Falsification Conditions": ("As an edition, the work fails at any locus whose quoted text differs from the seat its note names; at any note that reports a reading at a seat where the seat does not have it; "
