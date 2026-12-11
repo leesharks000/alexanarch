@@ -163,6 +163,8 @@ def rooms_index(reg):
             'each room\'s physics and prompt, and a page per room of its records.')
     write('/s/rooms/', page('/s/rooms/', 'Rooms of the Crimson Hexagon — records by room', desc,
                             [('Alexanarch', '/'), ('Browse', '/s/browse/'), ('Rooms of the Crimson Hexagon', None)], ''.join(root), len(S['seats'])))
+    # 2026-12-11: keep the pointer back to the seat map's frozen snapshots (scripts/build_snapshot_pointers.py).
+    sys.path.insert(0, str(ROOT / 'scripts')); from build_snapshot_pointers import patch_file; patch_file(ROOT / 's/rooms/index.html')
     return urls
 
 

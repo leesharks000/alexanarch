@@ -133,6 +133,8 @@ if __name__ == '__main__':
         made.append((d.name, len(files)))
         if '--write' in sys.argv:
             (d / 'index.html').write_text(page(d.name, files, nav, blurb, desc))
+            # 2026-12-11: keep the pointer back to this surface's frozen snapshots (scripts/build_snapshot_pointers.py).
+            sys.path.insert(0, str(ROOT / 'scripts')); from build_snapshot_pointers import patch_file; patch_file(d / 'index.html')
     for n, c in made:
         print(f'  datasets/{n}/  {c} files  → index.html')
     print(f'\n  {len(made)} page(s)' + ('' if '--write' in sys.argv else ' (dry run)'))
