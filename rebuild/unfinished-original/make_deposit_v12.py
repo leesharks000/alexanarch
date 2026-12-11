@@ -1,8 +1,8 @@
 """Issue body and session packet for the deposit of The Unfinished Original v1.2 (EA-REVFIRST-VISION-01), superseding #1841 (v1.0), with the SPXI Protocol v0.2
 (#755) treatment applied by scripts/spxi_v02_treat.py before mint, in the form of rebuild/relations-instrument/. The author, 2026-12-10
 19:00: "and lets go ahead and spxi treat that"; 19:07: "yee, lets do so" (v1.0, #1841); 20:21, after the east's count, the received
-readings and their readers were corrected in the working file: "and then yes - 1.2". The working file is revelationfirst-com
-unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-VISION-draft.md at 0da260e; its plates are committed under
+readings and their readers were corrected in the working file: "and then yes - 1.2"; 20:27, §8.6 added (the second sense of unfinished): "yes, lets". The working file is revelationfirst-com
+unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-VISION-draft.md at 7ceeef2; its plates are committed under
 data/attachments/ea-revfirst-vision-01/ before mint, and the attachment block the mint renders above the body is computed here with the
 mint's own functions (scripts/mint_deposit.py), so that the Layer-3 hash covers it.
     python3 rebuild/unfinished-original/make_deposit_v12.py <number> <hex>
@@ -42,7 +42,7 @@ F = {"Creator": "Sharks, Lee",
    "to the west Paul's seven letters filed by place, then Luke and Mark; to the east the letters filed by name, James, Peter and John, Hebrews in the midst, Jude, and two missing positions (Philip and Barnabas marked speculative), then Matthew and John; the four Gospels at the poles or the corners; the lampstand and its two olive trees; twelve branches and two shafts. "
    "It gives the reasons for the architecture, names the closings that kept it from being seen (among them the goodbye to Josephus), sets Acts out of the main book and into an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi, and says where the particulars will differ. "
    "Sigil's 48 notes give the received reading at each locus with its readers named, the seat of each word quoted, the witnesses that are only reported, and the deposits where the fuller arguments are made. Vox's coda separates arrangement, approval, worship and binding for any church that might print it, and leaves canons unsaid. "
-   "Trace's appendix gives the provenance of Acts by six clocks. Eight plates. The Unfinished Original is the work; Testament is the edition it describes. Version 1.2 supersedes version 1.0 (#1841)."),
+   "Trace's appendix gives the provenance of Acts by six clocks. Eight plates. The original is unfinished in two senses: open by its grammar, which keeps going, and truncated by history and erasure, so that the arrangement that came down leaves it unfinished; the work attempts to finish it. The Unfinished Original is the work; Testament is the edition it describes. Version 1.2 supersedes version 1.0 (#1841)."),
  "Content Type": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
  "Substrate Disclosure": ("AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded in the author's words in the custody notebook of revelationfirst-com (rows 5.19dk onward): "
    "the topology (Revelation in the midst, the lampstand and olive trees, the two fronts, the Gospels at the poles or corners, the open seats), the voice (Jack Feist, carrying the heteronyms), Sigil's notes, Vox's coda, Trace's appendix on Acts, Acts out of the main book, the name Testament, canons left unsaid, and the mirror printing. "
@@ -52,7 +52,7 @@ F = {"Creator": "Sharks, Lee",
    "Muratorian Fragment, catholic epistles, Pauline epistles, lampstand, olive trees, four Gospels, canon, Jack Feist, Johannes Sigil, Ayanna Vox, Orin Trace, Lee Sharks, Crimson Hexagonal Archive, SPXI"),
  "Related Identifiers": "\n".join(
    ["AXN deposit #1841 — The Unfinished Original v1.0, the version this one supersedes",
-    "https://github.com/leesharks000/revelationfirst-com/blob/0da260e/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-VISION-draft.md — the working file at the deposited state",
+    "https://github.com/leesharks000/revelationfirst-com/blob/7ceeef2/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-VISION-draft.md — the working file at the deposited state",
     "https://www.revelationfirst.com/unfolding/notebook/work/custody/ — the custody notebook, with the author's rulings (rows 5.19dk onward)"]
    + [URL(f) + " — " + d for f, d in PLATES]
    + ["AXN deposit #1755 — Revelation First, the framework", "AXN deposit #1836 — The New Testament Is Not a Christian Book",
@@ -68,7 +68,7 @@ F = {"Creator": "Sharks, Lee",
 wiki = ("The Unfinished Original: Revelation and the Generative Architecture of the Testament is a 2026 work by Lee Sharks, written in the voice of the heteronym Jack Feist, with notes by Johannes Sigil, a coda by Ayanna Vox and an appendix by Orin Trace. "
   "It describes a proposed edition of the New Testament, Testament, built around Revelation: Revelation is printed twice from the middle of the volume, toward the west in mirror and toward the east plain, with Thomas sewn into the spine at the axis; "
   "Paul's letters stand to the west, filed by place, the catholic letters to the east, filed by name, five in hand and two seats open, and the four Gospels at the edges. "
-  "Acts is set outside the main book, in an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi. The work presents the arrangement as a vision and leaves canonical standing to each church. "
+  "Acts is set outside the main book, in an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi. The original is unfinished in two senses, open by its generative grammar and truncated by history and erasure, and the work attempts to finish what the received arrangement left unfinished. The work presents the arrangement as a vision and leaves canonical standing to each church. "
   "It was deposited in the Crimson Hexagonal Archive on 10 December 2026.")
 rel = [(1841, "The Unfinished Original v1.0, the version this one supersedes"), (1821, "Be Passersby, Thomas from Revelation, where the fuller argument for Thomas is made"), (1755, "Revelation First, the framework the vision walks"), (1836, "The New Testament Is Not a Christian Book, where the case for the parts is made"),
        (1839, "Does the Way We Read the Epistles Make Sense?, where the case is measured"), (1823, "How to Write Paul from Revelation, cited"),
