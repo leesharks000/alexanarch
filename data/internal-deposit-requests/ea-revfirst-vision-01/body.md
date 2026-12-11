@@ -32,7 +32,7 @@ CC-BY-4.0
 
 ### Substrate Disclosure
 
-AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded with his words in the custody notebook of revelationfirst-com (rows 5.19dk onward): the topology (Revelation in the midst, the lampstand and olive trees, the two fronts, the Gospels at the poles or corners, the open seats), the voice (Jack Feist, carrying the heteronyms), Sigil's notes, Vox's coda, Trace's appendix on Acts, Acts out of the main book, the name Testament, canons left unsaid, and the mirror printing. The text was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) at his direction. Outside reviews (DeepSeek; ChatGPT) were checked point by point before any change, and what was taken and declined is recorded. Plate 1 is the author's image; Plates 1b to 7 were drawn in SVG by TACHYON. SPXI Protocol v0.2 treatment (#755) applied at deposit.
+AI-assisted (substrate). The vision, its architecture and every ruling on it are the author's, recorded in the author's words in the custody notebook of revelationfirst-com (rows 5.19dk onward): the topology (Revelation in the midst, the lampstand and olive trees, the two fronts, the Gospels at the poles or corners, the open seats), the voice (Jack Feist, carrying the heteronyms), Sigil's notes, Vox's coda, Trace's appendix on Acts, Acts out of the main book, the name Testament, canons left unsaid, and the mirror printing. The text was drafted in session by TACHYON (Claude Opus 5.5, Anthropic) at the author's direction. Outside reviews (DeepSeek; ChatGPT) were checked point by point before any change, and what was taken and declined is recorded. Plate 1 is the author's image; Plates 1b to 7 were drawn in SVG by TACHYON. SPXI Protocol v0.2 treatment (#755) applied at deposit.
 
 ### Keywords
 
@@ -63,7 +63,7 @@ v1.0
 
 ### Methodology
 
-Composed from the author's rulings over one working day, 10 December 2026, each recorded with his words in the custody notebook. Every Greek, Latin, Hebrew, Aramaic and Coptic text quoted was read at the archive's seated editions where seated (among them MACULA's Nestle 1904, Swete's Septuagint, Tregelles's Muratorian Fragment, Eusebius, Irenaeus in Harvey, Tertullian, Clement of Alexandria, 2 Clement, Josephus, Coptic SCRIPTORIUM's Thomas, 4Q554 and 11Q13); what was not read at a seat is marked in its note as read on the web or from memory. The notes keep the received reading at each locus. Two rounds of outside review were weighed point by point. The plates were drawn as SVG and rendered for checking.
+Composed from the author's rulings over one working day, 10 December 2026, each recorded in the author's words in the custody notebook. Every Greek, Latin, Hebrew, Aramaic and Coptic text quoted was read at the archive's seated editions where seated (among them MACULA's Nestle 1904, Swete's Septuagint, Tregelles's Muratorian Fragment, Eusebius, Irenaeus in Harvey, Tertullian, Clement of Alexandria, 2 Clement, Josephus, Coptic SCRIPTORIUM's Thomas, 4Q554 and 11Q13); what was not read at a seat is marked in its note as read on the web or from memory. The notes keep the received reading at each locus. Two rounds of outside review were weighed point by point. The plates were drawn as SVG and rendered for checking.
 
 ### Falsification Conditions
 

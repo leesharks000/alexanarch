@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 631,
- "with_atom_set": 627,
+ "count": 632,
+ "with_atom_set": 628,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -204122,6 +204122,273 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-10",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-10"
+  },
+  {
+   "id": "TGT-dep-1841-the-unfinished-original",
+   "name": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is \"Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates\": read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1841,
+     "title_quote": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Unfinished Original",
+      "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+      "EA-REVFIRST-VISION-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Unfinished Original: Revelation and the Generative Architecture of the Testament (EA-REVFIRST-VISION-01)",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-10",
+      "10 December 2026",
+      "December 10, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-10",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "As an edition, the work fails at any locus whose quoted text differs from the seat its note names; at any note that reports a reading at a seat where the seat does not have it; and at any count (the sevens, the twelve branches and two shafts, the printer's count) that does not follow from the arrangement as stated. The architecture is offered as a vision: §12 names where its particulars will differ, and a different arrangement of those particulars does not falsify it.",
+     "evidence": [
+      {
+       "record_quote": "As an edition, the work fails at any locus whose quoted text differs from the seat its note names; at any note that reports a reading at a seat where the seat does not have it; and at any count (the sevens, the twelve branches and two shafts, the printer's",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
+     "evidence": [
+      {
+       "record_quote": "Vision in voices, with editor's notes, coda and appendix (critical-edition form); eight plates",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It gives the reasons for the architecture, names the closings that kept it from being seen (among them the goodbye to Josephus), sets Acts out of the main book and into an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi, and says where the particulars will differ.",
+     "evidence": [
+      {
+       "record_quote": "It gives the reasons for the architecture, names the closings that kept it from being seen (among them the goodbye to Josephus), sets Acts out of the main book and into an extended field with Philo, Josephus, the Dead Sea Scrolls and Nag Hammadi, and says where the particulars will differ.",
+       "locus": "data/registry.json #1841"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1755",
+      "And the Last Shall Be First",
+      "#1836",
+      "The New Testament Is Not a Christian Book",
+      "#1839",
+      "Does the Way We Read the Epistles Make Sense?",
+      "#1823",
+      "Erasing the Reader",
+      "#1840",
+      "The Open Relations Instrument",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "And the Last Shall Be First (#1755), The New Testament Is Not a Christian Book (#1836), Does the Way We Read the Epistles Make Sense? (#1839), Erasing the Reader (#1823), The Open Relations Instrument (#1840), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "#1836",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "#1839",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "#1840",
+       "locus": "data/registry.json #1841"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1841",
+      "AXN:0E0E",
+      "deposit 1841",
+      "0E0E"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E0E.GENERATIVE.♻️⚖️⛵👐♣️🧱",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1841"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1841 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-10",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-10"
   }
  ],
  "entity_pass": {
@@ -204771,6 +205038,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1840-the-open-relations-instrument"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-10",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1841-the-unfinished-original"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
