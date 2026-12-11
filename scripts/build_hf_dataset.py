@@ -934,6 +934,8 @@ mistake the map for the territory, and the rhizome's own card says so.
 
 **Identifiers and citation.** Cite a deposit by its AXN and number: *Sharks, L. (2026). Title. Crimson Hexagonal Archive #N, AXN:hex.FAMILY. https://alexanarch.org/s/records/N/*. The node declaration is at `https://alexanarch.org/.well-known/axn-node.json`; the AXN resolver at `https://alexanarch.org/s/axn/<hex>/`.
 
+**Frozen snapshot.** The deposited description of these datasets, *The leesharks Datasets on Hugging Face* (Alexanarch #1701, https://alexanarch.org/s/records/1701/), gives them as built on 24 October 2026; this card and `build-manifest.json` are the current state, and the record's remediation note sets the two side by side. Every frozen snapshot of the archive's surfaces, as data: https://www.alexanarch.org/api/snapshots.json.
+
 **Provenance.** Archive founded 2026-06-19 after the termination of its Zenodo account. Nothing in this dataset has been edited for the dataset; retractions, nulls, superseded versions and withdrawn records are present with their status. Built {built}.
 
 **License.** CC BY 4.0 for all text.
