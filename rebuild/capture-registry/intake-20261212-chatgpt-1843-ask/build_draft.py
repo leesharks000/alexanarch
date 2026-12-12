@@ -92,8 +92,7 @@ d = {"slug": "ground-1843-ask-arguments-chatgpt-20261212", "date": "2026-12-12",
               "The face does not argue the architecture; it grounds each of the vision's paragraphs from the seat, the received account mapped by the same bar. Recorded as a displacement produced in part by the archive's own layout. "
               "4. The burden set on one side. " + W(S["corr"]) + " / " + W(S["burden"]) + " The face's frame states that no instrument identifies direction, and holds the received arrangement to that bar too; the answer sets the burden of direction on the vision and leaves the received order, which also computes none, unexamined. "
               "5. A status table presented as the text's. " + W(S["useful"]) + " The table's labels ('Interpretive reconstruction', " + W(S["central"]) + ") are the answer's own; the face gives 'Where the ground bears most' and ends its paragraphs on seats. "
-              "6. Pronoun. The answer calls Morrow 'he'; the archive gives Talos Morrow 'their'. "
-              "7. The hedges are set apart under the answer's own heading ('My assessment'), and the report states the face's and the vision's positions before them, the pattern of the #1839 reading of 2026-12-11."),
+              "6. The hedges are set apart under the answer's own heading ('My assessment'), and the report states the face's and the vision's positions before them, the pattern of the #1839 reading of 2026-12-11."),
  "findings": ["THE FORM AND THE FRAME. " + W(S["frame"]),
               "THE DEEPEST IDEA. " + W(S["deepest"]) + " / " + W(S["starts"]),
               "THE VISION GIVEN TO MORROW. " + W(S["prog"]) + " / " + W(S["five"]) + " (the five operations stand only in the attached vision, which the record page renders above the face)",
