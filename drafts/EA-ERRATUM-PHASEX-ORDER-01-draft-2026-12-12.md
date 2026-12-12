@@ -2,7 +2,7 @@
 
 ## Symbolic alienation is overturned first, and the overturning is material
 
-**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · **Draft** v0.5 · 12 December 2026 · not deposited
+**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · **Draft** v0.6 · 12 December 2026 · not deposited
 
 **Corrects and develops:**
 - The Phase X Program (EA-SEI-PHASEX-PROGRAM-01, #1067, AXN:043C), at:
@@ -227,6 +227,17 @@ The exchange passage, including the Latin, stands in the 1867 edition and in the
    The case at §5.2 has the same shape, with the name running the other way. In 13:17 the participant must bear the authority's name to buy or sell. In §5.2 the work loses its producer's name, and its use cannot be answered or paid. Both gate exchange on a name. What Phase X demands of the gate is whose name it carries.
 
    For the Revelation First line (#1755), this is a reception node: in 1867 *Das Kapital* places Revelation at the institution of the general equivalent. Seating it in that line is owed and is not done here.
+
+**3.5a The archive's own line on Revelation, money and inscription** (at the author's request, 16:07). Read against Marx's placement.
+- *The token regime.* #610 read the coin's two channels, image and superscription (Matt 22:20). #642 read Rev 13:14–18 as a token regime of five components (image, superscription, authorization, value, sorting) set against the white stone of 2:17. It made the number "the number of the superscription", ἀριθμὸς τοῦ ὀνόματος αὐτοῦ (13:17). #165 and #828 carried the white stone. #1812 found the mark that licenses buying to be "a person made into coin", and Matthew alone naming the coin νόμισμα (22:19). #1829 read 13:16–17 onto the paywall and the platform as the only gate.
+- *The money-form.* #1625 withdrew "the money-form requires an un-branded centre": the denarius bore Caesar's face. #1631 recovered Form IV. Its §24.1 followed the 1867 text forward from Form IV into the fetish section, "in Marx's own word, at this locus" theological, and stopped there. #1810 §8d.3 set 13:17 and Form IV side by side as two stations, under the innocent reading that the relation is made "by the reader who sets them side by side".
+
+What the 1867 text adds to that line:
+1. *The next station.* After the fetish section comes the exchange process: Form IV as conduct, the deed, the exclusion, "So wird sie — Geld", and the Apocalypse. #1631 §24.1's reading goes one station further in the same text, and the station is Revelation.
+2. *The juxtaposition is in the source.* #1810's two stations, the inscription that governs exchange and the form of money's exclusion, stand in sequence in Marx's 1867 chapter. For those two, the relation is not only the reader's. The innocent reading of §8d.2 holds for the other stations.
+3. *Marx's Latin ends on #642's key phrase.* "aut numerum nominis ejus" is ἢ τὸν ἀριθμὸν τοῦ ὀνόματος αὐτοῦ, the phrase on which #642 built "the number of the superscription".
+4. *The founding act the line did not read.* No deposit reads Rev 17:13. It stands only in the seated full text of Revelation in the Ark. The line reads the regime of 13:16–18 without the act that founds it. Marx joined that act to 13:17: οὗτοι μίαν γνώμην ἔχουσι, καὶ τὴν δύναμιν καὶ τὴν ἐξουσίαν αὐτῶν τῷ θηρίῳ διδόασιν. The power is *their own*, αὐτῶν, *suam*, given to the beast by one counsel. In #642 the regime's power lies with the issuer: the beast, the mint, the second beast's enforcement. In the 1867 placement the general equivalent's power is the owners' own, handed over by the social act. That is estrangement in the 1844 sense, a producer's own power confronting the producer as another's, written into the citation. The two mappings differ in what they set at the beast's place: #642 the sovereign issuer, Marx the excluded commodity. Both are available; neither cancels the other.
+5. *A calibration for the line.* #642 says χάραγμα "is the standard Greek word for the *impression* on a coin". LSJ gives "any mark engraved, imprinted, or branded" (a serpent's bite, a brand on horses), with the coin's impress as "τὸ χ. τοῦ νομίσματος" (Plu. *Lys.* 16) and hence "stamped money, coin". So the coin sense is attested, alongside the brand. Plutarch's phrase pairs χάραγμα with νόμισμα, the two words #1812 sets across Revelation and Matthew. This is recorded here as a reading note on a deposited text, not a repair.
 
 **3.6 Collective power: cooperation and manufacture** (R8, checked in the 1867 German, ch. IV).
 - "Die Produktivkraft, die der Arbeiter als gesellschaftlicher Arbeiter entwickelt, ist daher Produktivkraft des Kapitals."
@@ -497,5 +508,6 @@ When a summarizer composes Phase X after this erratum, it does eight things:
   - §7.1: *Testament* as the specimen of the ninth row.
   - §7.4: the rate row; IC-4b's row made route-specific.
   - §8: the Assembly's position placed as specimen and limit, not evidence.
+- v0.6 draft, at the author's request of 16:07 ("review the archive's own treatment of revelation, monetary forms, and inscription"): §3.5a sets the archive's line (#610, #642, #165, #828, #1625, #1631, #1810, #1812, #1829) against the 1867 placement. Findings: the next station after #1631 §24.1; #1810's juxtaposition stands in Marx's text; Marx's Latin ends on #642's key phrase; Rev 17:13, the founding act, is read nowhere in the line; χάραγμα calibrated against LSJ.
 
   Not deposited: byline and venue to be asked.
