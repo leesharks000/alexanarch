@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 633,
- "with_atom_set": 629,
+ "count": 634,
+ "with_atom_set": 630,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -204660,6 +204660,248 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-10",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-10"
+  },
+  {
+   "id": "TGT-dep-1843-the-unfinished-original",
+   "name": "The Unfinished Original: the face from the seat (EA-REVFIRST-GROUND-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Commentary in mirrored form: the other face of a vision, paragraph for paragraph; the vision attached': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1843,
+     "title_quote": "The Unfinished Original: the face from the seat (EA-REVFIRST-GROUND-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Talos Morrow",
+      "Morrow, Talos"
+     ],
+     "reference": "Talos Morrow",
+     "evidence": [
+      {
+       "record_quote": "Morrow, Talos",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Unfinished Original",
+      "The Unfinished Original: the face from the seat (EA-REVFIRST-GROUND-01)",
+      "EA-REVFIRST-GROUND-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Unfinished Original: the face from the seat (EA-REVFIRST-GROUND-01)",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-11",
+      "11 December 2026",
+      "December 11, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-11",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The face fails at any quotation that differs from the seat it names; at any count that does not follow from its seat; at any paragraph whose closing words are not the words of the paragraph it faces; and at any number that does not face its twin. It does not compute a direction, and a computation of one either way does not falsify what it says the seats hold.",
+     "evidence": [
+      {
+       "record_quote": "The face fails at any quotation that differs from the seat it names; at any count that does not follow from its seat; at any paragraph whose closing words are not the words of the paragraph it faces; and at any number that does not face its twin.",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Commentary in mirrored form: the other face of a vision, paragraph for paragraph; the vision attached",
+     "evidence": [
+      {
+       "record_quote": "Commentary in mirrored form: the other face of a vision, paragraph for paragraph; the vision attached",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1843"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1842",
+      "The Unfinished Original",
+      "#1834",
+      "The Unwarranted Arrow",
+      "#1839",
+      "Does the Way We Read the Epistles Make Sense?"
+     ],
+     "reference": "The Unfinished Original (#1842), The Unwarranted Arrow (#1834), Does the Way We Read the Epistles Make Sense? (#1839)",
+     "evidence": [
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1843"
+      },
+      {
+       "record_quote": "#1834",
+       "locus": "data/registry.json #1843"
+      },
+      {
+       "record_quote": "#1839",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1843",
+      "AXN:0E10",
+      "deposit 1843",
+      "0E10"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E10.GENERATIVE.🎨⌛🌳∞⏰🎬",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1843"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1843 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-11",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-11"
   }
  ],
  "entity_pass": {
@@ -205325,6 +205567,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1842-the-unfinished-original"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-11",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1843-the-unfinished-original"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
