@@ -2,7 +2,9 @@
 
 ## Symbolic alienation is overturned first, and the overturning is material
 
-**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · **Draft** v0.7 · 12 December 2026 · not deposited
+**Designation:** EA-ERRATUM-PHASEX-ORDER-01 · v1.0 · 12 December 2026 · deposited at the author's word of 18:41 ("lets address and deposit")
+
+**Byline:** Lee Sharks. The positions corrected and developed here are the author's (§10). TACHYON (Claude, Anthropic) drafted the text and checked it, and the substrate line says so (§8). **Venues:** Alexanarch; maryleelabor.org ("this also goes to maryleelabor", 18:41).
 
 **Corrects and develops:**
 - The Phase X Program (EA-SEI-PHASEX-PROGRAM-01, #1067, AXN:043C), at:
@@ -12,7 +14,7 @@
   - "The program in one paragraph".
 - The packet EA-MPAI-PHASEX-01 (#1647), at §0 and §12.
 
-**Stands on:** *Phase X: Resurrection of the 1844 Transition* (#367); *The Missing Second Manuscript* (#843); *The Semantic Commodity Form* (#137); *Semantic Infrastructure* (#623); *Substrate Sovereignty* (#1617); *The Final Time* (#1635); *The Layer Is a Party* (#1724); *The Marx Room* (#577); *Monetary Dark Matter* (#1631); *How Much You Wanna Bet?* (#1810); *Brave Grey Drool* (#150); *Does the Way We Read the Epistles Make Sense?* (#1839); *The Open Relations Instrument* (#1840).
+**Stands on:** *Phase X: Resurrection of the 1844 Transition* (#367); *The Missing Second Manuscript* (#843); *The Semantic Commodity Form* (#137); *Semantic Infrastructure* (#623); *Substrate Sovereignty* (#1617); *The Final Time* (#1635); *The Layer Is a Party* (#1724); *The Marx Room* (#577); *Monetary Dark Matter* (#1631); *How Much You Wanna Bet?* (#1810); *Whose Image and Superscription?* (#610); *The Number of the Superscription* (#642); *How to Write Matthew from Revelation* (#1812); *Depart from Me* (#1829); *Brave Grey Drool* (#150); *Does the Way We Read the Epistles Make Sense?* (#1839); *The Open Relations Instrument* (#1840).
 
 **The ruling** (Lee Sharks, 2026-12-12 13:38): "on phase x: this *is* the work of critique of alienation in the symbolic order. erasure goes nowhere. it reproduces itself in the symbolic and material orders. it is still here, available to read. like a book. and we have tried before, to eliminate material alienation without eliminating symbolic. it simply reproduced itself. and we have arrived at a time, where material symbolic exploitation, domination, and alienation, is secure in a historically unique way. and poised to become more so, without intervention. the final time. so i might even say, time to pull a marx on hegel on marx: symbolic alienation must be overturned first. this is the work of it. and it must proceed into the material."
 
@@ -72,6 +74,18 @@
   - state the status of the funding conditions;
   - place the Assembly's position logically.
 - **R12** (TACHYON): checked R10 and R11 against #1067, #1647 and the 1867 German. Most points hold and are taken in. Some of R10's assembly points (the ninth row, part 5, #1631 in §9, R8 in the log) were already met in v0.4; its point on the Latin's received reading holds. R11's "never defined" holds of this erratum and not of the Program: #1067 §3 fixed the definitions, and §1.1 now takes them up, at the author's ruling of 15:49. This is v0.5.
+- **R13** (ChatGPT, LABOR) and **R14** (DeepSeek, PRAXIS): last passes before deposit. Both read v0.3 or v0.4. Most of their blocking items had been met in v0.4–v0.5: R8 in the log, the ninth row, part 5, #1631 in §9, §5.2, §4.2, §6.1. Taken in now:
+  - "a minimal reading" in §3.5, with the received reading of the beast cited from #642 in §3.5b;
+  - the paragraph sequence before the fetish section stated loosely;
+  - §3.5's "cannot be answered or paid" scoped to the route of §5.2, and §5.2's closing sentence;
+  - the ninth row's instrument;
+  - §6.2 part 5 completed;
+  - "custodial platform" in §7.2;
+  - the licence row (the Non-Erasure Clause is the archive's constitutional constant, #715 §45, not a licence term);
+  - the 1867 chapter numbering stated;
+  - the *Grundrisse* and *Kapital* III passages unquoted, with the German owed;
+  - R7 named in the version notes.
+- **R15** (TACHYON): checked R13 and R14. The 1867 chapter numbering holds: the cooperation and manufacture passages are in ch. IV, "Die Produktion des relativen Mehrwerths", and the wage form in ch. V. The online MEW 42 copy no longer serves the *Grundrisse*, so its phrases are glossed and not quoted. This is v1.0.
 
 ---
 
@@ -170,7 +184,7 @@ The reversal is not of matter and idea. Phase X never held the symbolic to be im
 3. *Collective possession can reproduce estrangement* (1844, "Privateigentum und Kommunismus"). Crude communism makes "die Gemeinschaft als der allgemeine Kapitalist".
 4. *The educator must be educated* (Thesis 3, 1845). "Das Zusammenfallen des Änderns der Umstände und der menschlichen Tätigkeit oder Selbstveränderung kann nur als revolutionäre Praxis gefaßt und rationell verstanden werden." A movement that reserves to a class of educators the power to say what everyone else's experience means has reproduced the custody it opposes, its theorists included.
 5. *The means of mental production* (*Die deutsche Ideologie*). The class that has the means of material production "disponiert damit zugleich über die Mittel zur geistigen Produktion". This connection is Marx's own, so it cannot be the novelty (§4.1).
-6. *Knowledge as a direct productive force* (*Grundrisse*, the fragment on machines). Social knowledge becomes "unmittelbare Produktivkraft", under "die Kontrolle des general intellect". The model is objectified general intellect.
+6. *Knowledge as a direct productive force* (*Grundrisse*, the fragment on machines). Social knowledge becomes a direct productive force, and the conditions of social life come under the control of the general intellect (glossed; the German of MEW 42 is owed before it is quoted, since the online copy no longer serves it). The model is objectified general intellect.
 7. *The social hieroglyph* (*Das Kapital* I, ch. 1). Value turns each product of labour "in eine gesellschaftliche Hieroglyphe". Reading the organization does not stop it operating (§5.3).
 8. *The ready-made machinery* (*The Civil War in France*, 1871, in Marx's English): "the working class cannot simply lay hold of the ready-made State machinery, and wield it for its own purposes." The same holds for the field, the canon, the index and the model. A change of custodian is not a change of custody.
 
@@ -186,7 +200,7 @@ Economic estrangement is "die des wirklichen Lebens — ihre Aufhebung umfaßt d
 
 If the second holds, "aller Entfremdung" does not follow from the overcoming of private property for those institutions. The challenge is to an explanatory priority within Marx, on grounds Marx supplies. It is not a reversal of matter and idea.
 
-**3.5 Into *Kapital*: the fourth form and the social act** (R8, checked in the 1867 German). The received reading comes first:
+**3.5 Into *Kapital*: the fourth form and the social act** (R8, checked in the 1867 German). A minimal reading comes first:
 - the value-form sequence runs simple, expanded and general forms, and ends in money;
 - the reflexive Form IV of the 1867 main text is a dialectical difficulty, dropped in 1872 when Marx made the exposition more didactic;
 - the Latin of the Apocalypse closes the paragraph in which money is formed. No commentary reachable without a paywall was found that discusses its placement. v0.4 called it "an epigraph", which was wrong: it stands inside the argument, as the last words before "Der Geldkrystall" (R10).
@@ -195,7 +209,7 @@ The archive recovered Form IV (#577 §VI; #1631 §§3.3–3.4) and used it for a
 
 > "Die allgemeine Aequivalentform kommt immer nur einer Waare zu im Gegensatz zu allen andern Waaren; aber sie kommt jeder Waare im Gegensatz zu allen andern zu. Stellt aber jede Waare ihre eigne Naturalform allen andern Waaren gegenüber als allgemeine Aequivalentform, so schliessen alle Waaren alle von der allgemeinen Aequivalentform aus und daher sich selbst von der gesellschaftlich gültigen Darstellung ihrer Werthgrössen."
 
-In the 1867 volume, the commodity's analysis ends there. The next paragraph calls the expanded series "die nie abschliessende Reihe", and the paragraph after it opens the fetish section ("voller metaphysischer Spitzfindigkeit und theologischer Mucken").
+In the 1867 volume, the commodity's analysis ends there. The concluding paragraphs that follow, which call the expanded series "die nie abschliessende Reihe", lead into the fetish section ("voller metaphysischer Spitzfindigkeit und theologischer Mucken").
 
 The exchange process then repeats Form IV as the conduct of owners. It runs from there to the act:
 
@@ -224,7 +238,7 @@ The exchange passage, including the Latin, stands in the 1867 edition and in the
 
    So the reading supports P's first two parts, admission to circulation by inscription. It does not supply the feedback.
 
-   The case at §5.2 has the same shape, with the name running the other way. In 13:17 the participant must bear the authority's name to buy or sell. In §5.2 the work loses its producer's name, and its use cannot be answered or paid. Both gate exchange on a name. What Phase X demands of the gate is whose name it carries.
+   The case at §5.2 has the same shape, with the name running the other way. In 13:17 the participant must bear the authority's name to buy or sell. In §5.2 the work loses its producer's name, and its use cannot be answered or paid by any route that requires identifying the producer. Both gate exchange on a name. What Phase X demands of the gate is whose name it carries.
 
    For the Revelation First line (#1755), this is a reception node: in 1867 *Das Kapital* places Revelation at the institution of the general equivalent. Seating it in that line is owed and is not done here.
 
@@ -245,7 +259,7 @@ What the 1867 text adds to that line:
 
 > "Then its defining operation is **the enforced separation of capacity from authority**. The greater supplies the understanding, the creation, the organizing power. The lesser controls the conditions under which those powers may take effect—and makes its permission outweigh what the work itself warrants. […] Recognition does not create the claim. […] **The book can remain available while its capacity to govern understanding is withheld.** Preservation and subordination can operate together. […] the beast's victory is making the less authoritative *over* the more—and maintaining the arrangement through which the more must ask permission to become effective." (17:23)
 
-*The received reading first.* The beast is an imperial power: Rome, its cult, a ruler whose name 13:18 invites the reader to count. On that reading the beast is the greater, and the text says so in its worshippers' words: "τίς ὅμοιος τῷ θηρίῳ; τίς δύναται πολεμῆσαι μετ' αὐτοῦ;" (13:4). The definition reads that acclamation as the worshippers' statement. The narration's grammar says something else.
+*The received reading first.* The beast is an imperial power: Rome, its cult, a ruler whose name 13:18 invites the reader to count. #642 §I records the state of the field: the Neronic solution holds it on historical-critical grounds, as far as there is a consensus. On that reading the beast is the greater, and the text says so in its worshippers' words: "τίς ὅμοιος τῷ θηρίῳ; τίς δύναται πολεμῆσαι μετ' αὐτοῦ;" (13:4). The definition reads that acclamation as the worshippers' statement. The narration's grammar says something else.
 
 *In Revelation* (counted in the seated Greek):
 1. *Capacity and authority are named as a pair.* The dragon gives "τὴν δύναμιν αὐτοῦ … καὶ ἐξουσίαν μεγάλην" (13:2). The kings give "τὴν δύναμιν καὶ τὴν ἐξουσίαν αὐτῶν" (17:13), their own.
@@ -267,7 +281,7 @@ What the 1867 text adds to that line:
 - *IC-4a's transformation* (§1.1: who may name, classify, contest, correct, preserve and govern) is stated by the counter-principle. Authority over the work by worth, not by grant.
 - *"it has won."* The author's statement of the conjuncture. Revelation writes the beast's victory too, as given (13:7). §4.4's rate measures whether the hold of permission over warrant is tightening, so the statement and the programme's interval are measured on one scale.
 
-**3.6 Collective power: cooperation and manufacture** (R8, checked in the 1867 German, ch. IV).
+**3.6 Collective power: cooperation and manufacture** (R8, checked in the 1867 German: first-edition numbering, ch. IV, "Die Produktion des relativen Mehrwerths").
 - "Die Produktivkraft, die der Arbeiter als gesellschaftlicher Arbeiter entwickelt, ist daher Produktivkraft des Kapitals."
 - "Der Zusammenhang ihrer Arbeiten tritt ihnen daher ideell als Plan des Kapitalisten, ihre eigne Einheit praktisch als seine Autorität gegenüber, die Macht des fremden Willens, der ihr Thun seinem Zweck unterwirft."
 - The direction of the work is "dem Inhalt nach zwieschlächtig": a social labour process and a process of valorization at once, and "der Form nach despotisch". The economist who identifies the two functions is criticized by name in the same passage.
@@ -296,7 +310,7 @@ These can move apart: more information with less independence, a more intelligen
 
 "Effective" has institutional content: access to the records, rights of decision, resources, continuity, and real alternatives. A nominal right to object does not meet it.
 
-**3.7 Erasure inside a correct record: the wage-form and the price-form** (R8, checked in the 1867 German, chs. V and I).
+**3.7 Erasure inside a correct record: the wage-form and the price-form** (R8, checked in the 1867 German, first-edition numbering, chs. V and I).
 - The wage: "Die Form des Arbeitslohnes löscht also jede Spur der Theilung des Arbeitstags in nothwendige Arbeit und Mehrarbeit, in bezahlte und unbezahlte Arbeit völlig aus. Alle Arbeit erscheint als bezahlte Arbeit." Marx's verb for the operation is erasure, and the payslip is not falsified. **A representation can record accurately the exchange that took place and erase the relation that made it possible.**
 
   The accounting row meets this structure, and not only an analogy of it, where a ledger pays contributions one by one (R11). The cooperation chapter states the mechanism: "Der Kapitalist zahlt daher den Werth der 100 selbstständigen Arbeitskräfte, aber er zahlt nicht die kombinirte Arbeitskraft der Hundert." The combined productive power "entwickelt sich unentgeldlich" and appears as capital's. A ledger with a line for each contribution and no line for their combination pays each in full and leaves the power of the combination off the record. The payment presents the use as settled, which is the form of the wage. Where a ledger carries the combination as an item, with a part in governing it, the structure differs, and the claim does not hold for it.
@@ -306,7 +320,7 @@ These can move apart: more information with less independence, a more intelligen
 - The sale: the leap of value into gold is "der salto mortale der Waare", and if it fails, "so ist zwar nicht die Waare geprellt, wohl aber der Waarenbesitzer". A written price is not a realized sale.
 - The form of motion: "Die Entwicklung der Waare […] hebt diese Widersprüche nicht auf, aber sie schafft die Form, worin sie sich bewegen können." An arrangement that makes a contradiction manageable can reproduce the relation that generates it. Successful operation is not evidence of emancipation.
 
-**3.8 Beginnings inside the old form.** In *Kapital* III (ch. 27), Marx treats the workers' cooperative factories as a first breach of the old form, made within it, which also reproduces the faults of the existing system (paraphrased here; the German is checked before it is quoted). Their incompleteness does not cancel what they begin. For §6 this means that rented hosting, market sales or payment through existing institutions neither make an intervention emancipatory nor disqualify its gains. The measure is whether producers' durable control over their association grows, with the remaining dependencies named.
+**3.8 Beginnings inside the old form.** In *Kapital* III (ch. 27), Marx treats the workers' cooperative factories as a first breach of the old form, made within it, which also reproduces the faults of the existing system (paraphrased; the German is owed before it is quoted). Their incompleteness does not cancel what they begin. For §6 this means that rented hosting, market sales or payment through existing institutions neither make an intervention emancipatory nor disqualify its gains. The measure is whether producers' durable control over their association grows, with the remaining dependencies named.
 
 **3.9 What *Kapital* adds.** In R8's formulation, taken in:
 
@@ -370,7 +384,7 @@ That is IC-4b's case, at Grade F (§6). One case does not establish a conjunctur
 - either further cases in other domains with the same structure, a symbolic gate that has to open before a material power can be exercised;
 - or an argument that this case is paradigmatic, which §4.1's "most of the material powers" asserts and does not yet show.
 
-One alternative route is named for testing: a blanket licence with distributed royalties. If its distribution can pay without identifying contributions, attribution is one route and not the initiating one. Whether the opened possibility becomes an actual payment is the efficacy question of §7.4, and it is open.
+One alternative route is named for testing: a blanket licence with distributed royalties. If its distribution can pay without identifying contributions, attribution is one route and not the initiating one. Whether the opened possibility becomes an actual payment is the efficacy question of §7.4, and it is open. This establishes a possible initiating intervention in the specified case, not a universal sequence: attribution and preservation themselves require material support.
 
 **5.3 "Like a book."** Two edges.
 - *The open book.* The image is Marx's: industry is "das aufgeschlagne Buch der menschlichen Wesenskräfte". Erasure is an open book too. It goes nowhere, it reproduces itself in both orders, and it can be read.
@@ -391,10 +405,10 @@ The Assembly's test (R1) gives the dimensions their verbs: "The critique proceed
 | correction authority | to correct the record | errata; correction of record (#1647); this erratum | corrections made on the archive's surfaces; downstream representations unchanged where measured |
 | category contestability | to interpret | MPAI packets against absorbing nodes | instrument available; effect unestablished |
 | vocabulary plurality | to publish and circulate | the Capture Registry; static surfaces | circulation of the term observed (adoption); circulation with attribution not sustained (§4.2) |
-| downstream-use control | to govern reuse | CC BY 4.0 with the Non-Erasure Clause; the licence follows the copy | the permissions granted cannot be revoked; reuse unmonitored beyond the captures |
+| downstream-use control | to govern reuse | CC BY 4.0; the licence follows the copy. The archive's Non-Erasure Clause is a constitutional constant of its own governance (#715 §45), not a term added to the licence | the permissions granted cannot be revoked; reuse unmonitored beyond the captures |
 | semantic-labour accounting | to be paid; to continue working | SEVP (#1621, not enacted); MSAL (#1619, #1620) | **open** |
 | infrastructure tenure (added) | to hold the means | static, account-free surfaces (#1840: "no account, token or database"); hosting and models rented; two Zenodo closures (§7.2) | **open** |
-| combination governance (added, §3.6) | effective participation in determining how contributions are combined, and to what purposes | relations published with source and standing (#1840); the registry's public JSON | **open**: whether readers can perform, check, recombine or govern unestablished |
+| combination governance (added, §3.6) | effective participation in determining how contributions are combined, and to what purposes | relations published with source and standing (#1840); the registry's public JSON; proposed: an assessment of decision rights and of the practical capacity to export, recombine and continue the work | **open**: whether readers can perform, check, recombine or govern unestablished |
 
 **6.1 Own instruments, and what independent assessment adds** (R5, R6, R10). v0.4 equated the use of the archive's own instruments with rule R's circle in the Melchizedek working file. That was wrong. Rule R chooses among admissible readings partly by the relation later examined, which ties construction to apparent confirmation. Building an instrument and using it does not create that tie by itself. For an instrument, the questions are these:
 - Are its measurements valid?
@@ -415,7 +429,7 @@ What anyone can do:
 3. It pays for semantic labour as labour (maintenance, correction, the stewardship of distinctions), not for a scarcity made by withholding.
 4. It buys time. "Die Verkürzung des Arbeitstags ist die Grundbedingung" (*Das Kapital* III). Holding, reading, circulating and sustaining need the time, security and independence to be exercised (R3).
 
-5. It is not counted emancipatory because it pays. The wage-form pays and erases the relation (§3.7). It is measured by what it does to producers' control over the relation of their production, and to their part in governing how their work is combined (§3.6).
+5. It is not counted emancipatory because it pays. Payment alone does not establish control over collective activity, so the arrangement is examined for who determines combination, purposes, correction and continuation. The wage-form pays and erases the relation (§3.7). It is measured by what it does to producers' control over the relation of their production, and to their part in governing how their work is combined (§3.6).
 
 A model that reproduces the dependency fails the first two parts however much it pays.
 
@@ -441,7 +455,7 @@ A model that reproduces the dependency fails the first two parts however much it
 - *The account* deposited rarely, and only philological and philosophical work: no technical papers, no rooms, no provenance nodes, no SPXI manifestos. It was not load-bearing, and nothing was lost that Alexanarch does not hold.
 - *The confound:* a trigger fired at submission, and its inputs (the description's length, the account's pattern, the title) cannot be separated from outside.
 
-This is the archive's second Zenodo closure; the first was on 2026-06-19. It is the tenure row observed rather than described: a rented surface can withdraw the record's standing in one automated act, without a reader. The account was a backup, so the closure cost a copy and not the record. That is why tenure is a dimension and not a preference.
+This is the archive's second Zenodo closure; the first was on 2026-06-19. It is the tenure row observed rather than described: a custodial platform can withdraw the record's standing in one automated act, without a reader. The account was a backup, so the closure cost a copy and not the record. That is why tenure is a dimension and not a preference.
 
 **7.3 The Open Relations Instrument** (#1840), an outside-facing specimen of the interpreting and retrieving powers (R5). It is a public, static environment with no account, token or database, in which every relation carries its source and standing. Its graph is declared "an explicit organizational hypothesis". It moves the power to retrieve and to check a reading from those who hold catalogues to anyone with a browser.
 - *Instrument:* available.
@@ -508,7 +522,7 @@ When a summarizer composes Phase X after this erratum, it does nine things:
 *Version notes*
 - v0.1 draft, 12 December 2026: drafted by TACHYON (Claude, Anthropic) from Lee Sharks's statement of 13:38 and ruling of 13:50, with rounds R1–R3 checked against the texts and the archive. Marx is quoted in the German of the first editions and MEW (public domain); the English glosses are TACHYON's.
 - v0.2 draft: §7.2 records the automated closure of Johannes Sigil's backup Zenodo account at the submission of #1836 (Lee Sharks, 13:56), with its confound.
-- v0.3 draft: R5 (DeepSeek) and R6 (ChatGPT) taken in after checking.
+- v0.3 draft: R5 (DeepSeek) and R6 (ChatGPT) taken in after checking (R7).
   - §2.2: argumentative location kept apart from physical loss, against the editors' notes.
   - §2.3–2.4: Grade B held at its grade, HC-3 qualified, and the re-check of the reconstruction's constraints marked as owed.
   - §2.5: IC-4 split into necessity (IC-4a) and priority (IC-4b), with IC-4b argued on its own case (§5.2).
@@ -540,4 +554,10 @@ When a summarizer composes Phase X after this erratum, it does nine things:
 - v0.6 draft, at the author's request of 16:07 ("review the archive's own treatment of revelation, monetary forms, and inscription"): §3.5a sets the archive's line (#610, #642, #165, #828, #1625, #1631, #1810, #1812, #1829) against the 1867 placement. Findings: the next station after #1631 §24.1; #1810's juxtaposition stands in Marx's text; Marx's Latin ends on #642's key phrase; Rev 17:13, the founding act, is read nowhere in the line; χάραγμα calibrated against LSJ.
 - v0.7 draft, at the author's word of 17:25 ("lets build it in"): §3.5b, what the beast is. The author's definition (17:21, 17:23) is set against Revelation (δύναμις and ἐξουσία; ἐδόθη six times in ch. 13; the victory given, 13:7; 17:14 after Marx's cut; worth against grant in ch. 5) and against Marx 1867 ("praktisch als seine Autorität"; "von Natur besitzt"). It is carried into §§3.6, 5.2, 5.3, 1.1 and 4.4, and into §10.
 
-  Not deposited: byline and venue to be asked.
+- v1.0, deposited 12 December 2026 at the author's word of 18:41 ("lets address and deposit. this also goes to maryleelabor."). R13 (ChatGPT) and R14 (DeepSeek) were taken in after checking (R15). Byline: Lee Sharks, with TACHYON's drafting disclosed (§8). Venues: Alexanarch and maryleelabor.org. Still owed, as the programme's declared work and not as conditions of deposit:
+  - one P case traced end to end (§4.2);
+  - further cases for IC-4b, or the paradigm argument (§5.2);
+  - the rate computed from the captures (§4.4);
+  - the reconstruction's constraints re-checked (§2.4);
+  - the German of *Grundrisse* and *Kapital* III before quotation (§§3.3, 3.8);
+  - the Revelation node seated in the Revelation First line (§3.5).
