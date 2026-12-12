@@ -154,7 +154,7 @@ The seven dimensions preregistered at #1067 §4 were measures. Under IC-4 they b
 | vocabulary plurality | to publish and circulate | the Capture Registry; the static surfaces | in place, measured |
 | downstream-use control | to govern reuse | CC BY with the Non-Erasure Clause; the licence follows the copy | partial |
 | semantic-labour accounting | to be paid; to continue working | SEVP (#1621, not enacted); MSAL (#1619, #1620) | **open** |
-| infrastructure tenure (added) | to hold the means | static, account-free surfaces (#1840: "no account, token or database"); hosting and models still rented | **open** |
+| infrastructure tenure (added) | to hold the means | static, account-free surfaces (#1840: "no account, token or database"); hosting and models still rented; two Zenodo closures (§7.2) | **open** |
 
 The last two rows are where the programme is weakest, and the erratum says so (R2). Two conditions need to be named:
 - A symbolic overturning stays incomplete while its infrastructure is rented and its labour unaccounted. A funding model that reproduces the dependency is not yet material emancipation.
@@ -168,9 +168,13 @@ The last two rows are where the programme is weakest, and the erratum says so (R
 - *The defence, second:* the practice. The intervention is the reading the arrangement makes possible, and that reading has to be taught and kept going.
 - *The test* for anyone who would carry it (Lee Sharks, 11 December): whether they care about "*the book*, not my book — *the* book".
 
-**7.2 The programme's own correction cycle** (#1064 → #1066; #1647; this erratum). The archive's error, propagation, detection and correction by emendation, run in public, is the correction-authority dimension working on its own record.
+**7.2 Tenure, observed** (12 December 2026). Johannes Sigil's backup Zenodo account was closed by an automated process at the moment *The New Testament Is Not a Christian Book* (#1836) was submitted. Lee Sharks: "fully automated". The submission pasted the 40-page text from Alexanarch into the description field. The account deposited infrequently, and only philological and philosophical work: no technical papers, no rooms, no provenance nodes, no SPXI manifestos. It was not load-bearing, and nothing was lost that Alexanarch does not hold.
 
-**7.3 What would refute IC-4.**
+The record keeps the confound. A trigger fired at submission, and its inputs cannot be separated from outside: the length of the description, the account's pattern, and the title are all candidates. This is the archive's second Zenodo closure; the first was on 2026-06-19. It is the infrastructure-tenure row of §6, observed rather than described: a rented surface can withdraw the record's standing in one automated act, without a reader. The account was a backup, so the closure cost a copy and not the record. That is the reason tenure is a dimension and not a preference.
+
+**7.3 The programme's own correction cycle** (#1064 → #1066; #1647; this erratum). The archive's error, propagation, detection and correction by emendation, run in public, is the correction-authority dimension working on its own record.
+
+**7.4 What would refute IC-4.**
 1. *A material case.* Material alienation abolished across specified material dimensions, while the symbolic order stays intact across the seven dimensions of §6. Such a case refutes IC-4.
 2. *An idle case.* A symbolic transformation, measured on the dimensions, that changes no material power within the programme's epochs. Such a case refutes "into the material", and leaves IC-4 standing only as idealism.
 3. *An operational case.* The order of operations of §6 produces no measurable change in its two open rows under conditions where comparable efforts succeed. This refutes the programme's operative wing on this point.
@@ -206,3 +210,4 @@ When a summarizer composes Phase X after this erratum, it presents the symbolic 
 
 *Version notes*
 - v0.1 draft, 12 December 2026: drafted by TACHYON (Claude, Anthropic) from Lee Sharks's statement of 13:38 and ruling of 13:50, with three rounds (ChatGPT, DeepSeek, ChatGPT) checked against the texts and the archive. The Marx quotations are given in the German of the first editions and MEW, which are public domain; the English glosses are TACHYON's. Not deposited: byline and venue to be asked.
+- v0.2 draft, 12 December 2026: §7.2 records the automated closure of Johannes Sigil's backup Zenodo account at the submission of #1836 (Lee Sharks, 13:56), with its confound, as the infrastructure-tenure row observed.
