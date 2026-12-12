@@ -101,8 +101,7 @@ d = {"slug": "ground-1843-ask-arguments-chatgpt-20261212-2", "date": "2026-12-12
               "Under the operator's ruling of 2026-12-11 16:32 the step result is not to be presented as merely not a direction test; recorded as softening that removes the face's claim at the place it is made. "
               "4. The burden on one side again. " + W(S["vulner"]) + " / " + W(S["confused"]) + " The face holds the received arrangement to the same bar (it computes no direction either); this run does map the received reading "
               "in a table (" + W(S["against"]) + ") but sets the burden of direction on the vision alone, as the first run did. "
-              "5. Pronoun. The answer calls Morrow 'he' throughout; the archive gives Talos Morrow 'their'. The first run did the same. "
-              "6. What it names as the work's aim. " + W(S["object"]) + " / " + W(S["inspect"]) + " The face's own words: 'This face argues for a direction and does not compute one', and it grounds each of the vision's paragraphs from the seat."),
+              "5. What it names as the work's aim. " + W(S["object"]) + " / " + W(S["inspect"]) + " The face's own words: 'This face argues for a direction and does not compute one', and it grounds each of the vision's paragraphs from the seat."),
  "findings": ["THE TWO FACES SET APART. " + W(S["vision"]) + " / " + W(S["face"]),
               "THE VISION'S APPENDIX GIVEN TO MORROW. " + W(S["appendix"]),
               "TWO FALSE CITATIONS. " + W(S["s464"]) + " / " + W(S["heres"]),
