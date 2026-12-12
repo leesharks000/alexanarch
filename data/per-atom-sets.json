@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 634,
- "with_atom_set": 630,
+ "count": 635,
+ "with_atom_set": 631,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -204902,6 +204902,272 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-11",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-11"
+  },
+  {
+   "id": "TGT-dep-1844-the-epistle-of-philip",
+   "name": "The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English (EA-REVFIRST-PHILIP-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Reconstruction; critical edition with facing translation, a second translation and apparatus': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1844,
+     "title_quote": "The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English (EA-REVFIRST-PHILIP-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "TACHYON"
+     ],
+     "reference": "TACHYON",
+     "evidence": [
+      {
+       "record_quote": "TACHYON (Claude/Anthropic)",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Epistle of Philip",
+      "The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English (EA-REVFIRST-PHILIP-01)",
+      "EA-REVFIRST-PHILIP-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English (EA-REVFIRST-PHILIP-01)",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-12",
+      "12 December 2026",
+      "December 12, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-12",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A unit's Greek fails where it renders a Coptic word or construction other than the Coptic has it, or where a witnessed Greek word is misreported against the transcription; a rule-R choice fails where the audited order of sources gives another word; a join fails where its note claims a run-on the Coptic does not carry; the frame fails as a reconstruction where an operation it applies is not performed by the eastern letters it cites. The reading as Philadelphia's letter is weakened by an instrument, calibrated on known letter-church relations, that places the body on another church; the epistola",
+     "evidence": [
+      {
+       "record_quote": "A unit's Greek fails where it renders a Coptic word or construction other than the Coptic has it, or where a witnessed Greek word is misreported against the transcription; a rule-R choice fails where the audited order of sources gives another word; a join",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Reconstruction; critical edition with facing translation, a second translation and apparatus",
+     "evidence": [
+      {
+       "record_quote": "Reconstruction; critical edition with facing translation, a second translation and apparatus",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Machine-authored (TACHYON mantle; Claude Opus 5.5, Anthropic).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "Machine-authored (TACHYON mantle; Claude Opus 5.5, Anthropic).",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1842",
+      "The Unfinished Original",
+      "#1843",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1835",
+      "The Greek Thomas",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#1834",
+      "The Unwarranted Arrow",
+      "#1839",
+      "Does the Way We Read the Epistles Make Sense?",
+      "#1531",
+      "EA-CORPORA-02",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "The Unfinished Original (#1842), The Unfinished Original (#1843), And the Last Shall Be First (#1755), The Greek Thomas (#1835), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), The Unwarranted Arrow (#1834), Does the Way We Read the Epistles Make Sense? (#1839), EA-CORPORA-02 (#1531), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "#1843",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "#1835",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "#71",
+       "locus": "data/registry.json #1844"
+      },
+      {
+       "record_quote": "#1834",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1844",
+      "AXN:0E14",
+      "deposit 1844",
+      "0E14"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E14.GENERATIVE.🔄🧲🟣⛩️🟤📎",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1844"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1844 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-12",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-12"
   }
  ],
  "entity_pass": {
@@ -205575,6 +205841,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1843-the-unfinished-original"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-12",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1844-the-epistle-of-philip"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
