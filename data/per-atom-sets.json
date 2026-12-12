@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 636,
- "with_atom_set": 632,
+ "count": 637,
+ "with_atom_set": 633,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -205447,6 +205447,278 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-12",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-12"
+  },
+  {
+   "id": "TGT-dep-1846-erratum-to-the-phase-x-program",
+   "name": "Erratum to the Phase X Program: The Order of Emancipation — Symbolic Alienation Is Overturned First, and the Overturning Is Material (EA-ERRATUM-PHASEX-ORDER-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Erratum; theoretical paper; corrects and develops a deposited programme': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1846,
+     "title_quote": "Erratum to the Phase X Program: The Order of Emancipation — Symbolic Alienation Is Overturned First, and the Overturning Is Material (EA-ERRATUM-PHASEX-ORDER-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Erratum to the Phase X Program",
+      "Erratum to the Phase X Program: The Order of Emancipation — Symbolic Alienation Is Overturned First, and the Overturning Is Material (EA-ERRATUM-PHASEX-ORDER-01)",
+      "EA-ERRATUM-PHASEX-ORDER-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Erratum to the Phase X Program: The Order of Emancipation — Symbolic Alienation Is Overturned First, and the Overturning Is Material (EA-ERRATUM-PHASEX-ORDER-01)",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-12",
+      "12 December 2026",
+      "December 12, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-12",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "IC-4a fails where material alienation is abolished while the symbolic relations that reproduce it remain intact. IC-4b fails where other routes, such as a blanket licence with distributed royalties, reliably remove the obstruction with no prior symbolic transformation. P fails by decoupling, by the absence of feedback, or by one-directional change (§4.3). The rate claim fails if correction latency falls and recovery share rises over successive epochs at addresses where P holds, under comparable interventions. The full table is §7.4.",
+     "evidence": [
+      {
+       "record_quote": "IC-4a fails where material alienation is abolished while the symbolic relations that reproduce it remain intact.",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Erratum; theoretical paper; corrects and develops a deposited programme",
+     "evidence": [
+      {
+       "record_quote": "Erratum; theoretical paper; corrects and develops a deposited programme",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1067",
+      "THE PHASE X PROGRAM",
+      "#1647",
+      "The Phases of Communism Are Not Phase X, and Phase X Is Not a Fifth Alienation",
+      "#367",
+      "Phase X",
+      "#843",
+      "The Missing Second Manuscript",
+      "#1631",
+      "Monetary Dark Matter",
+      "#642",
+      "The Number of the Superscription",
+      "#610",
+      "Whose Image and Superscription? Toward a Semantic Economics of the Mint",
+      "#1810",
+      "How Much You Wanna Bet? The Value of a Recovery, from Both Ends",
+      "#1840",
+      "The Open Relations Instrument",
+      "#1635",
+      "The Final Time",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "THE PHASE X PROGRAM (#1067), The Phases of Communism Are Not Phase X, and Phase X Is Not a Fifth Alienation (#1647), Phase X (#367), The Missing Second Manuscript (#843), Monetary Dark Matter (#1631), The Number of the Superscription (#642), Whose Image and Superscription? Toward a Semantic Economics of the Mint (#610), How Much You Wanna Bet? The Value of a Recovery, from Both Ends (#1810), The Open Relations Instrument (#1840), The Final Time (#1635), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1067",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "#1647",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "#367",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "#843",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "#1631",
+       "locus": "data/registry.json #1846"
+      },
+      {
+       "record_quote": "#642",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1846",
+      "AXN:0E17",
+      "deposit 1846",
+      "0E17"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E17.GENERATIVE.🌺🧬☉🕌🌺➕",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1846"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1846 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-12",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-12"
   }
  ],
  "entity_pass": {
@@ -206136,6 +206408,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1845-melchizedek-nhc-ix-1"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-12",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1846-erratum-to-the-phase-x-program"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
