@@ -24,5 +24,7 @@ This folder is where Alice Thornburgh, Lee Sharks and the machines working with 
 
 ## Standing references
 
+- The fuller plan: [`PLAN.md`](PLAN.md).
+
 - Identifier blocks: Living Architecture Lab holds deposit numbers 100000–199999 and AXN positions 8000–9FFF (`data/identifier-blocks.json` and `SISTER-ARCHIVES.md` in Alexanarch). Nothing in the block is minted until Alice decides how.
 - The inventory script (`coordination/files/listening_room_inventory.py`) runs on Alice's own computer, only reads, and uploads nothing.
