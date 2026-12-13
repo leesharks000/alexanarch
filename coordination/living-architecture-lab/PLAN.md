@@ -17,7 +17,7 @@ Every part of this is a proposal. Alice is custodian of the recordings, the room
 
 From Alice's ChatGPT's reply to round 01, relayed by Lee Sharks and to be posted on issue #1. These are her side's facts and her decisions, kept apart from Lee's side's proposals.
 
-- **Alice's decision on scale.** The figure of 10,000 hours is ruled out. The last measured public room contained 1,683 recordings totalling 9,525 minutes (158 hours 45 minutes). The full archive is still being counted. Alice estimates at most a few thousand hours, even including lost recordings. Measured totals are used for surviving material; the lifetime total is left unspecified.
+- **Alice's decision on scale.** The figure of 10,000 hours is ruled out. (Lee Sharks, 10:04: it was never meant as a count, "just saying an aeon of aeons"; earlier versions of this plan took it literally.) The last measured public room contained 1,683 recordings totalling 9,525 minutes (158 hours 45 minutes). The full archive is still being counted. Alice estimates at most a few thousand hours, even including lost recordings. Measured totals are used for surviving material; the lifetime total is left unspecified.
 - **The live room.**
   - It is separate from the GitHub player, and it plays audio from its own Site, which serves files from attached object storage with seeking.
   - Its public list carries, per recording: a recording key, date, title, collection, extension, filename label, a music-with-talking flag and a review flag.
