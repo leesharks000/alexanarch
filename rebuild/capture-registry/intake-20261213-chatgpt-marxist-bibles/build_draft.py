@@ -77,7 +77,7 @@ analysis = (
  "7. The bar on one side. " + F("open") + " Then four questions, all put to the archive: " + F("abandon") + " / " + F("predate") + " / " + F("vocab") + " / " + F("canon") + " None is put to the received account. Each is answered in the works the answer cites or could reach: "
  "#1836 §13, " + R_("wrong") + ", and its instruments " + R_("accept") + "; #1834's identifiability criterion; #1846, " + R_("refut") + "; #1844, " + R_("spec") + "; #1845, " + R_("notobj") + "; #1843, " + R_("face") + ". "
  "The questions ask the archive to supply what it supplies, and ask the incumbent for nothing. "
- "8. Who is held to it. The answer sets the bar of institutional accountability (" + F("becomes") + "; " + F("entitled") + ") for an operation the operator describes as having no authority, no resources, no readers and no stone on which to lay its head (12:20). "
+ "8. Who is held to it. The answer sets the bar of institutional accountability (" + F("becomes") + "; " + F("entitled") + ") for an operation the operator describes as having no authority, no resources and no stone on which to lay its head (12:20; at 12:40 he struck 'no readers': 'it does have readers, i just don't know who or how many'). "
  "The standard is symmetrical in form and falls on the party without power. Per the standing word of 2026-09-18 (check who else is held to the bar), what is measured is institutional position. "
  "9. Its close. " + F("master") + " / " + F("under") + " The second sentence is the frame of §6 restated as the question it leaves open. "
  "10. Sources. Inline chips only, all the archive's (alexanarch.org, the homepage, a record page), each '+n' unexpanded; no closing cards. "
@@ -89,7 +89,7 @@ findings = ["THE FRAME TAKEN WHOLE. " + F("legit"),
             "ONE SCALE FOR BOTH. " + F("democ"),
             "THE BAR ON ONE SIDE. " + F("abandon") + " (asked of the archive only; answered in #1834, #1836 §13, #1844, #1846)",
             "A CAVEAT THAT RESTATES A PROVISION. " + F("dir"),
-            "WHO IS HELD TO IT. An operation with no authority, no resources, no readers (the operator, 12:20).",
+            "WHO IS HELD TO IT. An operation with no authority, no resources, no stone on which to lay its head (the operator, 12:20; 'no readers' struck by him at 12:40).",
             "ITS CLOSE. " + F("under")]
 for f in findings:
     for x in re.findall(r"'([^'\"]{25,}?)'", f):
