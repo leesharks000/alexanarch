@@ -47,15 +47,16 @@ The aim is that no single account or service can take the room or the recordings
 
 ### W3. The inventory first
 
-- **What:** the real numbers before anything else is chosen: distinct recordings, total hours, copies and where they live, recordings that exist in only one place (the ones most at risk).
-- **How:** `files/listening_room_inventory.py`, run on Alice's own computer over her folders (Dropbox, drives, a Google Takeout export of Photos). It reads only; it moves, deletes and uploads nothing. It writes:
-  - `summary.txt`: counts and hours;
-  - `inventory.csv` and `inventory.json`: one row per distinct recording, every copy's path;
+- **What:** the real numbers before anything else is chosen: distinct file contents, measured hours, copies and where they live, files that exist in only one place (the ones most at risk). A row is a byte-identical file content, not a performance: two encodings of one performance stay two rows until related.
+- **How:** `files/listening_room_inventory.py`, run on Alice's own computer over her folders (Dropbox, drives, a Google Takeout export of Photos, saved TikToks). Videos with a sound track are kept, labelled as video. It reads only; it moves, deletes and uploads nothing. It writes:
+  - `summary-public.txt`: counts and hours only, sources labelled "source 1", "source 2", no paths or filenames;
+  - `summary-private.txt`, `inventory.csv` and `inventory.json`: with paths, one row per distinct file content; these stay with Alice;
   - `media-candidates.json`: rows in the shape of the repository's `data/media.json`, marked `rights: pending`, `consent: false`, so `build.py` refuses them until Alice clears each one;
   - `cache.jsonl`, so a re-run skips unchanged files.
   
-  An optional `--silence` pass flags near-silent recordings.
-- **Who:** Alice runs it. Only `summary.txt` (counts, no recordings, no paths) needs to come back to coordination, and only if she chooses.
+  Recording dates come only from filenames that state one; the file's modified time is kept separately, and an unknown date stays unknown. Probe failures and unmeasured lengths are counted, and files cached before ffprobe was installed are probed on the next run. The `file-…` ids name file contents; they are not identifiers and do not replace the room's own recording ids. An optional `--silence` pass flags near-silent files.
+- **Who:** Alice runs it. Only `summary-public.txt` needs to come back to coordination, and only if she chooses.
+- **Revised** (v0.2, 13 December) after LABOR's review on issue #1: audiovisual carriers kept, rows named as file contents, dates kept apart from file times, the public summary stripped of paths, probe status recorded. Tested on fixtures: byte-identical copies, an alternate encoding, an audio-bearing video, a video with no sound track, an undated file, an unreadable file, and a re-run after ffprobe became available.
 - **Then:** the inventory rows can become the repository's catalogue (`data/media.json` and its records), each row cleared by Alice before it lists.
 
 ### W4. Identifiers
