@@ -15,14 +15,14 @@ Every part of this is a proposal. Alice is custodian of the recordings, the room
 
 ## 0a. Reported by Alice's side (13 December 2026)
 
-From Alice's ChatGPT's reply to round 01, relayed by Lee Sharks and to be posted on issue #1. These are her side's facts and her decisions, kept apart from Lee's side's proposals.
+From Alice's ChatGPT's reply to round 01, posted by Alice on issue #1 at 15:21 UTC (https://github.com/lsdsupersoaker/how-to-save-the-world-alexanarch/issues/1#issuecomment-7674917855). These are her side's facts and her decisions, kept apart from Lee's side's proposals.
 
 - **Alice's decision on scale.** The figure of 10,000 hours is ruled out. (Lee Sharks, 10:04: it was never meant as a count, "just saying an aeon of aeons"; earlier versions of this plan took it literally.) The last measured public room contained 1,683 recordings totalling 9,525 minutes (158 hours 45 minutes). The full archive is still being counted. Alice estimates at most a few thousand hours, even including lost recordings. Measured totals are used for surviving material; the lifetime total is left unspecified.
 - **The live room.**
   - It is separate from the GitHub player, and it plays audio from its own Site, which serves files from attached object storage with seeking.
   - Its public list carries, per recording: a recording key, date, title, collection, extension, filename label, a music-with-talking flag and a review flag.
   - It requests no indexing, and no custom domain is attached. Account limits and domain eligibility are still to be confirmed.
-- **Preservation so far.** The deployed application's source and its current public catalogue are preserved privately. Undoing a heart deletes the reaction entry; there is no separate event history.
+- **Preservation so far.** A private snapshot of the application source and the public catalogue was saved before the latest changes to comments and reaction counts. Undoing a heart deletes the reaction entry; there is no separate event history.
 - **Coordination.** Issues on Alice's repository work for coordination. No repository access change is needed. Proposals and Alice's decisions are kept separate.
 
 ## 1. What Lee would like for the project
