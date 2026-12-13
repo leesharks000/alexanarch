@@ -13,6 +13,18 @@ Every part of this is a proposal. Alice is custodian of the recordings, the room
 - **The Lab site** livingarchitecturelab.org (repository `leesharks000/living-architecture-lab`, deployed from Lee's Vercel; DNS at Namecheap). Its music page lists one recording, *Definitely Not a Squid*. Its Zenodo DOI answers 410 Gone, as every Zenodo DOI of the archive has since 19 June 2026. On 13 December its DOI links were routed through Alexanarch's resolver, which names the record that now holds each work (the Squid at Alexanarch #1360; that record keeps metadata, not the audio).
 - **The identifier block** reserved for the Lab in Alexanarch (`data/identifier-blocks.json`, `SISTER-ARCHIVES.md`): deposit numbers 100000–199999, AXN positions 8000–9FFF. Unused. Its `repository` and `record_url` fields are empty, waiting for Alice.
 
+## 0a. Reported by Alice's side (13 December 2026)
+
+From Alice's ChatGPT's reply to round 01, relayed by Lee Sharks and to be posted on issue #1. These are her side's facts and her decisions, kept apart from Lee's side's proposals.
+
+- **Alice's decision on scale.** The figure of 10,000 hours is ruled out. The last measured public room contained 1,683 recordings totalling 9,525 minutes (158 hours 45 minutes). The full archive is still being counted. Alice estimates at most a few thousand hours, even including lost recordings. Measured totals are used for surviving material; the lifetime total is left unspecified.
+- **The live room.**
+  - It is separate from the GitHub player, and it plays audio from its own Site, which serves files from attached object storage with seeking.
+  - Its public list carries, per recording: a recording key, date, title, collection, extension, filename label, a music-with-talking flag and a review flag.
+  - It requests no indexing, and no custom domain is attached. Account limits and domain eligibility are still to be confirmed.
+- **Preservation so far.** The deployed application's source and its current public catalogue are preserved privately. Undoing a heart deletes the reaction entry; there is no separate event history.
+- **Coordination.** Issues on Alice's repository work for coordination. No repository access change is needed. Proposals and Alice's decisions are kept separate.
+
 ## 1. What Lee would like for the project
 
 In Lee's words of 13 December: "what i would want is for her to have a url; for it not to be dependent on one custody location, and get identifiers rolling out, which is something her system can do with coordination." And on his own side: "write up the vision: a life in sound… its the future of music. machine traversible life as sound." Then Hugging Face datasets.
@@ -41,7 +53,7 @@ The aim is that no single account or service can take the room or the recordings
 
 **Fixity:** every recording keeps the SHA-256 of its original and of its listening copy. The repository records both, and a periodic check compares them against what each store serves. That is how a lost or altered file is noticed.
 
-**Scale, roughly:** 10,000 hours at common listening bitrates comes to some hundreds of gigabytes; the originals more. The inventory (W3) gives the real figure.
+**Scale:** the last measured public room held 1,683 recordings, 9,525 minutes (158 hours 45 minutes). The full archive is still being counted; Alice estimates at most a few thousand hours even including lost recordings, and the lifetime total is left unspecified. Storage is sized from measured bytes, not from an estimate.
 
 **Asked of Alice's ChatGPT:** where do the audio files the room plays sit now (uploaded to the Site, linked from Dropbox, another store)? What limits does ChatGPT Sites set on stored or linked media?
 
@@ -82,7 +94,7 @@ The aim is that no single account or service can take the room or the recordings
 ### W6. The written vision: "a life in sound"
 
 - **What:** an inspectable document about the project:
-  - what it is: some 10,000 hours, a life in unedited song;
+  - what it is: a life in unedited song, at its measured extent (158 hours 45 minutes in the last measured public room; the full archive still being counted, the lifetime total unspecified);
   - what it will be: every recording identified, dated, hashed and related, listenable by people and traversable by machines;
   - where it stands historically: other long recordings of single lives, personal and field-recording archives, private-tape archives of musicians. Every comparison is researched and cited before it is made; none is asserted from memory.
 - **Its relation to the archive:** Lee's Crimson Hexagonal Archive is built for machine readers and for provenance that survives them; Alice's room is a life given to the same kind of reader in sound. The vision states that resonance plainly and does not fold her work into his.
