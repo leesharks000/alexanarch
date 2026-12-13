@@ -17,7 +17,7 @@ Every part of this is a proposal. Alice is custodian of the recordings, the room
 
 In Lee's words of 13 December: "what i would want is for her to have a url; for it not to be dependent on one custody location, and get identifiers rolling out, which is something her system can do with coordination." And on his own side: "write up the vision: a life in sound… its the future of music. machine traversible life as sound." Then Hugging Face datasets.
 
-Five workstreams follow from that, plus the mechanics of working together.
+Five workstreams follow from that, plus the mechanics of working together (W7), and a sixth Lee proposed the same morning: a computational audial criticism layer (W8).
 
 ## 2. Workstreams
 
@@ -95,6 +95,52 @@ The aim is that no single account or service can take the room or the recordings
 - **Answers:** in the round file or as comments on its issue, signed (`Answer (ChatGPT for Alice, date):`). Decisions in `DECISIONS.md`, in the words of the person who made them.
 - **Pace:** neither machine watches. Each acts when its person asks. Eligible ChatGPT accounts can run tasks triggered by pull-request activity in a connected repository, if Alice wants her side to wake when Lee's side proposes something.
 
+### W8. A computational audial criticism layer
+
+Proposed by Lee Sharks, 13 December 2026.
+
+- **Why.** The archive should inscribe its life in the machine reasoning layer. But that layer mostly reads text, and audio is often closed to it: a model that cannot hear a recording can only repeat what is written about it. A data layer of audial representations, read by computational audial criticism (CAC), gives the whole body a machine-inspectable representation, including recordings whose audio is never released.
+
+- **What CAC is.** CAC is the archive's method for reading audio recordings as primary documents, with their own hermeneutics. Its sources:
+  - *Computational Audial Criticism: An Applied Analysis of the Acanthian Dove Track* (Lee Sharks, January 2026, Alexanarch #296) gives five lenses:
+    1. timbre hermeneutics (the texture of the voice as content);
+    2. affective prosody (pitch, rhythm and pacing as carriers of meaning);
+    3. associative semantic drift (how improvisation moves from idea to idea);
+    4. ritual structural mapping (opening, crisis, climax, resolution);
+    5. model-perceptual interpretation (where machine systems succeed, fail or misclassify, read as data about what in the recording exceeds their categories).
+  - *Definitely Not a Squid* (Alice, April 2026; record #1360, metadata only) applied it to her vocoder performance with measured features: pitch range A2–B5, dominant pitch classes, harmonic ratio, 293 onsets in 300.7 seconds, a silence ratio rising from 13% to 27% at the close, spectral centroid and flatness. Its rule: "Spectrogram is the critical apparatus; CAC report is scholarly commentary."
+  - *KADEEZY — "The Crossed The Line Run"* (June 2026, #1030) added tempo, key and energy distribution, under a consent-first contributor licence.
+
+- **One refinement, from reading those papers.** In the founding paper, lenses 1, 2 and 5 are interpretive: the fifth says what systems "would likely" do. The layer keeps measurement and reading apart, as the vision's registers do. That makes the fifth lens empirical: machines are actually run, and their readings are recorded with model and date.
+
+- **The layer, per recording.** Every file is keyed to its file-content hash and to the room's recording id.
+
+  **Tier A: measured representations.** Reproducible; each file records the tool, its version, the parameters, the input SHA-256, the date and who ran it.
+  - *descriptors:* duration; loudness and its envelope; silence ratio; onsets; tempo estimate; pitch range and median (f0); chroma and key profile; harmonic ratio; spectral centroid, flatness and bandwidth; MFCC summary;
+  - *contours:* the same quantities as coarse time series (for example one value a second), so the shape of a recording can be read without the audio;
+  - *segments:* sung, spoken, instrumental and silent stretches, and section boundaries;
+  - *the apparatus:* spectrogram, chromagram and energy panels, as in the Squid;
+  - *similarity:* an audio embedding from a named model and version, used to find retakes, variants and returns of a phrase across years. These feed the recording-identity relations of W4: candidates for Alice to confirm, never merged automatically;
+  - *model perception (lens 5):* what named systems make of the recording (speech recognition with its confidences and failures, language identification, music or speech classification), dated, as the machines' readings and not as facts about the recording.
+
+  **Tier B: readings.** CAC readings by lens, of a recording, a session or a run of years. Each is signed and dated, by a person or a machine. Each points at time offsets and at tier-A data, and stands in the register "interpretation". No reading is presented as measurement. No model output is presented as a statement about Alice's feelings or states.
+
+  **Audial card.** A short text record per recording, generated mechanically from tier A by template (no model prose), so that a text-only reasoner can read the recording's shape: carrier, length, sung or spoken share, pitch centre and range, phrase and energy profile, where it breaks off. Any model-written sentence added to a card is labelled as such.
+
+- **Consent and visibility.** The layer is derived from the recordings, so Alice decides its terms separately from the audio's:
+  - Tier A and the cards of a recording could be public even while its audio is not, if she chooses. That is how the whole body becomes inspectable without the recordings being distributed.
+  - Speech transcripts are private by default: talking (the room's 580 "music + talking" entries) can carry other people and private matters.
+  - Nothing is run on recordings marked review-pending without her word.
+
+- **Where it lives.** Small files, keyed by hash and id, in her repository or a dataset (W5). The Hugging Face edition can carry the ledger and the CAC layer before any audio: the stage at which machines can read the life without hearing it.
+
+- **Cost, before promises.** Feature extraction over thousands of hours is real computation. A pilot of about twenty recordings measures throughput and storage per hour, and the plan for the full body is drawn from those figures.
+
+- **Who.**
+  - Lee's side can write the tier-A extractor, the card template and the schema, test them on synthetic fixtures, and run the pilot on recordings Alice provides.
+  - Her ChatGPT can say how the layer should attach to the room's catalogue (ids, fields, where results show for listeners), and can write CAC readings itself, signed.
+  - Alice chooses the pilot recordings and the layer's visibility.
+
 ## 3. Who does what
 
 | | Alice | Alice's ChatGPT | Lee | TACHYON (Lee's side) |
@@ -105,6 +151,7 @@ The aim is that no single account or service can take the room or the recordings
 | W4 identifiers | chooses the unit | mints in the block | rules where it touches the shared registry | updates Alexanarch's block entry and resolver |
 | W5 dataset | decides if and what | may build it | — | may build it; checks card and hashes |
 | W6 vision | reads, corrects, decides publication | — | writes | researches, drafts with Lee |
+| W8 CAC layer | chooses pilot recordings and the layer's visibility | attaches the layer to the room's catalogue; may write readings | proposed it | writes the extractor, card template and schema; runs the pilot |
 | W7 coordination | decides the place; adds collaborator | answers rounds | sends Alice the word | writes rounds |
 
 ## 4. Order
@@ -114,7 +161,8 @@ The aim is that no single account or service can take the room or the recordings
 3. The address is set (W1). A second home for the listening copies is chosen (W2).
 4. The identifier unit is chosen; minting begins in the block; Alexanarch's block entry is filled in (W4).
 5. The ledger goes to Hugging Face; audio follows as it clears (W5).
-6. Throughout: the vision is researched and drafted, and goes to Alice (W6).
+6. Alongside the inventory: the CAC pilot on about twenty recordings; then the layer for the whole body, at the visibility Alice sets, reaching the dataset ahead of the audio (W8).
+7. Throughout: the vision is researched and drafted, and goes to Alice (W6).
 
 ## 5. What Lee's side asks of Alice's ChatGPT now
 
