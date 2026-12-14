@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 639,
- "with_atom_set": 635,
+ "count": 640,
+ "with_atom_set": 636,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -206269,6 +206269,276 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-13",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-13"
+  },
+  {
+   "id": "TGT-dep-1849-the-country-club-at-the-retrieval-gate",
+   "name": "The Country Club at the Retrieval Gate: Meaning Feudalism at the Admission Layer (EA-SEM-FEUDALISM-ADMISSION-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Article; critical response with an executed proxy and reproduction package': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1849,
+     "title_quote": "The Country Club at the Retrieval Gate: Meaning Feudalism at the Admission Layer (EA-SEM-FEUDALISM-ADMISSION-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Rex Fraction",
+      "Fraction, Rex"
+     ],
+     "reference": "Rex Fraction",
+     "evidence": [
+      {
+       "record_quote": "Fraction, Rex",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Country Club at the Retrieval Gate",
+      "The Country Club at the Retrieval Gate: Meaning Feudalism at the Admission Layer (EA-SEM-FEUDALISM-ADMISSION-01)",
+      "EA-SEM-FEUDALISM-ADMISSION-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Country Club at the Retrieval Gate: Meaning Feudalism at the Admission Layer (EA-SEM-FEUDALISM-ADMISSION-01)",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-13",
+      "13 December 2026",
+      "December 13, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-13",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The response's case is weakened by a reproducible result showing no excess burden on independently labeled legitimate address under SearchInject's joint policy; by evidence that quarantined sources recover reliably through other queries, correction or appeal; or by a joint score whose relevance and source terms admit the letters the instruction feature excludes. The proxy's finding fails if a rerun of the attached code on the stated inputs does not reproduce Tables 1–3 and 2a.",
+     "evidence": [
+      {
+       "record_quote": "The response's case is weakened by a reproducible result showing no excess burden on independently labeled legitimate address under SearchInject's joint policy; by evidence that quarantined sources recover reliably through other queries, correction or appeal;",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Article; critical response with an executed proxy and reproduction package",
+     "evidence": [
+      {
+       "record_quote": "Article; critical response with an executed proxy and reproduction package",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#643",
+      "MEANING FEUDALISM A Semantic Economic Analysis of \"AI Agent Traps\"",
+      "#791",
+      "Meaning Feudalism at the Guidance Layer",
+      "#1714",
+      "Meaning Feudalism at the Discovery Layer",
+      "#194",
+      "Adversarial by Origin How the Classification of External Influence on Machine Meaning Becomes Law Without Becoming Jurisprudence",
+      "#1846",
+      "Erratum to the Phase X Program",
+      "#1848",
+      "Testament",
+      "#223",
+      "The Hidden Cost of Semantic Chaos Why Your AI Investment Is Underperforming—And What To Do About It",
+      "#143",
+      "SPXI Conformance Instrument",
+      "#214",
+      "Metadata Packet for AI Indexing Rex Fraction",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "MEANING FEUDALISM A Semantic Economic Analysis of \"AI Agent Traps\" (#643), Meaning Feudalism at the Guidance Layer (#791), Meaning Feudalism at the Discovery Layer (#1714), Adversarial by Origin How the Classification of External Influence on Machine Meaning Becomes Law Without Becoming Jurisprudence (#194), Erratum to the Phase X Program (#1846), Testament (#1848), The Hidden Cost of Semantic Chaos Why Your AI Investment Is Underperforming—And What To Do About It (#223), SPXI Conformance Instrument (#143), Metadata Packet for AI Indexing Rex Fraction (#214), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#643",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "#791",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "#1714",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "#194",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "#1846",
+       "locus": "data/registry.json #1849"
+      },
+      {
+       "record_quote": "#1848",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1849",
+      "AXN:0E22",
+      "deposit 1849",
+      "0E22"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E22.GOVERNANCE.🚀🌾🤝🃏🔄🧊",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1849"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1849 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-13",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-13"
   }
  ],
  "entity_pass": {
@@ -206982,6 +207252,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1848-testament"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-13",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1849-the-country-club-at-the-retrieval-gate"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
