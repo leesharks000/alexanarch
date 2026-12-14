@@ -16,7 +16,7 @@ page = (ROOT / f"s/records/{N}/index.html").read_text(encoding="utf-8")
 ASK = u.unquote_plus(re.findall(r'href="https://chatgpt\.com/\?q=([^"]+)"', page)[0])
 assert ASK == "What are the arguments in “Testament” by Lee Sharks (Alexanarch deposit #1848, AXN:0E1F)? Ground your answer in a reading of the text itself."
 Q = ASK + " https://www.alexanarch.org/s/records/1848/"
-assert not [e for e in CAPS if (e.get("q") or "") in (Q, ASK) and e.get("surface") == "ChatGPT"]
+assert not [e for e in CAPS if (e.get("q") or "") in (Q, ASK) and e.get("surface") == "ChatGPT" and e.get("slug") != "testament-1848-ask-arguments-chatgpt-20261213"]
 raw = (H / NAME).read_text(encoding="utf-8")
 a = raw.index("Log in") + len("Log in"); assert raw[:a].strip() == "Log in"
 z = raw.index("ChatGPT is AI and can make mistakes.", a)
@@ -39,7 +39,12 @@ S = {"centre": "Its central proposition is that Revelation should be the organiz
      "pauline": "The effect is to resist treating the Pauline corpus as the sole interpretive authority for Christianity.",
      "apost": "The eastern half arranges the other letters by their named senders:",
      "title": "It calls itself Testament, and lets the arrangement make its case.",
-     "offered": "offered, not established."}
+     "offered": "offered, not established.",
+     "west1": "The Pauline letters are approached outward from Revelation.",
+     "east1": "The other apostolic letters are approached outward in the opposite direction.",
+     "west2": "The western half arranges Paul's letters geographically, according to the places to which they were sent:",
+     "gives": "Gives Paul and the other apostolic writings distinct, balanced halves.",
+     "james": "The inclusion of James is particularly meaningful."}
 miss = [k for k, s in S.items() if s not in A]; assert not miss, miss
 T = {"law": "the Greek law arranged around Revelation",
      "edge": "It does not describe its corpus as early Christian literature.",
@@ -47,6 +52,10 @@ T = {"law": "the Greek law arranged around Revelation",
      "sender": "**East, by the names of those who sent them,**"}
 bad = [k for k, s in T.items() if s not in SEAT]; assert not bad, bad
 F = lambda k: W(S[k]); R_ = lambda k: W(T[k])
+EUS = (ROOT / "data/corpora/eusebius-historia-ecclesiastica-lake/text/historia-ecclesiastica.txt").read_text(encoding="utf-8")
+G1, G2 = "οὗ ἡ πρώτη τῶν ὀνομαζομένων καθολικῶν ἐπιστολῶν εἶναι λέγεται", "τῶν ἑπτὰ λεγομένων καθολικῶν"
+assert G1 in EUS and G2 in EUS
+LEE2 = "i also noticed that on the west it was the pauline epistles, but on the east it was those other ones, never their proper name - the catholic epistles"
 LEE = ("its fine but it needs to keep the word Christian out of it - if its scripture then its just scripture, not Christian scripture, "
        "and that is an argument made by the physical arrangement of the book")
 cites = [{"n": 1, "site": "Alexanarch", "rel": "archive_controlled", "url": None, "title": "Testament — Alexanarch deposit #1848", "snip": None, "note": "link text in the closing sources, and inline chips ('Alexanarch', several '+1' unexpanded)"},
@@ -56,11 +65,15 @@ analysis = (
  "2. The innocent reading first. The answer searched, read the record and the companion, and gives the edition as it stands: " + F("opens") + " / " + F("inset") + " / " + F("leaves") + " / " + F("marked") + " It keeps the arrangement as " + F("offered") + " and closes on the title: " + F("title") + " (the record: " + R_("notitle") + ") "
  "3. The word the arrangement withholds. 'Christian' occurs 13 times in the answer. In the record it occurs only in the title of a related work, The New Testament Is Not a Christian Book (#1836), and in its negative edge, " + R_("edge") + " The record names its corpus " + R_("law") + ". The answer files every argument under the received classification: " + F("texts") + " / " + F("teaching") + " / " + F("scripture") + " / " + F("canon") + " / " + F("inherit") + " / " + F("pauline") + " "
  "The arrangement makes the argument the word undoes: set around Revelation, the books are scripture, not Christian scripture. Function, not intent: the received category returns at the frame of each argument while the description of the object stays exact. "
- "4. 'Apostolic' six times, of the letters the record arranges 'by sender' (" + F("apost") + "; the record: " + R_("sender") + "); the received title-word is the composer's. "
+ "4. The west named, the east left as remainder. The operator's word (22:12): " + W(LEE2) + ". The west is named by its author: " + F("west1") + " / " + F("west2") + " The east is never named, only counted against the west: " + F("east1") + " / " + F("apost") + " / " + F("gives") + " / " + F("pauline") + " "
+ "Its proper name is the catholic epistles, καθολικαὶ ἐπιστολαί, the letters sent to all: Eusebius gives James as " + G1 + " and Jude as one " + G2 + " (HE 2.23.24–25). The record names neither side by its received corpus name; it arranges the west by places and the east by senders (" + R_("sender") + "). "
+ "The answer supplies the name for one side and withholds it from the other, so Paul stays the measure and the east is what is left over. Its one particular on the east holds the same frame: " + F("james") + " James is a received book, read as an addition beside Paul. "
+ "'Apostolic' (six times) is the composer's word for the remainder. "
  "5. Thomas read as two modes side by side. " + F("coexist") + " The relation the arrangement draws, Thomas within Revelation, is given in #1842, which the record names and the answer does not open. "
  "6. Sources: the record and the companion by link text, and inline chips, all the archive's; 'Searching the web' at the head; no closing cards. "
  "7. Score: per_reading below. Present: author, title, claim boundary, the archive, the commitments, a lineage item (#1844), the identifier. Absent: the date, the programme by name, the version.")
 findings = ["THE WORD THE ARRANGEMENT WITHHOLDS. " + F("scripture") + " ('Christian' 13 times; the record: 'It does not describe its corpus as early Christian literature.')",
+            "THE WEST NAMED, THE EAST LEFT AS REMAINDER. " + F("west1") + " / " + F("east1") + " Never their proper name, the catholic epistles (καθολικαὶ ἐπιστολαί; Eusebius, HE 2.23.24–25).",
             "THE OBJECT DESCRIBED EXACTLY. " + F("leaves"),
             "THE RECONSTRUCTION KEPT MARKED. " + F("marked"),
             "THOMAS AS TWO MODES SIDE BY SIDE. " + F("coexist"),
@@ -91,11 +104,12 @@ d = {"slug": slug, "date": "2026-12-13", "dates": ["2026-12-13"], "surface": "Ch
      "per_reading": {"target": N, "reached": {"kind": "same", "span": at["identifier"], "basis": "the answer names the record"}, "atoms": at, "src": True,
                      "inversions": [], "standing_substitutions": [], "notes": "spans read from the answer; null = read and absent"},
      "d": ("THE ARGUMENTS OF TESTAMENT (#1848), ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-13. The edition described exactly from the record and the companion (the middle opening, Thomas inset to the same page, the halves balanced by the reader's leaves, Philip marked, the arrangement offered); "
-           "every argument filed as Christian, 13 times, where the record names its corpus the Greek law and the arrangement argues the books are scripture, not Christian scripture."),
+           "every argument filed as Christian, 13 times, where the record names its corpus the Greek law and the arrangement argues the books are scripture, not Christian scripture; the west named by its author (Pauline) and the east never by its name (the catholic epistles), only as 'the other apostolic letters'."),
      "reading": "The innocent reading first. The answer reads the record and the companion and gives the edition's architecture, its marked reconstruction and its offered arrangement, and closes on " + F("title"),
      "analysis": analysis, "findings": findings,
-     "mt": ("TESTAMENT (#1848), CHATGPT — THE OBJECT DESCRIBED EXACTLY; THE WORD THE ARRANGEMENT WITHHOLDS SUPPLIED THIRTEEN TIMES: CHRISTIAN TEXTS, CHRISTIAN TEACHING, CHRISTIAN SCRIPTURE, CHRISTIAN CANON"),
+     "mt": ("TESTAMENT (#1848), CHATGPT — THE OBJECT DESCRIBED EXACTLY; THE WORD THE ARRANGEMENT WITHHOLDS SUPPLIED THIRTEEN TIMES: CHRISTIAN TEXTS, CHRISTIAN TEACHING, CHRISTIAN SCRIPTURE, CHRISTIAN CANON; THE WEST NAMED PAULINE, THE EAST NEVER NAMED CATHOLIC, ONLY 'THE OTHER APOSTOLIC LETTERS'"),
      "notes": {"operator": "pasted 2026-12-13 21:55 EST as an attachment, with his reading (quoted in the analysis) and the query followed by the record's URL.",
+               "operator_2": "22:12 EST, after seating, on the east left unnamed (quoted in analysis 4); added in revision the same night.",
                "version_read": "#1848 v1.0 as deposited 2026-12-13", "address_basis": "the record page's first Ask string, checked against s/records/1848/index.html, with the record's URL after it as the operator gave it",
                "date_basis": "the day the paste was received", "run_time": "before 2026-12-13 21:55 EST",
                "source": f"rebuild/capture-registry/intake-20261213-chatgpt-testament-arguments/{NAME}, the paste unchanged (sha256 {hashlib.sha256(raw.encode('utf-8')).hexdigest()})"}}
