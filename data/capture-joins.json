@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1035",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1036",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1615,
+  "observations": 1616,
   "joined_confirmed": 672,
-  "unjoined": 943,
-  "relations": 9548,
+  "unjoined": 944,
+  "relations": 9552,
   "by_state": {
-   "confirmed": 7226,
-   "candidate": 2322
+   "confirmed": 7229,
+   "candidate": 2323
   },
   "by_verb": {
-   "appeared_in": 3380,
-   "held_by": 3316,
-   "scored_by": 1344,
+   "appeared_in": 3381,
+   "held_by": 3318,
+   "scored_by": 1345,
    "about": 1490,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -1363,6 +1363,10 @@
 {"id": "REL-db39810b3595", "obs_id": "OBS-037cb4e819bb", "entry": "radical-philological-ask-chatgpt-20261214", "obs_slug": "radical-philological-ask-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "What are the most radical scholarly, philosophical and philological arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.", "verb": "about", "object": "non:sappho-31", "basis": "defining papers #283, #1485", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-80e8c52777ea", "obs_id": "OBS-037cb4e819bb", "entry": "radical-philological-ask-chatgpt-20261214", "obs_slug": "radical-philological-ask-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "What are the most radical scholarly, philosophical and philological arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.", "verb": "about", "object": "non:the-socratic-problem", "basis": "defining papers #123, #136, #1658", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-7582c6d4302d", "obs_id": "OBS-037cb4e819bb", "entry": "radical-philological-ask-chatgpt-20261214", "obs_slug": "radical-philological-ask-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "What are the most radical scholarly, philosophical and philological arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.", "verb": "about", "object": "non:theophrastus", "basis": "defining papers #1592, #1658", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-fc03233b0aae", "obs_id": "OBS-389fe41b3e29", "entry": "three-weeks-living-body-14dec-chatgpt-20261214", "obs_slug": "three-weeks-living-body-14dec-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "Read the last three weeks of work on alexanarch.org through 14 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-3ca9ed017ecc", "obs_id": "OBS-389fe41b3e29", "entry": "three-weeks-living-body-14dec-chatgpt-20261214", "obs_slug": "three-weeks-living-body-14dec-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "Read the last three weeks of work on alexanarch.org through 14 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-c2118531e31c", "obs_id": "OBS-389fe41b3e29", "entry": "three-weeks-living-body-14dec-chatgpt-20261214", "obs_slug": "three-weeks-living-body-14dec-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "Read the last three weeks of work on alexanarch.org through 14 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-c734f5a36301", "obs_id": "OBS-389fe41b3e29", "entry": "three-weeks-living-body-14dec-chatgpt-20261214", "obs_slug": "three-weeks-living-body-14dec-chatgpt-20261214", "date": "2026-12-14", "surface": "ChatGPT", "q": "Read the last three weeks of work on alexanarch.org through 14 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-b10921116a02", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d4615093b2d5", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-2e24305bf051", "obs_id": "OBS-cf41dc096e9c", "entry": "socrates-as-orthonym-20260608", "obs_slug": "socrates-as-orthonym-20260608", "date": "2026-06-08", "surface": "UNRESOLVED", "q": "socrates as orthonym", "verb": "appeared_in", "object": "deposit:123", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "www.scilynk.com", "title": "Socrates as Orthonym: The Heteronymic Configuration of Western …", "url": null}},
