@@ -96,9 +96,12 @@ def verify_index(idx):
 
 def update_protocol(idx, protocol_name, description, new_version=None):
     """Update an existing protocol entry: recompute hash, update timestamps, optional version bump."""
-    if protocol_name not in idx.get("protocols", {}):
-        raise KeyError(f"Protocol '{protocol_name}' not found in index. Known: {list(idx.get('protocols', {}).keys())}")
-    entry = idx["protocols"][protocol_name]
+    # 2026-12-13: schema entries are reconciled by the same path (the index lists them beside the protocols, and
+    # bootstrap verifies both); before this a schema edit could only leave its index hash stale.
+    section = "protocols" if protocol_name in idx.get("protocols", {}) else ("schemas" if protocol_name in idx.get("schemas", {}) else None)
+    if section is None:
+        raise KeyError(f"Protocol '{protocol_name}' not found in index. Known: {list(idx.get('protocols', {}).keys()) + list(idx.get('schemas', {}).keys())}")
+    entry = idx[section][protocol_name]
     path = entry["canonical_path"]
     file_path = REPO_ROOT / path.lstrip("/")
     if not file_path.exists():
