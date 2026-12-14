@@ -177,7 +177,7 @@
       "name": "Deposit Registry (the AXN registry)",
       "canonical_path": "/data/registry.json",
       "purpose": "Canonical list of every deposit. Drives home-page Recent Deposits, browse page, sitemap, chunks. THE source of truth — all other surfaces are derived.",
-      "current_count": 1850,
+      "current_count": 1851,
       "validates_against": [
         "/api/schemas/deposit-entry.schema.json"
       ],
@@ -614,16 +614,16 @@
   "state": {
     "canonical_path": "/data/state.json",
     "description": "Canonical generated source for all displayed counts. Read this rather than hand-maintaining counts here.",
-    "content_sha256": "c321cd82d2e2ea9030a38fa1851b5b9a22e103d91cb499a1258655cc10a4ab0f"
+    "content_sha256": "0114ce519d62a0591c0680b0d01c320024b3a6b68f2046ebb00bd97136115cf5"
   },
   "surface_hashes": {
     "algorithm": "sha256",
-    "hashed_at": "2026-12-14T17:29:04Z",
+    "hashed_at": "2026-12-14T21:57:18Z",
     "files": {
-      "data/registry.json": "51a43f2e18952b103e2f96badd09783bf0d0165309d5492b0df776cdb12560ee",
-      "data/api/search-index.json": "f9ca98d2ff956c200b8b684c093f9ef885b2ddb3dd81cad6b1f091d79f4456b2",
-      "data/api/body-index.json": "d7669946c81426d3d7f6d8cc910345e82f3e02bb07ea77e8bc8d73e549cc3724",
-      "data/api/axn-index.json": "cd055e41994d1a24a3058323629d337489a5cbf8291c47e5563f94875cdb2323",
+      "data/registry.json": "4c1bea45f99ae62e8c90538901db1cde0c39ee1d9d59ebe8c5bbd5060a1ecf91",
+      "data/api/search-index.json": "5a4ad6c3308a635c0ec5c8a2d467a844188b4342300c18203bd8423d4dca951f",
+      "data/api/body-index.json": "0ce20331eb3dd2dc39987550a44f471c6f4d69b5be01279e4a0944045434d932",
+      "data/api/axn-index.json": "1ca03bdc81c62e3c7afa20406d0881d318c9e032dbf80397e3fb994482d05c43",
       "data/doi-resolution-index.json": "4c1afbebe6f98eb25684bb0753bfb0cb054c02dd27c1348707a02e334cf7acb3"
     }
   }
