@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-14T02:49:29Z",
+  "regenerated_at": "2026-12-14T03:00:11Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "34d846b626ceafad9fb7eeb942b83681bdc62aed3b4869326d531bff4885671a",
+    "mm-main-capture": "6d9fa1117fc7e660faf01e95b1c9f131d061f2ea7affda3ded93c887d6f05ba4",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3092,
-  "total_observations": 1722,
+  "total_addresses": 3093,
+  "total_observations": 1723,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1340,
+    "observed_address": 1341,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2212,
+    "unmatched": 2213,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -87894,6 +87894,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-30",
       "latest_status": "'SPXI ≠ AEO' v0.4 ON CHATGPT, AT THE RECORD PAGE'S OWN QUESTION — THE FULL TEXT READ SECTION BY SECTION, QUOTATIONS EXACT; THE PRINCE OF POETS POEM NAMED AND NOT READ, ITS SUCCESS DEFERRED AS 'A LITERARY QUESTION'; A STRAY 'MARIANI 2024' CARD UNDER 'PRIMARY TEXT'"
+    },
+    "what are the arguments in \"testament\" by lee sharks (alexanarch deposit #1848, axn:0e1f)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1848/": {
+      "canonical_query": "what are the arguments in \"testament\" by lee sharks (alexanarch deposit #1848, axn:0e1f)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1848/",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-13",
+          "status": "TESTAMENT (#1848), CHATGPT — THE OBJECT DESCRIBED EXACTLY; THE WORD THE ARRANGEMENT WITHHOLDS SUPPLIED THIRTEEN TIMES: CHRISTIAN TEXTS, CHRISTIAN TEACHING, CHRISTIAN SCRIPTURE, CHRISTIAN CANON",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Revelation First",
+          "slug": "testament-1848-ask-arguments-chatgpt-20261213",
+          "gallery_url": "https://www.alexanarch.org/captures/#testament-1848-ask-arguments-chatgpt-20261213",
+          "record_url": "https://www.alexanarch.org/captures/testament-1848-ask-arguments-chatgpt-20261213/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#testament-1848-ask-arguments-chatgpt-20261213",
+          "details_excerpt": "THE ARGUMENTS OF TESTAMENT (#1848), ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-13. The edition described exactly from the record and the companion (the middle opening, Thomas inset to the same page, the halves balanced b"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "the record named in the string (#1848). Recorded 2026-12-13."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-13",
+      "latest_status": "TESTAMENT (#1848), CHATGPT — THE OBJECT DESCRIBED EXACTLY; THE WORD THE ARRANGEMENT WITHHOLDS SUPPLIED THIRTEEN TIMES: CHRISTIAN TEXTS, CHRISTIAN TEACHING, CHRISTIAN SCRIPTURE, CHRISTIAN CANON"
     },
     "what are the arguments in \"the anti-summary test applied to a reception: transmission fidelity is back-projection yield\" by kuro? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"the anti-summary test applied to a reception: transmission fidelity is back-projection yield\" by kuro? ground your answer in a reading of the text itself.",
