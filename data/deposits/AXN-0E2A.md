@@ -8,7 +8,7 @@ date: 2026-12-14
 content_type: "Journal article (Grammata: Journal of Operative Philology); critical response"
 license: CC-BY-4.0
 substrate: "AI-assisted (substrate). The decision to answer the article, the thesis and its rulings are Lee Sharks's, given in session on 14 December 2026 and recorded with their times in the version notes: the article has it both ways (14:53); arrangement is not composition, the seven in the addresses (14:55); the form of Revelation as letter, sayings and narrative, prima facie contact (15:28); Laodicea pointing back to Revelation (15:18); what Revelation last commits a reader to, and Luther (16:00, 16:02); oral circulation as no account of the reworking (16:04); the directional arrow (16:09); Daniel as a telling example of relation converted into direction (16:35). Drafted in session by Claude (TACHYON; Claude Opus 5.5, Anthropic) at the author's direction; every Greek and Latin locus read at the archive's seats or named where it is owed; counts from the Open Relations Instrument (trace readings v0.15.0; links2 v0.4 and FORMS v0.3, built in session, with their calibration failures recorded). Five review reports (ChatGPT and others) were checked point by point before use; what was not taken is recorded. The Crimson Hexagonal Archive is credited as contributor. SPXI Protocol v0.2 treatment (#755) applied at deposit."
-version: v1.0
+version: "v1.1 (supersedes v1.0 in place, 2026-12-14)"
 related_ids: "https://doi.org/10.1017/S001781602300038X — Frankfurter, The Fiction of the Seven Letters in the Apocalypse (HTR 117.1, 2024), the article answered\nAXN deposit #1820 — He Was Seen (Irenaeus)\nAXN deposit #1823 — Erasing the Reader: How to Write Paul from Revelation\nAXN deposit #1837 — Erratum to Erasing the Reader: the citation is by first line\nAXN deposit #1836 — The New Testament Is Not a Christian Book\nAXN deposit #1839 — Does the Way We Read the Epistles Make Sense?\nAXN deposit #1842 — The Unfinished Original\nAXN deposit #1840 — The Open Relations Instrument, inspection packet\nAXN deposit #1850 — Testament (EA-TESTAMENT-02)\nAXN deposit #1755 — Revelation First, the framework hologram\nAXN deposit #755 — SPXI Protocol v0.2\nhttps://www.revelationfirst.com/both-ways/ — the paper on its own page\nhttps://www.revelationfirst.com/unfolding/notebook/work/custody/frankfurter/ — the working file, every version, and the article seated"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
@@ -54,13 +54,13 @@ keywords:
 
 # Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)
 
-*Lee Sharks · Grammata: Journal of Operative Philology · EA-REVFIRST-FRANKFURTER-01 · v1.0, 14 December 2026 · CC BY 4.0*
+*Lee Sharks · Grammata: Journal of Operative Philology · EA-REVFIRST-FRANKFURTER-01 · v1.1, 14 December 2026 · CC BY 4.0*
 
 *Answering David Frankfurter, "The Fiction of the Seven Letters in the Apocalypse: Representing Heavenly Authority in the Shadow of Paul," Harvard Theological Review 117.1 (2024) 79–98, doi 10.1017/S001781602300038X, open access, CC BY 4.0. Page numbers are the article's; the article is seated in the custody notebook ([PDF](https://www.revelationfirst.com/unfolding/notebook/work/custody/frankfurter/frankfurter-htr-2024.pdf), [text](https://www.revelationfirst.com/unfolding/notebook/work/custody/frankfurter/frankfurter-htr-2024.txt)), and the working file with every version is [RESPONSE.md](https://www.revelationfirst.com/unfolding/notebook/work/custody/frankfurter/RESPONSE.md).*
 
 ## 0. What this answers
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 0.1. Frankfurter's article argues that the seven letters of Revelation 2–3 are a fiction: a literary device by which the seer appropriates the form of the Pauline letter collection, already authoritative in the Christ-assemblies of Asia, to exceed and denigrate Paul's authority. It closes by proposing that Revelation's seven letters are the archetype of the later sevenfold letter collections, Pauline, Ignatian and catholic.
 
@@ -70,13 +70,15 @@ keywords:
 
 0.4. Every relation the article finds between Revelation and Paul is real. In each case the direction is supplied from outside the observation: a date taken from Eusebius and Jerome, a collection inferred from second-century witnesses, or a model of transmission that lets the seer use Paul without reading him (§5). Remove those supplies and the article's findings point the other way. Its closing paragraph already does.
 
+0.5. The thesis is not that the direction is undetermined. Read with the supplied direction removed, the relations run from Revelation (§10), and the figure of Jesus decides it (§3.13). The response holds Revelation last and Revelation first to one bar (§3.14).
+
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "0. What this answers", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
 ```
 
 ## 1. The received reading, in full
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 1.1. The letters have long been read as documents of seven real assemblies (Ramsay, Hemer and their successors, p. 80 n. 2): their tribulations, rival prophets and so-called Jews would be the social history of Smyrna, Pergamum, Thyatira and the rest.
 
@@ -96,7 +98,7 @@ keywords:
 
 ## 2. What the article grants
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 2.1. The seven letters are not documents of seven local assemblies. They are a literary form, distributed by design, and every reader receives all seven: each closes on what the Spirit says ταῖς ἐκκλησίαις (2:7, 11, 17, 29; 3:6, 13, 22).
 
@@ -116,7 +118,7 @@ keywords:
 
 ## 3. Both ways
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 3.1. One paragraph, p. 85, in order:
 
@@ -146,7 +148,9 @@ keywords:
 
 3.12. What Revelation last commits a reader to. Touching every book is a position in the network, not yet an arrow; a source and a late synthesis can both stand at the centre, and the arrow is 3.13. Revelation touches the other books: in form, as the one book that is letter, sayings and narrative at once (the instrument's form layer, FORMS v0.3, [forms.py](https://www.revelationfirst.com/unfolding/notebook/work/instrument/forms.py), output [forms.json](https://www.revelationfirst.com/unfolding/notebook/work/instrument/symmetric/forms.json): it shares a constitutive form with 24 of the 26, every book the layer can place; no other book reaches more than 19); and in reading, as 3.9 counts. The other books do not each touch every other in kind: the Gospels and Acts share a form with five books, the letters with nineteen. Where the received order makes these relations borrowings into Revelation, it takes on the reconstruction of their cumulative inputs: the seer had those books on hand for production, held them as a collection when on the article's own account there was none yet, treated them as scripture to be reworked (scripture here meaning authoritative text to be recomposed, as Daniel is recomposed; not yet a canon's boundary), and out of them made a Jesus wholly other than theirs. "As scripture" is a claim about handling, and Revelation shows its handling of the books all agree it held. Daniel's lion, bear and leopard, three beasts in order (Dan 7:4–6), are one beast in Revelation, the order turned: ὅμοιον παρδάλει, … ὡς ἄρκου, … ὡς στόμα λέοντος (Rev 13:2; Swete and Nestle 1904, as seated). Recognizable elements are recomposed into one new figure. On Revelation last, the other books were held as Daniel is held. The case is telling for another reason. Every reader takes it as Revelation reworking Daniel, and the direction comes from Daniel's date, not from the relation: three figures fused into one, read the other way, are one figure distributed into three, and no control yet shows that either shape belongs to the receiving text. A comparison of the two shapes would be informative either way; it would not by itself decide direction. Source criticism converts relation into direction this way everywhere, here where the answer is not in doubt and at Gal 1:12 where it is (§3.7, §5). That is the interpretive situation the received chronology commits a reader to, and it does not stand. Revelation cannot stand inside the book and also be written last; held inside and last, the book falls apart. The book's first great editor in print did with it what the received order has to do. In the September Testament of 1522 Luther set Hebrews, James, Jude and Revelation apart at the end, separated in the table of contents and given no numbers, and gave his reason for Revelation in its preface: that Christ is neither taught nor known in it, and that his spirit could not accommodate itself to the book (LW 35; the German to be seated). His measure was the Christ of the other books. That is not a chronological argument, and it is not offered as one here. It is the asymmetry of 3.13, stated by him, and his answer to it was to keep the book in the volume and take it out of the numbered book. From 1530 a longer preface kept it by reading its figures as the history of the church.
 
-3.13. The arrow. The received reading accounts for Revelation's Jesus by genre: an apocalypse draws its figures from Daniel and Ezekiel and from Jewish visionary tradition, so its Christ is the son of man among lampstands, the slain Lamb, the rider, set beside the Gospels' Jesus as a parallel late growth. On that account the two need no relation of descent. Put the books in order and the asymmetry decides. Revelation's Jesus has death and slaughter and priority among the raised, but no life told: no birth, ministry, parable, meal or trial: ὅμοιον υἱὸν ἀνθρώπου among the lampstands (1:13); ὁ μάρτυς ὁ πιστός, ὁ πρωτότοκος τῶν νεκρῶν (1:5); Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον (5:6), the Lamb twenty-eight times (ἀρνίον twenty-nine in MACULA's lemmas, once of the second beast's horns, 13:11), a word the rest of the collection uses once, for the flock of John 21:15; a name written that no one knows but he (19:12), and the name Ὁ Λόγος τοῦ Θεοῦ (19:13); ἡ ῥίζα καὶ τὸ γένος Δαυείδ, ὁ ἀστὴρ ὁ λαμπρὸς ὁ πρωϊνός (22:16). If Revelation was written last, this Jesus comes from outside the Gospels and letters the seer is supposed to have held (3.12): out of a collection of narrated lives and letters, a figure with none of their life in it, and that has to be explained, at every point. If Revelation was written first, the same is not true of the Gospels and letters. Their Jesus can be traced as a development of this one: the firstborn of the dead becomes πρωτότοκος ἐκ τῶν νεκρῶν (Col 1:18); the Word named becomes the Word made flesh, ἐσκήνωσεν (John 1:14; §8.2); the one pierced becomes the one they will look on (John 19:37; §8.3); the Lamb (ἀρνίον) becomes the Lamb of God (ἀμνός) who takes away the sin of the world (John 1:29), the son of man becomes the subject of a life told. The development runs one way and can be followed, and the place to see it is where a symbolic relation becomes an event of a life. At Rev 1:7 the pierced one is seen: he comes with the clouds, every eye sees him, and those who pierced him, and all the tribes mourn. At John 19:34–37 a soldier opens his side with a lance (ἔνυξεν), blood and water come out, a witness is introduced (19:35), and the piercing is then written up as fulfilled: ἑτέρα γραφὴ λέγει Ὄψονται εἰς ὃν ἐξεκέντησαν. The told event uses its own verb; the scripture it fulfils shares Revelation's verbs of seeing and piercing (Rev 1:7 ὄψεται αὐτὸν … οἵτινες αὐτὸν ἐξεκέντησαν), not its whole wording. Forward, a seen figure is given a scene and kept as the text the scene fulfils. Backward, the borrower takes the scene and its fulfilment formula, drops the soldier, the lance, the side, the blood and the witness, keeps the quotation, and recomposes it with the older texts: the coming with the clouds (Dan 7:13, μετὰ τῶν νεφελῶν in Theodotion's Daniel, ἐπὶ in the Old Greek) and the mourning by tribes (Zech 12:10–12). That reconstruction has to show that it accounts for the passages better than a figure given a scene; naming the sources does not make the comparison go away. The received account's other answer is that both draw on a revision of Zechariah (§8.3). That is a different account of the relation, not a support for the first: under it the correspondence establishes direct borrowing in neither direction, and it cannot count at the same time as evidence that Revelation depends on John. The relation it leaves still has to be explained. A chronology that makes Revelation the borrower must explain the Jesus produced by the borrowing, and its explanation must account for the same relations that were supposed to establish the borrowing. Run backwards it does not hold: the borrower's most consequential transformation, its Jesus, is the thing the borrowing hypothesis leaves unexplained, and calling it apocalyptic names the form that results without explaining the transformation. A late corrective rewriting, the article's own polemic, is that hypothesis at its strongest, and it would have to reconstruct the correction book by book. The article argues purity, celibacy, Jewish identity and competing authority, Balaam and Jezebel; none of it reconstructs the transformation of the whole figure of Jesus. The received order has one place for a book whose Jesus it cannot derive: outside the book, kept in the collection with its power to explain the collection withdrawn. That is where the 1522 table put it.
+3.13. The arrow. The received reading accounts for Revelation's Jesus by genre: an apocalypse draws its figures from Daniel and Ezekiel and from Jewish visionary tradition, so its Christ is the son of man among lampstands, the slain Lamb, the rider, set beside the Gospels' Jesus as a parallel late growth. On that account the two need no relation of descent. Put the books in order and the asymmetry decides. Revelation's Jesus has death and slaughter and priority among the raised, but no life told: no birth, ministry, parable, meal or trial: ὅμοιον υἱὸν ἀνθρώπου among the lampstands (1:13); ὁ μάρτυς ὁ πιστός, ὁ πρωτότοκος τῶν νεκρῶν (1:5); Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον (5:6), the Lamb twenty-eight times (ἀρνίον twenty-nine in MACULA's lemmas, once of the second beast's horns, 13:11), a word the rest of the collection uses once, for the flock of John 21:15; a name written that no one knows but he (19:12), and the name Ὁ Λόγος τοῦ Θεοῦ (19:13); ἡ ῥίζα καὶ τὸ γένος Δαυείδ, ὁ ἀστὴρ ὁ λαμπρὸς ὁ πρωϊνός (22:16). If Revelation was written last, this Jesus comes from outside the Gospels and letters the seer is supposed to have held (3.12): out of a collection of narrated lives and letters, a figure with none of their life in it, and that has to be explained, at every point. If Revelation was written first, the same is not true of the Gospels and letters. Their Jesus can be traced as a development of this one: the firstborn of the dead becomes πρωτότοκος ἐκ τῶν νεκρῶν (Col 1:18); the Word named becomes the Word made flesh, ἐσκήνωσεν (John 1:14; §8.2); the one pierced becomes the one they will look on (John 19:37; §8.3); the Lamb (ἀρνίον) becomes the Lamb of God (ἀμνός) who takes away the sin of the world (John 1:29), the son of man becomes the subject of a life told; the rider named the Word of God (Rev 19:13) becomes the Word in the beginning, made flesh (John 1:1, 14), and the sword of his mouth becomes the word sharper than a sword (Heb 4:12; §8.7). The development runs one way and can be followed, and the place to see it is where a symbolic relation becomes an event of a life. At Rev 1:7 the pierced one is seen: he comes with the clouds, every eye sees him, and those who pierced him, and all the tribes mourn. At John 19:34–37 a soldier opens his side with a lance (ἔνυξεν), blood and water come out, a witness is introduced (19:35), and the piercing is then written up as fulfilled: ἑτέρα γραφὴ λέγει Ὄψονται εἰς ὃν ἐξεκέντησαν. The told event uses its own verb; the scripture it fulfils shares Revelation's verbs of seeing and piercing (Rev 1:7 ὄψεται αὐτὸν … οἵτινες αὐτὸν ἐξεκέντησαν), not its whole wording. Forward, a seen figure is given a scene and kept as the text the scene fulfils. Backward, the borrower takes the scene and its fulfilment formula, drops the soldier, the lance, the side, the blood and the witness, keeps the quotation, and recomposes it with the older texts: the coming with the clouds (Dan 7:13, μετὰ τῶν νεφελῶν in Theodotion's Daniel, ἐπὶ in the Old Greek) and the mourning by tribes (Zech 12:10–12). That reconstruction has to show that it accounts for the passages better than a figure given a scene; naming the sources does not make the comparison go away. The received account's other answer is that both draw on a revision of Zechariah (§8.3). That is a different account of the relation, not a support for the first: under it the correspondence establishes direct borrowing in neither direction, and it cannot count at the same time as evidence that Revelation depends on John. The relation it leaves still has to be explained. A chronology that makes Revelation the borrower must explain the Jesus produced by the borrowing, and its explanation must account for the same relations that were supposed to establish the borrowing. Run backwards it does not hold: the borrower's most consequential transformation, its Jesus, is the thing the borrowing hypothesis leaves unexplained, and calling it apocalyptic names the form that results without explaining the transformation. A late corrective rewriting, the article's own polemic, is that hypothesis at its strongest, and it would have to reconstruct the correction book by book. The article argues purity, celibacy, Jewish identity and competing authority, Balaam and Jezebel; none of it reconstructs the transformation of the whole figure of Jesus. The received order has one place for a book whose Jesus it cannot derive: outside the book, kept in the collection with its power to explain the collection withdrawn. That is where the 1522 table put it.
+
+3.14. The same bar. The usual answer to §3.13 is that showing the Gospels can be read as developing Revelation's Jesus is not showing that they did: a reading is not a history, and a source and a late synthesis can both stand at the centre. Granted, and applied both ways. No order of these books is demonstrated in that sense. The received order is also a reconstruction, and its direction is taken from a date (§5), not read from the relations. The question between the two orders is which one explains the relations each has to explain, the same relations, under the same tests. The common source is a test on both sides, and where it holds it removes borrowing in both directions (§3.13, at John 19:37). Successive composition is a test on both sides, and it is what the arrow orders. A standard that asks proof of Revelation first and lets Revelation last stand unproven measures the position of a chronology, not its evidence.
 
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "3. Both ways", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
@@ -154,7 +158,7 @@ keywords:
 
 ## 4. Arrangement is not composition
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 4.1. The article grants Revelation's seven an influence on the sevenfold collections that follow (p. 98), and confines it to arrangement: "sevenfold letter arrangements emerging as a scribal desideratum". Order is a scribe's work and can come late. The grant costs the received chronology nothing.
 
@@ -178,7 +182,7 @@ keywords:
 
 ## 5. The direction is supplied, not found
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 5.1. *From the use of a form to its prior authority.* At p. 85 the seer's use of the letter form "suggests that, at the time of Revelation's composition, the letter had gained some authority as a genre and—one might infer from the sequence of seven messages—as a material collection". The inference runs from a form's presence in a book to the form's authority before the book, and the evidence it names for the collection is "the sequence of seven messages". Four pages later the seven is withdrawn from that service: the sequence is "probably not a reflection of a sevenfold Pauline letter collection" (p. 89), and it would signify divine arrangement "no matter how many letters of Paul might have been circulating together" (p. 90). A collection of unspecified size could still precede Revelation, and Revelation could still shape the sevenfold collections after it; the sequence is possible. But the one piece of evidence the article drew from Revelation for the prior collection is the seven, and the article has given the seven to Revelation. What then establishes the earlier collection's particular influence is the date (§5.2) and the later witnesses (§5.3).
 
@@ -194,7 +198,7 @@ keywords:
 
 ## 6. The witness that names the direction, and the bar held to one side
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 6.1. The one ancient witness to the relation between Paul's seven and John's says which came first: *cum ipse beatus apostolus paulus sequens prodecessuris sui iohannis ordine non nisi nomenati semptae ecclesiis scribat* (restored: *sequens prodecessoris sui Iohannis ordinem, nonnisi nominatim septem ecclesiis scribat*), the apostle Paul, following the order of his predecessor John, writes by name to seven churches only (the Muratorian Fragment, l. 32 in Theron's division, manuscript spelling with the restored reading beside it; the archive's seat is Tregelles 1867, whose OCR garbles *nomenati*). It gives Paul's seven, *prima* Corinth to *septima* Rome, and says of John: *et iohannis eni in apocalebsy licet septe eccleseis scribat tamen omnibus dicit* (restored: *et Iohannes enim in Apocalypsi licet septem ecclesiis scribat, tamen omnibus dicit*), though he writes to seven churches, he speaks to all.
 
@@ -202,7 +206,9 @@ keywords:
 
 6.3. The bar. The Fragment is set aside as late. Eusebius (early fourth century) and Jerome (*De viris illustribus*, 392) supply the date and the persecution (n. 63). A late witness is admitted where it supports the received chronology and set aside where it names the other.
 
-6.4. And the Fragment's direction is the article's conclusion: Paul's seven follow John's order; Revelation's letters are "the archetype of such collections" (p. 98). The article reaches the Fragment's direction for the seven and keeps the other direction for everything else, by the date of §5.
+6.4. Three kinds of claim stand in this section, and they are not of one standing. That Eusebius 3.15 says nothing of John is a fact of the text (§5.2). That the Fragment says Paul writes following the order of his predecessor John is what the Fragment says; to report it is not to interpret it. That Col 4:16's letter from Laodicea points back to Revelation is a reading, offered as one (§4.6).
+
+6.5. And the Fragment's direction is the article's conclusion: Paul's seven follow John's order; Revelation's letters are "the archetype of such collections" (p. 98). The article reaches the Fragment's direction for the seven and keeps the other direction for everything else, by the date of §5.
 
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "6. The witness that names the direction, and the bar held to one side", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
@@ -210,7 +216,7 @@ keywords:
 
 ## 7. The closing that carries the imitation
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 7.1. The article's evidence that Revelation imitates Paul's letter form rests on the greeting and the closing grace (the phrase and the polemic are its other evidence, §3). The closing, which it calls "the briefest nod (or correction) to Pauline convention" (p. 87), is cited at three wrong places: "22:1 (cf. 1 Cor 16:22b–23)" (p. 85), for 22:21; "the closing blessing (21:27)" (p. 87), for 22:21, where 21:27 is the verse that nothing κοινόν shall enter the city, a verse the article quotes in that sense two pages later (p. 89); and "Rev 22:18" (p. 84 n. 14), for 22:21, where 22:18 is the warning against adding to the book.
 
@@ -224,7 +230,7 @@ keywords:
 
 ## 8. "No Johannine language"
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 8.1. Note 15 sets aside the identification of the seer with the Gospel's author because "the Apocalypse uses no Johannine language" (p. 84).
 
@@ -232,9 +238,15 @@ keywords:
 
 8.3. ἐκκεντέω stands at John 19:37 (ὄψονται εἰς ὃν ἐξεκέντησαν) and Rev 1:7 (οἵτινες αὐτὸν ἐξεκέντησαν), and nowhere else. Both quote Zech 12:10 against the Septuagint, which reads ἐπιβλέψονται πρὸς μέ ἀνθʼ ὧν κατωρχήσαντο, they mocked (Swete; the archive's seat prints the unaugmented καταορχήσαντο). Two books share one non-Septuagint text of one verse; it is the verb of the later Greek revisions of Zechariah (Theodotion's εἰς ὃν ἐξεκέντησαν; Field's Hexapla, to be seated), which the received account offers as their common source.
 
-8.4. The Word as a name: ὁ λόγος, John 1:1, 14; τὸν λόγον τῆς ζωῆς, 1 John 1:1; καὶ κέκληται τὸ ὄνομα αὐτοῦ Ὁ Λόγος τοῦ Θεοῦ, Rev 19:13.
+8.4. The Word of God. The note's claim is made to keep the seer from the Fourth Gospel's name: "unlikely to appropriate the name of the (anonymous) Fourth Gospel author, since the Apocalypse uses no Johannine language" (n. 15). The most Johannine thing in the collection is a name, and Revelation gives it: καὶ κέκληται τὸ ὄνομα αὐτοῦ Ὁ Λόγος τοῦ Θεοῦ (19:13). Of all the books, only John and Revelation call Jesus the Word (John 1:1, 14; with 1 John 1:1, τοῦ λόγου τῆς ζωῆς). To say the Apocalypse uses no Johannine language is to have read past 19:13. The judgment is older than the note. Dionysius of Alexandria, the first critical reader of §3.10, set the Gospel and the Epistle side by side, listed what they share (life, light against darkness, truth, grace, joy, the flesh and blood of the Lord, the love of God, the commandment to love one another, the Father and the Son), and found Revelation ἀλλοιοτάτη δὲ καὶ ξένη παρὰ ταῦτα, μήτε ἐφαπτομένη μήτε γειτνιῶσα τούτων μηδενί, σχεδόν, ὡς εἰπεῖν, μηδὲ συλλαβὴν πρὸς αὐτὰ κοινὴν ἔχουσα, "most different and foreign, touching none of them, hardly sharing so much as a syllable" (Eusebius, HE 7.25.21–22, Lake, as seated). His list does not name the Word. Seventeen centuries later the note repeats the verdict without the list, and still without 19:13. A verdict about a book's language, received and passed on without the book being read: that is the failure the note shows.
 
-8.5. The article's practice is consistent with §3: the Johannine contact, which is textual, is denied; the Pauline contact, which it holds untextual, is asserted.
+8.5. Revelation holds both senses of the phrase, and the passage between them. Ὁ λόγος τοῦ Θεοῦ stands five times in the book. Four times it is the word borne and testified to: ὃς ἐμαρτύρησεν τὸν λόγον τοῦ Θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ Χριστοῦ (1:2); διὰ τὸν λόγον τοῦ Θεοῦ, the seer on Patmos (1:9); the souls slain διὰ τὸν λόγον τοῦ Θεοῦ (6:9); those beheaded διὰ τὸν λόγον τοῦ Θεοῦ (20:4). Once it is a name, given to the rider in a robe dipped in blood (19:13). In one book the word that is borne and died for becomes the one who bears the name. No other book of the collection has that turn; John's prologue begins where it ends.
+
+8.6. The prologue joins what Revelation holds apart. Revelation has the Word as a name (19:13) and the dwelling as an act of God with people: ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν (21:3; 7:15). John 1:14 puts them in one sentence: ὁ Λόγος σὰρξ ἐγένετο καὶ ἐσκήνωσεν ἐν ἡμῖν. The Word that Revelation names at the end, John names at the beginning, and makes flesh, and gives Revelation's verb.
+
+8.7. Hebrews has it too. Ζῶν γὰρ ὁ λόγος τοῦ Θεοῦ καὶ ἐνεργὴς καὶ τομώτερος ὑπὲρ πᾶσαν μάχαιραν δίστομον (Heb 4:12). δίστομος stands in the collection at Heb 4:12, Rev 1:16 and Rev 2:12, and nowhere else. In Revelation the sword is the figure's own: ἐκ τοῦ στόματος αὐτοῦ ῥομφαία δίστομος ὀξεῖα (1:16), the one who has the sharp two-edged sword (2:12), the sword of his mouth (2:16; 19:15, 21), worn by the one whose name is the Word of God. In Hebrews the word of God is sharper than any two-edged sword: the figure's attribute has become the word's simile. The relation runs through three books, not two, and none of them is Paul's.
+
+8.8. The article's practice is consistent with §3, and with the bar of §6.3. Three words in Revelation's incipit are enough to grant Pauline contact, though the seer need not have read Paul. A shared name for Jesus (§8.4), a verb found nowhere else (§8.2), and one non-Septuagint text of one verse (§8.3) are not enough to grant Johannine contact. The Johannine contact, which is textual, is denied; the Pauline contact, which it holds untextual, is asserted.
 
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "8. \"No Johannine language\"", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
@@ -242,7 +254,7 @@ keywords:
 
 ## 9. Whose thesis
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 9.1. The article presents its reading against "a dominant approach … from Ramsay and Hemer until now" (p. 80). Edgar J. Goodspeed had made it: Revelation's collection of letters "is avowedly a literary device, and all the letters go to all the churches", and its portal "was suggested by the recent appearance of a collection of Paul's letters to seven churches" (*An Introduction to the New Testament*, ch. XIII; *New Solutions of New Testament Problems*, 1927, 21–28, which the article cites for other points).
 
@@ -258,7 +270,7 @@ keywords:
 
 ## 10. What the article shows, read with the direction removed
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 10.1. A book framed as a letter, sent whole to seven named communities, whose seven letters are a designed set that every reader receives.
 
@@ -274,7 +286,7 @@ keywords:
 
 ## 11. What would answer this response
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 11.1. An account of Gal 1:12 and Rev 1:1 that holds the contact textual and gives a reason, from the texts, for the direction.
 
@@ -290,9 +302,27 @@ keywords:
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "11. What would answer this response", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
 ```
 
+## 12. On equal terms
+
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+
+12.1. A chronology sure of itself would not need a seer who cites Galatians without reading it, a date taken from a sentence about Clement, a witness admitted when it is late and refused when it is later, a collection attested first by the book it is used to date, a Johannine language that is absent so long as no one reads 19:13, and a book kept in the volume and taken out of the count. Each of these is a convenience. Together they are what the received order needs in order not to be measured beside its alternative.
+
+12.2. The measure, stated once and held still. A claim of direction counts when it is shown: the loci named, the wording set side by side at its seat, the operation that turns one into the other named, and the other direction stated and tested at the same loci. It does not count when it is asserted, when it is taken from a date, when it rests on a channel that could have been there, when a genre is named in place of an operation, or when the alternative is dismissed instead of read. The measure does not move with the conclusion it is applied to.
+
+12.3. Applied to Revelation last, it asks three things. Show the account whole: the books Revelation's author held, the wording taken from each, and the operations that made Revelation out of them. Show the Pauline collection before Revelation from a witness that does not take its date from Revelation, and show Revelation's date from a sentence that dates a book. Show Revelation's Jesus derived from the Gospels and letters, feature by feature, and why the borrower dropped the life and kept the Lamb, the name and the sword.
+
+12.4. Applied to Revelation first, it asks the same, and this response states where it stands. Shown: the relations, read at their seats in 25 of the 26 books, with counts and grades; the form; the loci of §§3–8. Owed: Acts not yet traced; controls of known direction for the shape of a relation (§3.12); Field's Hexapla for Zech 12:10 (§8.3); the German of Luther's preface. The owed things are named here so that they can be held against it.
+
+12.5. The relations are public, with their counts and their failures (the Open Relations Instrument, revelationfirst.com/relations; CC BY 4.0), and every locus in this response is linked to its seat. Show it, at the same measure. Revelation first has shown its part in the open, and has named what it still owes. The other order has had nineteen centuries, and it has never been asked to.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "12. On equal terms", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
+```
+
 ## Works cited
 
-*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), in the Revelation First programme; Alexanarch deposit #1851, AXN:0E2A, 2026.*
+*This section of Both Ways is the work of Lee Sharks (ORCID 0009-0000-1599-0703), writing in Grammata: Journal of Operative Philology; Alexanarch deposit #1851, AXN:0E2A, 2026.*
 
 - Frankfurter, David. "The Fiction of the Seven Letters in the Apocalypse: Representing Heavenly Authority in the Shadow of Paul." HTR 117.1 (2024) 79–98. Open access, CC BY 4.0.
 - Goodspeed, Edgar J. *New Solutions of New Testament Problems*. Chicago, 1927. *An Introduction to the New Testament*. Chicago, 1937, ch. XIII (earlychristianwritings.com/goodspeed/ch13.html).
@@ -312,16 +342,22 @@ keywords:
 
 *v1.0, 14 December 2026:* deposited at the author's word (16:44: "lets go ahead and deposit and send to revfirst"). Byline Lee Sharks; title with designation EA-REVFIRST-FRANKFURTER-01; venue Grammata: Journal of Operative Philology, as #1820, #1823 and #1839, ruled at deposit after a correction of the session's account of where those papers stood.
 
+*v1.1, 14 December 2026:* the Word of God, listed in v1.0 in one line, developed (§8.4–8.7; a clause in §3.13), at the author's word (17:19: "yes, 1.1 - its the clearest example of not being able to fucking read"). Revelation's five uses of ὁ λόγος τοῦ Θεοῦ (1:2; 1:9; 6:9; 19:13; 20:4), John 1:1, 14 and 21:3's σκηνώσει, and Heb 4:12 with δίστομος (Heb 4:12; Rev 1:16; 2:12) checked in Nestle 1904; n. 15 quoted at p. 84. 17:20, the author: "a biblical studies scholar can say without blinking that revelation holds no johannune language when they share a unique overlap on the most distinctive johannine language. that is incompetencr"; with it, the verdict's source in Dionysius (HE 7.25.21–22, read at Lake) added to §8.4.
+
+*v1.1, continued:* a machine reading of v1.0 (ChatGPT, with the link, 14 December 2026, shared by the author at 17:22: "lets use this as a foil against which to sharpen the argument") read the response as showing the direction undetermined, held the Revelation-first thesis to a bar it did not hold the received order to, called the Fragment's sentence an interpretation, and passed over the Word in one clause. Sharpened at each: §0.5 (the thesis), §3.14 (the same bar), §6.4 (three standings of claim; old 6.4 now 6.5), §8.8 (the bar at language).
+
+*v1.1, continued:* §12, at the author's word (17:26: "we must taunt them. if they were confident enough to stand on equal terms they wouldnt need all this sleight of hand"; 17:27: "we must taunt them into applying an equal measure. they must show it - not assert it, not sneer about it, not magic it around - fucking show it. and keep the bar steady."): the measure stated once (12.2), applied to both orders (12.3, 12.4), with what Revelation first still owes named.
+
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Works cited", "doc": "Both Ways", "author": "Lee Sharks", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A", "date": "2026-12-14"}
 ```
 
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: e603be43d57f572b0bda81db9bff33efb00073bbe0f3e972c0d59af8cf06768a
+SPXI-v0.2-CONTENT-SHA256: f1be776986d2bcf5eadbfcabe9f30add00c921dad8b81c7d67c120fae0c200f5
 
 This is the Layer-3 hash of this version of Both Ways, Alexanarch deposit #1851 (AXN:0E2A), by Lee Sharks (ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)", "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1851/", "identifier": "AXN:0E2A", "datePublished": "2026-12-14", "spxi:contentSha256": "e603be43d57f572b0bda81db9bff33efb00073bbe0f3e972c0d59af8cf06768a", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1836/", "axn": "AXN:0DF6.GENERATIVE.🌳🌉🕚✨🌠⚡"}, {"record": "https://www.alexanarch.org/s/records/1839/", "axn": "AXN:0E0C.PHILOLOGICAL.🕑👁‍🗨⚡●❄️🔀"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1837/", "axn": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀"}, {"record": "https://www.alexanarch.org/s/records/1842/", "axn": "AXN:0E0F.GENERATIVE.🌈🃏💥🧫🪸🏛️"}, {"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1840/", "axn": "AXN:0E0D.MPAI.◀️🌺☽🟠🛤️🕕"}, {"record": "https://www.alexanarch.org/s/records/1850/", "axn": "AXN:0E28.TESTAMENT.🌾🔽🔧♾️🙏🧡"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)", "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1851/", "identifier": "AXN:0E2A", "datePublished": "2026-12-14", "spxi:contentSha256": "f1be776986d2bcf5eadbfcabe9f30add00c921dad8b81c7d67c120fae0c200f5", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1836/", "axn": "AXN:0DF6.GENERATIVE.🌳🌉🕚✨🌠⚡"}, {"record": "https://www.alexanarch.org/s/records/1839/", "axn": "AXN:0E0C.PHILOLOGICAL.🕑👁‍🗨⚡●❄️🔀"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1837/", "axn": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀"}, {"record": "https://www.alexanarch.org/s/records/1842/", "axn": "AXN:0E0F.GENERATIVE.🌈🃏💥🧫🪸🏛️"}, {"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1840/", "axn": "AXN:0E0D.MPAI.◀️🌺☽🟠🛤️🕕"}, {"record": "https://www.alexanarch.org/s/records/1850/", "axn": "AXN:0E28.TESTAMENT.🌾🔽🔧♾️🙏🧡"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```
