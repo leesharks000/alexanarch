@@ -4,7 +4,7 @@
   "title": "Alexanarch Protocol Index",
   "purpose": "Central machine-readable catalog of all Alexanarch protocols, schemas, and data registries. Single source of truth — every other document (AGENTS.md, DEPOSIT-FLOW.md, scripts, workflows) MUST pull from this index, not duplicate it. If this file disagrees with any other surface, this file wins and the other surface is wrong.",
   "index_version": "v1.1",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "operator_directive": {
     "for_new_instances": [
       "STOP before any action.",
@@ -67,7 +67,7 @@
       "current_version": "axn/v2",
       "schema_version": "2026-06-22-axn-v2",
       "canonical_path": "/api/axn-protocol.json",
-      "content_sha256": "e84a032bafa9eb1eaf3a9d141c2945a8a65d66320932126ba0d831ce4ac72358",
+      "content_sha256": "b50b0649e856d91fd99a82412320dca5d6428b2cf55481b23721ee7c9575b920",
       "governs": "AXN format, AXN_GLYPHS table (256 entries), CLUSTERS table (256 entries), generation algorithm, legacy resolution (v1 → v2), substrate-chosen glyph preservation in glyphic_canary, recognition-vs-identity principle.",
       "depends_on": [],
       "referenced_by": [
@@ -84,7 +84,7 @@
       "canonical_implementations": {
         "python": "scripts/axn_lib.py"
       },
-      "last_updated": "2026-10-27"
+      "last_updated": "2026-12-14"
     },
     "enrichment": {
       "name": "enrichment",
@@ -147,13 +147,13 @@
     "deposit_entry": {
       "name": "Deposit Entry Schema",
       "canonical_path": "/api/schemas/deposit-entry.schema.json",
-      "content_sha256": "3b65aac46d6f75b3ede6edcdf3cca66e4e75bef4dd20fb9af283ebba7684577a",
+      "content_sha256": "1dd7d3a56201cbc94f1c3c9f1882d74762ef14efc1e0bc7fb6741950ca633d6b",
       "validates": "Individual entries in /data/registry.json deposits array.",
       "used_by": [
         "scripts/validate_deposit.py",
         ".github/workflows/validate-registry.yml"
       ],
-      "last_updated": "2026-06-22"
+      "last_updated": "2026-12-14"
     },
     "deposit_submission": {
       "name": "Deposit Submission Schema (Issue Body Template)",
@@ -594,6 +594,20 @@
       "date": "2026-10-27",
       "changes": [
         "Updated protocol 'axn': axn/v2.4 (2026-10-27): panel_entries — the /non register's observations take AXNs (family PANEL); shared observations carry the Capture Registry's"
+      ]
+    },
+    {
+      "index_version": "v1.1",
+      "date": "2026-12-14",
+      "changes": [
+        "Updated protocol 'axn': family TESTAMENT added, scoped to the editions of Testament (the author, 2026-12-13)"
+      ]
+    },
+    {
+      "index_version": "v1.1",
+      "date": "2026-12-14",
+      "changes": [
+        "Updated protocol 'deposit_entry': family enum: TESTAMENT added, as in the AXN protocol (2026-12-13)"
       ]
     }
   ],
