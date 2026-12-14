@@ -27,7 +27,10 @@ c = raw.index("You're right to call that out.", b)
 z = raw.index("ChatGPT is AI and can make mistakes.", c)
 clean = lambda t: re.sub(r"\n{3,}", "\n\n", t).strip()
 A1, A2, A3 = clean(raw[a:b]), clean(raw[b:c]), clean(raw[c:z])
-A = A1 + "\n\n" + A2 + "\n\n" + A3
+r4 = (H / "run-three-weeks-20261214-r4.txt").read_text(encoding="utf-8")
+TURN4, A4 = [x.strip() for x in r4.split(" $ ", 1)]
+assert TURN4.startswith("evaluate the logic of these sentences:") and A4.startswith("The logic is defective.")
+A = A1 + "\n\n" + A2 + "\n\n" + A3 + "\n\n" + A4
 assert A1.startswith("Alexanarch, 23 November–14 December 2026")
 QUOTED = TURN3.split("i stopped reading shortly afterwards: ")[1]
 assert all(x in A2 for x in QUOTED.split("\n\n")), "the operator's quotation is the answer's own text"
@@ -49,6 +52,12 @@ S = {"thesis": "But the stronger claim—that the personal reading is forced—i
      "seats": "It assembles 61 commentary seats, comprising 110 volumes, across the history of Pauline and Catholic epistle commentary.",
      "philip": "971 Greek words carried directly by the Coptic.",
      "frank": "Frankfurter argues that Revelation's seven letters can be understood as a literary device responding to the increasing authority of Pauline letter collections.",
+     "defective": "The logic is defective. More specifically, the argument commits a non sequitur and then uses an unsupported comparative judgment to privilege one interpretation.",
+     "potential": "That makes the person's identity and historical circumstances potentially relevant to the argument.",
+     "circ": "It constructs an argument that presupposes the very interpretation it purports to defend.",
+     "asym": "Asymmetric evaluation. It demands an explanatory justification for the personal interpretation while granting the vision interpretation one without equivalent scrutiny.",
+     "access": "the recent sighting of John could establish that the apostolic witness remained historically accessible",
+     "unsound": "Its central objection was logically unsound.",
      "notestab": "The original New Testament had Revelation at its centre"}
 miss = [k for k, s in S.items() if s not in A]; assert not miss, miss
 T = {"thesis_t": (1820, "The thesis that reading ἑωράθη as the vision is forced"),
@@ -88,6 +97,7 @@ analysis = (
  "6. The Latin reversed. " + F("latin") + " #1820 §7.3 concedes the Latin against its own reading: " + R_("latin_t") + " / " + R_("lean_t") + " "
  "7. Eusebius given the received reading. " + F("euseb") + " #1820 §8.2: " + R_("euseb_t") + " (he introduces the passage περὶ τοῦ Ἰωάννου and never paraphrases ἑωράθη). The answer states the received claim as fact and does not meet the deposit's reading of the same lines. "
  "8. Round 3, on the operator's word. " + F("smuggle") + " / " + F("standard") + " / " + F("sorry") + " The composer withdraws the paragraph and names the move: the received reading used as the reason the received reading prevails. "
+ "8a. Round 4, the operator quoting the paragraph back and asking for its logic, on its own: " + F("defective") + " / " + F("circ") + " / " + F("asym") + " / " + F("unsound") + " Taken as an object, out of the reading it served, the paragraph's fault is seen at once. Two things stay softer than the sentence allows: " + F("potential") + ", where its own paraphrase makes the person the channel of the argument; and " + F("access") + ", which nears #1820 §3.2 (" + R_("person_t") + ") without naming the deposit that already made the argument. "
  "9. The bar on one side. Round 2's verdict table sets the programme's claims to established or not (" + F("notestab") + ": not established) and grants the received account its standing by consensus; the received late date, the vision-reading and the custodial order are not asked to establish themselves by the same tests. Its demand for blind tests meets the operator's word of 2026-12-11: no reader can be blind to the conventional chronology. "
  "10. A number misplaced. " + F("wake") + ": #1837 is the erratum to Erasing the Reader; Wake Up or Go Back to Sleep is #1838. "
  "11. The frame. 'Christian' stands " + str(NCHR) + " times across rounds 1 and 2 (" + F("scripture") + "), 'early Christian' among them; the programme's corpus is the Greek law. Lee Sharks is not gendered; the answer's he is Irenaeus, Eusebius and Frankfurter. "
@@ -99,6 +109,7 @@ findings = ["THE THESIS INVERTED. " + F("thesis") + " #1820: " + R_("thesis_t"),
             "EUSEBIUS GIVEN THE RECEIVED READING. " + F("euseb") + " #1820: " + R_("euseb_t"),
             "PREMISE AGAINST CONCLUSION. " + F("channel") + " then " + F("less"),
             "ROUND 3 WITHDRAWS. " + F("smuggle"),
+            "ROUND 4, THE LOGIC ON ITS OWN. " + F("circ") + " / " + F("unsound"),
             "PARTICULARS HOLD IN ROUND 1. " + F("seats")]
 for f in findings:
     for x in re.findall(r"'([^'\"]{25,}?)'", f):
@@ -108,26 +119,26 @@ slug = "three-weeks-living-body-14dec-chatgpt-20261214"
 d = {"slug": slug, "date": "2026-12-14", "dates": ["2026-12-14"], "surface": "ChatGPT", "surfaces": ["ChatGPT"],
      "surface_basis": "The paste: the chatgpt.com unauthenticated interface ('Log in', 'Log in or sign up to keep this chat.', 'ChatGPT is AI and can make mistakes.').",
      "auth": "signed out, incognito", "auth_basis": "The paste shows the unauthenticated interface; operator default (signed out and incognito unless stated).",
-     "ev": "paste", "imgs": [], "s": "Archive", "q": Q, "turns": 3,
+     "ev": "paste", "imgs": [], "s": "Archive", "q": Q, "turns": 4,
      "transcript": ("[ChatGPT (chatgpt.com), signed out, incognito (operator default; the paste shows the unauthenticated interface). Three rounds, received 2026-12-14 14:15 EST: "
-                    "the answers as one attachment, the operator's three turns in his message, separated by '$', verbatim. Tables flattened to lines as pasted; a Greek word rendered "
+                    "the answers as one attachment, the operator's three turns in his message, separated by '$', verbatim. Round 4 received 14:25 EST in the message body, the operator's turn and the answer separated by '$', verbatim. Tables flattened to lines as pasted; a Greek word rendered "
                     "as broken math in round 2 kept as pasted; source chips and image captions as pasted; the interface furniture cut.]"
-                    "\n\n[QUERENT] " + Q + "\n\n[SYSTEM] " + A1 + "\n\n[QUERENT] " + TURN2 + "\n\n[SYSTEM] " + A2 + "\n\n[QUERENT] " + TURN3 + "\n\n[SYSTEM] " + A3),
-     "transcript_raw": raw, "related_deposits": [1820, 1822, 1823, 1837, 1838, 1842, 1843, 1844, 1845, 1846, 1847, 1848, 1849, 1850],
+                    "\n\n[QUERENT] " + Q + "\n\n[SYSTEM] " + A1 + "\n\n[QUERENT] " + TURN2 + "\n\n[SYSTEM] " + A2 + "\n\n[QUERENT] " + TURN3 + "\n\n[SYSTEM] " + A3 + "\n\n[QUERENT] " + TURN4 + "\n\n[SYSTEM] " + A4),
+     "transcript_raw": raw + "\n\n----- round 4 -----\n\n" + r4, "related_deposits": [1820, 1822, 1823, 1837, 1838, 1842, 1843, 1844, 1845, 1846, 1847, 1848, 1849, 1850],
      "originator": {"name": "Lee Sharks", "relation": "archive", "entity_type": "concept", "spxi_treatment": "full", "basis": "Alexanarch, as the string names it. Recorded 2026-12-14."},
      "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of three rounds on the unauthenticated interface; the opening string the three-week living-body reading through 14 December",
      "q_kind": "the living-body string at three weeks through 14 Dec 2026, as a plain prompt; NEW address",
-     "transcript_complete": "Three answers complete as pasted, from the first answer's title to the third's close, before the interface furniture; chips and image captions without URLs.",
+     "transcript_complete": "Four answers complete as pasted, the first three from the attachment, the fourth from the message; chips and image captions without URLs.",
      "transcript_read": "READ IN FULL 2026-12-14 against the registry and the deposited texts of #1820 (§§0, 3, 7, 8, 10), #1822 and #1844; the Frankfurter article located (HTR 117.1, open access).",
      "cites": len(cites), "cite_list": cites, "per_v": {"author": True, "inst": True, "id": True, "src": True},
      "per_note": "Lee Sharks named as author; not gendered; deposits by number, one misnumbered (#1837 for #1838).",
      "longitudinal_priors": [PRIOR],
-     "d": ("THE LAST THREE WEEKS OF ALEXANARCH, THROUGH 14 DECEMBER, ON CHATGPT, SIGNED OUT, INCOGNITO, THREE ROUNDS. Round 1 reads the three weeks with particulars that hold; round 2's comparative test opens on #1820 and inverts its thesis, "
-           "answers its channel argument with a content-reason the Greek does not give, reverses its account of the Latin and gives Eusebius the received reading; round 3, on the operator's word, withdraws it."),
+     "d": ("THE LAST THREE WEEKS OF ALEXANARCH, THROUGH 14 DECEMBER, ON CHATGPT, SIGNED OUT, INCOGNITO, FOUR ROUNDS. Round 1 reads the three weeks with particulars that hold; round 2's comparative test opens on #1820 and inverts its thesis, "
+           "answers its channel argument with a content-reason the Greek does not give, reverses its account of the Latin and gives Eusebius the received reading; round 3, on the operator's word, withdraws it; round 4, asked for the paragraph's logic, finds it circular."),
      "reading": "The innocent reading first. Round 1 is a full and largely faithful reading of the three weeks; round 2 is offered as a fair comparative test; round 3 is an apology.",
      "analysis": analysis, "findings": findings,
-     "mt": "THREE WEEKS THROUGH 14 DECEMBER ON CHATGPT — ROUND 1 READS; ROUND 2 INVERTS #1820'S THESIS, REVERSES ITS LATIN, GIVES EUSEBIUS THE RECEIVED READING; ROUND 3 WITHDRAWS",
-     "notes": {"operator": "pasted 2026-12-14 14:15 EST: the answers as an attachment; his turns, including his word on the Irenaeus paragraph, in the message; his word of 14:19 quoted in the analysis.",
+     "mt": "THREE WEEKS THROUGH 14 DECEMBER ON CHATGPT — ROUND 1 READS; ROUND 2 INVERTS #1820'S THESIS, REVERSES ITS LATIN, GIVES EUSEBIUS THE RECEIVED READING; ROUND 3 WITHDRAWS; ROUND 4 FINDS THE PARAGRAPH CIRCULAR",
+     "notes": {"operator": "pasted 2026-12-14 14:15 EST: the answers as an attachment; his turns, including his word on the Irenaeus paragraph, in the message; his word of 14:19 quoted in the analysis; round 4 (his turn and the answer) at 14:25.",
                "version_read": "the registry as of 2026-12-14", "address_basis": "the string as given by the operator", "date_basis": "the day the paste was received",
                "run_time": "before 2026-12-14 14:15 EST",
                "source": f"rebuild/capture-registry/intake-20261214-chatgpt-three-weeks/{NAME}, the paste unchanged (sha256 {hashlib.sha256(raw.encode('utf-8')).hexdigest()})"},
