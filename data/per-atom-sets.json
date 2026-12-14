@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 641,
- "with_atom_set": 637,
+ "count": 642,
+ "with_atom_set": 638,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -206808,6 +206808,274 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-14",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-14"
+  },
+  {
+   "id": "TGT-dep-1851-both-ways",
+   "name": "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); critical response': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1851,
+     "title_quote": "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Both Ways",
+      "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)",
+      "EA-REVFIRST-FRANKFURTER-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes (EA-REVFIRST-FRANKFURTER-01)",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-14",
+      "14 December 2026",
+      "December 14, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-14",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A locus fails if the seated text does not say what it is reported to say. The both-ways reading fails if the article establishes a textual relation at Gal 1:12 with a reason, from the texts, for its direction. The composition argument fails if an account places the sevenfold constraint in the Pauline letters without Revelation. The dating argument fails if a witness to a Pauline letter collection earlier than Revelation is shown that does not depend on Revelation's date. The form claim fails if another book is shown constituted by letter, sayings and narrative at once. The arrow fails if Revel",
+     "evidence": [
+      {
+       "record_quote": "A locus fails if the seated text does not say what it is reported to say.",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); critical response",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); critical response",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1820",
+      "He Was Seen",
+      "#1823",
+      "Erasing the Reader",
+      "#1837",
+      "Erratum to Erasing the Reader (Deposit #1823)",
+      "#1836",
+      "The New Testament Is Not a Christian Book",
+      "#1839",
+      "Does the Way We Read the Epistles Make Sense?",
+      "#1842",
+      "The Unfinished Original",
+      "#1840",
+      "The Open Relations Instrument",
+      "#1850",
+      "Testament",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "He Was Seen (#1820), Erasing the Reader (#1823), Erratum to Erasing the Reader (Deposit #1823) (#1837), The New Testament Is Not a Christian Book (#1836), Does the Way We Read the Epistles Make Sense? (#1839), The Unfinished Original (#1842), The Open Relations Instrument (#1840), Testament (#1850), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1820",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "#1837",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "#1836",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "#1839",
+       "locus": "data/registry.json #1851"
+      },
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1851",
+      "AXN:0E2A",
+      "deposit 1851",
+      "0E2A"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E2A.PHILOLOGICAL.🔮⛩️⏹️📌🛸🃏",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1851"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1851 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-14",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-14"
   }
  ],
  "entity_pass": {
@@ -207537,6 +207805,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1850-testament"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-14",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1851-both-ways"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
