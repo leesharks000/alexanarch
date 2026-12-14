@@ -1,0 +1,47 @@
+{
+ "table1": [
+  {
+   "allocation": "uniform",
+   "other": 594,
+   "group": 6,
+   "overall": 0.006,
+   "group_rate": 0.006,
+   "other_rate": 0.006
+  },
+  {
+   "allocation": "concentrated",
+   "other": 100,
+   "group": 500,
+   "overall": 0.006,
+   "group_rate": 0.5,
+   "other_rate": 0.00101010101010101
+  }
+ ],
+ "people": {
+  "authors": 10000,
+  "placements_each": 10,
+  "expected_all_excluded_independent": 6.046617600000001e-19,
+  "authors_all_excluded_concentrated": 60,
+  "minority_size": 100,
+  "minority_share_lost": 0.6
+ },
+ "repetition": {
+  "n": 50,
+  "independent_never_admitted": 8.082812774647649e-112,
+  "serial_gates_survive": 0.7401491076346084,
+  "persistent_block_excluded": 0.006
+ },
+ "recurrence": {
+  "x0": 0.01,
+  "sB": 0.5,
+  "sA": 0.998989898989899,
+  "rows": {
+   "0": 9.829760757840633e-09,
+   "0.1": 0.001821047212647517,
+   "0.5": 0.006676370713061452,
+   "1": 0.01
+  },
+  "measured_rate_after_20_no_renewal": 0.0010101059150523378,
+  "limit_rate": 0.00101010101010101
+ }
+}
