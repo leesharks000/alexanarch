@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1027",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1028",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1607,
-  "joined_confirmed": 668,
+  "observations": 1608,
+  "joined_confirmed": 669,
   "unjoined": 939,
-  "relations": 9501,
+  "relations": 9506,
   "by_state": {
-   "confirmed": 7198,
-   "candidate": 2303
+   "confirmed": 7202,
+   "candidate": 2304
   },
   "by_verb": {
-   "appeared_in": 3365,
-   "held_by": 3300,
-   "scored_by": 1336,
+   "appeared_in": 3367,
+   "held_by": 3302,
+   "scored_by": 1337,
    "about": 1482,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -1335,6 +1335,11 @@
 {"id": "REL-81ac41708280", "obs_id": "OBS-307da1b6c441", "entry": "alexanarch-ontology-composing-chatgpt-20261213", "obs_slug": "alexanarch-ontology-composing-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-b7dcac98e685", "obs_id": "OBS-307da1b6c441", "entry": "alexanarch-ontology-composing-chatgpt-20261213", "obs_slug": "alexanarch-ontology-composing-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-ab112df4926d", "obs_id": "OBS-307da1b6c441", "entry": "alexanarch-ontology-composing-chatgpt-20261213", "obs_slug": "alexanarch-ontology-composing-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora.", "verb": "about", "object": "non:theophrastus", "basis": "defining papers #1595, #1611", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-8376abc9ad61", "obs_id": "OBS-ab4b79e179bf", "entry": "two-weeks-living-body-chatgpt-20261213", "obs_slug": "two-weeks-living-body-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 13 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "chip label", "kind": "source", "state": "candidate", "evidence": {"n": 1, "site": "Alexanarch", "title": "Alexanarch", "url": null}},
+{"id": "REL-c70bd1a06290", "obs_id": "OBS-ab4b79e179bf", "entry": "two-weeks-living-body-chatgpt-20261213", "obs_slug": "two-weeks-living-body-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 13 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "alexanarch.org", "title": "alexanarch.org", "url": null}},
+{"id": "REL-d016c626df87", "obs_id": "OBS-ab4b79e179bf", "entry": "two-weeks-living-body-chatgpt-20261213", "obs_slug": "two-weeks-living-body-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 13 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-0a2693aac905", "obs_id": "OBS-ab4b79e179bf", "entry": "two-weeks-living-body-chatgpt-20261213", "obs_slug": "two-weeks-living-body-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 13 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-2c6283d091b0", "obs_id": "OBS-ab4b79e179bf", "entry": "two-weeks-living-body-chatgpt-20261213", "obs_slug": "two-weeks-living-body-chatgpt-20261213", "date": "2026-12-13", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 13 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-b10921116a02", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d4615093b2d5", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-2e24305bf051", "obs_id": "OBS-cf41dc096e9c", "entry": "socrates-as-orthonym-20260608", "obs_slug": "socrates-as-orthonym-20260608", "date": "2026-06-08", "surface": "UNRESOLVED", "q": "socrates as orthonym", "verb": "appeared_in", "object": "deposit:123", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "www.scilynk.com", "title": "Socrates as Orthonym: The Heteronymic Configuration of Western …", "url": null}},
