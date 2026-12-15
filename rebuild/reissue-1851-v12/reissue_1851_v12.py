@@ -14,12 +14,12 @@ front = old[:old.index("\n---\n", 4) + 5]
 title = "Both Ways: Frankfurter's Seven Letters and the Direction It Assumes"
 s = (HERE / "candidate-v1.2.md").read_text(encoding="utf-8")
 assert s.startswith("# " + title + "\n"); body = s.split("\n", 1)[1].strip("\n") + "\n"
-assert "EA-REVFIRST-FRANKFURTER-01 · v1.2, 15 December 2026" in body and "a book by that name begins" not in body and "## 12. On equal terms" in body and "8.7. Hebrews has it too." in body
+assert "EA-REVFIRST-FRANKFURTER-01 · v1.2, 15 December 2026" in body and "The two loci, in full, from Nestle 1904" in body and "## 12. On equal terms" in body and "8.7. Hebrews has it too." in body
 assert "https://alexanarch.org/data/attachments/" not in body
 treated, h3 = SP.treat(body, {"number": 1851, "hex": d["hex"], "short": "Both Ways", "title": d["title"], "title_line": d["title"],
                              "name": "Lee Sharks", "position": "writing in Grammata: Journal of Operative Philology", "date": d["date"], "registry": D})
 V = "v1.2 (supersedes v1.1 in place, 2026-12-15)"
-import re as _re; _m = _re.search(r'\nversion: "?v1\.0[^"\n]*"?\n', front); assert _m, front[:400]; front = front.replace(_m.group(0), f'\nversion: "{V}"\n', 1)
+import re as _re; _m = _re.search(r'\nversion: "?v1\.1[^"\n]*"?\n', front); assert _m, front[:400]; front = front.replace(_m.group(0), f'\nversion: "{V}"\n', 1)
 new = front + "\n# " + d["title"] + "\n\n" + treated.rstrip("\n") + "\n"
 assert SP.layer3_hash(new) == h3, "layer 3 does not verify on the reissued text"
 h = hashlib.sha256(new.encode("utf-8")).hexdigest(); g = AX.axn_glyph_from_hash(h); cl = AX.axn_clusters_from_hash(h); prior = d["axn"]
