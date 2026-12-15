@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 644,
- "with_atom_set": 640,
+ "count": 645,
+ "with_atom_set": 641,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -207625,6 +207625,266 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
+  },
+  {
+   "id": "TGT-dep-1854-revelation-last",
+   "name": "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away (EA-REVFIRST-LAST-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Edition and recomposition (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) in reversed narrative order, with facing English translation': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1854,
+     "title_quote": "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away (EA-REVFIRST-LAST-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Jack Feist",
+      "Feist, Jack"
+     ],
+     "reference": "Jack Feist",
+     "evidence": [
+      {
+       "record_quote": "Feist, Jack",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Revelation Last",
+      "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away (EA-REVFIRST-LAST-01)",
+      "EA-REVFIRST-LAST-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away (EA-REVFIRST-LAST-01)",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-15",
+      "15 December 2026",
+      "December 15, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-15",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The edition fails its rule if a word of Nestle 1904's Revelation is missing, doubled or added, or if the units read back in reverse do not restore the source; the builder checks both and can be rerun from the published unit map. A unit fails the unit rule if it could be divided further and still stand where reversal puts it, or if it cannot stand there; each such unit can be named against the map and redrawn.",
+     "evidence": [
+      {
+       "record_quote": "The edition fails its rule if a word of Nestle 1904's Revelation is missing, doubled or added, or if the units read back in reverse do not restore the source; the builder checks both and can be rerun from the published unit map.",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Edition and recomposition (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) in reversed narrative order, with facing English translation",
+     "evidence": [
+      {
+       "record_quote": "Edition and recomposition (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) in reversed narrative order, with facing English translation",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1851",
+      "Both Ways",
+      "#1853",
+      "Erratum to the Test of the Spirits",
+      "#1842",
+      "The Unfinished Original",
+      "#1852",
+      "Testament",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Both Ways (#1851), Erratum to the Test of the Spirits (#1853), The Unfinished Original (#1842), Testament (#1852), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1851",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "#1853",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "#1852",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1854"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1854",
+      "AXN:0E2F",
+      "deposit 1854",
+      "0E2F"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E2F.COMPOSITIONAL.▽🎇🎶♻️🪸🪐",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1854"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1854 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
   }
  ],
  "entity_pass": {
@@ -208378,6 +208638,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1853-erratum-to-the-test-of-the-spirits"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-15",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1854-revelation-last"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
