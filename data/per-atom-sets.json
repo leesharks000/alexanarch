@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 643,
- "with_atom_set": 639,
+ "count": 644,
+ "with_atom_set": 640,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -207346,6 +207346,285 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
+  },
+  {
+   "id": "TGT-dep-1853-erratum-to-the-test-of-the-spirits",
+   "name": "Erratum to the Test of the Spirits: What Has Come in Flesh Is the Revelation Received, Struck and Named (EA-ERRATUM-COMEINFLESH-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is \"Erratum (Grammata: Journal of Operative Philology); philological and exegetical paper; corrects and develops the archive's readings of 1 John 4:2\": read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1853,
+     "title_quote": "Erratum to the Test of the Spirits: What Has Come in Flesh Is the Revelation Received, Struck and Named (EA-ERRATUM-COMEINFLESH-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Erratum to the Test of the Spirits",
+      "Erratum to the Test of the Spirits: What Has Come in Flesh Is the Revelation Received, Struck and Named (EA-ERRATUM-COMEINFLESH-01)",
+      "EA-ERRATUM-COMEINFLESH-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Erratum to the Test of the Spirits: What Has Come in Flesh Is the Revelation Received, Struck and Named (EA-ERRATUM-COMEINFLESH-01)",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-15",
+      "15 December 2026",
+      "December 15, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-15",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The reading is weakened by: a use of δοκιμάζετε in 1 John 4:1 that excludes assay, read from the letter; a reading of ἐληλυθότα the received account can give without supplying 'that', 'the' or a past tense; a use of the coin-and-stamp vocabulary in Revelation that cuts the white stone from Pergamum's Balaam; a context for 1 John 4:1–3 as well attested as the Didache's that makes the test a sentence; a use of ὁμολογέω with an accusative and predicate participle that is plainly assent to a proposition about a past event; a test in 1 John's ἐν τούτῳ series met by saying a sentence. The full state",
+     "evidence": [
+      {
+       "record_quote": "The reading is weakened by: a use of δοκιμάζετε in 1 John 4:1 that excludes assay, read from the letter; a reading of ἐληλυθότα the received account can give without supplying 'that', 'the' or a past tense; a use of the coin-and-stamp vocabulary in Revelation",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Erratum (Grammata: Journal of Operative Philology); philological and exegetical paper; corrects and develops the archive's readings of 1 John 4:2",
+     "evidence": [
+      {
+       "record_quote": "Erratum (Grammata: Journal of Operative Philology); philological and exegetical paper; corrects and develops the archive's readings of 1 John 4:2",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It states the received reading at full strength, in four forms, the strongest being 'acknowledges Jesus Christ as having come in flesh', and grants that it is grammatically possible.",
+     "evidence": [
+      {
+       "record_quote": "It states the received reading at full strength, in four forms, the strongest being 'acknowledges Jesus Christ as having come in flesh', and grants that it is grammatically possible.",
+       "locus": "data/registry.json #1853"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1852",
+      "Testament",
+      "#1847",
+      "If Revelation First Is True",
+      "#1824",
+      "How to Compose a Messiah",
+      "#1825",
+      "The Provenance of the Word",
+      "#1757",
+      "The Historical Logos",
+      "#1217",
+      "Revelation First",
+      "#1758",
+      "In the Midst of the Seven",
+      "#1827",
+      "The Second Custody",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1851",
+      "Both Ways",
+      "#1846",
+      "Erratum to the Phase X Program",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Testament (#1852), If Revelation First Is True (#1847), How to Compose a Messiah (#1824), The Provenance of the Word (#1825), The Historical Logos (#1757), Revelation First (#1217), In the Midst of the Seven (#1758), The Second Custody (#1827), And the Last Shall Be First (#1755), Both Ways (#1851), Erratum to the Phase X Program (#1846), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1852",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "#1847",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "#1824",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "#1825",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "#1757",
+       "locus": "data/registry.json #1853"
+      },
+      {
+       "record_quote": "#1217",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1853",
+      "AXN:0E2E",
+      "deposit 1853",
+      "0E2E"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E2E.PHILOLOGICAL.🕐⚡🐝↘️⛵🔴",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1853"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1853 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
   }
  ],
  "entity_pass": {
@@ -208091,6 +208370,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1852-testament"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-15",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1853-erratum-to-the-test-of-the-spirits"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
