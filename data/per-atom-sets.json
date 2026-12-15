@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 642,
- "with_atom_set": 638,
+ "count": 643,
+ "with_atom_set": 639,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -207076,6 +207076,276 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-14",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-14"
+  },
+  {
+   "id": "TGT-dep-1852-testament",
+   "name": "Testament (EA-TESTAMENT-03)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Book; edition (English); print interior, cover study and machine companion': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1852,
+     "title_quote": "Testament (EA-TESTAMENT-03)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Testament",
+      "Testament (EA-TESTAMENT-03)",
+      "EA-TESTAMENT-03"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Testament (EA-TESTAMENT-03)",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-15",
+      "15 December 2026",
+      "December 15, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-15",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The edition fails as a printing of its texts if any word of a deposited or received text is missing, doubled or altered as printed, beyond the three verses it names; the companion lists every leaf and what stands on it. The setting of 1 John 4:2–3 and 2 John 7 fails if the Greek it prints carries the ὅτι, the article or the past tense it says are absent. The arrangement is offered, not established; its grounds are in #1842 and #1843.",
+     "evidence": [
+      {
+       "record_quote": "The edition fails as a printing of its texts if any word of a deposited or received text is missing, doubled or altered as printed, beyond the three verses it names; the companion lists every leaf and what stands on it.",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Book; edition (English); print interior, cover study and machine companion",
+     "evidence": [
+      {
+       "record_quote": "Book; edition (English); print interior, cover study and machine companion",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence All rights reserved (© 2026 Lee Sharks) in the edition: its selection, arrangement, setting and design. Components: the New Heart English Bible, public domain (1 John 4:2–3 and 2 John 7 set from the Greek for this edition); The Greek Thomas (#1835), The Epistle of Philip (#1844), The Gospel of Antioch (#71) and the blessing of The Completion of Jack Feist 18:7 (#1817), CC-BY-4.0.; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "All rights reserved (© 2026 Lee Sharks) in the edition: its selection, arrangement, setting and design. Components: the New Heart English Bible, public domain (1 John 4:2–3 and 2 John 7 set from the Greek for this edition); The Greek Thomas (#1835), The Epistle of Philip (#1844), The Gospel of Antioch (#71) and the blessing of The Completion of Jack Feist 18:7 (#1817), CC-BY-4.0.",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1850",
+      "Testament",
+      "#1848",
+      "#1842",
+      "The Unfinished Original",
+      "#1843",
+      "#1824",
+      "How to Compose a Messiah",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#1835",
+      "The Greek Thomas",
+      "#1844",
+      "The Epistle of Philip",
+      "#1817",
+      "Secret Works II",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Testament (#1850), Testament (#1848), The Unfinished Original (#1842), The Unfinished Original (#1843), How to Compose a Messiah (#1824), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), The Greek Thomas (#1835), The Epistle of Philip (#1844), Secret Works II (#1817), And the Last Shall Be First (#1755), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1850",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "#1848",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "#1843",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "#1824",
+       "locus": "data/registry.json #1852"
+      },
+      {
+       "record_quote": "#71",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1852",
+      "AXN:0E2C",
+      "deposit 1852",
+      "0E2C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E2C.TESTAMENT.🜁✊∮▽🛸💜",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1852"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1852 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
   }
  ],
  "entity_pass": {
@@ -207813,6 +208083,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1851-both-ways"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-15",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1852-testament"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
