@@ -3,8 +3,8 @@
  "@type": "Dataset",
  "name": "Alexanarch Freeform Citation Graph (Stage C heuristic layer)",
  "description": "Edges from freeform reference-section and TANG-body entries, parsed in-session (heuristic bulk pass; refinement retypes relations and settles ontic status). Separate from the mechanical external graph so each regenerates independently.",
- "dateModified": "2026-12-15T15:16:57Z",
- "total_edges": 9130,
+ "dateModified": "2026-12-15T23:53:25Z",
+ "total_edges": 9131,
  "edges": [
   {
    "source_deposit": 217,
@@ -169375,6 +169375,21 @@
    "venue": "v1.1, continued:",
    "year": null,
    "confidence": 0.7
+  },
+  {
+   "source_deposit": 1851,
+   "source_axn": "AXN:0E2A.PHILOLOGICAL.⏰⊕🔙💧🌓♻️",
+   "target_bibkey": "bib:112b2f0ea6a4",
+   "via": "refsec_entry",
+   "locus": "refsec",
+   "relation": "cites",
+   "ontic_status": "unverified",
+   "raw": "*v1.2, 15 December 2026:* §3.8 gave Rev 1:1 cut at the relative pronoun: \"a book by that name begins ἣν ἔδωκεν αὐτῷ ὁ Θεὸς …\". The paper's only Greek of Rev 1:1 then lacked the three words its argument turns on, and a machine reading of v1.1 reproduced the cut, writing that Revelation begins with \"ἣ",
+   "authors": null,
+   "title": "a book by that name begins ἣν ἔδωκεν αὐτῷ ὁ Θεὸς …",
+   "venue": "v1.2, 15 December 2026:",
+   "year": "2026",
+   "confidence": 0.8
   }
  ]
 }
