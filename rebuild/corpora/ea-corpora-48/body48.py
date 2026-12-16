@@ -45,13 +45,7 @@ DESC = ("The forty-eighth seating of the originals shelf, thirty-six seats, in t
         "fragments, Lachmann, Wilke and Holtzmann, Swete's Introduction, Patrologia Graeca 37 with the Iambi ad Seleucum, Augustine's "
         "letters, Aesop, Horner's Sahidic New Testament; with the two research seats of 1 December numbered. What is not seated is "
         "declared with its reason.")
-KW = ("EA-CORPORA, originals shelf, The Circuit, communal dramaturgy, performance, ritual, Mishnah, Kaufmann manuscript, Tosefta, "
-      "Lieberman, Babylonian Talmud, Jerusalem Talmud, Guggenheimer, minor tractates, Soferim, Avot de-Rabbi Natan, targum, Onkelos, "
-      "Targum Jonathan, Pseudo-Jonathan, midrash, Mekhilta, Sifra, Sifre, Midrash Rabbah, Tanhuma, Pesiqta, Pirqe de-Rabbi Eliezer, "
-      "Otzar Midrashim, Sefer Yetzirah, Heikhalot Rabbati, meturgeman, Alexandria synagogue, Hallel, church orders, Didascalia, "
-      "Apostolic Constitutions, Apostolic Tradition, Odes of Solomon, Perpetua, Ascension of Isaiah, Enoch, Lycurgus, Panathenaia, "
-      "rhapsodes, Petronius, Homeristae, Apuleius, Isis, Romanos the Melode, Christus patiens, Hexapla, Nauck, Lachmann, Wilke, "
-      "Holtzmann, Swete, Amphilochius, Augustine, Aesop, Horner, Sahidic, Sefaria")
+KW = ('EA-CORPORA, originals shelf, The Circuit, communal dramaturgy, performance, ritual, Mishnah, Kaufmann manuscript, Tosefta, Babylonian Talmud, Jerusalem Talmud, minor tractates, Soferim, Avot de-Rabbi Natan, targum, Onkelos, Targum Jonathan, midrash, Mekhilta, Midrash Rabbah, Pirqe de-Rabbi Eliezer, Otzar Midrashim, Sefer Yetzirah, Heikhalot Rabbati, meturgeman, Alexandria synagogue, Hallel, church orders, Didascalia, Apostolic Constitutions, Apostolic Tradition, Odes of Solomon, Perpetua, Ascension of Isaiah, Enoch, Lycurgus, Panathenaia, rhapsodes, Homeristae, Isis, Romanos the Melode, Christus patiens, Hexapla, Horner, Sahidic')
 DECLARED = [
     ("The Mishnah in Kehati's text and in Torat Emet", "Kehati is in copyright and Torat Emet is CC BY-NC: not seated; the Vilna text (public domain) and the Kaufmann manuscript (PD, as Sefaria states it) are seated instead"),
     ("The William Davidson Talmud (Hebrew and Aramaic with English)", "CC BY-NC: not seated; the Wikisource text (CC BY-SA) is seated"),

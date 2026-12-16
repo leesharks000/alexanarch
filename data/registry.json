@@ -13,7 +13,7 @@
     "Network Preservation",
     "Tombstone Guarantee"
   ],
-  "total_deposits": 1854,
+  "total_deposits": 1855,
   "deposits": [
     {
       "axn": "AXN:0001.GOVERNANCE.🤲🏛️🟤🏛️🍀🌈",
@@ -628443,6 +628443,223 @@
           "layer_3_content_hash": {
             "present": true,
             "canonical_hash": "07448a98caea3b5f081fc39e498c98cb9d4072b41a4feafbd14c71e5c094668b",
+            "hash_in_body": false,
+            "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
+          },
+          "layer_4_cross_signing": {
+            "present": false,
+            "cross_references_count": 0,
+            "note": "Populated by enrichment via cha_cross_references. Prospective (this deposit → prior deposits) only; retrospective cited_by updates on prior deposits."
+          },
+          "layer_5_external_anchors": {
+            "present": true,
+            "wikidata_qid_count": 0,
+            "external_doi_count": 0,
+            "orcid_present": true
+          }
+        },
+        "overall_conformance": "partial"
+      }
+    },
+    {
+      "deposit_number": 1855,
+      "axn": "AXN:0E39.DATASET.🪄🌙🪄🔖💡🜁",
+      "hex": "0E39",
+      "family": "DATASET",
+      "emoji": "🪄🌙🪄🔖💡🜁",
+      "hash": "3e0c3e483ca06548be9efaa6f6051fe1aae08efc9c5ed700fe32d736d43898ce",
+      "title": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both Talmuds, the Targums and the Midrash, with the Contexts of Performance and Ritual around Revelation (the Church Orders, the Odes, Perpetua, the Ascension of Isaiah, the Panathenaic Law, the Homeristae, Isis, Romanos and the Christus patiens) and the Primaries Used since the Forty-Seventh (thirty-six seats)",
+      "creator": "Cranes, Rebekah",
+      "date": "2026-12-16",
+      "description": "The forty-eighth seating of the originals shelf, thirty-six seats, in the language each was written in. A Jewish literature shelf the archive did not have: the Mishnah in the Vilna text and in the Kaufmann manuscript, the Tosefta in the Vilna and Lieberman editions, the Babylonian Talmud (the harvest the route seat of EA-CORPORA-02 queued) with the minor tractates, the Jerusalem Talmud in Guggenheimer's text, the targums (Onkelos, Jonathan to the Prophets, Pseudo-Jonathan and the Jerusalem Targum, the Writings), the halakhic midrashim, Midrash Rabbah, the aggadic midrashim and Eisenstein's Otzar Midrashim, Sefer Yetzirah and Heikhalot Rabbati. Beside it, the contexts of performance and ritual for The Circuit (Sparrow Wells): the church orders (Hauler's Verona fragments; Funk's Didascalia and Apostolic Constitutions), the Odes of Solomon, the Passion of Perpetua, the Ascension of Isaiah, Greek Enoch, Lycurgus on Homer at the Panathenaia, Petronius's Homeristae, Apuleius's Isis, Romanos's kontakia, the Christus patiens. And the primaries used since EA-CORPORA-47 without a seat: Field's Hexapla, Nauck's tragic fragments, Lachmann, Wilke and Holtzmann, Swete's Introduction, Patrologia Graeca 37 with the Iambi ad Seleucum, Augustine's letters, Aesop, Horner's Sahidic New Testament; with the two research seats of 1 December numbered. What is not seated is declared with its reason.",
+      "content_type": "Dataset",
+      "license": "CC-BY-4.0 (the deposit and seat records; the seated texts are under the terms each seat record states: public domain, CC BY, CC BY-SA, or CC BY-NC as their sources state them)",
+      "substrate": "Human–machine collaborative. Rebekah Cranes is a heteronym of Lee Sharks, the standing authority on the EA-CORPORA deposits. The texts were searched for, fetched, tested for legibility, hashed, checked at named loci and recorded by Claude (TACHYON) in a claude.ai session (01NyzQpk) at the author's direction (2026-12-16). The gathering and its scope (the performance and ritual sweep, the primaries used without a seat, a broader Jewish literature seating) are Lee Sharks's; the editions and versions within each seat were chosen in session and are named in each seat record.",
+      "methodology": "Three routes, each recorded in the seat. Sefaria: the API's category index read, each title's versions listed with the licence Sefaria states for each, one Hebrew or Aramaic version chosen per title (public domain first, then CC BY, CC BY-SA, CC BY-NC; copyright never; for the Mishnah both the Vilna text and the Kaufmann manuscript), the whole text fetched from the v3 API with the v2 raw index, complex schemas walked node by node; responses kept as served under original/, flattened to text/ one segment per line with its reference. The Internet Archive: searched by author, title and series; each item's catalogue record kept (ia-metadata.json); the Archive's own text layer (_djvu.txt) kept as served and copied to text/; where several copies exist the one with the readable layer is carried (Fraktur tested as in EA-CORPORA-47), and a layer whose original language does not read is carried with a flag in its seat. Perseus: the TEI of Lycurgus at a pinned commit. No text corrected by hand; loci verified by substring after Unicode NFC normalization. Public-domain status checked against first publication (before 1931) and, where it is established, the editor's death; Sefaria's statements of licence are recorded verbatim. Items already seated are not seated again.",
+      "falsification_conditions": "A seat is falsified if its files do not verify against its MANIFEST.sha256 at the canonical URL; if a verified locus is absent from the text it names; if a title, version or volume is misattributed, misdated or assigned to the wrong edition; if a licence is misstated against its source's own statement; if a text seated as public domain is not; or if the four surfaces (seat, index, deposit, shelf) disagree.",
+      "root_axn": "AXN:0E39.DATASET",
+      "axn_schema_version": "v2",
+      "protocol_version": "alexanarch-deposit-protocol/v1",
+      "axn_canonical": "3e0c3e483ca06548be9efaa6f6051fe1aae08efc9c5ed700fe32d736d43898ce",
+      "clusters": [
+        "Instrumental",
+        "Celestial",
+        "Instrumental",
+        "Scriptural",
+        "Instrumental",
+        "Alchemical"
+      ],
+      "axn_reading": "Method -> Origin -> Method -> Text -> Method -> Transmutation",
+      "minted_at": "2026-12-16T19:42:07Z",
+      "status": "ACTIVE",
+      "status_authorial": "SELF_SERVE_MINTED",
+      "full_text_path": "/data/texts/AXN-0E39-text.md",
+      "wiki_article": "EA-CORPORA-48 is the forty-eighth seating of the Crimson Hexagonal Archive's originals shelf, prepared under Rebekah Cranes, the standing authority on the EA-CORPORA deposits, on 16 December 2026, during the drafting of The Circuit, Sparrow Wells's theory of Revelation performed in the assemblies. It seats thirty-six corpora in their original languages. Its Jewish literature shelf holds the Mishnah in the Vilna text and the Kaufmann manuscript, the Tosefta in the Vilna and Lieberman editions, the Babylonian Talmud with the minor tractates, the Jerusalem Talmud in Guggenheimer's text, the targums, the halakhic and aggadic midrashim with Midrash Rabbah and Eisenstein's Otzar Midrashim, and Sefer Yetzirah and Heikhalot Rabbati, all through Sefaria with each version's stated licence recorded. Its performance and ritual seats hold the church orders of Hauler and Funk, the Odes of Solomon, the Passion of Perpetua, the Ascension of Isaiah, Greek Enoch, Lycurgus's Against Leocrates, Petronius, Apuleius's Metamorphoses, Pitra's Romanos and the Christus patiens; and it seats primaries used in the archive's work since the previous seating without a seat: Field's Hexapla, Nauck's tragic fragments, Lachmann, Wilke and Holtzmann, Swete's Introduction, Patrologia Graeca 37, Augustine's letters 31–123, Aesop and Horner's Sahidic New Testament, with two research seats of 1 December numbered. What could not be seated is declared with its reason.",
+      "wiki_status": "in-session",
+      "entities": [
+        {
+          "subject": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both",
+          "predicate": "created_by",
+          "object": "Cranes, Rebekah",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both",
+          "predicate": "is_type",
+          "object": "Dataset",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both",
+          "predicate": "belongs_to_family",
+          "object": "DATASET",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both",
+          "predicate": "is_part_of",
+          "object": "Crimson Hexagonal Archive",
+          "type": "work",
+          "evidence_status": "observed"
+        },
+        {
+          "subject": "EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage — the Mishnah, the Tosefta, Both",
+          "predicate": "references",
+          "object": "Sparrow Wells",
+          "type": "heteronym",
+          "evidence_status": "observed"
+        }
+      ],
+      "entity_status": "provisional",
+      "defines_concepts": [],
+      "orcid": "0009-0000-1599-0703",
+      "version": "v1.0",
+      "keywords": [
+        "EA-CORPORA",
+        "originals shelf",
+        "The Circuit",
+        "communal dramaturgy",
+        "performance",
+        "ritual",
+        "Mishnah",
+        "Kaufmann manuscript",
+        "Tosefta",
+        "Babylonian Talmud",
+        "Jerusalem Talmud",
+        "minor tractates",
+        "Soferim",
+        "Avot de-Rabbi Natan",
+        "targum",
+        "Onkelos",
+        "Targum Jonathan",
+        "midrash",
+        "Mekhilta",
+        "Midrash Rabbah",
+        "Pirqe de-Rabbi Eliezer",
+        "Otzar Midrashim",
+        "Sefer Yetzirah",
+        "Heikhalot Rabbati",
+        "meturgeman",
+        "Alexandria synagogue",
+        "Hallel",
+        "church orders",
+        "Didascalia",
+        "Apostolic Constitutions",
+        "Apostolic Tradition",
+        "Odes of Solomon",
+        "Perpetua",
+        "Ascension of Isaiah",
+        "Enoch",
+        "Lycurgus",
+        "Panathenaia",
+        "rhapsodes",
+        "Homeristae",
+        "Isis",
+        "Romanos the Melode",
+        "Christus patiens",
+        "Hexapla",
+        "Horner",
+        "Sahidic"
+      ],
+      "related_identifiers_raw": "AXN deposit #1828 — EA-CORPORA-47: the forty-seventh seating, the preceding seating\nAXN deposit #1826 — EA-CORPORA-46: the second-custody corpus, with the Praeparatio evangelica (the Exagoge) and Pliny\nAXN deposit #1829 — Depart from Me: Lachmann, Wilke and Holtzmann read there\nAXN deposit #1830 — What If the Synoptic Problem Is Completely Made Up?: Megillah 9a cited there\nAXN deposit #1851 — Both Ways: Field's Hexapla and Luther's preface cited there\nAXN deposit #1853 — Erratum to the Test of the Spirits: Euripides' fragments named there",
+      "mint_source": {
+        "kind": "github_issue",
+        "issue_number": 0,
+        "repository": "leesharks000/alexanarch",
+        "minted_by_workflow": ".github/workflows/mint-axn.yml",
+        "minted_by_script": "scripts/mint_deposit.py",
+        "minted_via": "self_serve_validated_pr"
+      },
+      "body_status": {
+        "class": "full",
+        "lacuna": false,
+        "recovery_status": "COMPLETE",
+        "residual_chars": 72809,
+        "audited_at": "2026-12-16T19:42:07Z",
+        "audit_version": "mint-time-declaration"
+      },
+      "concepts_attested_none": true,
+      "lexical_attested_none": true,
+      "related_deposits": [
+        {
+          "deposit": 1828,
+          "relation": "EA-CORPORA-47: the forty-seventh seating, the preceding seating"
+        },
+        {
+          "deposit": 1826,
+          "relation": "EA-CORPORA-46: the second-custody corpus, with the Praeparatio evangelica (the Exagoge) and Pliny"
+        },
+        {
+          "deposit": 1829,
+          "relation": "Depart from Me: Lachmann, Wilke and Holtzmann read there"
+        },
+        {
+          "deposit": 1830,
+          "relation": "What If the Synoptic Problem Is Completely Made Up?: Megillah 9a cited there"
+        },
+        {
+          "deposit": 1851,
+          "relation": "Both Ways: Field's Hexapla and Luther's preface cited there"
+        },
+        {
+          "deposit": 1853,
+          "relation": "Erratum to the Test of the Spirits: Euripides' fragments named there"
+        }
+      ],
+      "references_concepts": [
+        "Dead Sea Scrolls",
+        "ShareAlike",
+        "The Assembly",
+        "Rebekah Cranes"
+      ],
+      "references_concept_count": 4,
+      "citations": [],
+      "wikidata_candidates": [],
+      "cha_cross_references": [],
+      "external_metadata_path": "/data/external-metadata/AXN-0E39.json",
+      "spxi_audit": {
+        "spxi_protocol": "v0.2",
+        "validated_at": "2026-12-16T19:44:28.076105+00:00",
+        "layers": {
+          "layer_1_inscription_anchors": {
+            "present": false,
+            "anchors_found": [],
+            "anchor_count": 0,
+            "orcid_in_body": false,
+            "creator_in_body": false,
+            "note": "Layer 1 present if at least 3 anchor types appear in body prose. Anchor types include ORCID, creator name, AXN string, hex identifier, sovereign_id, date, deposit number phrase, and authorial-position phrase."
+          },
+          "layer_2_micro_kernels": {
+            "present": false,
+            "fenced_json_blocks": 0,
+            "json_ld_context_markers": 0
+          },
+          "layer_3_content_hash": {
+            "present": true,
+            "canonical_hash": "80dc44d5dbf9e195118ab963260ed7b72e486e58b472c0753c4c8dd529e588ee",
             "hash_in_body": false,
             "note": "Hash is always registered by mint. hash_in_body true means the author inscribed a signature section."
           },
