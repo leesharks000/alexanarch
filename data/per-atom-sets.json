@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 645,
- "with_atom_set": 641,
+ "count": 646,
+ "with_atom_set": 642,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -207885,6 +207885,283 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-15",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-15"
+  },
+  {
+   "id": "TGT-dep-1856-the-circuit",
+   "name": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); performance anthropology of Revelation and the New Testament letters': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1856,
+     "title_quote": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Sparrow Wells",
+      "Wells, Sparrow"
+     ],
+     "reference": "Sparrow Wells",
+     "evidence": [
+      {
+       "record_quote": "Wells, Sparrow",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Circuit",
+      "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+      "EA-REVFIRST-CIRCUIT-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-16",
+      "16 December 2026",
+      "December 16, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-16",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The circuit loses its footing if the attested contexts it names are misread at their seats; if a quotation does not stand in the seat it cites; or if, under the same measure, the received picture's setting (communities hidden by persecution) is shown attested where the seats named in §10 show assemblies known to their neighbours. A pair reading fails if the instrument, rerun from the sealed script, does not give the ranks reported, or if the exchanges read do not stand in the texts as quoted.",
+     "evidence": [
+      {
+       "record_quote": "The circuit loses its footing if the attested contexts it names are misread at their seats; if a quotation does not stand in the seat it cites; or if, under the same measure, the received picture's setting (communities hidden by persecution) is shown attested",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); performance anthropology of Revelation and the New Testament letters",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); performance anthropology of Revelation and the New Testament letters",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It reads the contexts from the seated sources: Philo's Therapeutae, the Exagoge, the rhapsodes of the Hipparchus, the Mishnah's reader and translator and the Tosefta's synagogue of Alexandria, the Didache's road and test, Paul's meeting of turns.",
+     "evidence": [
+      {
+       "record_quote": "It reads the contexts from the seated sources: Philo's Therapeutae, the Exagoge, the rhapsodes of the Hipparchus, the Mishnah's reader and translator and the Tosefta's synagogue of Alexandria, the Didache's road and test, Paul's meeting of turns.",
+       "locus": "data/registry.json #1856"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1853",
+      "Erratum to the Test of the Spirits",
+      "#1854",
+      "Revelation Last",
+      "#1851",
+      "Both Ways",
+      "#1847",
+      "If Revelation First Is True",
+      "#1844",
+      "The Epistle of Philip",
+      "#1855",
+      "EA-CORPORA-48",
+      "#1826",
+      "EA-CORPORA-46",
+      "#1817",
+      "Secret Works II",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Erratum to the Test of the Spirits (#1853), Revelation Last (#1854), Both Ways (#1851), If Revelation First Is True (#1847), The Epistle of Philip (#1844), EA-CORPORA-48 (#1855), EA-CORPORA-46 (#1826), Secret Works II (#1817), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1853",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "#1854",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "#1851",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "#1847",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "#1844",
+       "locus": "data/registry.json #1856"
+      },
+      {
+       "record_quote": "#1855",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1856",
+      "AXN:0E3A",
+      "deposit 1856",
+      "0E3A"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1856"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1856 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-16",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-16"
   }
  ],
  "entity_pass": {
@@ -208646,6 +208923,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1854-revelation-last"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-16",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1856-the-circuit"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
