@@ -1,9 +1,9 @@
 {
  "_note": "EA-CORPORA-01 — the seated primary source corpora. Each seat is a directory under data/corpora/ holding as-fetched originals, flat ref-tagged normalized text, a commit-pinned source.json, and a SHA-256 manifest. INDEX COMPLETENESS (2026-08-28): this index had drifted to 17 of 39 seats — the second and third seatings never reached it. It is now complete against data/corpora/ and gated by scripts/seat_corpus_postflight.py, which fails when any of the four surfaces of a seat disagree: the seat directory, this index, a seating deposit, and the rendered card at traininglayerliterature.org/originals/<name>/.",
  "_source": "https://www.alexanarch.org/api/corpora.json",
- "_generated": "2026-12-03T22:40:54.488488Z",
- "seats": 451,
- "lines_total": 26141902,
+ "_generated": "2026-12-16T19:37:00.441706Z",
+ "seats": 487,
+ "lines_total": 27637087,
  "principle": "Originals wherever they exist. Where only a translation is available the seat is not taken; where a licence cannot be verified at the file the seat is not taken. Absences are declared, dated and reasoned.",
  "corpora": [
   {
@@ -51612,7 +51612,1680 @@
    "scope": "The Evening Light and Church of God Evangel, later the Church of God Evangel (Cleveland, Tennessee), the weekly: every issue of 1910–1922 the Archive holds (none for 1911–13). 1923–30 is not carried: the editors after Tomlinson's removal in 1923 are not established",
    "data": "https://www.alexanarch.org/data/corpora/church-of-god-evangel-1910-1922/",
    "axn": "AXN:0DCF.ORIGINAL.⭐🌲🝊🖊️⏩🔧"
+  },
+  {
+   "seat": "EA-CORPORA-48/01",
+   "corpus": "mishnah-vilna-1913",
+   "edition": "Mishnah, ed. Romm, Vilna 1913",
+   "license": {
+    "payload": "Mishnah, ed. Romm, Vilna 1913: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001741739) [63 titles]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Peah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Demai?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Terumot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Challah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Orlah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Eruvin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Pesachim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yevamot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Ketubot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sotah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Eduyot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Pirkei_Avot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Horayot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Zevachim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Menachot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bekhorot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tamid?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Middot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Parah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Zavim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tevul_Yom?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yadayim?version=hebrew|Mishnah, ed. Romm, Vilna 1913",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin?version=hebrew|Mishnah, ed. Romm, Vilna 1913"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 4187,
+   "verified_loci": [
+    "Megillah 4:4, the reader and the translator, one verse at a time — 'לא יקרא למתורגמן יותר מפסוק אחד' (text/mishnah-megillah--mishnah-ed-romm-vilna-19.txt)",
+    "Sukkah 3:10, the Hallel answered after the reader — 'עונה אחריו. הללויה' (text/mishnah-sukkah--mishnah-ed-romm-vilna-19.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Mishnah, the sixty-three tractates, in the text of the Romm edition (Vilna, 1913), as Sefaria serves it: with Megillah 4 (the reader and the translator) and Sukkah 3–5 (the Hallel answered, the water-drawing)",
+   "data": "https://www.alexanarch.org/data/corpora/mishnah-vilna-1913/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/02",
+   "corpus": "mishnah-kaufmann",
+   "edition": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+   "license": {
+    "payload": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri: PD, as Sefaria states the version (source: https://archive.org/details/MishnaCorrectedKaufman00WHOLE) [61 titles]; Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri: unknown, as Sefaria states the version (source: https://archive.org/details/MishnaCorrectedKaufman00WHOLE) [1 title]. Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Peah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Demai?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Terumot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Challah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Orlah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Eruvin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Pesachim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yevamot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Ketubot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sotah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Eduyot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Horayot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Zevachim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Menachot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Bekhorot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tamid?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Middot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Parah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Zavim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Tevul_Yom?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Yadayim?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+     "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin?version=hebrew|Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 4084,
+   "verified_loci": [
+    "Megillah 4:4, the translator — 'לֹא יִקְרֵא לַתָּרְגְּמָן יוֹתֵר מִפָּסוּק אֶחָד' (text/mishnah-megillah--mishnah-based-on-the-kau.txt)",
+    "Sukkah 3:10, the Hallel answered — 'וְהוּא עוֹנֶה אַחֲרֵיהֶם מַה שֶּׁהֵן אוֹמְרִים' (text/mishnah-sukkah--mishnah-based-on-the-kau.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Mishnah in the text of the Kaufmann manuscript (Budapest, Kaufmann A 50), edited by Dan Be'eri, as Sefaria serves it: the witness beside the printed text",
+   "data": "https://www.alexanarch.org/data/corpora/mishnah-kaufmann/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/03",
+   "corpus": "tosefta-vilna",
+   "edition": "Tosefta B'rachot; Tosefta Pei'ah - Machon Mamre; Tosefta Dem'ai; Tosefta Terumot; Tosefta Shvi'it; Tosefta Kilayim; Tosefta Maasrot; Tosefta Maaser Sheini; Tosefta Orlah; Tosefta Challah; Tosefta Bikkurim; Tosefta Shabbat; Tosefta Eruvin; Tosefta Pesachim; Tosefta Shekalim; Tosefta Yoma; Tosefta Sukkah; Tosefta - Machon Mamre; Tosefta Rosh Hashanah  -- Machon Mamre; Tosefta Ta'anit -- Machon Mamre; Tosefta Megillah - Machon Mamre; Tosefta Moed Katan - Machon Mamre; Tosefta Chagigah - Machon Mamre; Tosefta Yevamot -- Machon Mamre; Tosefta Ketuvot -- Machon Mamre; Tosefta Nedarim - Machon Mamre; Tosefta Nazir - Machon Mamre; Tosefta Sota - Machon Mamre; Tosefta Gittin - Machon Mamre; Tosefta Kidushin - Machon Mamre; Tosefta Bava Kamma - Machon Mamre; Tosefta Bava Metziah - Machon Mamre; Tosefta Bava Batra - Machon Mamre; Tosefta Sanhedrin - Machon Mamre; Tosefta Makkot - Machon Mamre; Tosefta Shevuot - Machon Mamre; Tosefta Eduyot - Machon Mamre; Tosefta Avodah Zarah - Machon Mamre; Tosefta Horayot - Machon Mamre; Tosefta Zevachim - Machon Mamre; Tosefta Chullin - Machon Mamre; Tosefta Menahot - Machon Mamre; Tosefta Bekhorot - Machon Mamre; Tosefta Arakhin - Machon Mamre; Tosefta Temurah - Machon Mamre; Tosefta Meilah; Tosefta Keritot - Machon Mamre; Tosefta Keilim Kamma - Machon Mamre; Tosefta Keilim Metsia - Machon Mamre; Tosefta Keilim Batra - Machon Mamre; Tosefta Ohalot - Machon Mamre; Tosefta Negaim - Machon Mamre; Tosefta Parah - Machon Mamre; Tosefta Niddah - Machon Mamre; Tosefta Mikvaot - Machon Mamre; Tosefta Tohorot - Machon Mamre; Tosefta Makhshirin - Machon Mamre; Tosefta Zavim - Machon Mamre; Tosefta Yadayim -  Machon Mamre; Tosefta Tevul Yom - Machon Mamre; Tosefta Uktsin - Machon Mamre",
+   "license": {
+    "payload": "Tosefta B'rachot: Public Domain, as Sefaria states the version (source: http://mechon-mamre.org/b/f/f11.htm) [1 title]; Tosefta Pei'ah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f12.htm) [1 title]; Tosefta Dem'ai: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f13.htm) [1 title]; Tosefta Terumot: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f16.htm) [1 title]; Tosefta Shvi'it: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f15.htm) [1 title]; Tosefta Kilayim: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f14.htm) [1 title]; Tosefta Maasrot: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f17.htm) [1 title]; Tosefta Maaser Sheini: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f18.htm) [1 title]; Tosefta Orlah: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f1a.htm) [1 title]; Tosefta Challah: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f19.htm) [1 title]; Tosefta Bikkurim: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f1b.htm) [1 title]; Tosefta Shabbat: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f21.htm) [1 title]; Tosefta Eruvin: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f22.htm) [1 title]; Tosefta Pesachim: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f23.htm) [1 title]; Tosefta Shekalim: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f24.htm) [1 title]; Tosefta Yoma: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f25.htm) [1 title]; Tosefta Sukkah: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f26.htm) [1 title]; Tosefta - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f27.htm) [1 title]; Tosefta Rosh Hashanah  -- Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f28.htm) [1 title]; Tosefta Ta'anit -- Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f29.htm) [1 title]; Tosefta Megillah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f0.htm) [1 title]; Tosefta Moed Katan - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f2b.htm) [1 title]; Tosefta Chagigah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f2c.htm) [1 title]; Tosefta Yevamot -- Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f31.htm) [1 title]; Tosefta Ketuvot -- Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f32.htm) [1 title]; Tosefta Nedarim - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f33.htm) [1 title]; Tosefta Nazir - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f34.htm) [1 title]; Tosefta Sota - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f35.htm) [1 title]; Tosefta Gittin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f36.htm) [1 title]; Tosefta Kidushin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f37.htm) [1 title]; Tosefta Bava Kamma - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f41.htm) [1 title]; Tosefta Bava Metziah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f42.htm) [1 title]; Tosefta Bava Batra - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f43.htm) [1 title]; Tosefta Sanhedrin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f44.htm) [1 title]; Tosefta Makkot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f45.htm) [1 title]; Tosefta Shevuot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f46.htm) [1 title]; Tosefta Eduyot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f47.htm) [1 title]; Tosefta Avodah Zarah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f48.htm) [1 title]; Tosefta Horayot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f49.htm) [1 title]; Tosefta Zevachim - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f51.htm) [1 title]; Tosefta Chullin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f53.htm) [1 title]; Tosefta Menahot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f52.htm) [1 title]; Tosefta Bekhorot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f54.htm) [1 title]; Tosefta Arakhin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f55.htm) [1 title]; Tosefta Temurah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f56.htm) [1 title]; Tosefta Meilah: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f58.htm) [1 title]; Tosefta Keritot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f57.htm) [1 title]; Tosefta Keilim Kamma - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f61.htm) [1 title]; Tosefta Keilim Metsia - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f61.htm) [1 title]; Tosefta Keilim Batra - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f61.htm) [1 title]; Tosefta Ohalot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f62.htm) [1 title]; Tosefta Negaim - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f63.htm) [1 title]; Tosefta Parah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f64.htm) [1 title]; Tosefta Niddah - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f67.htm) [1 title]; Tosefta Mikvaot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f66.htm) [1 title]; Tosefta Tohorot - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f65.htm) [1 title]; Tosefta Makhshirin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f68.htm) [1 title]; Tosefta Zavim - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f69.htm) [1 title]; Tosefta Yadayim -  Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f6b.htm) [1 title]; Tosefta Tevul Yom - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f6a.htm) [1 title]; Tosefta Uktsin - Machon Mamre: Public Domain, as Sefaria states the version (source: http://www.mechon-mamre.org/b/f/f6c.htm) [1 title]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Berakhot?version=hebrew|Tosefta B'rachot",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Peah?version=hebrew|Tosefta Pei'ah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Demai?version=hebrew|Tosefta Dem'ai",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Terumot?version=hebrew|Tosefta Terumot",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sheviit?version=hebrew|Tosefta Shvi'it",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kilayim?version=hebrew|Tosefta Kilayim",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Maasrot?version=hebrew|Tosefta Maasrot",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Maaser_Sheni?version=hebrew|Tosefta Maaser Sheini",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Orlah?version=hebrew|Tosefta Orlah",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Challah?version=hebrew|Tosefta Challah",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bikkurim?version=hebrew|Tosefta Bikkurim",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Shabbat?version=hebrew|Tosefta Shabbat",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Eruvin?version=hebrew|Tosefta Eruvin",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Pesachim?version=hebrew|Tosefta Pesachim",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Shekalim?version=hebrew|Tosefta Shekalim",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Yoma?version=hebrew|Tosefta Yoma",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sukkah?version=hebrew|Tosefta Sukkah",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Beitzah?version=hebrew|Tosefta - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Rosh_Hashanah?version=hebrew|Tosefta Rosh Hashanah  -- Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Ta'anit?version=hebrew|Tosefta Ta'anit -- Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Megillah?version=hebrew|Tosefta Megillah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Moed_Katan?version=hebrew|Tosefta Moed Katan - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Chagigah?version=hebrew|Tosefta Chagigah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Yevamot?version=hebrew|Tosefta Yevamot -- Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Ketubot?version=hebrew|Tosefta Ketuvot -- Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Nedarim?version=hebrew|Tosefta Nedarim - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Nazir?version=hebrew|Tosefta Nazir - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sotah?version=hebrew|Tosefta Sota - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Gittin?version=hebrew|Tosefta Gittin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kiddushin?version=hebrew|Tosefta Kidushin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Kamma?version=hebrew|Tosefta Bava Kamma - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Metzia?version=hebrew|Tosefta Bava Metziah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Batra?version=hebrew|Tosefta Bava Batra - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sanhedrin?version=hebrew|Tosefta Sanhedrin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Makkot?version=hebrew|Tosefta Makkot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Shevuot?version=hebrew|Tosefta Shevuot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Eduyot?version=hebrew|Tosefta Eduyot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Avodah_Zarah?version=hebrew|Tosefta Avodah Zarah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Horayot?version=hebrew|Tosefta Horayot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Zevachim?version=hebrew|Tosefta Zevachim - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Chullin?version=hebrew|Tosefta Chullin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Menachot?version=hebrew|Tosefta Menahot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bekhorot?version=hebrew|Tosefta Bekhorot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Arakhin?version=hebrew|Tosefta Arakhin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Temurah?version=hebrew|Tosefta Temurah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Meilah?version=hebrew|Tosefta Meilah",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Keritot?version=hebrew|Tosefta Keritot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kelim_Kamma?version=hebrew|Tosefta Keilim Kamma - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kelim_Metzia?version=hebrew|Tosefta Keilim Metsia - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kelim_Batra?version=hebrew|Tosefta Keilim Batra - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Oholot?version=hebrew|Tosefta Ohalot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Negaim?version=hebrew|Tosefta Negaim - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Parah?version=hebrew|Tosefta Parah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Niddah?version=hebrew|Tosefta Niddah - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Mikvaot?version=hebrew|Tosefta Mikvaot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Tahorot?version=hebrew|Tosefta Tohorot - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Makhshirin?version=hebrew|Tosefta Makhshirin - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Zavim?version=hebrew|Tosefta Zavim - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Yadayim?version=hebrew|Tosefta Yadayim -  Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Tevul_Yom?version=hebrew|Tosefta Tevul Yom - Machon Mamre",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Oktsin?version=hebrew|Tosefta Uktsin - Machon Mamre"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 4062,
+   "verified_loci": [
+    "Sukkah 4, Alexandria: the scarf waved and the Amen answered — 'והלה מניף בסודרין והיו עונין אמן על כל ברכה וברכה' (text/tosefta-sukkah.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Tosefta in the Vilna edition, the six orders, as Sefaria serves it: with Sukkah 4 (the great synagogue of Alexandria, the scarf waved for the Amen, the assembly seated by trade)",
+   "data": "https://www.alexanarch.org/data/corpora/tosefta-vilna/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/04",
+   "corpus": "tosefta-lieberman",
+   "edition": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+   "license": {
+    "payload": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001: CC-BY, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001234517/NLI) [33 titles]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Berakhot_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Peah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Demai_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Terumot_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sheviit_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kilayim_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Maasrot_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Maaser_Sheni_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Orlah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Challah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bikkurim_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Shabbat_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Eruvin_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Pesachim_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Shekalim_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Yoma_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sukkah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Beitzah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Rosh_Hashanah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Taanit_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Megillah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Moed_Katan_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Chagigah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Yevamot_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Ketubot_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Nedarim_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Nazir_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Sotah_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Gittin_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Kiddushin_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Kamma_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Metzia_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+     "https://www.sefaria.org/api/v3/texts/Tosefta_Bava_Batra_(Lieberman)?version=hebrew|The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 3566,
+   "verified_loci": [
+    "Sukkah 4, Alexandria: the scarf and the Amen — 'והלה מניף בסודרין, והן עונין אמן על כל ברכה וברכה' (text/tosefta-sukkah-lieberman.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Tosefta in Lieberman's edition, Zeraim, Moed, Nashim and the Bavot, as Sefaria serves it",
+   "data": "https://www.alexanarch.org/data/corpora/tosefta-lieberman/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/05",
+   "corpus": "talmud-bavli-wikisource",
+   "edition": "Wikisource Talmud Bavli",
+   "license": {
+    "payload": "Wikisource Talmud Bavli: CC-BY-SA, as Sefaria states the version (source: http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99) [37 titles]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Berakhot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Shabbat?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Eruvin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Pesachim?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Rosh_Hashanah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Yoma?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Sukkah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Beitzah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Taanit?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Megillah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Moed_Katan?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Chagigah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Yevamot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Ketubot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Nedarim?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Nazir?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Sotah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Gittin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Kiddushin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Bava_Kamma?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Bava_Metzia?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Bava_Batra?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Sanhedrin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Makkot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Shevuot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Avodah_Zarah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Horayot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Zevachim?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Menachot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Chullin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Bekhorot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Arakhin?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Temurah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Keritot?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Meilah?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Tamid?version=hebrew|Wikisource Talmud Bavli",
+     "https://www.sefaria.org/api/v3/texts/Niddah?version=hebrew|Wikisource Talmud Bavli"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 81793,
+   "verified_loci": [
+    "Megillah 9a, the seventy-two elders in seventy-two rooms — 'שכינס שבעים ושנים זקנים והכניסן בשבעים ושנים בתים' (text/megillah.txt)",
+    "Sukkah 51b, the diplostoon of Alexandria — 'מי שלא ראה דיופלוסטון של אלכסנדריא של מצרים' (text/sukkah.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Babylonian Talmud, the thirty-seven tractates with gemara, in the Wikisource text as Sefaria serves it: the harvest the route seat (EA-CORPORA-02/16) queued, with Megillah 9a (the seventy-two elders) and Sukkah 51b (the basilica of Alexandria)",
+   "data": "https://www.alexanarch.org/data/corpora/talmud-bavli-wikisource/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/06",
+   "corpus": "talmud-bavli-minor-tractates",
+   "edition": "Talmud Bavli, Vilna 1883 ed.; Vienna, 1887",
+   "license": {
+    "payload": "Talmud Bavli, Vilna 1883 ed.: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001300957) [14 titles]; Vienna, 1887: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001063945/NLI) [1 title]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Avot_DeRabbi_Natan?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Avot_DeRabbi_Natan,_Recension_B?version=hebrew|Vienna, 1887",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Avadim?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Derekh_Eretz_Rabbah?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Derekh_Eretz_Zuta?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Gerim?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Kallah?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Kallah_Rabbati?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Kutim?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Mezuzah?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Sefer_Torah?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Semachot?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Soferim?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Tefillin?version=hebrew|Talmud Bavli, Vilna 1883 ed.",
+     "https://www.sefaria.org/api/v3/texts/Tractate_Tzitzit?version=hebrew|Talmud Bavli, Vilna 1883 ed."
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 1914,
+   "verified_loci": [
+    "Soferim 1:1, the writing of the scroll — 'אין כותבין ספרים לא על עורות בהמה טמאה' (text/tractate-soferim.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The minor tractates printed with the Babylonian Talmud (Vilna, 1883), with Avot de-Rabbi Natan in both recensions and Soferim (the reading of scripture in the assembly)",
+   "data": "https://www.alexanarch.org/data/corpora/talmud-bavli-minor-tractates/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/07",
+   "corpus": "talmud-yerushalmi-guggenheimer",
+   "edition": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+   "license": {
+    "payload": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015: CC-BY, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001901012/NLI) [39 titles]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Berakhot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Peah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Demai?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Kilayim?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Sheviit?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Terumot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Maasrot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Maaser_Sheni?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Challah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Orlah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Bikkurim?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Shabbat?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Eruvin?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Pesachim?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Yoma?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Shekalim?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Sukkah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Rosh_Hashanah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Beitzah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Taanit?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Megillah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Chagigah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Moed_Katan?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Yevamot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Sotah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Ketubot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Nedarim?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Nazir?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Gittin?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Kiddushin?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Bava_Kamma?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Bava_Metzia?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Bava_Batra?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Sanhedrin?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Shevuot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Avodah_Zarah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Makkot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Horayot?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+     "https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Niddah?version=hebrew|The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 12246,
+   "verified_loci": [
+    "Berakhot 5:3, two may not read while one translates — 'לֹא יְהוּ שְׁנַיִם קוֹרִין בַּתּוֹרָה וְאֶחָד מְתַרְגֵּם' (text/jerusalem-talmud-berakhot.txt, text/jerusalem-talmud-megillah.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Jerusalem Talmud, the thirty-nine tractates, in Guggenheimer's text (Berlin, 1999–2015) as Sefaria serves it under CC-BY, with Megillah 4 (the translator beside the reader)",
+   "data": "https://www.alexanarch.org/data/corpora/talmud-yerushalmi-guggenheimer/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/08",
+   "corpus": "targum-onkelos",
+   "edition": "Targum Onkelos, vocalized according to the Yemenite Taj ; Targum Onkelos, vocalized according to the Yemenite Taj",
+   "license": {
+    "payload": "Targum Onkelos, vocalized according to the Yemenite Taj : CC-BY-SA, as Sefaria states the version (source: http://https//he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%90%D7%95%D7%A0%D7%A7%D7%9C%D7%95%D7%A1) [1 title]; Targum Onkelos, vocalized according to the Yemenite Taj: CC-BY-SA, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%90%D7%95%D7%A0%D7%A7%D7%9C%D7%95%D7%A1) [4 titles]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Onkelos_Genesis?version=hebrew|Targum Onkelos, vocalized according to the Yemenite Taj ",
+     "https://www.sefaria.org/api/v3/texts/Onkelos_Exodus?version=hebrew|Targum Onkelos, vocalized according to the Yemenite Taj",
+     "https://www.sefaria.org/api/v3/texts/Onkelos_Leviticus?version=hebrew|Targum Onkelos, vocalized according to the Yemenite Taj",
+     "https://www.sefaria.org/api/v3/texts/Onkelos_Numbers?version=hebrew|Targum Onkelos, vocalized according to the Yemenite Taj",
+     "https://www.sefaria.org/api/v3/texts/Onkelos_Deuteronomy?version=hebrew|Targum Onkelos, vocalized according to the Yemenite Taj"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "arc",
+   "lines": 5846,
+   "verified_loci": [
+    "Genesis 1:1 — 'בְּקַדְמִין בְּרָא יְיָ יָת שְׁמַיָּא וְיָת אַרְעָא' (text/onkelos-genesis.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "Targum Onkelos to the five books, vocalized after the Yemenite Taj, as Sefaria serves it",
+   "data": "https://www.alexanarch.org/data/corpora/targum-onkelos/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/09",
+   "corpus": "targum-jonathan-prophets",
+   "edition": "Mikraot Gedolot",
+   "license": {
+    "payload": "Mikraot Gedolot: Public Domain, as Sefaria states the version (source: https://www.sefaria.org) [20 titles]; Mikraot Gedolot: Public Domain, as Sefaria states the version (source: Mikraot Gedolot) [1 title]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Joshua?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Judges?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_I_Samuel?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_II_Samuel?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_I_Kings?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_II_Kings?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Isaiah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Jeremiah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Ezekiel?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Hosea?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Joel?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Amos?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Obadiah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Jonah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Micah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Nahum?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Habakkuk?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Zephaniah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Haggai?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Zechariah?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Malachi?version=hebrew|Mikraot Gedolot"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "arc",
+   "lines": 9296,
+   "verified_loci": [
+    "Isaiah 52:13, my servant the Messiah — 'הָא יַצְלַח עַבְדִי מְשִׁיחָא' (text/targum-jonathan-on-isaiah.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "Targum Jonathan to the Prophets, the Former and the Latter, in the Mikraot Gedolot text as Sefaria serves it",
+   "data": "https://www.alexanarch.org/data/corpora/targum-jonathan-prophets/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/10",
+   "corpus": "targum-pseudo-jonathan-jerusalem",
+   "edition": "Targum Jerusalem on Torah; Wikisource Aramaic Targum to Chronicles; Targum Jonathan on Genesis; Targum Jonathan on Exodus; Targum Jonathan on Leviticus; Targum Jonathan on Numbers; Targum Jonathan on Deuteronomy",
+   "license": {
+    "payload": "Targum Jerusalem on Torah: Public Domain, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99_(%D7%A7%D7%98%D7%A2%D7%99%D7%9D)_%D7%9C%D7%AA%D7%95%D7%A8%D7%94) [1 title]; Wikisource Aramaic Targum to Chronicles: Public Domain, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%93%D7%91%D7%A8%D7%99_%D7%94%D7%99%D7%9E%D7%99%D7%9D) [2 titles]; Targum Jonathan on Genesis: Public Domain, as Sefaria states the version (source: http://toratemetfreeware.com/) [1 title]; Targum Jonathan on Exodus: Public Domain, as Sefaria states the version (source: http://toratemetfreeware.com/) [1 title]; Targum Jonathan on Leviticus: Public Domain, as Sefaria states the version (source: http://toratemetfreeware.com/) [1 title]; Targum Jonathan on Numbers: Public Domain, as Sefaria states the version (source: http://toratemetfreeware.com/) [1 title]; Targum Jonathan on Deuteronomy: Public Domain, as Sefaria states the version (source: http://toratemetfreeware.com/) [1 title]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Targum_Jerusalem?version=hebrew|Targum Jerusalem on Torah",
+     "https://www.sefaria.org/api/v3/texts/Targum_of_I_Chronicles?version=hebrew|Wikisource Aramaic Targum to Chronicles",
+     "https://www.sefaria.org/api/v3/texts/Targum_of_II_Chronicles?version=hebrew|Wikisource Aramaic Targum to Chronicles",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Genesis?version=hebrew|Targum Jonathan on Genesis",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Exodus?version=hebrew|Targum Jonathan on Exodus",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Leviticus?version=hebrew|Targum Jonathan on Leviticus",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Numbers?version=hebrew|Targum Jonathan on Numbers",
+     "https://www.sefaria.org/api/v3/texts/Targum_Jonathan_on_Deuteronomy?version=hebrew|Targum Jonathan on Deuteronomy"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "arc",
+   "lines": 8471,
+   "verified_loci": [
+    "Jerusalem Targum, Genesis 1:27, the Memra creates — 'וּבְרָא מֵימְרָא דַיְיָ יַת אָדָם' (text/targum-jerusalem.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The Palestinian targums to the Torah: Targum Jonathan (Pseudo-Jonathan) to the five books, and the Jerusalem Targum (the Fragment Targum), as Sefaria serves them",
+   "data": "https://www.alexanarch.org/data/corpora/targum-pseudo-jonathan-jerusalem/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/11",
+   "corpus": "targum-writings",
+   "edition": "Mikraot Gedolot; Berlin, 1898; Wikisource Aramaic Targum to Chronicles",
+   "license": {
+    "payload": "Mikraot Gedolot: Public Domain, as Sefaria states the version (source: https://www.sefaria.org) [8 titles]; Berlin, 1898: unknown, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%A9%D7%A0%D7%99_%D7%A2%D7%9C_%D7%90%D7%A1%D7%AA%D7%A8) [1 title]; Wikisource Aramaic Targum to Chronicles: Public Domain, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%93%D7%91%D7%A8%D7%99_%D7%94%D7%99%D7%9E%D7%99%D7%9D) [2 titles]. Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Psalms?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Proverbs?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Job?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Song_of_Songs?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Ruth?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Lamentations?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Ecclesiastes?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Aramaic_Targum_to_Esther?version=hebrew|Mikraot Gedolot",
+     "https://www.sefaria.org/api/v3/texts/Targum_Sheni_on_Esther?version=hebrew|Berlin, 1898",
+     "https://www.sefaria.org/api/v3/texts/Targum_of_I_Chronicles?version=hebrew|Wikisource Aramaic Targum to Chronicles",
+     "https://www.sefaria.org/api/v3/texts/Targum_of_II_Chronicles?version=hebrew|Wikisource Aramaic Targum to Chronicles"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "arc",
+   "lines": 7323,
+   "verified_loci": [
+    "Targum Sheni to Esther, by the Memra he created the firmament — 'במימרא ברא רקיעא' (text/targum-sheni-on-esther.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The targums to the Writings: Psalms, Proverbs, Job, the five scrolls, Chronicles, and the Second Targum to Esther, as Sefaria serves them",
+   "data": "https://www.alexanarch.org/data/corpora/targum-writings/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/12",
+   "corpus": "midrash-halakhah",
+   "edition": "Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905; Beeri Edition, Koren, Jerusalem, 2019; Venice 1545; Wikisource; Leipzig, 1917; Sefaria Vocalized Edition; Berlin, 1908",
+   "license": {
+    "payload": "Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH002001678) [1 title]; Beeri Edition, Koren, Jerusalem, 2019: CC-BY-NC, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH005271179/NLI) [1 title]; Venice 1545: unknown, as Sefaria states the version (source: http://he.wikisource.org/wiki/%D7%A1%D7%A4%D7%A8%D7%90) [1 title]; Wikisource: CC-BY-SA, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%A1%D7%A4%D7%A8%D7%99) [1 title]; Leipzig, 1917: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001197571/NLI) [1 title]; Sefaria Vocalized Edition: CC0, as Sefaria states the version (source: https://www.sefaria.org/) [1 title]; Berlin, 1908: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001738025/NLI) [1 title]. The NC versions are redistributed under their own non-commercial terms, attributed; the payload/record split is carried as for the DSS (EA-CORPORA-02/01) and the Talmud route seat (02/16). Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Mekhilta_DeRabbi_Shimon_Ben_Yochai?version=hebrew|Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905",
+     "https://www.sefaria.org/api/v3/texts/Mekhilta_DeRabbi_Yishmael?version=hebrew|Beeri Edition, Koren, Jerusalem, 2019",
+     "https://www.sefaria.org/api/v3/texts/Sifra?version=hebrew|Venice 1545",
+     "https://www.sefaria.org/api/v3/texts/Sifrei_Bamidbar?version=hebrew|Wikisource",
+     "https://www.sefaria.org/api/v3/texts/Sifrei_Zuta?version=hebrew|Leipzig, 1917",
+     "https://www.sefaria.org/api/v3/texts/Sifrei_Devarim?version=hebrew|Sefaria Vocalized Edition",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Tannaim_on_Deuteronomy?version=hebrew|Berlin, 1908"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 12529,
+   "verified_loci": [
+    "Mekhilta of R. Simeon ben Yohai, ויהי בשלח — 'ויהי בשלח פרעה אין שילוח אלא לווי' (text/mekhilta-derabbi-shimon-ben-yochai.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The halakhic midrashim: the Mekhilta of Rabbi Ishmael and of Rabbi Simeon ben Yohai, the Sifra, the Sifre to Numbers and to Deuteronomy, Sifre Zuta, Midrash Tannaim, as Sefaria serves them",
+   "data": "https://www.alexanarch.org/data/corpora/midrash-halakhah/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/13",
+   "corpus": "midrash-rabbah",
+   "edition": "Daat Bereshit Rabbah; Midrash Rabbah -- TE",
+   "license": {
+    "payload": "Daat Bereshit Rabbah: Public Domain, as Sefaria states the version (source: http://www.daat.ac.il/daat/tanach/raba1/1.htm) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01634.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01635.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01636.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01637.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01638.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01639.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01642.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01641.html) [1 title]; Midrash Rabbah -- TE: CC-BY-NC, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/f_01640.html) [1 title]. The NC versions are redistributed under their own non-commercial terms, attributed; the payload/record split is carried as for the DSS (EA-CORPORA-02/01) and the Talmud route seat (02/16). The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Bereshit_Rabbah?version=hebrew|Daat Bereshit Rabbah",
+     "https://www.sefaria.org/api/v3/texts/Shemot_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Vayikra_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Bamidbar_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Devarim_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Shir_HaShirim_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Ruth_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Esther_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Kohelet_Rabbah?version=hebrew|Midrash Rabbah -- TE",
+     "https://www.sefaria.org/api/v3/texts/Eikhah_Rabbah?version=hebrew|Midrash Rabbah -- TE"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 3180,
+   "verified_loci": [
+    "Bamidbar Rabbah, darkness upon the deep — 'וְחשֶׁךְ עַל פְּנֵי תְהוֹם' (text/shemot-rabbah.txt, text/vayikra-rabbah.txt, text/bamidbar-rabbah.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "Midrash Rabbah, the ten: Bereshit, Shemot, Vayikra, Bamidbar, Devarim Rabbah and the five scrolls, as Sefaria serves them (Eikhah Rabbah on the destruction)",
+   "data": "https://www.alexanarch.org/data/corpora/midrash-rabbah/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/14",
+   "corpus": "midrash-aggadah",
+   "edition": "Krakow, 1903; Jerusalem, 1940; Midrash Aggadah, ed. Buber, Vienna, 1894.; מדרש משלי - שלמה באבער; Sechel Tob, Berlin 1900-1901; Krakow, 1893; Midrash Tanchuma -- Torat Emet; Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885; OYW; Yalkut Talmud Torah. Cincinnati, 1940; New York, 1934; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition; Seder Olam, Warsaw 1904; Seder Olam Zuta, Rabbi M. Grossberg. London, 1910; Vilna, 1886; OYW (segmentation according to Warsaw 1880); Tanna deBei Eliyahu Zuta; the Open Siddur Project - Aramaic",
+   "license": {
+    "payload": "Krakow, 1903: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001779928/NLI) [1 title]; Jerusalem, 1940: unknown, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001986846/NLI) [1 title]; Midrash Aggadah, ed. Buber, Vienna, 1894.: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001323847) [1 title]; מדרש משלי - שלמה באבער: unknown, as Sefaria states the version (source: https://he.wikisource.org/wiki/%D7%9E%D7%93%D7%A8%D7%A9_%D7%9E%D7%A9%D7%9C%D7%99_(%D7%91%D7%95%D7%91%D7%A8)) [1 title]; Sechel Tob, Berlin 1900-1901: Public Domain, as Sefaria states the version (source: https://beta.nli.org.il/he/books/NNL_ALEPH001725650/NLI) [1 title]; Krakow, 1893: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001987598/NLI) [1 title]; Midrash Tanchuma -- Torat Emet: Public Domain, as Sefaria states the version (source: http://www.toratemetfreeware.com/online/a_root.html) [1 title]; Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001987633) [1 title]; OYW: Public Domain, as Sefaria states the version (source: http://mobile.tora.ws/) [2 titles]; Yalkut Talmud Torah. Cincinnati, 1940: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/en/books/NNL_ALEPH001264247/NLI) [1 title]; New York, 1934: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001987876/NLI) [1 title]; Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987: CC-BY, as Sefaria states the version (source: https://beta.nli.org.il/he/books/NNL_ALEPH002042999/NLI) [1 title]; Pirke DeRabbi Eliezer, Sefaria Vocalized Edition: Public Domain, as Sefaria states the version (source: http://sefaria.org.il) [1 title]; Seder Olam, Warsaw 1904: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001364770) [1 title]; Seder Olam Zuta, Rabbi M. Grossberg. London, 1910: Public Domain, as Sefaria states the version (source: https://beta.nli.org.il/he/books/NNL_ALEPH002021777/NLI) [1 title]; Vilna, 1886: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001838260/NLI) [1 title]; OYW (segmentation according to Warsaw 1880): Public Domain, as Sefaria states the version (source: http://mobile.tora.ws/) [1 title]; Tanna deBei Eliyahu Zuta: Public Domain, as Sefaria states the version (source: http://www.daat.ac.il) [1 title]; the Open Siddur Project - Aramaic: unknown, as Sefaria states the version (source: http://opensiddur.org/special-days/commemorative-days/hanukah/megillat-antiokhus/) [1 title]. Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Aggadat_Bereshit?version=hebrew|Krakow, 1903",
+     "https://www.sefaria.org/api/v3/texts/Bereshit_Rabbati?version=hebrew|Jerusalem, 1940",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Aggadah?version=hebrew|Midrash Aggadah, ed. Buber, Vienna, 1894.",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Mishlei?version=hebrew|מדרש משלי - שלמה באבער",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Sekhel_Tov?version=hebrew|Sechel Tob, Berlin 1900-1901",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Shmuel?version=hebrew|Krakow, 1893",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Tanchuma?version=hebrew|Midrash Tanchuma -- Torat Emet",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Tanchuma_Buber?version=hebrew|Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Tehillim?version=hebrew|OYW",
+     "https://www.sefaria.org/api/v3/texts/Midrash_Yelamdenu,_Selections_from_Yalkut_Talmud_Torah?version=hebrew|Yalkut Talmud Torah. Cincinnati, 1940",
+     "https://www.sefaria.org/api/v3/texts/Mishnat_Rabbi_Eliezer?version=hebrew|New York, 1934",
+     "https://www.sefaria.org/api/v3/texts/Pesikta_DeRav_Kahana?version=hebrew|Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987",
+     "https://www.sefaria.org/api/v3/texts/Pesikta_Rabbati?version=hebrew|OYW",
+     "https://www.sefaria.org/api/v3/texts/Pirkei_DeRabbi_Eliezer?version=hebrew|Pirke DeRabbi Eliezer, Sefaria Vocalized Edition",
+     "https://www.sefaria.org/api/v3/texts/Seder_Olam_Rabbah?version=hebrew|Seder Olam, Warsaw 1904",
+     "https://www.sefaria.org/api/v3/texts/Seder_Olam_Zutta?version=hebrew|Seder Olam Zuta, Rabbi M. Grossberg. London, 1910",
+     "https://www.sefaria.org/api/v3/texts/Sifrei_Aggadah_on_Esther?version=hebrew|Vilna, 1886",
+     "https://www.sefaria.org/api/v3/texts/Tanna_DeBei_Eliyahu_Rabbah?version=hebrew|OYW (segmentation according to Warsaw 1880)",
+     "https://www.sefaria.org/api/v3/texts/Tanna_DeBei_Eliyahu_Zuta?version=hebrew|Tanna deBei Eliyahu Zuta",
+     "https://www.sefaria.org/api/v3/texts/Megillat_Antiochus?version=hebrew|the Open Siddur Project - Aramaic"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 19549,
+   "verified_loci": [
+    "Aggadat Bereshit, the line of David to Shealtiel — 'ובני יאשיהו הבכור יוחנן' (text/aggadat-bereshit.txt, text/midrash-tanchuma-buber.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "The aggadic midrashim beside the Rabbah: the Tanhuma and Buber's Tanhuma, the two Pesiqtas, Pirqe de-Rabbi Eliezer, Tanna de-Be Eliyahu, Seder Olam, Midrash Tehillim, Mishle and Shemuel, and others, with the Aramaic Megillat Antiochus, as Sefaria serves them",
+   "data": "https://www.alexanarch.org/data/corpora/midrash-aggadah/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/15",
+   "corpus": "otzar-midrashim-1915",
+   "edition": "Otzar Midrashim, New York, 1915",
+   "license": {
+    "payload": "Otzar Midrashim, New York, 1915: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001175329) [1 title]. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Otzar_Midrashim?version=hebrew|Otzar Midrashim, New York, 1915"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb, arc",
+   "lines": 7465,
+   "verified_loci": [
+    "Metatron, turned from flesh and blood to burning fire — 'ומטטרון הנהפך מבשר ודם לאש לוהט' (text/otzar-midrashim.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "Eisenstein's Otzar Midrashim (New York, 1915), the gathering of the small midrashim, the hekhalot and the apocalyptic pieces among them, as Sefaria serves it",
+   "data": "https://www.alexanarch.org/data/corpora/otzar-midrashim-1915/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/16",
+   "corpus": "sefer-yetzirah-heikhalot-rabbati",
+   "edition": "Sefer Yetzirah, Warsaw 1884; Wertheimer edition",
+   "license": {
+    "payload": "Sefer Yetzirah, Warsaw 1884: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001310968) [2 titles]; Wertheimer edition: unknown, as Sefaria states the version (source: http://www.hebrew.grimoar.cz/merkava/hechalot_rabati.htm) [1 title]. Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "source": "Sefaria API (v3 texts; v2 raw index)",
+    "requests": [
+     "https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah?version=hebrew|Sefer Yetzirah, Warsaw 1884",
+     "https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah_Gra_Version?version=hebrew|Sefer Yetzirah, Warsaw 1884",
+     "https://www.sefaria.org/api/v3/texts/Heikhalot_Rabbati?version=hebrew|Wertheimer edition"
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "heb",
+   "lines": 302,
+   "verified_loci": [
+    "Heikhalot Rabbati 3:1, the praise and song of every day — 'משבח ושירה של כל יום ויום' (text/heikhalot-rabbati.txt)"
+   ],
+   "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+   "scope": "Sefer Yetzirah in two recensions (Warsaw, 1884) and Heikhalot Rabbati in Wertheimer's edition, as Sefaria serves them: the throne-hymns sung before the glory",
+   "data": "https://www.alexanarch.org/data/corpora/sefer-yetzirah-heikhalot-rabbati/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/17",
+   "corpus": "lycurgus-leocrates",
+   "edition": "Lycurgus, Against Leocrates (Perseus canonical-greekLit, perseus-grc2): 102, the law that Homer alone be recited at the Panathenaia",
+   "license": {
+    "payload": "The TEI is the Perseus Digital Library's (Available under a Creative Commons Attribution-ShareAlike (CC BY-SA) license.), redistributed under the same licence and attributed; the underlying edition is public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Perseus Digital Library, canonical-greekLit",
+      "repository": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "a0ba24d352ce6fdd1c356ae1e6fdce3bf31221d0",
+      "file": "data/tlg0034/tlg001/tlg0034.tlg001.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 426,
+   "verified_loci": [
+    "Leocrates 102, Homer alone recited at the Panathenaia — 'μόνου τῶν ἄλλων ποιητῶν ῥαψῳδεῖσθαι τὰ ἔπη' (text/tlg0034.tlg001.perseus-grc2.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Lycurgus, Against Leocrates (Perseus canonical-greekLit, perseus-grc2): 102, the law that Homer alone be recited at the Panathenaia",
+   "data": "https://www.alexanarch.org/data/corpora/lycurgus-leocrates/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/18",
+   "corpus": "church-orders-hauler-funk",
+   "edition": "Didascaliae apostolorum fragmenta ueronensia Latina: Accedunt canonum qui ... (1900); Didascalia et Constitutiones apostolorum (1905)",
+   "license": {
+    "payload": "Hauler died 1941, Funk 1907; published 1900 and 1905; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "didascaliaeapos00haulgoog",
+      "url": "https://archive.org/details/didascaliaeapos00haulgoog",
+      "files": [
+       "didascaliaeapos00haulgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Didascaliae apostolorum fragmenta ueronensia Latina: Accedunt canonum qui ...",
+       "date": "1900",
+       "creator": "Édmund Hauler",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "didascaliaetcons00funk",
+      "url": "https://archive.org/details/didascaliaetcons00funk",
+      "files": [
+       "didascaliaetcons00funk_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Didascalia et Constitutiones apostolorum",
+       "date": "1905",
+       "creator": "Funk, F. X. von (Franz Xaver), 1840-1907",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc",
+   "lines": 85839,
+   "verified_loci": [
+    "Didascalia 2.28, the reader's portion in honour of the prophets — 'εἰ δὲ καὶ ἀναγνώστης ἔστιν, λαμβανέτω' (text/didascaliaetcons00funk.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "The church orders: the Latin fragments of Verona, the Didascalia, the Apostolic Tradition and the canons (Hauler, Leipzig, 1900), and Funk's Didascalia et Constitutiones Apostolorum, vol. I (Paderborn, 1905), with the Apostolic Constitutions 2.57 (the reader on a raised place, the people answering the endings) and book 8",
+   "data": "https://www.alexanarch.org/data/corpora/church-orders-hauler-funk/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/19",
+   "corpus": "odes-of-solomon-harris-mingana-1916",
+   "edition": "The Odes and Psalms of Solomon  (1909); The Odes and Psalms of Solomon, 1 (1916)",
+   "license": {
+    "payload": "Harris died 1941, Mingana 1937; published 1909 and 1916; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "bwb_KU-773-127",
+      "url": "https://archive.org/details/bwb_KU-773-127",
+      "files": [
+       "bwb_KU-773-127_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Odes and Psalms of Solomon ",
+       "date": "1909",
+       "creator": "J.Rendel Harris , M.A",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "1916odespsalmsof01harruoft",
+      "url": "https://archive.org/details/1916odespsalmsof01harruoft",
+      "files": [
+       "1916odespsalmsof01harruoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Odes and Psalms of Solomon",
+       "date": "1916",
+       "creator": [
+        "Harris, J. Rendel (James Rendel), 1852-1941",
+        "Mingana, Alphonse, 1881-1937",
+        "John Rylands Library"
+       ],
+       "volume": "1"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "syc, eng",
+   "lines": 17341,
+   "verified_loci": [
+    "Harris 1909, the sixteenth Ode and 'the fruit of the lips' — 'The sixteenth Ode from which we just quoted' (text/bwb_KU-773-127.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "The Odes and Psalms of Solomon: Harris's first edition, from the Syriac, with translation (Cambridge, 1909), and Harris and Mingana, vol. I, the Syriac text in facsimile and print (Manchester, 1916)",
+   "data": "https://www.alexanarch.org/data/corpora/odes-of-solomon-harris-mingana-1916/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/20",
+   "corpus": "passion-of-perpetua-robinson-1891",
+   "edition": "The Passion of S. Perpetua (1891)",
+   "license": {
+    "payload": "Robinson died 1933; published 1891; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "MN5140ucmf_2",
+      "url": "https://archive.org/details/MN5140ucmf_2",
+      "files": [
+       "MN5140ucmf_2_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Passion of S. Perpetua",
+       "date": "1891",
+       "creator": "Robinson, J. Armitage (Joseph Armitage), 1858-1933",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc, eng",
+   "lines": 9161,
+   "verified_loci": [
+    "the robes of Saturn's priests — 'uiri quidem sacerdotum Saturni' (text/MN5140ucmf_2.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "The Passion of S. Perpetua, the Latin and the Greek (Texts and Studies I.2, Cambridge, 1891): the arena, and the robes of Saturn and Ceres refused",
+   "data": "https://www.alexanarch.org/data/corpora/passion-of-perpetua-robinson-1891/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/21",
+   "corpus": "ascension-of-isaiah-charles-1900",
+   "edition": "The ascension of Isaiah. (1900)",
+   "license": {
+    "payload": "Charles died 1931; published 1900; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "ascensionofisaia00unse",
+      "url": "https://archive.org/details/ascensionofisaia00unse",
+      "files": [
+       "ascensionofisaia00unse_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The ascension of Isaiah.",
+       "date": "1900",
+       "creator": null,
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat, grc, eng",
+   "lines": 15963,
+   "verified_loci": [
+    "the going forth of the Beloved from the seventh heaven — 'the going forth of the Beloved from the seventh heaven had been made known' (text/ascensionofisaia00unse.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Charles, The Ascension of Isaiah (London, 1900): the Ethiopic translated, with the Greek fragment, the Latin versions and the Slavonic in Latin: the seven heavens and their praise",
+   "data": "https://www.alexanarch.org/data/corpora/ascension-of-isaiah-charles-1900/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/22",
+   "corpus": "greek-enoch-flemming-radermacher-1901",
+   "edition": "Das buch Henoch (1901)",
+   "license": {
+    "payload": "Flemming died 1914, Radermacher 1952; published 1901; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "dasbuchhenoc00flem",
+      "url": "https://archive.org/details/dasbuchhenoc00flem",
+      "files": [
+       "dasbuchhenoc00flem_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Das buch Henoch",
+       "date": "1901",
+       "creator": [
+        "Flemming, Johannes Paul Gotthilf, 1859-1914",
+        "Radermacher, Ludwig, 1867-1952",
+        "Akademie der wissenschaften, Berlin. Kirchenväter-commission"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, deu",
+   "lines": 15697,
+   "verified_loci": [
+    "1 Enoch 1:1 in Greek — 'Λόγος εὐλογίας Ἐνώχ' (text/dasbuchhenoc00flem.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Das Buch Henoch (GCS 5, Leipzig, 1901): the Greek of Panopolis and Syncellus, with the Ethiopic in German",
+   "data": "https://www.alexanarch.org/data/corpora/greek-enoch-flemming-radermacher-1901/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/23",
+   "corpus": "petronius-buecheler-1904",
+   "edition": "Petronii Saturae et Liber Priapeorum (1904)",
+   "license": {
+    "payload": "Buecheler died 1908, Heraeus 1938; published 1904; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "petroniisaturae00varrgoog",
+      "url": "https://archive.org/details/petroniisaturae00varrgoog",
+      "files": [
+       "petroniisaturae00varrgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Petronii Saturae et Liber Priapeorum",
+       "date": "1904",
+       "creator": "Franz Bücheler ,  Lucius Annaeus Seneca ,  Petronius Arbiter ,  Lucius Cornelius Sisenna,  Marcus Terentius Varro",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 18231,
+   "verified_loci": [
+    "Satyricon 59, the Homeristae — 'cum Homeristae Graecis' (text/petroniisaturae00varrgoog.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Petronius, Saturae, with the Liber Priapeorum, ed. F. Buecheler, the fourth edition revised by W. Heraeus (Berlin, 1904): Trimalchio's Homeristae (59)",
+   "data": "https://www.alexanarch.org/data/corpora/petronius-buecheler-1904/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/24",
+   "corpus": "apuleius-metamorphoses-helm-1907",
+   "edition": "Apulei Platonici Madaurensis Metamorphoseon libri XI (1907)",
+   "license": {
+    "payload": "Published 1907 (Helm died 1966); published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "apuleiplatonici01helmgoog",
+      "url": "https://archive.org/details/apuleiplatonici01helmgoog",
+      "files": [
+       "apuleiplatonici01helmgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Apulei Platonici Madaurensis Metamorphoseon libri XI",
+       "date": "1907",
+       "creator": "Apuleius,  Rudolf Helm",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 18689,
+   "verified_loci": [
+    "Metamorphoses 11, Lucius freed by Isis — 'pristinis aerumnis absolutus Isidis' (text/apuleiplatonici01helmgoog.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Apuleius, Metamorphoses, ed. R. Helm (Teubner, Leipzig, 1907): book 11, the procession of Isis and the staged initiation",
+   "data": "https://www.alexanarch.org/data/corpora/apuleius-metamorphoses-helm-1907/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/25",
+   "corpus": "romanos-pitra-analecta-sacra-1876",
+   "edition": "Analecta Sacra Spicilegio Solesmensi Parata (Volume 1) (1876)",
+   "license": {
+    "payload": "Pitra died 1889; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "analectasacraspicilegiosolesmensipar",
+      "url": "https://archive.org/details/analectasacraspicilegiosolesmensipar",
+      "files": [
+       "Analecta_Sacra_Spicilegio_Solesmensi_Par_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Analecta Sacra Spicilegio Solesmensi Parata (Volume 1)",
+       "date": "1876",
+       "creator": "Pitra, J. B. (Jean Baptiste), 1812-1889",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 101432,
+   "verified_loci": [
+    "the kontakia of Romanos the Melode — 'Ῥωμανοῦ τοῦ μελῳδοῦ' (text/analectasacraspicilegiosolesmensipar.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Pitra, Analecta sacra spicilegio Solesmensi parata, vol. I (Paris, 1876): the kontakia of Romanos the Melode, sung with their refrains",
+   "data": "https://www.alexanarch.org/data/corpora/romanos-pitra-analecta-sacra-1876/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/26",
+   "corpus": "christus-patiens-brambs-1885",
+   "edition": "Christus Patiens; tragoedia christiana, quae inscribi solet [christos paschon] (1885)",
+   "license": {
+    "payload": "Published 1885; the editor's death date is not established here; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "christuspatienst00greguoft",
+      "url": "https://archive.org/details/christuspatienst00greguoft",
+      "files": [
+       "christuspatienst00greguoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Christus Patiens; tragoedia christiana, quae inscribi solet [christos paschon]",
+       "date": "1885",
+       "creator": [
+        "Gregory, of Nazianzus, Saint",
+        "Brambs, Johann Georg, 1854-1913"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 9159,
+   "verified_loci": [
+    "the title: a tragedy on the saving passion — 'σωτήριον' (text/christuspatienst00greguoft.ocr.txt)"
+   ],
+   "why_seated": "A performance or ritual context for The Circuit (Sparrow Wells, 2026-12-16).",
+   "scope": "Christus patiens, the Byzantine passion drama under Gregory Nazianzen's name, ed. J. G. Brambs (Teubner, Leipzig, 1885)",
+   "data": "https://www.alexanarch.org/data/corpora/christus-patiens-brambs-1885/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/27",
+   "corpus": "field-hexapla-1875",
+   "edition": "Origenis Hexaplorum quae supersunt. T. 1: Prolegomena, Genesis, Esther (1875); Origenis Hexaplorum quae supersunt. T. 2: Jobus, Malachias, Auctarium et indices (1875)",
+   "license": {
+    "payload": "Field died 1885; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "origenis-hexaplorum-t.-1-1875",
+      "url": "https://archive.org/details/origenis-hexaplorum-t.-1-1875",
+      "files": [
+       "HEBR - Field - Hexaplorum quae supersunt, t.1, 2012_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Origenis Hexaplorum quae supersunt. T. 1: Prolegomena, Genesis, Esther",
+       "date": "1875",
+       "creator": [
+        "Origenes (185-254)",
+        "Field, Frederick (1801-1885)"
+       ],
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "origenis-hexaplorum-t.-2-1875",
+      "url": "https://archive.org/details/origenis-hexaplorum-t.-2-1875",
+      "files": [
+       "HEBR - Field - Hexaplorum quae supersunt, t.2, 2012_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Origenis Hexaplorum quae supersunt. T. 2: Jobus, Malachias, Auctarium et indices",
+       "date": "1875",
+       "creator": [
+        "Origenes (185-254)",
+        "Field, Frederick (1801-1885)"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, heb, lat",
+   "lines": 293841,
+   "verified_loci": [
+    "Zechariah 12:10, ἐξεκέντησαν — 'ἐξεκέντησαν' (text/origenis-hexaplorum-t.-2-1875.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Field, Origenis Hexaplorum quae supersunt (Oxford, 1875), both volumes: Theodotion's ἐξεκέντησαν at Zech 12:10 (#1851)",
+   "data": "https://www.alexanarch.org/data/corpora/field-hexapla-1875/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/28",
+   "corpus": "nauck-tgf-1889",
+   "edition": "Tragicorum graecorum fragmenta (1889)",
+   "license": {
+    "payload": "Nauck died 1892; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "tragicorumgraeco00naucuoft",
+      "url": "https://archive.org/details/tragicorumgraeco00naucuoft",
+      "files": [
+       "tragicorumgraeco00naucuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Tragicorum graecorum fragmenta",
+       "date": "1889",
+       "creator": "Nauck, August, 1822-1892",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 62162,
+   "verified_loci": [
+    "Euripides, Aeolus — 'εξ Αιόλου Ενριπίδον έπος' (text/tragicorumgraeco00naucuoft.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Nauck, Tragicorum Graecorum fragmenta, second edition (Leipzig, 1889): Euripides' fragments (#1853)",
+   "data": "https://www.alexanarch.org/data/corpora/nauck-tgf-1889/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/29",
+   "corpus": "synoptic-lachmann-wilke-holtzmann",
+   "edition": "Theologische Studien und Kritiken, in Verbindung mit D. Gieseler, D. Lücke und D. Nitzsch herausg. von C. Ullmann und F.W.C. Umbreit (1835); Der Urevangelist oder exegetisch kritische Untersuchung über das Verwandtschaftsverhältniss der drei ersten Evangelien (1838); Lehrbuch der historisch-kritischen Einleitung in das Neue Testament (1886)",
+   "license": {
+    "payload": "Lachmann died 1851, Wilke 1854, Holtzmann 1910; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "bub_gb_lkYEAAAAQAAJ",
+      "url": "https://archive.org/details/bub_gb_lkYEAAAAQAAJ",
+      "files": [
+       "bub_gb_lkYEAAAAQAAJ_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Theologische Studien und Kritiken, in Verbindung mit D. Gieseler, D. Lücke und D. Nitzsch herausg. von C. Ullmann und F.W.C. Umbreit",
+       "date": "1835",
+       "creator": "Carl Ullmann",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "derurevangelisto0000wilk",
+      "url": "https://archive.org/details/derurevangelisto0000wilk",
+      "files": [
+       "derurevangelisto0000wilk_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Der Urevangelist oder exegetisch kritische Untersuchung über das Verwandtschaftsverhältniss der drei ersten Evangelien",
+       "date": "1838",
+       "creator": "Wilke, Christian Gottlob, 1786-1854",
+       "volume": null
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "lehrbuchderhisto00holtuoft",
+      "url": "https://archive.org/details/lehrbuchderhisto00holtuoft",
+      "files": [
+       "lehrbuchderhisto00holtuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Lehrbuch der historisch-kritischen Einleitung in das Neue Testament",
+       "date": "1886",
+       "creator": "Holtzmann, Heinrich Julius, 1832-1910",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "deu, lat",
+   "lines": 93541,
+   "verified_loci": [
+    "Lachmann, de ordine narrationum — 'de ordine narrationum in’evv. synopticis' (text/bub_gb_lkYEAAAAQAAJ.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "The Markan priority's founding papers as read for #1829: Lachmann, \"De ordine narrationum in evangeliis synopticis\", in Theologische Studien und Kritiken 8 (1835); Wilke, Der Urevangelist (Dresden and Leipzig, 1838); Holtzmann, Lehrbuch der historisch-kritischen Einleitung in das Neue Testament (Freiburg, 1886)",
+   "data": "https://www.alexanarch.org/data/corpora/synoptic-lachmann-wilke-holtzmann/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/30",
+   "corpus": "swete-introduction-1900",
+   "edition": "An introduction to the Old Testament in Greek (1900)",
+   "license": {
+    "payload": "Swete died 1917; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "introductiontool00swet",
+      "url": "https://archive.org/details/introductiontool00swet",
+      "files": [
+       "introductiontool00swet_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "An introduction to the Old Testament in Greek",
+       "date": "1900",
+       "creator": [
+        "Swete, Henry Barclay, 1835-1917",
+        "Thackeray, H. St. J. (Henry St. John), 1869?-1930"
+       ],
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "eng, grc",
+   "lines": 39825,
+   "verified_loci": [
+    "Thackeray's Aristeas — 'Both the prolegomena to Aristeas and the text of the letter are wholly due to his generous labours' (text/introductiontool00swet.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Swete, An Introduction to the Old Testament in Greek (Cambridge, 1900), with the Letter of Aristeas in Thackeray's text",
+   "data": "https://www.alexanarch.org/data/corpora/swete-introduction-1900/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/31",
+   "corpus": "patrologia-graeca-37",
+   "edition": "Patrologiae cursus completus... Series graeca... Accurante J.P. Migne, 37 (1857)",
+   "license": {
+    "payload": "Migne died 1875; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "patrologiaecursu37mignuoft",
+      "url": "https://archive.org/details/patrologiaecursu37mignuoft",
+      "files": [
+       "patrologiaecursu37mignuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Patrologiae cursus completus... Series graeca... Accurante J.P. Migne",
+       "date": "1857",
+       "creator": "Migne, J.-P. (Jacques-Paul), 1800-1875",
+       "volume": "37"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc, lat",
+   "lines": 141341,
+   "verified_loci": [
+    "the Iambi ad Seleucum — 'Ad Seleucum' (text/patrologiaecursu37mignuoft.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Patrologia Graeca 37 (Paris, 1857): Gregory Nazianzen's letters and poems, with the Iambi ad Seleucum (Amphilochius's canon: some say seven catholic letters, others three; Revelation counted spurious by most)",
+   "data": "https://www.alexanarch.org/data/corpora/patrologia-graeca-37/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/32",
+   "corpus": "augustine-epistulae-csel-34-2",
+   "edition": "Corpus scriptorum ecclesiasticorum Latinorum, 34, no. 2 (1866)",
+   "license": {
+    "payload": "Goldbacher died 1924; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "corpusscriptoru06wissgoog",
+      "url": "https://archive.org/details/corpusscriptoru06wissgoog",
+      "files": [
+       "corpusscriptoru06wissgoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Corpus scriptorum ecclesiasticorum Latinorum",
+       "date": "1866",
+       "creator": [
+        "Kaiserl. Akademie der Wissenschaften in Wien",
+        "Akademie der Wissenschaften in Wien",
+        "Österreichische Akademie der Wissenschaften"
+       ],
+       "volume": "34, no. 2"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "lat",
+   "lines": 38087,
+   "verified_loci": [
+    "Ep. 93, to Vincentius — 'DILECTISSIMO FRATRI VINCENTIO AUGUSTINUS' (text/corpusscriptoru06wissgoog.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Augustine, Epistulae 31–123, ed. A. Goldbacher (CSEL 34.2, Vienna, 1898), with Ep. 93 to Vincentius",
+   "data": "https://www.alexanarch.org/data/corpora/augustine-epistulae-csel-34-2/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/33",
+   "corpus": "aesop-fabulae-1868",
+   "edition": "Aesopicae fabulae: ad optimorum librorum fidem accurate editae (1868)",
+   "license": {
+    "payload": "Published 1868; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "aesopicaefabula00aesogoog",
+      "url": "https://archive.org/details/aesopicaefabula00aesogoog",
+      "files": [
+       "aesopicaefabula00aesogoog_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Aesopicae fabulae: ad optimorum librorum fidem accurate editae",
+       "date": "1868",
+       "creator": "Aesop",
+       "volume": null
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "grc",
+   "lines": 7381,
+   "verified_loci": [
+    "the fisherman and the sprat — 'Αλιείς χαϊ Σμαρίς' (text/aesopicaefabula00aesogoog.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Aesopicae fabulae ad optimorum librorum fidem accurate editae (Leipzig: Holtze, 1868)",
+   "data": "https://www.alexanarch.org/data/corpora/aesop-fabulae-1868/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/34",
+   "corpus": "horner-sahidic-nt-1911-1924",
+   "edition": "The Coptic version of the New Testament in the Southern dialect, otherwise called Sahidic and Thebaic : with critical apparatus, literal English translation, register of fragments and estimate of the version, 1 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 02 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 3 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 4 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 5 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 6 (1911); The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version, 7 (1911)",
+   "license": {
+    "payload": "Horner died 1930; published 1911–1924; published before 1931, public domain. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn01unse",
+      "url": "https://archive.org/details/copticversionofn01unse",
+      "files": [
+       "copticversionofn01unse_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect, otherwise called Sahidic and Thebaic : with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911",
+       "creator": null,
+       "volume": "1"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn02hornuoft",
+      "url": "https://archive.org/details/copticversionofn02hornuoft",
+      "files": [
+       "copticversionofn02hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "02"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn03hornuoft",
+      "url": "https://archive.org/details/copticversionofn03hornuoft",
+      "files": [
+       "copticversionofn03hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911-1924",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "3"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn04hornuoft",
+      "url": "https://archive.org/details/copticversionofn04hornuoft",
+      "files": [
+       "copticversionofn04hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911-1924",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "4"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn05hornuoft",
+      "url": "https://archive.org/details/copticversionofn05hornuoft",
+      "files": [
+       "copticversionofn05hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911-1924",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "5"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn06hornuoft",
+      "url": "https://archive.org/details/copticversionofn06hornuoft",
+      "files": [
+       "copticversionofn06hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911-1924",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "6"
+      }
+     },
+     {
+      "source": "Internet Archive",
+      "identifier": "copticversionofn07hornuoft",
+      "url": "https://archive.org/details/copticversionofn07hornuoft",
+      "files": [
+       "copticversionofn07hornuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "The Coptic version of the New Testament in the Southern dialect : otherwise called Sahidic and Thebaic ; with critical apparatus, literal English translation, register of fragments and estimate of the version",
+       "date": "1911-1924",
+       "creator": "Horner, George William, 1849-1930",
+       "volume": "7"
+      }
+     }
+    ],
+    "transport": "in-session fetch (Transport D); No-Double-Draw"
+   },
+   "language": "cop, eng",
+   "lines": 198880,
+   "verified_loci": [
+    "vol. VII, the Catholic Epistles and the Apocalypse — 'THE CATHOLIC EPISTLES AND THE APOCALYPSE' (text/copticversionofn07hornuoft.ocr.txt)"
+   ],
+   "why_seated": "A primary used since EA-CORPORA-47 without a seat.",
+   "scope": "Horner, The Coptic Version of the New Testament in the Southern Dialect, otherwise called Sahidic and Thebaic (Oxford, 1911–1924), the seven volumes",
+   "data": "https://www.alexanarch.org/data/corpora/horner-sahidic-nt-1911-1924/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/35",
+   "corpus": "eusebius-historia-ecclesiastica-lake",
+   "edition": "Eusebius, Historia ecclesiastica, in Greek, the Loeb text (K. Lake, J. E. L. Oulton, H. J. Lawlor), Perseus Digital Library",
+   "license": {
+    "payload": "Eusebius is public domain; the TEI is the Perseus Digital Library's (CC BY-SA 4.0), redistributed under the same licence and attributed.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Perseus Digital Library, canonical-greekLit",
+      "repository": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "6d7829caf172d43a109e89f918dfb18fbf48e3d1",
+      "file": "data/tlg2018/tlg002/tlg2018.tlg002.perseus-grc2.xml"
+     }
+    ],
+    "transport": "in-session fetch (Transport D)"
+   },
+   "language": "grc",
+   "lines": 4596,
+   "verified_loci": [],
+   "why_seated": "A research seat of 2026-12-01 for He Was Seen (EA-REVFIRST-IRENAEUS-01), held without a number until the next EA-CORPORA deposit: He Was Seen (EA-REVFIRST-IRENAEUS-01): a second edition beside Dindorf (eusebius-historia-ecclesiastica) for HE 3.18 and 5.8",
+   "scope": "Eusebius, Historia ecclesiastica, in Greek, the Loeb text (K. Lake, J. E. L. Oulton, H. J. Lawlor), Perseus Digital Library",
+   "data": "https://www.alexanarch.org/data/corpora/eusebius-historia-ecclesiastica-lake/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA-48/36",
+   "corpus": "macula-greek-nestle1904",
+   "edition": "MACULA Greek Linguistic Datasets: Nestle 1904, word-level TSV with morphology, syntax roles, participant referents (subjref, referent)",
+   "license": {
+    "payload": "© 2022–2024 Biblica, Inc., CC BY 4.0 (original/LICENSE.md); redistributed unchanged and attributed.",
+    "record": "CC-BY-4.0 applies to this seat record."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Clear-Bible / Biblica, MACULA Greek",
+      "repository": "https://github.com/Clear-Bible/macula-greek",
+      "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+      "file": "Nestle1904/tsv/macula-greek-Nestle1904.tsv"
+     }
+    ],
+    "transport": "in-session fetch (Transport D)"
+   },
+   "language": "grc",
+   "lines": 137780,
+   "verified_loci": [],
+   "why_seated": "A research seat of 2026-12-01 for He Was Seen (EA-REVFIRST-IRENAEUS-01), held without a number until the next EA-CORPORA deposit: He Was Seen (EA-REVFIRST-IRENAEUS-01): the γάρ test and the root-echo test, rebuild/irenaeus-note/gar/",
+   "scope": "MACULA Greek Linguistic Datasets: Nestle 1904, word-level TSV with morphology, syntax roles, participant referents (subjref, referent)",
+   "data": "https://www.alexanarch.org/data/corpora/macula-greek-nestle1904/",
+   "axn": null
   }
  ],
- "count": 451
+ "count": 487
 }
