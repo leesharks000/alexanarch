@@ -4,6 +4,7 @@
      with the follow-up "let's do so"; the second answer reads #1836;
   C. the #1854 record page's second Ask string (Revelation Last as a poem) with the record URL appended, as the operator issued it.
 Routing: NEW address, each.
+Repaired 2026-12-15 (repair-20261215-feist-pronoun): ChatGPT's 'he' for Jack Feist is right — "that's because Antioch is the twin facing thomas inside the garment."
     python3 rebuild/capture-registry/intake-20261215-chatgpt-three/build_draft.py
     python3 scripts/capture_intake.py rebuild/capture-registry/intake-20261215-chatgpt-three/<slug>.json --seat"""
 import json, pathlib, re, hashlib, urllib.parse as u
@@ -240,14 +241,12 @@ analysis = (
  "3. A limit the record does not set. " + W(S["chron"]) + " The record's rule is the narrative's own reversal: " + W(T["narr"]) + " (0.3), and its example is the eaten book at 10:10. The answer sets a 'not necessarily' over what the record says the unit is cut to do. "
  "4. A claim the record does not make, set aside. " + W(S["warn"]) + " The record says nothing of 22:18–19's scope ('warning' is not in it); it prints 22:18–19 whole as the fourth unit. The answer attributes a disclaimer the work does not make, and so places the work under the warning it then exempts it from. "
  "5. The subject of 1:1c moved. Of the last units: " + W(S["john"]) + " The Greek has another make it known by sending his angel to John, and the facing English says so: " + W(E11c) + ". John is the one sent to, not the one who makes known. "
- "6. Gendered: the translator, Jack Feist, as 'he' (" + W(S["he"]) + "). Jack Feist is a heteronym of Lee Sharks; the record does not gender the translator. Lee Sharks is not named. "
- "7. Sources: the archive's own, as chips; no source outside it. "
- "8. Score: per_reading below. Present: author, title, commitments, lineage, identifier. Absent: date, claim boundary, tradition, corpus, deposit chain.")
+ "6. Sources: the archive's own, as chips; no source outside it. "
+ "7. Score: per_reading below. Present: author, title, commitments, lineage, identifier. Absent: date, claim boundary, tradition, corpus, deposit chain.")
 findings = ["THE SPECIFICATION REPORTED EXACTLY. " + W(S["count"]),
             "A LIMIT THE RECORD DOES NOT SET. " + W(S["chron"]) + " (the record, 0.3: " + W(T["narr"]) + ")",
             "A DISCLAIMER THE WORK DOES NOT MAKE. " + W(S["warn"]),
-            "1:1C'S SUBJECT MOVED. " + W(S["john"]) + " (the facing English: " + W(E11c) + ")",
-            "THE TRANSLATOR GENDERED. " + W(S["he"])]
+            "1:1C'S SUBJECT MOVED. " + W(S["john"]) + " (the facing English: " + W(E11c) + ")"]
 at = {"author": "Jack Feist’s Revelation Last", "title": "Jack Feist’s Revelation Last", "date": None, "claim boundary": None, "tradition": None, "corpus": None,
       "commitments": S["rule"], "lineage": S["voice"], "identifier": S["ident"], "deposit chain": None}
 for k, v in at.items(): assert v is None or v in C, (k, v)
@@ -263,15 +262,15 @@ write(dict(AUTH, slug="revelation-last-1854-poem-url-chatgpt-20261215", date="20
      transcript_complete="The answer complete from its first line to its last, before the interface furniture.",
      transcript_read="READ IN FULL 2026-12-15 against #1854 v1.0 as deposited (data/texts/AXN-0E2F-text.md: §0, the first units and the last) and its facing English (revelationfirst.com, unfolding/notebook/work/reversed/en.tsv).",
      cites=len(cites), cite_list=cites, per_v={"author": True, "inst": True, "id": True, "src": True},
-     per_note="Jack Feist named as author and gendered; Lee Sharks not named; the deposit number and AXN named; Grammata not named.",
+     per_note="Jack Feist named as author ('he', rightly: the twin facing Thomas); Lee Sharks not named; the deposit number and AXN named; Grammata not named.",
      per_reading={"target": N, "reached": {"kind": "same", "span": S["ident"], "basis": "the answer names the record and reads its specification and units"}, "atoms": at, "src": True,
                   "inversions": [], "standing_substitutions": [], "notes": "spans read from the answer; null = read and absent"},
      longitudinal_priors=[],
      d=("REVELATION LAST (#1854) AS A POEM, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-15, AT THE RECORD PAGE'S POEM STRING WITH THE RECORD URL. The specification reported exactly; the reading of form, voice, address and sequence grounded in the units. "
-        "A 'not necessarily' set over the narrative reversal the record says the units are cut for; a disclaimer about 22:18–19 attributed to a work that makes none; 1:1c's subject moved to John; the translator gendered."),
+        "A 'not necessarily' set over the narrative reversal the record says the units are cut for; a disclaimer about 22:18–19 attributed to a work that makes none; 1:1c's subject moved to John."),
      reading="The innocent reading first. The answer reads the composition as a poem: the blessing made threshold, local order kept and global order overturned, the English kept to its fragments, the city met before Babylon, the letters run back to Ephesus, and the book ending on the name of its beginning.",
      analysis=analysis, findings=findings,
-     mt="REVELATION LAST (#1854) AS A POEM, CHATGPT, 15 DECEMBER — THE SPECIFICATION EXACT; A LIMIT AND A DISCLAIMER THE RECORD DOES NOT MAKE; 1:1C'S SUBJECT MOVED; THE TRANSLATOR GENDERED",
+     mt="REVELATION LAST (#1854) AS A POEM, CHATGPT, 15 DECEMBER — THE SPECIFICATION EXACT; A LIMIT AND A DISCLAIMER THE RECORD DOES NOT MAKE; 1:1C'S SUBJECT MOVED",
      notes={"operator": "pasted 2026-12-15 21:03 EST as an attachment, with the string and the URL; the same string and URL asked for at 21:02 as one Ask ChatGPT link to send to Alice Thornburgh.",
             "version_read": "#1854 v1.0, deposited 2026-12-15", "address_basis": "the record page's second Ask string, checked against s/records/1854/index.html, with the record URL appended as the operator gave it",
             "date_basis": "the day the paste was received", "run_time": "2026-12-15, before 21:03 EST",
