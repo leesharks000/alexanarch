@@ -1,0 +1,66 @@
+{
+ "corpus": "otzar-midrashim-1915",
+ "seat": "EA-CORPORA-48/15",
+ "title": "Eisenstein's Otzar Midrashim (New York, 1915), the gathering of the small midrashim, the hekhalot and the apocalyptic pieces among them, as Sefaria serves it",
+ "author": "J. D. Eisenstein (ed.)",
+ "language": "heb, arc",
+ "edition": "Otzar Midrashim, New York, 1915",
+ "license": {
+  "payload": "Otzar Midrashim, New York, 1915: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001175329) [1 title]. The archive asserts no licence over the payload.",
+  "record": "CC-BY-4.0 applies to this seat record only."
+ },
+ "origin": {
+  "source": "Sefaria API (v3 texts; v2 raw index)",
+  "requests": [
+   "https://www.sefaria.org/api/v3/texts/Otzar_Midrashim?version=hebrew|Otzar Midrashim, New York, 1915"
+  ],
+  "transport": "in-session fetch (Transport D); No-Double-Draw"
+ },
+ "works": {
+  "count": 1,
+  "units": "one text file per title, volume or file",
+  "list": [
+   {
+    "slug": "otzar-midrashim",
+    "work": "Otzar Midrashim",
+    "category": "Midrash/Aggadah",
+    "version": "Otzar Midrashim, New York, 1915",
+    "license_as_stated": "Public Domain",
+    "version_source": "https://www.nli.org.il/he/books/NNL_ALEPH001175329",
+    "text": "text/otzar-midrashim.txt",
+    "originals": [
+     "original/otzar-midrashim/text.json",
+     "original/otzar-midrashim/index.json"
+    ],
+    "lines": 7465,
+    "parts": 426,
+    "parts_without_text": [
+     "Otzar Midrashim, Gehinnom (<HTTPError 404: 'Not Found'>)",
+     "Otzar Midrashim, Siphrei (<HTTPError 404: 'Not Found'>)",
+     "Otzar Midrashim, Agadat Uzza and Azael (<HTTPError 404: 'Not Found'>)",
+     "Otzar Midrashim, Midrashim on King Solomon, Story of the Wealthy Man with the Only Son (<HTTPError 404: 'Not Found'>)"
+    ]
+   }
+  ]
+ },
+ "normalization": "The Sefaria responses as served, under original/<slug>/ (text.json: the v3 text of the named version, node by node; index.json: the v2 raw index). text/<slug>.txt flattens each title in order, one segment per line, headed by its reference ([Title chapter:segment], a Talmud page as daf and side, 2a, 2b), with Sefaria's inline footnotes (<i class=\"footnote\">) and their markers removed, other markup stripped, HTML entities decoded and whitespace collapsed. No text was corrected by hand.",
+ "scope": "Eisenstein's Otzar Midrashim (New York, 1915), the gathering of the small midrashim, the hekhalot and the apocalyptic pieces among them, as Sefaria serves it",
+ "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+ "fetched": "2026-12-16",
+ "verified_loci": [
+  "Metatron, turned from flesh and blood to burning fire — 'ומטטרון הנהפך מבשר ודם לאש לוהט' (text/otzar-midrashim.txt)"
+ ],
+ "loci_not_found": [],
+ "loci_note": null,
+ "lines_total": 7465,
+ "ruling": "Lee Sharks, 2026-12-16 EST: 13:39 \"yes, altho lets do a broader sweep on performance and ritual research and primaries available for seating, and scan for primary weve neglected to seat but made use of since the last ea-corpora\"; 14:04 \"yes lets gather those up w a broader jewish lit seating, i dont believe we have the mishnah yet\", answering the question whether to seat them as EA-CORPORA-48 and build the deposit under Rebekah Cranes, in Alexanarch; the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".",
+ "research": {
+  "study": "The Circuit (Sparrow Wells, working draft, revelationfirst.com), the theory of communal dramaturgy opened 2026-12-16; and the primaries used since EA-CORPORA-47 (#1828) without a seat: deposits #1829–#1854 and the revelationfirst working files",
+  "for": "attested contexts of performance and ritual around Revelation and the letters (gathered hearing, scripted response, reader and translator, speaking in turn, church orders, hymnody, the arena and the triumph, the passion staged), and the Jewish literature the archive had not seated: Mishnah, Tosefta, both Talmuds, the targums, midrash, early mystical texts"
+ },
+ "spine": "EA-CORPORA-48 (seated 2026-12-16, deposit pending)",
+ "axn": null,
+ "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat",
+ "seated": "2026-12-16",
+ "seating": "pending the EA-CORPORA-48 deposit"
+}

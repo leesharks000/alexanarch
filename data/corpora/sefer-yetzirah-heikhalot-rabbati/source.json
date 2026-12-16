@@ -1,0 +1,92 @@
+{
+ "corpus": "sefer-yetzirah-heikhalot-rabbati",
+ "seat": "EA-CORPORA-48/16",
+ "title": "Sefer Yetzirah in two recensions (Warsaw, 1884) and Heikhalot Rabbati in Wertheimer's edition, as Sefaria serves them: the throne-hymns sung before the glory",
+ "author": "Sefer Yetzirah; Heikhalot Rabbati",
+ "language": "heb",
+ "edition": "Sefer Yetzirah, Warsaw 1884; Wertheimer edition",
+ "license": {
+  "payload": "Sefer Yetzirah, Warsaw 1884: Public Domain, as Sefaria states the version (source: https://www.nli.org.il/he/books/NNL_ALEPH001310968) [2 titles]; Wertheimer edition: unknown, as Sefaria states the version (source: http://www.hebrew.grimoar.cz/merkava/hechalot_rabati.htm) [1 title]. Where Sefaria states the licence as unknown, the printed edition named is the version's source and its date is recorded; the archive makes no claim on the digital text and asserts nothing beyond what Sefaria states. The archive asserts no licence over the payload.",
+  "record": "CC-BY-4.0 applies to this seat record only."
+ },
+ "origin": {
+  "source": "Sefaria API (v3 texts; v2 raw index)",
+  "requests": [
+   "https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah?version=hebrew|Sefer Yetzirah, Warsaw 1884",
+   "https://www.sefaria.org/api/v3/texts/Sefer_Yetzirah_Gra_Version?version=hebrew|Sefer Yetzirah, Warsaw 1884",
+   "https://www.sefaria.org/api/v3/texts/Heikhalot_Rabbati?version=hebrew|Wertheimer edition"
+  ],
+  "transport": "in-session fetch (Transport D); No-Double-Draw"
+ },
+ "works": {
+  "count": 3,
+  "units": "one text file per title, volume or file",
+  "list": [
+   {
+    "slug": "sefer-yetzirah",
+    "work": "Sefer Yetzirah",
+    "category": "Kabbalah/Sefer Yetzirah",
+    "version": "Sefer Yetzirah, Warsaw 1884",
+    "license_as_stated": "Public Domain",
+    "version_source": "https://www.nli.org.il/he/books/NNL_ALEPH001310968",
+    "text": "text/sefer-yetzirah.txt",
+    "originals": [
+     "original/sefer-yetzirah/text.json",
+     "original/sefer-yetzirah/index.json"
+    ],
+    "lines": 48,
+    "parts": 1
+   },
+   {
+    "slug": "sefer-yetzirah-gra-version",
+    "work": "Sefer Yetzirah Gra Version",
+    "category": "Kabbalah/Sefer Yetzirah",
+    "version": "Sefer Yetzirah, Warsaw 1884",
+    "license_as_stated": "Public Domain",
+    "version_source": "https://www.nli.org.il/he/books/NNL_ALEPH001310968",
+    "text": "text/sefer-yetzirah-gra-version.txt",
+    "originals": [
+     "original/sefer-yetzirah-gra-version/text.json",
+     "original/sefer-yetzirah-gra-version/index.json"
+    ],
+    "lines": 62,
+    "parts": 1
+   },
+   {
+    "slug": "heikhalot-rabbati",
+    "work": "Heikhalot Rabbati",
+    "category": "Kabbalah",
+    "version": "Wertheimer edition",
+    "license_as_stated": "unknown",
+    "version_source": "http://www.hebrew.grimoar.cz/merkava/hechalot_rabati.htm",
+    "text": "text/heikhalot-rabbati.txt",
+    "originals": [
+     "original/heikhalot-rabbati/text.json",
+     "original/heikhalot-rabbati/index.json"
+    ],
+    "lines": 192,
+    "parts": 1
+   }
+  ]
+ },
+ "normalization": "The Sefaria responses as served, under original/<slug>/ (text.json: the v3 text of the named version, node by node; index.json: the v2 raw index). text/<slug>.txt flattens each title in order, one segment per line, headed by its reference ([Title chapter:segment], a Talmud page as daf and side, 2a, 2b), with Sefaria's inline footnotes (<i class=\"footnote\">) and their markers removed, other markup stripped, HTML entities decoded and whitespace collapsed. No text was corrected by hand.",
+ "scope": "Sefer Yetzirah in two recensions (Warsaw, 1884) and Heikhalot Rabbati in Wertheimer's edition, as Sefaria serves them: the throne-hymns sung before the glory",
+ "why_seated": "The Jewish literature the archive had not seated (\"i dont believe we have the mishnah yet\"), gathered around the performance contexts of The Circuit: the reader and the translator, the answered Hallel, the assembly at Alexandria, the throne-hymn.",
+ "fetched": "2026-12-16",
+ "verified_loci": [
+  "Heikhalot Rabbati 3:1, the praise and song of every day — 'משבח ושירה של כל יום ויום' (text/heikhalot-rabbati.txt)"
+ ],
+ "loci_not_found": [],
+ "loci_note": null,
+ "lines_total": 302,
+ "ruling": "Lee Sharks, 2026-12-16 EST: 13:39 \"yes, altho lets do a broader sweep on performance and ritual research and primaries available for seating, and scan for primary weve neglected to seat but made use of since the last ea-corpora\"; 14:04 \"yes lets gather those up w a broader jewish lit seating, i dont believe we have the mishnah yet\", answering the question whether to seat them as EA-CORPORA-48 and build the deposit under Rebekah Cranes, in Alexanarch; the standing rule for originals-library seatings, 2026-10-18: \"original language where available always\".",
+ "research": {
+  "study": "The Circuit (Sparrow Wells, working draft, revelationfirst.com), the theory of communal dramaturgy opened 2026-12-16; and the primaries used since EA-CORPORA-47 (#1828) without a seat: deposits #1829–#1854 and the revelationfirst working files",
+  "for": "attested contexts of performance and ritual around Revelation and the letters (gathered hearing, scripted response, reader and translator, speaking in turn, church orders, hymnody, the arena and the triumph, the passion staged), and the Jewish literature the archive had not seated: Mishnah, Tosefta, both Talmuds, the targums, midrash, early mystical texts"
+ },
+ "spine": "EA-CORPORA-48 (seated 2026-12-16, deposit pending)",
+ "axn": null,
+ "axn_note": "assigned at deposit, derived from MANIFEST.sha256 as for every seat",
+ "seated": "2026-12-16",
+ "seating": "pending the EA-CORPORA-48 deposit"
+}
