@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1055",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1059",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1635,
-  "joined_confirmed": 689,
+  "observations": 1637,
+  "joined_confirmed": 691,
   "unjoined": 946,
-  "relations": 9639,
+  "relations": 9648,
   "by_state": {
-   "confirmed": 7307,
-   "candidate": 2332
+   "confirmed": 7315,
+   "candidate": 2333
   },
   "by_verb": {
-   "appeared_in": 3407,
-   "held_by": 3356,
-   "scored_by": 1364,
-   "about": 1494,
+   "appeared_in": 3409,
+   "held_by": 3360,
+   "scored_by": 1366,
+   "about": 1495,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -7976,6 +7976,15 @@
 {"id": "REL-11b44e083b5f", "obs_id": "OBS-063150a8b62b", "entry": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "obs_slug": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What is “EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage” by Rebekah Cranes (Alexanarch deposit #1855, AXN:0E39), and how does it work? Ground your answer in the document itself.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-7d4b3d6e7285", "obs_id": "OBS-063150a8b62b", "entry": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "obs_slug": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What is “EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage” by Rebekah Cranes (Alexanarch deposit #1855, AXN:0E39), and how does it work? Ground your answer in the document itself.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-fbddf6809895", "obs_id": "OBS-063150a8b62b", "entry": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "obs_slug": "ea-corpora-48-1855-ask-whatis-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What is “EA-CORPORA-48: The Forty-Eighth Seating: The Assembly and the Stage” by Rebekah Cranes (Alexanarch deposit #1855, AXN:0E39), and how does it work? Ground your answer in the document itself.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-e0ac06de0bf5", "obs_id": "OBS-e2daaf52bcbf", "entry": "two-weeks-living-body-17dec-chatgpt-20261217", "obs_slug": "two-weeks-living-body-17dec-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 17 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 9, "site": "alexanarch.org", "title": "alexanarch.org", "url": null}},
+{"id": "REL-e9413f6affa6", "obs_id": "OBS-e2daaf52bcbf", "entry": "two-weeks-living-body-17dec-chatgpt-20261217", "obs_slug": "two-weeks-living-body-17dec-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 17 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-b5aad07794ae", "obs_id": "OBS-e2daaf52bcbf", "entry": "two-weeks-living-body-17dec-chatgpt-20261217", "obs_slug": "two-weeks-living-body-17dec-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 17 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-2c2401ccfcaf", "obs_id": "OBS-e2daaf52bcbf", "entry": "two-weeks-living-body-17dec-chatgpt-20261217", "obs_slug": "two-weeks-living-body-17dec-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "Read the last two weeks of work on alexanarch.org through 17 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-944d3d1b89e9", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "appeared_in", "object": "surface:revelationfirst.com", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "revelationfirst.com", "title": "revelationfirst.com", "url": null}},
+{"id": "REL-bb8df3e90c0d", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-ba641e1630f1", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-8eb26b2eef52", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
+{"id": "REL-1bc35f74b066", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "about", "object": "non:revelation-first", "basis": "defining papers #202, #1735, #1755", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-239aeafa5018", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:311", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "Zenodo", "title": "Coordination Without Commodification in the Semantic Economy", "url": null}},
 {"id": "REL-0aff3afa73d5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:18", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Academia.edu", "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value", "url": null}},
 {"id": "REL-dd30e964fdb5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:623", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 5, "site": "zenodo.org", "title": "From Tim Berners-Lee to the Semantic Economy", "url": null}},

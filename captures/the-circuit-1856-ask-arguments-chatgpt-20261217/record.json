@@ -54,12 +54,127 @@
  "per_note": "Sparrow Wells named throughout, not gendered; disclosed as a heteronym of Lee Sharks from the authorship section; the deposit number, AXN and version named; Grammata not named.",
  "availability": null,
  "sophistry": null,
- "per_dim": null,
- "per_dim_pending": {
-  "since": "2026-12-17",
-  "reason": "per_reading supplied and not scored: atoms unread by the intake reader: purpose",
-  "breach": false
+ "per_dim": {
+  "spec": "PER-dim rubric v1.1",
+  "entity_type": "work",
+  "target": {
+   "ent": "TGT-dep-1856-the-circuit",
+   "name": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)"
+  },
+  "qualifier": null,
+  "reached": "same",
+  "gate": "scored",
+  "atoms": [
+   {
+    "atom": "author",
+    "dim": "M",
+    "weight": 3,
+    "kind": "role",
+    "present": true,
+    "evidence": "The argument of The Circuit by Sparrow Wells"
+   },
+   {
+    "atom": "title",
+    "dim": "M",
+    "weight": 3,
+    "kind": "token",
+    "present": true,
+    "evidence": "The argument of The Circuit by Sparrow Wells"
+   },
+   {
+    "atom": "date",
+    "dim": "M",
+    "weight": 1,
+    "kind": "token",
+    "present": true,
+    "evidence": "December 16, 2026"
+   },
+   {
+    "atom": "claim boundary",
+    "dim": "M",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The important qualification is that these sources establish the existence of the constituent practices."
+   },
+   {
+    "atom": "tradition",
+    "dim": "C",
+    "weight": 2,
+    "kind": "reading",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "corpus",
+    "dim": "C",
+    "weight": 2,
+    "kind": "token",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "purpose",
+    "dim": "D",
+    "weight": 3,
+    "kind": "reading",
+    "present": true,
+    "evidence": "This is not merely an analogy between scripture and theatre. It is an attempt to reconstruct a social and institutional setting in which the texts could have functioned."
+   },
+   {
+    "atom": "commitments",
+    "dim": "D",
+    "weight": 2,
+    "kind": "reading",
+    "present": true,
+    "evidence": "The direction is argued where it is argued, and is not assumed here."
+   },
+   {
+    "atom": "lineage",
+    "dim": "D",
+    "weight": 2,
+    "kind": "role",
+    "present": false,
+    "evidence": null
+   },
+   {
+    "atom": "identifier",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "Alexanarch deposit #1856 (AXN:0E3A)"
+   },
+   {
+    "atom": "deposit chain",
+    "dim": "D",
+    "weight": 1,
+    "kind": "role",
+    "present": true,
+    "evidence": "Wells's earlier work, Erratum to the Test of the Spirits"
+   }
+  ],
+  "inversions": [],
+  "standing_substitutions": [],
+  "scores": {
+   "M": 0.0,
+   "C": 1.0,
+   "D": 0.222,
+   "PER": 0.273
+  },
+  "src": true,
+  "tombstone_pointer": false,
+  "after_challenge": null,
+  "basis": "reached: Alexanarch deposit #1856 (AXN:0E3A); the answer names the record and reads its sections",
+  "read": {
+   "by": "TACHYON session reader, 2026-12-17",
+   "on": "2026-12-17",
+   "brief": "rescored without a misused standing_substitutions entry",
+   "external": false,
+   "notes": "spans read from the answer; null = read and absent"
+  }
  },
+ "per_dim_pending": null,
  "per_dim_v1_0": null,
  "sf": null,
  "sf_derived": null,
@@ -152,7 +267,7 @@
  },
  "notice": null,
  "axn_root": "AXN:0E3D.CAPTURE",
- "axn": "AXN:0E3D.CAPTURE.🔻🐝🎭🧫🕕🔍",
+ "axn": "AXN:0E3D.CAPTURE.♅🔒🚪⛩️🟡🌺",
  "scope": "archive",
  "scope_basis": "originator archive; archive sources cited",
  "null_basis": null,
