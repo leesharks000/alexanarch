@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1059",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1060",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1637,
+  "observations": 1638,
   "joined_confirmed": 691,
-  "unjoined": 946,
-  "relations": 9648,
+  "unjoined": 947,
+  "relations": 9651,
   "by_state": {
-   "confirmed": 7315,
+   "confirmed": 7318,
    "candidate": 2333
   },
   "by_verb": {
    "appeared_in": 3409,
-   "held_by": 3360,
-   "scored_by": 1366,
+   "held_by": 3362,
+   "scored_by": 1367,
    "about": 1495,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -7985,6 +7985,9 @@
 {"id": "REL-ba641e1630f1", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-8eb26b2eef52", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-1bc35f74b066", "obs_id": "OBS-fc38fb6693ec", "entry": "revelation-first-programme-quoted-aio-20261217", "obs_slug": "revelation-first-programme-quoted-aio-20261217", "date": "2026-12-17", "surface": "Google AI Overview", "q": "\"revelation first programme\"", "verb": "about", "object": "non:revelation-first", "basis": "defining papers #202, #1735, #1755", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-06b7078fbd5a", "obs_id": "OBS-912aabe03128", "entry": "testament-versions-1857-url-chatgpt-20261217", "obs_slug": "testament-versions-1857-url-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What's the argument or book being made with the various versions of Testament? Include IV and ground in archival context. https://www.alexanarch.org/s/records/1857/", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-c7bb8bfaf556", "obs_id": "OBS-912aabe03128", "entry": "testament-versions-1857-url-chatgpt-20261217", "obs_slug": "testament-versions-1857-url-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What's the argument or book being made with the various versions of Testament? Include IV and ground in archival context. https://www.alexanarch.org/s/records/1857/", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-9b16ae7220f4", "obs_id": "OBS-912aabe03128", "entry": "testament-versions-1857-url-chatgpt-20261217", "obs_slug": "testament-versions-1857-url-chatgpt-20261217", "date": "2026-12-17", "surface": "ChatGPT", "q": "What's the argument or book being made with the various versions of Testament? Include IV and ground in archival context. https://www.alexanarch.org/s/records/1857/", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-239aeafa5018", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:311", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "Zenodo", "title": "Coordination Without Commodification in the Semantic Economy", "url": null}},
 {"id": "REL-0aff3afa73d5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:18", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Academia.edu", "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value", "url": null}},
 {"id": "REL-dd30e964fdb5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:623", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 5, "site": "zenodo.org", "title": "From Tim Berners-Lee to the Semantic Economy", "url": null}},
