@@ -1,0 +1,20 @@
+**3.5c The founding instance: restoring Revelation** (the author, 17 December 2026, 12:34 and 12:35). §3.5b defined the operation. Its founding instance in the symbolic order is the custody of the book the definition was read from.
+
+> "the point i was trying to make in the phase x erratum is that restoring revelation *is* emancipation in the symbolic linguistic order. this is what it looks like. it is a foundational erasure. the erasure hasnt gone anywhere - it persists in the material substance of the present." (12:34)
+
+> "this is what symbolic emancipation preceding material looks like - so long as it proceeds into the material" (12:35)
+
+*The received reading first.* Revelation's place at the end of the collection records a late book and an honest doubt. Dionysius of Alexandria questioned its authorship and graded its Greek. Eusebius listed it conditionally, and on two lists. Luther's objection was theological. On this reading the custody did what custody should: it kept a disputed book and said that it was disputed, and the preservation is the evidence of good faith.
+
+*In the record* (checked at the seats):
+1. *Kept, with its standing made conditional.* Eusebius sets it last among the acknowledged books, "ἐπὶ τούτοις τακτέον, εἴ γε φανείη, τὴν Ἀποκάλυψιν Ἰωάννου" (HE 3.25.2), and again among the spurious: "ἔτι τε, ὡς ἔφην, ἡ Ἰωάννου Ἀποκάλυψις, εἰ φανείη· ἥν τινες, ὡς ἔφην, ἀθετοῦσιν, ἕτεροι δὲ ἐγκρίνουσιν τοῖς ὁμολογουμένοις" (3.25.4; Lake, as seated). It is the one book on both lists, and on each its place is "if it seems right": a permission.
+2. *The reader's incomprehension charged to the book.* Dionysius will not reject it, but says plainly that he does not understand it: "καὶ γὰρ εἰ μὴ συνίημι, ἀλλ’ ὑπονοῶ γε νοῦν τινα βαθύτερον" (HE 7.25.4). Then he grades its Greek: "οὐκ ἀκριβῶς ἑλληνίζουσαν, ἰδιώμασί τε βαρβαρικοῖς χρώμενον καί που καὶ σολοικίζοντα" (7.25.26). The measure of the lesser reader is set over the book.
+3. *Kept in the volume, taken out of the numbered book.* In the September Testament of 1522, Luther set Revelation apart at the end with Hebrews, James and Jude, unnumbered in the table of contents (#1851 §3.12; LW 35; the German owed).
+4. *Its citation read as its source.* Gal 1:12 names the book by its first words, "δι’ ἀποκαλύψεως Ἰησοῦ Χριστοῦ", the convention by which books were named and cited. The received direction reads the incipit as taken from the letter (#1851 §3.8). The citing text is made to authorize the cited one, and the greater must ask the lesser's permission to be first.
+5. *Its power to explain the collection withdrawn.* The received order keeps the book "in the collection with its power to explain the collection withdrawn" (#1851 §3.13). That is §3.5b's sentence at the scale of the canon: "The book can remain available while its capacity to govern understanding is withheld."
+
+*What the instance does in this erratum* (Grade E; the textual points are checkable facts; the identification is the author's):
+- *§3.5b's operation gets its founding case.* Capacity is separated from authority in the book that names the beast. Eusebius's εἰ φανείη is the grant; Revelation 5's ἄξιος is what it withholds.
+- *"Like a book"* (§5.3) is literal here. The erasure is bound and printed and readable, in the order of every collection that keeps Revelation at the back.
+- *IC-4a's transformation* (§1.1: who may name, classify, contest, correct, preserve and govern) has its first object: the order of the collection. Restoring Revelation first is authority by worth, not by grant, carried out on the founding document of that order.
+- *The material form is the condition* (the author, 12:35). A restoration that stays on the page changes a vocabulary, which the Program's definition excludes (§1.1). It counts as emancipation as it proceeds into what people hold, hear and are answered with: the printed Testament with Revelation at both covers (§7.1; #1857), Revelation Last read aloud to an assembly, the citation argument put to the scholarship that assigns the direction. Each is measured as §7.1 measures: no observed effect until it is done.
