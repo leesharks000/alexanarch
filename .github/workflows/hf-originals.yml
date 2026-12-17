@@ -1,0 +1,39 @@
+name: Hugging Face — The Originals
+
+# The originals library (data/corpora/) as its own dataset, every row under its seat's licence as stated.
+# The operator, 2026-12-17 10:36: "the originals library needs a hugging face dataset".
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/api/corpora.json'
+      - 'data/corpora/*/source.json'
+      - 'data/corpora/*/MANIFEST.sha256'
+      - 'scripts/build_hf_originals.py'
+      - '.github/workflows/hf-originals.yml'
+  workflow_dispatch: {}
+
+concurrency:
+  group: hf-originals
+  cancel-in-progress: true
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q huggingface_hub pyarrow
+
+      - name: Emit from data/corpora (every indexed seat a row)
+        run: python3 scripts/build_hf_originals.py --out hf-originals --check
+
+      - name: Push to the Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 scripts/push_hf_dataset.py \
+            hf-originals \
+            "${{ vars.HF_REPO_ORIGINALS || 'leesharks/the-originals' }}"
