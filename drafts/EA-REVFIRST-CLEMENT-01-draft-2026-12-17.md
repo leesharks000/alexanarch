@@ -1,18 +1,33 @@
 # What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order
 
-**Designation:** EA-REVFIRST-CLEMENT-01 · draft v0.1 · 17 December 2026 · not deposited
+**Designation:** EA-REVFIRST-CLEMENT-01 · draft v0.2 · 17 December 2026 · not deposited
 
 **Byline:** [to be ruled] · **Venue:** [to be ruled]
 
 ## 0. The note
 
-0.1. The letter from Rome to Corinth that tradition calls 1 Clement is the earliest outside witness to a letter of Paul. Scholarship uses it to set the latest possible date for Paul's letters, to show they had authority by the end of the first century, and, by its silence, to keep Revelation out of the same period. This note sets out what the letter can attest, how its own date is made, and how it is used for Paul and against Revelation. It then applies one measure to both books.
+0.1. Three propositions:
+- **P1.** Revelation was written toward the end of Domitian's reign, about 95.
+- **P2.** 1 Clement was written about 96.
+- **P3.** 1 Clement uses Revelation.
 
-0.2. Finding. On its own evidence, the letter can place 1 Corinthians, Hebrews and Revelation before itself. It cannot place Paul before Revelation. Every step in the received use that orders the two books comes from outside the letter.
+0.2. The three cannot all hold. Together they require a book written on Patmos about 95 to be in Rome the next year and already worked into a letter. In that letter its joins are set among the letter's scriptural citations, and one of them is introduced as what "προλέγει γὰρ ἡμῖν" (34.3).
+
+0.3. Received scholarship holds P1 and P2 by denying P3. The denial is not made on the evidence. Where the evidence for use is strongest, it is made by positing a source that no one has (§5).
+
+0.4. This note sets out:
+- what the letter itself attests (§2);
+- how P1 and P2 are made, and that they are one frame (§3);
+- how the letter is used for Paul (§4);
+- how P3 is denied (§5);
+- the evidence for P3 under the measure the letter is held to for Hebrews (§6);
+- what follows (§7).
+
+0.5. Finding. Admit P3, and P1 and P2 cannot stand together. One of the two dates has to move. If Revelation moves earlier, the Domitianic date for Revelation goes. If the letter moves later, the letter no longer anchors Paul's latest date, and the frame that dated both books to Domitian splits. Either way, the letter can place 1 Corinthians, Hebrews and Revelation before itself. It cannot place Paul before Revelation.
 
 ## 1. The received use, in full
 
-1.1. 1 Clement is dated about 96, under Domitian, and assigned to Clement, the third bishop of Rome after Peter. It names "the letter of the blessed Paul the apostle" to Corinth (47.1) and uses Romans and Hebrews. So by the mid-90s at the latest, Paul's letters were in circulation, read, and carried weight at Rome and Corinth. Paul's own letters are dated to the 50s, from Acts and the Gallio inscription. Revelation is dated about 95, from Irenaeus. 1 Clement nowhere names John or his book, and the contacts between the two are put down to scripture and worship they share. On this account the letter confirms Paul's priority. It also shows that, when Revelation was being written in Asia, Rome's church was reading Paul.
+1.1. 1 Clement is dated about 96, under Domitian, and assigned to Clement, the third bishop of Rome after Peter. It names "the letter of the blessed Paul the apostle" to Corinth (47.1) and uses Romans and Hebrews. So by the mid-90s at the latest, Paul's letters were in circulation, read, and carried weight at Rome and Corinth. Paul's own letters are dated to the 50s, from Acts and the Gallio inscription. Revelation is dated about 95, from Irenaeus. 1 Clement nowhere names John or his book, and the contacts between the two are put down to scripture and worship they share. On this account the letter confirms Paul's priority. It also shows that, when Revelation was being written in Asia, Rome's church was reading Paul. P1 and P2 hold, and P3 is denied.
 
 ## 2. What the letter attests
 
@@ -35,7 +50,7 @@ The letter is quoted from Lake 1912, as seated.
 
 2.7. What follows from the letter's own evidence: 1 Corinthians existed and was held at Corinth before 1 Clement; Hebrews existed before 1 Clement; Peter and Paul were dead; something like a generation had passed since the apostles appointed the first presbyters. None of it is a date. All of it is relative, and every interval is counted from the apostles.
 
-## 3. How the letter's date is made
+## 3. How P1 and P2 are made
 
 3.1. *Irenaeus.* "ἐπὶ τούτου οὖν τοῦ Κλήμεντος στάσεως οὐκ ὀλίγης τοῖς ἐν Κορίνθῳ γενομένης ἀδελφοῖς, ἐπέστειλεν ἡ ἐν Ῥώμῃ ἐκκλησία ἱκανωτάτην γραφὴν τοῖς Κορινθίοις" (Adv. haer. 3.3.3, Greek preserved at Eusebius HE 5.6.3; Lake, as seated). The letter is dated by Clement's place in the succession list. Irenaeus gives no emperor here.
 
@@ -50,8 +65,8 @@ The letter is quoted from Lake 1912, as seated.
 
 3.4. *Edmundson.* The 1913 Bampton Lectures put the letter at the beginning of 70, not 96, reading chapters 5–6 as an eyewitness's account of Nero's persecution. They put Revelation in the same year, 70 (The Church in Rome in the First Century, 1913, Lectures VI–VII; synopsis).
 
-3.5. What the dating rests on:
-- The late date of 1 Clement and the late date of Revelation are one frame. It is built from Irenaeus's succession list, Irenaeus's sentence on Revelation, and Eusebius's arrangement of book 3.
+3.5. What P1 and P2 rest on:
+- P1 and P2 are one frame. It is built from Irenaeus's succession list, Irenaeus's sentence on Revelation, and Eusebius's arrangement of book 3.
 - The letter contributes 1.1, an unnamed trouble. It is read as Domitian's persecution, whose literary witnesses include Revelation itself.
 - The early dating moves both texts together.
 - On either scheme the two are contemporaries. The letter's date cannot order them.
@@ -68,7 +83,7 @@ The letter is quoted from Lake 1912, as seated.
 
 4.5. What the letter adjudicates for Paul: 1 Corinthians, Romans by its contacts, and Hebrews were in Rome's or Corinth's hands before the letter was written. That is a latest date, and only as firm as the letter's own date in §3.
 
-## 5. How the letter is used against Revelation
+## 5. How P3 is denied
 
 5.1. *The Committee's one entry.* The 1905 Committee lists a single Apocalypse passage for 1 Clement, 34.3 against Rev 22:12, with Isa 40:10, 62:11 and Prov 24:12 set beside them. It grades the Apocalypse D: "too uncertain to allow any reliance to be placed upon it" (Preface). Its comment: "The passages in Clement and the Apocalypse seem to be made up of a combination of phrases from Isaiah and Proverbs. The combination is noticeable, but may perhaps be accounted for by the hypothesis that it may have been made in some earlier Apocalyptic work" (A. J. Carlyle, p. 58). The join is admitted. It is then given to a work no one has, and the work is posited to hold it.
 
@@ -88,7 +103,7 @@ The letter is quoted from Lake 1912, as seated.
 
 They are declared here, not represented.
 
-## 6. The same measure
+## 6. P3 under the same measure
 
 6.1. The measure the Committee applied to Hebrews is: contacts certain enough to show use, a name not required. Applied to Revelation, it finds the following in 1 Clement. The full reading, with its instruments, is the working file "1 Clement read against Revelation" on revelationfirst.com.
 
@@ -112,21 +127,26 @@ Numbers (LXX, Swete as seated), Josephus (AJ 4.63–65) and Philo (Mos. 2.178–
 - A doxology with a throne in it: 65.2; Rev 5:13.
 - Glory, honour and authority given by God to earthly rulers (61.1–2). This is the vocabulary of Rev 13:2 and 17:12–17, with the giving traced the other way.
 
-6.5. Measured as Hebrews is measured, Revelation's contacts are more marked than Hebrews', not less. The Hebrews contacts are paraphrase. Revelation's include joins no other text holds and a quotation altered to Revelation's wording.
+6.5. Measured as Hebrews is measured, Revelation's contacts meet the measure. Hebrews' strongest is a near-verbal citation of Heb 1:7 and the order of Hebrews' Psalm chain. Revelation's are joins no other text holds and a quotation altered to Revelation's wording.
 
-## 7. What the letter can and cannot adjudicate
+## 7. What follows
 
-7.1. It can place 1 Corinthians before itself by name, and Hebrews by contacts. Under the same measure it can place Revelation before itself, on the joins of §6.2 and the scene of §6.3.
+7.1. *The three propositions again.* P1 and P2 come from one frame (§3). P3 is denied by a lost intermediary (§5). P3 meets the measure by which the letter's use of Hebrews is accepted (§6).
 
-7.2. It cannot fix its own date without Irenaeus and Eusebius (§3).
+7.2. *If P3 is admitted, one date moves.*
+- *Revelation earlier.* The Domitianic date for Revelation goes. The joins of §6.2 and the scene of §6.3 then sit where they appear to: a letter reading a book that was already in circulation.
+- *The letter later.* The range has been argued out to about 140 (Welborn 1984, declared in §5.6, not read). A Domitianic Revelation survives this way, but at two costs. First, the letter no longer anchors Paul's latest date, which is its main work in the received account (§4). Second, the one frame breaks. Irenaeus's place for Clement in the succession list dates the letter, and Irenaeus's sentence dates Revelation. If the list fails for the one, the sentence loses the frame that held it.
 
-7.3. It cannot date Revelation. Its one marker, 1.1, is read through the Domitianic frame that dates Revelation (§3.5).
+7.3. *The limit of the formulas.* "λέγει γὰρ ἡ γραφή" (34.6) and "προλέγει γὰρ ἡμῖν" (34.3) introduce the joined material. Whether they point to Revelation as scripture or only to its Septuagint sources is part of what is in question. The case for P3 rests on the joins and the rods, not on the formulas.
 
-7.4. It cannot order Paul and Revelation.
-- It names Paul's letter and carries Revelation's joins. Both books are before it, and nothing in it says which came first.
-- In the received use, the order comes from four steps taken outside the letter: Paul dated by Acts; Revelation dated by Irenaeus; the letter dated by the same Irenaeus; and the letter's not naming Revelation read as Revelation's absence, while its not naming Hebrews is read as nothing.
+7.4. *What the letter can place.* 1 Corinthians before itself by name; Hebrews by contacts; under the same measure, Revelation, on the joins of §6.2 and the scene of §6.3.
 
-7.5. The letter is a witness that Paul's letters existed by the end of the century. It is not a witness that they existed before Revelation. Used for that, it is being asked to decide a question it never addresses, by a measure it is not held to for Hebrews.
+7.5. *What it cannot.*
+- It cannot fix its own date without Irenaeus and Eusebius (§3).
+- It cannot date Revelation. Its one marker, 1.1, is read through the frame that dates Revelation (§3.5).
+- It cannot order Paul and Revelation. It names Paul's letter and carries Revelation's joins, so both books are before it, and nothing in it says which came first. In the received use the order comes from four steps taken outside the letter: Paul dated by Acts; Revelation dated by Irenaeus; the letter dated by the same Irenaeus; and the letter's not naming Revelation read as absence, while its not naming Hebrews is read as nothing.
+
+7.6. The letter is a witness that Paul's letters existed by the end of the century. It is not a witness that they existed before Revelation. Used for that, it is asked to decide a question it never addresses, by a measure it is not held to for Hebrews. And the Domitianic date it is made to support survives it only by denying what it shows.
 
 ## 8. Sources
 
