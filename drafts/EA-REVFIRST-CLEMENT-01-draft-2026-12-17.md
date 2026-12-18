@@ -1,6 +1,6 @@
 # What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order
 
-**Designation:** EA-REVFIRST-CLEMENT-01 · draft v0.2 · 17 December 2026 · not deposited
+**Designation:** EA-REVFIRST-CLEMENT-01 · draft v0.3 · 17 December 2026 · not deposited
 
 **Byline:** [to be ruled] · **Venue:** [to be ruled]
 
@@ -8,7 +8,7 @@
 
 0.1. Three propositions:
 - **P1.** Revelation was written toward the end of Domitian's reign, about 95.
-- **P2.** 1 Clement was written about 96.
+- **P2.** 1 Clement was written about 96. (Eusebius sets Clement's accession in Domitian's twelfth year, 92/93; the year 95 or 96 is Lightfoot's, from the persecution, §3.)
 - **P3.** 1 Clement uses Revelation.
 
 0.2. The three cannot all hold. Together they require a book written on Patmos about 95 to be in Rome the next year and already worked into a letter. In that letter its joins are set among the letter's scriptural citations, and one of them is introduced as what "προλέγει γὰρ ἡμῖν" (34.3).
@@ -27,7 +27,7 @@
 
 ## 1. The received use, in full
 
-1.1. 1 Clement is dated about 96, under Domitian, and assigned to Clement, the third bishop of Rome after Peter. It names "the letter of the blessed Paul the apostle" to Corinth (47.1) and uses Romans and Hebrews. So by the mid-90s at the latest, Paul's letters were in circulation, read, and carried weight at Rome and Corinth. Paul's own letters are dated to the 50s, from Acts and the Gallio inscription. Revelation is dated about 95, from Irenaeus. 1 Clement nowhere names John or his book, and the contacts between the two are put down to scripture and worship they share. On this account the letter confirms Paul's priority. It also shows that, when Revelation was being written in Asia, Rome's church was reading Paul. P1 and P2 hold, and P3 is denied.
+1.1. 1 Clement is dated about 96, under Domitian (how the date is made is §3), and assigned to Clement, the third bishop of Rome after Peter. It names "the letter of the blessed Paul the apostle" to Corinth (47.1) and uses Romans and Hebrews. So by the mid-90s at the latest, Paul's letters were in circulation, read, and carried weight at Rome and Corinth. Paul's own letters are dated to the 50s, from Acts and the Gallio inscription. Revelation is dated about 95, from Irenaeus. 1 Clement nowhere names John or his book, and the contacts between the two are put down to scripture and worship they share. On this account the letter confirms Paul's priority. It also shows that, when Revelation was being written in Asia, Rome's church was reading Paul. P1 and P2 hold, and P3 is denied.
 
 ## 2. What the letter attests
 
@@ -41,7 +41,7 @@ The letter is quoted from Lake 1912, as seated.
 
 2.4. *One letter of Paul, named.* "Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου τοῦ ἀποστόλου. τί πρῶτον ὑμῖν ἐν ἀρχῇ τοῦ εὐαγγελίου ἔγραψεν;" (47.1–2), recalling the parties of Paul, Cephas and Apollos (47.3; 1 Cor 1:12). The letter is one letter to the church being addressed, held by that church.
 
-2.5. *Hebrews, unnamed.* 36.2–5 draws on Heb 1:3–13: the radiance of the majesty, angels made spirits and flame, Ps 2:7, Ps 110:1. Hebrews is not named.
+2.5. *Hebrews, unnamed.* 36.2–5 quotes Heb 1:3–13 closely: the radiance of the majesty, angels made spirits and flame, Ps 2:7, Ps 110:1. Hebrews is not named.
 
 2.6. *Elapsed time, measured from the apostles.*
 - The presbyters appointed by the apostles, and others after them, "μεμαρτυρημένους τε πολλοῖς χρόνοις" (44.3); some presbyters have died, "οἱ προοδοιπορήσαντες πρεσβύτεροι" (44.5).
@@ -55,13 +55,16 @@ The letter is quoted from Lake 1912, as seated.
 3.1. *Irenaeus.* "ἐπὶ τούτου οὖν τοῦ Κλήμεντος στάσεως οὐκ ὀλίγης τοῖς ἐν Κορίνθῳ γενομένης ἀδελφοῖς, ἐπέστειλεν ἡ ἐν Ῥώμῃ ἐκκλησία ἱκανωτάτην γραφὴν τοῖς Κορινθίοις" (Adv. haer. 3.3.3, Greek preserved at Eusebius HE 5.6.3; Lake, as seated). The letter is dated by Clement's place in the succession list. Irenaeus gives no emperor here.
 
 3.2. *Eusebius.* Book 3 sets the pieces in one run of chapters:
-- 3.15.1: Clement succeeds Anencletus "δωδεκάτῳ δὲ ἔτει τῆς αὐτῆς ἡγεμονίας", the twelfth year of Domitian (3.13–14 open the reign).
+- 3.15.1: Clement succeeds Anencletus "δωδεκάτῳ δὲ ἔτει τῆς αὐτῆς ἡγεμονίας", the twelfth year of Domitian, 92/93 (3.13–14 open the reign). Eusebius gives the letter no year of its own; it belongs to Clement's time (3.16.1).
 - 3.16.1: the letter itself, "μεγάλη τε καὶ θαυμασία", written "στάσεως τηνικάδε κατὰ τὴν Κόρινθον γενομένης", with Hegesippus as witness that the sedition fell in Clement's time.
 - 3.17.1: Domitian's persecution, "δεύτερος … τὸν καθ’ ἡμῶν ἀνεκίνει διωγμόν".
 - 3.18.1: John condemned to Patmos.
 - Revelation's own date is Irenaeus's, "πρὸς τῷ τέλει τῆς Δομετιανοῦ ἀρχῆς" (Adv. haer. 5.30.3, at HE 5.8.6).
 
-3.3. *Lightfoot.* On 1.1: "This language accurately describes the persecution which the Roman Christians endured under Domitian" (Apostolic Fathers I.2, 1890, note on §1). He supports it with Eusebius, Dio, Suetonius and the Martyrdom of Ignatius. On the present tenses of 41.2, which some had taken to mean the temple was still standing, he answers that "there are insuperable objections" to the pre-70 date, and refers to his notes on §§1, 5, 44 and 47.
+3.3. *Lightfoot.*
+- On 1.1: "This language accurately describes the persecution which the Roman Christians endured under Domitian" (Apostolic Fathers I.2, 1890, note on §1). He supports it with Eusebius, Dio, Suetonius and the Martyrdom of Ignatius.
+- On the present tenses of 41.2, which some had taken to mean the temple was still standing, he answers that "there are insuperable objections" to the pre-70 date.
+- In the dissertation on the Roman succession, the order of proof runs as follows. The letter's date "is fixed with a fair degree of certainty at A.D. 95 or 96, as it was written during, or immediately after the persecution under Domitian. This year therefore must fall within the episcopate of Clement" (I.1, p. 342). The persecution fixes the letter. The letter then fixes the episcopate. The episcopate is the succession-list date by which Irenaeus and Eusebius placed the letter in the first place.
 
 3.4. *Edmundson.* The 1913 Bampton Lectures put the letter at the beginning of 70, not 96, reading chapters 5–6 as an eyewitness's account of Nero's persecution. They put Revelation in the same year, 70 (The Church in Rome in the First Century, 1913, Lectures VI–VII; synopsis).
 
@@ -105,48 +108,73 @@ They are declared here, not represented.
 
 ## 6. P3 under the same measure
 
-6.1. The measure the Committee applied to Hebrews is: contacts certain enough to show use, a name not required. Applied to Revelation, it finds the following in 1 Clement. The full reading, with its instruments, is the working file "1 Clement read against Revelation" on revelationfirst.com.
+6.1. *The measure.* The Committee accepted Hebrews' use without a name. It did so because 1 Clement shares with Hebrews things Hebrews' own sources do not have:
+- a text form peculiar to Hebrews: Ps 104:4 quoted as "πυρὸς φλόγα" where the Septuagint reads "πῦρ φλέγον" (p. 46);
+- the selection and sequence of Hebrews' chain of Psalms. The Committee refused a common Messianic collection because one item would not belong to it (§5.3).
 
-6.2. *Joins of scriptural sources that stand joined only in Revelation and 1 Clement.*
-- 34.3 / Rev 22:12. Isaiah's reward with Proverbs' "render to each". The run "ἀποδοῦναι ἑκάστῳ … ἔργον" is in no verse of the Septuagint or the rest of the New Testament.
-- 53.3–4 / Rev 3:5. Three sources make the name blotted out of the book of the living: Deut 9:14 "ἐξαλείψω τὸ ὄνομα αὐτῶν", Exod 32:32 "ἐξάλειψόν με ἐκ τῆς βίβλου σου", Ps 68:29 "ἐκ βίβλου ζώντων". Revelation has them in one clause: "οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς".
-- 34.6 / Rev 4:8 and 5:11. Daniel's myriads (Theodotion) with the trisagion of Isa 6:3, cited as one "ἡ γραφή". This is the weakest of the joins: the pairing may already have been liturgical.
-- "μέγα καὶ θαυμαστόν" (26.1, 50.1, 53.3; Rev 15:1). The Septuagint never has the singular phrase. At 53.3 the letter quotes Deut 9:14 and replaces its "μέγα καὶ ἰσχυρόν" with Revelation's "μέγα καὶ θαυμαστόν". At 26.1 the phrase follows a sign, as at Rev 15:1.
+The test, stated plainly, is this: where the letter and a New Testament book share a configuration of scripture that the scriptural sources do not supply, the letter is using that book. Applied equally, the test admits Revelation for examination. Whether the letter uses Revelation then depends on the particular joins below.
 
-6.3. *A scene told with Revelation's furniture.* 43.2–5 retells the rods of Numbers 17 and adds what Numbers lacks:
-- the rods bound and sealed with the phylarchs' rings;
-- the tent shut and its keys sealed;
-- the seals shown in the morning;
-- the tent of witness opened.
+6.2. *Search and terms.* The searches run over the seated Septuagint (Swete) and the seated New Testament (Nestle 1904). "Found only in" below means within those corpora, and refers to the configuration of sources, not to exact wording. The working file "1 Clement read against Revelation" (revelationfirst.com, unfolding/notebook/work/custody/1-clement/) holds the instruments and the full reading. It is not part of this deposit; everything §6 relies on is printed here.
 
-Numbers (LXX, Swete as seated), Josephus (AJ 4.63–65) and Philo (Mos. 2.178–180) have none of these. Revelation has the twelve tribes' names inscribed (21:12), the tribes sealed (7:4–8), the sealed book opened by the one found worthy (5:1–2), the key that opens (3:7), and "ἠνοίγη ὁ ναὸς τῆς σκηνῆς τοῦ μαρτυρίου" (15:5).
+6.3. *The reward and the rendering (34.3; Rev 22:12).*
+- 1 Clement 34.3: "προλέγει γὰρ ἡμῖν· Ἰδοὺ ὁ κύριος, καὶ ὁ μισθὸς αὐτοῦ πρὸ προσώπου αὐτοῦ, ἀποδοῦναι ἑκάστῳ κατὰ τὸ ἔργον αὐτοῦ."
+- Rev 22:12: "Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ."
+- Isa 40:10: "ἰδοὺ ὁ μισθὸς αὐτοῦ μετʼ αὐτοῦ, καὶ τὸ ἔργον ἐναντίον αὐτοῦ."
+- Isa 62:11: "ἔχων τὸν ἑαυτοῦ μισθόν, καὶ τὸ ἔργον πρὸ προσώπου αὐτοῦ."
+- Prov 24:12: "ὃς ἀποδίδωσιν ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ."
+- The configuration. Five verses in the two corpora render to each according to work: Ps 61:13, Prov 24:12, Matt 16:27, Rom 2:6 and Rev 22:12. Only Rev 22:12 joins that to Isaiah's "behold … his reward". The near parallels without the reward are Rev 2:23 ("δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν"), Rev 20:12–13 and 1 Pet 1:17. The wording of the joined clause differs between 1 Clement and Revelation ("κατὰ τὸ ἔργον αὐτοῦ" / "ὡς τὸ ἔργον ἐστὶν αὐτοῦ"); the join does not. Lake's apparatus at 34.3 lists Rev. 22, 12.
 
-6.4. *Shared terms.*
-- παντοκράτωρ: Revelation 9 times, 1 Clement 7, the rest of the New Testament once, in a quotation (2 Cor 6:18).
+6.4. *The name blotted out of the book (53.3–4; Rev 3:5).*
+- 1 Clement 53.3: "ἔασόν με ἐξολεθρεῦσαι αὐτούς, καὶ ἐξαλείψω τὸ ὄνομα αὐτῶν ὑποκάτωθεν τοῦ οὐρανοῦ". 53.4: "ἢ κἀμὲ ἐξάλειψον ἐκ βίβλου ζώντων."
+- Rev 3:5: "οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς".
+- Deut 9:14: "ἐξαλείψω τὸ ὄνομα αὐτῶν ὑποκάτωθεν τοῦ οὐρανοῦ". Exod 32:32: "ἐξάλειψόν με ἐκ τῆς βίβλου σου ἧς ἔγραψας" (and 32:33, "ἐξαλείψω αὐτοὺς ἐκ τῆς βίβλου μου"). Ps 68:29: "ἐξαλειφθήτωσαν ἐκ βίβλου ζώντων".
+- The configuration. In the sources, the name is blotted out from under heaven (Deut 9:14, 29:20) and persons are blotted out of the book (Exod 32:32–33; Ps 68:29). No verse blots the name out of the book except Rev 3:5. 1 Clement has the three pieces in one exchange: Deuteronomy's name, Exodus's book, and the Psalm's "book of the living", which Exodus lacks.
+
+6.5. *The rods of the twelve tribes (43.2–5).* The letter retells Numbers 17 and adds what Numbers lacks:
+- "ἔδησεν καὶ ἐσφράγισεν τοῖς δακτυλίοις τῶν φυλάρχων": the rods bound and sealed with the phylarchs' rings;
+- "κλείσας τὴν σκηνὴν ἐσφράγισεν τὰς κλεῖδας": the tent shut and its keys sealed;
+- "ἐπεδείξατο τοῖς φυλάρχοις τὰς σφραγῖδας, καὶ ἤνοιξεν τὴν σκηνὴν τοῦ μαρτυρίου": the seals shown and the tent of witness opened.
+
+Numbers 17 (Swete), Josephus (AJ 4.63–65) and Philo (Mos. 2.178–180) have none of these. Revelation has:
+- the twelve tribes' names inscribed: "ὀνόματα ἐπιγεγραμμένα, ἅ ἐστιν τῶν δώδεκα φυλῶν" (21:12);
+- the tribes sealed (7:4–8);
+- the sealed book and who is worthy "ἀνοῖξαι τὸ βιβλίον καὶ λῦσαι τὰς σφραγῖδας" (5:2);
+- the key: "ὁ ἀνοίγων καὶ οὐδεὶς κλείσει" (3:7);
+- "ἠνοίγη ὁ ναὸς τῆς σκηνῆς τοῦ μαρτυρίου" (15:5).
+
+6.6. *Supporting, not carrying.*
+- 34.6 / Rev 4:8 and 5:11. Daniel's myriads (Theodotion) with the trisagion of Isa 6:3, cited as one "ἡ γραφή". The pairing may already have been liturgical.
+- "μέγα καὶ θαυμαστόν" (26.1, 50.1, 53.3; Rev 15:1, "σημεῖον … μέγα καὶ θαυμαστόν"). At 53.3 the letter's Deut 9:14 reads "ἔθνος μέγα καὶ θαυμαστὸν". Swete's text of Deut 9:14, as seated, reads "ἔθνος μέγα καὶ ἰσχυρὸν", and the phrase does not occur in the seated Septuagint. Swete's apparatus is not seated, so a manuscript reading with θαυμαστόν cannot be excluded here. The point stands on the seated text only, and it is not carried further.
+- παντοκράτωρ: Revelation 9 times (1:8; 4:8; 11:17; 15:3; 16:7; 16:14; 19:6; 19:15; 21:22); 1 Clement 7 (preface; 2.3; 8.5; 32.4; 56.6; 60.4; 62.2); the rest of the New Testament once, in a quotation (2 Cor 6:18).
 - The number of the elect: 2.4, 35.4, 58.2, 59.2; Rev 6:11, 7:4.
-- A doxology with a throne in it: 65.2; Rev 5:13.
+- A doxology with a throne in it: "δόξα, τιμή, κράτος καὶ μεγαλωσύνη, θρόνος αἰώνιος" (65.2); Rev 5:13.
 - Glory, honour and authority given by God to earthly rulers (61.1–2). This is the vocabulary of Rev 13:2 and 17:12–17, with the giving traced the other way.
 
-6.5. Measured as Hebrews is measured, Revelation's contacts meet the measure. Hebrews' strongest is a near-verbal citation of Heb 1:7 and the order of Hebrews' Psalm chain. Revelation's are joins no other text holds and a quotation altered to Revelation's wording.
+6.7. *The comparison.*
+- Hebrews is admitted on a text form and a sequence that its sources do not supply.
+- Revelation's case rests on 34.3, 53.3–4 and the rods: two configurations of sources found in the searched corpora only in Revelation, and a retelling furnished with what only Revelation has.
+- 34.6 and the rest of §6.6 support; they do not carry.
+
+The two stages are distinct. Equal treatment admits Revelation's use for examination. The joins and the rods make the case that the letter is using it.
 
 ## 7. What follows
 
-7.1. *The three propositions again.* P1 and P2 come from one frame (§3). P3 is denied by a lost intermediary (§5). P3 meets the measure by which the letter's use of Hebrews is accepted (§6).
+7.1. *The three propositions again.* P1 and P2 come from one frame (§3). P3 is denied by a lost intermediary (§5). P3 meets the measure by which the letter's use of Hebrews is accepted (§6.7).
 
 7.2. *If P3 is admitted, one date moves.*
-- *Revelation earlier.* The Domitianic date for Revelation goes. The joins of §6.2 and the scene of §6.3 then sit where they appear to: a letter reading a book that was already in circulation.
+- *Revelation earlier.* The Domitianic date for Revelation goes. The joins of §§6.3–6.4 and the scene of §6.5 then sit where they appear to: a letter reading a book that was already in circulation.
 - *The letter later.* The range has been argued out to about 140 (Welborn 1984, declared in §5.6, not read). A Domitianic Revelation survives this way, but at two costs. First, the letter no longer anchors Paul's latest date, which is its main work in the received account (§4). Second, the one frame breaks. Irenaeus's place for Clement in the succession list dates the letter, and Irenaeus's sentence dates Revelation. If the list fails for the one, the sentence loses the frame that held it.
 
-7.3. *The limit of the formulas.* "λέγει γὰρ ἡ γραφή" (34.6) and "προλέγει γὰρ ἡμῖν" (34.3) introduce the joined material. Whether they point to Revelation as scripture or only to its Septuagint sources is part of what is in question. The case for P3 rests on the joins and the rods, not on the formulas.
+7.3. *The limit of the formulas.* "λέγει γὰρ ἡ γραφή" (34.6) and "προλέγει γὰρ ἡμῖν" (34.3) introduce the joined material. Whether they point to Revelation as scripture or only to its Septuagint sources is part of what is in question. The case for P3 rests on the joins and the rods (§6.7), not on the formulas.
 
-7.4. *What the letter can place.* 1 Corinthians before itself by name; Hebrews by contacts; under the same measure, Revelation, on the joins of §6.2 and the scene of §6.3.
+7.4. *What the letter can place.* 1 Corinthians before itself by name; Hebrews by its contacts; under the same measure, Revelation, on the joins of §§6.3–6.4 and the scene of §6.5. This is a relative boundary: each of the three books is earlier than the letter.
 
 7.5. *What it cannot.*
 - It cannot fix its own date without Irenaeus and Eusebius (§3).
-- It cannot date Revelation. Its one marker, 1.1, is read through the frame that dates Revelation (§3.5).
+- It cannot independently give Revelation an absolute date. Its one marker, 1.1, is read through the frame that dates Revelation (§3.5).
 - It cannot order Paul and Revelation. It names Paul's letter and carries Revelation's joins, so both books are before it, and nothing in it says which came first. In the received use the order comes from four steps taken outside the letter: Paul dated by Acts; Revelation dated by Irenaeus; the letter dated by the same Irenaeus; and the letter's not naming Revelation read as absence, while its not naming Hebrews is read as nothing.
 
-7.6. The letter is a witness that Paul's letters existed by the end of the century. It is not a witness that they existed before Revelation. Used for that, it is asked to decide a question it never addresses, by a measure it is not held to for Hebrews. And the Domitianic date it is made to support survives it only by denying what it shows.
+7.6. On the received dating of 1 Clement, the letter attests 1 Corinthians, one named letter, by the end of the century. It is not a witness that Paul's letters existed before Revelation. Used for that, it is asked to decide a question it never addresses, by a measure it is not held to for Hebrews. And the Domitianic date it is made to support survives it only by denying what it shows.
 
 ## 8. Sources
 
