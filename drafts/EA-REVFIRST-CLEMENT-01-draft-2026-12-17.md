@@ -1,0 +1,142 @@
+# What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order
+
+**Designation:** EA-REVFIRST-CLEMENT-01 · draft v0.1 · 17 December 2026 · not deposited
+
+**Byline:** [to be ruled] · **Venue:** [to be ruled]
+
+## 0. The note
+
+0.1. The letter from Rome to Corinth that tradition calls 1 Clement is the earliest outside witness to a letter of Paul. Scholarship uses it to set the latest possible date for Paul's letters, to show they had authority by the end of the first century, and, by its silence, to keep Revelation out of the same period. This note sets out what the letter can attest, how its own date is made, and how it is used for Paul and against Revelation. It then applies one measure to both books.
+
+0.2. Finding. On its own evidence, the letter can place 1 Corinthians, Hebrews and Revelation before itself. It cannot place Paul before Revelation. Every step in the received use that orders the two books comes from outside the letter.
+
+## 1. The received use, in full
+
+1.1. 1 Clement is dated about 96, under Domitian, and assigned to Clement, the third bishop of Rome after Peter. It names "the letter of the blessed Paul the apostle" to Corinth (47.1) and uses Romans and Hebrews. So by the mid-90s at the latest, Paul's letters were in circulation, read, and carried weight at Rome and Corinth. Paul's own letters are dated to the 50s, from Acts and the Gallio inscription. Revelation is dated about 95, from Irenaeus. 1 Clement nowhere names John or his book, and the contacts between the two are put down to scripture and worship they share. On this account the letter confirms Paul's priority. It also shows that, when Revelation was being written in Asia, Rome's church was reading Paul.
+
+## 2. What the letter attests
+
+The letter is quoted from Lake 1912, as seated.
+
+2.1. *Sender and addressee, no author.* "Ἡ ἐκκλησία τοῦ θεοῦ ἡ παροικοῦσα Ῥώμην τῆ ἐκκλησίᾳ τοῦ θεοῦ τῇ παροικούσῃ Κόρινθον" (preface). The name Clement is not in the text.
+
+2.2. *No ruler, no year.* The letter names no emperor and gives no date. The opening explains the delay in writing by "τὰς αἰφνιδίους καὶ ἐπαλλήλους γενομένας ἡμῖν συμφορὰς καὶ περιπτώσεις" (1.1): sudden and repeated misfortunes. It does not say what they were.
+
+2.3. *Peter and Paul, dead, "of our generation."* "ἔλθωμεν ἐπὶ τοὺς ἔγγιστα γενομένους ἀθλητάς: λάβωμεν τῆς γενεᾶς ἡμῶν τὰ γενναῖα ὑποδείγματα" (5.1). Paul "ἑπτάκις δεσμὰ φορέσας", reaching "τὸ τέρμα τῆς δύσεως", "μαρτυρήσας ἐπὶ τῶν ἡγουμένων" (5.6–7). No place, ruler or year is given for either death.
+
+2.4. *One letter of Paul, named.* "Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου τοῦ ἀποστόλου. τί πρῶτον ὑμῖν ἐν ἀρχῇ τοῦ εὐαγγελίου ἔγραψεν;" (47.1–2), recalling the parties of Paul, Cephas and Apollos (47.3; 1 Cor 1:12). The letter is one letter to the church being addressed, held by that church.
+
+2.5. *Hebrews, unnamed.* 36.2–5 draws on Heb 1:3–13: the radiance of the majesty, angels made spirits and flame, Ps 2:7, Ps 110:1. Hebrews is not named.
+
+2.6. *Elapsed time, measured from the apostles.*
+- The presbyters appointed by the apostles, and others after them, "μεμαρτυρημένους τε πολλοῖς χρόνοις" (44.3); some presbyters have died, "οἱ προοδοιπορήσαντες πρεσβύτεροι" (44.5).
+- Corinth's church is "τὴν βεβαιοτάτην καὶ ἀρχαίαν Κορινθίων ἐκκλησίαν" (47.6).
+- The envoys have lived blamelessly among the Romans "ἀπὸ νεότητος … ἕως γήρους" (63.3).
+
+2.7. What follows from the letter's own evidence: 1 Corinthians existed and was held at Corinth before 1 Clement; Hebrews existed before 1 Clement; Peter and Paul were dead; something like a generation had passed since the apostles appointed the first presbyters. None of it is a date. All of it is relative, and every interval is counted from the apostles.
+
+## 3. How the letter's date is made
+
+3.1. *Irenaeus.* "ἐπὶ τούτου οὖν τοῦ Κλήμεντος στάσεως οὐκ ὀλίγης τοῖς ἐν Κορίνθῳ γενομένης ἀδελφοῖς, ἐπέστειλεν ἡ ἐν Ῥώμῃ ἐκκλησία ἱκανωτάτην γραφὴν τοῖς Κορινθίοις" (Adv. haer. 3.3.3, Greek preserved at Eusebius HE 5.6.3; Lake, as seated). The letter is dated by Clement's place in the succession list. Irenaeus gives no emperor here.
+
+3.2. *Eusebius.* Book 3 sets the pieces in one run of chapters:
+- 3.15.1: Clement succeeds Anencletus "δωδεκάτῳ δὲ ἔτει τῆς αὐτῆς ἡγεμονίας", the twelfth year of Domitian (3.13–14 open the reign).
+- 3.16.1: the letter itself, "μεγάλη τε καὶ θαυμασία", written "στάσεως τηνικάδε κατὰ τὴν Κόρινθον γενομένης", with Hegesippus as witness that the sedition fell in Clement's time.
+- 3.17.1: Domitian's persecution, "δεύτερος … τὸν καθ’ ἡμῶν ἀνεκίνει διωγμόν".
+- 3.18.1: John condemned to Patmos.
+- Revelation's own date is Irenaeus's, "πρὸς τῷ τέλει τῆς Δομετιανοῦ ἀρχῆς" (Adv. haer. 5.30.3, at HE 5.8.6).
+
+3.3. *Lightfoot.* On 1.1: "This language accurately describes the persecution which the Roman Christians endured under Domitian" (Apostolic Fathers I.2, 1890, note on §1). He supports it with Eusebius, Dio, Suetonius and the Martyrdom of Ignatius. On the present tenses of 41.2, which some had taken to mean the temple was still standing, he answers that "there are insuperable objections" to the pre-70 date, and refers to his notes on §§1, 5, 44 and 47.
+
+3.4. *Edmundson.* The 1913 Bampton Lectures put the letter at the beginning of 70, not 96, reading chapters 5–6 as an eyewitness's account of Nero's persecution. They put Revelation in the same year, 70 (The Church in Rome in the First Century, 1913, Lectures VI–VII; synopsis).
+
+3.5. What the dating rests on:
+- The late date of 1 Clement and the late date of Revelation are one frame. It is built from Irenaeus's succession list, Irenaeus's sentence on Revelation, and Eusebius's arrangement of book 3.
+- The letter contributes 1.1, an unnamed trouble. It is read as Domitian's persecution, whose literary witnesses include Revelation itself.
+- The early dating moves both texts together.
+- On either scheme the two are contemporaries. The letter's date cannot order them.
+
+## 4. How the letter is used for Paul
+
+4.1. *Latest date for the letters.* The letter names 1 Corinthians, so 1 Corinthians is earlier than the letter. The Oxford Committee of 1905 graded the New Testament books by how probably each Apostolic Father used them. It put Romans, 1 Corinthians and Hebrews in its class A for 1 Clement: books "about which there can be no reasonable doubt, either because they are expressly mentioned, or because there are other certain indications of their use" (The New Testament in the Apostolic Fathers, 1905, Preface). 1 Corinthians qualifies by name. Hebrews qualifies by contacts alone. Eusebius had already said the same of Hebrews: the letter sets out "τῆς πρὸς Ἑβραίους πολλὰ νοήματα", sometimes word for word (HE 3.38.1).
+
+4.2. *"In the beginning of the gospel."* Lightfoot on 47.2: "i.e. 'in the first days of the Gospel, soon after your conversion'", with Phil 4:15 (note on §47, p. 143). The phrase places Paul's letter early in Corinth's life as a church. It does not place it in a year.
+
+4.3. *Paul's death.* 5.5–7 is used for Paul's martyrdom and, through "τὸ τέρμα τῆς δύσεως", for a journey west after Acts 28. The Neronian date comes from Eusebius (HE 2.25.5), with Dionysius of Corinth for "κατὰ τὸν αὐτὸν καιρόν" (HE 2.25.8). The letter names no ruler.
+
+4.4. *The generation.* 44.3–5, 47.6 and 63.3 are used to set the letter a generation after the apostles. They measure from Paul, so they cannot date Paul.
+
+4.5. What the letter adjudicates for Paul: 1 Corinthians, Romans by its contacts, and Hebrews were in Rome's or Corinth's hands before the letter was written. That is a latest date, and only as firm as the letter's own date in §3.
+
+## 5. How the letter is used against Revelation
+
+5.1. *The Committee's one entry.* The 1905 Committee lists a single Apocalypse passage for 1 Clement, 34.3 against Rev 22:12, with Isa 40:10, 62:11 and Prov 24:12 set beside them. It grades the Apocalypse D: "too uncertain to allow any reliance to be placed upon it" (Preface). Its comment: "The passages in Clement and the Apocalypse seem to be made up of a combination of phrases from Isaiah and Proverbs. The combination is noticeable, but may perhaps be accounted for by the hypothesis that it may have been made in some earlier Apocalyptic work" (A. J. Carlyle, p. 58). The join is admitted. It is then given to a work no one has, and the work is posited to hold it.
+
+5.2. *The Committee's own rule.* The same section opens: "Even in the case of N. T. works which as it appears to us were certainly known and used by Clement, such as Romans and 1 Corinthians, the citations are loose and inexact … this fact makes it in the highest degree precarious to argue from the inexactness of possible quotations of other works in the N.T., that Clement did not know, and was not using these works" (p. 37). Revelation is the one work for which the Committee supplies a lost intermediary instead.
+
+5.3. *The common source, refused once and supplied once.* For Hebrews, the Committee raised the same alternative and refused it. 1 Clement 36 cites a group of Psalms in the order Hebrews 1 cites them. "It may, indeed, be objected that the latter phenomenon might be explained as being due to the citation of some collection of Messianic passages in common use". Against that, the Committee observes that one of the Psalms "would not naturally be included in any collection of Messianic passages" (p. 46). A source no one has is refused for Hebrews because one item in the join would not belong to it. For Revelation, a source no one has is supplied to hold the whole join.
+
+5.4. *Silence.* Hebrews is not named and is graded A on its contacts. Revelation is not named and is graded D, though its contact is the one the letter itself marks as foretold, "προλέγει γὰρ ἡμῖν", and the one its editor marks. Lake's apparatus at 34.3 lists "Rev. 22, 12" beside Isaiah and Proverbs.
+
+5.5. *Lightfoot's comparison.* On the very phrase by which the letter names Paul's letter, "τοῦ μακαρίου Παύλου", Lightfoot calls the passage "perhaps the earliest instance of the specially Christian sense of μακάριος", and compares Rev 14:13, "μακάριοι οἱ νεκροὶ οἱ ἐν Κυρίῳ ἀποθνήσκοντες ἀπάρτι" (note on §47, p. 143). The epithet that names Paul dead has its New Testament comparison in Revelation.
+
+5.6. *The later literature.* These works treat 1 Clement's use of the New Testament, or its date, at length, and were not read for this note. Each is in copyright or behind a paywall:
+- D. A. Hagner, The Use of the Old and New Testaments in Clement of Rome (1973);
+- A. F. Gregory's chapter on 1 Clement in Gregory and Tuckett, eds., The Reception of the New Testament in the Apostolic Fathers (2005), the Committee's successor volume;
+- L. L. Welborn, "On the Date of First Clement" (Biblical Research 29, 1984);
+- J. A. T. Robinson, Redating the New Testament (1976), which follows Edmundson's early dates.
+
+They are declared here, not represented.
+
+## 6. The same measure
+
+6.1. The measure the Committee applied to Hebrews is: contacts certain enough to show use, a name not required. Applied to Revelation, it finds the following in 1 Clement. The full reading, with its instruments, is the working file "1 Clement read against Revelation" on revelationfirst.com.
+
+6.2. *Joins of scriptural sources that stand joined only in Revelation and 1 Clement.*
+- 34.3 / Rev 22:12. Isaiah's reward with Proverbs' "render to each". The run "ἀποδοῦναι ἑκάστῳ … ἔργον" is in no verse of the Septuagint or the rest of the New Testament.
+- 53.3–4 / Rev 3:5. Three sources make the name blotted out of the book of the living: Deut 9:14 "ἐξαλείψω τὸ ὄνομα αὐτῶν", Exod 32:32 "ἐξάλειψόν με ἐκ τῆς βίβλου σου", Ps 68:29 "ἐκ βίβλου ζώντων". Revelation has them in one clause: "οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς".
+- 34.6 / Rev 4:8 and 5:11. Daniel's myriads (Theodotion) with the trisagion of Isa 6:3, cited as one "ἡ γραφή". This is the weakest of the joins: the pairing may already have been liturgical.
+- "μέγα καὶ θαυμαστόν" (26.1, 50.1, 53.3; Rev 15:1). The Septuagint never has the singular phrase. At 53.3 the letter quotes Deut 9:14 and replaces its "μέγα καὶ ἰσχυρόν" with Revelation's "μέγα καὶ θαυμαστόν". At 26.1 the phrase follows a sign, as at Rev 15:1.
+
+6.3. *A scene told with Revelation's furniture.* 43.2–5 retells the rods of Numbers 17 and adds what Numbers lacks:
+- the rods bound and sealed with the phylarchs' rings;
+- the tent shut and its keys sealed;
+- the seals shown in the morning;
+- the tent of witness opened.
+
+Numbers (LXX, Swete as seated), Josephus (AJ 4.63–65) and Philo (Mos. 2.178–180) have none of these. Revelation has the twelve tribes' names inscribed (21:12), the tribes sealed (7:4–8), the sealed book opened by the one found worthy (5:1–2), the key that opens (3:7), and "ἠνοίγη ὁ ναὸς τῆς σκηνῆς τοῦ μαρτυρίου" (15:5).
+
+6.4. *Shared terms.*
+- παντοκράτωρ: Revelation 9 times, 1 Clement 7, the rest of the New Testament once, in a quotation (2 Cor 6:18).
+- The number of the elect: 2.4, 35.4, 58.2, 59.2; Rev 6:11, 7:4.
+- A doxology with a throne in it: 65.2; Rev 5:13.
+- Glory, honour and authority given by God to earthly rulers (61.1–2). This is the vocabulary of Rev 13:2 and 17:12–17, with the giving traced the other way.
+
+6.5. Measured as Hebrews is measured, Revelation's contacts are more marked than Hebrews', not less. The Hebrews contacts are paraphrase. Revelation's include joins no other text holds and a quotation altered to Revelation's wording.
+
+## 7. What the letter can and cannot adjudicate
+
+7.1. It can place 1 Corinthians before itself by name, and Hebrews by contacts. Under the same measure it can place Revelation before itself, on the joins of §6.2 and the scene of §6.3.
+
+7.2. It cannot fix its own date without Irenaeus and Eusebius (§3).
+
+7.3. It cannot date Revelation. Its one marker, 1.1, is read through the Domitianic frame that dates Revelation (§3.5).
+
+7.4. It cannot order Paul and Revelation.
+- It names Paul's letter and carries Revelation's joins. Both books are before it, and nothing in it says which came first.
+- In the received use, the order comes from four steps taken outside the letter: Paul dated by Acts; Revelation dated by Irenaeus; the letter dated by the same Irenaeus; and the letter's not naming Revelation read as Revelation's absence, while its not naming Hebrews is read as nothing.
+
+7.5. The letter is a witness that Paul's letters existed by the end of the century. It is not a witness that they existed before Revelation. Used for that, it is being asked to decide a question it never addresses, by a measure it is not held to for Hebrews.
+
+## 8. Sources
+
+- 1 Clement: ed. K. Lake, The Apostolic Fathers I (1912), as seated (clement-of-rome-greek).
+- Revelation and the New Testament: Nestle 1904, as seated (gnt-nestle1904).
+- Septuagint: Swete, as seated (lxx-swete).
+- Eusebius, Historia ecclesiastica: Lake, as seated.
+- Josephus, Antiquitates: as seated (josephus).
+- Philo, De vita Mosis: as seated (philo).
+- J. B. Lightfoot, The Apostolic Fathers, Part I: S. Clement of Rome, vol. 2 (1890), as seated (lightfoot-apostolic-fathers-1889-1890).
+- A Committee of the Oxford Society of Historical Theology, The New Testament in the Apostolic Fathers (Oxford, 1905): public domain, read from archive.org (thenewtestamenti00unknuoft).
+- G. Edmundson, The Church in Rome in the First Century (Bampton Lectures 1913): public domain, read from archive.org (churchinromeinfi00edmu).
+- Declared, not read (§5.6): Hagner 1973; Gregory in Gregory and Tuckett 2005; Welborn 1984; Robinson 1976.
