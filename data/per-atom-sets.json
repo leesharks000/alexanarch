@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 647,
- "with_atom_set": 643,
+ "count": 648,
+ "with_atom_set": 644,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -208437,6 +208437,260 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-17",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-17"
+  },
+  {
+   "id": "TGT-dep-1858-what-the-letter-can-date",
+   "name": "What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order (EA-REVFIRST-CLEMENT-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Grammata: Journal of Operative Philology); philological note': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1858,
+     "title_quote": "What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order (EA-REVFIRST-CLEMENT-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "What the Letter Can Date",
+      "What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order (EA-REVFIRST-CLEMENT-01)",
+      "EA-REVFIRST-CLEMENT-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "What the Letter Can Date: 1 Clement as Evidence for Paul, for Revelation, and for Their Order (EA-REVFIRST-CLEMENT-01)",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-17",
+      "17 December 2026",
+      "December 17, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-17",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A locus fails if the seated text does not say what it is reported to say. A configuration claim fails if a verse in the Septuagint or New Testament is shown joining the same sources. The rods claim fails if a source earlier than or independent of 1 Clement is shown telling Numbers 17 with the seals, keys and opened tent. The frame claim fails if a date for 1 Clement is shown that does not depend on Irenaeus, Eusebius or the reading of 1.1 as Domitian's persecution. The finding fails if the letter is shown to contain evidence that orders Paul's letters before Revelation.",
+     "evidence": [
+      {
+       "record_quote": "A locus fails if the seated text does not say what it is reported to say.",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Grammata: Journal of Operative Philology); philological note",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Grammata: Journal of Operative Philology); philological note",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1858"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1820",
+      "He Was Seen",
+      "#1851",
+      "Both Ways",
+      "#1826",
+      "EA-CORPORA-46",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "He Was Seen (#1820), Both Ways (#1851), EA-CORPORA-46 (#1826), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1820",
+       "locus": "data/registry.json #1858"
+      },
+      {
+       "record_quote": "#1851",
+       "locus": "data/registry.json #1858"
+      },
+      {
+       "record_quote": "#1826",
+       "locus": "data/registry.json #1858"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1858"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1858",
+      "AXN:0E42",
+      "deposit 1858",
+      "0E42"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E42.PHILOLOGICAL.🌾👉🔄🪟🟡💧",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1858"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1858 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-17",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-17"
   }
  ],
  "entity_pass": {
@@ -209214,6 +209468,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1857-testament"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-17",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1858-what-the-letter-can-date"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
