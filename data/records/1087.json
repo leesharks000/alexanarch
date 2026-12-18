@@ -84,12 +84,24 @@
   "Zenodo deletion"
  ],
  "mint_source": {
-  "kind": "github_issue",
+  "kind": "manual_session_mint",
   "issue_number": 12,
   "repository": "leesharks000/alexanarch",
   "minted_by_workflow": ".github/workflows/mint-axn.yml",
   "minted_by_script": "scripts/mint_deposit.py",
-  "minted_via": "self_serve_validated_pr"
+  "minted_via": "direct_repo_access",
+  "main_commit": "b76a9022bfb56d5b0f3f5aa15eaffebe32998f51",
+  "parallel_mint": {
+   "by": ".github/workflows/mint-axn.yml",
+   "at": "2026-07-17T14:26:01Z",
+   "branch": "mint/0450-issue-12",
+   "head": "fcb869c3ce871eb4970f49cc0b203b28e6bb7e59",
+   "pull_request": "https://github.com/leesharks000/alexanarch/pull/13",
+   "state": "open, never merged; kept as historical witness",
+   "axn": "AXN:0450.UNCLASSIFIED.🗡️🧡🎇🔗🪄🧲",
+   "receipt": "issue #12, comment of 2026-07-17 14:28:37 UTC"
+  },
+  "note": "The record on main was minted by a working session with mint_deposit.py from issue #12, family set GOVERNANCE per the #1086 precedent; minted_via previously read self_serve_validated_pr, the workflow's route, which this record did not take. Corrected 2026-12-18."
  },
  "body_status": {
   "class": "full",
@@ -149,9 +161,27 @@
    "reason": "DESCRIPTION MARKDOWN NORMALISED: heading markers and over-long emphasis runs that the renderer emits literally",
    "was": "*The archive is made out of compression damage.*\n— session theorem, 2026-07-17, retained here as epigraph: poetically true of this archive's origin, and qualified in §II for archives generally.\n\n---\n\n## Abstract\n\nArchives reconstructed after destructive platform removal survive as mixtures: complete works, partial witnesses, metadata shadows. When such an archive generates a new compression layer — PDFs for scholarly indexing, structured data for knowledge graphs, text for training corpora — inherited damage becomes invisible unless completeness status travels with every derivative. A stub compressed without marking enters downstream systems as a low-quality complete document. A stub compressed with the lacuna mark enters as a high-quality incomplete document — a different category entirely, and the category on which the survival of damaged archives depends.\n\nThis deposit specifies the Lacuna Protocol: a third archival mark — the Lacuna (controlled value `LACUNA`; display form ∅) — orthogonal to the Obelus (÷, critical custody) and the Tombstone (🪦, documented severance); an object model separating the source work, the surviving witness, and the generated derivative; a registry schema making completeness a first-class, typed, adjudicated property; normative conformance requirements; a recovery lifecycle under which the scar remains constitutive even when the wound is repaired; and a worked example: the audit, adjudication, field-write, and 1,084-document PDF compression of the Alexanarch corpus executed 2026-07-17, with live links, immutable byte-state evidence, and its own residual findings disclosed.\n\nThe protocol's refusal is precise. It refuses the Pristine Fallacy at the ingestion layer: the substitution of substrate identity (*the PDF exists, therefore it is complete*) for methodological assessment (*the PDF is a compression scar, and the scar is the evidence*). The protocol does not repair absence by pretending the work has returned. It repairs the archive's relation to absence by making the absence travel with every representation derived from it.\n\n## I. Definitions and Object Layers\n\nThe protocol distinguishes three objects that prior archival practice routinely conflates: […full text at full_text_path]",
    "now": "*The archive is made out of compression damage.*\n— session theorem, 2026-07-17, retained here as epigraph: poetically true of this archive's origin, and qualified in §II for archives generally.\n\n---\n\nAbstract\n\nArchives reconstructed after destructive platform removal survive as mixtures: complete works, partial witnesses, metadata shadows. When such an archive generates a new compression layer — PDFs for scholarly indexing, structured data for knowledge graphs, text for training corpora — inherited damage becomes invisible unless completeness status travels with every derivative. A stub compressed without marking enters downstream systems as a low-quality complete document. A stub compressed with the lacuna mark enters as a high-quality incomplete document — a different category entirely, and the category on which the survival of damaged archives depends.\n\nThis deposit specifies the Lacuna Protocol: a third archival mark — the Lacuna (controlled value `LACUNA`; display form ∅) — orthogonal to the Obelus (÷, critical custody) and the Tombstone (🪦, documented severance); an object model separating the source work, the surviving witness, and the generated derivative; a registry schema making completeness a first-class, typed, adjudicated property; normative conformance requirements; a recovery lifecycle under which the scar remains constitutive even when the wound is repaired; and a worked example: the audit, adjudication, field-write, and 1,084-document PDF compression of the Alexanarch corpus executed 2026-07-17, with live links, immutable byte-state evidence, and its own residual findings disclosed.\n\nThe protocol's refusal is precise. It refuses the Pristine Fallacy at the ingestion layer: the substitution of substrate identity (*the PDF exists, therefore it is complete*) for methodological assessment (*the PDF is a compression scar, and the scar is the evidence*). The protocol does not repair absence by pretending the work has returned. It repairs the archive's relation to absence by making the absence travel with every representation derived from it.\n\nI. Definitions and Object Layers\n\nThe protocol distinguishes three objects that prior archival practice routinely conflates: […full text at full_text_path]"
+  },
+  {
+   "date": "2026-12-18",
+   "field": "mint_source",
+   "reason": "the mint route corrected: minted directly on main by a working session (commit b76a9022bf), not through the workflow's PR; the parallel workflow mint recorded; at the author's word (2026-12-18 10:37: 'yup, adopted')",
+   "was": "self_serve_validated_pr",
+   "now": "direct_repo_access"
+  },
+  {
+   "date": "2026-12-18",
+   "field": "axn_prior",
+   "reason": "the workflow's parallel mint, AXN:0450.UNCLASSIFIED (branch mint/0450-issue-12, PR #13, never merged), kept as historical witness under §IV.4; the AXN is unchanged",
+   "now": "AXN:0450.UNCLASSIFIED.🗡️🧡🎇🔗🪄🧲"
+  },
+  {
+   "date": "2026-12-18",
+   "field": "remediation_note",
+   "reason": "the double mint of 2026-07-17 disclosed as the record's own residual finding; found by Codex working with Alice Thornburgh, answered in #1485"
   }
  ],
- "date_modified": "2026-08-06",
+ "date_modified": "2026-12-18",
  "journal": "Grammata: Journal of Operative Philology",
  "journal_assignment": {
   "assigned": "2026-08-15",
@@ -165,6 +195,15 @@
  "line": "doi-severance-and-restoration",
  "line_parent": "infrastructure",
  "line_basis": "derived",
+ "axn_prior": [
+  {
+   "axn": "AXN:0450.UNCLASSIFIED.🗡️🧡🎇🔗🪄🧲",
+   "hash": "5acee8333e352432c4e56f01947556aad3b840e20d38d0c03af88ac9c8cf06bc",
+   "until": "2026-07-17",
+   "why": "a parallel mint, never held on main: the mint workflow minted issue #12 at 14:26:01 UTC on the branch mint/0450-issue-12 (head fcb869c3ce, PR #13, never merged) and posted this form as its receipt on issue #12; the same bytes were minted on main at 14:27:54 UTC (commit b76a9022bf) with the family set GOVERNANCE. Kept as historical witness (#1087 §IV.4)."
+  }
+ ],
+ "remediation_note": "The Lacuna Mark minted twice. On 17 July 2026 the mint workflow minted issue #12 at 14:26:01 UTC on a branch (mint/0450-issue-12), as AXN:0450.UNCLASSIFIED.🗡️🧡🎇🔗🪄🧲, opened PR #13 and posted that form as its receipt on issue #12. At 14:27:54 UTC a working session minted the same bytes directly on main (commit b76a9022bf) with the family set GOVERNANCE, per the #1086 precedent: same position, same six glyphs, same SHA-256, a different family word. PR #13 was never merged. The record has carried GOVERNANCE on main from its first commit there, so the parallel form never was its state; the receipt named a state the record never held, and nothing on the record said so for five months, until a reader working with Alice Thornburgh traced it (lsdsupersoaker/how-to-save-the-world-alexanarch#2, 2026-12-17). Thirteen minutes after the double mint, commit 5eca83f7b4 made the single deposit pipeline (scripts/deposit_pipeline.py) and retired the manual path whose number-picking produced the collisions this record's §V discloses; DEPOSIT-FLOW.md formalizes the family override as 'the #1086/#1087 precedent'. Under this record's own recovery rule (§IV.4: the prior derivative 'RETAINED as historical witness (superseded, not deleted)'), the parallel form is kept as a prior form of the record, PR #13 and its branch are kept as evidence, and the mint route is corrected with its earlier value kept in the record's history. This is the record's own residual finding, disclosed as §V discloses its others. https://github.com/leesharks000/alexanarch/pull/13 · https://github.com/leesharks000/alexanarch/commit/b76a9022bfb56d5b0f3f5aa15eaffebe32998f51 · https://github.com/leesharks000/alexanarch/issues/1485",
  "_projection": {
   "note": "Derived file. Canonical machine record is this entry in data/registry.json; the human record is the record_url. Do not edit this file.",
   "record_url": "https://www.alexanarch.org/s/records/1087/",
