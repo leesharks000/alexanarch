@@ -1,9 +1,9 @@
 {
  "_note": "EA-CORPORA-01 — the seated primary source corpora. Each seat is a directory under data/corpora/ holding as-fetched originals, flat ref-tagged normalized text, a commit-pinned source.json, and a SHA-256 manifest. INDEX COMPLETENESS (2026-08-28): this index had drifted to 17 of 39 seats — the second and third seatings never reached it. It is now complete against data/corpora/ and gated by scripts/seat_corpus_postflight.py, which fails when any of the four surfaces of a seat disagree: the seat directory, this index, a seating deposit, and the rendered card at traininglayerliterature.org/originals/<name>/.",
  "_source": "https://www.alexanarch.org/api/corpora.json",
- "_generated": "2026-12-18T22:27:56.442215Z",
- "seats": 489,
- "lines_total": 27799111,
+ "_generated": "2026-12-18T23:05:38.857644Z",
+ "seats": 491,
+ "lines_total": 27914996,
  "principle": "Originals wherever they exist. Where only a translation is available the seat is not taken; where a licence cannot be verified at the file the seat is not taken. Absences are declared, dated and reasoned.",
  "corpora": [
   {
@@ -53371,7 +53371,84 @@
    "scope": "Origen in Greek with Migne's facing Latin: the Commentary on Matthew and the other works of PG 13, with the De la Rue notes",
    "data": "https://www.alexanarch.org/data/corpora/origen-migne-pg13/",
    "axn": null
+  },
+  {
+   "seat": "EA-CORPORA (next seating; card number pending deposit)",
+   "corpus": "orosius-csel-5",
+   "edition": "Pauli Orosii Historiarum adversum paganos libri VII, accedit eiusdem Liber apologeticus, rec. Carolus Zangemeister, Corpus Scriptorum Ecclesiasticorum Latinorum 5 (Vienna: Gerold, 1882)",
+   "license": {
+    "payload": "Zangemeister's edition (1882) is public domain; the Internet Archive item carries the Public Domain Mark 1.0. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "PauliOrosiiHistoriarumAdversumPagano",
+      "url": "https://archive.org/details/PauliOrosiiHistoriarumAdversumPagano",
+      "files": [
+       "Pauli_Orosii_Historiarum_adversum_pagano_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Pauli Orosii Historiarum adversum paganos libri VII accedit eiusdem Liber apologeticus",
+       "date": "1882",
+       "sha1_as_listed": "715d564fea5cbfd9ca6f30bb57b6d8ce6f81f4d8"
+      }
+     }
+    ],
+    "transport": "in-session fetch from archive.org/download, 2026-12-18; sha256 of the file as fetched in MANIFEST.sha256"
+   },
+   "language": "lat",
+   "lines": 68564,
+   "verified_loci": [
+    "Hist. 7.6.15: the year, 'Anno eiusdem nono', given as what 'Iosephus refert' — 'Anno eiusdem nono expulsos per Claudium Vrbe Iudaeos' (text/orosius.ocr.txt l. 29552)",
+    "Hist. 7.6.15: 'sed me magis Suetonius mouet' (OCR 'losephus') — 'losephus refert, sed me magis Suetonius mouet' (text/orosius.ocr.txt l. 29553)",
+    "Hist. 7.6.15: Suetonius quoted as 'inpulsore Christo' — 'modo: Claudius Iudaeos inpulsore Christo adsidue' (text/orosius.ocr.txt l. 29554)",
+    "Hist. 7.6.16: 'nequaquam discernitur' — 'uoluerit expelli, nequaquam discernitur.' (text/orosius.ocr.txt l. 29558)"
+   ],
+   "why_seated": "The Pauline Priority Ledger (revelationfirst.com, unfolding/notebook/work/priority/PAULINE-PRIORITY-LEDGER.md), row A2: the year 49 for the Claudian expulsion, Hist. 7.6.15, which Orosius gives as what Josephus reports and sets beside Suetonius.",
+   "scope": "Orosius in Latin: the seven books of the Historiae against the pagans, with the Liber apologeticus and Zangemeister's apparatus",
+   "data": "https://www.alexanarch.org/data/corpora/orosius-csel-5/",
+   "axn": null
+  },
+  {
+   "seat": "EA-CORPORA (next seating; card number pending deposit)",
+   "corpus": "cassius-dio-boissevain-ii",
+   "edition": "Cassii Dionis Cocceiani Historiarum Romanarum quae supersunt, ed. Ursulus Philippus Boissevain, vol. II (Berlin: Weidmann, 1895)",
+   "license": {
+    "payload": "Boissevain's edition (1895) is public domain; the Internet Archive item is marked NOT_IN_COPYRIGHT. The archive asserts no licence over the payload.",
+    "record": "CC-BY-4.0 applies to this seat record only."
+   },
+   "origin": {
+    "items": [
+     {
+      "source": "Internet Archive",
+      "identifier": "cassiidionishist02cassuoft",
+      "url": "https://archive.org/details/cassiidionishist02cassuoft",
+      "files": [
+       "cassiidionishist02cassuoft_djvu.txt"
+      ],
+      "catalogue": {
+       "title": "Cassii Dionis Cocceiani Historiarvm romanarvm qvae svpersvnt, vol. 2",
+       "date": "1895",
+       "sha1_as_listed": "90d46320c05feddb4d6ed31f02d3349d27ef76bf"
+      }
+     }
+    ],
+    "transport": "in-session fetch from archive.org/download, 2026-12-18; sha256 of the file as fetched in MANIFEST.sha256"
+   },
+   "language": "grc",
+   "lines": 47321,
+   "verified_loci": [
+    "Dio 60.6.6: τούς τε Ἰουδαίους πλεονάσαντας αὖθις (Greek OCR as Latin letters) — 'rovg  re  'lovdaiovg  ni.eovdaavrag  aSO-ig' (text/cassiidionishist02cassuoft.ocr.txt l. 45511)",
+    "Dio 60.6.6: οὐκ ἐξήλασε μέν (OCR garble) — 'xO^fjVut,  ovy  t^i']/.uae  iiiv' (text/cassiidionishist02cassuoft.ocr.txt l. 45513)",
+    "Dio 60.6.6: μὴ συναθροίζεσθαι (OCR garble) — 'ae  fii]    avvaO-Qoi^eaO^ai.' (text/cassiidionishist02cassuoft.ocr.txt l. 45514)"
+   ],
+   "why_seated": "The Pauline Priority Ledger (revelationfirst.com, unfolding/notebook/work/priority/PAULINE-PRIORITY-LEDGER.md), row A2: Dio 60.6.6, the Jews not expelled but forbidden to meet, in his account of the start of Claudius' reign.",
+   "scope": "Cassius Dio in Greek, books 41-60, with Boissevain's apparatus and the excerptors; the Greek OCR is a Latin-letter garble and is kept as given",
+   "data": "https://www.alexanarch.org/data/corpora/cassius-dio-boissevain-ii/",
+   "axn": null
   }
  ],
- "count": 489
+ "count": 491
 }
