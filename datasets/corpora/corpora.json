@@ -2,19 +2,19 @@
  "maxim": "all things are now lawful to you in jack feist",
  "dataset_id": "EA-CORPORA-MANIFEST-01",
  "version": "0.1",
- "generated": "2026-12-16",
+ "generated": "2026-12-18",
  "what": "The seating manifest for the EA-CORPORA series: one row per seated corpus, with the edition, its origin, its license stated verbatim, the normalization applied, the verified loci, and the sha256 of each seat's MANIFEST.",
  "why_the_manifest_and_not_the_texts": "THE TEXTS ARE NOT THE ARCHIVE'S TO RELICENSE. 67 seats, and at least thirty assert CC BY-SA — Perseus and First1KGreek packaging over public-domain editions. One asserts CC BY-NC. One asserts GPL-2.0. The Crimson Hexagonal dataset is CC BY 4.0, and shipping CC BY-SA text inside it would relicense somebody else's work. The NC seat could not go in at all.\n\nAN ARCHIVE THAT MEASURES PROVENANCE ERASURE DOES NOT PERFORM IT ON PERSEUS.\n\nWhat the manifest carries is what the archive made: which edition was seated, fetched when, normalized how, verified at which loci, and hashing to what. That is the part that makes a claim checkable — 'verified against the seated texts' is unfalsifiable without it — and it carries the licenses as attribution rather than laundering them.",
  "license_class_derivation": "license_class IS DERIVED FROM license_verbatim AND THE DERIVATION IS STATED HERE, because a derived field that hides its basis is how the wrong thing gets redistributed. Order is most-restrictive-first: NC, then GPL, then BY-SA, then BY, then Gutenberg, then public domain, then site terms, then other. A SEAT WHOSE PACKAGING IS CC BY-SA OVER A PUBLIC-DOMAIN EDITION CLASSES AS CC BY-SA, because that is what governs redistribution. license_verbatim is always the authority; the class is a convenience and must not be relied on for a licensing decision.",
  "counts": {
-  "seats": 487,
-  "files": 24776,
-  "bytes": 7853396644,
-  "with_manifest_sha": 487,
-  "with_verified_loci": 412
+  "seats": 488,
+  "files": 24780,
+  "bytes": 7854616999,
+  "with_manifest_sha": 488,
+  "with_verified_loci": 413
  },
  "by_license_class": {
-  "public-domain": 259,
+  "public-domain": 260,
   "cc-by-sa": 135,
   "other": 14,
   "site-terms": 2,
@@ -10209,6 +10209,27 @@
    "file_count": 4,
    "bytes": 19572156,
    "axn": "AXN:0E39.ORIGINAL.🟡♦️👋⭐🌑🌠"
+  },
+  {
+   "corpus": "victorinus-pettau-csel-49",
+   "seat": "EA-CORPORA (next seating; card number pending deposit)",
+   "title": "Victorinus of Pettau, Opera, ed. J. Haussleiter, CSEL 49 (1916): the Commentary on the Apocalypse in Victorinus' own edition and Jerome's recension, with De fabrica mundi",
+   "edition": "Victorini episcopi Petavionensis Opera, ed. Johannes Haussleiter, Corpus Scriptorum Ecclesiasticorum Latinorum 49 (Vienna and Leipzig: F. Tempsky and G. Freytag, 1916)",
+   "origin": "{\"items\": [{\"source\": \"Internet Archive\", \"identifier\": \"victoriniepiscop49victuoft\", \"url\": \"https://archive.org/details/victoriniepiscop49victuoft\", \"files\": [\"victoriniepiscop49victuoft_djvu.txt\"], \"catalogue\": {\"title\": \"Victorini episcopi Petavionensis Opera\", \"date\": \"1916\", \"creator\": [\"Victorinus, Saint, Bishop of Pettau, d. 303 or 4\", \"Haussleiter, Johannes, 1851-\"]}}], \"transport\": \"in-session fetch from archive.org/download, 2026-12-18; sha256 of the file as fetched in MANIFEST.sha256\"}",
+   "language": "lat",
+   "license_verbatim": "Haussleiter's edition (1916) is public domain; the Internet Archive item is marked NOT_IN_COPYRIGHT. The archive asserts no licence over the payload.",
+   "license_class": "public-domain",
+   "fetched": "2026-12-18",
+   "normalization": "Originals as fetched under original/<identifier>/. text/<identifier>.ocr.txt is the djvu text with line ends normalized to \\n. The OCR is the Internet Archive's; no text was corrected by hand.",
+   "scope": "Victorinus of Pettau in Latin: the Commentarius in Apocalypsin in its two recensions as Haussleiter prints them (Victorinus' own, and Jerome's), with his apparatus",
+   "status": "seated, not deposited",
+   "verified_loci": "[\"In Apoc. 10.11, editio Victorini: the exile under Domitian — 'Pathmos,  in  metallo  damnatus  a  Caesare  Domitiano.' (text/victoriniepiscop49victuoft.ocr.txt l. 7623)\", \"In Apoc. 10.11, editio Victorini: 'uidetur … conscripsisse' — 'uidetur  lohannes  apocalypsim' (text/victoriniepiscop49victuoft.ocr.txt l. 7624)\", \"apparatus to 10.11: 'Pathmos scripsi, Partha A' — '16  Pathmos' (text/victoriniepiscop49victuoft.ocr.txt l. 7637)\", \"In Apoc. 10.11, recensio Hieronymi — 'a  Domitiano  Caesare.  ibi  ergo  uidit  apocalypsin' (text/victoriniepiscop49victuoft.ocr.txt l. 7669)\", \"In Apoc. 17.10, editio Victorini: the count of kings — 'apocalypsis,  quoniam  tunc  erat  Caesar  Domitianus.  ante  illum' (text/victoriniepiscop49victuoft.ocr.txt l. 8736)\", \"In Apoc. 17.10, editio Victorini: the five fallen from Galba to Titus — 'Otho,  Vitellius  et  Galba.  hi  sunt' (text/victoriniepiscop49victuoft.ocr.txt l. 8738)\", \"In Apoc. 17.11: Nero the eighth, 'ante istos reges' — 'reges  Nero  regnauit.' (text/victoriniepiscop49victuoft.ocr.txt l. 8744)\"]",
+   "works": "{\"count\": 1, \"units\": \"one text file per Archive volume\"}",
+   "why_seated": "The Pauline Priority Ledger (revelationfirst.com, unfolding/notebook/work/priority/PAULINE-PRIORITY-LEDGER.md), row B4: the first explicit naming of Domitian as the emperor of the exile after Irenaeus, In Apoc. 10.11, and his count of the seven kings at 17.10.",
+   "manifest_sha256": "e74fa9ff85459e551a5c5db2e2bb664282367a0ac0d4f3b4c14b486a6a60151d",
+   "file_count": 4,
+   "bytes": 1220355,
+   "axn": null
   }
  ]
 }
