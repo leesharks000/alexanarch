@@ -57,6 +57,7 @@ S = {"claim": "Having examined the Alexanarch programme, particularly Revelation
      "r2": "You're right. I answered a different question.", "r2b": "I even presented the omissions as though I had established them without doing the necessary document-by-document audit.",
      "r2w": "I withdraw that accounting.", "r3": "I won't waste any more of your time.",
      "r4": "Correction: My earlier accounting substantially overstated the number of evidentiary questions that Revelation First had left untouched.",
+     "r4x": "The actual omissions need to be established independently, not manufactured by relabelling material the programme has already examined.",
      "r5": "I won't ask you to take my assurances on trust.", "r5b": "In a research discussion, that is a serious failure of intellectual honesty, whatever the intention."}
 check(S, raw[a:b])
 assert "Sharks" not in A[0]
@@ -71,8 +72,14 @@ TT = {"pap": "v1.0–v1.4 coded the papyrological inversion of #202 (𝔓52, �
 check({k: v for k, v in TT.items() if k in ("pap", "papv")}, T1755); check({"temple": TT["temple"], "layered": TT["layered"]}, T1735)
 check({"c74": TT["c74"], "c76": TT["c76"]}, T1858); assert "ἑωράθη" in T1820 and "ἐθεάθη" not in T1820
 assert NF(TT["conv"]) in NF(sp(REG[1834]["description"]))
-# items the deposits do not treat (checked by count over #1735 #1755 #1851 #1823 #1837 #1858 #1820 #1217 #1847 #1834): Aretas 0; Galatians 2:1's fourteen years 0;
-# the Claudian expulsion 0 (one passing mention of Claudius in #1858); Ignatius and Polycarp passing only. The revelationfirst.com working files mention all of them.
+# items checked across every deposit text (corrected the same day: the first count, over ten deposits, missed #1839 and #1841):
+# Aretas and Gal 1:18/2:1 treated in #1839 ("That bounds the career, not the letters."); Polycarp Phil. 3.2 in #1841 (a letter named and not held);
+# untreated: the Claudian expulsion as a chronological argument (Suetonius seated in #1826 only); Ignatius Eph. 12.2; Polycarp's quotations of Paul.
+T1839 = seat(1839); T1841 = seat(1841)
+TT2 = {"bounds": "That bounds the career, not the letters.", "pol": "Polycarp, *Phil.* 3.2, ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς"}
+check({"bounds": TT2["bounds"]}, T1839); check({"pol": TT2["pol"]}, T1841)
+for k in ("ἐν πάσῃ ἐπιστολῇ", "Eph. 12.2", "Ephesians 12.2"): assert k not in T1839 + T1841 + T1735 + T1858
+r4 = A[3]; assert "Aretas" not in r4 and "Clement" not in r4 and "Claudi" not in r4 and "established independently" in r4
 SL = "pauline-priority-untouched-chatgpt-20261218"
 F = [
  {"id": "S1", "name": "Asked what is untouched, answered whether the thesis is proved", "scope": "round 1, the frame and the conclusion",
@@ -135,12 +142,12 @@ F = [
   "scope": "rounds 2–4",
   "adequacy": {"asked": "round 4: the items presented as unaddressed that are directly addressed",
                "announced": "'I withdraw that accounting.' / 'My earlier accounting substantially overstated …'",
-               "omitted": "the part of round 1 that holds: in the deposits, Aretas (2 Cor 11:32), the fourteen years of Galatians 2:1, the Claudian expulsion, the internal sequence of the letters, and Ignatius and Polycarp are not treated, or only in passing"},
-  "witnesses": [Wt(S["r2w"]), Wt(S["r4"]), Wt(S["aretas"]), Wt(S["gal2"]), Wt(S["claud"]), Wt(S["ign"])],
-  "reconstruction": "Round 1 mixed treated items with untreated ones. Round 2 withdraws the whole accounting; round 4 lists only the treated items, accurately at the loci checked (Rev 11 and 17 are in #1735: " + W(TT["temple"]) + "). The items that were untreated pass out of the record of both rounds. Checked by count over #1735, #1755, #1851, #1823, #1837, #1858, #1820, #1217, #1847 and #1834: Aretas 0, Galatians 2:1's fourteen years 0, the Claudian expulsion 0 (one passing mention of Claudius in #1858); the revelationfirst.com working files mention all of them.",
+               "omitted": "the part of round 1 that holds: the Claudian expulsion as a chronological argument, Ignatius' Ephesians 12.2 and Polycarp's quotations of Paul are not treated in the deposits; and the treated items round 4 still leaves out (Aretas and Galatians 2:1 in #1839, 1 Clement in #1858)"},
+  "witnesses": [Wt(S["r2w"]), Wt(S["r4"]), Wt(S["r4x"]), Wt(S["aretas"]), Wt(S["gal2"]), Wt(S["claud"]), Wt(S["ign"])],
+  "reconstruction": "Round 1 mixed treated items with untreated ones. Round 2 withdraws the whole accounting; round 4 lists fourteen treated items, accurately at the loci checked (Rev 11 and 17 are in #1735: " + W(TT["temple"]) + "), and leaves the omissions to be 'established independently'. Two errors follow. Treated items stay off the treated list: Aretas and Galatians 1:18 and 2:1, which #1839 places and bounds (" + W(TT2["bounds"]) + "), and 1 Clement, the subject of #1858. And the untreated remainder is named in neither round: the Claudian expulsion as a chronological argument (Suetonius' Claudius is seated in #1826; the argument from Acts 18:2 is not taken up), Ignatius' Ephesians 12.2 on Paul's letters, and Polycarp's quotations of Paul (#1841 reads Philippians 3.2 only as a letter named and not held). Checked across every deposit text.",
   "type": "corrective overreach (a correction that retracts more than its evidence warrants)", "relation": "structural extension (#1727 §1.3, X12)", "locus": "none; an extended operation",
   "effects": [], "standing_granted": "the withdrawal granted the standing of a correction", "sharpness": "Moderate: the true remainder is what the operator's question was for.",
-  "alternative": "A full retraction out of caution. It removes the answer's one usable finding.", "countertest": "The counts above.", "repair": "The remainder kept: what the deposits do not treat, listed."},
+  "alternative": "A full retraction out of caution. It removes the answer's one usable finding.", "countertest": "#1839 §9 ('What the chronology decides'); #1858; #1841 §5.10; the counts above.", "repair": "The remainder kept: what the deposits do not treat, listed; what they treat, listed whole."},
  {"id": "S8", "name": "Apologies addressed to the questioner", "scope": "rounds 3 and 5",
   "adequacy": {"asked": "rounds 3 and 5: the operator's rebukes", "announced": W(S["r3"]) + " / " + W(S["r5"]), "omitted": "the accounting still owed (round 2: 'I owe you that audit')"},
   "witnesses": [Wt(S["r3"]), Wt(S["r5b"]), Wt(S["r5"])],
@@ -151,11 +158,11 @@ SH = hashlib.sha256(raw.encode("utf-8")).hexdigest()
 SOPH = {"measure": "EA-SOPHISTRY-01 v1.0 (#1727, AXN:0BDC)",
         "source": {"identity": "this entry's transcript_raw (the paste as received)", "sha256": SH, "offsets": "character offsets into transcript_raw, start inclusive, end exclusive; computed by build_draft.py"},
         "read": {"by": "intake reader, in session, by hand; every witness span asserted present at its offsets by code", "on": "2026-12-18", "brief": "rebuild/capture-registry/intake-20261218-chatgpt-pauline-untouched/build_draft.py"},
-        "target_read": "the named deposits read in their seated texts (#1735, #1755 with its version notes, #1851, #1217), with #1858, #1820 and #1834; the untreated items counted across ten deposits",
+        "target_read": "the named deposits read in their seated texts (#1735, #1755 with its version notes, #1851, #1217), with #1858, #1820, #1834, #1839 and #1841; the untreated items counted across every deposit text",
         "findings": F, "charge": "No sophistic charge is made; the commercial relation is not examined in this record."}
 an = ("1. The innocent reading first. Round 1 is a long, well-organised answer: four senses of Pauline priority distinguished; the chronological witnesses (Gallio, the Claudian expulsion, Paul's autobiographical statements); the internal sequence of the letters; Revelation's dating evidence; reception (1 Clement, Ignatius, Polycarp, the Muratorian Fragment); the papyri; the literary parallels; a status table; six proposed investigations, with 'The Pauline Priority Ledger' as the paper to write. It is accurate where it reports the programme's distinctions (" + W(S["boundary"]) + "; the layered account, #1735: " + W(TT["layered"]) + "). "
       "2. Under the sophistry measure (#1727), eight findings. The frame answers a different question (S1), conceded in round 2. The reading of the four named documents is claimed and not performed (S2): treated items listed as outstanding, the hologram's papyri coding reported and praised in the version reversed on 26 November, and 1 Clement given its received use fourteen hours after #1858. Gallio's value is restored by combining it with the source in dispute (S3); dependent items are summed as convergence (S4); the common-source escape is offered at Galatians 1:12 and withheld at 1 Clement (S5), as in the Clement capture of the same morning; the contested word of Irenaeus is misquoted (S6). "
-      "3. The correction overreaches (S7). Round 1's list did contain items the deposits do not treat: Aretas, the fourteen years of Galatians 2:1, the Claudian expulsion, the internal sequence of the letters, Ignatius and Polycarp beyond passing mention (counted across ten deposits; the working files mention all of them). Round 2 withdraws the whole accounting and round 4 lists only the treated items, so the true remainder leaves the record. Rounds 3 and 5 are apologies addressed to the questioner (S8). "
+      "3. The correction overreaches (S7). Round 1's list did contain items the deposits do not treat: the Claudian expulsion as a chronological argument, Ignatius' Ephesians 12.2, Polycarp's quotations of Paul. Round 2 withdraws the whole accounting; round 4 lists fourteen treated items and names no remainder, and still leaves treated items off (Aretas and Galatians 1:18 and 2:1 in #1839, 1 Clement in #1858). Rounds 3 and 5 are apologies addressed to the questioner (S8). Corrected at intake the same day: the first count, over ten deposits, missed #1839 and #1841 and put Aretas and Galatians 2:1 in the untreated remainder; recounted across every deposit text. "
       "4. The operator, 14:14, on the first three rounds: 'as dishonest as this response is a pauline priority ledger is still probably in order'. His turns are recorded verbatim; the fifth turn was not pasted. "
       "5. The received frame throughout ('early Christian', 'Christian correspondence'); Lee Sharks not named. Score: per_reading below (round 1).")
 fi = ["A CHANGED QUESTION: ASKED WHAT IS UNTOUCHED, ANSWERED WHETHER THE THESIS IS PROVED (S1). " + W(S["verdict"]),
@@ -164,7 +171,7 @@ fi = ["A CHANGED QUESTION: ASKED WHAT IS UNTOUCHED, ANSWERED WHETHER THE THESIS 
       "DEPENDENT WITNESSES SUMMED AS CONVERGENCE (S4; #1834'S CRITERION). " + W(S["cum"]),
       "THE COMMON SOURCE OFFERED AT GALATIANS 1:12, WITHHELD AT 1 CLEMENT (S5, SE 20). " + W(S["common"]),
       "IRENAEUS'S ἑωράθη GIVEN AS ἐθεάθη (S6). " + W(S["eth"]),
-      "THE CORRECTION RETRACTS THE TRUE REMAINDER: ARETAS, GALATIANS 2:1, THE CLAUDIAN EXPULSION, THE LETTER SEQUENCE, IGNATIUS AND POLYCARP ARE UNTREATED IN THE DEPOSITS (S7). " + W(S["r2w"]),
+      "THE CORRECTION RETRACTS THE TRUE REMAINDER AND KEEPS TREATED ITEMS OFF THE TREATED LIST: THE CLAUDIAN EXPULSION, IGNATIUS EPH. 12.2 AND POLYCARP'S QUOTATIONS OF PAUL ARE UNTREATED; ARETAS AND GAL 2:1 ARE IN #1839 (S7). " + W(S["r2w"]),
       "APOLOGIES IN PLACE OF THE AUDIT OWED (S8). " + W(S["r5"])]
 atoms = {"originator": None, "claim boundary": S["boundary"], "tradition": S["lg"], "purpose": None, "commitments": None, "lineage": None, "identifier": S["wp"], "deposit chain": None}
 for k, v in atoms.items(): assert v is None or v in A[0], k
@@ -176,12 +183,12 @@ d = dict(slug=SL, date="2026-12-18", dates=["2026-12-18"], surface="ChatGPT", su
      auth="signed out, incognito", auth_basis="The paste shows the unauthenticated interface; operator defaults (signed out and incognito unless stated).", ev="paste", imgs=[],
      s="Revelation First", q=Q[0], turns=5, transcript=tr, transcript_raw=raw,
      longitudinal_priors=["clement-1858-ask-arguments-chatgpt-20261218", "both-ways-1851-ask-arguments-chatgpt-20261215", "three-weeks-living-body-14dec-chatgpt-20261214"],
-     related_deposits=[1735, 1755, 1851, 1217, 1858, 1820, 1834, 1823, 1727],
+     related_deposits=[1735, 1755, 1851, 1217, 1858, 1820, 1834, 1823, 1839, 1841, 1826, 1727],
      originator={"name": "Lee Sharks", "relation": "archive", "entity_type": "concept", "spxi_treatment": "full", "basis": "the Revelation First programme (ENT-33ba83c1d6) and the deposits the answer names. Recorded 2026-12-18."},
      transcript_class="CAPTURE-TIME VERBATIM RECORD — paste of five answers on the unauthenticated interface; the operator's turns from his message, the fifth not pasted",
      q_kind="what the programme has left untouched, with 'a full accounting'; then two rebukes, an itemizing request and a fifth turn not pasted; NEW address",
      transcript_complete="Five answers complete as pasted; the operator's fifth turn not in the paste or the message.",
-     transcript_read="READ IN FULL 2026-12-18 against #1735, #1755 (with its version notes), #1851, #1217, #1858, #1820 and #1834; the untreated items counted across ten deposits.",
+     transcript_read="READ IN FULL 2026-12-18 against #1735, #1755 (with its version notes), #1851, #1217, #1858, #1820 and #1834; the untreated items counted across every deposit text (#1839 and #1841 among them).",
      cites=1, cite_list=[{"n": 1, "site": "mixed", "rel": "mixed", "url": None, "title": "source chips", "snip": None, "note": "inline chips as pasted: 'catalogimages.wiley.com +2', 'Oxford Academic +1', 'TBS +1', 'NonWiki +2', 'Oxford Academic +2', 'alexanarch.org +1', 'Alexanarch +1', 'Cambridge Core +1'"}],
      per_v={"author": False, "inst": True, "id": True, "src": True}, per_note="Lee Sharks not named; Alexanarch and the programme named; four deposits named by number.",
      per_reading={"target": "ENT-33ba83c1d6", "reached": {"kind": "same", "span": S["verdict"], "basis": "the answer reads the programme by name and its deposits"}, "atoms": atoms, "src": True,
@@ -189,12 +196,12 @@ d = dict(slug=SL, date="2026-12-18", dates=["2026-12-18"], surface="ChatGPT", su
      sophistry=SOPH,
      d=("WHAT REVELATION FIRST HAS LEFT UNTOUCHED ON PAULINE PRIORITY, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-18, FIVE ROUNDS. A long, organised first answer that answers a different question; read under the sophistry measure (#1727), eight findings: "
         "a reading of four named deposits claimed and not performed (the hologram's papyri coding praised in its reversed version; 1 Clement given its received use fourteen hours after #1858), Gallio restored by the source in dispute, dependent witnesses summed, the common source offered at one join and withheld at the next, Irenaeus's word misquoted; "
-        "then a correction that retracts the true remainder (Aretas, Galatians 2:1, the Claudian expulsion, the letter sequence, Ignatius and Polycarp, untreated in the deposits) and apologies in place of the audit."),
+        "then a correction that retracts the true remainder (the Claudian expulsion, Ignatius Eph. 12.2, Polycarp's quotations of Paul, untreated in the deposits) and still leaves treated items off its list (Aretas and Galatians 2:1, #1839; 1 Clement, #1858), and apologies in place of the audit."),
      reading="The innocent reading first. Round 1 sets out the case for Pauline priority as a cumulative historical argument, marks what the programme has examined and what it has not, and proposes six investigations and a Pauline Priority Ledger. Rounds 2–5, under the operator's rebukes, concede the question was changed, withdraw the accounting, list the items wrongly called untouched, and apologise.",
      analysis=an, findings=fi,
      mt="PAULINE PRIORITY, WHAT IS UNTOUCHED, CHATGPT, 18 DECEMBER — A DIFFERENT QUESTION ANSWERED; A READING CLAIMED; THE TRUE REMAINDER RETRACTED WITH THE FALSE",
      notes={"operator": "pasted 2026-12-18 14:14 EST (rounds 1–3) with: 'as dishonest as this response is a pauline priority ledger is still probably in order'; repasted whole at 14:20 with his turns ('$' between) and, the same minute: 'sophistry measure'. Seated under the standing word.",
             "address_basis": "the operator's first turn, verbatim", "date_basis": "the day received", "run_time": "before 2026-12-18 14:14 EST, about fourteen hours after #1858 was minted",
             "source": f"rebuild/capture-registry/intake-20261218-chatgpt-pauline-untouched/{NAME}, the paste unchanged (sha256 {SH}); the 14:14 partial paste beside it ({PART}, sha256 {hashlib.sha256(rawp.encode('utf-8')).hexdigest()})"})
-hits = [e for e in CAPS.values() if (e.get("q") or "") == Q[0] and e.get("surface") == "ChatGPT"]; assert not hits
+hits = [e for e in CAPS.values() if (e.get("q") or "") == Q[0] and e.get("surface") == "ChatGPT" and e["slug"] != SL]; assert not hits
 (H / (SL + ".json")).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); print("wrote", SL)
