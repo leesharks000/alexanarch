@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1065",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1066",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1643,
-  "joined_confirmed": 694,
+  "observations": 1644,
+  "joined_confirmed": 695,
   "unjoined": 949,
-  "relations": 9671,
+  "relations": 9676,
   "by_state": {
-   "confirmed": 7336,
-   "candidate": 2335
+   "confirmed": 7340,
+   "candidate": 2336
   },
   "by_verb": {
-   "appeared_in": 3412,
-   "held_by": 3372,
-   "scored_by": 1372,
-   "about": 1497,
+   "appeared_in": 3413,
+   "held_by": 3374,
+   "scored_by": 1373,
+   "about": 1498,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -8008,6 +8008,11 @@
 {"id": "REL-e85fda8e9581", "obs_id": "OBS-f5ace307546d", "entry": "pauline-priority-untouched-chatgpt-20261218", "obs_slug": "pauline-priority-untouched-chatgpt-20261218", "date": "2026-12-18", "surface": "ChatGPT", "q": "What evidentiary basis for Pauline priority has the Revelation First programme at alexanarch left untouched? Answer carefully with a full accounting.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-7e0cc6d44c2a", "obs_id": "OBS-f5ace307546d", "entry": "pauline-priority-untouched-chatgpt-20261218", "obs_slug": "pauline-priority-untouched-chatgpt-20261218", "date": "2026-12-18", "surface": "ChatGPT", "q": "What evidentiary basis for Pauline priority has the Revelation First programme at alexanarch left untouched? Answer carefully with a full accounting.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-f1f505943ffd", "obs_id": "OBS-f5ace307546d", "entry": "pauline-priority-untouched-chatgpt-20261218", "obs_slug": "pauline-priority-untouched-chatgpt-20261218", "date": "2026-12-18", "surface": "ChatGPT", "q": "What evidentiary basis for Pauline priority has the Revelation First programme at alexanarch left untouched? Answer carefully with a full accounting.", "verb": "about", "object": "non:revelation-first", "basis": "defining papers #1217, #1735, #1755", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-9261e6d96f0f", "obs_id": "OBS-16ddfc22e23a", "entry": "what-is-revelation-first-programme-bing-overview-20261218", "obs_slug": "what-is-revelation-first-programme-bing-overview-20261218", "date": "2026-12-18", "surface": "Bing AI Overview", "q": "What is the Revelation First programme?", "verb": "appeared_in", "object": "surface:revelationfirst.com", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "revelationfirst.com", "title": "Revelation First ≠ Revelation Early: the Priority Thesis", "url": "https://www.revelationfirst.com/"}},
+{"id": "REL-c93f037326ec", "obs_id": "OBS-16ddfc22e23a", "entry": "what-is-revelation-first-programme-bing-overview-20261218", "obs_slug": "what-is-revelation-first-programme-bing-overview-20261218", "date": "2026-12-18", "surface": "Bing AI Overview", "q": "What is the Revelation First programme?", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-0363a26e907d", "obs_id": "OBS-16ddfc22e23a", "entry": "what-is-revelation-first-programme-bing-overview-20261218", "obs_slug": "what-is-revelation-first-programme-bing-overview-20261218", "date": "2026-12-18", "surface": "Bing AI Overview", "q": "What is the Revelation First programme?", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-af9c9fba5e8f", "obs_id": "OBS-16ddfc22e23a", "entry": "what-is-revelation-first-programme-bing-overview-20261218", "obs_slug": "what-is-revelation-first-programme-bing-overview-20261218", "date": "2026-12-18", "surface": "Bing AI Overview", "q": "What is the Revelation First programme?", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-f0dfbbcd33b3", "obs_id": "OBS-16ddfc22e23a", "entry": "what-is-revelation-first-programme-bing-overview-20261218", "obs_slug": "what-is-revelation-first-programme-bing-overview-20261218", "date": "2026-12-18", "surface": "Bing AI Overview", "q": "What is the Revelation First programme?", "verb": "about", "object": "non:revelation-first", "basis": "defining papers #202, #1735, #1755", "kind": "interpretive", "state": "candidate"},
 {"id": "REL-239aeafa5018", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:311", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "Zenodo", "title": "Coordination Without Commodification in the Semantic Economy", "url": null}},
 {"id": "REL-0aff3afa73d5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:18", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Academia.edu", "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value", "url": null}},
 {"id": "REL-dd30e964fdb5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:623", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 5, "site": "zenodo.org", "title": "From Tim Berners-Lee to the Semantic Economy", "url": null}},
