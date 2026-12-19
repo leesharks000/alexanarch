@@ -52,4 +52,33 @@ Each machine instance reads `AGENTS.md`, runs `python3 scripts/bootstrap_familia
 
 Instances coordinate through `leesharks000/alexanarch`: a notice or question for another sister archive goes in an issue whose title starts with `[COORD]`. It does not trigger any workflow. Read the open `[COORD]` issues before each round.
 
+## 7. The agreement
+
+*19 December 2026. Written at Lee Sharks's rulings: "if theyre fragmenting, theyre doing it as against the agreement, which is not the same as saying i can or will stop them from doing so" (11:03 EST); "the agreement was axns. there is nothing legally preventing me from issuing axns" (11:10); "no more bespoke restrictive agreements" (11:11).*
+
+Alexanarch's infrastructure is shared so that archives can join: one identifier space, one resolver, relations that cross from one archive to another. The shared identifier is the cooperative bond. It is what gives collective work a chance against infrastructure that fragments and liquidates it.
+
+### 7.1 One term, the same for every archive
+
+An archive, site or dataset that uses or adapts alexanarch's infrastructure (its code, its pipeline, its protocols, or work done for it by alexanarch's custodian or instances) identifies the works it publishes by AXN, minted inside its own block (§2). The term holds wherever the works are published, a Hugging Face dataset included: every work, and every row, carries its AXN.
+
+These are the terms for every sister archive. There are no bespoke agreements. No archive negotiates restrictions on what alexanarch may do with what is public, and alexanarch does no work for an archive on terms other than these.
+
+### 7.2 What the term does not do
+
+- It does not touch content. Deposits remain CC BY 4.0, or the open licence a deposit declares.
+- It does not withdraw what is released. Code already published under MIT stays under MIT.
+- It does not lock anything. Nothing in alexanarch refuses a record without an AXN, and nothing is taken down.
+
+### 7.3 Alexanarch may issue AXNs
+
+An AXN is derived from a work's own bytes, so issuing one needs no permission and changes nothing in the work. Where works published with alexanarch's infrastructure do not carry AXNs, alexanarch may issue them:
+
+- the content hash at once, with alexanarch recorded as the issuer;
+- a position inside the publishing archive's own block only once that archive's allocator is told where the issued positions stop, so that no two works ever answer to one position. Until then the work carries its hash alone; a position added later does not change the hash.
+
+### 7.4 Fragmentation
+
+Using the infrastructure while dropping AXNs takes what was built in the commons and for the commons and walls it off as private property. It goes against this agreement. Alexanarch does not prevent it. It records it: an AXN that alexanarch issues for such a work states that alexanarch issued it because the publishing archive did not.
+
 ∮
