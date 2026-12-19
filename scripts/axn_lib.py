@@ -8,7 +8,8 @@ Where:
     HEX     — uppercase hex label (label, not necessarily hex of deposit_number)
     FAMILY  — semantic family from {GOVERNANCE, EMPIRICAL, GENERATIVE, ARCHIVAL,
               PHILOLOGICAL, STRUCTURAL, COMPOSITIONAL, OPERATIVE, HETERONYMIC,
-              MPAI, UNCLASSIFIED}
+              MPAI, DATASET, NON, TESTAMENT, SOUND, UNCLASSIFIED;
+              the list and each scope are in /api/axn-protocol.json)
     EMOJI   — 6-emoji canonical glyph, derived from the first 6 bytes of the
               SHA-256 of the canonical bytes (title + creator + description + body).
 

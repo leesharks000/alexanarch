@@ -67,7 +67,7 @@
       "current_version": "axn/v2",
       "schema_version": "2026-06-22-axn-v2",
       "canonical_path": "/api/axn-protocol.json",
-      "content_sha256": "b50b0649e856d91fd99a82412320dca5d6428b2cf55481b23721ee7c9575b920",
+      "content_sha256": "3436e70fa5e3c04f77067e748bdb16a39fc9ccfa3f44abd2ce72d0703f83d0a2",
       "governs": "AXN format, AXN_GLYPHS table (256 entries), CLUSTERS table (256 entries), generation algorithm, legacy resolution (v1 → v2), substrate-chosen glyph preservation in glyphic_canary, recognition-vs-identity principle.",
       "depends_on": [],
       "referenced_by": [
@@ -84,7 +84,7 @@
       "canonical_implementations": {
         "python": "scripts/axn_lib.py"
       },
-      "last_updated": "2026-12-14"
+      "last_updated": "2026-12-19"
     },
     "enrichment": {
       "name": "enrichment",
@@ -608,6 +608,13 @@
       "date": "2026-12-14",
       "changes": [
         "Updated protocol 'deposit_entry': family enum: TESTAMENT added, as in the AXN protocol (2026-12-13)"
+      ]
+    },
+    {
+      "index_version": "v1.1",
+      "date": "2026-12-19",
+      "changes": [
+        "Updated protocol 'axn': family SOUND added: the recordings of the Living Architecture Lab's block (8000-9FFF), Alice Thornburgh's family word (#1483, 2026-12-18); never assigned to an Alexanarch deposit; nothing minted until she gives the word"
       ]
     }
   ],
