@@ -9,6 +9,10 @@ after 2026-09-08 must carry `falsification_conditions` in the registry.
 
 Records minted before that date are exempt — the field cannot be recovered for most
 of them, and pretending otherwise would be worse than the gap.
+
+REPORTS, does not fail (author's ruling 2026-12-19: "falsification conditions are not
+appropriate to every deposit. so lets switch them to reporting"). A record without the
+field is listed as data in the build output; the build is not stopped by it.
 """
 import json, sys
 
@@ -23,9 +27,8 @@ for d in reg["deposits"]:
         continue
     if not (d.get("falsification_conditions") or "").strip():
         fails.append(d.get("deposit_number"))
-for n in fails[:10]:
-    print(f"  FAIL  #{n}: minted on or after {CUTOFF} with no falsification_conditions — "
-          f"the deposit does not say what it does not settle")
+for n in fails:
+    print(f"  REPORT  #{n}: minted on or after {CUTOFF} with no falsification_conditions")
 have = sum(1 for d in reg["deposits"] if (d.get("falsification_conditions") or "").strip())
-print(f"check_settles: {have} records state their falsification conditions · {len(fails)} failure(s)")
-sys.exit(1 if fails else 0)
+print(f"check_settles: {have} records state their falsification conditions · {len(fails)} without (reported, not failed)")
+sys.exit(0)

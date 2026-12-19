@@ -268,9 +268,9 @@ jobs:
               issue_number: context.issue.number,
               body: body
             });
-      - name: Settles gate — a new deposit states what it does not settle
+      - name: Settles report — records without falsification conditions (reports, does not fail; 2026-12-19)
         run: python3 scripts/check_settles.py
-      - name: Keyword connectivity — no deposit isolated from retrieval
+      - name: Keyword connectivity report — isolated records (reports, does not fail; 2026-12-19)
         run: python3 scripts/check_keyword_connectivity.py
       - name: Pressure gate — backward declared, forward a socket (MANUS 2026-09-07)
         run: python3 scripts/check_pressure.py
