@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 649,
- "with_atom_set": 645,
+ "count": 650,
+ "with_atom_set": 646,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -208957,6 +208957,254 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-18",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-18"
+  },
+  {
+   "id": "TGT-dep-1860-if-nero-came-back-as-a-zombie",
+   "name": "If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From (EA-REVFIRST-NERO-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is \"Philological note; the witnesses to Nero's return, living or raised, each read at its seat\": read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1860,
+     "title_quote": "If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From (EA-REVFIRST-NERO-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "If Nero Came Back As a Zombie...",
+      "If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From (EA-REVFIRST-NERO-01)",
+      "EA-REVFIRST-NERO-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "If Nero Came Back As a Zombie...: A Philological Note on Where the Dead Emperor's Return Comes From (EA-REVFIRST-NERO-01)",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-18",
+      "18 December 2026",
+      "December 18, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-18",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The claim fails on a witness to Nero dead and raised that is independent of Revelation and earlier than Victorinus. An earlier reading of 2 Thessalonians 2:7 as a raised Nero would bear on it. If Commodian is shown to be earlier than Victorinus, the first witness to the form is Commodian, inside a Revelation-shaped eschatology, and Victorinus remains the first explicit derivation. Each reading fails if its seat does not say what the note reports.",
+     "evidence": [
+      {
+       "record_quote": "The claim fails on a witness to Nero dead and raised that is independent of Revelation and earlier than Victorinus.",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Philological note; the witnesses to Nero's return, living or raised, each read at its seat",
+     "evidence": [
+      {
+       "record_quote": "Philological note; the witnesses to Nero's return, living or raised, each read at its seat",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1860"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1859",
+      "The Pauline Priority Ledger",
+      "#1735",
+      "Revelation First",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "The Pauline Priority Ledger (#1859), Revelation First (#1735), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1859",
+       "locus": "data/registry.json #1860"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1860"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1860"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1860",
+      "AXN:0E4C",
+      "deposit 1860",
+      "0E4C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E4C.PHILOLOGICAL.🎪🕔🏁🟠🧫🔚",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1860"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1860 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-18",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-18"
   }
  ],
  "entity_pass": {
@@ -209750,6 +209998,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1859-the-pauline-priority-ledger"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-18",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1860-if-nero-came-back-as-a-zombie"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
