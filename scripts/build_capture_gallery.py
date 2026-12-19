@@ -438,6 +438,14 @@ def transcript_block(e, gallery=''):
                         + f'<div class="cap-tr-body cap-tr-ocr" itemprop="text">{esc(_obody)}</div>'
                         if _isocr else
                         f'<div class="cap-tr-body" itemprop="text">{mark_inline_cites(answer)}</div>'))
+        # NOTES THAT BELONG AFTER THE TEXT (author's ruling 2026-12-19, 17:52: "the frozen snapshot notes
+        # should appear below the full text"). What the operator reports of runs that left no transcript is
+        # read after the text that survived, not before it. Rendered only where an entry carries the field.
+        _after = e.get("after_transcript") or []
+        if _after:
+            parts.append('<div class="cap-tr-label">After the text <span class="cap-tr-warn">'
+                         'the operator&#x27;s report of runs that left no transcript</span></div>'
+                         + '<div class="cap-tr-prose">' + "".join(f'<p>{esc(str(x))}</p>' for x in _after) + '</div>')
         # The strip is no longer rendered separately — each segment now sits with
         # its own source above, so the reader sees one list, not two.
     # EACH DATED OBSERVATION EXPANDS ON ITS OWN. A record observed twice is two
