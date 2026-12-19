@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 650,
- "with_atom_set": 646,
+ "count": 651,
+ "with_atom_set": 647,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -209205,6 +209205,257 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-18",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-18"
+  },
+  {
+   "id": "TGT-dep-1861-revelation-has-a-spaceship",
+   "name": "Revelation Has a Spaceship (EA-REVFIRST-SPACESHIP-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Essay; literary criticism (New Human 2)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1861,
+     "title_quote": "Revelation Has a Spaceship (EA-REVFIRST-SPACESHIP-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Jack Feist",
+      "Feist, Jack"
+     ],
+     "reference": "Jack Feist",
+     "evidence": [
+      {
+       "record_quote": "Feist, Jack",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Revelation Has a Spaceship",
+      "Revelation Has a Spaceship (EA-REVFIRST-SPACESHIP-01)",
+      "EA-REVFIRST-SPACESHIP-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Revelation Has a Spaceship (EA-REVFIRST-SPACESHIP-01)",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-18",
+      "18 December 2026",
+      "December 18, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-18",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "New Human 2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "New Human 2",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Essay; literary criticism (New Human 2)",
+     "evidence": [
+      {
+       "record_quote": "Essay; literary criticism (New Human 2)",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "It argues that Revelation is a greater literary work than any Pauline epistle, individually or in sum, and one of the greatest literary works ever made.",
+     "evidence": [
+      {
+       "record_quote": "It argues that Revelation is a greater literary work than any Pauline epistle, individually or in sum, and one of the greatest literary works ever made.",
+       "locus": "data/registry.json #1861"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Written by Lee Sharks under the heteronym Jack Feist and given in session on 18 December 2026 (22:30), with the instruction \"QED to draft\"; byline and venue at his word, 22:50.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1861"
+      },
+      {
+       "record_quote": "Written by Lee Sharks under the heteronym Jack Feist and given in session on 18 December 2026 (22:30), with the instruction \"QED to draft\"; byline and venue at his word, 22:50.",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1755",
+      "And the Last Shall Be First",
+      "#1204",
+      "new human 2",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "And the Last Shall Be First (#1755), new human 2 (#1204), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1861"
+      },
+      {
+       "record_quote": "#1204",
+       "locus": "data/registry.json #1861"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1861",
+      "AXN:0E4D",
+      "deposit 1861",
+      "0E4D"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E4D.COMPOSITIONAL.🕊️🔛🔆➖🚨🌉",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1861"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "framework",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1861 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: claim boundary.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-18",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-18"
   }
  ],
  "entity_pass": {
@@ -210006,6 +210257,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1860-if-nero-came-back-as-a-zombie"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-18",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1861-revelation-has-a-spaceship"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
