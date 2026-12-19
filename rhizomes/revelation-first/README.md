@@ -75,9 +75,9 @@ The relation recurs at every scale and the verification does not. What is self-s
 
 ## Counts
 
-**148** nodes · **80** kernel · **68** outside · **53** edges · **73** placements · **12** exits · **49** kernel_candidates · **7** stolons
+**279** nodes · **90** kernel · **189** outside · **54** edges · **131** placements · **12** exits · **141** kernel_candidates · **7** stolons
 
-## Governed by its kernel: EA-HK-REVFIRST-01 v1.4 (#1755)
+## Governed by its kernel: EA-HK-REVFIRST-01 v1.5 (#1755)
 
 Rule K: the kernel's records (its strata and joins, every record with argument moves, every record a claim names, and the kernel itself) and the captures it names. Rule O: the outside tier the grammar names, each node with its reason, carrying no rung and no standing. Placement is the kernel's claims; `lexical_role` is the v0.1 word match, kept beside it and never setting it. Exits name records held by other kernels. The kernel's ladder, three claims and dated states ship as tables; kernel_candidates lists what this body's reading proposes to the kernel's next version, for the operator's ruling.
 
@@ -90,7 +90,7 @@ Rule K: the kernel's records (its strata and joins, every record with argument m
 | rung:III | the first corpus | INDEPENDENT | C | — | Evidence of a sevenfold Pauline church collection demonstrably circulating before Revelation, or a persuasive demonstration that Revelation’s number, order and single-book architecture depend on such a collection. |
 | rung:IV | the midrashim transform | EXECUTABLE | G | — | Identify New Testament passages that cannot be derived from Revelation through any plausible transform: these are the counterevidence. |
 | rung:V | the Josephus thesis | CONTINGENT | H | — | Contingent by construction. Defeated without disturbing rungs I–IV. It is also defeated by demonstration that the phenomena it explains are more economically explained by ordinary multiple authorship. |
-| rung:VI | the permanent incarnation (the Logos) | DEPENDENT | H | rung:V | Depends on V. Defeated without disturbing rungs I–IV. |
+| rung:VI | the permanent incarnation (the Logos) | INDEPENDENT | H | — | Independent of V; V would strengthen it. Defeated without disturbing rungs I–IV. |
 
 **The three claims, kept apart** (`three_claims.jsonl`): **absolute**: temporal: Revelation completed before the earliest surviving Pauline letter (#1735 §I); **corpus**: formal: the seven-church corpus prior as a form; 'occasional Pauline letters may be earlier' (#1735 §IV.4); **generative**: arrow by arrow: particular structures compressed in Revelation elaborated later (#1735 §I).
 
