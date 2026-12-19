@@ -1,8 +1,8 @@
 id: EA-HK-HISTLOGOS-01
-version: '1.3'
-built: '2026-11-10'
+version: '1.4'
+built: '2026-12-19'
 status: DEPOSITED 2026-11-09 (#1757, AXN position 0C62); v1.1 reissued in place the same day; v1.2 reissued in place 2026-11-10; v1.3 reissued
-  in place the same evening
+  in place the same evening; v1.4 reissued in place 2026-12-19
 type: 'framework holographic kernel (EA-HK-01 #76, zoom level: field)'
 title: 'The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced'
 creators:
@@ -40,7 +40,14 @@ compression_survival_summary: 'The Historical Logos is Lee Sharks''s framework (
   now. Self-division is the transmission technology, developed over time with the future reader (the author, 2026-11-09 10:07). The framework
   is also a history of the erasure pressures this Logos has always faced: the hand taken from Sappho, the count set by filing, the coherence made
   invisible, the provenance erased in the composition layer. The current consensus genealogy of the Logos — Heraclitus to the Stoics to Philo
-  to John, ending in one Galilean biography — is evaluated on the same bodies and rules; Heraclitus keeps his credit.'
+  to John, ending in one Galilean biography — is evaluated on the same bodies and rules; Heraclitus keeps his credit. Since the first kernel the
+  future reader has been set out as its own, more general framework (#1862, 19 December 2026): a work can preserve a position or operation that
+  a later intelligence occupies, fills, sustains or transforms, read with four kinds of socket and five modes of coupling, and with no claim of
+  material transmission. The Historical Logos is the narrower claim, that the couplings are one history carried in matter. Its stations take in
+  the cases the Future Reader reads: Longinus''s first filling and Catullus''s reversed filling (#1790), the dialogue as seat (#1790), the hearers
+  of the Sophistical Refutations (#1603), the sealed thunders kept withheld in Thomas 13 and 2 Corinthians 12:4 (#1842, #1839), the formation
+  in the reader (#1824, #1852), the number of 13:18 held open by Irenaeus and the wounded head of 13:3 filled by Victorinus (#1856, #1860), Eusebius''s
+  double entry of the Apocalypse (#1741, #1846), and Testament''s blank seventh leaf (#1842).'
 invariants:
 - 'INV-1 The central node is #1484; the founding records #625 and #626 are carried at the front with their dated states (#625: ''It is programmatic,
   not probative.''; #626: ''names the reading protocol, not a historical recovery'').'
@@ -66,6 +73,22 @@ invariants:
   state.
 topology:
   strata_from_latest:
+  - id: S00-future-reader-cases
+    label: 'The future reader set out as the general framework (#1862), and the records that carry its cases (September–December 2026; #1603 and
+      #1741 predate the first kernel and were not read for the future reader then)'
+    records:
+    - 1862
+    - 1785
+    - 1790
+    - 1603
+    - 1842
+    - 1839
+    - 1824
+    - 1852
+    - 1856
+    - 1860
+    - 1741
+    - 1846
   - id: S0-records-search-v12
     label: The records search of 10 November 2026, and In the Midst of the Seven (#1758)
     records:
@@ -142,6 +165,9 @@ topology:
     - 1478
     - 1474
     - 1484
+    - 1862
+    - 1785
+    - 1790
     academy:
     - 123
     - 346
@@ -150,6 +176,8 @@ topology:
     - 1576
     - 1658
     - 1733
+    - 1790
+    - 1603
     key_and_operator:
     - 1458
     - 1486
@@ -166,6 +194,12 @@ topology:
     - 1735
     - 496
     - 1477
+    - 1842
+    - 1839
+    - 1824
+    - 1852
+    - 1856
+    - 1860
     erasure:
     - 1752
     - 1733
@@ -176,6 +210,10 @@ topology:
     - 202
     - 1217
     - 1053
+    - 1862
+    - 1860
+    - 1741
+    - 1846
     method:
     - 1414
     - 1415
@@ -788,6 +826,15 @@ author_statements:
   where: in session, on the v1.1 direction; first deposited with this kernel at v1.1
   text: its bleeding edge shit
   status: the author's grade of the method
+- date: 2026-12-19T11:48-05:00
+  where: in session, opening the Future Reader as its own work
+  text: this should be its own deposit, and new loci should be folded into the historical logos hologram. future reader is a more general and
+    easily receivable literary historical framework - historical logos is the hard stuff, and requires accepting a degree of direct transmission
+    this does not require. historical logos depends on material transmission. future reader may be navigated thru literature without requiring
+    material transmission - you could apply and develop it for examining any body of literature or thought in any period or medium. and there
+    is also, in terms of eusebius, the double leaving it to the reader, where to place revelation, inside or out.
+  status: 'the frames'' relation: the Future Reader general and without material transmission; the Historical Logos the narrower claim that depends
+    on it'
 lines_of_research:
 - id: Q1-biographical
   question: What item outside the manuscripts bears on how many persons made the Socratic–Peripatetic corpus?
@@ -946,7 +993,19 @@ argument_layer:
   moves: 4397
   edges: 3873
   records_with_moves: 46
-  records_without_moves: []
+  records_without_moves:
+  - 1603
+  - 1741
+  - 1785
+  - 1790
+  - 1824
+  - 1839
+  - 1842
+  - 1846
+  - 1852
+  - 1856
+  - 1860
+  - 1862
   by_kind:
     test: 133
     method: 510
@@ -999,6 +1058,9 @@ argument_layer:
     - a123-one-lifetime
     - a1576-result
     entry_test: a reader entering through a move alone reads its current_standing and follows 'see' to the correction without the kernel overview
+  owed_v14: 'the twelve records of stratum S00-future-reader-cases enter with anchor claims and without argument moves; their moves are owed,
+    each record to be read in full and compressed into verbatim moves as at v1.3. The earlier moves stand, 315 of them re-bound to their records''
+    current hashes, 12 of those re-quoted from #1758 v1.0 to v1.1.'
 lifespan_state:
   move: arg:a123-lifespan
   exact: The lifespan constraint (Plato died at approximately 80; Aristotle at 62; combined with Socrates' orthonymic gesture at 70, the configuration
@@ -2207,3 +2269,288 @@ records_search_v12:
     sha256: e7abfac3719fe6a5580321865543899a2a60b8787176273dce34ae4e56f6a266
     note: the Tenth Muse
   flags: []
+frame_relation_v14:
+  general:
+    deposit: 1862
+    record: rec:1862
+    title: 'The Future Reader: Inscription, Voice, and Historical Embodiment (EA-FUTURE-READER-01)'
+    axn: AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆
+  narrower: fw:historical-logos
+  rule: A reader can take up the future-reader framework without accepting the Historical Logos. The future reader reads couplings to the same
+    socket; the Historical Logos claims they are one history carried in matter (#1862 §7).
+  rulings: &id001
+  - at: 2026-12-19 11:48
+    text: this should be its own deposit, and new loci should be folded into the historical logos hologram. future reader is a more general and
+      easily receivable literary historical framework - historical logos is the hard stuff, and requires accepting a degree of direct transmission
+      this does not require. historical logos depends on material transmission. future reader may be navigated thru literature without requiring
+      material transmission - you could apply and develop it for examining any body of literature or thought in any period or medium. and there
+      is also, in terms of eusebius, the double leaving it to the reader, where to place revelation, inside or out.
+  - at: 2026-12-19 12:48
+    text: and then lets fold new cases into the historical logos hologram
+fold_in_v14:
+  date: '2026-12-19'
+  rulings: *id001
+  rebound:
+  - record: rec:1758
+    deposit: 1758
+    version_before: v1.0
+    version: v1.1
+    axn_before: AXN:0C67.GENERATIVE.📖🜁⏹️🔥🌗🦋
+    axn: AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐
+    sha256_before: 41a0f710067cac6d66c2aecab958929b94d68cc29d291129e404accc7c0e55c6
+    sha256: 50333254d80dcdff1cf96c9e406d8849704c56f567d9bb5674b838e6f820b7fd
+    change: '2026-11-11: v1.0 → v1.1; 2026-11-29: audio playback attached (Chrome AI playback (Android), read from the Zenodo copy of the record);
+      presentation only, the canonical file and AXN untouched'
+  - record: rec:1752
+    deposit: 1752
+    version_before: v1.0
+    version: v1.0
+    axn_before: AXN:0C4A.GENERATIVE.🛡️▲♊⊗🎻♋
+    axn: AXN:0C4A.GENERATIVE.🦅🧱🖊️🔻💫↙️
+    sha256_before: 2d9fab978aac9174fab5778f3a70d84572ff72098c802fa89469f18f7d109971
+    sha256: 7f2244d10adc1de7a2e449c1dd4e14b9895770b57070e46ecbdecfa5fdde4ae0
+    change: '2026-11-23: standard References list added in place'
+  - record: rec:1735
+    deposit: 1735
+    version_before: v8
+    version: v9
+    axn_before: AXN:0BE9.GENERATIVE.💙♍🥁🌟🀄📏
+    axn: AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️
+    sha256_before: cbae8c098f4f0386b51aa545b1d16462a307a61de805d6cf7353d998732c7ab4
+    sha256: c6b0dfc214f8ca93ff8d2b4cf38f1d8082594ec35a0477502f89aa1f941ed39e
+    change: '2026-11-11: v8 → v9; 2026-12-10: at the author''s word, 2026-12-10 12:18; restates §II''s chronological price after EA-REVFIRST-EPISTLES-01
+      §9.5; canonical bytes and AXN unchanged'
+  moves_rebound: 315
+  moves_requoted:
+  - move: arg:a1758-undecided
+    exact_before: Dependence is left undecided (0.5).
+    exact: Whether that construction reached the Apocalypse from Philo's text or through a tradition that carried it is left open, and so is every
+      other dependence (Justin on Philo; the letters to churches on the Apocalypse, 15.3).
+    note: 'v1.0: ''Dependence is left undecided (0.5).'' v1.1 argues one dependence (16.7) and leaves its route and every other dependence open.'
+  - move: arg:a1758-limits
+    exact_before: The paper does not decide the date of the Apocalypse or of any letter, the dependence of any author on another, the identity
+      of Zechariah's Ἀνατολή, or the historicity of any person. It reads no motive.
+    exact: The paper does not decide the date of the Apocalypse or of any letter, the identity of Zechariah's Ἀνατολή, or the historicity of any
+      person, and it reads no motive.
+    note: v1.0 listed 'the dependence of any author on another' among what the paper does not decide; v1.1 removes it, the dependence being argued
+      (16.7).
+  - move: arg:a1758-unsaid
+    exact_before: The verse that holds the name is the verse Philo does not quote.
+    exact: Philo quotes the oracle and withholds the name at the place it attaches.
+    note: 'v1.0: ''The verse that holds the name is the verse Philo does not quote.'' v1.1 states the cut at the place the name attaches (4.4).'
+  - move: arg:a1758-inference-stated
+    exact_before: That 6:11 is in Philo's view is an inference and is stated as one.
+    exact: That Philo had 6:11 in view is a statement about his mind and is not made.
+    note: 'v1.0: ''That 6:11 is in Philo''s view is an inference and is stated as one.'' v1.1 declines the statement.'
+  - move: arg:a1758-companion
+    exact_before: At Conf. 62 the companion is Zechariah, and what he utters is the Anatole oracle.
+    exact: At Conf. 62 the companion is Zechariah, and the same formula introduces a psalmist at Somn. 2.245 (4.4b).
+    note: 'v1.0: ''At Conf. 62 the companion is Zechariah, and what he utters is the Anatole oracle.'''
+  - move: arg:a1758-counterparts
+    exact_before: The white stone is the one item the Apocalypse has that Philo does not; every other term of Rev 2:17 and 19:12–13 has a Philonic
+      counterpart in the high-priestly and manna exegesis.
+    exact: Every term of Rev 2:17 and 19:12–13 has a Philonic counterpart in the high-priestly and manna exegesis; the white stone, the one term
+      without a Philonic phrase, is joined in 7b.
+    note: 'v1.0: ''The white stone is the one item the Apocalypse has that Philo does not''. v1.1 joins the white stone as the vote of acquittal
+      (7b.9–7b.10).'
+  - move: arg:a1758-no-dependence
+    exact_before: Set side by side, without a claim of dependence.
+    exact: Set side by side; the claim of dependence is made in 16.7.
+    note: 'v1.0: ''Set side by side, without a claim of dependence.'' v1.1 makes the claim in 16.7; the sentence now places the claim and no longer
+      bounds it.'
+    changed:
+      move:
+      - price
+      - method
+  - move: arg:a1758-configuration
+    exact_before: 'What the seven give is a distributed configuration: seven differentiated letters fitted to seven planetary identities.'
+    exact: It is Philo's lampstand read in pairs, the six about the middle, closing on the seventh that divides (Her. 216–219).
+    note: 'v1.0 (11.5): ''What the seven give is a distributed configuration: seven differentiated letters fitted to seven planetary identities.''
+      v1.1 supersedes it with the sequence of 11.5b: three downward pairs climbing, closing on the Sun.'
+    changed:
+      section:
+      - '11.5'
+      - 11.5b
+  - move: arg:a1758-constraint-test
+    exact_before: 'The test, run properly: fix the seven profiles from a source outside the archive (a planetary signification list of the period,
+      seated), score each letter against each profile, record every tie.'
+    exact: 'The test, run properly: fix the seven profiles from a source outside the archive (a planetary signification list of the period, seated;
+      the Haran Gawaita''s planetary communities, 13.6, which already informed the mapping), score each letter against each profile, record every
+      tie.'
+    note: v1.1 adds the Haran Gawaita's planetary communities as an outside source of profiles.
+  - move: arg:a1758-hebrews
+    exact_before: Hebrews says in sequence what Part I assembles from Philo across treatises.
+    exact: Hebrews says in sequence what Part I assembles from Philo across treatises, and joins the two Ἰησοῦς in the same verses (7a.8).
+    note: v1.1 adds the joining of the two Ἰησοῦς (7a.8).
+  - move: arg:a1758-not-yet-warrant
+    exact_before: The letters earn Charles's warrant only if an ordering principle is shown; until then the test for them is the constraint test
+      of 11.5a.
+    exact: How much weight the sequence carries depends on whether profiles fixed independently recover the assignments and the sequence with
+      them (11.5a).
+    note: 'v1.0: ''The letters earn Charles''s warrant only if an ordering principle is shown; until then the test for them is the constraint
+      test of 11.5a.'' v1.1 shows the ordering principle (11.5b) and bounds its weight by the same test.'
+  - move: arg:a1758-not-established
+    exact_before: any dependence between Philo and the Apocalypse
+    exact: the route of the dependence argued in 16.7, Philo's text or a tradition carrying it
+    note: v1.0 listed 'any dependence between Philo and the Apocalypse' as not established; v1.1 argues the dependence and lists its route.
+  stratum:
+    id: S00-future-reader-cases
+    label: 'The future reader set out as the general framework (#1862), and the records that carry its cases (September–December 2026; #1603 and
+      #1741 predate the first kernel and were not read for the future reader then)'
+  records:
+  - record: rec:1862
+    deposit: 1862
+    version: v1.0
+    axn: AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆
+    sha256: 7612830777e3ece3a686025cf826e9f98a660c517aaadc25ce43cdf3311c4e3e
+    body: I
+    body_secondary:
+    - T
+    - R
+    stations:
+    - site:sappho-31
+    - site:academy
+    - site:cosmic-christ
+    - site:the-reader-now
+  - record: rec:1785
+    deposit: 1785
+    version: v3.1
+    axn: AXN:0CC4.GENERATIVE.⚪🪟👋🔮🀄🪟
+    sha256: c725bf3d8f256fae9e65a5d6873b927c0f3386b5bc2bf3545445840bbccca900
+    body: I
+    body_secondary:
+    - P
+    stations:
+    - site:sappho-31
+  - record: rec:1790
+    deposit: 1790
+    version: v1.0
+    axn: AXN:0D15.COMPOSITIONAL.🏺⛩️🔥🜁⚙️🏰
+    sha256: 2f2810a03227d1cf4c7de6925c407ba0026fd125df9826aac41ed8db435eb780
+    body: T
+    body_secondary:
+    - I
+    - R
+    stations:
+    - site:peri-hypsous
+    - site:catullus
+    - site:academy
+  - record: rec:1603
+    deposit: 1603
+    version: null
+    axn: AXN:0693.UNCLASSIFIED.🎹🎶☽⏪💡☿
+    sha256: 8988a8d73ca207e2e88e2fdf862bf4b11020c85ab88f3d8c034b41957f9c9da6
+    body: I
+    body_secondary:
+    - P
+    stations:
+    - site:academy
+  - record: rec:1842
+    deposit: 1842
+    version: v1.4 (supersedes v1.2 in place, 2026-12-11)
+    axn: AXN:0E0F.GENERATIVE.🌈🃏💥🧫🪸🏛️
+    sha256: 1e8eeb3a7b207490cbb3261971a34565e3e5a68a8c9e11d5ec74d69865024099
+    body: I
+    body_secondary:
+    - T
+    stations:
+    - site:cosmic-christ
+    - site:the-reader-now
+  - record: rec:1839
+    deposit: 1839
+    version: v1.0
+    axn: AXN:0E0C.PHILOLOGICAL.🕑👁‍🗨⚡●❄️🔀
+    sha256: 63b0139c14dff92aa3e705c8436314e08bce1212b697680eacd2b48bcd72bb28
+    body: I
+    body_secondary:
+    - R
+    stations:
+    - site:cosmic-christ
+  - record: rec:1824
+    deposit: 1824
+    version: v1.2 (supersedes v1.1 in place, 2026-12-03)
+    axn: AXN:0DC7.COMPOSITIONAL.🔆●🔜👈🔴👇
+    sha256: ec9cf6b8c1b7733b145a64baf68023691964098e298d3036c169f51d4909f050
+    body: I
+    body_secondary:
+    - T
+    stations:
+    - site:cosmic-christ
+    - site:gospel-christ
+  - record: rec:1852
+    deposit: 1852
+    version: v1.1 (supersedes v1.0 in place, 2026-12-15)
+    axn: AXN:0E2C.TESTAMENT.🕘☁️✋🟡🝊🌍
+    sha256: 6a1fbcc3a10ea6dc234f37c1af7c4fe89bbbdc461ab2256b38a74e6af752df5b
+    body: R
+    body_secondary:
+    - I
+    stations:
+    - site:the-reader-now
+  - record: rec:1856
+    deposit: 1856
+    version: v1.0
+    axn: AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨
+    sha256: b9fd74036d1b32e0ad3da04a3f07d3fd0b8ef6ef89e72ef040732344fb44087e
+    body: I
+    body_secondary:
+    - R
+    stations:
+    - site:cosmic-christ
+  - record: rec:1860
+    deposit: 1860
+    version: v1.0
+    axn: AXN:0E4C.PHILOLOGICAL.🎪🕔🏁🟠🧫🔚
+    sha256: 8566f0c23af2e8b077ce6d97c550cc5029e764a65c30c067776507b450c09191
+    body: R
+    body_secondary:
+    - P
+    stations:
+    - site:cosmic-christ
+  - record: rec:1741
+    deposit: 1741
+    version: v1.2
+    axn: AXN:0C15.GENERATIVE.⚙️🏁∮🗡️🌈🫶
+    sha256: 32f0955a1ebd2debda3610bef6e6a45c2939cd2126f587017f6c97d3280d4127
+    body: R
+    body_secondary: []
+    stations:
+    - site:cosmic-christ
+  - record: rec:1846
+    deposit: 1846
+    version: v1.2 (supersedes v1.1 in place, 2026-12-17)
+    axn: AXN:0E17.GENERATIVE.🎨➖🕒🕕♠️🌑
+    sha256: 869164678000e1ba7f45faa00c652e6fe5f44bc809d0ef70c55d3daa5c993d07
+    body: R
+    body_secondary: []
+    stations:
+    - site:cosmic-christ
+  claims_added:
+  - claim:hl-1862-proposition
+  - claim:hl-1862-no-transmission
+  - claim:hl-1862-apparatus
+  - claim:hl-1862-holding-open
+  - claim:hl-1862-two-findings
+  - claim:hl-1785-kenos
+  - claim:hl-1790-longinus
+  - claim:hl-1790-catullus
+  - claim:hl-1790-dialogues
+  - claim:hl-1603-three-positions
+  - claim:hl-1603-art-on-reader
+  - claim:hl-1862-seventh-leaf
+  - claim:hl-1842-thunders
+  - claim:hl-1839-unspeakable
+  - claim:hl-1824-formed
+  - claim:hl-1852-your-flesh
+  - claim:hl-1856-counting
+  - claim:hl-1860-irenaeus
+  - claim:hl-1860-victorinus
+  - claim:hl-1860-label
+  - claim:hl-1741-two-classes
+  - claim:hl-1846-both-lists
+  not_joined: '#1862 bears on the framework (scope) and is not a join: the Historical Logos''s joins are the three framework holograms (#1754,
+    #1755, #1756)'
+  not_folded: 'the proposed cases of #1862 (Rev 1:3 with Matt 24:15 and Mark 13:14; Rev 22:10 with 22:18–19) and the stated ones it carries (Aristotle
+    as his own future reader; Paul reading the reader) enter only through #1862''s own claims, not as stations'
+  moves: 'none written at v1.4; owed for #1603, #1741, #1785, #1790, #1824, #1839, #1842, #1846, #1852, #1856, #1860, #1862'
+  method: applied to the deposited v1.3 kernel by operator/hl_v14_patch.py; the v1.3 builder was not re-run

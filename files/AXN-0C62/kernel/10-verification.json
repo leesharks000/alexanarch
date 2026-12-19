@@ -1,14 +1,14 @@
 {
  "kernel": "EA-HK-HISTLOGOS-01",
- "version": "1.3",
+ "version": "1.4",
  "structural_tests": {
   "T1 records resolve": {
    "pass": true,
-   "detail": "46 records, 6 surface pages; stale: []"
+   "detail": "58 records, 6 surface pages; stale: []"
   },
   "T2 quotations bind": {
    "pass": true,
-   "detail": "125 claims; unbound: []"
+   "detail": "147 claims; unbound: []"
   },
   "T3 relations in policy": {
    "pass": true,
@@ -16,7 +16,7 @@
   },
   "T4 introductions established or marked": {
    "pass": true,
-   "detail": "unresolved and marked: ['hl-1486-established', 'hl-1486-not-established', 'hl-1217-per', 'rv-1486-name-absent', 'rv-ce-heraclitus', 'rv-ce-took-flesh', 'rv-ce-personality', 'rv-ce-philo-meaningless', 'rv-ce-apocalypse', 'rv-wp-harris', 'rv-wp-historical', 'rv-wp-sources', 'rv-ce-eternal', 'rv-ce-christian-theology', 'rv-wp-christian-logos', 'rv-wp-in-christianity', 'pr-ath-boundary', 'pr-ath-police', 'pr-ir-flesh', 'pr-ir-marcion', 'pr-ir-four']"
+   "detail": "unresolved and marked: ['hl-1486-established', 'hl-1486-not-established', 'hl-1217-per', 'rv-1486-name-absent', 'rv-ce-heraclitus', 'rv-ce-took-flesh', 'rv-ce-personality', 'rv-ce-philo-meaningless', 'rv-ce-apocalypse', 'rv-wp-harris', 'rv-wp-historical', 'rv-wp-sources', 'rv-ce-eternal', 'rv-ce-christian-theology', 'rv-wp-christian-logos', 'rv-wp-in-christianity', 'pr-ath-boundary', 'pr-ath-police', 'pr-ir-flesh', 'pr-ir-marcion', 'pr-ir-four', 'hl-1785-kenos', 'hl-1846-both-lists']"
   },
   "T6 failures per body": {
    "pass": true,
@@ -75,7 +75,7 @@
   },
   "T14 endpoints declared": {
    "pass": true,
-   "detail": "244 edges; undeclared: []"
+   "detail": "288 edges; undeclared: []"
   },
   "T15 lines of research posed and bounded": {
    "pass": true,
@@ -94,8 +94,8 @@
   "T19 JSON-LD: every edge endpoint expands to the IRI of a declared node": {
    "pass": true,
    "detail": {
-    "edges": 244,
-    "nodes": 265,
+    "edges": 288,
+    "nodes": 300,
     "failed": []
    }
   },
@@ -135,102 +135,5 @@
   "whether a reading is right",
   "whether a relation's warrant is sufficient",
   "reconstructive validity by a reader (v1.0)"
- ],
- "scope_C_mechanical": {
-  "C1 remove rung V: only bridge:into-the-record rests on the Josephus moves; rung VI independent of V": {
-   "pass": true,
-   "detail": {
-    "other_bridges_on_josephus_moves": [],
-    "rung_VI_fit": "INDEPENDENT of rung V; V would strengthen it (the author, 2026-11-09 12:48)"
-   }
-  },
-  "C2 Philo: the mapping stands as structure; the crossing stays conditional": {
-   "pass": true,
-   "detail": {
-    "mapping_to": [
-     "arg:a1486-established",
-     "arg:a1484-st-philo",
-     "arg:a1484-seal"
-    ],
-    "crossing_standing": "genealogical interpretation; it holds only as far as Sappho's material presence in Philo is established, which #1486 leaves modular"
-   }
-  },
-  "C3 lifespan disabled: argument:one-maker cites no bounded move": {
-   "pass": true,
-   "detail": {
-    "bounded": [
-     "arg:a123-lifespan",
-     "arg:a123-one-lifetime",
-     "arg:a123-century"
-    ],
-    "cited_bounded": []
-   }
-  },
-  "C4 'a collective' is a changed thesis": {
-   "pass": true,
-   "detail": {
-    "thesis": "one composing person better explains the Socratic–Peripatetic configuration — it"
-   }
-  },
-  "C5 erasure findings local: each supports only the erasure statement; none feeds the genealogy statement": {
-   "pass": true,
-   "detail": {
-    "findings": 7,
-    "cross": [],
-    "into_genealogy": 0
-   }
-  },
-  "C6 the settlement: SETTLEMENT_AS_CORPUS set on the inference, D5 in four objects each warranted, 367 dating one collection's boundary, the warrants from the rival, the primary witnesses and the records": {
-   "pass": true,
-   "detail": {
-    "D5_warrants": [
-     "rv-ce-christian-theology",
-     "rv-wp-christian-logos",
-     "pr-ath-boundary",
-     "pr-ir-flesh",
-     "hl-674-canon-date",
-     "hl-978-article",
-     "hl-978-corrected"
-    ]
-   }
-  },
-  "C7 remove instrument V: no bridge rests on it alone; the results of instruments I–IV cite none of its moves": {
-   "pass": true,
-   "detail": {
-    "bridges_only_on_V": [],
-    "shared_results": {}
-   }
-  },
-  "C8 M-D1 carries #1576's four propositions; the fourth is precedence, with its bundle": {
-   "pass": true,
-   "detail": {
-    "configuration": "four propositions (#1576 §1): “Division is a part of the method (*APr* I.31).” “No part of the method existed beforehand (*SE* 34).” “Division did exist beforeh"
-   }
-  },
-  "M1 five instruments, each complete, every result at a status, every control marked run or specified, a method row for every bridge, every move and loss resolving": {
-   "pass": true,
-   "detail": {
-    "incomplete": {},
-    "no_status": [],
-    "controls_unmarked": [],
-    "unresolved": []
-   }
-  },
-  "R1 every identifier in the bridges, the maker argument, the rival, the erasure rows and current_standing resolves; each carrying field is coerced @id": {
-   "pass": true,
-   "detail": {
-    "unresolved": [],
-    "coerced": [
-     "from",
-     "to",
-     "move",
-     "operation_at_from",
-     "operation_at_to",
-     "supporting",
-     "see",
-     "moves"
-    ]
-   }
-  }
- }
+ ]
 }
