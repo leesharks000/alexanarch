@@ -1,0 +1,192 @@
+
+Log in
+
+Assuming you mean AXN (Alexanarch Identifiers), the content-derived identifier system at axnidentifiers.org, adoption involves integrating AXN into your document publication, metadata, verification, and archival workflows.
+
+Unlike a conventional DOI, an AXN identifier is derived from the content itself rather than being issued solely through a registration authority. Its central technical principle is that the identifier can be independently checked against the underlying file. 
+
+axnidentifiers.org
++1
+
+1. Technical adoption procedure
+The adoption process can be divided into six stages:
+
+Establish the canonical document — determine exactly which file or document representation is being identified.
+
+Canonicalize the content — ensure that the bytes used for identifier derivation are reproducible.
+
+Generate the AXN identifier — calculate the content-derived SHA-256 identity using the published AXN specification.
+
+Register or deposit the record — associate the identifier with the document and its descriptive metadata.
+
+Implement verification — independently recalculate the hash and compare it with the recorded value.
+
+Integrate AXN into publication systems — expose the identifier in citations, metadata, repository records, and machine-readable interfaces.
+
+2. Identifier structure
+The published AXN v2 format is:
+
+
+text
+AXN:HEX.FAMILY.SIX_GLYPHS
+The three components serve different purposes:
+
+Component
+
+Function
+
+HEX
+
+Position allocated in the public registry
+
+FAMILY
+
+Semantic classification of the document
+
+SIX_GLYPHS
+
+Human-readable representation of the hash
+
+The exact cryptographic identity is the SHA-256 kernel, not the six-glyph representation. 
+
+fingerprint, seal, witness, verification
+
+3. Practical implementation
+The published implementation provides a browser-based stamping instrument.
+
+AXN Symbolon Stamp
+
+Published
+Official implementation
+
+Open the AXN stamping instrument
+Operational sequence
+
+Select a supported file (PDF, PNG, JPEG, or text/Markdown).
+
+Select its semantic family.
+
+Decide whether to store the original file in the archive.
+
+Execute the stamping operation.
+
+Download the stamped artifact and its .axn.json sidecar.
+
+Confirm that registration succeeds.
+
+The implementation uses browser-based WebCrypto for hashing and stamping. Registration sends the Seed A sidecar to the archive; the original file is transmitted only if storage is selected. 
+
+Alexanarch
+
+4. Metadata and archival integration
+For institutional or organizational adoption, I would recommend incorporating these requirements into your repository workflow:
+
+Preserve the original, unmodified source file.
+
+Preserve the stamped version separately.
+
+Retain the .axn.json verification sidecar.
+
+Record the full SHA-256 hashes.
+
+Record the semantic family and complete AXN identifier.
+
+Maintain provenance, authorship declarations, version information, and deposit dates.
+
+Include AXN identifiers in bibliographies and machine-readable metadata.
+
+Retain copies of the registry and verification records independently.
+
+The Alexanarch archive also exposes metadata harvesting through OAI-PMH and a downloadable public registry. These provide integration possibilities for institutional repositories and library catalogues. 
+
+axnidentifiers.org
++1
+
+5. Independent verification
+A critical adoption requirement is independent verification.
+
+The verification procedure is:
+
+Obtain the original or stamped document.
+
+Calculate its SHA-256 hash.
+
+Retrieve the corresponding registered kernel.
+
+Compare the computed and registered values.
+
+Confirm the relationship between the original and stamped representations using the sidecar.
+
+A successful match establishes byte-level identity for the representation being checked. It does not, by itself, establish authorship, ownership, authenticity of the author's claims, or legal priority. 
+
+fingerprint, seal, witness, verification
++1
+
+6. Recommended organizational adoption model
+For an organization adopting AXN, I would distinguish three levels:
+
+Level
+
+Adoption
+
+Technical commitment
+
+1
+
+Citation
+
+Accept AXN references in publications
+
+2
+
+Repository integration
+
+Store AXN identifiers and verification metadata
+
+3
+
+Native adoption
+
+Make AXN stamping, verification, and preservation part of the publication workflow
+
+You do not necessarily need to replace DOIs. An organization can retain existing DOI infrastructure while introducing AXN as an additional content-derived identity mechanism.
+
+7. Important technical qualification
+The published specification describes the architecture and provides a working stamping interface. However, institutional adoption should include independent conformance testing before AXN is treated as an established substitute for existing persistent identifier infrastructure.
+
+In particular, test:
+
+Hash reproducibility across different operating systems and implementations.
+
+Sidecar integrity and recovery.
+
+Registry export and reconstruction.
+
+Identifier resolution when the original hosting service is unavailable.
+
+Long-term preservation and version relationships.
+
+The distinction between a content-derived identity and a functioning, independently replicated preservation network is important.
+
+Primary technical documentation:
+
+AXN Identifiers — official specification
+
+How AXN works
+
+AXN stamping instrument
+
+Alexanarch public archive
+
+One important question: Are you looking to adopt AXN for an individual publication, an institutional repository or library, or as an identifier standard across an entire organization?
+
+The technical implementation and governance requirements differ substantially between those three cases.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
