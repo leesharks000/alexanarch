@@ -34,15 +34,15 @@ DESC = ("The forty-ninth seating of the originals shelf, thirty-seven seats, in 
         "Thornburgh's Listening Room (A Life in Sound). The Greek theory of music: Aristoxenus, Nicomachus, Ptolemy's Harmonics with Porphyry's commentary "
         "and Bryennius (Wallis, 1699), the Sectio canonis, Aristides Quintilianus, Philodemus, the Plutarchan On Music, and Jan's Musici scriptores Graeci "
         "with the surviving notated melodies. The Latin and medieval: Boethius, Martianus Capella, Isidore, Guido's Micrologus, Gerbert and Coussemaker. "
-        "The founding of musicology: Rousseau's Dictionnaire, Burney, Forkel, Helmholtz, Gevaert, Westphal, Stumpf, the first Vierteljahrsschrift für "
+        "The founding of musicology: Rousseau's Dictionnaire, Burney, Forkel, Helmholtz, Stumpf, the first Vierteljahrsschrift für "
         "Musikwissenschaft with Adler's programme, Hanslick and Busoni. The invention of recording and what it was said to be for: Edison's family record, "
-        "Du Moncel, Guyau's memory as a phonograph. The first field recordings and sound archives: Fewkes, Fletcher, Abraham and Hornbostel at the Berlin "
+        "Guyau's memory as a phonograph. The first field recordings and sound archives: Fewkes, Fletcher, Abraham and Hornbostel at the Berlin "
         "Phonogramm-Archiv, the Vienna Phonogramm-Archiv, Densmore. What is not seated is declared with its reason.")
-KW = ("EA-CORPORA, originals shelf, A Life in Sound, Listening Room, Living Architecture Lab, musicology, Musikwissenschaft, harmonics, Aristoxenus, Nicomachus, "
-      "Ptolemy, Harmonica, Porphyry, Sectio canonis, Aristides Quintilianus, Philodemus, De musica, Seikilos, Delphic hymns, Boethius, Martianus Capella, Isidore, "
-      "Guido of Arezzo, Micrologus, Gerbert, Coussemaker, Franco of Cologne, Rousseau, Burney, Forkel, Helmholtz, Tonempfindungen, Gevaert, Westphal, Stumpf, "
-      "Tonpsychologie, Guido Adler, Hanslick, tönend bewegte Formen, Busoni, phonograph, Edison, family record, Du Moncel, Guyau, memory, Fewkes, Passamaquoddy, Zuni, "
-      "Alice C. Fletcher, Omaha, Hornbostel, Phonogramm-Archiv, Berlin, Vienna, Densmore, Chippewa, Teton Sioux, sound archive, aural archive, Rebekah Cranes, "
+KW = ("EA-CORPORA, originals shelf, A Life in Sound, Listening Room, musicology, Musikwissenschaft, harmonics, Aristoxenus, Nicomachus, "
+      "Ptolemy, Sectio canonis, Aristides Quintilianus, Philodemus, De musica, Seikilos, Boethius, Martianus Capella, Isidore, "
+      "Guido of Arezzo, Micrologus, Gerbert, Rousseau, Burney, Forkel, Helmholtz, Tonempfindungen, Gevaert, Westphal, Stumpf, "
+      "Guido Adler, Hanslick, tönend bewegte Formen, Busoni, phonograph, Edison, family record, Du Moncel, Guyau, memory, Fewkes, "
+      "Alice C. Fletcher, Omaha, Hornbostel, Phonogramm-Archiv, Densmore, Chippewa, sound archive, aural archive, Rebekah Cranes, "
       "Crimson Hexagonal Archive")
 DECLARED = [
     ("Düring, Die Harmonielehre des Klaudios Ptolemaios (Göteborg, 1930)", "public domain in the United States since 1 January 2026, but the only Archive copy was uploaded under a Z-Library file name: held for the author's ruling. Ptolemy's Harmonica is seated whole in Wallis (1699)"),
