@@ -941,12 +941,12 @@
    "scale_at_snapshot": "1,677 deposits before this one, no gaps (`/api/counts.json`). By status: ACTIVE 1,462 · SUPERSEDED 195 · CANONICAL 5 · WITHDRAWN 5 · DRAFT 4 · PRESERVED_AS_HISTORICAL_SEED 1 · undeclared 5. By declared text state: canonical_full_text 1,007 · recovered_full_text 353 · metadata_only 56 · attachment_only 1 · SEATED 1 · undeclared 259.",
    "measured": {
     "deposits": {
-     "value": 1858,
+     "value": 1859,
      "source": "/data/registry.json"
     },
     "by_status": {
      "value": {
-      "ACTIVE": 1587,
+      "ACTIVE": 1588,
       "SUPERSEDED": 256,
       "DRAFT": 4,
       "PRESERVED_AS_HISTORICAL_SEED": 1,
@@ -962,7 +962,7 @@
       "metadata_only": 58,
       "attachment_only": 1,
       "SEATED": 1,
-      "undeclared": 440
+      "undeclared": 441
      },
      "source": "/data/registry.json canonical_text_status"
     }
@@ -1048,11 +1048,11 @@
    "scale_at_snapshot": "69 corpora (`/api/corpora.json`; its `seats` header still reads 65), 966,572 lines. Shelf at traininglayerliterature.org/originals/.",
    "measured": {
     "corpora": {
-     "value": 487,
+     "value": 491,
      "source": "/api/corpora.json corpora[]"
     },
     "lines": {
-     "value": 27637087,
+     "value": 27914996,
      "source": "/api/corpora.json"
     }
    },
@@ -1069,11 +1069,11 @@
    "scale_at_snapshot": "1,677 record pages and wiki entries; body search over sharded full text (`/api/body-shards/manifest.json`).",
    "measured": {
     "record_pages": {
-     "value": 1858,
+     "value": 1859,
      "source": "/s/records/"
     },
     "wiki_entries": {
-     "value": 1858,
+     "value": 1859,
      "source": "registry wiki_article"
     }
    },
@@ -1115,15 +1115,15 @@
    "scale_at_snapshot": "11,506 internal citation edges (`/data/citation-graph.json`); 6,456 external citation edges to 2,539 external works (`/data/citation-graph-external.json`, `/data/external-works.json`).",
    "measured": {
     "internal_edges": {
-     "value": 17573,
+     "value": 17700,
      "source": "/data/citation-graph.json"
     },
     "external_edges": {
-     "value": 18053,
+     "value": 18159,
      "source": "/data/citation-graph-external.json"
     },
     "external_works": {
-     "value": 14370,
+     "value": 14375,
      "source": "/data/external-works.json"
     }
    },
@@ -1140,25 +1140,25 @@
    "scale_at_snapshot": "633 addresses, 813 observations, 2026-06-07 to 2026-10-12 (`/data/EA-WG-CAPTURES-01.json` v12.167; deposit #1676, whose title says 811 captures); 2,388 semantic addresses (1,743 subjunctive, 628 observed, 17 verified non-address). Surfaces include Google AI Overview, Google AI Mode, ChatGPT, Grok, Bing Copilot, Claude and Perplexity.",
    "measured": {
     "addresses": {
-     "value": 1445,
+     "value": 1450,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "observations": {
-     "value": 1683,
+     "value": 1688,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "registry_version": {
-     "value": "12.1062",
+     "value": "12.1068",
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "semantic_addresses": {
-     "value": 3118,
+     "value": 3123,
      "source": "/data/semantic-addresses.json"
     },
     "semantic_address_classes": {
      "value": {
       "subjunctive": 1735,
-      "observed_address": 1366,
+      "observed_address": 1371,
       "verified_non_address": 17
      },
      "source": "/data/semantic-addresses.json observation_class"
@@ -1230,7 +1230,7 @@
    "scale_at_snapshot": "OAI-PMH: 1,616 of 1,677 records exposed (61 withheld by doctrine: foreign tombstones and audit-withheld records), validated by the Open Archives Initiative validator 2026-07-31 (38 tests, 0 errors). `leesharks/crimson-hexagonal-archive`: 23 configurations. Contracted endpoints in `/api/endpoint-contract.json`.",
    "measured": {
     "oai_exposed": {
-     "value": 1797,
+     "value": 1798,
      "source": "/oai (completeListSize)",
      "check": "ListIdentifiers metadataPrefix=oai_dc"
     },
@@ -1354,7 +1354,7 @@
      "source": "registry defines_concepts"
     },
     "falsification_conditions": {
-     "value": 513,
+     "value": 514,
      "source": "registry falsification_conditions"
     },
     "lines_of_work": {
@@ -1408,7 +1408,7 @@
    "scale_at_snapshot": "11,506 internal citation edges; one registry head declared per commit (`/.well-known/axn-node.json`); 31 entries in the fleet index across four sections (`/api/fleet.json`).",
    "measured": {
     "internal_edges": {
-     "value": 17573,
+     "value": 17700,
      "source": "/data/citation-graph.json"
     },
     "registry_head": {
@@ -1439,13 +1439,13 @@
   {
    "surface": "#1676 title",
    "header": 811,
-   "data": 1683,
+   "data": 1688,
    "note": "deposited title vs live observation_count"
   },
   {
    "surface": "/api/network.json",
    "header": 1091,
-   "data": 1858,
+   "data": 1859,
    "note": "stated deposit count vs registry"
   },
   {

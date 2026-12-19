@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 648,
- "with_atom_set": 644,
+ "count": 649,
+ "with_atom_set": 645,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -208691,6 +208691,272 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-17",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-17"
+  },
+  {
+   "id": "TGT-dep-1859-the-pauline-priority-ledger",
+   "name": "The Pauline Priority Ledger: An Accounting of Every Item Cited for Paul's Letters before Revelation (EA-REVFIRST-PRIORITY-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Evidence ledger; a row-by-row accounting of the evidence cited for Pauline priority, each item read at its seat': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1859,
+     "title_quote": "The Pauline Priority Ledger: An Accounting of Every Item Cited for Paul's Letters before Revelation (EA-REVFIRST-PRIORITY-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Talos Morrow",
+      "Morrow, Talos"
+     ],
+     "reference": "Talos Morrow",
+     "evidence": [
+      {
+       "record_quote": "Morrow, Talos",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Pauline Priority Ledger",
+      "The Pauline Priority Ledger: An Accounting of Every Item Cited for Paul's Letters before Revelation (EA-REVFIRST-PRIORITY-01)",
+      "EA-REVFIRST-PRIORITY-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Pauline Priority Ledger: An Accounting of Every Item Cited for Paul's Letters before Revelation (EA-REVFIRST-PRIORITY-01)",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-18",
+      "18 December 2026",
+      "December 18, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-18",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A row fails if its seat does not say what the row reports. The two-anchor finding (R21) fails if a row is shown whose witness is independent of Acts and Irenaeus and dates a letter or the book absolutely. C6a's counter-claim stands if Revelation's address is shown to date its composition by a standing community (the bridge). A12 fails if Paul's first person is shown to order the letters before Revelation without the experience reading of Galatians 1:12. The prediction of R23 is falsified by any witness that, read at its seat, returns all it is cited for.",
+     "evidence": [
+      {
+       "record_quote": "A row fails if its seat does not say what the row reports.",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Evidence ledger; a row-by-row accounting of the evidence cited for Pauline priority, each item read at its seat",
+     "evidence": [
+      {
+       "record_quote": "Evidence ledger; a row-by-row accounting of the evidence cited for Pauline priority, each item read at its seat",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1839",
+      "Does the Way We Read the Epistles Make Sense?",
+      "#1810",
+      "How Much You Wanna Bet? The Value of a Recovery, from Both Ends",
+      "#1735",
+      "Revelation First",
+      "#1858",
+      "What the Letter Can Date",
+      "#1843",
+      "The Unfinished Original",
+      "#1823",
+      "Erasing the Reader",
+      "#1834",
+      "The Unwarranted Arrow",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Does the Way We Read the Epistles Make Sense? (#1839), How Much You Wanna Bet? The Value of a Recovery, from Both Ends (#1810), Revelation First (#1735), What the Letter Can Date (#1858), The Unfinished Original (#1843), Erasing the Reader (#1823), The Unwarranted Arrow (#1834), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1839",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "#1810",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "#1858",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "#1843",
+       "locus": "data/registry.json #1859"
+      },
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1859",
+      "AXN:0E4A",
+      "deposit 1859",
+      "0E4A"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E4A.PHILOLOGICAL.✊🏁🧫🌆📦🏺",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1859"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1859 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-18",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-18"
   }
  ],
  "entity_pass": {
@@ -209476,6 +209742,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1858-what-the-letter-can-date"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-18",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1859-the-pauline-priority-ledger"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
