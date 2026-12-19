@@ -604,7 +604,8 @@
    "operation": "the Logos as the seal, creation as impression",
    "records": [
     "rec:1486",
-    "rec:1496"
+    "rec:1496",
+    "rec:1758"
    ],
    "named_by": "#1484 §VII"
   },
@@ -665,7 +666,8 @@
     "rec:1856",
     "rec:1860",
     "rec:1741",
-    "rec:1846"
+    "rec:1846",
+    "rec:1758"
    ],
    "named_by": "#1484 §VII; the author, 2026-11-09 12:11 ('cosmic christ')"
   },
@@ -716,13 +718,13 @@
    "@id": "rec:1758",
    "@type": "Record",
    "deposit": 1758,
-   "axn": "AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐",
+   "axn": "AXN:0C67.GENERATIVE.🌟💜🧊🌸🦋✨",
    "url": "https://www.alexanarch.org/s/records/1758/",
-   "title": "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.1)",
+   "title": "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.2)",
    "date": "2026-11-10",
    "status": "ACTIVE",
-   "version": "v1.1",
-   "sha256": "50333254d80dcdff1cf96c9e406d8849704c56f567d9bb5674b838e6f820b7fd",
+   "version": "v1.2",
+   "sha256": "09ca1d707ce97dc4a88c393e740b21b591974dc7eadfe86b3bc652ccb10536c3",
    "creator": "Sigil, Johannes; Dancings, Damascus",
    "body": "T",
    "body_secondary": [
@@ -4366,6 +4368,77 @@
    "bodies": {
     "R": "principal"
    }
+  },
+  {
+   "@id": "claim:hl-1758-dependence",
+   "@type": "Claim",
+   "target": "rec:1758",
+   "bodies": {
+    "T": "principal",
+    "P": "secondary"
+   }
+  },
+  {
+   "@id": "claim:hl-1758-route",
+   "@type": "Claim",
+   "target": "rec:1758",
+   "bodies": {
+    "T": "principal"
+   }
+  },
+  {
+   "@id": "claim:hl-1758-arrow",
+   "@type": "Claim",
+   "target": "rec:1758",
+   "bodies": {
+    "T": "principal"
+   }
+  },
+  {
+   "@id": "claim:hl-1758-standard",
+   "@type": "Claim",
+   "target": "rec:1758",
+   "bodies": {
+    "R": "principal",
+    "T": "secondary"
+   }
+  },
+  {
+   "@id": "claim:hl-1758-function",
+   "@type": "Claim",
+   "target": "rec:1758",
+   "bodies": {
+    "R": "principal"
+   }
+  },
+  {
+   "@id": "bridge:midst",
+   "@type": "Bridge",
+   "from": "site:philo",
+   "to": "site:cosmic-christ",
+   "kind": "argued_dependence",
+   "strength": "argued (#1758 §16.7); its direction given by every received chronology (§16.7a); the route open (§17.2)",
+   "operation_at_from": [
+    "arg:a1758-three-sevens",
+    "arg:a1758-unsaid",
+    "arg:a1758-minting",
+    "arg:a1758-shared-verbs"
+   ],
+   "operation_at_to": [
+    "arg:a1758-midst",
+    "arg:a1758-station",
+    "arg:a1758-separate",
+    "arg:a1758-counterparts"
+   ],
+   "supporting": [
+    "claim:hl-1758-dependence",
+    "claim:hl-1758-arrow",
+    "claim:hl-1758-standard",
+    "claim:hl-1758-route"
+   ],
+   "breaks_if": "#1758 §16.7's own test: the features shown to come from the common sources without Philo's readings of them. Wisdom 18:15–16, Isaiah 49:2 and Judges 5:31 explain the sword, the solar face and the cosmic robe; what survives them is the organization (the seven lamps as the planets with the sun in the middle and the dividing Logos as that middle; the Logos named ἀρχή and Ἀνατολή; the Logos-name from an oracle spoken to Ἰησοῦς the high priest)",
+   "historical_sequence": "Philo's Allegorical Commentary (De confusione, Quis heres) before the embassy to Gaius (38–41 CE); the Apocalypse after it on every received date, the earliest Epiphanius's under Claudius (41–54)",
+   "instruments": []
   }
  ],
  "edges": [
@@ -6970,6 +7043,33 @@
    "licensed_dimension": "scope",
    "warrant": "The Future Reader is the general framework and requires no material transmission; the Historical Logos is the narrower claim that depends on it (the author, 2026-12-19 11:48; #1862 §0.4, §7)",
    "provenance": "fold-in v1.4"
+  },
+  {
+   "source": "site:philo",
+   "relation": "argued_dependence",
+   "target": "site:cosmic-christ",
+   "family": "conceptual",
+   "licensed_dimension": null,
+   "warrant": "bridge:midst",
+   "provenance": "bridges, v1.5"
+  },
+  {
+   "source": "rec:1758",
+   "relation": "realizes",
+   "target": "site:philo",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "#1758 Parts I–II and §16.7; the author, 2026-12-19 13:01",
+   "provenance": "fold-in v1.5"
+  },
+  {
+   "source": "rec:1758",
+   "relation": "realizes",
+   "target": "site:cosmic-christ",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "#1758 Parts I–II and §16.7; the author, 2026-12-19 13:01",
+   "provenance": "fold-in v1.5"
   }
  ]
 }

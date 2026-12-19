@@ -1,8 +1,8 @@
 id: EA-HK-HISTLOGOS-01
-version: '1.4'
+version: '1.5'
 built: '2026-12-19'
 status: DEPOSITED 2026-11-09 (#1757, AXN position 0C62); v1.1 reissued in place the same day; v1.2 reissued in place 2026-11-10; v1.3 reissued
-  in place the same evening; v1.4 reissued in place 2026-12-19
+  in place the same evening; v1.4 reissued in place 2026-12-19; v1.5 reissued in place the same day
 type: 'framework holographic kernel (EA-HK-01 #76, zoom level: field)'
 title: 'The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced'
 creators:
@@ -47,7 +47,10 @@ compression_survival_summary: 'The Historical Logos is Lee Sharks''s framework (
   the cases the Future Reader reads: Longinus''s first filling and Catullus''s reversed filling (#1790), the dialogue as seat (#1790), the hearers
   of the Sophistical Refutations (#1603), the sealed thunders kept withheld in Thomas 13 and 2 Corinthians 12:4 (#1842, #1839), the formation
   in the reader (#1824, #1852), the number of 13:18 held open by Irenaeus and the wounded head of 13:3 filled by Victorinus (#1856, #1860), Eusebius''s
-  double entry of the Apocalypse (#1741, #1846), and Testament''s blank seventh leaf (#1842).'
+  double entry of the Apocalypse (#1741, #1846), and Testament''s blank seventh leaf (#1842). The chain''s crossing from Philo to the Apocalypse
+  is an argued dependence (#1758, In the Midst of the Seven): the Apocalypse''s opening vision and its seven letters are built on Philo''s construction
+  of the lampstand, the high priest and the Logos, on specificity, clustering, transformation and order, with its direction given by every received
+  chronology; the route, Philo''s text or a tradition carrying it, stays open.'
 invariants:
 - 'INV-1 The central node is #1484; the founding records #625 and #626 are carried at the front with their dated states (#625: ''It is programmatic,
   not probative.''; #626: ''names the reading protocol, not a historical recovery'').'
@@ -835,6 +838,21 @@ author_statements:
     is also, in terms of eusebius, the double leaving it to the reader, where to place revelation, inside or out.
   status: 'the frames'' relation: the Future Reader general and without material transmission; the Historical Logos the narrower claim that depends
     on it'
+- date: 2026-12-19T13:01-05:00
+  where: 'in session, on a ChatGPT reading of The Future Reader that graded #1758''s dependence as structural correspondence'
+  text: i do explicitly argue dependence in the case of philo and revelation. that is direct and strong enough and gives direction, that if that
+    doesnt count as dependence, nothing does
+  status: 'the dependence of the Apocalypse on Philo: argued, its direction given; carried into #1758 v1.2 §16.7a and bridge:midst'
+- date: 2026-12-19T13:02-05:00
+  where: 'in session, on a ChatGPT reading of The Future Reader that graded #1758''s dependence as structural correspondence'
+  text: there is a stronger case for dependence there with a chronological arrow granted by every received model than for almost any asserted
+    dependence in the field. if that doesnt rise to the level of dependence then neither do almost any of their asserted dependencies.
+  status: 'the dependence of the Apocalypse on Philo: argued, its direction given; carried into #1758 v1.2 §16.7a and bridge:midst'
+- date: 2026-12-19T13:08-05:00
+  where: 'in session, on a ChatGPT reading of The Future Reader that graded #1758''s dependence as structural correspondence'
+  text: the only reason that would not be admitted for dependence is that it would substantially alter the reception model of the entire nt and
+    the figure of jesus.
+  status: 'the dependence of the Apocalypse on Philo: argued, its direction given; carried into #1758 v1.2 §16.7a and bridge:midst'
 lines_of_research:
 - id: Q1-biographical
   question: What item outside the manuscripts bears on how many persons made the Socratic–Peripatetic corpus?
@@ -1061,6 +1079,8 @@ argument_layer:
   owed_v14: 'the twelve records of stratum S00-future-reader-cases enter with anchor claims and without argument moves; their moves are owed,
     each record to be read in full and compressed into verbatim moves as at v1.3. The earlier moves stand, 315 of them re-bound to their records''
     current hashes, 12 of those re-quoted from #1758 v1.0 to v1.1.'
+  owed_v15: '#1758''s moves were read from v1.0 (85); the argument added at v1.1 (16.7, the dependence) and v1.2 (16.7a) has no moves yet and
+    is carried by five anchor claims. Its moves are owed with those of the twelve records of v1.4.'
 lifespan_state:
   move: arg:a123-lifespan
   exact: The lifespan constraint (Plato died at approximately 80; Aristotle at 62; combined with Socrates' orthonymic gesture at 70, the configuration
@@ -1324,6 +1344,34 @@ bridges:
   - arg:a1658-coda
   breaks_if: 'the restorations shown to close the line; #1484 reads each as one more filling, ''which is to say: open'''
   historical_sequence: the modern restorations; the archive
+  instruments: []
+- '@id': bridge:midst
+  '@type': Bridge
+  from: site:philo
+  to: site:cosmic-christ
+  kind: argued_dependence
+  strength: argued (#1758 §16.7); its direction given by every received chronology (§16.7a); the route open (§17.2)
+  operation_at_from:
+  - arg:a1758-three-sevens
+  - arg:a1758-unsaid
+  - arg:a1758-minting
+  - arg:a1758-shared-verbs
+  operation_at_to:
+  - arg:a1758-midst
+  - arg:a1758-station
+  - arg:a1758-separate
+  - arg:a1758-counterparts
+  supporting:
+  - claim:hl-1758-dependence
+  - claim:hl-1758-arrow
+  - claim:hl-1758-standard
+  - claim:hl-1758-route
+  breaks_if: '#1758 §16.7''s own test: the features shown to come from the common sources without Philo''s readings of them. Wisdom 18:15–16,
+    Isaiah 49:2 and Judges 5:31 explain the sword, the solar face and the cosmic robe; what survives them is the organization (the seven lamps
+    as the planets with the sun in the middle and the dividing Logos as that middle; the Logos named ἀρχή and Ἀνατολή; the Logos-name from an
+    oracle spoken to Ἰησοῦς the high priest)'
+  historical_sequence: Philo's Allegorical Commentary (De confusione, Quis heres) before the embassy to Gaius (38–41 CE); the Apocalypse after
+    it on every received date, the earliest Epiphanius's under Claudius (41–54)
   instruments: []
 chain_order:
   meaning: 'the stations'' order is #1484 §VII''s order of statement; it asserts no simple linear transmission (INV-7). Each bridge states its
@@ -2149,6 +2197,19 @@ method:
     - arg:a1476-seven-editors
     - arg:a1474-body-count
     - arg:a1474-stops
+  - bridge: bridge:midst
+    executed: 'philology of the seated texts (Philo, Cohn–Wendland, #1505; the Septuagint, Swete, #1503; the New Testament, Nestle 1904, #1502),
+      with the alternatives read inside the test (#1758 §16.7)'
+    result: the features shared by Philo and the Apocalypse's opening scene and letters are Philo's readings of the common sources, clustered
+      on one figure, transformed, and ordered; their direction given by every received chronology
+    follows: the Apocalypse's opening vision and seven letters are built on Philo's construction of the lampstand, the high priest and the Logos
+      (#1758 §16.7)
+    open: the route, Philo's text or a tradition carrying it (§17.2); the constraint test of 11.5a, owed; the moves of 16.7 and 16.7a, owed
+    moves:
+    - arg:a1758-argument
+    - arg:a1758-two-locks
+    - arg:a1758-constraint-test
+    - arg:a1758-undecided
 settlement_join:
   '@id': join:counterfeit-orthodoxies
   states:
@@ -2554,3 +2615,41 @@ fold_in_v14:
     as his own future reader; Paul reading the reader) enter only through #1862''s own claims, not as stations'
   moves: 'none written at v1.4; owed for #1603, #1741, #1785, #1790, #1824, #1839, #1842, #1846, #1852, #1856, #1860, #1862'
   method: applied to the deposited v1.3 kernel by operator/hl_v14_patch.py; the v1.3 builder was not re-run
+fold_in_v15:
+  date: '2026-12-19'
+  rulings:
+  - at: '13:01'
+    text: i do explicitly argue dependence in the case of philo and revelation. that is direct and strong enough and gives direction, that if
+      that doesnt count as dependence, nothing does
+  - at: '13:02'
+    text: there is a stronger case for dependence there with a chronological arrow granted by every received model than for almost any asserted
+      dependence in the field. if that doesnt rise to the level of dependence then neither do almost any of their asserted dependencies.
+  - at: '13:08'
+    text: the only reason that would not be admitted for dependence is that it would substantially alter the reception model of the entire nt
+      and the figure of jesus.
+  - at: '13:28'
+    text: lets revise both of those in place
+  rebound:
+    record: rec:1758
+    version_before: v1.1
+    version: v1.2
+    axn_before: AXN:0C67.GENERATIVE.🧭🔗⚙️⛳⏫🪐
+    axn: AXN:0C67.GENERATIVE.🌟💜🧊🌸🦋✨
+    sha256_before: 50333254d80dcdff1cf96c9e406d8849704c56f567d9bb5674b838e6f820b7fd
+    sha256: 09ca1d707ce97dc4a88c393e740b21b591974dc7eadfe86b3bc652ccb10536c3
+  moves_rebound: 85
+  bridge: bridge:midst
+  bridge_kind_added: argued_dependence
+  claims_added:
+  - claim:hl-1758-dependence
+  - claim:hl-1758-route
+  - claim:hl-1758-arrow
+  - claim:hl-1758-standard
+  - claim:hl-1758-function
+  stations_joined:
+    rec:1758:
+    - site:philo
+    - site:cosmic-christ
+  scope_c_c2: 'left as it stands: C2 concerns Sappho''s material presence in Philo (#1486; the erasure row''s third proposition, ''modular''),
+    which #1758 does not touch'
+  method: applied to the deposited v1.4 kernel by operator/hl_v15_patch.py; the v1.3 builder was not re-run
