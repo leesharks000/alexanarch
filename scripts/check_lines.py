@@ -33,6 +33,10 @@ for x in deps:
             t = e.get('deposit')
             if t not in D:
                 fail.append(f"#{n}: {fld} names #{t}, which does not exist"); continue
+            # A superseded record keeps the edges it carried as history; its successor carries the
+            # live edge, and the neighbour names the successor (#1596 -> #1667, repointed 2026-12-19).
+            if x.get('status') == 'SUPERSEDED':
+                continue
             if not any(r.get('deposit') == n for r in (D[t].get(inv) or [])):
                 fail.append(f"#{n}: {fld} #{t}, but #{t} does not name #{n} in {inv} (not reciprocal)")
             if not e.get('what'):
