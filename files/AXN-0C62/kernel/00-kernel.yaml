@@ -1,8 +1,8 @@
 id: EA-HK-HISTLOGOS-01
-version: '1.5'
+version: '1.6'
 built: '2026-12-19'
 status: DEPOSITED 2026-11-09 (#1757, AXN position 0C62); v1.1 reissued in place the same day; v1.2 reissued in place 2026-11-10; v1.3 reissued
-  in place the same evening; v1.4 reissued in place 2026-12-19; v1.5 reissued in place the same day
+  in place the same evening; v1.4 reissued in place 2026-12-19; v1.5 reissued in place the same day; v1.6 the same day
 type: 'framework holographic kernel (EA-HK-01 #76, zoom level: field)'
 title: 'The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced'
 creators:
@@ -853,6 +853,19 @@ author_statements:
   text: the only reason that would not be admitted for dependence is that it would substantially alter the reception model of the entire nt and
     the figure of jesus.
   status: 'the dependence of the Apocalypse on Philo: argued, its direction given; carried into #1758 v1.2 §16.7a and bridge:midst'
+- date: 2026-12-19T13:44-05:00
+  where: 'in session, after #1758 v1.2 and this kernel''s v1.5'
+  text: the evidentiary standard for revelation first is already more rigorous, symmetrically applied, and comprehensive than the field's standards
+  status: 'Revelation Last as a maintained reapportionment; carried into #1758 v1.3 §16.7a(e) and claim hl-1758-maintained'
+- date: 2026-12-19T13:56-05:00
+  where: 'in session, after #1758 v1.2 and this kernel''s v1.5'
+  text: revelation last is an actively maintained reapportionment of evidence and reading, not an accident of reception, and that is visible at
+    every evidentiary join
+  status: 'Revelation Last as a maintained reapportionment; carried into #1758 v1.3 §16.7a(e) and claim hl-1758-maintained'
+- date: 2026-12-19T13:56-05:00
+  where: 'in session, after #1758 v1.2 and this kernel''s v1.5'
+  text: a reapportionment of evidence, standing, reading, and inference
+  status: 'Revelation Last as a maintained reapportionment; carried into #1758 v1.3 §16.7a(e) and claim hl-1758-maintained'
 lines_of_research:
 - id: Q1-biographical
   question: What item outside the manuscripts bears on how many persons made the Socratic–Peripatetic corpus?
@@ -1366,6 +1379,7 @@ bridges:
   - claim:hl-1758-arrow
   - claim:hl-1758-standard
   - claim:hl-1758-route
+  - claim:hl-1758-maintained
   breaks_if: '#1758 §16.7''s own test: the features shown to come from the common sources without Philo''s readings of them. Wisdom 18:15–16,
     Isaiah 49:2 and Judges 5:31 explain the sword, the solar face and the cosmic robe; what survives them is the organization (the seven lamps
     as the planets with the sun in the middle and the dividing Logos as that middle; the Logos named ἀρχή and Ἀνατολή; the Logos-name from an
@@ -2653,3 +2667,29 @@ fold_in_v15:
   scope_c_c2: 'left as it stands: C2 concerns Sappho''s material presence in Philo (#1486; the erasure row''s third proposition, ''modular''),
     which #1758 does not touch'
   method: applied to the deposited v1.4 kernel by operator/hl_v15_patch.py; the v1.3 builder was not re-run
+fold_in_v16:
+  date: '2026-12-19'
+  rulings:
+  - at: '13:44'
+    text: the evidentiary standard for revelation first is already more rigorous, symmetrically applied, and comprehensive than the field's standards
+  - at: '13:56'
+    text: revelation last is an actively maintained reapportionment of evidence and reading, not an accident of reception, and that is visible
+      at every evidentiary join
+  - at: '13:56'
+    text: a reapportionment of evidence, standing, reading, and inference
+  - at: '14:09'
+    text: yes adopted on 1758 and the hologram
+  rebound:
+    record: rec:1758
+    version_before: v1.2
+    axn_before: AXN:0C67.GENERATIVE.🌟💜🧊🌸🦋✨
+    sha256_before: 09ca1d707ce97dc4a88c393e740b21b591974dc7eadfe86b3bc652ccb10536c3
+    version: v1.3
+    axn: AXN:0C67.GENERATIVE.🐚🕒🔃🌘🧫👋
+    sha256: 7a64de073abf7b4a512982d4750ba73e96a7e18b8f20cabefd35082e1d9770da
+  moves_rebound: 85
+  claims_added:
+  - claim:hl-1758-maintained
+  bridge_support_added:
+    bridge:midst: claim:hl-1758-maintained
+  method: applied to the deposited v1.5 kernel by operator/hl_v16_patch.py
