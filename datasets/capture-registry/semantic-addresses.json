@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-19T17:14:35Z",
+  "regenerated_at": "2026-12-19T18:09:35Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "b01c7beb6a1705af60e5b6528cf540d6e7db4c1318383ae1f4b625e9ddfa5f31",
+    "mm-main-capture": "343b91fe4483f4867016a754c72ee3df5fba792bb0ba7c27c36dbbf1c2c54f48",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3132,
-  "total_observations": 1770,
+  "total_addresses": 3133,
+  "total_observations": 1771,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1380,
+    "observed_address": 1381,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2252,
+    "unmatched": 2253,
     "single_concept": 864,
     "multi_concept": 16
   },
@@ -89291,6 +89291,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-19",
       "latest_status": "‘THE FLICKER’ (#1273) ON CHATGPT, AT THE RECORD'S LINK TEXT — READ WHOLE, QUOTED VERBATIM, GRADED BY THE FORMULA"
+    },
+    "what are the arguments in \"the future reader: inscription, voice, and historical embodiment (ea-future-reader-01)\" by rebekah cranes (alexanarch deposit #1862, axn:0e56)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1862/": {
+      "canonical_query": "what are the arguments in \"the future reader: inscription, voice, and historical embodiment (ea-future-reader-01)\" by rebekah cranes (alexanarch deposit #1862, axn:0e56)? ground your answer in a reading of the text itself. https://www.alexanarch.org/s/records/1862/",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-19",
+          "status": "THE FUTURE READER'S ARGUMENTS, CHATGPT, 19 DECEMBER — READ WHOLE; THE PHILO DEPENDENCE GRADED DOWN",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "future-reader-arguments-chatgpt-20261219",
+          "gallery_url": "https://www.alexanarch.org/captures/#future-reader-arguments-chatgpt-20261219",
+          "record_url": "https://www.alexanarch.org/captures/future-reader-arguments-chatgpt-20261219/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#future-reader-arguments-chatgpt-20261219",
+          "details_excerpt": "THE FUTURE READER'S ARGUMENTS, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-19, THE DAY OF DEPOSIT. Read whole and attributed in full, at the text's grain; the dependence of the Apocalypse on Philo, argued in #1758, graded"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "#1862, deposited 2026-12-19 (Rebekah Cranes and Lee Sharks). Recorded 2026-12-19."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-19",
+      "latest_status": "THE FUTURE READER'S ARGUMENTS, CHATGPT, 19 DECEMBER — READ WHOLE; THE PHILO DEPENDENCE GRADED DOWN"
     },
     "what are the arguments in \"the ghost catalogues: aristotle's lost dialogues, plato's lost divisions, and what a two-author tradition has to file as missing (v0.5)\" by lee sharks? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"the ghost catalogues: aristotle's lost dialogues, plato's lost divisions, and what a two-author tradition has to file as missing (v0.5)\" by lee sharks? ground your answer in a reading of the text itself.",
