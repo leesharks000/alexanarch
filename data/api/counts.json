@@ -4,21 +4,24 @@
  "_generator": "scripts/build_counts.py",
  "_generated": "2026-12-20",
  "deposits": {
-  "total": 1863,
-  "highest_number": 1863,
-  "gaps": [],
-  "note": "total equals highest_number; no gaps.",
+  "total": 1862,
+  "highest_number": 1864,
+  "gaps": [
+   1539,
+   1568
+  ],
+  "note": "total is the count of entries; highest_number is the latest mint. They differ by 2 declared gap(s).",
   "_derived_from": "data/registry.json"
  },
  "captures": {
-  "total": 1470,
-  "addresses": 1470,
-  "observations": 1710,
+  "total": 1463,
+  "addresses": 1463,
+  "observations": 1703,
   "_derived_from": "data/EA-WG-CAPTURES-01.json"
  },
  "lexicon": {
-  "terms_minted": 3218,
-  "registry_entries": 12950,
+  "terms_minted": 3211,
+  "registry_entries": 12943,
   "note": "terms_minted counts entries classed coinage or archive-reworked term; registry_entries includes extraction residue kept for addressability",
   "_derived_from": "data/lexical-minting-registry.json"
  },
@@ -38,8 +41,8 @@
   "typed_relations": 234,
   "_status": "DECLARED for the taxonomy (loci, rooms, specials, hosted_cosmologies, shadow_spaces, fields, transversals) and typed_relations (crimsonhexagonal.org/relation_record.json); DERIVED for the seats",
   "seated_records": 1470,
-  "seated_records_active": 1433,
-  "active_records": 1592,
+  "seated_records_active": 1432,
+  "active_records": 1591,
   "seats": 3484,
   "proposed_seats": 458,
   "loci_in_seat_map": 64,

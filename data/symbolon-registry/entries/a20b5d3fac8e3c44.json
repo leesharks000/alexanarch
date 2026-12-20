@@ -7,7 +7,7 @@
  "verified_at": "2026-08-24T23:36:03.116Z",
  "last_verified_at": "2026-12-19T19:20:06Z",
  "verification_method": "sha256 of stored bytes compared to the entry's AXN0 kernel; the identifier is the expected hash, so verification is self-contained",
- "core_stored": true,
+ "core_stored": false,
  "custody": {
   "terms": "Stored cores live in this archive's public version-controlled repository and are served without account, login, or expiry. Any change or removal appears as a dated commit; nothing is silently deleted.",
   "single_point_of_failure": "One administrator, one code host, one serving platform. Durable against link rot, accidental overwrite and quiet editing; NOT durable against a platform decision — this archive was itself terminated elsewhere in June 2026. A registry entry is a record, not a promise of perpetual hosting.",
@@ -70,5 +70,6 @@
  },
  "core_bytes": 935,
  "core_path": "/data/symbolon-registry/files/a20b5d3fac8e3c44-AXN-0639.md",
- "glyph_table": "v2.0 (registered before the table revision of 2026-10-27; its glyphs verify under AXN_GLYPHS_V20)"
+ "glyph_table": "v2.0 (registered before the table revision of 2026-10-27; its glyphs verify under AXN_GLYPHS_V20)",
+ "core_storage_note": "identity-only witnessing: no sealed core held by this archive. The kernel is true without it; the depositor holds Seed B."
 }
