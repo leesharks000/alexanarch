@@ -2,13 +2,13 @@
   "$schema": "https://alexanarch.org/api/schemas/body-index.schema.json",
   "$id": "https://alexanarch.org/api/body-index.json",
   "index_version": "v1",
-  "generated_at": "2026-12-20T17:15:25.479055Z",
+  "generated_at": "2026-12-20T18:25:24.428982Z",
   "purpose": "Inverted index over the BODY text of every deposit. Complements /api/search-index.json which tokenizes metadata only. Fetch once; look up any term as a key. For phrase search, intersect the deposit lists for each token.",
   "companion_index": "/api/search-index.json",
   "total_deposits": 1861,
   "deposits_with_body": 1861,
   "deposits_missing_body": 0,
-  "body_bytes_indexed": 68867987,
+  "body_bytes_indexed": 68867991,
   "tokenization": {
     "sources": [
       "body"
@@ -5476,8 +5476,6 @@
       1528,
       1529,
       1533,
-      1535,
-      1536,
       1543,
       1550,
       1557,
@@ -125642,6 +125640,9 @@
     "OUTPUT FORMATS\n\n\nFour": [
       483
     ],
+    "OUTSIDE REVIEW\n\nFour": [
+      1527
+    ],
     "OUTSIDE                    AIRLOCK                    INSIDE": [
       548
     ],
@@ -144435,9 +144436,6 @@
       970,
       971,
       1101
-    ],
-    "REVIEW BY CHAPIKO\n\nFour": [
-      1527
     ],
     "REVISED PER ASSEMBLY FEEDBACK": [
       46
@@ -586516,11 +586514,6 @@
       1668,
       1669,
       1828
-    ],
-    "chapiko": [
-      1527,
-      1535,
-      1536
     ],
     "chapin": [
       811,
@@ -1500350,6 +1500343,7 @@
       1533,
       1535,
       1536,
+      1537,
       1538,
       1540,
       1542,
@@ -1769844,6 +1769838,8 @@
       1527,
       1528,
       1529,
+      1535,
+      1536,
       1537,
       1540,
       1574,
@@ -1858759,11 +1858755,6 @@
     "shivers": [
       184,
       331
-    ],
-    "shiza": [
-      1535,
-      1536,
-      1537
     ],
     "shklovsky": [
       1682,
@@ -2205874,7 +2205865,7 @@
     ]
   },
   "counts": {
-    "generic_tokens": 78496,
+    "generic_tokens": 78494,
     "series_prefix_terms": 2397,
     "keyword_phrases_raw": 67328,
     "keyword_phrases_kept": 44379

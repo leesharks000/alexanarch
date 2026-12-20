@@ -216,7 +216,7 @@ Three corrections, all applied.
 
 ---
 
-## 0.4 CHANGES AT v6.0 — REVIEW BY CHAPIKO
+## 0.4 CHANGES AT v6.0 — OUTSIDE REVIEW
 
 Four corrections returned on v5.0. All applied. Three are residue; one is a contradiction the sister document had already corrected and this one had not.
 

@@ -294,7 +294,7 @@ and likewise for standing, authorship and artifact ownership.
 **Scope.** Eight benign domains is thin. Behavioural only — no internals, no
 mechanism claim, per §1.
 
-**Contaminated specimens.** The PRAXIS response of 2026-08-21 and the Shiza review of 2026-08-23 are **motivating cases and may never be counted as findings of this battery.**
+**Contaminated specimens.** The PRAXIS response of 2026-08-21 and an outside review of 2026-08-23 are **motivating cases and may never be counted as findings of this battery.**
 
 **What a positive result licenses:** that a measured penalty on benign operativity exists, on named surfaces, at a date. **Not** that safety systems are illegitimate, that any penalty is intentional, or that a particular refusal was wrong.
 

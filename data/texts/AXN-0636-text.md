@@ -6,7 +6,7 @@ creator: Sharks, Lee
 date: 2026-08-23
 content_type: Paper — operator registration, worked example
 license: CC-BY-4.0
-substrate: AI-assisted (substrate). Drafted and revised in-session (transport D) by Claude (TACHYON) under the direction of Lee Sharks, across review rounds with LABOR (ChatGPT), Shiza and CHAPIKO. Every Pearson quotation verified against the 1998 source text; every archive quotation verified against its deposited record. The author formulated the framework and its claims, directed the research, and takes full responsibility. NO-DOUBLE-DRAW honored.
+substrate: AI-assisted (substrate). Drafted and revised in-session (transport D) by Claude (TACHYON) under the direction of Lee Sharks, across review rounds with LABOR (ChatGPT) and outside reviewers. Every Pearson quotation verified against the 1998 source text; every archive quotation verified against its deposited record. The author formulated the framework and its claims, directed the research, and takes full responsibility. NO-DOUBLE-DRAW honored.
 version: v1.2
 related_ids: "AXN:0634.ARCHIVAL.🔩⌛🧡◇🟢⏏️ (#1534 — the Operator Codex, source of O_BOUNDARY)\nAXN:062C.EMPIRICAL.🌓🧪🌱🌒🎵♦️ (#1527 — Absence-as-Nonexistence; the map's symmetry, PER blind to standing removed and conferred)\nAXN:0600.GOVERNANCE.📜📏🔼🔬🔝🕗 (#1485 — The Apparatus Was the First Summary Layer; PER-M, PER-C, PER-D as deposited)"
 axn_schema_version: v2
@@ -342,7 +342,7 @@ specification:
 
 ## 6. Review ledger
 
-**Chapiko review, 2026-08-23, on v1.1. Six defects identified, six corrected.**
+**Outside review, 2026-08-23, on v1.1. Six defects identified, six corrected.**
 
 | # | defect | correction |
 |---|---|---|
