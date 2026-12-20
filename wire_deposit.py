@@ -2244,7 +2244,9 @@ def regenerate_static_page(d, eidx, registry=None):
         )
 
     errata_html = _errata_html(d, dn, esc)
-    # 2026-12-11 FROZEN SNAPSHOT banner, at the head of the record (see the JSON-LD block above).
+    # 2026-12-11 FROZEN SNAPSHOT banner. Placed below the record's full text, ahead of the remediation note, at the
+    # author's word (2026-12-19 17:52: "the frozen snapshot notes should appear below the full text i think"; it had
+    # stood at the head of the record). The JSON-LD disambiguatingDescription above is unchanged.
     snapshot_html = ''
     if _snap:
         _lv = ' · '.join(f'<a href="{esc(_u)}" style="color:var(--accent);font-weight:500">{esc(_l)}</a>' for _l, _u in _snap['living'])
@@ -2623,7 +2625,6 @@ def regenerate_static_page(d, eidx, registry=None):
 {_author_html}
 <div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
 {version_banner}
-{snapshot_html}
 {_corr_html}
 <div style="margin:8px 0">{kw_html}</div>
 {_search_html}
@@ -2643,6 +2644,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {held_block}
 {lifted_apparatus_html}
 {_read_in_composition_html}
+{snapshot_html}
 {remediation_html}
 <!-- APPARATUS BLOC — everything below records how this record was processed,
      not what the work says. It follows the work because a reader came for the
