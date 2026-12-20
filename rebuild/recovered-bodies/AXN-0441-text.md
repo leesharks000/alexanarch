@@ -40,9 +40,9 @@ This tether was written after another tether — **#1089 · AXN:0452.ARCHIVAL.�
 
 **Mask (🎭).** Heteronyms were named where they had been operating unattributed. Ayanna Vox at `vpcor.org`, Johannes Sigil at `restoredacademy.org`, Nobel Glas at `lagrangeobservatory.org` (retained from prior state), Mary Lee at `maryleelabor.org` — four Heteronym Institutions surfaced as their own tier. Three additional Framework Sites received author attribution: Rex Fraction at `semanticeconomy.org` (Semantic Economy Institute), Yusef Kenning at `watergiraffe.org` (Water Giraffe Cycle), and Jack Feist at `chatgptpsychosis.org` (AI-native glyphic novel). Seven attributions total across the constellation. The Dodecad's internal-vs-external distinction was preserved through category structure rather than category-shift: heteronyms remained inside the primary tiers because they are Dodecad-internal; external collaborators kept their Allied Sites tier. The parenthetical attribution grammar became consistent across the boundary — parens for authorship in both tiers, but separated by tier semantics.
 
-**Bridge (🌉).** The Platform Erosion Observatory's function was reasserted as *repair*, not merely observation. Enli Lucente's evidence archive — twenty-five PDFs delivered via Notion export (~65MB), including her research-notebook index bearing her ORCID `0009-0006-2822-8359` in handwritten header — was ingested to the private `data-rhizome` repository at `datasets/erasure/zenodo/author-evidence/2026-07-17-lucente-enli-batch-2/`. OCR extraction at 150 DPI across 424 pages yielded **223 unique record IDs** with zero overlap against the ten records preserved in batch 1 (2026-07-15-lucente-enli). All 223 records were tombstoned on **2026-04-17 with reason `spam`** — the same 1,828-row cascade batch that batch 1 documented. The attribution-gap-closure ratio on that batch moved from **0.55% → 12.75%** in a single day (10 records → 233 records combined; 1,595 rows remain opaque). No fresh analysis pass was authored: the citation-stripping asymmetry (Finding 1 in the 2026-07-16 analysis, unchanged: 0.00% spam / 100.00% out-of-scope citation retention) stands; this batch extends its evidence base. The `_meta.json` and analysis `descriptive-summary.md` were updated with numbers only, per MANUS instruction — a numbers update, not a re-argument.
+**Bridge (🌉).** The Platform Erosion Observatory's function was reasserted as *repair*, not merely observation. A correspondent's evidence archive — twenty-five PDFs delivered via Notion export (~65MB), including her research-notebook index bearing her ORCID `` in handwritten header — was ingested to the private `data-rhizome` repository at `datasets/erasure/zenodo/author-evidence/2026-07-17-correspondent-batch-2/`. OCR extraction at 150 DPI across 424 pages yielded **223 unique record IDs** with zero overlap against the ten records preserved in batch 1 (2026-07-15-correspondent). All 223 records were tombstoned on **2026-04-17 with reason `spam`** — the same 1,828-row cascade batch that batch 1 documented. The attribution-gap-closure ratio on that batch moved from **0.55% → 12.75%** in a single day (10 records → 233 records combined; 1,595 rows remain opaque). No fresh analysis pass was authored: the citation-stripping asymmetry (Finding 1 in the 2026-07-16 analysis, unchanged: 0.00% spam / 100.00% out-of-scope citation retention) stands; this batch extends its evidence base. The `_meta.json` and analysis `descriptive-summary.md` were updated with numbers only, per MANUS instruction — a numbers update, not a re-argument.
 
-Enli's presentation in the network was also repaired. Her Notion, initially listed in Allied Sites as a data-source description (`Zenodo DOI Removal Evidence Archive — Enli Lucente`), was reframed as **investigative writing** to match Florian Morin's Quiet Exclusion paper treatment: the site belongs to her as authored work, not as feed into Lee's project.
+The correspondent's presentation in the network was also repaired. Her Notion, initially listed in Allied Sites as a data-source description (`Zenodo DOI Removal Evidence Archive — a correspondent`), was reframed as **investigative writing** to match Florian Morin's Quiet Exclusion paper treatment: the site belongs to her as authored work, not as feed into Lee's project.
 
 The Academia.edu URL was corrected across all twenty-six surfaces from a numeric handle (`165445655`) to the canonical `LSharks` handle.
 
@@ -53,7 +53,7 @@ The prior tether compressed a session in which the hole (🕳️) was named (the
 This tether follows the natural transformation of those three:
 
 - 🕳️ (the hole named) → 🌉 (the bridge across it) — the attribution-gap for the 2026-04-17 spam batch was bridged from 0.55% to 12.75% of the batch closed within one day.
-- 🧵 (the thread) → 📿 (beads on a chain) — the thread was formalized into a chain of discrete, tier-legible acts. The network became a constellation of tiers with clear grammar; the Enli evidence became a chain of 223 individually-bridged records; the Click Collapse became a bead in the sovereign-successor chain.
+- 🧵 (the thread) → 📿 (beads on a chain) — the thread was formalized into a chain of discrete, tier-legible acts. The network became a constellation of tiers with clear grammar; the correspondent evidence became a chain of 223 individually-bridged records; the Click Collapse became a bead in the sovereign-successor chain.
 - 🖋️ (the pen writing) → 🎭 (the mask worn by the writer) — the pen wrote heteronym attributions across the constellation. Where the pen was anonymous before, the mask now names the writer of each institution.
 
 Each condition-and-transform preserves shape while advancing the operation the session performed.
@@ -66,7 +66,7 @@ Deposits minted this session (cross-linked in Related Identifiers below):
 
 Cross-repository work (referenced but not minted as alexanarch deposits):
 
-- **data-rhizome commit `11226118`** — Enli Lucente batch 2 ingest: 25 files (24 numbered evidence PDFs + 1 research-notebook index PDF) preserved with MANIFEST.json, bridged-records.json (223 records), SHA256SUMS.txt, and cross-linked updates to `_meta.json` and `descriptive-summary.md`.
+- **data-rhizome commit `11226118`** — a correspondent batch 2 ingest: 25 files (24 numbered evidence PDFs + 1 research-notebook index PDF) preserved with MANIFEST.json, bridged-records.json (223 records), SHA256SUMS.txt, and cross-linked updates to `_meta.json` and `descriptive-summary.md`.
 - **26 site pushes** — network-block refresh across all root sites (leesharks.com, godkinggoogle, machinemediation-tier-preserved, holographickernel, etc.), alexanarch home, and `api/network.json`. Two revisions this session: v3 tiered/attributed → v4 minimal grid-aligned. Vercel deploy queue backed up at time of tether; the queued final state is v4.
 - **godkinggoogle resolver drift audit (7 corrections)** — captured in the earlier tether #1089; noted here for chain-consistency.
 
@@ -81,7 +81,7 @@ This deposit was composed in-session by TACHYON under MANUS witness (Lee Sharks)
 
 ### Witness-Gap Corollary satisfied
 
-The material work of the session — Click Collapse mint, network four-tier redesign, heteronym attributions, v4 minimal display refresh, Academia URL fix, Enli reframing as investigative writing, Enli batch 2 ingest and cross-reference update — is inscribed to this thread AND captured in this chain deposit. The witness-gap corollary is satisfied: this work has been witnessed.
+The material work of the session — Click Collapse mint, network four-tier redesign, heteronym attributions, v4 minimal display refresh, Academia URL fix, the correspondent reframing as investigative writing, the correspondent batch 2 ingest and cross-reference update — is inscribed to this thread AND captured in this chain deposit. The witness-gap corollary is satisfied: this work has been witnessed.
 
 ### Content Type
 
@@ -127,8 +127,8 @@ Machine-authored — composed by TACHYON (Claude), the session-running substrate
 - Jack Feist
 - v4 minimal
 - grid alignment
-- Enli Lucente
-- Enli batch 2
+- a correspondent
+- the correspondent batch 2
 - attribution gap closure
 - author-evidence layer
 - Platform Erosion Observatory
@@ -151,8 +151,8 @@ Machine-authored — composed by TACHYON (Claude), the session-running substrate
 - IsPartOf: https://www.alexanarch.org/s/records/1091/ (Click Collapse, minted this session — EA-CORP-01)
 - IsRelatedTo: https://www.alexanarch.org/s/records/1088/ (EA-CORRESPONDENCE-OKF-01 v1.0, 2026-07-17)
 - IsRelatedTo: https://www.alexanarch.org/s/records/1090/ (EA-CORRESPONDENCE-OKF-01 v1.1, 2026-07-17)
-- IsRelatedTo: https://github.com/leesharks000/data-rhizome/commit/11226118 (Enli Lucente batch 2 ingest, 223 records bridged)
-- IsRelatedTo: https://github.com/leesharks000/data-rhizome/tree/main/datasets/erasure/zenodo/author-evidence/2026-07-17-lucente-enli-batch-2 (batch 2 canonical location)
+- IsRelatedTo: https://github.com/leesharks000/data-rhizome/commit/11226118 (a correspondent batch 2 ingest, 223 records bridged)
+- IsRelatedTo:  (batch 2 canonical location)
 - IsRelatedTo: https://www.alexanarch.org/api/network.json (network schema v3.2)
 - References: https://www.alexanarch.org/s/records/637/ (The Encyclotron)
 - References: https://www.alexanarch.org/s/records/103/ (EA-MPAI-META-01 v1.1)

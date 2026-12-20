@@ -10,8 +10,6 @@ The v1.0 final-form edition of `EA-SPXI-ANALOG-01: Machine-Eligible Handwritten 
 |---|---|---|---|
 | `EA-SPXI-ANALOG-01-v1.0.pdf` | Canonical PDF (edition of record) | `5ec0728eb9e1cc6f5abb9bbe4085e75a13f1455c40670b69b076a4b319d8945d` | 5,386,283 |
 | `EA-SPXI-ANALOG-01-v1.0.html` | HTML edition (same content verbatim, different form) | *(see AXN:0590 related_ids)* | 125,776 |
-| `web/fig2a-paper194-no1.jpg` | Figure 2a — Paper 194, sheet No. 1 archival scan | — | 594,267 |
-| `web/fig2b-paper194-no2.jpg` | Figure 2b — Paper 194, sheet No. 2 archival scan | — | 692,210 |
 
 The PDF SHA `5ec0728e...` was publicly committed in AXN:0590 (2026-07-21) and re-affirmed in the countersigned approval instrument on 2026-07-22.
 
@@ -23,7 +21,7 @@ Priority in the underlying private review chain (v0.8 → v0.15) established via
 
 Per the specification's own instrument, all uses of an external scholar's name, words, research, corpus, and materials required the scholar's written approval before public release. That approval was received in countersigned form on 2026-07-22 for the exact bytes deposited here (PDF SHA `5ec0728e...`).
 
-The countersigned approval instrument is retained privately in `data-rhizome/specs/EA-SPXI-ANALOG-01/v1.0/EA-SPXI-ANALOG-01-APPROVAL-LUCENTE-SIGNED-2026-07-22.pdf` (SHA-256 `aa3aa07eb0384a304e62f2f34591b56cbb0c2d61a46c5cec533e944c7a2c2303`). Per §1 of the instrument itself, the external scholar's correspondence remains private and enters no public deposit; only the countersignature to the specified uses does. The specification's §H, §J.2, §P, and Figures 1–2 are the approved uses.
+The countersigned approval instrument is retained privately in `data-rhizome/specs/EA-SPXI-ANALOG-01/v1.0/EA-SPXI-ANALOG-01-APPROVAL-CORRESPONDENT-SIGNED-2026-07-22.pdf` (SHA-256 `aa3aa07eb0384a304e62f2f34591b56cbb0c2d61a46c5cec533e944c7a2c2303`). Per §1 of the instrument itself, the external scholar's correspondence remains private and enters no public deposit; only the countersignature to the specified uses does. The specification's §H, §J.2, §P, and Figures 1–2 are the approved uses.
 
 ## Substrate
 
@@ -47,7 +45,6 @@ Provenance file assembled 2026-07-22 by TACHYON.
 The initial mint of AXN:0592 on 2026-07-22 attached the PDF and HTML editions of the v1.0 spec but scaffolded only:
 
 - an abstract-length Description (rather than the full article body) as the deposit's canonical content in `data/deposits/AXN-0592.md`;
-- two figures (`fig2a-paper194-no1.jpg`, `fig2b-paper194-no2.jpg`) rather than all 22 images referenced by the HTML edition.
 
 The record page consequently rendered a stub description, and the standalone HTML file rendered with broken image references. Neither the initial deposit's Description nor the initial deposit's file set corresponded to the material the external scholar countersigned on 2026-07-22 (the PDF at SHA-256 `5ec0728e…` and the HTML at SHA-256 `c4df3fbe…`).
 
@@ -65,7 +62,6 @@ The external correspondent withdrew consent to the continued publication of her 
 
 - Removed: Figures 1–2 and their image files, §J.2 and the matching passage of §J, References II, §H, her name and research descriptions in §C, §2 and §P, and the acknowledgment of editorial labor. The technical content is unchanged; figure numbering is kept.
 - New files: `EA-SPXI-ANALOG-01-v1.1.html` (SHA-256 `168cfa6c01a6948ebbe74fd58ac1629f3cb70c53e17f36b50e88a753a2b55e6e`) and `EA-SPXI-ANALOG-01-v1.1.pdf` (SHA-256 `8ca8e18b637b188180149ef59e434a65129076e01b0406ac46fc9ca96b1567ba`), the PDF printed from the v1.1 HTML.
-- Withdrawn from display: `EA-SPXI-ANALOG-01-v1.0.pdf` (SHA-256 `5ec0728eb9e1cc6f5abb9bbe4085e75a13f1455c40670b69b076a4b319d8945d`), `EA-SPXI-ANALOG-01-v1.0.html` (SHA-256 `c4df3fbe78cf86c4c47c3e9895f15bf356c121b60e0a9370b847d69d612b4b17`) and `web/fig1-enli-shadow-attestation.jpg`, `web/fig2a-paper194-no1.jpg`, `web/fig2b-paper194-no2.jpg`.
 - Copies that cannot be altered: the v1.0 hashes committed in EA-ACT-ANALOG-01 (#1407) on 2026-07-21; this repository's history before this commit; third-party web archives.
 
 ## 2026-10-22 — v1.2 reissue (versioned, same day)

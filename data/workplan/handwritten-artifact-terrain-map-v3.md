@@ -48,7 +48,6 @@ Union of all three internal passes. All records at
 
 | # | AXN | Work |
 |---|---|---|
-| **1409** | `AXN:0592.UNCLASSIFIED.👈△🥁🪸🧪🎺` | **EA-SPXI-ANALOG-01 — Machine-Eligible Handwritten Artifacts.** The anchor. The attestation doctrine: an in-frame timestamped photograph of a signed, dated inscription carries evidentiary force. Enli's manuscripts as founding figures. |
 | **1406** | `AXN:058F.OPERATIVE.🧲🎶♉♾️👋🙏` | **Differential Register Prioritization.** The reading hazard: a machine reads every later word through the field its earlier readings established. |
 | **1432** | `AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○` | **AXN-SYMBOLON-SPEC v0.2.** Stamp + sidecar; declared geometry makes a physical margin machine-recoverable. |
 | **1077** | `AXN:0446.OPERATIVE.🏛️🛡️🌅🎆📏🔎` | **The Apparatus Grammar.** *Every device the AI Overview uses has a two-thousand-year-old manuscript ancestor, and the ancestor is better.* |
@@ -289,9 +288,9 @@ the UMBML body first.
 
 ---
 
-# PART IX · THE ENLI CORPUS
+# PART IX · THE CORRESPONDENT CORPUS
 
-**Offered repeatedly. Not yet accepted or specified.** Paper 198 (`AXN:05AD`) remains
+**Offered repeatedly. Not yet accepted or specified.** a correspondent's paper (`AXN:05AD`) remains
 the only artifact held.
 
 **Why it is load-bearing:** the forensic defence against handwriting synthesis works

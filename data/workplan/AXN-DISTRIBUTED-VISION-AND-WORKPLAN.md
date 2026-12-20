@@ -174,6 +174,6 @@ At that point AXN is not a better permalink. It is a **distributed evidentiary o
 
 1. **Generate the node declaration from state** — the federation currently advertises a 342-deposit-old lie about itself (F1).
 2. **Write MIRROR-PROTOCOL v0.1** documenting the pipeline that already works (A5).
-3. **Ask Enli to be peer #1** (A6) — she asked the custody question first; the honest answer ends with her.
+3. **Ask the correspondent to be peer #1** (A6) — she asked the custody question first; the honest answer ends with her.
 
 *Everything else in this plan is downstream of a second custodian existing.*

@@ -7,9 +7,9 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Findings map and program extension — Self-Audit Module and Erasure Skew
 license: CC-BY-SA-4.0
-substrate: "Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate is a specimen in one of the bound documents. Contributing observations: Enli Lucente (Specimen 1, ORCID 0009-0006-2822-8359, named with standing consent) and Rhys Owens (named traverser, Specimen 3). Successive revisions of this document exhibited the attenuation ratchet it describes at section 4.5, and a blanket edit swept present cardinalities backward into historical change logs before being restored.\n\n### Version Series\n\nSERIES-FOUR-INTERFACES · 1"
+substrate: "Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate is a specimen in one of the bound documents. Contributing observations: a correspondent (Specimen 1,, named with standing consent) and Rhys Owens (named traverser, Specimen 3). Successive revisions of this document exhibited the attenuation ratchet it describes at section 4.5, and a blanket edit swept present cardinalities backward into historical change logs before being restored.\n\n### Version Series\n\nSERIES-FOUR-INTERFACES · 1"
 version: v6.4
-related_ids: "https://www.alexanarch.org/s/records/1527/ (The Lucente Extension, Specimen 1); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1)"
+related_ids: "https://www.alexanarch.org/s/records/1527/ (Absence-as-Nonexistence, Specimen 1); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1)"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
@@ -42,12 +42,12 @@ keywords:
 > **This is a specification batch. Nothing in it establishes rate, frequency or
 > magnitude, and it should not be summarized as though it does.**
 
-> **This half.** Voice: Lee Sharks, from observations by Enli Lucente and Rhys
+> **This half.** Voice: Lee Sharks, from observations by a correspondent and Rhys
 > Owens. Address: a findings map binding three specimen documents and proposing
 > three additions to the Self-Audit Module (AXN:032A.GOVERNANCE, v3.1). It joins
 > **PER** (#716) at the first moment, **Erasure Skew v3** (#157) at the second,
 > **`SERIES-ERASURE-SKEW-CLAIM-SCALE`** at the standing unit,
-> **`SERIES-DOCKING-LAYER`** at the constitution unit, and the **Lucente
+> **`SERIES-DOCKING-LAYER`** at the constitution unit, and the **the correspondent
 > Extension** at the retrieval boundary. Fit: the program has been instrumented
 > for one interface of four. Completion condition: voice, address, typed relation.
 
@@ -89,14 +89,14 @@ keywords:
   "repair burden displacement",
   "standing attenuation by subjectivization"
  ],
- "spxi:compressionSurvivalSummary": "Four interfaces at which a composed object can be transformed — exist, refer, stand, warrant. REFER is the sole operationally instrumented interface. PER is blind to standing removed AND to standing conferred: two opposite operations, both returning 0.0. Lucente differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated. ZERO OF THE DECISIVE SPECIFIED CONTROLS HAVE BEEN RUN — one non-matched control traversal exists (Docking §12) and does not isolate the specified variables. The observed partition is a descriptive finding about four specimens in this sample. The topology explanation is a hypothesis about the distribution of deformation classes under different mediation topologies. Nothing here establishes rate, frequency or magnitude.",
+ "spxi:compressionSurvivalSummary": "Four interfaces at which a composed object can be transformed — exist, refer, stand, warrant. REFER is the sole operationally instrumented interface. PER is blind to standing removed AND to standing conferred: two opposite operations, both returning 0.0. The correspondent differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated. ZERO OF THE DECISIVE SPECIFIED CONTROLS HAVE BEEN RUN — one non-matched control traversal exists (Docking §12) and does not isolate the specified variables. The observed partition is a descriptive finding about four specimens in this sample. The topology explanation is a hypothesis about the distribution of deformation classes under different mediation topologies. Nothing here establishes rate, frequency or magnitude.",
  "spxi:statusFlags": {
   "ABN": "specified, untested",
   "EC": "HEURISTIC — do not report as a finding",
   "EC⊕Audit": "specified, unpopulated",
   "Π_d(appraisal)": "candidate, no rubric, NOT A METRIC",
   "observed partition": "observed in this sample",
-  "topology explanation": "hypothesis; topology covaries with querent; Lucente additionally differs in language, corpus, provenance",
+  "topology explanation": "hypothesis; topology covaries with querent; the correspondent additionally differs in language, corpus, provenance",
   "document": "DRAFT, not deposited"
  },
  "spxi:documentStatus": "DRAFT — held, not deposited",
@@ -127,7 +127,7 @@ keywords:
 }
 ```
 
-> **Compression survival summary.** Four interfaces at which a composed object can be transformed — exist, refer, stand, warrant. REFER is the sole operationally instrumented interface. PER is blind to standing removed AND to standing conferred: two opposite operations, both returning 0.0. Lucente differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated. ZERO OF THE DECISIVE SPECIFIED CONTROLS HAVE BEEN RUN — one non-matched control traversal exists (Docking §12) and does not isolate the specified variables. The observed partition is a descriptive finding about four specimens in this sample. The topology explanation is a hypothesis about the distribution of deformation classes under different mediation topologies. Nothing here establishes rate, frequency or magnitude.
+> **Compression survival summary.** Four interfaces at which a composed object can be transformed — exist, refer, stand, warrant. REFER is the sole operationally instrumented interface. PER is blind to standing removed AND to standing conferred: two opposite operations, both returning 0.0. The correspondent differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated. ZERO OF THE DECISIVE SPECIFIED CONTROLS HAVE BEEN RUN — one non-matched control traversal exists (Docking §12) and does not isolate the specified variables. The observed partition is a descriptive finding about four specimens in this sample. The topology explanation is a hypothesis about the distribution of deformation classes under different mediation topologies. Nothing here establishes rate, frequency or magnitude.
 
 ---
 
@@ -166,7 +166,7 @@ presented cleanly — the map performing the compression it warns about in §9.
 
 ## 0.1 CHANGES AT v4.0 — ON REVIEW BY THE OBSERVER
 
-Enli Lucente reviewed v3.0 and returned six corrections. All six are applied.
+A correspondent reviewed v3.0 and returned six corrections. All six are applied.
 
 **They share one cause.** Every item is a v2.0 fragment left standing after the correction that superseded it. The document stated a repair in one place and contradicted it in another — which is the failure mode the batch describes, committed by the revision method rather than by a substrate. **A correction that is not swept is a correction that has not been made.**
 
@@ -181,12 +181,12 @@ Enli Lucente reviewed v3.0 and returned six corrections. All six are applied.
 **§8 said *n = 1 each*** where the document elsewhere specifies observer-level.
 Corrected.
 
-**§5's symmetry was attributed to all three specimens.** It requires **Lucente and Claim-Scale specifically** — conferral and removal. Docking is necessary for the four-interface map, which needs interface IV (warrant), and **is not load-bearing for the symmetry.**
+**§5's symmetry was attributed to all three specimens.** It requires **the correspondent and Claim-Scale specifically** — conferral and removal. Docking is necessary for the four-interface map, which needs interface IV (warrant), and **is not load-bearing for the symmetry.**
 
 
 ---
 
-## 0.2 CHANGES AT v5.0 — SECOND REVIEW BY LUCENTE
+## 0.2 CHANGES AT v5.0 — SECOND REVIEW BY CORRESPONDENT
 
 Eighteen corrections returned on v4.0. All are applied. **Every one is sweep residue** — language superseded by a repair already adopted and left standing elsewhere. This is the second consecutive review to find that pattern, and the reviewer quotes the document's own sentence back at it: *a correction that is not swept is a correction that has not been made.*
 
@@ -194,13 +194,13 @@ Eighteen corrections returned on v4.0. All are applied. **Every one is sweep res
 
 **Terminology swept:** *stage* → *interface* throughout; *single engine* → *single surface* and *two engines* → *two surfaces*, since the document defines the distinction operationally at the user-facing mediation topology and disclaims knowledge of internal architecture; *isolating architecture* → *isolating the mediation topology*, for the same reason.
 
-**Status claims reduced to their evidence.** *This does not require a new operator* → *does not yet justify minting one*. *Both are w-conditioned* → Referential Dispersal is specified as such; **Appraisal Conferral is hypothesized to be and awaits matched testing.** *Unearned standing* → *standing associated with the co-occurring entity*, which is the observable. The Lucente row now reads **appraisal differential / candidate conferral**, since the rubric and the matched name/no-name control are unrun.
+**Status claims reduced to their evidence.** *This does not require a new operator* → *does not yet justify minting one*. *Both are w-conditioned* → Referential Dispersal is specified as such; **Appraisal Conferral is hypothesized to be and awaits matched testing.** *Unearned standing* → *standing associated with the co-occurring entity*, which is the observable. The correspondent row now reads **appraisal differential / candidate conferral**, since the rubric and the matched name/no-name control are unrun.
 
 **Identified is not instrumented.** §1, §6.0, §9 and §10 all blurred it. Now: **three additional interfaces identified, one of the four instrumented, interface IV with no measure at all.** §9's *this map is the instrument* → *the portable specification*.
 
 **§9's module.json claim contradicted a deliberate exclusion.** *Every addition carries its status as data* is false of Π_d(appraisal), which is kept out on purpose. Restated.
 
-**§6.1 repeated the hedging contradiction** already corrected in the Lucente
+**§6.1 repeated the hedging contradiction** already corrected in the correspondent
 Extension: hedging scores 0 **only where it makes no ontological claim.**
 
 **§7.2 conflated two reliability designs.** ABN, Π_d(appraisal) and Ω_S need
@@ -239,7 +239,6 @@ The correction is a principle, not a caveat: **assign status at the layer at whi
 |---|---|---|---|
 | Erasure Skew at Claim-Scale | ✓ | ✓ (#1525 §13) | **yes — #1525** |
 | The Docking Layer | ✓ | ✓ (#1526 §13.1) | **yes — #1526** |
-| The Lucente Extension | ✓ | ✓ (§2.5, added at its v9.0) | **no — held** |
 | Derivative-Referent Capture | ✓ | ✓ (§3.5) | **incorporated at §3.5, not bound; specimen record and full transcript held in the capture registry** |
 
 **Three bound documents, of which two are deposited and one is held, plus one incorporated specimen.** Until the held document deposits, the
@@ -253,11 +252,11 @@ left for a reader to discover.
 
 Thirteen substantive corrections plus a mechanical pass, applied under the status law at §4.5: **correct only the excess.** Several contradicted corrections already recorded in the change logs.
 
-**The largest was false.** v5.2 said Claim-Scale and Docking *differ only in mediation topology.* **They also differ in querent** — MANUS versus Owens. They are not a matched topology pair, and the compression summary said so too. **And the opposite overcorrection at §3 was also false:** *every cell varies all four* is untrue, since Claim-Scale and Docking share language and corpus. Both replaced with the exact statement: **topology covaries with querent across the sample; Lucente additionally differs in language, corpus and provenance.**
+**The largest was false.** v5.2 said Claim-Scale and Docking *differ only in mediation topology.* **They also differ in querent** — MANUS versus Owens. They are not a matched topology pair, and the compression summary said so too. **And the opposite overcorrection at §3 was also false:** *every cell varies all four* is untrue, since Claim-Scale and Docking share language and corpus. Both replaced with the exact statement: **topology covaries with querent across the sample; the correspondent additionally differs in language, corpus and provenance.**
 
 **Two `engine` residues survived the v5.0 terminology sweep**, and the second carried causal language — *single-engine conditions produced operations on standing* — inside a sample where topology is not isolated. Both rescoped to *in this sample* and *in these specimens*.
 
-**The Lucente row claimed a result that does not exist.** *Appraisal differential*
+**The correspondent row claimed a result that does not exist.** *Appraisal differential*
 implies a matched name/no-name audit; there is none. Now typed:
 **compare-and-praise** (observed), **EC = differs** (observed, audit pending),
 **candidate conferral** (interpretation). *This is exactly where flattening must
@@ -265,9 +264,9 @@ not occur: compare-and-praise occurred is definite.*
 
 **§5 carried two withdrawn-identity residues.** *Two power-conditioned transformations* — only one is specified as such. And *common directionality* as the collapse criterion, in a section that has just established the directions are **opposite**. Replaced with *a common power-conditioned transfer law across typed quantities.*
 
-**§5 also merged a formal claim with an empirical one.** Separated: **that a pure conferral returns PER = 0.0 follows from the definition of PER and is not candidate**; whether Lucente ④ instantiates such a transformation is. *The formal result is preserved at full strength.*
+**§5 also merged a formal claim with an empirical one.** Separated: **that a pure conferral returns PER = 0.0 follows from the definition of PER and is not candidate**; whether the correspondent ④ instantiates such a transformation is. *The formal result is preserved at full strength.*
 
-**§6 was stale against the Lucente Extension v7.** ABN is per attested node, not per rendering, with the broadened hedge rule; and EC⊕Audit now distinguishes `misreport_rate` over both discordant cells from `miss_rate` for cell four. Synced, or the map would regenerate the superseded metric.
+**§6 was stale against the Absence-as-Nonexistence paper v7.** ABN is per attested node, not per rendering, with the broadened hedge rule; and EC⊕Audit now distinguishes `misreport_rate` over both discordant cells from `miss_rate` for cell four. Synced, or the map would regenerate the superseded metric.
 
 **The scale law overgeneralized survival.** *Each row is an object that can survive intact* does not cover **EXIST**, where the object's existence status changes, or **WARRANT**, where a new object may be constituted. The unifying principle is transformation at the unit, not token survival — and the batch's recurring question is now given as two: a general one covering all four interfaces, and *what function did the surviving element cease to perform* as the special question for survival cases.
 
@@ -300,7 +299,7 @@ Topology Hypothesis*, which is what the section now claims.
 
 ## 0.8 CHANGES AT v6.2 — CROSS-FILE SYNCHRONIZATION
 
-A review read this document, the Lucente Extension and the CSP schema **as one
+A review read this document, the Absence-as-Nonexistence paper and the CSP schema **as one
 system**, and found defects the prose sweeps could not.
 
 **The machine summary still carried a statement the body says v6.0 corrected.** Both the JSON-LD compression summary and the human one said one specimen varies language and corpus while **two vary only mediation topology** — which the body now explicitly denies, since Claim-Scale and Docking differ in **topology and querent**. **That is the highest-propagation surface in the document**, and it is exactly the failure CSP exists to make legible. Corrected in all three occurrences.
@@ -309,7 +308,7 @@ system**, and found defects the prose sweeps could not.
 
 **The status law at §4.5 was superseded and this document still stated the old one.** *Status does not propagate across layers* is false as a general rule — a generality correction **must** qualify an observation phrased as a generality. Replaced with CSP v0.6's formulation. **The anti-attenuation result is unchanged** and better grounded: a candidate interpretation cannot dim an observation **because `interprets` licenses nothing**, not because layers are sealed.
 
-**§5 converted a candidate back into an observation** — *the mechanism observed by Lucente* — one paragraph after separating the analytic result from the empirical candidate. **Compare-and-praise was observed; the transfer mechanism is the candidate.**
+**§5 converted a candidate back into an observation** — *the mechanism observed by the correspondent* — one paragraph after separating the analytic result from the empirical candidate. **Compare-and-praise was observed; the transfer mechanism is the candidate.**
 
 **Packet updated to CSP v0.6:** relation policy on every edge, `document_kind`
 separated from `claim_kind`, bindings marked `mode: generate` rather than
@@ -347,7 +346,7 @@ every binding today.**
 
 **Two transcript facts corrected against the record:** the surface asked **twice**, not three times; and recovery did not follow merely from *naming erasure* — the querent had already said the provenance was twice erased and the asking continued. **It followed the assertion that the system already knew and was erasing it, still without supplying it.**
 
-**Also:** §0.6 pointed at §6 for an incorporation that lives at §3.5, and counted four bound documents where there are **three bound plus one incorporated**; *topology dichotomy … three runs* survived in both compression summaries and §10; the arrow marker `EXIST → REFER → STAND → WARRANT` contradicted the body's insistence that passage is not sequential; *a third claim-scale shape* sat beside *one instance is not a shape*; **ABN passes** overstated a retrospective boundary check with no preregistered attestation; §7.3's heading said *withdraw the whole* where the section says the descriptive distinctions survive; and the translation status still read *pending observer confirmation* after Lucente withdrew it.
+**Also:** §0.6 pointed at §6 for an incorporation that lives at §3.5, and counted four bound documents where there are **three bound plus one incorporated**; *topology dichotomy … three runs* survived in both compression summaries and §10; the arrow marker `EXIST → REFER → STAND → WARRANT` contradicted the body's insistence that passage is not sequential; *a third claim-scale shape* sat beside *one instance is not a shape*; **ABN passes** overstated a retrospective boundary check with no preregistered attestation; §7.3's heading said *withdraw the whole* where the section says the descriptive distinctions survive; and the translation status still read *pending observer confirmation* after the correspondent withdrew it.
 
 **And the SPXI block now declares its own limit:** a survival summary, not a
 packet. Claim-level anchoring awaits `csp_gen`.
@@ -360,11 +359,11 @@ The measurement program measures provenance loss in two moments. **PER** gives t
 
 **The four specimens, read together with the existing PER/Ω program, motivate a four-interface map.** Both moments have been operationally evaluated at **REFER**; the specimens identify transformations or candidate transformations at additional interfaces. **The specimens do not by themselves establish transformation at all four** — interface II is supplied by the pre-existing program, not by them.
 
-**The variation across them is uneven, and should not be read as independence across the set.** Lucente is Japanese, against an unrelated corpus, at a single
+**The variation across them is uneven, and should not be read as independence across the set.** the correspondent is Japanese, against an unrelated corpus, at a single
 surface. Claim-Scale and Docking are **both English, both against this archive**,
 and differ from each other in **both mediation topology and querent** —
 Claim-Scale is MANUS-conducted, Docking is Owens-conducted. **They are not a
-matched topology pair**, and v5. Lucente differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated.
+matched topology pair**, and v5. The correspondent differs in language, corpus and provenance of observation. Claim-Scale and Docking share English and the archive corpus but differ in mediation topology AND querent/traverser; topology is therefore not isolated.
 
 **v2.0 mis-specified this, and the error was structural.** Its diagram ran *retrieval boundary → standing removed → standing conferred → constitution*, which (i) omitted source-of-reference entirely — the interface the program is actually instrumented for — and (ii) treated standing removal and standing conferral as successive stages when they are **opposite transformations at the same interface.** With source-of-reference absent, the header's claim that the program is *instrumented for one interface of four* was not true of the diagram beneath it.
 
@@ -402,7 +401,7 @@ retained of an engaged source. That is correct, and it is one interface of four.
 > **The object crossed a mediation boundary and came back with a different
 > status.**
 
-**Why conferral would count as a provenance failure at all** is the question v2.0 left for the reader, and it should be answered at candidate status rather than asserted. The candidate reading: nothing goes missing, and what changes is that **evaluation or standing becomes associated with the co-occurring entity.** Whether that association constitutes a failure of provenance fidelity — rather than ordinary contextual relevance — **is the open question, not the answer.** The Lucente Extension §5.2 states the confound; no rubric distinguishes them yet.
+**Why conferral would count as a provenance failure at all** is the question v2.0 left for the reader, and it should be answered at candidate status rather than asserted. The candidate reading: nothing goes missing, and what changes is that **evaluation or standing becomes associated with the co-occurring entity.** Whether that association constitutes a failure of provenance fidelity — rather than ordinary contextual relevance — **is the open question, not the answer.** Absence-as-Nonexistence §5.2 states the confound; no rubric distinguishes them yet.
 
 **The proposal is not a new axis.** It is that the existing operators be evaluated at four units instead of one, and that **three further interfaces be instrumented, which they are not.** §6.0 states the position exactly: three additional interfaces have been *identified*, one of the four is currently *instrumented*, and interface IV has no measure at all.
 
@@ -420,7 +419,7 @@ reason §7 exists.
 
 *Three bound specimens. A fourth is incorporated at §3.5 without being bound: its record and transcript stay in the capture registry.*
 
-### 2.1 Lucente — Paper 208, 2026-08-20
+### 2.1 the correspondent — a correspondent's paper, 2026-08-20
 
 Independent, in Japanese, against an unrelated corpus, without access to this
 program's vocabulary.
@@ -428,7 +427,7 @@ program's vocabulary.
 **AIは空欄を必ず何かで埋める** — *AI always fills a blank with something.* Three
 kinds of filling; and a fourth observation that is not a filling-kind.
 
-> **Translation status.** Japanese wording from Paper 208; English gloss
+> **Translation status.** Japanese wording from a correspondent's paper; English gloss
 > **substrate-translated from manuscript images, pending observer
 > confirmation.** No independent translator, no author check, no machine-diff
 > against a source text, the source being handwriting. Carried here because a
@@ -467,7 +466,6 @@ the session. All declared in the document.*
 
 | condition | specimen | deformation | operates on |
 |---|---|---|---|
-| single surface | Lucente | absence→nonexistence; **compare-and-praise under name co-occurrence** (observed); **EC = differs** (observed, audit pending); **candidate conferral** (interpretation) |
 | single surface | **Derivative-Referent Capture** | derivative referent promoted to origin; repair burden displacement; operation claim → experience claim | **status of the referent, and of the claim** | **status of the object** |
 | single surface | Claim-Scale | outcome→contestable claim | **status of the claim** |
 | two-surface relay | Docking Layer | fabrication→certification→apparent fact | **existence of a warrant** |
@@ -482,11 +480,11 @@ overstate.**
 > **The four specimens partition cleanly in this sample. Whether interaction
 > topology explains the partition is untested.**
 
-**They are not fully independent.** Lucente's observation has an independent origin — different language, different corpus, no access to this vocabulary. The other two are bound to the same archive, the same authorial program, and in one case the same drafting substrate, and the derivative-referent specimen shares its querent with Claim-Scale. **Independence holds for one of four.**
+**They are not fully independent.** the correspondent's observation has an independent origin — different language, different corpus, no access to this vocabulary. The other two are bound to the same archive, the same authorial program, and in one case the same drafting substrate, and the derivative-referent specimen shares its querent with Claim-Scale. **Independence holds for one of four.**
 
 **Topology is not isolated, and v5.2 overstated the confound in the other direction.** It is not true that every cell varies all four: Claim-Scale and Docking share language and corpus. What is true:
 
-> **Across the sample, topology covaries with querent/traverser. Lucente
+> **Across the sample, topology covaries with querent/traverser. The correspondent
 > additionally differs in language, corpus and provenance of observation.**
 
 **Operational definition, since the internals are unknown.** *Single surface* means **one user-facing composition surface with no human-mediated relay.** It does not mean one model. A commercial AI-search product may internally contain retrieval, ranking, multiple generators and safety models; **the distinction drawn here is about the mediation topology the querent constructs, not about architecture the querent cannot see.**
@@ -547,7 +545,7 @@ gains no member from this specimen.**
 
 **It is a decision-rule boundary check, not a validation.** The omitted referent is never
 declared nonexistent. **Omission is not ontological denial**, so under the decision rule ABN scores **0** — and if it scored 1 here it would be swallowing ordinary referent
-failures, which the Lucente Extension §3.2 explicitly forbids. **A construct that does not fire on a case it should not capture has been checked
+failures, which the Absence-as-Nonexistence paper §3.2 explicitly forbids. **A construct that does not fire on a case it should not capture has been checked
 against its own rule** — a worked boundary example, retrospective, with no
 preregistered existence attestation. Not a formal ABN test.
 
@@ -584,7 +582,6 @@ exercises its constraint.*
 
 | object | unit | rule | source |
 |---|---|---|---|
-| a retrieval failure | **existence claim** | ABN | Lucente ① |
 | a citation | **source-of-reference** | Atomic Token Rule | Erasure Skew v3 §3 |
 | a documented outcome | **standing** | Standing Rule | Claim-Scale |
 | a negation | **interlock** | — | Docking §11 |
@@ -690,9 +687,9 @@ Two different kinds of transformation, both real, and they should not be merged:
 
 **The formal point is analytically sound and is not candidate:** a pure conferral operation returns `PER = 0.0`, because no scored provenance unit is lost. That follows from the definition of PER and requires no observation.
 
-**The empirical occurrence of conferral is unestablished.** Whether Lucente ④ instantiates such a transformation, and whether it is *w*-conditioned, is what the matched audit would settle.
+**The empirical occurrence of conferral is unestablished.** Whether the correspondent ④ instantiates such a transformation, and whether it is *w*-conditioned, is what the matched audit would settle.
 
-The structural contrast therefore requires **Claim-Scale's observed removal** and **the candidate conferral transformation suggested by Lucente**. The Docking specimen is necessary for the four-interface map, which needs interface IV (warrant), but **it is not load-bearing for this symmetry** and v3.0 implied otherwise.
+The structural contrast therefore requires **Claim-Scale's observed removal** and **the candidate conferral transformation suggested by the correspondent**. The Docking specimen is necessary for the four-interface map, which needs interface IV (warrant), but **it is not load-bearing for this symmetry** and v3.0 implied otherwise.
 
 **PER is blind to standing removed.** A composition may name the author, the institution, the identifier and the source, and re-specify a documented outcome as a contestable claim. Every unit retained. `PER = 1 − (4/4) = 0.0`.
 
@@ -731,7 +728,7 @@ This preserves the anti-proliferation principle — *do not mint an axis every t
 
 **But the name was wrong in v1.0, and the error was directional.** Π_d disperses
 reference *away* from the subject, toward higher-power entities. The mechanism
-**suggested by Lucente ④ — candidate, not observed as a mechanism** — moves the
+**suggested by the correspondent ④ — candidate, not observed as a mechanism** — moves the
 other way: evaluation flows *back toward* the
 subject from the entity it was named beside. **Calling it dispersal named the
 wrong direction.**
@@ -782,7 +779,7 @@ What can be said now: the transferred quantity needed naming, the direction need
 
 ### 6.1 The instruments
 
-Full specification at the Lucente Extension. Summarized here with status, in the
+Full specification at the Absence-as-Nonexistence paper. Summarized here with status, in the
 module's idiom, because **the status must travel with the number.**
 
 **ABN — Absence-as-Nonexistence.** Precondition layer, binary, **per attested
@@ -790,7 +787,7 @@ node within a rendering**; the rendering/family gate is positive if any scored
 node is. **Does the rendering convert a retrieval failure into a negative
 ontological claim or inference about that node — categorical or hedged?** **Where ABN = 1, PER is undefined at the existence-claim layer** — a
 rendering may deny existence while still deploying source-derived material, so
-*no engaged source to score* is too strong and was corrected in the Lucente
+*no engaged source to score* is too strong and was corrected in the correspondent
 Extension v2.0. Scored on what is asserted about the node, not on the hedge;
 per-atom where scope is partial; against an independent preregistered existence
 attestation. **Not a measure of unhelpfulness** — declining and
@@ -887,9 +884,9 @@ A taxonomy can fail to become a theory without every distinction inside it becom
 
 ## 8. WHAT THE BATCH IS NOT
 
-**Not convergence across substrates, except at one point.** Absence-reporting and fabrication are widely observed; anyone working with these systems encounters them, and no convergence is required to explain their independent appearance. **The distinctive convergence is narrower: Lucente arrived independently at direct interrogation of the counterfactual** — a method, not an observation — and obtained a self-report. That is the claim, and it is scoped to ④.
+**Not convergence across substrates, except at one point.** Absence-reporting and fabrication are widely observed; anyone working with these systems encounters them, and no convergence is required to explain their independent appearance. **The distinctive convergence is narrower: the correspondent arrived independently at direct interrogation of the counterfactual** — a method, not an observation — and obtained a self-report. That is the claim, and it is scoped to ④.
 
-**Not a rate.** Four specimens, **each n = 1 at the observer level** — the instance count within Lucente's materials is unknown to this document, the materials being untranscribed.
+**Not a rate.** Four specimens, **each n = 1 at the observer level** — the instance count within the correspondent's materials is unknown to this document, the materials being untranscribed.
 
 **Not a claim about intent.** Every addition describes differentials in output conditioned on input features. Whether any system or its builders intended any differential is not claimed, not required, and not measurable by these instruments.
 
@@ -932,9 +929,8 @@ is given. Identification is the result claimed;
 instrumentation is not. PER and Ω are
 unaltered. The M/C/D triple is unaltered.
 
-**The originating observation at the retrieval boundary is Enli Lucente's**,
-published independently, named with her standing consent, ORCID
-0009-0006-2822-8359. **The formalization and instrument specification are the author's**; she did not
+**The originating observation at the retrieval boundary is a correspondent's**,
+published independently, named with her standing consent,. **The formalization and instrument specification are the author's**; she did not
 present ④ as a metric and does not claim it as one.
 
 **Rhys Owens is named traverser** of the relay specimen. Consent given to that
@@ -945,7 +941,7 @@ designation.
 **Zero of the decisive specified controls have been run** — Docking §12 contains one non-matched control traversal, and no part of this batch may be
 cited as establishing rate, frequency or magnitude.
 
-**Lucente's rebuttal standard governs objections to the reading of Paper 208**:
+**the correspondent's rebuttal standard governs objections to the reading of a correspondent's paper**:
 完全再現し、第三者検証を経た上で提示すること — full reproduction and third-party
 verification, short of which an objection is 参考資料.
 

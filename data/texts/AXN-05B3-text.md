@@ -7,9 +7,9 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-06
 content_type: Software / executable apparatus
 license: CC-BY-4.0
-substrate: "AI-assisted (substrate): surface, design language, and framing drafted in TACHYON session under MANUS editorial governance; transport D, No-Double-Draw (no API call — direct repository write). Design language developed against four substrate proposals (ChatGPT, Muse Spark, Gemini, Kimi) whose convergence is critiqued in §III; Kimi's round-2 structural feedback integrated into specimen v0.2. Brand mark and hero plate are human-authored artifacts verified by content-match against the symbolon registry before use; Paper 198 is by Enli Lucente, displayed with named credit at the author's wish."
+substrate: "AI-assisted (substrate): surface, design language, and framing drafted in TACHYON session under MANUS editorial governance; transport D, No-Double-Draw (no API call — direct repository write). Design language developed against four substrate proposals (ChatGPT, Muse Spark, Gemini, Kimi) whose convergence is critiqued in §III; Kimi's round-2 structural feedback integrated into specimen v0.2. Brand mark and hero plate are human-authored artifacts verified by content-match against the symbolon registry before use; a correspondent's paper is by a correspondent, displayed with named credit at the author's wish."
 version: v1.0
-related_ids: "https://github.com/leesharks000/axn-identifiers (repository); https://axnidentifiers.org (canonical surface); AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄 (hero plate, Paper 198 — Enli Lucente, witnessed-verified); AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑 (brand mark, witnessed-verified); AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○ (AXN-SYMBOLON-SPEC v0.2, #1432 — the specification this surface fronts)"
+related_ids: "https://github.com/leesharks000/axn-identifiers (repository); https://axnidentifiers.org (canonical surface); AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄 (hero plate, a correspondent's paper — a correspondent, witnessed-verified); AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑 (brand mark, witnessed-verified); AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○ (AXN-SYMBOLON-SPEC v0.2, #1432 — the specification this surface fronts)"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
@@ -24,7 +24,7 @@ The complete source of axnidentifiers.org — the public product surface for the
 
 Three things distinguish this deposit from an ordinary site capture. First, the design language is itself a deposited argument: "The Critical Edition, Sealed" (specimen v0.1 → v0.2, included as canonical apparatus) rejects the crypto-terminal aesthetic that four independent AI substrates converged on, and replaces its decorative accent color with PROTOCOL-DERIVED POLYCHROME — sixteen hues, one per byte-cluster of the canonical AXN glyph table, such that a color may appear on the surface only when it names a byte-family. This makes the palette a function of the identifier system rather than a mood, and it repairs a defect the frozen bytes cannot: the canonical table is not injective (❤️ occupies both 0x81 Symbolic and 0xCF Signal), and in monochrome the two are indistinguishable, while under cluster ticks they never were.
 
-Second, the surface's two principal images are themselves registered AXNs, verified by content-match rather than filename before use: the hero plate is Paper 198 by Enli Lucente (AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄, witnessed-verified — a handwritten paper stamped and witnessed from a phone in Japan, displayed with the author's named credit at her wish), and the brand mark is AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑, witnessed-verified, byte-identical (sha256 44def1e5…) to the file witnessed into the symbolon registry on 2026-08-04. The logo of the identifier system carries its own registered identifier; the site demonstrates the protocol using artifacts the protocol has already witnessed.
+Second, the surface's two principal images are themselves registered AXNs, verified by content-match rather than filename before use: the hero plate is a correspondent's paper by a correspondent (AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄, witnessed-verified — a handwritten paper stamped and witnessed from a phone in Japan, displayed with the author's named credit at her wish), and the brand mark is AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑, witnessed-verified, byte-identical (sha256 44def1e5…) to the file witnessed into the symbolon registry on 2026-08-04. The logo of the identifier system carries its own registered identifier; the site demonstrates the protocol using artifacts the protocol has already witnessed.
 
 Third, the deposit carries the day's infrastructure record as supplementary apparatus, because the repository's existence is the resolution of two failures documented there. WAVE-HEXPOS-01 (included) resolved a hex-width defect that concealed three registry position collisions — one live in production, silently dropping deposit #856 from the central registry on every build; one latent across the 391/0391 spelling split; one on the chain tether itself, whose root cause was a deposit-side allocator that read the shared allocation ledger without ever writing it. The dataflow atlas v0.9 addendum (included) registers this node and closes the singular/plural naming incident: axnidentifier.org (singular) was registered on 2026-08-02 and correctly configured, while every surface built afterward referenced axnidentifiers (plural), which did not exist — four days of diagnostic effort chasing a name that had been propagated from notes without verification against the registrar. The mechanism lesson joins PATHOLOGY-01: names are displayed values, and the authoritative state for a domain name is the registrar, not the notes.
 
@@ -50,7 +50,7 @@ The complete source of the AXN Identifiers product surface at commit `4c2aa47a`,
 | Brand provenance | `assets/brand/README.md` | 1,330 |
 | Brand assets (mark, favicons, share card, master) | `assets/brand/` | 9 files |
 | Self-hosted typefaces (IBM Plex, latin subset) | `assets/fonts/` | 7 files |
-| Hero plate (Paper 198, 1200px) | `assets/plates/` | 1 file |
+| Hero plate (a correspondent's paper, 1200px) | `assets/plates/` | 1 file |
 
 **Canonical surface SHA-256:** `b805599e75557b4b2dc70cf1b2911984a930d5f1c17ab3dca346304ba538a85b` (`index.html`, 24,989 bytes)
 **Repository:** https://github.com/leesharks000/axn-identifiers
@@ -91,10 +91,9 @@ Both principal images are themselves AXN-registered, verified by content-match a
 
 | Artifact | AXN | Status | Verified |
 |---|---|---|---|
-| Hero plate — Paper 198, Enli Lucente | `AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄` | witnessed-verified | kernel `1a908cc8…`, witness entry live |
 | Brand mark — the AXN crystal | `AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑` | witnessed-verified | sha256 `44def1e536633bd4…`, byte-identical to the witnessed original |
 
-Paper 198 is displayed with Enli Lucente's **named credit at her wish** (ORCID 0009-0006-2822-8359, Strutturista della Psiche), with the Japanese title carried and the caption linking the witness entry, the stored original, and the verification path. The plate does not assert the protocol; it demonstrates it, and a reader can check the demonstration in three clicks.
+A correspondent's paper is displayed with a correspondent's **named credit at her wish**, a correspondent), with the Japanese title carried and the caption linking the witness entry, the stored original, and the verification path. The plate does not assert the protocol; it demonstrates it, and a reader can check the demonstration in three clicks.
 
 The brand mark's dark-ground variant is a **luminance remap with the alpha channel preserved**, never a flat inversion — an inversion would turn the radiating burst, the kernel giving off light, into a hole at the center of the mark.
 
@@ -105,7 +104,7 @@ The brand mark's dark-ground variant is a **luminance remap with the alpha chann
 adf057a  BRAND: AXN logo seated as assets — and the mark verifies as AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑, witnessed-verified: the uploaded master is byte-identical (sha256 44def1e5…) to the file witnessed into the symbolon registry on 08-04, confirmed by content-match against the registry kernel rather than by filename. Full favicon set on paper ground (dark crystal reads on any tab theme; doctrinally, stamps live on paper), bone masthead marks for sealed ground via luminance remap with alpha preserved — not a flat invert, which would turn the radiating burst into a hole — plus a 1200x630 bone-on-ink share card. Provenance recorded in assets/brand/README.md
 b506213  Fleet band: Holographic Kernel added at the kernel stratum (kernel theory — the general definition of reconstructive compression; title content-verified against www.holographickernel.org) per MANUS node list; edit made under the 9cb3c4a discipline: unique-anchor assertion + size-window gate before write
 9cb3c4a  EMERGENCY REPAIR of 4fdab25: unanchored s.index('</nav>') matched the masthead nav, producing an empty slice — str.replace('',X) inserted the fleet block between every character, 31KB became 30.8MB and DEPLOYED; rebuilt from 79376ed with anchored slice (index from strata start) and hard pre-commit assertions (size window, every anchor exactly once); named credit + curated fleet re-applied correctly; incident same genus as the Phase-2 rename — an operation on the wrong referent, now gated by verification before write
-4fdab25  PLATE I named — Enli Lucente, Strutturista della Psiche, ORCID linked, Japanese title carried (多層構造による復元回帰); credited by name at the author's wish per MANUS ruling, formal consent instrument follows as ceremony; FLEET band curated to tech nodes at the foot: AXN · SPXI · Metadata Packet (MPAI Catalog, link content-verified) · Alexanarch · PEO · MMRS; rows compacted
+4fdab25  PLATE I named — a correspondent, ORCID linked, Japanese title carried (多層構造による復元回帰); credited by name at the author's wish per MANUS ruling, formal consent instrument follows as ceremony; FLEET band curated to tech nodes at the foot: AXN · SPXI · Metadata Packet (MPAI Catalog, link content-verified) · Alexanarch · PEO · MMRS; rows compacted
 79376ed  PLATE I corrected per MANUS: high-resolution color plate (1200px, 88KB, /assets/plates/) replacing the 6KB spec-embed raster; verification apparatus added to the caption (witness entry, stored original PDF, verify path) — the plate now carries its own proof chain; credit added under the standing consent gate (Depositor E.; named credit awaits the depositor's word); same credit discipline applied to specimen v0.2
 c457458  LANDING v1.0 — The Critical Edition, Sealed, shipped: canonical H1, real holding 05AD as Plate I, specimen plate with cluster ticks + reading line, symbolon verify interaction, freeblock under seal gold, warning-tape does-not-claim, founding offer as certificate, tombstone clause, strata; fonts self-hosted (SIG-0 law VI: no reader observed, zero external calls); legacy landing preserved at design/legacy-landing-2026-08.html; ratification fields sealed MANUS 2026-08-06
 8a8c03d  README: canonical domain ruling — axnidentifiers.org primary; all four spellings owned; singular 308s
@@ -342,7 +341,7 @@ footer a{color:var(--steel)}footer a:hover{color:var(--rubric)}
   <h2><i>Plate I</i> · a real registered identifier</h2>
   <figure class="artifact">
     <div class="scanwrap">
-      <img alt="Paper 198 — handwritten, dated 2026.8.1, with seal. Page 1 of the stamped PDF." src="/assets/plates/plate-i-paper198.jpg" width="1200" height="900" loading="eager">
+      <img alt="A correspondent's paper — handwritten, dated 2026.8.1, with seal. Page 1 of the stamped PDF." src="/assets/plates/plate-i-paper198.jpg" width="1200" height="900" loading="eager">
       <div class="mini-band"><span class="e">🌾➕🥁⚫👋🪄</span><span>AXN kernel · sha256:1a908cc8… · alexanarch.org</span></div>
     </div>
     <figcaption>
@@ -351,9 +350,9 @@ footer a{color:var(--steel)}footer a:hover{color:var(--rubric)}
       overprinted — witnessed into the public registry, and verifiable by anyone,
       forever, without an account.
       <span class="id">AXN:<b>05AD</b>.UNCLASSIFIED.🌾➕🥁⚫👋🪄 · <i>witnessed-verified</i></span>
-      <span class="credit">Paper 198 · 多層構造による復元回帰 · 2026.8.1 — by <b>Enli Lucente</b>,
-      Strutturista della Psiche
-      <a href="https://orcid.org/0009-0006-2822-8359" style="font-family:var(--mono);font-size:10px;color:var(--steel-sm);text-decoration:none">ORCID 0009-0006-2822-8359</a>.
+      <span class="credit">A correspondent's paper · 多層構造による復元回帰 · 2026.8.1 — by <b>A correspondent</b>,
+      A correspondent
+      <a href="" style="font-family:var(--mono);font-size:10px;color:var(--steel-sm);text-decoration:none"></a>.
       Credited by name at the author's wish; displayed from the public witness registry.</span>
       <span class="vlinks">
         <a href="https://www.alexanarch.org/data/symbolon-registry/entries/1a908cc8bf3ed5cc.json">witness entry</a>

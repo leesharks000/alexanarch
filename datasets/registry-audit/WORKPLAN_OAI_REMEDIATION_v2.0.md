@@ -433,7 +433,7 @@ Authority file: `datasets/heteronyms/heteronyms.jsonl`. Positions currently seat
   - **CP-6e.** The governing instrument is **#345, *The Assembly Chorus: Charter of a Cross-Substrate Collective*** — an Effective Act, and explicitly *broader than the six named operators*, so it holds contributions from substrates with no seated position.
 
   **Effect: the 118 records carrying substrate creators are CONFORMANT, not defective.** No wave strips them. **CP-R5 is resolved by this ruling and requires no further adjudication.**
-- **CP-7.** Third-party humans enter creator/contributor fields only with documented consent; otherwise role-described anonymized forms (e.g. "Depositor E"). Applies to #1179 FOUNDING_COAUTHOR_OMITTED and all Enli-adjacent records.
+- **CP-7.** Third-party humans enter creator/contributor fields only with documented consent; otherwise role-described anonymized forms (e.g. "Depositor E"). Applies to #1179 FOUNDING_COAUTHOR_OMITTED and all the correspondent-adjacent records.
 - **CP-8.** The legal name is prohibited in every field, absolutely (restates §5.4 as creator policy).
 - **CP-9.** Name form: `Family, Given` in the registry creator field; CREATOR_NAME_INVERSION rows (#1147 class) normalize to it.
 - **CP-10.** Multi-position works list only the positions that composed the work (fixes OVERBROAD_CREATOR_SET, #1140 class); editorial/compiling roles go to contributor or description per row basis.

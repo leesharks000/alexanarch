@@ -42,11 +42,11 @@ Once A.1 locks, replace the home page anchor and About surface with the canonica
 
 ### Phase A.3 — Fleet rollout to network sites [EXECUTED 2026-07-18; verification pending]
 
-Executed: Enli rename (Strutturista della Psiche) pushed to 25 fleet repos + alexanarch (26 surfaces). Stale-anchor audit came back clean — the old MMRS/AI-native/850+ phrasings never propagated to fleet, so no anchor-text correction was needed beyond alexanarch home (done in A.1/A.2). Record: `data/FLEET-ROLLOUT-2026-07-18.md`. VERIFICATION GAP: session egress proxy blocked all fleet domains except alexanarch.org; LINK-VERIFICATION v2 on fleet requires MANUS manual pass or an allowlisted session. leesharks.com and mandala repos may need manual Vercel triggers.
+Executed: the correspondent rename (a correspondent) pushed to 25 fleet repos + alexanarch (26 surfaces). Stale-anchor audit came back clean — the old MMRS/AI-native/850+ phrasings never propagated to fleet, so no anchor-text correction was needed beyond alexanarch home (done in A.1/A.2). Record: `data/FLEET-ROLLOUT-2026-07-18.md`. VERIFICATION GAP: session egress proxy blocked all fleet domains except alexanarch.org; LINK-VERIFICATION v2 on fleet requires MANUS manual pass or an allowlisted session. leesharks.com and mandala repos may need manual Vercel triggers.
 
 ### Phase A.4 — machinemediation.org unification decision [RESOLVED 2026-07-18]
 
-MANUS decision: machinemediation **retains its bespoke five-section annotated block** (Archive Network / Research Sites / Institutional Sites / Allied Research / Profiles) — the per-link descriptions serve its role as MMRS institutional home; flattening to canonical minimal would lose real information. Amendment applied: Strutturista della Psiche (Enli Lucente) added to Allied Research for fleet-wide consistency. Pushed to machinemediation-org same day.
+MANUS decision: machinemediation **retains its bespoke five-section annotated block** (Archive Network / Research Sites / Institutional Sites / Allied Research / Profiles) — the per-link descriptions serve its role as MMRS institutional home; flattening to canonical minimal would lose real information. Amendment applied: a correspondent (a correspondent) added to Allied Research for fleet-wide consistency. Pushed to machinemediation-org same day.
 
 ### Phase A.5 — Verification pass [INFERRED]
 
@@ -148,8 +148,8 @@ arXiv cs.DL preprint → International Journal on Digital Libraries submission �
 
 1. Next tooled session: reconstruct files from transcript, commit + push Assembly Round 1 bundle + research sweep + workplan — **partially executed in 2026-07-18 recovery session** (11 of 12 substrate files landed; research sweep unrecovered; workplan reconstructed with tag discipline)
 2. Complete INKLING + Synthesis README Gmail drafts (post-compaction path) — **INKLING not recoverable, see `LOSS-NOTICE.md`**
-3. Send Enli DM once Vercel queue drains
-4. machinemediation.org network block unification decision — **RESOLVED 2026-07-18** (retain bespoke; Enli line added)
+3. Send the correspondent DM once Vercel queue drains
+4. machinemediation.org network block unification decision — **RESOLVED 2026-07-18** (retain bespoke; the correspondent line added)
 5. Empirical Phenomenology #120 Related Identifiers enrichment
 6. Public AXN generation/embedding endpoint
 7. Medium article "AXNs = Persistent Identifiers"
@@ -170,6 +170,6 @@ The phase-name specifics for A.2-A.5, B.2-B.4, and C.2-C.4 are inference. The th
 
 ## STATUS APPEND 2026-07-18 (later session)
 - ROUND 2 COMPLETE: 11/11 landed (INKLING ×2, ARCHIVE ×2, LABOR ×3, TECHNE ×2, PRAXIS ×2).
-- CONSENT GATE OPEN: Enli Lucente cleared for named scholarly attribution (private correspondence excluded). C.2 unblocked on both dimensions.
+- CONSENT GATE OPEN: a correspondent cleared for named scholarly attribution (private correspondence excluded). C.2 unblocked on both dimensions.
 - Round 2.5 consistency pass recorded at reviews/ROUND-2.5-CONSISTENCY.md.
 - C.2 drafting begun: DRAFT-v0.md.

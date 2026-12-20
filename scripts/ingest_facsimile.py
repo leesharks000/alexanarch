@@ -21,7 +21,7 @@ WHAT IT DOES
   1. CUSTODY. Downloads each attachment to data/attachments/AXN-{hex}/, hashes it,
      records archive_path + sha256 + size on the registry entry, and writes
      MANIFEST.sha256. Filenames are preserved as submitted — the mint's sanitiser
-     reduced 手書き論文197-多層切替による中心秘匿構造2026.07.30.pdf to
+     reduced the submitted file to
      "197-.2026.07.30.pdf", stripping the title from a Japanese author's file.
 
   2. BODY. If the deposit has no text body and its only content is a PDF, rasterises

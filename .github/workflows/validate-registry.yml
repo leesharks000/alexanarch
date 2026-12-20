@@ -178,7 +178,9 @@ jobs:
           check(deposit_numbers == sorted(deposit_numbers),
                 "deposit numbers in ascending order")
           check(min(deposit_numbers) == 1, "first deposit is #1")
-          check(max(deposit_numbers) == n, f"deposit numbers contiguous 1..{n}")
+          retired = json.load(open('data/retired-deposit-numbers.json'))['numbers'] if os.path.exists('data/retired-deposit-numbers.json') else []
+          check(sorted([int(x) for x in deposit_numbers] + [int(x) for x in retired]) == list(range(1, n + len(retired) + 1)),
+                f"deposit numbers contiguous 1..{n + len(retired)} with {len(retired)} retired")
 
           # browse-index alignment
           bi = json.load(open('data/browse-index.json'))

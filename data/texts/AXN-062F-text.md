@@ -14,7 +14,7 @@ Designator: EA-SPXI-SELFAUDIT-01 v3.2 · CC BY-SA 4.0
 
 **This is a change of practice.** v3.0 and v3.1 each operated on prior principles without re-deriving them, on the sound reasoning that modules should not restate their own foundations. By v3.2 that chain had reached four deposits: a reader wanting PER had to traverse v3.2 → v3.1 → v3.0 → v2. **A module that cannot be run from one document is not a module; it is a changelog.** The definitions below are reproduced from their originating versions, which remain authoritative where they differ.
 
-**Added at v3.2.** ABN at the retrieval boundary (§2.1), the elicited counterfactual (§6), the concordance table (§7). The occasioning observation is not this programme's: **Enli Lucente**, working in Japanese against an unrelated corpus without access to this vocabulary, reported that where a composition cannot reach the content, *the object is answered as though it does not exist* (Paper 208, 2026-08-20).
+**Added at v3.2.** ABN at the retrieval boundary (§2.1), the elicited counterfactual (§6), the concordance table (§7). The occasioning observation is not this programme's: **a correspondent**, working in Japanese against an unrelated corpus without access to this vocabulary, reported that where a composition cannot reach the content, *the object is answered as though it does not exist* (a correspondent's paper, 2026-08-20).
 
 **Deliberately absent.** A candidate appraisal-conferral construct is specified at deposit #1527 and is **excluded from this module and from `module.json`**: no rubric, therefore no computation, and an entry with no computation is a number that would travel without its caution.
 
@@ -365,10 +365,10 @@ not a finding about composition layers generally until replicated.
 
 ## 12. References
 
-**Lucente, Enli.** *Paper 208 —「AI検索による出力的欠点」*, 2026-08-20. The
-originating observation for §2.1. ORCID 0009-0006-2822-8359.
+**a correspondent.** *a correspondent's paper*, 2026-08-20. The
+originating observation for §2.1..
 
-**Sharks, Lee.** *The Lucente Extension.* Deposit #1527, AXN:062C.EMPIRICAL. Full
+**Sharks, Lee.** *Absence-as-Nonexistence.* Deposit #1527, AXN:062C.EMPIRICAL. Full
 specification of ABN, EC and the concordance table.
 
 **Sharks, Lee.** *Self-Audit Module v3.1 — The Family Module.* Deposit #817,

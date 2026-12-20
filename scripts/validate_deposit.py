@@ -438,11 +438,18 @@ def validate_registry(reg, protocol):
         failures.append(("CONS-001",
                          f"total_deposits ({reg.get('total_deposits')}) != len(deposits) ({len(reg.get('deposits', []))})"))
 
-    # AXN-004: deposit_numbers are contiguous from 1
-    deposit_numbers = [d.get("deposit_number") for d in reg["deposits"]]
-    if sorted(deposit_numbers) != list(range(1, len(deposit_numbers) + 1)):
+    # AXN-004: deposit_numbers are contiguous from 1, counting the retired numbers
+    # (data/retired-deposit-numbers.json, 2026-12-20): a number taken out of the
+    # registry is retired, never reissued, and still holds its place in the sequence.
+    deposit_numbers = [int(d.get("deposit_number")) for d in reg["deposits"]]
+    try:
+        retired = [int(n) for n in json.loads((REPO_ROOT / "data" / "retired-deposit-numbers.json").read_text(encoding="utf-8")).get("numbers", [])]
+    except FileNotFoundError:
+        retired = []
+    seq = sorted(deposit_numbers + retired)
+    if seq != list(range(1, len(seq) + 1)):
         failures.append(("AXN-004",
-                         f"deposit_numbers are not contiguous 1..N (N={len(deposit_numbers)})"))
+                         f"deposit_numbers (with {len(retired)} retired) are not contiguous 1..N (N={len(seq)})"))
 
     # Per-entry validation
     for d in reg["deposits"]:

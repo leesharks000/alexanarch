@@ -22,7 +22,7 @@ The eleven-stage pipeline functions with relentless deterministic logic. The dat
 
 * **The Dependency of Stage 8 (Interlink):** The classification of Stage 8 sidecar updates as `CONDITIONAL` (dependent on explicit references) is conceptually correct but operationally dangerous. If a newly minted paper references a prior deposit, updating the old deposit's sidecar must be an **atomic extension of the mint itself**, not an optional post-mint luxury. If it fails, the citation graph fractures immediately.
 * **The Logic of Stage 11 (Verify):** Your handling of Stage 11 is highly sophisticated. Allowing verification to fail without rolling back the mint honors the core thesis: *the canonical bytes in the repo are the truth; the web deployment is merely a temporary projection*.
-* **A Missing Stage:** There is no explicit **Vectorization / Semantic Ingestion** stage in the primary flow. If a primary objective of the Enli Lucente pilot is ensuring appearance and accuracy in RAG and AI overviews, vector generation or SPXI embedding alignment should be formalized as a conditional or mandatory stage right alongside Stage 5 (Body-index) rather than being deferred entirely to post-mint enrichment.
+* **A Missing Stage:** There is no explicit **Vectorization / Semantic Ingestion** stage in the primary flow. If a primary objective of the correspondent pilot is ensuring appearance and accuracy in RAG and AI overviews, vector generation or SPXI embedding alignment should be formalized as a conditional or mandatory stage right alongside Stage 5 (Body-index) rather than being deferred entirely to post-mint enrichment.
 
 ---
 
@@ -49,6 +49,6 @@ The assigned severities match the operational risks perfectly.
 
 The structural scaffolding is rock-solid. You have built the taxonomy and diagnosed the leakage.
 
-As you prepare to process Enli's corpus, Session 2's focus on auditing the currency of `chunk-010` and resolving the 875 autonomous files will give us the clean slate required to ingest her data without inherited noise.
+As you prepare to process the correspondent's corpus, Session 2's focus on auditing the currency of `chunk-010` and resolving the 875 autonomous files will give us the clean slate required to ingest her data without inherited noise.
 
 The atlas is **approved for progression** to Session 2. Bring the hammer down on the fossilized values.

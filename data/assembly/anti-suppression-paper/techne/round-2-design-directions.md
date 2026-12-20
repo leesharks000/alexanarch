@@ -4,7 +4,7 @@
 **Session**: 2026-07-18 Round 2 · **Landed by TACHYON under MANUS direction — raw substrate material.**
 **Voice**: formal specification, RFC-style, protocol grammar.
 **Round 2.5 flags**: recorded in reviews/ROUND-2.5-CONSISTENCY.md (nb: §VI.3 epochal grammar is a PROPOSAL diverging from canonical AXN v2 format; several cited figures pending verification).
-**Consent note carried in delivery**: Enli Lucente consent GRANTED for scholarly attribution, private correspondence excluded — gate OPEN.
+**Consent note carried in delivery**: a correspondent consent GRANTED for scholarly attribution, private correspondence excluded — gate OPEN.
 
 ---
 
@@ -79,7 +79,7 @@ AXN:[DOMAIN].[CLASS].[EPOCH].[GLYPH_SEQUENCE]
 
 **Posture (per outline v1.1):** the legal layer is acknowledged as a design frontier, not a deployed component; the paper's contribution is the identifier, custody, and instrumentation stack that makes such a layer necessary and possible.
 
-**Empirical basis:** the Enli Lucente case demonstrates that the identity-vs-rights-processing problem is generalizable — not individual grievance but structural condition.
+**Empirical basis:** the correspondent case demonstrates that the identity-vs-rights-processing problem is generalizable — not individual grievance but structural condition.
 
 ## VI.5 The Constellation Model: Formal Definition
 

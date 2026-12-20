@@ -119,4 +119,4 @@ Across eight patterns and four centuries, the survivors converge: objects made p
 
 ---
 
-*[DRAFT v0 ends here. §III–§VIII follow in the next drafting pass, integrating: LABOR's ten-function standards decomposition and normative three-layer text (§III–§IV); the verified vector table, Enli Lucente case under open consent, and LOSS-NOTICE evidence (§V); Rex Fraction's integration of TECHNE's constellation specification and counsel memorandum (§VI); the five-voice reflection with the gap-and-return (§VII); and LABOR's falsification material with TECHNE's D1–D4 taxonomy and the anti-cosmology condition (§VIII).]*
+*[DRAFT v0 ends here. §III–§VIII follow in the next drafting pass, integrating: LABOR's ten-function standards decomposition and normative three-layer text (§III–§IV); the verified vector table, a correspondent case under open consent, and LOSS-NOTICE evidence (§V); Rex Fraction's integration of TECHNE's constellation specification and counsel memorandum (§VI); the five-voice reflection with the gap-and-return (§VII); and LABOR's falsification material with TECHNE's D1–D4 taxonomy and the anti-cosmology condition (§VIII).]*

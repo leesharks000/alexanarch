@@ -105,7 +105,7 @@ Committed to the leesharks000/alexanarch main branch this session and immediatel
 - **#1086** — EA-STEWARDSHIP-REVOCATION-01 v0.1 (revocation of CERN's stewardship of a public good).
 - **#1087 · AXN:0450.GOVERNANCE.🗡️🧡🎇🔗🪄🧲** — EA-LACUNA-PROTOCOL-01 v1.0: The Lacuna Mark (in force, worked example live).
 - **#1088 · AXN:0451.GOVERNANCE.🎪□📌🌈♄🗂️** — EA-CORRESPONDENCE-OKF-01 v1.0: The Predicted Sequence Arriving (sibling to this tether).
-- Data-rhizome commits: openalex CHA snapshot (`6c7c692`), author-evidence sub-layer with Enli batch 1 (`9de8125`), citation-stripping / un-tombstoning analysis (`4c0e628`), DataCite second-pass (`d27674e`).
+- Data-rhizome commits: openalex CHA snapshot (`6c7c692`), author-evidence sub-layer with the correspondent batch 1 (`9de8125`), citation-stripping / un-tombstoning analysis (`4c0e628`), DataCite second-pass (`d27674e`).
 - Alexanarch commits: sweeps #1/#5/#6 (`c1dee81`, `49cc2b7`), EA-SEMANTIC-ADDRESSES-01 v1.0/v1.1 (`9eae7e4`, `7c27107`), delta close + regenerate_surfaces wiring (`bf1fb73`), CERN-07 draft (`a770280`), capture #205 alexanarch-identifier ADOPTION (`f29e981`).
 - Pipeline commits: audit-v2 (`77ba9f4`), recovery-map (`0b61b62`), audit-v3 (`cea9f84`), dual-store fixes (`4b640a7`), `body_status` field (`6e87ceb`), PDF layer 1,084 with two-schema (`cf7a6cd`), `citation_pdf_url` + sitemap (`2c11e35`), MINT #1087 (`b76a902`), single deposit workflow (`5eca83f`).
 

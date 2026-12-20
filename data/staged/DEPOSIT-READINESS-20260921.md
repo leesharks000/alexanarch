@@ -80,7 +80,7 @@ Held by the author, incomplete apparatus. Two reasons, either sufficient.
 
 ### 8. SPXI Sales Kit v0.8
 
-Operational commercial material carrying live internal questions — *"Still open for you: whether to publish plan prices. Whether the verification pass is included or billed. Whether SPXI support has a time cap at Core."* Those are addressed to Enli and Chapiko and are undecided.
+Operational commercial material carrying live internal questions — *"Still open for you: whether to publish plan prices. Whether the verification pass is included or billed. Whether SPXI support has a time cap at Core."* Those are addressed to the correspondent and Chapiko and are undecided.
 
 Depositing publishes an unsettled commercial position under a permanent identifier. If it is deposited at all it should be after those three are closed, and as an operational document rather than as a paper.
 

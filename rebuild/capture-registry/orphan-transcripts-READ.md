@@ -2904,14 +2904,14 @@ Jul 2, 2026 — The Alexanarch archive is named as one of the counter-friction o
 
 ---
 
-## 118. «enli lucente paper 194 artifact»
+## 118. «a correspondent paper 194 artifact»
 
 `2026-07-25` · 2107 characters · footer absent
 
 _provisional: mediates_
 
 ```
-Enli Lucente’s Paper 194 artifact, titled 「構造心理における多層間通信」 (Multi-Layer Inter-Communication in Structural Psychology), is a handwritten manuscript original (sheet No. 1) created on July 19, 2026. It is documented on [Academia.edu](https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons) as a primary example of an analog, machine-eligible handwritten artifact. [[1](https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons)]
+A correspondent's a correspondent's paper artifact, titled  (Multi-Layer Inter-Communication in Structural Psychology), is a handwritten manuscript original (sheet No. 1) created on July 19, 2026. It is documented on [Academia.edu](https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons) as a primary example of an analog, machine-eligible handwritten artifact. [[1](https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons)]
 Key Characteristics of the Artifact
 
 * In-Frame Attestation: Photographed alongside the author's lock screen displaying the exact timestamp (2026年7月19日 8:54) to establish a dated witness protocol. [[1](https://www.academia.edu/170574447/Machine_Eligible_Handwritten_Artifacts_Analog_Inscription_for_Machine_Canons)]
@@ -2925,10 +2925,10 @@ If you would like, I can:
 
 Let me know how you would like to proceed.
 Machine-Eligible Handwritten Artifacts: Analog Inscription for Machine Canons
-EA-SPXI-ANALOG-01 · v1.0 · 1 / 52 Figure 1 (frontispiece). Enli Lucente, Paper 194, 「構造心理における多層間通信」, manuscript original, sheet No. 1 (author's research index, ...
+EA-SPXI-ANALOG-01 · v1.0 · 1 / 52 Figure 1 (frontispiece). A correspondent, a correspondent's paper, , manuscript original, sheet No. 1 (author's research index, ...
 Academia.edu
 Machine-Eligible Handwritten Artifacts: Analog Inscription for Machine Canons
-Enli Lucente, Paper 194, 「構造心理における多層間通信」, manuscript original, sheet No. 1 (author's research index, 2026-07-19), photographed with in-frame attestation: the au...
+A correspondent, a correspondent's paper, , manuscript original, sheet No. 1 (author's research index, 2026-07-19), photographed with in-frame attestation: the au...
 Academia.edu
 ```
 

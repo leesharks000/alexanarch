@@ -34,7 +34,7 @@
 - [ ] P0.7 wiki canonicalization: wiki template gains `<link rel=canonical href=/s/records/N/>` + `noindex,follow`; PDF sitemap entries demoted to representations
 - [ ] P1.9 per-record machine packet `/api/records/N.json` emitted by regenerate_surfaces (schema: audit §7 JSON-LD expansion, corrected `@type` per content type, encoding[], sameAs severed DOIs, provenance block)
 - [ ] P1.12 abstract/keyword rewrite pass (LLM-domain, batched; 47 upgrade-candidates handled inside their upgrade)
-- [ ] P2 items 14–17 (positional phrase, CJK/symbol tokenization incl. ∮ κ min_length exceptions, code/lineation preservation, compound-work support) — after P1; prerequisite for the Enli corpus
+- [ ] P2 items 14–17 (positional phrase, CJK/symbol tokenization incl. ∮ κ min_length exceptions, code/lineation preservation, compound-work support) — after P1; prerequisite for the correspondent corpus
 
 ## 3. Invariant gate spec (P0.2)
 

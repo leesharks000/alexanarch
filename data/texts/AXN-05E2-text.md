@@ -299,7 +299,7 @@ Selection remains authorship. Here it becomes computational form.
 No substrate raised this, and a civilization-scale specification that concerns only
 its operator is a small thing wearing a large word.
 
-**The registry records other people's names being transformed.** Alice Thornburgh's vocoder performance surfaced beside MSBGL. Rhys Owens. Enli Lucente's handwritten manuscript, Paper 194, captured with its Japanese title intact. Contributors did not consent to being measured; they consented to depositing.
+**The registry records other people's names being transformed.** Alice Thornburgh's vocoder performance surfaced beside MSBGL. Rhys Owens. A correspondent's handwritten manuscript, a correspondent's paper, captured with its Japanese title intact. Contributors did not consent to being measured; they consented to depositing.
 
 Therefore:
 

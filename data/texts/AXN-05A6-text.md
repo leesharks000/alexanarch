@@ -148,7 +148,7 @@ Authority file: `datasets/heteronyms/heteronyms.jsonl`. Positions currently seat
 - **CP-4.** Where registry and seated-body byline conflict, the **body byline governs**, unless the byline is itself an institutional wrapper (then CP-3) or the audit row rules the body defective.
 - **CP-5.** Subjects are not creators. A provenance document *about* a heteronym is created by the documenting position, not the documented one (fixes SUBJECT_AS_CREATOR_ERROR, e.g. #1143 Sen Kuro).
 - **CP-6.** Substrates are never creators. AI assistance is recorded in description as the existing `Substrate:` practice; Assembly reviews are recorded in description, not as contributors.
-- **CP-7.** Third-party humans enter creator/contributor fields only with documented consent; otherwise role-described anonymized forms (e.g. "Depositor E"). Applies to #1179 FOUNDING_COAUTHOR_OMITTED and all Enli-adjacent records.
+- **CP-7.** Third-party humans enter creator/contributor fields only with documented consent; otherwise role-described anonymized forms (e.g. "Depositor E"). Applies to #1179 FOUNDING_COAUTHOR_OMITTED and all the correspondent-adjacent records.
 - **CP-8.** The legal name is prohibited in every field, absolutely (restates §5.4 as creator policy).
 - **CP-9.** Name form: `Family, Given` in the registry creator field; CREATOR_NAME_INVERSION rows (#1147 class) normalize to it.
 - **CP-10.** Multi-position works list only the positions that composed the work (fixes OVERBROAD_CREATOR_SET, #1140 class); editorial/compiling roles go to contributor or description per row basis.

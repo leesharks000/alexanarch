@@ -20,7 +20,7 @@ places the refusal in the TO direction of §10's architecture: a reception event
 composition event, measured at the interface (cross-references: #738/#1000; #1528, the Four
 Interfaces map, at whose warrant interface the composition layer constitutes new objects; #1540,
 the Certified Center, whose detector regime would score the occasioning stanza as defect and
-punish the writing that this paper's coordinates preserve; #1527, the Lucente Extension, whose
+punish the writing that this paper's coordinates preserve; #1527, the Absence-as-Nonexistence paper, whose
 elicited counterfactual asks the machine about its conditioning where generative uptake asks
 what it can write after conditioning — complementary instruments).
 

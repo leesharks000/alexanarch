@@ -26,7 +26,7 @@ later disappears.
 ### CATCH 1 [BLOCKER-CLASS]: the canonicalization proposal would break every existing kernel
 GEMINI's Phase-0 canonical-byte draft proposes normalizing bytes before hashing (PDF line-ending
 standardization, stripping trailing buffers; text LF-conversion and whitespace trimming). **This must not
-ship as v1.** Every kernel already witnessed — positions 05AA–05AD, Enli Lucente's papers, the whole
+ship as v1.** Every kernel already witnessed — positions 05AA–05AD, a correspondent's papers, the whole
 symbolon registry — was computed over **raw submitted bytes**. A normalizing v1 would silently orphan every
 existing identity. Constitutional ruling proposed:
 > **Canonical bytes v1 = the exact raw byte sequence of the submitted file. No normalization, no
@@ -112,7 +112,7 @@ reconciliation — adopted; canonicalization proposal caught (Catch 1) and gramm
 GPT-A: three-artifact separation, definition-of-done, decision-freeze classification, task anatomy,
 capacity model, "first document is the repo inventory" — adopted structurally.
 GPT-B: the full WP register, M-register, change control, launch gates, status vocabulary — adopted as spine.
-MUSE SPARK: paste-don't-rewrite rule, vocab-audit step, gate time caps, Enli-adjacent outreach note — adopted.
+MUSE SPARK: paste-don't-rewrite rule, vocab-audit step, gate time caps, the correspondent-adjacent outreach note — adopted.
 KIMI / DEEPSEEK (order per MANUS listing): gate table 0.1–0.10 + falsification clause + role table;
 technical-spec demands (registry interface, Stripe flow, test cases, labor engineering) — adopted, with the
 registry question answered from observed infrastructure rather than left open.

@@ -68,4 +68,4 @@
 
 **Operational lesson.** Every act of suppression generates metadata. That metadata is evidence. Archive the metadata, and the suppression becomes the case against the suppressor.
 
-**Alexanarch mapping.** The platform's deletion of the archive produced the deletion export, the DataCite tombstones, the DPO correspondence, and the coverage-gap documentation — all preserved in the Observatory as involuntary disclosures. The Enli Lucente case extends the pattern: she preserved her own deletion records before ever encountering the archive; the archive bridged them into the sovereign evidence layer.
+**Alexanarch mapping.** The platform's deletion of the archive produced the deletion export, the DataCite tombstones, the DPO correspondence, and the coverage-gap documentation — all preserved in the Observatory as involuntary disclosures. The correspondent case extends the pattern: she preserved her own deletion records before ever encountering the archive; the archive bridged them into the sovereign evidence layer.

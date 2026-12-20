@@ -27,7 +27,7 @@
 - All sections converge correctly post-correction: peer-registry entry alone does not close the custody test; independently administered, periodically verified, reconstructible full copy does. LABOR §VIII is the authoritative statement.
 
 ## Consent gate
-- OPEN (2026-07-18): Enli Lucente cleared for named scholarly attribution; private correspondence excluded (standing rule #26 enforces regardless). C.2 names her; citations via public artifacts only (GitHub permalinks, public attribution-bridges dataset v1.0, her published site).
+- OPEN (2026-07-18): a correspondent cleared for named scholarly attribution; private correspondence excluded (standing rule #26 enforces regardless). C.2 names her; citations via public artifacts only (GitHub permalinks, public attribution-bridges dataset v1.0, her published site).
 
 ## Convergences worth keeping visible in §VII
 - Independent convergence on verification-without-permission as the through-line (PRAXIS ¶3, LABOR §III.0, TECHNE V.1) — arrived by three routes: historical, standards-analytic, protocol-design.

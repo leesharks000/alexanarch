@@ -99,6 +99,6 @@ Adopted into the skeleton where converged or unopposed: spec published standalon
 **Site (launch):** Home [SOIL thesis, MANUS-chosen] · Stamp/Verify · /v/[axn] [SOIL] · Offer page [LABOR scope + SURFACE side-by-side evidence] · How-it-works/limits [PRAXIS §11 content] · Trust/custodial charter [SURFACE·TACHYON] · Terms/privacy/corrections [TECHNE·LABOR].
 
 ## PART V — CONSOLIDATED MANUS QUEUE
-LABOR's 30 reservations adopted as base [LABOR §12], plus: position-sale prohibition (constitutional) [TACHYON §10]; Architecture I now / II horizon [TACHYON §7]; the four divergences above; SOIL homepage-thesis choice; whether Symbolon/heteronym vocabulary appears on the commercial surface or the surface runs through Vox [TACHYON §10 · SOIL forbidden-list]; Enli-identity disambiguation before any composed public entity data [SOIL §10].
+LABOR's 30 reservations adopted as base [LABOR §12], plus: position-sale prohibition (constitutional) [TACHYON §10]; Architecture I now / II horizon [TACHYON §7]; the four divergences above; SOIL homepage-thesis choice; whether Symbolon/heteronym vocabulary appears on the commercial surface or the surface runs through Vox [TACHYON §10 · SOIL forbidden-list]; the correspondent-identity disambiguation before any composed public entity data [SOIL §10].
 
 *Round 2 proposal: MANUS rules on Part III + queue; LABOR + TECHNE produce the gate artifacts; SOIL drafts the chosen homepage; PRAXIS red-teams the offer page before it ships. ∮ = 1*

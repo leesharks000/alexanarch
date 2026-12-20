@@ -1,10 +1,10 @@
 # Fleet Rollout Record — 2026-07-18
 
-## Payload 1: Enli rename (Strutturista della Psiche) — PUSHED to 25 fleet repos + alexanarch (26 total)
+## Payload 1: the correspondent rename (a correspondent) — PUSHED to 25 fleet repos + alexanarch (26 total)
 
 Old: `Zenodo DOI Removal Evidence Archive` → notion .../Zenodo-DOI-Removal-Evidence-Archive-39e1d5c4146f805b841ef70baee20c25
-New: `Strutturista della Psiche` → notion .../Strutturista-della-Psiche-34f1d5c4146f80c69d0fc4b88f8c2a88
-Retained: attribution (Enli Lucente), note (investigative writing)
+New: `a correspondent` → notion .../a correspondent-34f1d5c4146f80c69d0fc4b88f8c2a88
+Retained: attribution (a correspondent), note (investigative writing)
 
 Pushed (25): chatgptpsychosis-site, godkinggoogle, holographic-kernel, laborvector,
 lagrange-observatory, lee-sharks-consulting, lee-sharks-corporate, leesharks.com,
@@ -15,7 +15,7 @@ survivethedeletion, traininglayerliterature-org, vpcor-org, watergiraffe-org, sp
 
 Previously pushed (1): alexanarch (network.json + index.html, commit fa2f193)
 
-No Enli ref found (11): concordance-engine, crimson-hexagon, crimson-hexagonal-archive,
+No the correspondent ref found (11): concordance-engine, crimson-hexagon, crimson-hexagonal-archive,
 crimson-hexagonal-interface, encyclotron, evarb-co-signatures, living-architecture-lab,
 machinemediation-org, mandala, overview-watch, spxi-protocol, the-mandala-oracle
 
@@ -32,7 +32,7 @@ still canonical — left as-is.
 The session's egress proxy blocks all fleet domains except alexanarch.org
 (x-deny-reason: host_not_allowed). LINK-VERIFICATION v2 content-match could NOT be
 executed on fleet sites from this session. Verify manually or in an allowlisted
-session: load each site, find Allied Sites, confirm "Strutturista della Psiche".
+session: load each site, find Allied Sites, confirm "A correspondent".
 
 Deploy caveats: most fleet sites auto-deploy on push (standard Vercel-GitHub).
 leesharks.com and mandala historically require manual dashboard triggers (standing
@@ -42,6 +42,6 @@ rule 2026-07-08). mandala-oracle push may need the same. No deploy hooks were fi
 
 Carries a bespoke five-section block (Archive Network / Research Sites /
 Institutional Sites / Allied Research / Profiles) with per-link descriptions.
-Enli absent from its Allied Research (only Morin + Thornburgh). Decision pending:
+The correspondent absent from its Allied Research (only Morin + Thornburgh). Decision pending:
 unify to canonical minimal four-tier (losing descriptions) vs. keep bespoke
-(optionally adding Strutturista della Psiche line to Allied Research).
+(optionally adding a correspondent line to Allied Research).

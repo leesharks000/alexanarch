@@ -407,7 +407,6 @@ The fleet index names 31 entries in four sections, including Alexanarch itself. 
 | Heteronym Institutions | [maryleelabor.org](https://maryleelabor.org/) | Literary-persona labor manifesto and critique of a documented composition-layer name collision. | Mary Lee · authorialInstitutionalProjection |
 | Allied Sites | [livingarchitecturelab.org](https://livingarchitecturelab.org/) | Linked ally’s living-architecture research and practice; its own identity and claims remain separate. | Alice Thornburgh · linkedAlly |
 | Allied Sites | [quietexclusion.org](https://quietexclusion.org/) | Linked ally’s quiet-exclusion research; relation to archive-loss work is not common ownership. | Florian Morin · linkedAlly |
-| Allied Sites | [Incantatrice d'Anime Enli / Enli Lucente](https://equal-revolve-247.notion.site/Strutturista-della-Psiche-34f1d5c4146f80c69d0fc4b88f8c2a88) | Independent research on structural psychology, multi-layer structures, resonance, and cognition. | Independent Researcher ・Strategist · linkedAlly |
 
 The author’s blog and ORCID are footer routes in the fleet source. GitHub, Software Heritage and Hugging Face are separate repository/custody/export relations, not additional authorial projections and not sameAs links.
 
@@ -5590,8 +5589,8 @@ The following JSON-LD is the complete companion graph, embedded here so this doc
     {
       "@id": "urn:mpai:alexanarch:network:31",
       "@type": "a:NetworkRoute",
-      "name": "Incantatrice d'Anime Enli / Enli Lucente",
-      "url": "https://equal-revolve-247.notion.site/Strutturista-della-Psiche-34f1d5c4146f80c69d0fc4b88f8c2a88",
+      "name": "A correspondent",
+      "url": "",
       "section": "Allied Sites",
       "relation": "linkedAlly",
       "declaredPosition": "Independent Researcher ・Strategist",

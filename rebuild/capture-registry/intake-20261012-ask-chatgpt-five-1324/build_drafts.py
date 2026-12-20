@@ -132,7 +132,7 @@ t = text(1606)
 assert "the primary record for v5 was not accessible through the reading interface" in e1 and "I cannot honestly claim to have read" in e1
 assert "deposit #1606" in e1 and "deposit #1095" in e1 and "deposit #1094" in e1
 assert e2.startswith("You're right. The full text is accessible") or e2.startswith("You’re right. The full text is accessible")
-for s in ["871", "1,817", "19 June 2026", "1,838", "233", "Enli Lucente", "Doucette", "Komaromi", "Chronicle of Current Events", "NOWa", "CLOCKSS",
+for s in ["871", "1,817", "19 June 2026", "1,838", "233", "A correspondent", "Doucette", "Komaromi", "Chronicle of Current Events", "NOWa", "CLOCKSS",
           "OONI", "three execution paths", "clean-room", "peer registry", "Marine, &c., Broadcasting (Offences) Act 1967"]:
     assert s in t, s
 for s in ["871 deposits", "1,817 registered DOIs", "1,838 severed external identifiers", "233 records", "Johannes Sigil", "1967 Marine Broadcasting Act"]:

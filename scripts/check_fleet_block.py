@@ -10,7 +10,7 @@ that counts containers.
 So this counts what a READER SEES: group headers in the rendered HTML. Exactly one
 Archive, one Framework Sites, one Heteronym Institutions. Allied Sites is GENERATED
 from data/api/fleet.json since 2026-09-07 and must appear exactly once; the stale
-hand-held form of Enli Lucente's entry ("investigative writing") is a fault.
+hand-held form of a correspondent's entry ("investigative writing") is a fault.
 
     python3 scripts/check_fleet_block.py PATH...        # local checkouts
     python3 scripts/check_fleet_block.py --live         # fetch the live fleet

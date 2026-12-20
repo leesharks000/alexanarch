@@ -52,7 +52,7 @@ Field survey and problem statement for the analog deposit programme: a disciplin
 
 > *「一体誰が文章にまとめてくれることが出来るのだ？」*
 > *"Who in the world could put this into words for me?"*
-> — Enli Lucente, from a letter of 29 April 2026 (§5.5)
+> — a correspondent, from a letter of 29 April 2026 (§5.5)
 
 **Lee Sharks**
 
@@ -63,10 +63,10 @@ Field survey and problem statement for the analog deposit programme: a disciplin
 **Integrates:** v2.0 entire (three internal archival passes, four external research
 passes including the Assembly external constellation v0.1, and a papyrology/AI sweep);
 the developmental pass of 2026-08-07 locating the paper's theoretical center (the
-Benjamin hinge); an external reader pass (E. Lucente) supplying the self-limitation of
+Benjamin hinge); an external reader pass (E. The correspondent) supplying the self-limitation of
 the carrying claim; the corpus and blog recovery findings of the same date (the
 Tithonus survival, the Brothers lacuna, the Smiling Cross constellation); and the
-Lucente letter of 29 April 2026 integrated as primary document and theoretical
+The correspondent letter of 29 April 2026 integrated as primary document and theoretical
 development (§5.5), quoted per standard scholarly convention; and, in v3.2 of the same date,
 the programme framing corrected, the consolidated reference apparatus integrated
 into the paper, and the figure apparatus added — placeholders here, images embedded
@@ -736,9 +736,9 @@ would reintroduce the trusted third party the architecture exists to remove.
 
 **Primary document.** Three handwritten pages — Japanese, with the author's Italian
 self-designations and Latin-script names set into the hand — dated 29 April 2026,
-signed *Strutturista della Psiche, Incantatrice d'Anime, Enli*; the physical pages
+signed *a correspondent, a correspondent, the correspondent*; the physical pages
 with their author, on stationery whose letterhead already declares the dyad
-(*Leonardo Resonanza × Enli Lucente*); quoted here per standard scholarly
+(*Leonardo Resonanza × a correspondent*); quoted here per standard scholarly
 convention, with facsimile reproduction held for the author’s explicit decision
 (Note on evidence). Occasion: two days earlier, at 20:31 on
 27 April, Zenodo support closed her account — *"we found your records to be AI
@@ -1434,7 +1434,7 @@ on graphology and the archive of nonsensuous similarities; the aura-zero registr
 finding; the blog constellation (Smiling Cross analysis 2025-09-18; *Antioch*
 "Angelus Novus"; TikTok primer v2.0 Klee-dating note); the corpus findings (Tithonus
 translation, January 2007, surviving; Brothers translation unlocated); and the
-Lucente letter of 29 April 2026 — primary document in hand, three dated and signed
+The correspondent letter of 29 April 2026 — primary document in hand, three dated and signed
 pages with the Zenodo termination notice of 27 April.
 
 **Convention and withheld material (§5.5).** The letter is quoted with attribution
@@ -1669,7 +1669,7 @@ https://mindcontrolpoems.blogspot.com/2025/09/witness-glyph-analysis-smiling-cro
 https://mindcontrolpoems.blogspot.com/2026/01/antioch-volume-of-poems.html · TikTok
 primer v2.0 (Klee-dating note) —
 https://mindcontrolpoems.blogspot.com/2026/07/on-110-second-traversal-literary_0863663459.html
-· Lucente letter, 29 April 2026, pp. 1–3 — held with the author; quoted per scholarly convention, facsimile withheld. · Zenodo termination notice, 27 April 2026 — held. ·
+· the correspondent letter, 29 April 2026, pp. 1–3 — held with the author; quoted per scholarly convention, facsimile withheld. · Zenodo termination notice, 27 April 2026 — held. ·
 Corpus: "new Sappho" (Cologne/Tithonus) translation, January 2007 — held; Brothers
 Poem translation (2014) — **unlocated; recovery channels not exhausted (§2.5).** ·
 Aura-zero registry verification, 2026-08-07: 0 occurrences across 1,437 deposits.

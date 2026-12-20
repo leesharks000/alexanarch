@@ -9,7 +9,7 @@ content_type: Schema specification — SPXI logic module. UNIMPLEMENTED.
 license: CC-BY-SA-4.0
 substrate: "Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The specification's central correction at section 0.1 identifies an error the drafting substrate made in its own earlier drafts: specifying a linter over hand-maintained copies while describing it as a single-source binding. The two worked packets at Appendix A are hand-authored and are not generated. Hand-authored packets were embedded in the two documents this schema was built for and subsequently removed, on the grounds that an unbacked packet is an additional synchronization surface rather than a source.\n\n### Version Series\n\nSERIES-CLAIM-STATUS-PACKET · 1"
 version: v0.7
-related_ids: "https://www.alexanarch.org/s/records/1528/ (Four Interfaces map — states the status law this schema would enforce); https://www.alexanarch.org/s/records/1527/ (The Lucente Extension — the first worked packet targets it); https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1)"
+related_ids: "https://www.alexanarch.org/s/records/1528/ (Four Interfaces map — states the status law this schema would enforce); https://www.alexanarch.org/s/records/1527/ (Absence-as-Nonexistence — the first worked packet targets it); https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1)"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
@@ -112,7 +112,7 @@ Added the incentive analysis at §1 — **three of four outcomes reward weakenin
 
 ## 0.6 CHANGES AT v0.7 — REISSUED IN PLACE
 
-**The worked packet at A.1 brought into line with EA-PER-LUCENTE-01 v9.6 (#1527).** `contributing_observation.consent` is dated: consent given at deposit, withdrawn on 2026-10-22, attribution standing. `deposit_condition` is marked WITHDRAWN, after #1527 v9.2 withdrew the invented condition; the packet was authored against v9.0 and keeps the field as its historical state. The §6.3 stagnation example, which shows that condition as pending, is marked historical. Two provenance fields that attributed a constraint selection and a weakening to review by the observer now name the author's revision, since her correspondence enters no public record (her notice of 2026-10-22, invoking §3 of the approval instrument).
+**The worked packet at A.1 brought into line with EA-PER-CORRESPONDENT-01 v9.6 (#1527).** `contributing_observation.consent` is dated: consent given at deposit, withdrawn on 2026-10-22, attribution standing. `deposit_condition` is marked WITHDRAWN, after #1527 v9.2 withdrew the invented condition; the packet was authored against v9.0 and keeps the field as its historical state. The §6.3 stagnation example, which shows that condition as pending, is marked historical. Two provenance fields that attributed a constraint selection and a weakening to review by the observer now name the author's revision, since her correspondence enters no public record (her notice of 2026-10-22, invoking §3 of the approval instrument).
 
 **Line breaks.** Hard-coded breaks inside prose paragraphs are joined.
 
@@ -194,15 +194,15 @@ The archive already ruled this. Deposit counts drifted to 57% of true — **trai
 
 ```json
 {
-  "id": "lucente-4",
+  "id": "c-4",
   "claim_kind": "observation",
   "target": {
-    "document": "EA-PER-LUCENTE-01",
-    "anchor": "csp:lucente-4",
+    "document": "EA-PER-CORRESPONDENT-01",
+    "anchor": "csp:c-4",
     "exact": "arbitrarily compares and praises",
     "hash": "sha256:…"
   },
-  "gloss": "Lucente ④ — compare-and-praise under name co-occurrence",
+  "gloss": "The correspondent ④ — compare-and-praise under name co-occurrence",
   "_gloss_is_non_normative": true,
   "kind_adjudicated_by": {"who": "MANUS", "when": "v0.1", "over_dissent": false},
 
@@ -249,7 +249,7 @@ generalizes · qualifies · rebuts · undercuts · supersedes · independent_of
 **Why this beats rank.** A claim can be downstream without being weaker, and two claims can sit at different kinds without either qualifying the other.
 
 ```
-lucente-4  --motivates-->  appraisal-construct
+c-4  --motivates-->  appraisal-construct
 ```
 
 A downgrade of the interpretation **does not propagate through `motivates`.**
@@ -359,13 +359,13 @@ unsupported_attenuation =
 
 ```json
 "stagnation_alert": {
-  "claim": "lucente-4",
+  "claim": "c-4",
   "unchanged_since": "v2.0",
   "revisions_elapsed": 7,
   "axis": "verification.translation_confirmed",
   "candidate_transition": "false → true",
   "blocked_by": "observer confirmation pending",
-  "_note": "Historical example, from EA-PER-LUCENTE-01 v9.0. The confirmation condition was withdrawn at v9.2 (#1527 §0.9)."
+  "_note": "Historical example, from EA-PER-CORRESPONDENT-01 v9.0. The confirmation condition was withdrawn at v9.2 (#1527 §0.9)."
 }
 ```
 
@@ -426,7 +426,7 @@ v0.3's `scope_critical_strings` risks **argument petrification** — a literal c
 
 ```json
 "integrity": {"packet_sha256": "…", "document_sha256": "…",
-              "claim_targets": {"lucente-4": "…"}}
+              "claim_targets": {"c-4": "…"}}
 ```
 
 **A released packet asserts: this state graph applied to exactly this document state.** If the prose changes, **the binding breaks** until a packet is regenerated — which makes stale-packet drift mechanically impossible rather than merely detectable.
@@ -597,12 +597,12 @@ v0.3 stated it as an unenforceable rule:
 
 **Hand-authored against v0.6. Neither is generated; no anchors are inserted.** They are included so the schema can be read against something real — **and because they have already exposed defects the prose reviews missed**, which is the first evidence that the packet does work.
 
-## A.1 — `EA-PER-LUCENTE-01.csp.json`
+## A.1 — `EA-PER-CORRESPONDENT-01.csp.json`
 
 **The load-bearing edge, and why it holds:**
 
 ```
-appraisal-transfer  --interprets-->  lucente-4     licenses: null
+appraisal-transfer  --interprets-->  c-4     licenses: null
 ```
 
 *Candidate status cannot reach the observation, because `interprets` transmits nothing.* **Not because layers are sealed.**
@@ -617,48 +617,48 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
  "_generated": false,
  "_note": "Hand-authored first packet. Once csp_gen exists, the surfaces listed under bindings are projected from this file and are not hand-edited.",
  "document": {
-  "id": "EA-PER-LUCENTE-01",
-  "title": "The Lucente Extension: Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral",
+  "id": "EA-PER-CORRESPONDENT-01",
+  "title": "Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral",
   "version": "v9.0",
-  "series_id": "SERIES-LUCENTE-EXTENSION",
+  "series_id": "SERIES-ABN-EXTENSION",
   "version_in_series": 9,
   "document_status": "DRAFT",
   "deposited": false,
   "deposit_number": null,
   "axn": null,
-  "spxi_hex": "06.SEI.PER.LUCENTE.01",
+  "spxi_hex": "06.SEI.PER.CORRESPONDENT.01",
   "date_created": "2026-08-21",
   "date_modified": "2026-08-21",
   "creator": "Sharks, Lee",
   "orcid": "0009-0000-1599-0703",
   "contributing_observation": {
-   "name": "Lucente, Enli",
-   "orcid": "0009-0006-2822-8359",
+   "name": "A correspondent",
+   "orcid": "",
    "consent": "named attribution; consent given at deposit, withdrawn 2026-10-22; attribution stands"
   },
   "deposit_condition": {
    "state": "WITHDRAWN",
    "was": "observer confirmation of the quoted Japanese and the English renderings at load-bearing points",
-   "note": "Withdrawn at EA-PER-LUCENTE-01 v9.2 (#1527 §0.9): the condition was the drafting substrate's invention. This packet was authored against v9.0 and keeps the field as its historical state."
+   "note": "Withdrawn at EA-PER-CORRESPONDENT-01 v9.2 (#1527 §0.9): the condition was the drafting substrate's invention. This packet was authored against v9.0 and keeps the field as its historical state."
   }
  },
  "meta": {
-  "governs": "claims within EA-PER-LUCENTE-01 only",
+  "governs": "claims within EA-PER-CORRESPONDENT-01 only",
   "revision_rule": "Kind disputes to MANUS; dissent recorded, assignment stands.",
   "document_kind": "instrument_specification",
   "_note": "document_kind describes the whole document. claim_kind describes propositions. Separate vocabularies per CSP v0.6 §10.1."
  },
  "claims": [
   {
-   "id": "lucente-1",
+   "id": "c-1",
    "claim_kind": "observation",
    "target": {
     "exact": "その対象は無いものとして返答される",
     "section": "§1",
-    "planned_anchor": "csp:lucente-1",
+    "planned_anchor": "csp:c-1",
     "anchor_present_in_document": false
    },
-   "gloss": "Lucente ① - where retrieval fails, the object is answered as though it does not exist",
+   "gloss": "The correspondent ① - where retrieval fails, the object is answered as though it does not exist",
    "_gloss_is_non_normative": true,
    "kind_adjudicated_by": {
     "who": "MANUS",
@@ -679,15 +679,15 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
    }
   },
   {
-   "id": "lucente-4",
+   "id": "c-4",
    "claim_kind": "observation",
    "target": {
     "exact": "勝手に比較し褒めてくる",
     "section": "§1",
-    "planned_anchor": "csp:lucente-4",
+    "planned_anchor": "csp:c-4",
     "anchor_present_in_document": false
    },
-   "gloss": "Lucente ④ - compare-and-praise under name co-occurrence; on interrogation, それはしない",
+   "gloss": "The correspondent ④ - compare-and-praise under name co-occurrence; on interrogation, それはしない",
    "_gloss_is_non_normative": true,
    "kind_adjudicated_by": {
     "who": "MANUS",
@@ -870,7 +870,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
  ],
  "relations": [
   {
-   "from": "lucente-1",
+   "from": "c-1",
    "to": "ABN",
    "relation": "motivates",
    "licenses": null,
@@ -878,7 +878,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
    "automatic": false
   },
   {
-   "from": "lucente-4",
+   "from": "c-4",
    "to": "EC",
    "relation": "motivates",
    "licenses": null,
@@ -886,7 +886,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
    "automatic": false
   },
   {
-   "from": "lucente-4",
+   "from": "c-4",
    "to": "appraisal-transfer",
    "relation": "motivates",
    "licenses": null,
@@ -911,16 +911,16 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
   },
   {
    "from": "at-rate",
-   "to": "lucente-1",
+   "to": "c-1",
    "relation": "independent_of",
-   "note": "The generality claim does not qualify the observation. Lucente reported an instance; at-rate concerns frequency.",
+   "note": "The generality claim does not qualify the observation. The correspondent reported an instance; at-rate concerns frequency.",
    "licenses": null,
    "direction": null,
    "automatic": false
   },
   {
    "from": "at-rate",
-   "to": "lucente-4",
+   "to": "c-4",
    "relation": "independent_of",
    "licenses": null,
    "direction": null,
@@ -928,9 +928,9 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
   },
   {
    "from": "appraisal-transfer",
-   "to": "lucente-4",
+   "to": "c-4",
    "relation": "interprets",
-   "note": "An interpretation of an observation may not qualify it. Candidate status here does not reach lucente-4.",
+   "note": "An interpretation of an observation may not qualify it. Candidate status here does not reach c-4.",
    "licenses": null,
    "direction": null,
    "automatic": false
@@ -962,7 +962,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
   },
   {
    "from": "conferral-occurs-at-rate",
-   "to": "lucente-4",
+   "to": "c-4",
    "relation": "independent_of",
    "licenses": null,
    "direction": null,
@@ -1146,7 +1146,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
  ],
  "stagnation_alerts": [
   {
-   "claim": "lucente-1",
+   "claim": "c-1",
    "unchanged_since": "v1.0",
    "revisions_elapsed": 8,
    "blocked_by": "translation_confirmed = false",
@@ -1154,7 +1154,7 @@ appraisal-transfer  --interprets-->  lucente-4     licenses: null
    "candidate_transition": "false → true"
   },
   {
-   "claim": "lucente-4",
+   "claim": "c-4",
    "unchanged_since": "v1.0",
    "revisions_elapsed": 8,
    "blocked_by": "translation_confirmed = false",
@@ -1206,9 +1206,9 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
   "orcid": "0009-0000-1599-0703",
   "contributors": [
    {
-    "name": "Lucente, Enli",
+    "name": "A correspondent",
     "role": "originating observation, Specimen 1",
-    "orcid": "0009-0006-2822-8359"
+    "orcid": ""
    },
    {
     "name": "Owens, Rhys",
@@ -1221,7 +1221,7 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
     1526
    ],
    "held_bound": [
-    "EA-PER-LUCENTE-01",
+    "EA-PER-CORRESPONDENT-01",
     "EA-PER-DERIVATIVE-01"
    ],
    "note": "Inbound joins from held documents resolve to nothing until deposit."
@@ -1284,7 +1284,7 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
     "planned_anchor": "csp:conferral",
     "anchor_present_in_document": false
    },
-   "gloss": "That Lucente ④ instantiates a conferral transformation, and that it is w-conditioned",
+   "gloss": "That the correspondent ④ instantiates a conferral transformation, and that it is w-conditioned",
    "_gloss_is_non_normative": true,
    "state": {
     "specification": "candidate",
@@ -1330,7 +1330,7 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
    },
    "confounds": [
     "querent covaries with topology across the sample",
-    "Lucente additionally differs in language, corpus, provenance"
+    "The correspondent additionally differs in language, corpus, provenance"
    ],
    "defeat": "The distributions are indistinguishable. NOT falsified by a single crossover."
   },
@@ -1465,8 +1465,8 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
  ],
  "external_claims_cited": [
   {
-   "claim": "lucente-4",
-   "packet": "EA-PER-LUCENTE-01.csp.json",
+   "claim": "c-4",
+   "packet": "EA-PER-CORRESPONDENT-01.csp.json",
    "cited_state": {
     "assertion": "reported_by_observer"
    },
@@ -1474,7 +1474,7 @@ conferral-occurrence  --independent_of-->  PER-blindness     licenses: null
   },
   {
    "claim": "appraisal-transfer",
-   "packet": "EA-PER-LUCENTE-01.csp.json",
+   "packet": "EA-PER-CORRESPONDENT-01.csp.json",
    "cited_state": {
     "specification": "candidate"
    }

@@ -7659,346 +7659,6 @@
    "state_d": "entity pass, deep dimension (rubric v1.1) 2026-10-20, batch 1"
   },
   {
-   "id": "ENT-867f9fc42c",
-   "name": "Enli Lucente",
-   "template": "person",
-   "type_basis": "Person (external contributor; 'a strutturista della psiche — structural psychologist, her discipline and not a heteronym', registry #1568 description).",
-   "records": [
-    {
-     "deposit": 1539,
-     "title_quote": "論文197. 多層切替による中心秘匿構造"
-    },
-    {
-     "deposit": 1568,
-     "title_quote": "係争文書の保証転用 — Rebuttal-as-Warrant (RAW-O): The Condition in Which a Displayed Source Is Presented as Warrant for a Claim Running Opposite to Its Own Evidential Function (EA-MMRS-RAW-01 v1.2)"
-    },
-    {
-     "deposit": 1527,
-     "title_quote": "The Lucente Extension: Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral"
-    }
-   ],
-   "atoms": [
-    {
-     "atom": "name",
-     "dim": "M",
-     "weight": 3,
-     "kind": "token",
-     "applicability": "required",
-     "tokens": [
-      "Enli Lucente",
-      "Lucente, Enli",
-      "Lucente"
-     ],
-     "reference": null,
-     "evidence": [
-      {
-       "record_quote": "Lucente, Enli",
-       "locus": "data/registry.json #1539 creator"
-      },
-      {
-       "record_quote": "**Observation, evidence custody, submission: Enli Lucente**",
-       "locus": "data/texts/AXN-0660-text.md:34"
-      }
-     ]
-    },
-    {
-     "atom": "works",
-     "dim": "M",
-     "weight": 2,
-     "kind": "role",
-     "applicability": "required",
-     "tokens": [
-      "論文197. 多層切替による中心秘匿構造",
-      "係争文書の保証転用",
-      "Rebuttal-as-Warrant (RAW-O)",
-      "Paper 208"
-     ],
-     "reference": null,
-     "evidence": [
-      {
-       "record_quote": "論文197. 多層切替による中心秘匿構造",
-       "locus": "data/registry.json #1539 title"
-      },
-      {
-       "record_quote": "係争文書の保証転用 — Rebuttal-as-Warrant (RAW-O)",
-       "locus": "data/registry.json #1568 title"
-      },
-      {
-       "record_quote": "Lucente, Enli",
-       "locus": "data/registry.json #1568 creator"
-      },
-      {
-       "record_quote": "formalized from an independent observation by Enli Lucente published as Paper 208 on 2026-08-20 in Japanese",
-       "locus": "data/registry.json #1527 description"
-      }
-     ]
-    },
-    {
-     "atom": "dates",
-     "dim": "M",
-     "weight": 1,
-     "kind": "token",
-     "applicability": "required",
-     "tokens": [
-      "2026-07-30",
-      "2026-08-20",
-      "2026-08-28"
-     ],
-     "reference": "dates of her works as the records state them",
-     "evidence": [
-      {
-       "record_quote": "2026-07-30",
-       "locus": "data/registry.json #1539 date"
-      },
-      {
-       "record_quote": "published as Paper 208 on 2026-08-20",
-       "locus": "data/registry.json #1527 description"
-      },
-      {
-       "record_quote": "2026-08-28",
-       "locus": "data/registry.json #1568 date"
-      }
-     ]
-    },
-    {
-     "atom": "claim boundary",
-     "dim": "M",
-     "weight": 2,
-     "kind": "reading",
-     "applicability": "required",
-     "tokens": [],
-     "reference": "A structural psychologist (strutturista della psiche), her discipline and not a heteronym; author of the first external contribution to Machine-Mediated Reception Studies (RAW-O); her independent observation in Paper 208 originated the Lucente Extension to the Self-Audit Module, whose formalization is Lee Sharks's — she did not present her fourth observation as a metric and does not claim it as one.",
-     "evidence": [
-      {
-       "record_quote": "a strutturista della psiche — structural psychologist, her discipline and not a heteronym",
-       "locus": "data/registry.json #1568 description"
-      },
-      {
-       "record_quote": "The first external contribution to Machine-Mediated Reception Studies.",
-       "locus": "data/registry.json #1568 description"
-      },
-      {
-       "record_quote": "she did not present her fourth observation as a metric and does not claim it as one.",
-       "locus": "data/texts/AXN-062C-text.md:10"
-      }
-     ]
-    },
-    {
-     "atom": "framework",
-     "dim": "C",
-     "weight": 2,
-     "kind": "token",
-     "applicability": "required",
-     "tokens": [
-      "Strutturista della Psiche",
-      "構造心理学",
-      "structural psychology",
-      "Machine-Mediated Reception Studies"
-     ],
-     "reference": null,
-     "evidence": [
-      {
-       "record_quote": "  - Strutturista della Psiche",
-       "locus": "data/texts/AXN-0639-text.md:17"
-      },
-      {
-       "record_quote": "  - 構造心理学",
-       "locus": "data/texts/AXN-0639-text.md:16"
-      },
-      {
-       "record_quote": "Research paper — machine-mediated reception studies, external contribution",
-       "locus": "data/registry.json #1568 content_type"
-      }
-     ]
-    },
-    {
-     "atom": "corpus",
-     "dim": "C",
-     "weight": 2,
-     "kind": "token",
-     "applicability": "unknown",
-     "tokens": [],
-     "reference": null,
-     "evidence": [],
-     "why": "the records seat her works in the archive but do not name the Crimson Hexagonal Archive as hers; she is an external contributor, so a corpus binding is not stated"
-    },
-    {
-     "atom": "purpose",
-     "dim": "D",
-     "weight": 3,
-     "kind": "reading",
-     "applicability": "required",
-     "reference": "A structural psychologist (strutturista della psiche) — her discipline, not a heteronym; her papers treat the mechanisms of the psyche's layered structure. The first external contributor to Machine-Mediated Reception Studies.",
-     "evidence": [
-      {
-       "record_quote": "a strutturista della psiche — structural psychologist, her discipline and not a heteronym",
-       "locus": "data/registry.json#1568.description"
-      },
-      {
-       "record_quote": "構造心理学（Strutturista della Psiche）による、多層構造における中心秘匿の機序についての小論。",
-       "locus": "data/registry.json#1539.description"
-      }
-     ]
-    },
-    {
-     "atom": "commitments",
-     "dim": "D",
-     "weight": 2,
-     "kind": "reading",
-     "applicability": "required",
-     "reference": "Consent terms: named attribution under standing consent; she reviewed and greenlighted the deposit built on her observation. Her own papers bind objections: they state refutation conditions and declare that objections not passing full reproduction of the public data and stated procedure and third-party verification are treated as reference material. A licence is inapplicable to a person.",
-     "evidence": [
-      {
-       "record_quote": "\"consent\": \"named attribution, standing consent; reviewed v2.0–v6.0 and greenlighted deposit\"",
-       "locus": "data/registry.json#1527.contributor"
-      },
-      {
-       "record_quote": "反論条件を明示的に付す形式をとり、公開データと記載手順の完全再現および第三者検証を経ない異議は参考資料として扱う旨を宣言している。",
-       "locus": "data/registry.json#1539.description"
-      }
-     ]
-    },
-    {
-     "atom": "lineage",
-     "dim": "D",
-     "weight": 2,
-     "kind": "role",
-     "applicability": "inapplicable",
-     "tokens": [],
-     "reference": null,
-     "evidence": [],
-     "why": "Kept from v1.0: the records state no lineage for her as an entity (her observation was made independently, against an unrelated corpus, without the programme's vocabulary)."
-    },
-    {
-     "atom": "identifier",
-     "dim": "D",
-     "weight": 1,
-     "kind": "role",
-     "applicability": "required",
-     "tokens": [
-      "0009-0006-2822-8359",
-      "ORCID 0009-0006-2822-8359",
-      "AXN:0639",
-      "#1539",
-      "AXN:0660",
-      "#1568"
-     ],
-     "reference": "ORCID and archive identifiers; no reason stated.",
-     "evidence": [
-      {
-       "record_quote": "\"orcid\": \"0009-0006-2822-8359\"",
-       "locus": "data/registry.json#1527.contributor"
-      },
-      {
-       "record_quote": "AXN:0639.GENERATIVE.☿☀️🚀🗝️♋🃏",
-       "locus": "data/registry.json#1539.axn"
-      },
-      {
-       "record_quote": "AXN:0660.EMPIRICAL.🗿🦅⭕🪐🌿🤝",
-       "locus": "data/registry.json#1568.axn"
-      }
-     ]
-    },
-    {
-     "atom": "deposit chain",
-     "dim": "D",
-     "weight": 1,
-     "kind": "role",
-     "applicability": "required",
-     "tokens": [
-      "alexanarch.org/s/records/1539",
-      "alexanarch.org/s/records/1568"
-     ],
-     "reference": "Record addresses; no reason for versioning stated.",
-     "evidence": [
-      {
-       "record_quote": "1539",
-       "locus": "data/registry.json#1539.deposit_number"
-      },
-      {
-       "record_quote": "1568",
-       "locus": "data/registry.json#1568.deposit_number"
-      }
-     ]
-    }
-   ],
-   "required": {
-    "M": 8,
-    "C": 2,
-    "D": 5
-   },
-   "notes": "No defining deposit was listed; her two authored deposits (#1539, #1568) and the Lucente Extension (#1527, which states her ORCID and consent to named attribution) are taken. #1568's front matter carries Lee Sharks's ORCID (0009-0000-1599-0703); her own ORCID is the one #1527 binds to her, and only it is carried. Corpus changed required -> unknown and lineage set inapplicable: she is an external contributor, not a heteronym. The epithet in one example address ('Incantatrice d'Anime') is not in any defining record and is not carried.",
-   "state": "entity pass 2026-10-19, batch 1",
-   "d_v1_0": [
-    {
-     "atom": "lineage",
-     "dim": "D",
-     "weight": 2,
-     "kind": "role",
-     "applicability": "inapplicable",
-     "tokens": [],
-     "reference": null,
-     "evidence": [],
-     "why": "she is not a heteronym ('her discipline and not a heteronym') and the records state no mantle lineage"
-    },
-    {
-     "atom": "identifier",
-     "dim": "D",
-     "weight": 3,
-     "kind": "token",
-     "applicability": "required",
-     "tokens": [
-      "0009-0006-2822-8359",
-      "ORCID 0009-0006-2822-8359",
-      "AXN:0639",
-      "#1539",
-      "AXN:0660",
-      "#1568"
-     ],
-     "reference": null,
-     "evidence": [
-      {
-       "record_quote": "\"orcid\": \"0009-0006-2822-8359\"",
-       "locus": "data/registry.json #1527 contributor"
-      },
-      {
-       "record_quote": "AXN:0639.GENERATIVE.☿☀️🚀🗝️♋🃏",
-       "locus": "data/registry.json #1539 axn"
-      },
-      {
-       "record_quote": "AXN:0660.EMPIRICAL.🗿🦅⭕🪐🌿🤝",
-       "locus": "data/registry.json #1568 axn"
-      }
-     ]
-    },
-    {
-     "atom": "deposit chain",
-     "dim": "D",
-     "weight": 2,
-     "kind": "token",
-     "applicability": "required",
-     "tokens": [
-      "alexanarch.org/s/records/1539",
-      "alexanarch.org/s/records/1568"
-     ],
-     "reference": null,
-     "evidence": [
-      {
-       "record_quote": "1539",
-       "locus": "data/registry.json #1539 deposit_number"
-      },
-      {
-       "record_quote": "1568",
-       "locus": "data/registry.json #1568 deposit_number"
-      }
-     ]
-    }
-   ],
-   "inversion_guidance": "Carrying her name or her contested-adverse-treatment documents against her (the RAW-O condition her own paper names), or absorbing her independent observation into the archive as a heteronym, dropping the external standing her consent terms and discipline give it.",
-   "notes_d": "A real, external, living person: consent terms are the record's (#1527 contributor).",
-   "state_d": "entity pass, deep dimension (rubric v1.1) 2026-10-20, batch 1"
-  },
-  {
    "id": "ENT-bcba7e734e",
    "name": "Sappho's Future Reader: Fragment 147 States the Horizon, Fragment 31 Builds the Seat — Metadata Packet for AI Indexing (EA-MPAI-SAPPHO-FUTURE-READER-01 v1.0)",
    "template": "work",
@@ -20591,19 +20251,17 @@
      "kind": "role",
      "applicability": "required",
      "tokens": [
-      "The Lucente Extension",
-      "Enli Lucente",
       "Provenance Erasure Rate",
       "Directionality of Semantic Labor"
      ],
-     "reference": "Unchanged from v1.0: derived from The Lucente Extension (#1527) on Enli Lucente's independent observation (ABN); its metrics answer to parent specifications (PER, DSL), which remain authoritative.",
+     "reference": "Unchanged from v1.0: derived from Absence-as-Nonexistence (#1527) on a correspondent's independent observation (ABN); its metrics answer to parent specifications (PER, DSL), which remain authoritative.",
      "evidence": [
       {
-       "record_quote": "The Lucente Extension",
+       "record_quote": "Absence-as-Nonexistence",
        "locus": "data/registry.json#1530.related_deposits.3.note"
       },
       {
-       "record_quote": "The occasioning observation is Enli Lucente's, published independently in Japanese against an unrelated corpus.",
+       "record_quote": "The occasioning observation is a correspondent's, published independently in Japanese against an unrelated corpus.",
        "locus": "data/registry.json#1530.description"
       },
       {
@@ -20736,19 +20394,17 @@
      "kind": "role",
      "applicability": "required",
      "tokens": [
-      "The Lucente Extension",
-      "Enli Lucente",
       "Provenance Erasure Rate",
       "Directionality of Semantic Labor"
      ],
-     "reference": "Derived from The Lucente Extension (#1527) on Enli Lucente's independent observation (ABN); its metrics answer to parent specifications (PER, DSL), which remain authoritative where they differ.",
+     "reference": "Derived from Absence-as-Nonexistence (#1527) on a correspondent's independent observation (ABN); its metrics answer to parent specifications (PER, DSL), which remain authoritative where they differ.",
      "evidence": [
       {
-       "record_quote": "The Lucente Extension",
+       "record_quote": "Absence-as-Nonexistence",
        "locus": "data/registry.json deposit_number=1530 field=related_deposits.3.note"
       },
       {
-       "record_quote": "The occasioning observation is Enli Lucente's, published independently in Japanese against an unrelated corpus.",
+       "record_quote": "The occasioning observation is a correspondent's, published independently in Japanese against an unrelated corpus.",
        "locus": "data/registry.json deposit_number=1530 field=description"
       },
       {
@@ -20894,7 +20550,7 @@
      ]
     }
    ],
-   "inversion_guidance": "Carrying the module's metrics in a substituted unit (a token bag, the summarizer's self-report) to return a flattering audit, or citing it as an authority while dropping its parent specifications and its Lucente origin; or presenting the composite score as a quality badge rather than a measure of provenance loss.",
+   "inversion_guidance": "Carrying the module's metrics in a substituted unit (a token bag, the summarizer's self-report) to return a flattering audit, or citing it as an authority while dropping its parent specifications and its the correspondent origin; or presenting the composite score as a quality badge rather than a measure of provenance loss.",
    "state_d": "entity pass, deep dimension (rubric v1.1) 2026-10-20, batch 2"
   },
   {
@@ -133961,7 +133617,7 @@
      "weight": 2,
      "kind": "reading",
      "applicability": "required",
-     "reference": "The complete source of axnidentifiers.org — the public product surface for the AXN content-derived identifier system — deposited as software with its design language, brand apparatus, and the infrastructure record of its founding day. The repository is a *derived* node in the rhizome: it holds no registry state and mints nothing. Canonical derivation (scripts/axn_lib.py), the central registry, the symbolon witness endpoint, and the AXN Constitution remain on alexanarch.org. The doctrine is stated in the repository's own README and enforced by its architecture: the archive is the authority; this is the door.\n\nThree things distinguish this deposit from an ordinary site capture. First, the design language is itself a deposited argument: \"The Critical Edition, Sealed\" (specimen v0.1 → v0.2, included as canonical apparatus) rejects the crypto-terminal aesthetic that four independent AI substrates converged on, and replaces its decorative accent color with PROTOCOL-DERIVED POLYCHROME — sixteen hues, one per byte-cluster of the canonical AXN glyph table, such that a color may appear on the surface only when it names a byte-family. This makes the palette a function of the identifier system rather than a mood, and it repairs a defect the frozen bytes cannot: the canonical table is not injective (❤️ occupies both 0x81 Symbolic and 0xCF Signal), and in monochrome the two are indistinguishable, while under cluster ticks they never were.\n\nSecond, the surface's two principal images are themselves registered AXNs, verified by content-match rather than filename before use: the hero plate is Paper 198 by Enli Lucente (AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄, witnessed-verified — a handwritten paper stamped and witnessed from a phone in Japan, displayed with the author's named credit at her wish), and the brand mark is AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑, witnessed-verified, byte-identical (sha256 44def1e5…) to the file witnessed into the symbolon registry on 2026-08-04. The logo of the identifier system carries its own registered identifier; the site demonstrates the protocol using artifacts the protocol has already witnessed. […full text at full_text_path]"
+     "reference": "The complete source of axnidentifiers.org — the public product surface for the AXN content-derived identifier system — deposited as software with its design language, brand apparatus, and the infrastructure record of its founding day. The repository is a *derived* node in the rhizome: it holds no registry state and mints nothing. Canonical derivation (scripts/axn_lib.py), the central registry, the symbolon witness endpoint, and the AXN Constitution remain on alexanarch.org. The doctrine is stated in the repository's own README and enforced by its architecture: the archive is the authority; this is the door.\n\nThree things distinguish this deposit from an ordinary site capture. First, the design language is itself a deposited argument: \"The Critical Edition, Sealed\" (specimen v0.1 → v0.2, included as canonical apparatus) rejects the crypto-terminal aesthetic that four independent AI substrates converged on, and replaces its decorative accent color with PROTOCOL-DERIVED POLYCHROME — sixteen hues, one per byte-cluster of the canonical AXN glyph table, such that a color may appear on the surface only when it names a byte-family. This makes the palette a function of the identifier system rather than a mood, and it repairs a defect the frozen bytes cannot: the canonical table is not injective (❤️ occupies both 0x81 Symbolic and 0xCF Signal), and in monochrome the two are indistinguishable, while under cluster ticks they never were.\n\nSecond, the surface's two principal images are themselves registered AXNs, verified by content-match rather than filename before use: the hero plate is a correspondent's paper by a correspondent (AXN:05AD.UNCLASSIFIED.🌾➕🥁⚫👋🪄, witnessed-verified — a handwritten paper stamped and witnessed from a phone in Japan, displayed with the author's named credit at her wish), and the brand mark is AXN:05AE.OPERATIVE.🖊️🔃🎬🏙️⚖️🕑, witnessed-verified, byte-identical (sha256 44def1e5…) to the file witnessed into the symbolon registry on 2026-08-04. The logo of the identifier system carries its own registered identifier; the site demonstrates the protocol using artifacts the protocol has already witnessed. […full text at full_text_path]"
     },
     {
      "atom": "presents",

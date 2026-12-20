@@ -61,6 +61,6 @@ Weakened only if the referenced commits/deposits/files do not exist at the refer
 
 ### Standing session rules reaffirmed
 
-No-Double-Draw; body-as-source-of-truth; anchor in the archive (now enforced in code, not just practice); private correspondence never deposited (Enli materials: consent-gated, private layer; Papers 193/194 public on her Notion but CHA use still gated on her word); no kill-timeouts around registry writers; witness-gap corollary.
+No-Double-Draw; body-as-source-of-truth; anchor in the archive (now enforced in code, not just practice); private correspondence never deposited (the correspondent materials: consent-gated, private layer; Papers 193/194 public on her Notion but CHA use still gated on her word); no kill-timeouts around registry writers; witness-gap corollary.
 
 ∮ = 3

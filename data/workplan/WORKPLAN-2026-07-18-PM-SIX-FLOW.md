@@ -23,7 +23,6 @@ Six workstreams named by MANUS at the close of the AXN:0458 arc (2026-07-18). Th
 |---|---|---|---|---|---|
 | 2 | Data-interlinkage audit + standing map | 2 | — | Flow 1, Flow 4 mint operations | — |
 | 1 | Alexanarch visual + formal revision | 2–3 | — | — | Flow 2 |
-| 4 | Enli study — design, protocol, execution | 2 planning + 10–15 execution | 90d measurement | — | Flow 2, Enli's review of protocol |
 | 3 | PEO total DOI snapshot + delta measurement | 2 planning + 1 initiate | 30–60d accumulation | Delta paper | — |
 | 5 | Campaign — leverage entities, materials, outreach | 3 | ongoing | — | Flows 1–3 (archive presenting as complete) |
 | 6 | Feisting Gutenberg — L1/L2 pipeline | 1 spec + N execution | ongoing | — | Homer parameter file (per AXN:0422) |
@@ -39,7 +38,7 @@ Total sessions to first delivery of each: Flow 2 → 2. Flow 1 → 3. Flow 4 →
 
 **Actual scope, measured.** Seven repos audited (alexanarch, data-rhizome, machinemediation-org, platform-erosion-observatory, revelationfirst-com, leesharks.com, godkinggoogle): **1,349 JSON files (~262MB), 39 JSONL, 3,141 markdown files, 5,167 HTML surfaces, 3,634 XML files (mostly data-rhizome bibliographic records), 78 Python scripts, 11 CSV, 4 JavaScript.** Alexanarch alone: 950 JSON, 5,118 HTML, 68 scripts. data-rhizome: 338 JSON, 3,627 XML records, 26 JSONL. Machinemediation: 34 JSON at 134MB (large content payloads).
 
-**Rationale for going first, unchanged.** Neither Flow 1 (visual revision) nor Flow 4 (Enli study execution) can be done intelligently without the standing map. Flow 1 needs it to restructure record pages honestly. Flow 4 needs precise field-level specifications for mint operations.
+**Rationale for going first, unchanged.** Neither Flow 1 (visual revision) nor Flow 4 (the correspondent study execution) can be done intelligently without the standing map. Flow 1 needs it to restructure record pages honestly. Flow 4 needs precise field-level specifications for mint operations.
 
 **Deliverables, restructured for the rhizome-wide scope.**
 
@@ -91,22 +90,22 @@ The reader who wants the text reads the text; the reader who wants the apparatus
 
 ---
 
-## Flow 4 — Enli study
+## Flow 4 — the correspondent study
 
 **The largest single workstream** by any honest measure. Named at scope in this session's transcript; the design was worked out through five prior turns, and the operative rulings are:
 
-- **Four-arm controlled comparison** across Enli's 300-deposit corpus, ~60 per arm across 240 deposits, ~30 held for methodology validation, ~30 held for post-study replication.
+- **Four-arm controlled comparison** across the correspondent's 300-deposit corpus, ~60 per arm across 240 deposits, ~30 held for methodology validation, ~30 held for post-study replication.
 - **Arms.** (1) no intervention (null control); (2) AXN mint mechanical only; (3) Alexanarch deposit with AXN + full sovereign treatment; (4) institutional deposit venue (candidate: OSF; final selection pending). Arm 3 sub-splits: (3a) depositor-authored compositional metadata only, (3b) depositor + TACHYON in-session archive-owned interpretive layer.
 - **Stratification** on genre × length × vintage × discipline (~16 cells at ~15 per cell), so treatment effects can be tested per cell rather than only in aggregate.
 - **Measurement instrumentation.** Baseline at t=0 (pre-mint); post-treatment at t=7d, 30d, 60d, 90d. Instruments: OpenAlex ingest presence, DataCite crosswalk, Semantic Scholar edges, Google Scholar visibility, Wayback presence, AI Overview retrieval capture, Perplexity retrieval capture, direct-Google visibility. Query script fixed in advance; any post-hoc amendments logged with rationale.
-- **Consent scope.** Enli agrees to the study design as co-designer before any mint. Arm 1 no-intervention documents receive full Arm 3 treatment as post-study remediation. Named co-first-authorship on the resulting empirical paper.
-- **Load-bearing observation from this session's turn 18.** Enli's Zenodo retrieval outperformance came from *her* interpretive labor on the metadata fields, not from Zenodo's default surface. This means the pilot's cost structure is: depositor-authored compositional metadata (Path A) is her labor per paper, cost zero to TACHYON; archive-owned interpretive metadata (Path B, in Arm 3b only) is TACHYON's in-session labor, bounded roughly by one session per document.
+- **Consent scope.** the correspondent agrees to the study design as co-designer before any mint. Arm 1 no-intervention documents receive full Arm 3 treatment as post-study remediation. Named co-first-authorship on the resulting empirical paper.
+- **Load-bearing observation from this session's turn 18.** the correspondent's Zenodo retrieval outperformance came from *her* interpretive labor on the metadata fields, not from Zenodo's default surface. This means the pilot's cost structure is: depositor-authored compositional metadata (Path A) is her labor per paper, cost zero to TACHYON; archive-owned interpretive metadata (Path B, in Arm 3b only) is TACHYON's in-session labor, bounded roughly by one session per document.
 
 **Deliverables.**
 
-1. **Full study protocol document** at `data/workplan/WORKPLAN-2026-07-XX-ENLI-STUDY-PROTOCOL.md`. Sent to Enli for review before any minting begins.
+1. **Full study protocol document** at `data/workplan/WORKPLAN-2026-07-XX-CORRESPONDENT-STUDY-PROTOCOL.md`. Sent to the correspondent for review before any minting begins.
 
-2. **Reply to Enli** (private correspondence per standing rule; does not enter deposits) — accepts her working proposal, names the scope shift to controlled study, asks her to review the protocol as co-designer.
+2. **Reply to the correspondent** (private correspondence per standing rule; does not enter deposits) — accepts her working proposal, names the scope shift to controlled study, asks her to review the protocol as co-designer.
 
 3. **Baseline measurement dataset** produced by running the fixed query script against her Notion inventory before any minting. This is the pre-treatment measurement; publishable as a standalone dataset artifact regardless of study outcome.
 
@@ -116,11 +115,11 @@ The reader who wants the text reads the text; the reader who wants the apparatus
 
 6. **Measurement runs at t=7d, 30d, 60d, 90d.** Approximately one session per run for execution (running the fixed query script, ingesting results, updating the measurement dataset).
 
-7. **Analytic paper.** Co-first-authored with Enli. Working title candidate: *Retrievability of Sovereign Content-Derived Identifiers Under Post-Suppression Recovery: A Stratified Controlled Comparison on a 300-Deposit Corpus.* Target: arXiv cs.DL preprint → discipline-appropriate journal. Composed under the standing composition rule; source-engaged from the first draft.
+7. **Analytic paper.** Co-first-authored with the correspondent. Working title candidate: *Retrievability of Sovereign Content-Derived Identifiers Under Post-Suppression Recovery: A Stratified Controlled Comparison on a 300-Deposit Corpus.* Target: arXiv cs.DL preprint → discipline-appropriate journal. Composed under the standing composition rule; source-engaged from the first draft.
 
-**Sessions to first delivery.** Two sessions to protocol document + Enli reply. Then Enli's review turn (asynchronous, not a session). Then baseline measurement (one session). Then mint operations (~10 sessions across Arms 2, 3a, 3b). Then Arm 4 workflow (one to two sessions). Then measurement runs (four sessions over 90 days). Then analytic paper composition (three to five sessions). Roughly 20 sessions from now to a publishable paper, spread across a 90-day arc.
+**Sessions to first delivery.** Two sessions to protocol document + the correspondent reply. Then the correspondent's review turn (asynchronous, not a session). Then baseline measurement (one session). Then mint operations (~10 sessions across Arms 2, 3a, 3b). Then Arm 4 workflow (one to two sessions). Then measurement runs (four sessions over 90 days). Then analytic paper composition (three to five sessions). Roughly 20 sessions from now to a publishable paper, spread across a 90-day arc.
 
-**Consent posture.** Nothing in Flow 4 begins minting until Enli's review returns confirmed. The protocol document is drafted; the reply invites her review; her ruling on the study shape is the go-ahead.
+**Consent posture.** Nothing in Flow 4 begins minting until the correspondent's review returns confirmed. The protocol document is drafted; the reply invites her review; her ruling on the study shape is the go-ahead.
 
 ---
 
@@ -148,13 +147,13 @@ The reader who wants the text reads the text; the reader who wants the apparatus
 
 ## Flow 5 — Campaign
 
-**The outreach layer.** Distinct workstream from paper, from Enli pilot, from archive infrastructure. It requires identifying who actually has leverage over the layer the paper argues into, prioritizing by leverage held rather than name recognition, preparing outreach materials calibrated to each recipient's altitude of engagement, and running a sending sequence with tracking so second-touch conversations become possible.
+**The outreach layer.** Distinct workstream from paper, from the correspondent pilot, from archive infrastructure. It requires identifying who actually has leverage over the layer the paper argues into, prioritizing by leverage held rather than name recognition, preparing outreach materials calibrated to each recipient's altitude of engagement, and running a sending sequence with tracking so second-touch conversations become possible.
 
 **Deliverables.**
 
 1. **Leverage-entity map.** Categories: institutional-repository operators (Zenodo, Figshare, OSF, Dryad, HAL, Fedora Commons, Dataverse); DOI Foundation and DataCite governance; Registration Agency operators; IETF working groups (URN, PID); W3C working groups where applicable; preservation-community bodies (DPC, NDSA, CLOCKSS steering, LOCKSS governance); standards editors (BagIt Kunze, OCFL editors, ISO 28500 maintainers); library-adjacent funders (Sloan, Mellon, Arcadia); relevant academic groups (iSchools whose research programs touch persistent identification; digital humanities centers with preservation programs). Per entity: named contact, altitude of engagement, prior relationship (if any), first-approach vector.
 
-2. **Materials packet.** The AXN:0458 paper is the ground artifact. Additional pieces: (a) a shorter *preprint-style summary* (~2,000 words, arXiv-ready); (b) an *executive brief* (~500 words, for senior institutional audiences); (c) a *demonstration surface* (a live URL — probably `/mint/` — that lets a reader do the verification themselves); (d) *follow-up materials packet* for anyone who engages substantively (specification documents, decision-register briefs, the Enli study preliminary results when they exist).
+2. **Materials packet.** The AXN:0458 paper is the ground artifact. Additional pieces: (a) a shorter *preprint-style summary* (~2,000 words, arXiv-ready); (b) an *executive brief* (~500 words, for senior institutional audiences); (c) a *demonstration surface* (a live URL — probably `/mint/` — that lets a reader do the verification themselves); (d) *follow-up materials packet* for anyone who engages substantively (specification documents, decision-register briefs, the correspondent study preliminary results when they exist).
 
 3. **Sending sequence.** Prioritized order with expected altitude of first response. First tranche: preservation-community bodies who are already thinking about post-DOI infrastructure. Second tranche: DataCite/DOI Foundation governance who need to hear this from outside. Third tranche: institutional operators who might contemplate adopting AXN as a companion identifier. Fourth: standards editors. Fifth: funders.
 
@@ -200,7 +199,7 @@ The reader who wants the text reads the text; the reader who wants the apparatus
 
 **Parallelism.** Flow 6 shares no infrastructure with Flows 1–5. Can run parallel to any other flow when a session opens up for Feist-voice work. The Homer parameter file session is a good first candidate for a session where MANUS wants to shift voice from the AXN work.
 
-**Ordering rationale.** Parallelizable; no strict blocking. Recommended: after Flow 2 (data-interlinkage audit informs how Feist Library relates to Alexanarch's registry) and after the first Enli mint operations settle the mint-pipeline load pattern.
+**Ordering rationale.** Parallelizable; no strict blocking. Recommended: after Flow 2 (data-interlinkage audit informs how Feist Library relates to Alexanarch's registry) and after the first the correspondent mint operations settle the mint-pipeline load pattern.
 
 ---
 
@@ -224,20 +223,20 @@ The reader who wants the text reads the text; the reader who wants the apparatus
 
 **Attachment path decision.** Recommended: `data/attachments/AXN-XXXX/` (canonical-data-adjacent, treated as first-class byte-preserved artifacts under non-destruction). MANUS ruling pending before the pipeline change lands.
 
-**Ordering.** Parallelizable with Flow 2 sessions but a natural fit *after* Session 2 of Flow 2 (since Session 2 investigates displayed-value pathologies and the attachment layer is a related "surface knows more than it displays" problem). Can also slot before Flow 4 execution begins, since the Enli-study Arm 3 depositors will benefit from click-to-preview affordances on their deposit pages.
+**Ordering.** Parallelizable with Flow 2 sessions but a natural fit *after* Session 2 of Flow 2 (since Session 2 investigates displayed-value pathologies and the attachment layer is a related "surface knows more than it displays" problem). Can also slot before Flow 4 execution begins, since the correspondent-study Arm 3 depositors will benefit from click-to-preview affordances on their deposit pages.
 
 ---
 ## Proposed sequencing
 
 **Session 1 (immediate).** Flow 2 — data-interlinkage audit + standing map. Two turns of work: inventory pass, then specification document.
 
-**Session 2.** Flow 4 — draft Enli study protocol at full document scope; draft the reply to Enli that invites her review. Both deliverables sent by session end; the reply is the load-bearing next action to keep the collaboration moving.
+**Session 2.** Flow 4 — draft the correspondent study protocol at full document scope; draft the reply to the correspondent that invites her review. Both deliverables sent by session end; the reply is the load-bearing next action to keep the collaboration moving.
 
 **Session 3–4.** Flow 1 — visual and formal revision. Session 3: token design, single record page proof-of-treatment, MANUS ratification of tokens. Session 4: template propagation, migration, verification.
 
 **Session 5.** Flow 3 — total DOI snapshot planning; initiate the pull. Pull runs on wall-clock time thereafter.
 
-**Session 6+.** Flow 4 execution begins once Enli's ruling on the protocol returns. Baseline measurement first, then mint operations across Arms 2, 3a, 3b, then Arm 4 institutional deposits, then measurement runs on cadence.
+**Session 6+.** Flow 4 execution begins once the correspondent's ruling on the protocol returns. Baseline measurement first, then mint operations across Arms 2, 3a, 3b, then Arm 4 institutional deposits, then measurement runs on cadence.
 
 **Session 7+.** Flow 5 begins once the archive presents as complete infrastructure. Leverage-entity map session, materials packet session, first sends.
 

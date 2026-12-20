@@ -103,7 +103,7 @@ def build():
     the Hugging Face dataset, the API), and the footer (blog · Academia.edu · Google Scholar
     · ORCID) — in the class-based markup chosen on 2026-08-21 (links take each site's own
     colour). The older inline-styled block and the hand-held Allied Sites sections that
-    followed it on fleet sites (stale Enli form; doubled headers seen on lagrange, vpcor,
+    followed it on fleet sites (stale the correspondent form; doubled headers seen on lagrange, vpcor,
     watergiraffe, restoredacademy 2026-09-07) are replaced by apply()."""
     fj = json.loads((ROOT / 'data/api/fleet.json').read_text())
     # OAI figure (2026-09-28): was typed as '1,400+' and stayed there while the endpoint grew to

@@ -7,9 +7,9 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Instrument specification — module version
 license: CC-BY-SA-4.0
-substrate: "The originating observation is Enli Lucente's, published independently as Paper 208 on 2026-08-20, named with her standing consent, ORCID 0009-0006-2822-8359. The formalization and instrument specification are the author's. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw.\n\n### Version Series\n\nSERIES-SELF-AUDIT-MODULE · 4"
+substrate: "The originating observation is a correspondent's, published independently as a correspondent's paper on 2026-08-20, named with her standing consent,. The formalization and instrument specification are the author's. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw.\n\n### Version Series\n\nSERIES-SELF-AUDIT-MODULE · 4"
 version: v3.2
-related_ids: "https://www.alexanarch.org/s/records/817/ (v3.1, the family module, superseded here); https://www.alexanarch.org/s/records/156/ (v3.0); https://www.alexanarch.org/s/records/780/ (v2); https://www.alexanarch.org/s/records/1527/ (The Lucente Extension, the full specification these additions are drawn from); https://www.alexanarch.org/s/records/1528/ (Four Interfaces map)"
+related_ids: "https://www.alexanarch.org/s/records/817/ (v3.1, the family module, superseded here); https://www.alexanarch.org/s/records/156/ (v3.0); https://www.alexanarch.org/s/records/780/ (v2); https://www.alexanarch.org/s/records/1527/ (Absence-as-Nonexistence, the full specification these additions are drawn from); https://www.alexanarch.org/s/records/1528/ (Four Interfaces map)"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
@@ -45,7 +45,7 @@ Designator: EA-SPXI-SELFAUDIT-01 v3.2 · CC BY-SA 4.0
 
 **Added.** A level *below* the family, and a method that crosses all levels.
 
-The occasioning observation is not this programme's. **Enli Lucente, working in Japanese against an unrelated corpus and without access to this vocabulary, reported that a composition layer always fills a blank** — and that where it cannot reach the content, *the object is answered as though it does not exist* (Paper 208, 2026-08-20). **That event occurs before any metric in v3.0 or v3.1 has an object to score.** PER measures what a composition retained of an engaged source; where the composition has denied the source's existence, there is no engaged source and PER is undefined at the existence-claim layer.
+The occasioning observation is not this programme's. **a correspondent, working in Japanese against an unrelated corpus and without access to this vocabulary, reported that a composition layer always fills a blank** — and that where it cannot reach the content, *the object is answered as though it does not exist* (a correspondent's paper, 2026-08-20). **That event occurs before any metric in v3.0 or v3.1 has an object to score.** PER measures what a composition retained of an engaged source; where the composition has denied the source's existence, there is no engaged source and PER is undefined at the existence-claim layer.
 
 Therefore:
 
@@ -254,10 +254,10 @@ language, against one corpus. **n = 1 at the observer level.**
 
 ## References
 
-Lucente, Enli. *Paper 208 —「AI検索による出力的欠点」*, 2026-08-20. The originating
-observation. ORCID 0009-0006-2822-8359.
+A correspondent. *a correspondent's paper*, 2026-08-20. The originating
+observation..
 
-Sharks, Lee. *The Lucente Extension: Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral.* Deposit #1527, AXN:062C.EMPIRICAL. The full specification these additions are drawn from.
+Sharks, Lee. *Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral.* Deposit #1527, AXN:062C.EMPIRICAL. The full specification these additions are drawn from.
 
 Sharks, Lee. *Self-Audit Module for Public Summarizers (v3.1) — The Family Module.* Deposit #817, AXN:032A.EMPIRICAL. Authoritative for all family-level definitions.
 

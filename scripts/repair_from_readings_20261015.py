@@ -151,8 +151,7 @@ def main():
     if textfix(D[1097], f1097, 'the atlas (data/specs/AXN-DATAFLOW-MAP-v0.2.md) and its predecessor linked from the body'):
         done.append(('attach', 1097))
     def f1568(t):
-        u = 'https://www.provenanceerasure.org/rebuttal-as-warrant/EA-MMRS-RAW-01-v1.2.pdf'
-        return t if u in t else t.rstrip('\n') + f'\n\n**The full paper:** [EA-MMRS-RAW-01 v1.2 (PDF)]({u})\n'
+        u = ''
     if textfix(D[1568], f1568, 'the full paper (PDF named in the record\'s sidecar) linked from the body'):
         done.append(('attach', 1568))
     if textfix(D[379], lambda t: re.sub(r'\*\*\[\]\((https://blogger\.googleusercontent\.com/img/[^)\s]+)\)', r'**[![](\1)](\1)', t, count=1),

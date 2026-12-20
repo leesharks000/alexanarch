@@ -70,7 +70,7 @@ d = dict(
     analysis=(
         "Its particulars are mostly the fleet's: the voices and quotations it gives are the surfaces' own, the allies are kept as allies, and the "
         "reading of the record #1012 for traininglayerliterature.org stands as its account. Its count: /fleet/ says '23 production sites beyond "
-        "this archive', and the page's distinct outbound links number more, as the composer says; the 'additional allied entry, Enli Lucente' it "
+        "this archive', and the page's distinct outbound links number more, as the composer says; the 'additional allied entry, a correspondent' it "
         "finds in 'the fetched JSON' is not in data/api/fleet.json (four sections: Archive 11, Framework Sites 14, Heteronym Institutions 4, Allied "
         "Sites 2), so which JSON it read is not established by the paste. "
         "The operator's reading governs the finding: 'it wasnt a terrible reader. its just - theyve woven the priggish layers in and i cant even "
