@@ -31,6 +31,10 @@ from huggingface_hub import HfApi
 import requests
 api = HfApi(token=os.environ["HF_TOKEN"])
 api.create_repo(HF_REPO, repo_type="dataset", private=True, exist_ok=True)
+# Bundles and release assets are binary; the Hub refuses binary files outside LFS/Xet unless .gitattributes routes them there.
+api.upload_file(path_or_fileobj=("*.bundle filter=lfs diff=lfs merge=lfs -text\n"
+                                 "repos/*/releases/** filter=lfs diff=lfs merge=lfs -text\n").encode(),
+                path_in_repo=".gitattributes", repo_id=HF_REPO, repo_type="dataset", commit_message="route bundles and release assets to Xet")
 
 
 def gh(path, token=API_TOKEN):
