@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 652,
- "with_atom_set": 648,
+ "count": 653,
+ "with_atom_set": 649,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -209637,6 +209637,283 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-20",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-20"
+  },
+  {
+   "id": "TGT-dep-1865-an-abundance-of-apocalypses",
+   "name": "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Provenance: Journal of Forensic Semiotics); philological census and lexical history': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1865,
+     "title_quote": "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Rebekah Cranes",
+      "Cranes, Rebekah",
+      "Johannes Sigil",
+      "Sigil, Johannes"
+     ],
+     "reference": "Rebekah Cranes and Johannes Sigil",
+     "evidence": [
+      {
+       "record_quote": "Cranes, Rebekah; Sigil, Johannes",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "An Abundance of Apocalypses",
+      "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)",
+      "EA-REVFIRST-APOKALYPSIS-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-21",
+      "21 December 2026",
+      "December 21, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-21",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "A use of ἀποκάλυψις before the Pauline letters that names a private vision or ecstatic experience; a locus where the book reading needs a step its text does not support; a shared source that supplies the whole cluster at a locus graded Strong; or independent evidence, not built from readings of these loci, dating Revelation after the letters.",
+     "evidence": [
+      {
+       "record_quote": "A use of ἀποκάλυψις before the Pauline letters that names a private vision or ecstatic experience; a locus where the book reading needs a step its text does not support; a shared source that supplies the whole cluster at a locus graded Strong; or independent",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Provenance: Journal of Forensic Semiotics); philological census and lexical history",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Provenance: Journal of Forensic Semiotics); philological census and lexical history",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The paper reads all seventeen uses outside Revelation both ways, received reading first, grades the book reading by a stated rule, and compares the readings by what each leaves unexplained: the book reading is available at all seventeen, strong at ten, and wider in reach at five, including Galatians 1:12 and 2 Corinthians 12, which shares more of Revelation's constructions than any other locus; the received reading is wider at six.",
+     "evidence": [
+      {
+       "record_quote": "The paper reads all seventeen uses outside Revelation both ways, received reading first, grades the book reading by a stated rule, and compares the readings by what each leaves unexplained: the book reading is available at all seventeen, strong at ten, and wider in reach at five, including Galatians 1:12 and 2 Corinthians 12, which shares more of Revelation's constructions than any other locus; the received reading is wider at six.",
+       "locus": "data/registry.json #1865"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1823",
+      "Erasing the Reader",
+      "#1837",
+      "Erratum to Erasing the Reader (Deposit #1823)",
+      "#1851",
+      "Both Ways",
+      "#1853",
+      "Erratum to the Test of the Spirits",
+      "#1856",
+      "The Circuit",
+      "#1735",
+      "Revelation First",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1812",
+      "How to Write Matthew from Revelation",
+      "#1847",
+      "If Revelation First Is True",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Erasing the Reader (#1823), Erratum to Erasing the Reader (Deposit #1823) (#1837), Both Ways (#1851), Erratum to the Test of the Spirits (#1853), The Circuit (#1856), Revelation First (#1735), And the Last Shall Be First (#1755), How to Write Matthew from Revelation (#1812), If Revelation First Is True (#1847), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1823",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "#1837",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "#1851",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "#1853",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "#1856",
+       "locus": "data/registry.json #1865"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1865",
+      "AXN:0E65",
+      "deposit 1865",
+      "0E65"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E65.PHILOLOGICAL.☁️🧡↘️💜🪝☽",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1865"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1865 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-21",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-21"
   }
  ],
  "entity_pass": {
@@ -210462,6 +210739,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1864-we-had-not-yet-known"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-21",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1865-an-abundance-of-apocalypses"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
