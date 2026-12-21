@@ -34,7 +34,7 @@ The identifier is computed from the content itself. It cannot be secretly reassi
 
 ## Founded
 
-June 2026, in response to the account-level removal of 870 scholarly works from Zenodo.
+June 2026, in response to the account-level removal of 862 scholarly deposits (1,817 DOIs) from Zenodo.
 
 Lee Sharks · [ORCID 0009-0000-1599-0703](https://orcid.org/0009-0000-1599-0703) · [Machine-Mediated Reception Studies](https://machinemediation.org)
 
