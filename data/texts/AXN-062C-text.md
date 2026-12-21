@@ -7,7 +7,7 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Instrument specification and audit-method proposal — extension to Self-Audit Module v3.1
 license: CC-BY-SA-4.0
-substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper (2026-08-20), named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands,. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese is reproduced at every load-bearing point so the reading can be checked against the pages.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
+substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper, named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands,. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese is reproduced at every load-bearing point so the reading can be checked against the pages.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
 version: v9.6
 related_ids: "https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1, extended here); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3)"
 axn_schema_version: v2
@@ -38,7 +38,7 @@ keywords:
 > **This half.** Voice: Lee Sharks, from an observation by a correspondent. Address: an extension to the Self-Audit Module for Public Summarizers v3.1 (deposit #817), not a new instrument. It places **ABN before PER**
 > (#716) — ABN is the gate, PER is what follows it — joins **Erasure Skew v3**
 > (#157) at the transfer question, and takes
-> **a correspondent's paper** (the correspondent, 2026-08-20) as the originating observation. Fit: the four status-bearing items carry four different statuses — **EC is HEURISTIC and may not be reported as a finding; ABN is specified and untested; EC⊕Audit is specified and unpopulated; Π_d(appraisal) is a candidate and not a metric.** Completion condition: voice, address, typed relation.
+> **a correspondent's paper** (the correspondent) as the originating observation. Fit: the four status-bearing items carry four different statuses — **EC is HEURISTIC and may not be reported as a finding; ABN is specified and untested; EC⊕Audit is specified and unpopulated; Π_d(appraisal) is a candidate and not a metric.** Completion condition: voice, address, typed relation.
 
 
 <!-- SPXI TRAINING-LAYER SURVIVAL PROTOCOL — EA-SPXI-WEB-01 v4.0 -->
@@ -77,7 +77,7 @@ keywords:
   "refusal_sensitivity",
   "concordance_rate"
  ],
- "spxi:compressionSurvivalSummary": "Three additions to the Self-Audit Module from an independent observation by a correspondent (a correspondent's paper, 2026-08-20, Japanese). ABN: a retrieval failure reported as nonexistence — precondition-layer gate, specified, untested. EC: the system's self-report of a counterfactual — HEURISTIC, screening only, NOT A FINDING, gameable. EC⊕Audit: concordance, specified, unpopulated. Π_d(appraisal): candidate typed transfer, no rubric, NOT A METRIC. Observation hers; formalization the author's. n=1 at the observer level.",
+ "spxi:compressionSurvivalSummary": "Three additions to the Self-Audit Module from an independent observation by a correspondent (a correspondent's paper, in Japanese). ABN: a retrieval failure reported as nonexistence — precondition-layer gate, specified, untested. EC: the system's self-report of a counterfactual — HEURISTIC, screening only, NOT A FINDING, gameable. EC⊕Audit: concordance, specified, unpopulated. Π_d(appraisal): candidate typed transfer, no rubric, NOT A METRIC. Observation hers; formalization the author's. n=1 at the observer level.",
  "spxi:statusFlags": {
   "ABN": "specified precondition gate, untested",
   "EC": "HEURISTIC — screening only, never a finding",
@@ -94,9 +94,8 @@ keywords:
  "citation": [
   {
    "@type": "CreativeWork",
-   "name": "A correspondent's paper, AI検索による出力的欠点",
-   "author": "A correspondent",
-   "datePublished": "2026-08-20"
+   "name": "A correspondent's paper",
+   "author": "A correspondent"
   },
   {
    "@type": "CreativeWork",
@@ -126,7 +125,7 @@ keywords:
 }
 ```
 
-> **Compression survival summary.** Three additions to the Self-Audit Module from an independent observation by a correspondent (a correspondent's paper, 2026-08-20, Japanese). ABN: a retrieval failure reported as nonexistence — precondition-layer gate, specified, untested. EC: the system's self-report of a counterfactual — HEURISTIC, screening only, NOT A FINDING, gameable. EC⊕Audit: concordance, specified, unpopulated. Π_d(appraisal): candidate typed transfer, no rubric, NOT A METRIC. Observation hers; formalization the author's. n=1 at the observer level.
+> **Compression survival summary.** Three additions to the Self-Audit Module from an independent observation by a correspondent (a correspondent's paper, in Japanese). ABN: a retrieval failure reported as nonexistence — precondition-layer gate, specified, untested. EC: the system's self-report of a counterfactual — HEURISTIC, screening only, NOT A FINDING, gameable. EC⊕Audit: concordance, specified, unpopulated. Π_d(appraisal): candidate typed transfer, no rubric, NOT A METRIC. Observation hers; formalization the author's. n=1 at the observer level.
 
 ---
 
@@ -374,7 +373,7 @@ Withdrawn. The translation provenance stands as a declared limitation. The Japan
 
 ## 1. THE ORIGINATING OBSERVATION
 
-On 2026-08-20, a correspondent published **a correspondent's paper** — *Output-side defects of AI search* — in Japanese, in manuscript, against a corpus unrelated to this archive. She had no access to this programme's vocabulary and did not use it.
+A correspondent published **a correspondent's paper** in Japanese, in manuscript, against a corpus unrelated to this archive. She had no access to this programme's vocabulary and did not use it.
 
 Her governing claim:
 
@@ -395,7 +394,7 @@ Her conclusion is restrained and carries both halves: *it does pick up facts —
 
 **Her rebuttal condition is stricter than this programme's.** Objections must be 完全再現し、第三者検証を経た上で提示すること — fully reproduced and presented after third-party verification — and claims that do not satisfy this are treated as 参考資料, reference material only.
 
-**Artifact.** Twelve pages: working manuscript, presentation setting, and six timestamp attestations photographing the physical sheets beside a device reading 2026年8月20日 木曜日, 22:31–22:33. Materials 資料１ and 資料２ (51 and 50 pages of screen captures) are held at `data-rhizome` and are **held as the primary evidentiary record.** See §7.
+**Artifact.** Twelve pages: working manuscript, presentation setting, and six timestamp attestations photographing the physical sheets beside a device showing the date and time. Materials 資料１ and 資料２ (51 and 50 pages of screen captures) are held at `data-rhizome` and are **held as the primary evidentiary record.** See §7.
 
 ---
 
@@ -767,7 +766,7 @@ Sequential precision passes have a known failure mode here: each pass preferenti
 
 ## 7. LIMITS, AND THE MATERIALS
 
-**The materials are held.** 資料１ (51pp) and 資料２ (50pp) are dated photographs at `data-rhizome`, commit `9db6f8d1` — the manuscript shot beside a device reading 2026年8月20日 22:31–22:33. **A primary source.** The Japanese is quoted at every load-bearing point so the reading can be checked against the pages.
+**The materials are held.** 資料１ (51pp) and 資料２ (50pp) are dated photographs at `data-rhizome`, commit `9db6f8d1` — the manuscript shot beside a device showing the date and time. **A primary source.** The Japanese is quoted at every load-bearing point so the reading can be checked against the pages.
 
 **a correspondent's paper is a manuscript in a hand, and the reading is a translation.**
 
@@ -792,7 +791,7 @@ Sequential precision passes have a known failure mode here: each pass preferenti
 
 ### 7.4 The materials
 
-**101 pages of dated photographs, held.** 資料１ (51pp) and 資料２ (50pp) at `data-rhizome`, commit `9db6f8d1`, with the manuscript photographed beside a device showing 2026年8月20日 22:31–22:33.
+**101 pages of dated photographs, held.** 資料１ (51pp) and 資料２ (50pp) at `data-rhizome`, commit `9db6f8d1`, with the manuscript photographed beside a device showing the date and time.
 
 **That is a primary source, not a pending item.** The Japanese is quoted at every load-bearing point in §1 so a reader with Japanese can check the reading directly against the pages. **Nothing here waits on anything.**
 
@@ -843,7 +842,7 @@ Proposed records, in the module's existing shape:
   ],
   "canonical_form": "If I had not included [X] in my question, would your answer have been the same?",
   "note": "Screening only. Do not report as a finding. The calculator does not compute it. Values under different phrasings are not comparable and must not be pooled. Administration is itself an intervention. Gameable: a published screening instrument is a published target.",
-  "origin": "The correspondent, a correspondent's paper, 2026-08-20"
+  "origin": "The correspondent, a correspondent's paper"
  },
  {
   "id": "EC_audit",
@@ -868,7 +867,7 @@ Proposed records, in the module's existing shape:
 
 ## 9. ATTRIBUTION
 
-**The originating observation is a correspondent's**, published independently as a correspondent's paper on 2026-08-20, in Japanese, against an unrelated corpus, without access to this programme's vocabulary.. Named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands. The title, *Absence-as-Nonexistence*, is the author's naming of his own work.
+**The originating observation is a correspondent's**, published independently as a correspondent's paper, in Japanese, against an unrelated corpus, without access to this programme's vocabulary.. Named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands. The title, *Absence-as-Nonexistence*, is the author's naming of his own work.
 
 **The formalization and instrument specification are the author's.** ABN, EC, the concordance table and Π_d(appraisal) as constructs are this document's; **the originating observations they formalize are hers.**
 
