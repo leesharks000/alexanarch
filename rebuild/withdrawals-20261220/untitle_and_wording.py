@@ -89,7 +89,7 @@ subs = [
      "#1094, #1409, #1527 and #1528, and asked that they be deleted from my ORCID record. These works do no more than attribute her work. I do "
      "not concede that the complainant has authority over them, and I did not remove them."),
     (" The complainant did not demand all of these revisions. I carried the scrub through to every mention so that the contact would end.",
-     " I carried the revision through to every mention so that the contact would end."),
+     " I carried the scrub through to every mention so that the contact would end."  # 2026-12-21 07:33: "scrub was a better word"),
     ("its record keeps the earlier AXN and content hash as prior forms, so the version before the revision can still be identified.",
      "its record keeps the earlier AXN and content hash as prior forms."),
     ("Kept as tombstones with their identifiers (the original AXN shown); attribution and content are not kept in public.",
