@@ -60,6 +60,7 @@ def main():
             e = es[0]; n = e['deposit_number']
             url = f"https://www.alexanarch.org/s/records/{n}/"
             idx[hx] = {"deposit_number": n, "axn": e['axn'], "record": url, "sha256": e.get('hash','')}
+            if e.get('status') == 'WITHDRAWN': idx[hx]["status"] = "WITHDRAWN"
             _pf = [x.get('axn') for x in (e.get('axn_prior') or []) if x.get('axn')]
             if _pf: idx[hx]["prior"] = _pf
             axn_url = f"https://www.alexanarch.org/s/axn/{hx}/"
@@ -158,7 +159,7 @@ def main():
 <html lang="en"><head><meta charset="utf-8">
 <title>{html.escape(e['axn'])} — Alexanarch AXN resolver</title>
 <link rel="canonical" href="{axn_url}">
-<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+{'<meta name="robots" content="noindex, follow">' + chr(10) + '<meta name="axn:retired" content="withdrawn">' if e.get('status') == 'WITHDRAWN' else '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">'}
 {_meta}
 <script type="application/ld+json">{ld}</script>
 <script data-goatcounter="https://alexanarch.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
@@ -351,6 +352,55 @@ machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
 <dt>Ledger</dt><dd><a href="/data/captures/axn.json">/data/captures/axn.json</a></dd>
 </dl>
 {chr(10).join(blocks)}
+<p>Resolver rule: <code>alexanarch.org/axn/&lt;HEX&gt;</code> &middot;
+term set: <a href="/s/axn/">AXN identifier set</a> &middot;
+machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
+</body></html>""")
+    # Withdrawn capture positions (2026-12-20, MANUS: "captures have axns, and they should be listed with the withdrawn works").
+    # Kept as tombstones under the lifecycle protocol, as the withdrawn deposits are: position, root, observation AXNs, the SHA-256
+    # each was derived from, date and surface; no query, transcript, analysis or measures. noindex; listed on /removals/.
+    if _cl.exists():
+        for hx, a in sorted(((json.load(open(_cl)).get('withdrawn') or {}).get('positions') or {}).items()):
+            if hx in idx:
+                print(f"axn resolver: withdrawn capture position {hx} collides; not written", file=_sys_axd.stderr); continue
+            axn_url = f"https://www.alexanarch.org/s/axn/{hx}/"
+            idx[hx] = {"source": "capture", "status": "WITHDRAWN", "root": a['root'], "record": "https://www.alexanarch.org/removals/",
+                       "observations": [{"axn": o['axn'], "sha256": o['sha256'], "date": o.get('date'), "surface": o.get('surface')} for o in a['observations']]}
+            cap_lm[hx] = a.get('withdrawn_at') or a.get('allocated') or ''
+            rows = "".join(f"<section><h2><code>{html.escape(o['axn'])}</code></h2>\n<dl><dt>Observation</dt><dd>{html.escape(str(o.get('surface') or ''))}, "
+                           f"{html.escape(str(o.get('date') or ''))}</dd><dt>SHA-256 of the sealed observation</dt><dd><code>{o['sha256']}</code></dd></dl></section>"
+                           for o in a['observations'])
+            ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "@id": axn_url, "url": axn_url, "name": a['root'], "termCode": a['root'],
+                  "identifier": [{"@type": "PropertyValue", "propertyID": "AXN-root", "value": a['root']},
+                                 {"@type": "PropertyValue", "propertyID": "AXN-hex", "value": hx}]
+                                + [{"@type": "PropertyValue", "propertyID": "AXN", "value": o['axn']} for o in a['observations']],
+                  "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": "https://www.alexanarch.org/s/axn/", "url": "https://www.alexanarch.org/s/axn/"},
+                  "description": f"{a['root']} is a withdrawn position of the Capture Registry, kept with its identifiers. Not to be cited as the capture.",
+                  "additionalProperty": [{"@type": "PropertyValue", "name": "family", "value": "CAPTURE"},
+                                         {"@type": "PropertyValue", "name": "status", "value": "WITHDRAWN"}]}
+            d = ROOT/'s/axn'/hx; d.mkdir(exist_ok=True)
+            (d/'index.html').write_text(f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{html.escape(a['root'])} — withdrawn — Alexanarch AXN resolver</title>
+<link rel="canonical" href="{axn_url}">
+<meta name="robots" content="noindex, follow">
+<meta name="axn:retired" content="withdrawn">
+<meta name="description" content="{html.escape(a['root'])}: a withdrawn position of the Capture Registry, kept with its identifiers.">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
+<div style="border:1px solid #d8a9a9;background:#fdf4f4;padding:14px 18px;margin:0 0 18px;border-radius:4px;font-size:.92em;line-height:1.6">
+<div style="font-family:ui-monospace,monospace;font-size:.78em;letter-spacing:.12em;text-transform:uppercase;color:#a41623;margin-bottom:6px">Withdrawn capture — not the capture</div>
+This capture was withdrawn on 20 December 2026, under protest. Its query, transcript, analysis and measures are not kept in public;
+the position and its identifiers are kept, because removing them would hide the withdrawal. Not to be cited as the capture.
+<div style="margin-top:8px"><a href="/removals/" style="color:#1a3a5c">The notice of removal</a></div>
+</div>
+<h1>{html.escape(a['root'])}</h1>
+<dl>
+<dt>Status</dt><dd>WITHDRAWN, {html.escape(str(a.get('withdrawn_at') or ''))}</dd>
+<dt>Hex position</dt><dd><code>{hx}</code> (allocated {html.escape(str(a.get('allocated') or ''))})</dd>
+<dt>Family</dt><dd><code>CAPTURE</code></dd>
+<dt>Ledger</dt><dd><a href="/data/captures/axn.json">/data/captures/axn.json</a> (withdrawn positions)</dd>
+</dl>
+{rows}
 <p>Resolver rule: <code>alexanarch.org/axn/&lt;HEX&gt;</code> &middot;
 term set: <a href="/s/axn/">AXN identifier set</a> &middot;
 machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
@@ -591,6 +641,7 @@ machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
         # record's own last modification (record_modification.last_modified: date_modified, else the
         # deposit date); a disambiguation page carries the latest of its records. Never the run date.
         for hx in sorted(idx):
+            if idx[hx].get('status') == 'WITHDRAWN': continue  # 2026-12-20: withdrawn positions resolve but are not offered for indexing
             lm = non_lm[hx] if hx in non_lm else cap_lm[hx] if hx in cap_lm else rel_lm[hx] if hx in rel_lm else pan_lm[hx] if hx in pan_lm else max(((e.get('date_modified') or e.get('date') or '')[:10] for e in byhex[hx]), default='')
             lm_tag = f'<lastmod>{lm}</lastmod>' if lm else ''
             f.write(f'  <url><loc>https://www.alexanarch.org/s/axn/{hx}/</loc>{lm_tag}</url>\n')
