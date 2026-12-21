@@ -1,20 +1,25 @@
 ---
 deposit_number: 1865
 hex: 0E65
-title: "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)"
+title: "An Abundance of Apocalypses: The Noun ἀποκάλυψις and the Verb ἀποκαλύπτω in the New Testament and Beyond, Read as Possible References to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)"
 creator: Cranes, Rebekah; Sigil, Johannes
 orcid: 0009-0000-1599-0703
 date: 2026-12-21
 content_type: "Journal article (Provenance: Journal of Forensic Semiotics); philological census and lexical history"
 license: CC-BY-4.0
 substrate: "AI-assisted (substrate). Lee Sharks, writing as Rebekah Cranes and Johannes Sigil, gave the claim and the rulings, in session on 21 December 2026 with their times recorded: that every use of the noun in the New Testament can be read as a reference to the book, and that the 2 Corinthians 12 example is not forced (05:10–05:13); the extension of the scan to Smith's examples (05:27); that which reading is better is not a question of direction (06:33); the revised lexicon entry (06:38); reach for all loci (06:45); the orientation for newcomers (06:59); byline and venue (08:20). The prose was drafted in session by Claude (TACHYON; Claude Opus 5.5, Anthropic), and every count, quotation and section number was checked against the archive's seats by script. Six outside reviews of the working drafts (ChatGPT and DeepSeek, pasted by the author) were checked against the seats and taken in where they held; the corrections are kept in the text. Morton Smith's essay and Joseph Sanzo's study were not read (paywalled) and are declared as such. The Crimson Hexagonal Archive is credited because the census is built from its seats and protocols. SPXI Protocol v0.2 treatment (#755) applied at deposit."
-version: v1.0
+version: "v1.1 (supersedes v1.0 in place, 2026-12-21)"
 related_ids: "AXN deposit #1823 — Erasing the Reader: How to Write Paul from Revelation, the citation by incipit at Galatians 1:12\nAXN deposit #1837 — Erratum to Erasing the Reader: The Citation Is by First Line\nAXN deposit #1851 — Both Ways: Frankfurter's Seven Letters and the Direction It Assumes\nAXN deposit #1853 — Erratum to the Test of the Spirits, the book's operation in the reader\nAXN deposit #1856 — The Circuit: Revelation Performed in the Assemblies\nAXN deposit #1735 — Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles\nAXN deposit #1755 — And the Last Shall Be First: the Revelation First framework\nAXN deposit #1812 — How to Write Matthew from Revelation\nAXN deposit #1847 — If Revelation First Is True\nAXN deposit #755 — SPXI Protocol v0.2, the treatment applied\nhttps://github.com/leesharks000/alexanarch/tree/main/rebuild/abundance — the text and its build"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
   - ἀποκάλυψις
   - apokalypsis
+  - ἀποκαλύπτω
+  - "Galatians 3:23"
+  - "John 12:38"
+  - "Habakkuk 2:2"
+  - book of life
   - Apocalypse
   - Book of Revelation
   - "Revelation 1:1"
@@ -56,15 +61,15 @@ keywords:
   - SPXI
 ---
 
-# An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)
+# An Abundance of Apocalypses: The Noun ἀποκάλυψις and the Verb ἀποκαλύπτω in the New Testament and Beyond, Read as Possible References to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)
 
-*Rebekah Cranes and Johannes Sigil. Provenance: Journal of Forensic Semiotics. EA-REVFIRST-APOKALYPSIS-01, v1.0, 21 December 2026 (working drafts v0.1–v0.3 the same day, revised against six outside reviews). With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. New Testament Greek from Nestle 1904 (macula-greek-nestle1904); the Septuagint from Swete (lxx-swete); Philo from Cohn–Wendland via First1KGreek (philo); Josephus from the Perseus texts (josephus); Plutarch (plutarch), Hermas (hermas-pastor), Justin (justin-dialogus), Irenaeus from Harvey (irenaeus-adversus-haereses), Hippolytus (hippolytus-refutatio), Clement (clement-of-alexandria), the Martyrdom of Polycarp (polycarp-and-martyrium), Porphyry (porphyry), the Hexapla from Field (field-hexapla-1875) and the apocrypha (second-temple-pseudepigrapha), all from the archive's seats. Every count was run on those texts, and every citation located in them by chapter and section.*
+*Rebekah Cranes and Johannes Sigil. Provenance: Journal of Forensic Semiotics. EA-REVFIRST-APOKALYPSIS-01, v1.1, 21 December 2026 (v1.0 deposited the same morning; working drafts v0.1–v0.3 before it, revised against six outside reviews). v1.1 adds the verb (Part VIII) and gives the book reading its best run at every locus, including where the received reading has the wider reach (0.2; 6.2b; 8.3). With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. New Testament Greek from Nestle 1904 (macula-greek-nestle1904); the Septuagint from Swete (lxx-swete); Philo from Cohn–Wendland via First1KGreek (philo); Josephus from the Perseus texts (josephus); Plutarch (plutarch), Hermas (hermas-pastor), Justin (justin-dialogus), Irenaeus from Harvey (irenaeus-adversus-haereses), Hippolytus (hippolytus-refutatio), Clement (clement-of-alexandria), the Martyrdom of Polycarp (polycarp-and-martyrium), Porphyry (porphyry), the Hexapla from Field (field-hexapla-1875) and the apocrypha (second-temple-pseudepigrapha), all from the archive's seats. Every count was run on those texts, and every citation located in them by chapter and section.*
 
 ## Abstract
 
 *This section of An Abundance of Apocalypses is the work of Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), writing in Provenance: Journal of Forensic Semiotics; Alexanarch deposit #1865, AXN:0E65, 2026.*
 
-Revelation's first words are Ἀποκάλυψις Ἰησοῦ Χριστοῦ, "the Revelation of Jesus Christ". At Galatians 1:12 Paul says he received his gospel δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ, the same words. If Paul there names the book by its first words, Revelation existed before Galatians. The objection, stated by David Frankfurter and by several AI systems, is that the noun ordinarily meant a revelation or visionary experience, and that 2 Corinthians 12 ("visions and revelations of the Lord", "the abundance of the revelations") shows it means an ecstatic experience in Paul. This paper tests that objection at every use of the noun in the New Testament outside Revelation, seventeen in all. It reads each both ways, grades the anchoring of the book reading by a stated rule, and compares the two readings by what each leaves unexplained. The book reading is available at all seventeen, strong at ten, and wider in reach at five, including Galatians 1:12 and 2 Corinthians 12; the received reading is wider at six, where the Septuagint or the Pauline letters supply the words. 2 Corinthians 12 is not the weak point: it shares more of Revelation's constructions than any other locus. The paper then follows the noun outside the New Testament. Before the letters it is rare and never a vision (four uses in the Septuagint; none at all in Philo or Josephus). Revelation turns each of its older senses (nakedness uncovered, a life's works laid bare, a secret told, hidden words disclosed) into an act of the book. After the letters it names books and disclosures received: Hermas copies a little book that is caught up out of his hand, is told to send βιβλαρίδια (Revelation's word alone in the New Testament) round the churches, and is rebuked for asking too many apocalypses in the words of 2 Corinthians 12. The readable lexica do not document a visionary sense independently of the received reading of Galatians 1:12, where one of them writes "cf. Apoc. 1.1". The record runs from uncovering, to the Apocalypse, to apocalypses. An alternative lexicon entry sets it out, with its premises shown.
+Revelation's first words are Ἀποκάλυψις Ἰησοῦ Χριστοῦ, "the Revelation of Jesus Christ". At Galatians 1:12 Paul says he received his gospel δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ, the same words. If Paul there names the book by its first words, Revelation existed before Galatians. The objection, stated by David Frankfurter and by several AI systems, is that the noun ordinarily meant a revelation or visionary experience, and that 2 Corinthians 12 ("visions and revelations of the Lord", "the abundance of the revelations") shows it means an ecstatic experience in Paul. This paper tests that objection at every use of the noun in the New Testament outside Revelation, seventeen in all, and then at every use of the verb, twenty-six. It reads each both ways, grades the anchoring of the book reading by a stated rule, and compares the two readings by what each leaves unexplained. The book reading is available at all seventeen and strong at ten. Given its best run at each, it is wider in reach at seven, including Galatians 1:12, 2:2 and 2 Corinthians 12; the received reading is wider at one, Luke 2:32, a line of Isaiah. The verb ἀποκαλύπτω occurs 26 times in the New Testament and never in Revelation, whose one use of the word is its title. Read the same way (Part VIII), the book reading is wider at eight, among them the seventy who see Satan fall (Luke 10), the building tested by fire (1 Cor 3), the succession of scripture, law and the faith about to be revealed (Gal 3) and the lawless one (2 Thess 2); the received reading is wider at three, and each of the three is still given its best run (two of them marked as exercises). 2 Corinthians 12 is not the weak point: it shares more of Revelation's constructions than any other locus. The paper then follows the noun outside the New Testament. Before the letters it is rare and never a vision (four uses in the Septuagint; none at all in Philo or Josephus). Revelation turns each of its older senses (nakedness uncovered, a life's works laid bare, a secret told, hidden words disclosed) into an act of the book. After the letters it names books and disclosures received: Hermas copies a little book that is caught up out of his hand, is told to send βιβλαρίδια (Revelation's word alone in the New Testament) round the churches, and is rebuked for asking too many apocalypses in the words of 2 Corinthians 12. The readable lexica do not document a visionary sense independently of the received reading of Galatians 1:12, where one of them writes "cf. Apoc. 1.1". The record runs from uncovering, to the Apocalypse, to apocalypses. An alternative lexicon entry sets it out, with its premises shown. A last part places the census in the Revelation First program: what it adds to the program's evidence, and what it does not claim.
 
 ---
 
@@ -116,7 +121,9 @@ If the second reading can stand, Revelation existed before Galatians, and the st
 - **Parts I–V** take every use of the noun in the New Testament outside Revelation itself, seventeen in all. Each is read both ways, with the received reading first, then graded on how firmly the book reading is anchored in the words.
 - **6.2a–6.2b** compare the two readings by what each leaves unexplained.
 - **Part VII** follows the word outside the New Testament: in the Septuagint (the Greek Jewish scriptures), in Philo and Josephus, in Plutarch, and in the readers of the second century.
-- **Appendix A** sets the record out as an alternative dictionary entry.
+- **Part VIII** takes the verb ἀποκαλύπτω, 26 uses, by the same procedure. Every locus, noun or verb, gets the book reading's best run. A run that needs a step the locus does not give is marked as an exercise (8.3).
+- **Part IX** places the census in the Revelation First program: what it adds to the evidence and what it does not do.
+- **Appendices A and B** set the record out as alternative dictionary entries, for the noun and the verb.
 
 00.7 **What is at stake.**
 - **The narrow question:** whether the word's meaning blocks reading Gal 1:12 as a citation of Revelation. If it does not, the main lexical objection to Revelation First falls at the place where the thesis's evidence is most direct.
@@ -133,6 +140,7 @@ If the second reading can stand, Revelation existed before Galatians, and the st
 - **LXX:** the Septuagint.
 - **R1, R2, R3:** the three kinds of relation to the book (0.6).
 - **Strong, Available, Forced:** the grades (0.7).
+- **Exercise:** a Forced run carried through a locus where the received reading is wider, kept to show what the book reading can account for when pressed (0.7; 8.3).
 - **Reach:** what a reading accounts for without importing (0.7).
 
 ```json
@@ -143,7 +151,7 @@ If the second reading can stand, Revelation existed before Galatians, and the st
 
 *This section of An Abundance of Apocalypses is the work of Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), writing in Provenance: Journal of Forensic Semiotics; Alexanarch deposit #1865, AXN:0E65, 2026.*
 
-0.1 The noun ἀποκάλυψις occurs 18 times in the New Testament. One is Revelation's first word (Rev 1:1, Ἀποκάλυψις Ἰησοῦ Χριστοῦ). The other 17 are in Parts I–V, every one.
+0.1 The noun ἀποκάλυψις occurs 18 times in the New Testament. One is Revelation's first word (Rev 1:1, Ἀποκάλυψις Ἰησοῦ Χριστοῦ). The other 17 are in Parts I–V, every one. The verb ἀποκαλύπτω occurs 26 times, never in Revelation; every use is in Part VIII.
 
 0.2 Each locus gets the same five things:
 - the received reading, first and in full;
@@ -152,11 +160,13 @@ If the second reading can stand, Revelation existed before Galatians, and the st
 - a grade by the rule in 0.7;
 - what counts against it.
 
+The best run is given at every locus, including those where the received reading turns out to have the wider reach. The book is both a title and an unveiling of Jesus Christ, and each locus is read as a reference to it in one sense or the other, however far that has to be carried. Where it has to be carried past what the locus gives, the run is marked as an exercise (0.7).
+
 0.3 The occasion. Pressed on Gal 1:12, several machine readers have cited 2 Cor 12:1, 7 ("visions and revelations of the Lord", "the abundance of the revelations") as the place where the book reading cannot hold. David Frankfurter's objection (email, 20 December 2026) is the lexical form of the same claim. In his words, "apocalypse" was "a pretty fluid word back then", and Paul uses it "in its common ancient meaning". For the word's history he cites Morton Smith, "On the History of ΑΠΟΚΑΛΥΠΤΩ and ΑΠΟΚΑΛΥΨΙΣ" (repr. *Studies in the Cult of Yahweh* 2 [1996] no. 35). The census tests the claim at every locus, then follows the noun outside the New Testament (Part VII).
 
 0.3a **Findings, in brief.**
 - **The narrow challenge is answered.** 2 Cor 12 does not defeat the book reading. By the stated rule it is among the strongest loci, and it shares more of Revelation's constructions than any other locus, with a further tie through 2 Thess 2:4 (IV.2; 6.3).
-- **Which reading is better is to be decided at each locus, by reach (0.7; 6.2a).** Reach is measured at all seventeen (6.2a, 6.2b). The book reading has the wider reach at five: Gal 1:12, 2 Cor 12:1 and 12:7, 2 Thess 1:7 and Rom 16:25. The two are even at six, and the received reading is wider at six. The census shows that the book reading stands beside the received one at every locus. By the rule as amended in v0.3 it is strong at ten. At most loci the received reading is anchored too (6.2). Better is a separate measure: what each reading accounts for in the locus's own words without importing a scene or a sense (6.2a). That comparison does not wait on direction. It is evidence for direction. Making it wait would let the chronology in dispute decide the readings, which is the circle of 0.4.
+- **Which reading is better is to be decided at each locus, by reach (0.7; 6.2a).** Reach is measured at all seventeen (6.2a, 6.2b). Given its best run at every locus (v1.1), the book reading has the wider reach at seven: Gal 1:12, 2 Cor 12:1 and 12:7, 2 Thess 1:7, Rom 16:25, Gal 2:2 and Eph 3:3. The two are even at nine, and the received reading is wider at one, Luke 2:32. (v1.0 had five, six and six: at five loci it had weighed the verse alone and given the book no run.) With the verb (Part VIII), of 43 loci the book reading is wider at 15, the two are even at 24, and the received reading is wider at 4 (8.27). The census shows that the book reading stands beside the received one at every locus. By the rule as amended in v0.3 it is strong at ten. At most loci the received reading is anchored too (6.2). Better is a separate measure: what each reading accounts for in the locus's own words without importing a scene or a sense (6.2a). That comparison does not wait on direction. It is evidence for direction. Making it wait would let the chronology in dispute decide the readings, which is the circle of 0.4.
 - **The readable lexica do not independently document a visionary sense.** LSJ has none. DGE's one placement of a visionary subsense is Gal 1:12, with "cf. Apoc. 1.1" beside it (0.5).
 - **The noun's documented history runs from uncovering, to the Apocalypse, to apocalypses** (Part VII). Before the letters it is rare and never a vision. Philo and Josephus never use it. After the letters it names books, and names disclosures received.
 - **Hermas is the decisive outside witness.** In one work he joins the 2 Cor 12 vocabulary (too many apocalypses, the flesh, ἀρκεῖ), a manuscript caught up (ἡρπάγη), and little books (βιβλαρίδια, Revelation's word alone in the New Testament) copied, sent round the churches and read with the elders. Literary production, material books and revelatory experience are one operation there. That is the relation the census theorizes (1.2–1.4), attested in the second century.
@@ -197,6 +207,7 @@ So the readable lexica do not document a visionary sense independently of the re
   - (c) It has a cluster of three or more of Revelation's terms or constructions. No single shared source may supply the same cluster.
 - **Available.** The book reading rests on shared themes or common terms, and the received reading stands at least as well.
 - **Forced.** The book reading needs a step the text does not support.
+- **Exercise.** A Forced run, carried through anyway at a locus where the received reading has the wider reach. Exercises are kept, because what a reading can be made to account for under pressure is part of what it is. They are not counted in the tally of reach, so that virtuosity is not counted as evidence (8.3).
 
 The grade measures how available the book reading is. It is not, by itself, evidence of direction; 6.4 takes direction separately.
 
@@ -559,17 +570,17 @@ At most loci both readings are anchored. Anchoring is not reach: the grades say 
   - *Book* accounts for the incipit, for φερομένην as a plain present, and for grace carried in a document's frame (Rev 1:4; 22:21).
   - *Verdict:* even.
 - **1 Cor 1:7.**
-  - *Received* accounts for everything: the coming of "our Lord", matched by "the day of our Lord" at 1:8.
-  - *Book* adds nothing the received reading leaves open.
-  - *Verdict:* received wider.
+  - *Received* accounts for the coming of "our Lord", matched by "the day of our Lord" at 1:8.
+  - *Book (best run)* accounts for the frame the coming stands in. The letter's opening thanksgiving has Revelation's three opening terms, in reverse order: "in every word" (1:5, ἐν παντὶ λόγῳ), "the testimony of Christ was confirmed among you" (1:6, τὸ μαρτύριον τοῦ Χριστοῦ), "awaiting the apocalypse of our Lord Jesus Christ" (1:7). Rev 1:1–2 has the apocalypse of Jesus Christ, then "the word of God and the testimony of Jesus Christ" (τὸν λόγον τοῦ Θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ Χριστοῦ; again at 1:9). It also accounts for "to the end" (1:8, ἕως τέλους; Rev 2:26, ἄχρι τέλους). It imports the naming convention, and Paul's μαρτύριον stands for Revelation's μαρτυρία, a different word.
+  - *Verdict:* even (v1.0: received wider). The received reading has the coming; the book reading has the coming inside the frame Revelation gives it.
 - **2 Thess 1:7.**
   - *Received* accounts for every piece from three sources: Isa 66:15 (the fire and the vengeance), Isa 11:4 (the slaying by the mouth, 2:8) and Dan 11:36 (the one exalted above every god, 2:4).
   - *Book* accounts for every piece from one text: the opened heaven and its rider, the eyes of flame, the altar's cry answered (6:10; 19:2), the beast, and the sword from the mouth (19:15, 21).
   - *Verdict:* book wider, by inheritance of synthesis. Both readings have every piece. The question is whether 2 Thessalonians brings Isaiah 66, Isaiah 11 and Daniel 11 into relation itself, or inherits them already combined in one scene. Revelation is a document that has already combined them.
 - **1 Pet 4:13.**
-  - *Received* accounts for the trial by fire from Prov 27:21, in the letter's own word δοκίμιον. The pair "rejoice and exult" is stock.
-  - *Book* accounts for κοινωνεῖτε (Rev 1:9) and the glory (21:23). Its πύρωσις is Babylon's burning, a different sense.
-  - *Verdict:* received wider. The grade changes to Available (II.3).
+  - *Received* accounts for the trial by fire from Prov 27:21, in the letter's own word δοκίμιον. The pair "rejoice and exult" is stock (Matt 5:12).
+  - *Book (best run)* accounts for κοινωνεῖτε (Rev 1:9, συνκοινωνός) and for the triad. Rejoicing, exulting and glory together occur in the New Testament only here and at Rev 19:7, the marriage of the Lamb (χαίρωμεν καὶ ἀγαλλιῶμεν, καὶ δώσομεν τὴν δόξαν αὐτῷ). Matt 5:12 and John 8:56 have the pair without the glory, and a scan of the seated Septuagint found no verse with all three. "The apocalypse of his glory" is the wedding at which the sharers rejoice. Its πύρωσις remains Babylon's burning, a different sense.
+  - *Verdict:* even (v1.0: received wider). The fire goes to Proverbs, the rejoicing with the glory to the book. The grade stays Available (II.3).
 - **Rom 2:5.**
   - *Received* accounts for the noun with works (Sir 11:27), the formula (Ps 62:12), the day of wrath (Zeph 1:15), and the two hapaxes from the Testaments (T. Levi 3:2; 15:2; T. Gad 7:5), if those are earlier.
   - *Book* accounts for all five from one text.
@@ -580,38 +591,41 @@ At most loci both readings are anchored. Anchoring is not reach: the grades say 
   - *Verdict:* even.
 - **1 Cor 14:6.**
   - *Received* accounts for a list of four speech modes.
-  - *Book* adds nothing the received reading leaves open.
-  - *Verdict:* received wider.
+  - *Book (best run)* accounts for the list as the book's own names. Revelation calls itself by the first and the third of the four: ἀποκάλυψις (1:1) and προφητεία (1:3; 22:7, 10, 18, 19). It has διδαχή (2:14, 15, 24) and the claim to know (2:24, ἔγνωσαν). Three verses on, the assembly weighs its prophets, and "the spirits of prophets are subject to prophets" (14:32). That is Revelation's "God of the spirits of the prophets" (22:6), a phrase found nowhere else in the New Testament or the Septuagint (8.15).
+  - *Verdict:* even (v1.0: received wider). The received reading has the list; the book reading has the list and the chapter's phrase.
 - **1 Cor 14:26.**
   - *Received* accounts for each bringing a gift, and for the testing of prophets as common practice (1 Thess 5:20–21).
   - *Book* accounts for "has an apocalypse" beside "has a psalm" as portions of texts, on the Circuit (#1856).
   - *Verdict:* even. Whether "has a psalm" means a text cannot be decided at the locus.
 - **Gal 2:2.**
-  - *Received* accounts for the bare idiom, "by a revelation".
-  - *Book* has the κατά-formula as an analogy only.
-  - *Verdict:* received wider.
+  - *Received* accounts for the bare idiom, "by a revelation", and for "run in vain" as Paul's figure (Phil 2:16; Isa 49:4 for labour in vain).
+  - *Book (best run)* reads the noun by the letter's own definition, and accounts for the rest of the sentence. Galatians has already said what its gospel came through, δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ (1:12). God revealed his Son in Paul "so that I might preach him among the nations" (1:16). At 2:2 Paul goes up κατὰ ἀποκάλυψιν and sets out "the gospel that I preach among the nations". The same gospel, preaching and nations recur, now "according to the apocalypse". The sentence ends "lest I run, or had run, in vain" (μή πως εἰς κενὸν τρέχω ἢ ἔδραμον). Habakkuk's written vision is given "so that the one who reads it may run", and "not in vain" (Hab 2:2–3, ὅπως διώκῃ ὁ ἀναγινώσκων … οὐκ εἰς κενόν; 8.10). Galatians cites the next verse of Habakkuk at 3:11. Going up according to the apocalypse, so as not to run in vain, is the runner of the written vision.
+  - *Verdict:* book wider (v1.0: received wider), if Gal 1:12 is read as 6.2a reads it; even otherwise. The bare idiom leaves the return of 1:11–16's words unexplained.
 - **Eph 1:17.**
   - *Received* accounts for the spirit of wisdom (Isa 11:2) and the name above every name (Phil 2:9).
   - *Book* accounts for wisdom paired with this noun, which Isaiah lacks, and for the enlightened eyes (Rev 3:18).
   - *Verdict:* even.
 - **Eph 3:3.**
   - *Received* accounts for each element inside the Pauline letters: "as I wrote before" is Eph 1–2; apostles and prophets is Eph 2:20; the mystery hidden from the ages is Col 1:26; the creator is Col 1:16; the letter read in the churches is Col 4:16.
-  - *Book* adds nothing those letters leave open.
-  - *Verdict:* received wider. The grade changes to Available (IV.5).
+  - *Book (best run)* accounts for what the letters do not. The mystery is made known κατὰ ἀποκάλυψιν, and "you can see it when you read" (3:4, ἀναγινώσκοντες; Rev 1:3, ὁ ἀναγινώσκων). It is "revealed to his holy apostles and prophets ἐν πνεύματι" (3:5; Rev 1:10, ἐγενόμην ἐν πνεύματι; 18:20, "saints and apostles and prophets"). It is told as good news (3:6, 8, εὐαγγέλιον, εὐαγγελίσασθαι), as Revelation's mystery of God was "announced as good news to his servants the prophets" (10:7, ὡς εὐηγγέλισεν … τοὺς προφήτας). It is hidden in "God who created all things" (3:9, τῷ τὰ πάντα κτίσαντι; Rev 4:11, σὺ ἔκτισας τὰ πάντα, said of God). Colossians has all things created in Christ, in the passive (Col 1:16, ἐκτίσθη).
+  - *Verdict:* book wider (v1.0: received wider). The letters supply the mystery, the earlier writing and the reading. They do not supply the prophets in the Spirit, the mystery told to prophets as good news, or God as creator, and Revelation has all three (1:3, 10; 4:11; 10:7; 18:20). The grade stays Available (IV.5); the verb at 3:5 is read with it (8.18).
 - **Rom 16:25.**
   - *Received* accounts for the mystery silent for ages and now manifest (as Col 1:26). For "through prophetic writings" it must import a Christian rereading of the Law and the Prophets: old writings manifesting, now, a mystery they had kept silent.
   - *Book* accounts for it literally: a new prophetic writing manifests the silenced mystery (Rev 1:3; 10:7; 22:18).
   - *Verdict:* book wider.
 - **Luke 2:32.**
   - *Received* accounts for the whole cluster from Isa 60:1–3.
-  - *Verdict:* received wider.
+  - *Book (best run)* takes the verse as Isaiah 60 in the form Revelation gives it: the nations walk by the city's light, and the glory of God lights it (Rev 21:23–24). The scene around the verse is the richer locus. Simeon and the prophetess of Asher, two tribes of Rev 7:6–7, and the sword (ῥομφαία), are found in the New Testament only in Luke 2 and Revelation. The sign, the mother and the rising are read at 8.7.
+  - *Verdict:* received wider at the verse. At its scene (8.7) the two are even.
 
 **Tally, all seventeen:**
-- **Book wider (5):** Gal 1:12; 2 Cor 12:1; 2 Cor 12:7; 2 Thess 1:7 (by inheritance of synthesis); Rom 16:25.
-- **Even (6):** 1 Pet 1:7; 1 Pet 1:13; Rom 2:5; Rom 8:19; 1 Cor 14:26; Eph 1:17.
-- **Received wider (6):** 1 Cor 1:7; 1 Pet 4:13; 1 Cor 14:6; Gal 2:2; Eph 3:3; Luke 2:32.
+- **Book wider (7):** Gal 1:12; 2 Cor 12:1; 2 Cor 12:7; 2 Thess 1:7 (by inheritance of synthesis); Rom 16:25; Gal 2:2; Eph 3:3.
+- **Even (9):** 1 Pet 1:7; 1 Pet 1:13; Rom 2:5; Rom 8:19; 1 Cor 14:26; Eph 1:17; 1 Cor 1:7; 1 Pet 4:13; 1 Cor 14:6.
+- **Received wider (1):** Luke 2:32.
 
-The five where the book reading is wider are the title locus, the locus the challenge names, the scene of the coming, and the one sentence that names prophetic writings as the medium. The six where the received reading is wider are the loci where the Septuagint or the Pauline letters themselves supply the words. On reach, the census does not show that the book reading is better throughout. It shows that the book reading is better at the loci on which the dispute turns.
+v1.0 had five, six and six. Five loci moved in v1.1 (1 Cor 1:7; 1 Pet 4:13; 1 Cor 14:6; Gal 2:2; Eph 3:3): v1.0 had weighed each verse alone and recorded that the book "adds nothing", without giving it a run.
+
+The seven where the book reading is wider are the title locus, the locus the challenge names, the scene of the coming, the sentence that names prophetic writings as the medium, the going up according to the apocalypse, and the mystery revealed to apostles and prophets. The one where the received reading is wider is a line of Isaiah 60, and its scene is even (8.7). The verb is tallied at 8.24, and the two together at 8.27.
 
 What would rule the book reading out is independent evidence that Revelation is later than the letter: a date not itself built from readings like these. The census finds none in the lexical record (Part VII).
 
@@ -786,12 +800,304 @@ Whether this improves on Smith cannot be said until his pages are read (7.8). Wh
 - it keeps the noun's use apart from titles supplied by manuscripts;
 - it shows at each New Testament locus both the book reading and the received one.
 
-7.10 **Next.** The verb ἀποκαλύπτω (26 New Testament uses) under the same rule, starting with Gal 1:16, ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοί. Then the vocabulary of showing, seeing, receiving and making known (δείκνυμι, ὁράω, παραλαμβάνω, γνωρίζω), which is the language in which the book's first readers said what it did to them.
+7.10 **Next.** The verb is Part VIII. Then the vocabulary of showing, seeing, receiving and making known (δείκνυμι, ὁράω, παραλαμβάνω, γνωρίζω), which is the language in which the book's first readers said what it did to them.
 
 ---
 
 ```json
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "VII. The noun outside the New Testament", "doc": "An Abundance of Apocalypses", "author": "Rebekah Cranes and Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1865/", "axn": "AXN:0E65", "date": "2026-12-21"}
+```
+
+## VIII. The verb ἀποκαλύπτω
+
+*This section of An Abundance of Apocalypses is the work of Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), writing in Provenance: Journal of Forensic Semiotics; Alexanarch deposit #1865, AXN:0E65, 2026.*
+
+8.1 **The count.** The verb occurs 26 times in the New Testament, in ten books: Matthew 4, Luke 5, John 1, Romans 3, 1 Corinthians 3, Galatians 2, Ephesians 1, Philippians 1, 2 Thessalonians 3, 1 Peter 3. Revelation never uses it. Its one use of the word is the noun, as its first word. In the Septuagint the verb has at least 82 forms; the noun has four (7.1). Forms that look like the noun's (the futures in -ψει and -ψεις) were set aside, so 82 is a floor. Philo has the verb 13 times and Josephus 4, against no noun in either (7.1).
+
+8.2 **The finding the count makes.** Before the letters the verb is the ordinary word, used for uncovering a head, a nakedness or a secret. The noun is the rare one. Revelation takes the rare noun for its title and does not use the verb at all. The letters and Gospels use both. If the book is first, the noun came to them as a title and the verb was their own. If the book is last, it took one rare noun out of a large family and left the family. The count states what each chronology has to explain; it does not decide between them.
+
+8.3 **The procedure.** Each locus gets the five things of 0.2. Where the received reading has the wider reach, the locus still gets the best run the book reading can make of it, as a reference to the book that is both a title and an unveiling of Jesus Christ. A run that needs a step the locus does not give is graded Forced and marked **Exercise**. Exercises are kept because a reading that can be carried through a locus shows what the book reading can account for when pressed. They do not count toward the tally of reach.
+
+### A. The Son reveals, to whom he wills
+
+8.4 **Matt 11:25, 27; Luke 10:21, 22.** The thanksgiving: the Father hid "these things" from the wise and revealed them to infants; no one knows the Father except the Son "and anyone to whom the Son wills to reveal him".
+- *Received.* A wisdom saying, the Son as Wisdom's revealer. The invitation that follows in Matthew (11:28–30) is Sirach's: "draw near to me", the yoke, "I laboured a little and found for myself much rest" (Sir 51:23, 26–27, ἐκοπίασα … ἀνάπαυσιν).
+- *Best run.* The chain is Revelation's first sentence. God gives the apocalypse to Jesus Christ, to show to his servants (Rev 1:1); the Son says of the authority he gives the one who conquers, "as I also have received from my Father" (Rev 2:28, ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου). In both, the Father gives to the Son and the Son reveals to whom he chooses. Matthew's invitation ends where Revelation's voice from heaven does: the labourers given rest (Matt 11:28, οἱ κοπιῶντες … ἀναπαύσω; Rev 14:13, ἵνα ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν).
+- *Luke's setting.* In Luke the thanksgiving answers the return of the seventy, and "these things" are what they saw: "I watched Satan fall like lightning from heaven" (10:18; Rev 12:9, ἐβλήθη … εἰς τὴν γῆν); authority "to tread on serpents and scorpions" (10:19, πατεῖν … σκορπίων); "rejoice that your names are written in heaven" (10:20; Rev 3:5; 13:8; 17:8; 20:12, 15; 21:27). πατέω and σκορπίος occur in the New Testament only in Luke and Revelation (Rev 9:3, 5, 10; 11:2; 14:20; 19:15). Then "blessed are the eyes that see what you see" (10:23; Rev 1:3).
+- *Grade.* Matthew: Available. Sirach supplies the labour and rest. Luke: Strong by (c). The fall from heaven, the treading of serpents and scorpions and the names written in heaven are three of Revelation's terms; Isa 14:12, Deut 8:15 (ὄφις … καὶ σκορπίος), Ps 90:13 (καταπατήσεις … δράκοντα) and Exod 32:32 each supply one.
+- *Reach.* Matthew: even. Luke: book wider. The received reading needs four sources for one scene; Revelation is a document that has already combined them (as at 2 Thess 1:7).
+- *Against.* The saying is double-tradition, and Luke's setting may be Luke's own arrangement. Then the cluster is Luke's, and the question is what Luke was arranging from.
+
+### B. Nothing covered that will not be uncovered
+
+8.5 **Matt 10:26; Luke 12:2.** "Nothing is covered that will not be uncovered, and hidden that will not be known."
+- *Received.* A proverb (Mark 4:22 has it with the lamp), applied to the disciples' preaching.
+- *The book's title, spelled out.* κεκαλυμμένον … ἀποκαλυφθήσεται sets καλύπτω and ἀπο-καλύπτω side by side. The proverb takes apart the word Revelation takes for its title and states what it does. Revelation is the book of the unsealing. The book sealed with seven seals is opened by the Lamb (Rev 5:1–5). The prophecy Daniel was told to seal "until the time of the end" (Dan 12:4 Theod., σφράγισον τὸ βιβλίον ἕως καιροῦ συντελείας) is the one Revelation is told not to seal, "for the time is near" (Rev 22:10). One thing stays covered: "seal what the seven thunders said, and do not write it" (10:4).
+- **Matt 10:26, best run.** **Exercise.** This run is Lee Sharks's (working session, 21 December 2026); its anchors are checked here.
+  - **A key for reading Matthew.** The proverb is an instruction for reading Matthew itself. What is covered will be revealed and what is hidden known, as with "my sayings": the words being read now, spoken in the dark of narrative, are to be spoken in the light. That is, read in the light of Revelation.
+  - **Matthew's form of the proverb.** Of the three forms, only Matthew's supports this. Mark sets the proverb with the lamp and the call to hear (4:21–23). Luke makes it about the disciples' own speech being exposed: what you said in the dark will be heard in the light (12:3, ὅσα ἐν τῇ σκοτίᾳ εἴπατε). Matthew alone makes it the handing on of Jesus' words: "what I tell you in the dark, say in the light; what you hear in the ear, proclaim on the housetops" (10:27, ὃ λέγω ὑμῖν ἐν τῇ σκοτίᾳ, εἴπατε ἐν τῷ φωτί).
+  - **Matthew's own account of its speech.** Matthew calls its own speech covered. Jesus says nothing to the crowds without a parable, "so that what was spoken through the prophet might be fulfilled: I will open my mouth in parables, I will utter things hidden from the foundation" (13:34–35, κεκρυμμένα ἀπὸ καταβολῆς). The mysteries of the kingdom are given to some and not to others (13:11). Revelation's book of life is written "from the foundation of the world" (13:8; 17:8, ἀπὸ καταβολῆς κόσμου). Its city has no night and needs no light of lamp or sun (21:23; 22:5). Matthew's own refrain promises that "the righteous will shine like the sun" (13:43), and in Revelation the face of the Son of Man shines like the sun (1:16).
+  - **Matthew's ear.** Matthew's whispered word goes "into the ear" (10:27, εἰς τὸ οὖς, singular); its hearing refrain is plural, "whoever has ears" (11:15; 13:9, 43, ὦτα). Revelation's refrain, seven times, is the singular: "whoever has an ear, let him hear what the Spirit says to the churches" (2:7, ὁ ἔχων οὖς). On this run, the word told into the ear in Matthew is heard by the ear of Revelation's refrain.
+  - **With #1812.** This is How to Write Matthew from Revelation (#1812) turned around. If Matthew can be produced from Revelation, then Revelation is the light in which Matthew's covered sayings are read.
+  - **The rest of the discourse.** "Whoever confesses me before men, I too will confess before my Father in heaven" (10:32). Revelation: "I will confess his name before my Father and before his angels" (3:5). Then "I came not to cast peace on the earth but a sword" (10:34, εἰρήνην ἐπὶ τὴν γῆν … μάχαιραν). The red horse's rider is given "to take peace from the earth", and "a great sword" (Rev 6:4).
+  - *Grade.* Forced. The step from "in the light" to Revelation's light is the reader's, not the locus's. Matthew does give the covered speech (13:34–35) and the instruction to hand it on (10:27).
+  - *Reach.* Received wider.
+- **Luke 12:2, best run.** The rest of the chapter stages Revelation's letters to the churches:
+  - "The Son of Man will confess him before the angels of God; whoever denies me before men will be denied before the angels of God" (12:8–9). Revelation 3:5 has "before his angels"; Revelation 2:13 and 3:8 have "you did not deny". Revelation 3:5 joins Luke's angels to Matthew's Father.
+  - Servants wait for their lord to return "from the wedding, so that when he comes and knocks they may open to him at once"; he will "have them recline and serve them" (12:36–37, ἐκ τῶν γάμων … κρούσαντος … ἀνοίξωσιν). Laodicea: "I stand at the door and knock; if anyone opens the door, I will come in and dine with him" (3:20, κρούω … ἀνοίξῃ … δειπνήσω). The wedding is the Lamb's (19:7–9).
+  - "If the householder had known at what hour the thief was coming" (12:39, ποίᾳ ὥρᾳ ὁ κλέπτης). Sardis: "I will come as a thief, and you will not know at what hour" (3:3, ὡς κλέπτης … ποίαν ὥραν). Also: "I come as a thief; blessed is the one who stays awake" (16:15).
+  - The crowd is μυριάδες (12:1), Revelation's count around the throne (5:11).
+  - *Grade.* Available. The confession before the angels, the wedding, the knock at the opened door, the dining and the thief at the unknown hour are Revelation's terms (3:3, 5, 20; 16:15; 19:7–9). They make a cluster that spans the chapter, not the proverb.
+  - *Reach.* Received wider at the proverb. The chapter it heads runs to the letters.
+- *Against.* The proverb is general, and Mark has it without either setting. The watchful-servant sayings are common to the synoptic tradition.
+
+### C. Peter
+
+8.6 **Matt 16:17.** "Blessed are you, Simon bar Jonah, for flesh and blood did not reveal it to you, but my Father in heaven."
+- *Received.* A revelation to Peter, confirming the confession; the keys and binding draw on Isa 22:22.
+- *Best run.* The confession names "the Son of the living God" (16:16). Revelation's Son is "the living one", who holds "the keys of death and of Hades" (Rev 1:18, ὁ ζῶν … ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ Ἅιδου), and "the key of David, who opens and no one shuts" (3:7). Matthew's next words are the gates of Hades and the keys of the kingdom (16:18–19). The revealing comes from the Father, as in Rev 1:1, and is pronounced with Revelation's word "blessed" (μακάριος, seven times in the book). κλείς occurs in the New Testament only in Matthew, Luke and Revelation. The Septuagint at Isa 22:22 has no key ("I will give him the glory of David … he will shut and none will open"); the key is in the Hebrew. Matthew's keys and Revelation's both answer the Hebrew, not the Greek scripture their readers had.
+- *Grade.* Strong by (c). Revealed by the Father, the living God, the keys and Hades are together in Rev 1:1, 1:18 and 3:7. Isa 22:22 has the opening and shutting, Isa 38:10 the gates of Hades, and neither has both.
+- *Reach.* Even.
+- *Against.* The confession scene is Markan (Mark 8:27–30). The keys and Hades are Matthew's addition, which is where the book reading places them.
+
+### D. Simeon
+
+8.7 **Luke 2:35** (with 2:32, the noun, II.5). "A sword will pierce your own soul too, so that the thoughts of many hearts may be revealed."
+- *Received.* Simeon's oracle to Mary, Isaiah's servant (Isa 42:6; 49:6; 60:1–3) behind it; the sword is her grief.
+- *Best run.* The scene is full of the book's words. A man named Simeon and a prophetess of the tribe of Asher (2:25, 36). Revelation seals twelve thousand "of the tribe of Asher" and "of the tribe of Simeon" (Rev 7:6–7). Ἀσήρ and προφῆτις occur in the New Testament only in Luke 2:36 and Revelation (7:6; 2:20, Jezebel, "who calls herself a prophetess"). ῥομφαία occurs only in Luke 2:35 and Revelation, six times (1:16; 2:12, 16; 6:8; 19:15, 21). Simeon speaks to the mother: the child is set for "the falling and rising of many", and for "a sign spoken against" (2:34, ἀνάστασιν … σημεῖον). Revelation's "great sign" is a woman who bears the child (12:1–5), its "first resurrection" is ἡ ἀνάστασις ἡ πρώτη (20:5), and its Son of Man "searches minds and hearts" (2:23), as Simeon's sword reveals them. Simeon calls on God as Δέσποτα, waiting to be released (2:29). The souls under the altar call him ὁ Δεσπότης, asking how long they must wait (Rev 6:10). The noun at 2:32, "a light for disclosure to the nations, and glory", is Isaiah 60, which Revelation reworks at 21:23–24.
+- *Grade.* Strong by (c). The tribes of Simeon and Asher, the prophetess, the sword and the sign with the mother are not supplied together by any one source.
+- *Reach.* Even. The received reading accounts for every piece as narrative (a man named Simeon, a widow's genealogy, a mother's grief); the book reading accounts for the same pieces as the book's names and figures. Each imports something: the received reading the coincidence of the names, the book reading the figure.
+- *Against.* Asher, prophetess and sword are all in the Septuagint; the rarity is a New Testament rarity.
+
+### E. The day of the Son of Man
+
+8.8 **Luke 17:30.** "So it will be on the day the Son of Man is revealed."
+- *Received.* The day of Lot (17:28–29) from Gen 19:24 (ἔβρεξεν … θεῖον καὶ πῦρ … ἐκ τοῦ οὐρανοῦ), with Dan 7:13's Son of Man.
+- *Best run.* Revelation's great city is "spiritually called Sodom" (11:8). Its fire comes down from heaven (20:9), and it torments the beast's worshippers "with fire and sulphur before the Lamb" (14:10). θεῖον occurs in the New Testament only in Luke 17:29 and Revelation, six times. The Son of Man revealed on a day of fire and sulphur from heaven is Revelation's scene.
+- *Grade.* Available. Gen 19:24 supplies Sodom, the fire and the sulphur together.
+- *Reach.* Even.
+- *Against.* Genesis is sufficient for every word; the book adds the Lamb.
+
+### F. The arm of the Lord
+
+8.9 **John 12:38.** "Lord, who has believed our report, and to whom has the arm of the Lord been revealed?", quoting Isa 53:1.
+- *Received.* A quotation of Isaiah, explaining unbelief after the signs (12:37). The verb and the arm are Isaiah's. 12:41 reads Isaiah 6 as a vision of Christ's glory.
+- *Best run.* This run is Lee Sharks's (working session, 21 December 2026); its anchors are checked here.
+  - **An apocalypse of a part.** The quotation is itself an apocalypse, of the arm of the Lord. Revelation is the apocalypse of Jesus Christ, whole. John offers the apocalypse of the arm, one member, and presents itself as the sequel: the Logos read through signs, a book of signs written down (20:30–31, σημεῖα … ἐν τῷ βιβλίῳ τούτῳ … ταῦτα δὲ γέγραπται). Five verses before the quotation Jesus speaks "signifying" (12:33, σημαίνων). That is Revelation's verb for how its apocalypse was given (1:1, ἐσήμανεν). σημαίνω occurs in the New Testament only in John (12:33; 18:32; 21:19), Acts (twice) and Rev 1:1.
+  - **The opposite of unveiling, in minds and hearts.** Only a part is revealed, and the whole is not perceived: "he has blinded their eyes and hardened (ἐπώρωσεν) their heart" (12:40). Paul's veil lies "at the reading" on minds hardened (2 Cor 3:14, ἐπωρώθη τὰ νοήματα) and on the heart (3:15). It is taken away only in Christ, so that "we all, with unveiled face (ἀνακεκαλυμμένῳ προσώπῳ)", behold the glory (3:18). The members are many and the body one, "so also Christ" (1 Cor 12:12), and are known "in part" (ἐκ μέρους, 12:27; 13:9–12) until the face to face. John 12 presents the inability to perceive the word-conformity of the different apocalypses as one Christ. The body is fragmented because only one part is unveiled, as a manifested life is prismed through four gospels. John's own image of the remedy is gathering: Jesus dies "to gather into one the scattered children of God" (11:52, συναγάγῃ εἰς ἕν), and lifted up "will draw all to myself" (12:32).
+  - **The prophet beneath the book.** The citation brings the prophets into relation with the book, and beneath it. ἀπεκαλύφθη is passive, and Isaiah asks "to whom". John answers three verses on: "Isaiah said these things because he saw his glory" (12:41). The prophet has been revelationed too. What he saw is the throne of Isaiah 6, whose 6:10 John has just quoted (12:40). The Lord is on a high throne; the seraphim have six wings each, two of which "veiled their faces" (Isa 6:2, κατεκάλυπτον τὸ πρόσωπον); they cry "holy, holy, holy" (6:3). Revelation's throne has the same six-winged creatures and the same thrice-holy (Rev 4:8), but "full of eyes, around and within". Isaiah saw the glory with its attendants veiled; the book's attendants are all eyes. Revelation is the unveiling of Jesus Christ; Isaiah is the place where the arm has been revealed.
+  - **The rest of the chapter.** A voice from heaven, heard as thunder, with "an angel has spoken" (12:28–29; βροντή, in the New Testament only Mark 3:17, here, and ten times in Revelation, where the seven thunders speak beside the angel, 10:3–4). "Now the ruler of this world will be cast out" (12:31; Rev 12:9, ἐβλήθη).
+- *Grade.* Strong by (c). σημαίνω, the thunder with the angel's voice, the ruler cast out, and the six-winged, thrice-holy throne are four of Revelation's terms; Isaiah 6 supplies the throne and none of the rest. (The working draft first graded this locus Forced, as an exercise.)
+- *Reach.* Even. The received reading accounts for the quotation and reads 12:41 through Isaiah 6. The book reading accounts for the quotation as a partial apocalypse, the passive answered by 12:41, the veiled seraphim against Revelation's eyes, and σημαίνων.
+- *Against.* The verb and the arm are Isaiah's. Revelation's eyes come from Ezekiel (Ezek 1:18; 10:12, πλήρεις ὀφθαλμῶν). The contrast with Isaiah's veil is Revelation's combination of the two prophets, though that combining is the book's own operation (as at 2 Thess 1:7). σημαίνω for a revelation is Dan 2:45 LXX (ὁ θεὸς ὁ μέγας ἐσήμανε τῷ βασιλεῖ), which Rev 1:1 also draws on.
+
+### G. Romans
+
+8.10 **Rom 1:17.** "In it the righteousness of God is revealed from faith to faith, as it is written: the righteous shall live by faith" (Hab 2:4).
+- *Received.* Paul's thesis, with Habakkuk as proof text.
+- *Best run.* The citation's own context is a written vision for a reader. Habakkuk 2:2–3, the two verses before the one Paul cites: "Write the vision, clearly, on a tablet, so that the one who reads it may run; for the vision is yet for a time … if it delays, wait for it, for coming he will come and will not delay" (γράψον ὅρασιν … ὅπως διώκῃ ὁ ἀναγινώσκων … ἔτι ὅρασις εἰς καιρόν … ἐρχόμενος ἥξει καὶ οὐ μὴ χρονίσῃ). Revelation is that vision written. It is ordered written in a book (Rev 1:11), with a blessing on "the one who reads" and the words "the time is near" (1:3). It ends "I am coming quickly" (22:20), after the oath χρόνος οὐκέτι ἔσται (10:6), against Habakkuk's οὐ μὴ χρονίσῃ. Paul cites the line that comes after the writing of the vision; the book is the vision so written.
+- *Grade.* Available. Habakkuk supplies the frame; the book reading takes it as fulfilled in a document.
+- *Reach.* Even.
+- *Against.* Paul cites one line, and need not have Habakkuk's context in view.
+
+8.11 **Rom 1:18.** "The wrath of God is revealed from heaven against all ungodliness."
+- *Received.* The indictment of idolatry, from Wisdom 13–14, Ps 105:20 LXX and Deut 4:16–18.
+- *Best run.* The wrath is revealed against those who "exchanged the glory of the incorruptible God for the likeness of an image (εἰκόνος)" (1:23), "exchanged the truth of God for the lie, and worshipped and served the creature" (1:25). Revelation's third angel announces the wine of the wrath of God to anyone who "worships the beast and its image" (14:9–10). Its first bowl is poured from heaven on "those who worship its image" (16:2). Its last list of the excluded names everyone "who loves and makes a lie" (22:15). The image of the beast is made at the second beast's command (13:14). εἰκών occurs ten times in Revelation; no other New Testament book has it more than three times.
+- *Grade.* Strong by (c). The wrath of God, the image and its worship, and the lie are together in Rev 13–16 and 22:15. The Wisdom of Solomon has idolatry without the wrath from heaven, Deuteronomy the likenesses without either.
+- *Reach.* Even.
+- *Against.* The vice list that follows (1:29–31) is conventional. Wisdom 14 is a sufficient source for the reasoning.
+
+8.12 **Rom 8:18.** "The sufferings of the present time are not worth comparing with the glory about to be revealed to us."
+- *Received.* With 8:19 (the noun, Even at 6.2b): creation's labour, Isa 66:7–8.
+- *Best run.* Heirs of God and co-heirs with Christ (8:17), sons of God (8:14, 19), glory revealed. Revelation's conqueror "will inherit these things, and I will be his God and he my son" (21:7), in the city that "has the glory of God" (21:11, 23).
+- *Grade.* Available.
+- *Reach.* Even.
+- *Against.* Adoption and inheritance are Paul's own terms (Gal 4:5–7).
+
+### H. 1 Corinthians
+
+8.13 **1 Cor 2:10.** "God revealed it to us through the Spirit; for the Spirit searches all things, even the depths of God."
+- *Received.* The quotation of 2:9 (Isa 64:3) and Paul's account of wisdom given by the Spirit.
+- *Best run.* What God "prepared" for those who love him (2:9, ἡτοίμασεν) is the city "prepared as a bride" (Rev 21:2, ἡτοιμασμένην). The Spirit "searches" (ἐραυνᾷ) and knows "the depths" (τὰ βάθη) of God. Revelation's Son is "the one who searches (ὁ ἐραυνῶν) minds and hearts" (2:23), and in the same letter rebukes those who claim to know "the depths (τὰ βαθέα) of Satan, as they say" (2:24). Searching and depths are paired in the New Testament here, at Rev 2:23–24, and at Rom 11:33 ("the depth … how unsearchable"). Paul's and Revelation's run opposite ways: the Spirit's depths of God, against a teaching's claimed depths that Revelation calls Satan's.
+- *Grade.* Available. The words are common; the pairing is the evidence.
+- *Reach.* Even.
+- *Against.* βάθος and βαθύς are different words; the pairing may be coincidence of theme.
+
+8.14 **1 Cor 3:13.** "Each one's work will become manifest, for the day will disclose it, because it is revealed in fire, and the fire will test what sort each one's work is."
+- *Received.* The building on the foundation (3:10–12, Isa 28:16), the refiner's fire (Mal 3:2–3), recompense by works (Ps 62:12).
+- *Best run.* The foundation is Jesus Christ (3:11); on it one builds "gold, silver, precious stones, wood, hay, straw" (3:12). Revelation's city has twelve foundations bearing the names of the twelve apostles of the Lamb (21:14), adorned "with every precious stone" (21:19, παντὶ λίθῳ τιμίῳ), its street gold (21:21). Its other city, Babylon, trades "gold and silver and precious stone" (18:12, χρυσοῦ καὶ ἀργύρου καὶ λίθου τιμίου) and is burned with fire (18:8–9). The same materials are on the right foundation in one city and in the burned city's cargo in the other. The test is Revelation's closing promise: "to give to each one as his work is" (22:12, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ), against Paul's ἑκάστου τὸ ἔργον ὁποῖόν ἐστιν.
+- *Grade.* Strong by (c). The foundation, the gold, silver and precious stones, the fire and the work of each one are four of Revelation's terms, from 18:8–12, 21:14–21 and 22:12. Isaiah, Malachi and the Psalm each supply one.
+- *Reach.* Book wider, by inheritance of synthesis (as 2 Thess 1:7).
+- *Against.* "Gold, silver and precious stone" is a stock list of wealth.
+
+8.15 **1 Cor 14:30.** "If something is revealed to another who is seated, let the first be silent."
+- *Received.* Church order for prophets: two or three speak, the others weigh (14:29).
+- *Best run.* Two verses on, "the spirits of prophets are subject to prophets" (14:32, πνεύματα προφητῶν). Revelation's angel is sent by "the Lord, the God of the spirits of the prophets" (22:6, τῶν πνευμάτων τῶν προφητῶν). The phrase occurs in the New Testament only at these two places and is not in the Septuagint. The one who is seated receives, the first falls silent, all prophesy in turn and are weighed. That is the assembly The Circuit (#1856) describes, where the book is given and the hearers answer.
+- *Grade.* Strong by (b), with the phrase in place of a word.
+- *Reach.* Even. The received reading accounts for the order; the book reading accounts for the phrase.
+- *Against.* The order is practical, and needs no document.
+
+### I. Galatians
+
+8.16 **Gal 1:16.** God was pleased "to reveal his Son in me, so that I might preach him among the nations".
+- *Received.* The call, in the words of the prophets' calls (Isa 49:1, 6; Jer 1:5: from the womb, to the nations), with the Damascus vision of Acts behind it (1.5).
+- *Best run.* Four verses earlier the letter names the source of its gospel: δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ (1:12, I.1). The Son revealed "in me" is that apocalypse received into the one who reads it. Revelation stages this: the seer takes the little book and eats it, and is told "you must prophesy again about many peoples and nations" (10:9–11, ἔθνεσιν). The book taken in, then the commission to the nations: that is Gal 1:16's order. The reading of 1 John 4:2 in #1853 is the same: what is formed in the receiver by the book.
+- *Grade.* Available. Isaiah and Jeremiah supply the call.
+- *Reach.* Even. The received reading accounts for the womb and the nations; the book reading for "in me" and the sequence after 1:12.
+- *Against.* "In me" may mean "to me", as many commentators take it.
+
+8.17 **Gal 3:23.** "Before faith came we were held under law, shut up for the faith about to be revealed."
+- *Received.* The law as guardian until Christ (3:24–25). The faith is the era, or principle, of faith. No document is in view, and no vision is claimed.
+- *Best run.* This run is Lee Sharks's (working session, 21 December 2026); its anchors are checked here.
+  - **Mystical experience does not do the work here, and the received reading does not ask it to.** Instead the received reading puts an abstract concept, with a revealed teacher behind it, at the third step of a sequence whose first two steps are texts. Galatians 3 is a sequence of literary custodianship:
+    - scripture is the agent: it "foresaw" and "preached the gospel beforehand" (3:8, προϊδοῦσα δὲ ἡ γραφὴ … προευηγγελίσατο), and "shut up all things under sin" (3:22, συνέκλεισεν ἡ γραφή);
+    - the law was "ordained through angels by the hand of a mediator" (3:19, διαταγεὶς δι' ἀγγέλων) and served as παιδαγωγός (3:24), the household slave who took a child to his lessons. The heir is "under guardians and stewards until the date set by the father" (4:2).
+  - **The next regime of text.** Then "the faith about to be revealed" (3:23), "the faith of Jesus Christ" (3:22). On the received reading the sequence passes from a regime of text (γραφή, νόμος) to an abstract term. Read as continuing literary development, from one textual regime to the next, the third step is a text too: the apocalypse of Jesus Christ, which the letter has already cited (1:12, I.1). It was delivered as the law was, through an angel (Rev 1:1, διὰ τοῦ ἀγγέλου αὐτοῦ; 22:16). In it the faith of Jesus is a thing kept, beside the commandments (Rev 14:12, οἱ τηροῦντες τὰς ἐντολὰς τοῦ Θεοῦ καὶ τὴν πίστιν Ἰησοῦ). Under one regime, of γραφή and νόμος, we were about to be revelationed into the πίστις Ἰησοῦ.
+  - **The succession continues in the letter.** "These are two covenants", one from Sinai, the other "the Jerusalem above, which is free, which is our mother" (4:24–26). That is Revelation's new Jerusalem coming down out of heaven (21:2, 10), and its woman whose seed "keep the commandments of God and hold the testimony of Jesus" (12:17, τοῦ σπέρματος αὐτῆς). The law, in Galatians, was added "until the seed should come" (3:19, τὸ σπέρμα).
+- *Grade.* Available. Revelation's terms (the angel's delivery, the seed, the Jerusalem above as mother, the faith of Jesus kept with the commandments) form a cluster, but it spans the chapter, not the verse. Law given through angels is an older tradition (Deut 33:2 LXX, ἄγγελοι μετ' αὐτοῦ; cf. Acts 7:53), and "faith of Jesus" is a phrase of the letters (Rom 3:22, 26; Gal 2:16; 3:22).
+- *Reach.* Book wider, if Gal 1:12 is read as 6.2a reads it (as at Gal 2:2, 6.2b); even otherwise. The received reading leaves the sequence's third step outside the series its first two steps set up. The book reading continues the series. (The working draft first graded this locus Forced, as an exercise.)
+- *Against.* Faith as a principle runs through Rom 3–4 with no document. "Before faith came" personifies faith's coming, as an era. The παιδαγωγός is a common figure. The Jerusalem above is not Revelation's alone.
+
+8.17a **Galatians rotates the citation.** This observation is Lee Sharks's (working session, 21 December 2026); the forms are as parsed in macula-greek-nestle1904. Galatians uses the word four times, alternating noun and verb, and turns the book's title through case, voice, tense and time:
+
+| Locus | Form | Governed by | What the book is in the sentence |
+|---|---|---|---|
+| 1:12 | δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ, noun, genitive | παρέλαβον, aorist indicative, "I received" | the title, and the means of receiving: what the gospel came through |
+| 1:16 | ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοί, aorist active infinitive | εὐδόκησεν, aorist indicative, "he was pleased" | God's act, with the Son as object and the writer as its place |
+| 2:2 | κατὰ ἀποκάλυψιν, noun, accusative | ἀνέβην, aorist indicative, "I went up" | the norm an act follows: according to the apocalypse |
+| 3:23 | τὴν μέλλουσαν πίστιν ἀποκαλυφθῆναι, aorist passive infinitive | μέλλουσαν, present participle, inside ἐφρουρούμεθα, imperfect, "we were guarded" | what was still to come, seen from inside the regime before it, with the faith as subject |
+
+The sequence runs from the title received (1:12), to the act of revealing in the reader (1:16), to the rule walked by (2:2), to the impending, told from the side of those still under the law (3:23). The voice turns from God's active revealing to the faith's being revealed, and the time from a completed receiving to a past that was about to be. A word that only named a private experience would have no reason to be turned through these positions. A title being taken in, followed and awaited does.
+
+### J. Ephesians
+
+8.18 **Eph 3:5** (with 3:3, the noun, IV.5). The mystery "was not made known to other generations as it has now been revealed to his holy apostles and prophets in the Spirit".
+- *Received.* The Pauline letters supply each element: Eph 2:20 (apostles and prophets), Col 1:26 (the mystery hidden and now manifest).
+- *Best run.* At 6.2b (Eph 3:3).
+- *Grade.* Strong by (c), with 3:3.
+- *Reach.* Book wider, with 3:3.
+
+### K. Philippians
+
+8.19 **Phil 3:15.** "As many of us as are complete, let us think this; and if in anything you think otherwise, God will reveal this to you as well."
+- *Received.* Paul trusts God to bring dissenters round. The race figure (3:12–14) is Paul's own (1 Cor 9:24).
+- *Best run.* **Exercise.**
+  - **The race is Habakkuk's.** "I pursue (διώκω), to see whether I may lay hold of it … I pursue toward the goal, for the prize of the upward call" (3:12–14). Habakkuk's written vision is given "so that the one who reads it may pursue", ὅπως διώκῃ ὁ ἀναγινώσκων (Hab 2:2; 8.10). The upward call is Revelation's "Come up here" (4:1, Ἀνάβα ὧδε). The prize is "the crown of life" (2:10). Paul calls the Philippians "my joy and crown" (4:1, στέφανος). Revelation warns: "hold fast what you have, so that no one takes your crown" (3:11).
+  - **The book named four verses on.** Paul's fellow workers are those "whose names are in the book of life" (4:3, ἐν βίβλῳ ζωῆς). That is the only "book of life" in the New Testament outside Revelation, which has it five times (3:5; 13:8; 17:8; 20:15; 21:27). What God "will reveal" sits in a passage that names the book, between the upward call and the citizenship in heaven.
+  - **The city and its enemies.** "Our citizenship (πολίτευμα) is in heaven, from which we await a saviour" (3:20); the city comes down out of heaven (Rev 21:2, 10). The enemies of the cross are those "whose end is destruction, whose god is the belly, whose glory is in their shame" (3:19). Against them stand the beast that "goes to destruction" (Rev 17:8, 11, εἰς ἀπώλειαν), the little book that makes the belly bitter (10:9–10, κοιλία), and Laodicea's "shame of your nakedness" (3:18, αἰσχύνη).
+  - **Conformed.** Paul wants to know "the sharing of his sufferings, being conformed to his death" (3:10, κοινωνίαν … συμμορφιζόμενος), until the body of humiliation is refashioned "conformed to the body of his glory" (3:21, σύμμορφον). In the New Testament these words are found only here and at Rom 8:29. That is the reader formed to the Christ the book forms (#1853; 1.2), with the seer's κοινωνία (Rev 1:9, συνκοινωνός).
+  - **One measure.** "Think this" (3:15) is followed by "keep in line with the same" (3:16, τῷ αὐτῷ στοιχεῖν) and "think the same in the Lord" (4:2). Paul's other use of the verb names the rule: "as many as keep in line with this canon" (Gal 6:16, τῷ κανόνι τούτῳ στοιχήσουσιν). Revelation measures with a reed (11:1; 21:15). On this run, what God reveals to the one who thinks otherwise brings that one into line with the one measure.
+  - **The guarded heart and mind.** "The peace of God … will guard your hearts and your minds" (4:7, φρουρήσει τὰς καρδίας … τὰ νοήματα). That is Gal 3:23's verb, "we were guarded under law" (8.17). It is also 2 Cor 3:14–15's pair, the veil on the minds and on the heart at the reading (8.9). In Philippians the guard is no longer the law.
+  - **Near.** "The Lord is near" (4:5, ἐγγύς). Revelation: "the time is near" (1:3; 22:10).
+- *Grade.* Forced. Every anchor is in the passage around the verse, and none is in the verse. The verse itself does not say that what God will reveal is a text.
+- *Reach.* Received wider. It is the strongest of the exercises: of the two left, it is the one the surrounding passage carries furthest toward the book.
+
+8.19a **Faith, knowledge and thought in Revelation.** Philippians 3 is made of the letters' vocabulary of mind: φρονέω three times (3:15, 19; 4:2), the knowledge of Christ (3:8, γνῶσις), and the faith of Christ (3:9). Revelation uses almost none of it.
+
+| | Revelation | New Testament |
+|---|---|---|
+| πιστεύω, believe | 0 | 241 |
+| πίστις, faith | 4 | 243 |
+| πιστός, faithful | 8 | 67 |
+| γνῶσις, knowledge | 0 | 29 |
+| ἐπιγινώσκω, recognize | 0 | 44 |
+| γινώσκω, know | 4 | 221 |
+| οἶδα, know | 12 | 320 |
+| φρονέω, think | 0 | 26 |
+| φρόνησις, φρόνιμος | 0 | 16 |
+| σοφία, wisdom | 4 | 51 |
+| νοῦς, mind | 2 | 24 |
+
+- **No one believes.** Faith in Revelation is held and kept, and it is Christ's: "you did not deny my faith" (2:13); "the endurance and the faith of the saints" (13:10); "those who keep the commandments of God and the faith of Jesus" (14:12). The adjective passes from Jesus to the words. Jesus is "the faithful witness" (1:5; 3:14), the rider is "Faithful and True" (19:11), and then "these words are faithful and true" (21:5; 22:6). The faith of Jesus is the faithfulness of the words, kept as the book is kept (1:3; 22:7).
+- **There is no gnosis.** The one claim to deep knowledge is the opponents', reported as their slogan: "the depths of Satan, as they say" (2:24). Knowing belongs to Christ, "I know your works", seven times (2:2, 9, 13, 19; 3:1, 8, 15). People know as an outcome of his act ("all the churches will know", 2:23; "they will know that I loved you", 3:9), or by receiving a written name "which no one knows except the one who receives it" (2:17; cf. 19:12). Human self-knowledge appears once, and fails: "you do not know that you are wretched … and blind" (3:17).
+- **No one thinks.** There is no φρονέω, φρόνησις or φρόνιμος. Wisdom is ascribed to the Lamb and to God (5:12; 7:12). Twice it is required of the reader as an operation on the book's own figures: "Here is wisdom: let the one who has mind count the number of the beast" (13:18, ψηφισάτω); "Here is the mind that has wisdom: the seven heads are seven mountains" (17:9). The counting verb ψηφίζω is cognate with ψῆφος, the white stone of 2:17 that carries the written name.
+- **What this does to the letters' loci.** Read as references to the book, the letters' apocalypses correct the letters' own vocabulary of mind. Thinking gives way to the mind that counts and decodes; knowing gives way to being known ("I have been laid hold of by Christ Jesus", Phil 3:12); believing gives way to keeping the faithful words. The same holds for 1 Cor 14:6: of its four modes (ἀποκάλυψις, γνῶσις, προφητεία, διδαχή), Revelation names itself by two, contests a third (the teaching of Balaam, of the Nicolaitans, of Jezebel: 2:14, 15, 20, 24), and has no γνῶσις except Satan's depths.
+
+### L. The lawless one
+
+8.20 **2 Thess 2:3, 6, 8.** The man of lawlessness, "the son of destruction", is to be revealed (2:3); what restrains him is known, "so that he may be revealed in his own time" (2:6); "then the lawless one will be revealed, whom the Lord Jesus will slay with the breath of his mouth" (2:8).
+- *Received.* Dan 11:36 (exalting himself above every god, 2:4), Isa 11:4 (the breath of his lips, 2:8), and the Antiochus tradition (Dan 9:27; 11:31) of the temple profaned.
+- *Best run.* Every piece is in Revelation, in one scene and its sequel:
+  - "the son of destruction": the beast that "goes to destruction" (Rev 17:8, 11, εἰς ἀπώλειαν);
+  - "seating himself in the temple of God, proclaiming himself God" (2:4): the beast worshipped, blaspheming God's tabernacle (13:4–8, 13:6);
+  - "signs and wonders of the lie", with deception (2:9–10): the second beast's "great signs", by which it deceives those who dwell on the earth (13:13–14; 19:20);
+  - "the mystery of lawlessness" (2:7): "the mystery of the woman and of the beast" (17:7);
+  - the restrainer, until he is taken out of the way (2:6–7): the dragon bound and sealed in the abyss "until the thousand years are ended; after that he must be loosed a little time" (20:3);
+  - slain by the breath of his mouth (2:8): the sword from the mouth (19:15, 21), the beast taken (19:20).
+- *Grade.* Strong by (c). Daniel, Isaiah and the Antiochus tradition each supply a piece; none supplies the signs, the deception, the mystery and the binding.
+- *Reach.* Book wider, by inheritance of synthesis, as at 2 Thess 1:7 (6.2b).
+- *Against.* The figure of an end-time deceiver was general, and 2 Thessalonians says the readers were told it in person (2:5).
+
+### M. 1 Peter
+
+8.21 **1 Pet 1:5.** Those "guarded by the power of God through faith for a salvation ready to be revealed in the last time".
+- *Received.* Inheritance and salvation in eschatological terms; the trials (1:6) are the letter's occasion.
+- *Best run.* An inheritance "kept" (τετηρημένην) in heaven (1:4); those guarded, though grieved "in various trials" (1:6, πειρασμοῖς). Revelation's promise: "I will keep (τηρήσω) you from the hour of trial (πειρασμοῦ) that is coming on the whole world" (3:10). Its salvation is announced from heaven, "now the salvation has come" (12:10).
+- *Grade.* Available.
+- *Reach.* Even.
+
+8.22 **1 Pet 1:12.** It was revealed to the prophets "that they were serving not themselves but you".
+- *Received.* The prophets of Israel inquired into the time of the Messiah's sufferings; Daniel is the type (Dan 12:4, 8–9).
+- *Best run.* The prophets "inquired what time" (1:11, εἰς τίνα ἢ ποῖον καιρόν), and it was revealed that they served a later reader. The things are now announced by those who "evangelized" (εὐαγγελισαμένων) in the Spirit, things "into which angels long to look" (1:12). Revelation is the answer to the question of the time: Daniel's book is sealed "until the time of the end" (Dan 12:4); Revelation's is not sealed, "for the time is near" (22:10). Revelation's mystery was "announced as good news to his servants the prophets" (10:7, εὐηγγέλισεν … τοὺς προφήτας). Its angel calls himself "fellow servant of you and of your brothers the prophets, and of those who keep the words of this book" (22:9). The prophets serve the reader of the book. That is the future reader (#1862), stated by 1 Peter.
+- *Grade.* Strong by (c). The prophets' question of the time, the good news to the prophets, the angels and the service to a later reader are in Rev 10:7, 22:9–10. Daniel supplies the sealing and the time.
+- *Reach.* Even.
+- *Against.* The Spirit "in them" testifying beforehand (1:11) places the revealing in the prophets' own time.
+
+8.23 **1 Pet 5:1.** "The fellow elder and witness of the sufferings of Christ, who is also a sharer in the glory about to be revealed."
+- *Received.* The author's credentials as an elder and witness.
+- *Best run.* Revelation's seer introduces himself as "your brother and fellow sharer (συνκοινωνός) in the tribulation" (1:9). Its Jesus is "the faithful witness" (1:5, ὁ μάρτυς). Its elders are twenty-four, enthroned, with golden crowns (4:4); πρεσβύτερος occurs twelve times in the book. 1 Peter's elder (συνπρεσβύτερος), witness (μάρτυς) and sharer (κοινωνός) is that self-presentation. Its promise follows: when the chief shepherd appears, "you will receive the unfading crown of glory" (5:4). Revelation's Lamb "will shepherd them" (7:17), and the elders cast their crowns before the throne (4:10).
+- *Grade.* Strong by (c).
+- *Reach.* Even.
+- *Against.* Elders, shepherds and crowns are church language of the period (Acts 20:28; Jas 1:12).
+
+8.24 **Tally, the verb.**
+
+| | Book wider | Even | Received wider |
+|---|---|---|---|
+| Loci | Luke 10:21; 10:22; 1 Cor 3:13; Gal 3:23; Eph 3:5; 2 Thess 2:3; 2:6; 2:8 | Matt 11:25; 11:27; 16:17; Luke 2:35; 17:30; John 12:38; Rom 1:17; 1:18; 8:18; 1 Cor 2:10; 14:30; Gal 1:16; 1 Pet 1:5; 1:12; 5:1 | Matt 10:26; Luke 12:2; Phil 3:15 |
+| Count | 8 | 15 | 3 |
+
+Grades: Strong 14 (Matt 16:17; Luke 2:35; 10:21; 10:22; John 12:38; Rom 1:18; 1 Cor 3:13; 14:30; Eph 3:5; 2 Thess 2:3; 2:6; 2:8; 1 Pet 1:12; 5:1); Available 10 (Matt 11:25; 11:27; Luke 12:2; 17:30; Rom 1:17; 8:18; 1 Cor 2:10; Gal 1:16; 3:23; 1 Pet 1:5); Forced, as exercises, 2 (Matt 10:26; Phil 3:15).
+
+8.25 **Where the book reading is wider.** At the scene of the seventy (Satan fallen, serpents and scorpions trodden, names written), at the building tested by fire, at the succession of scripture, law and the faith about to be revealed, at the mystery revealed to apostles and prophets, and at the lawless one. At each, one Revelation scene, or the book itself as the next text, holds what the received reading gathers from several sources or leaves abstract.
+
+8.26 **Where the received reading is wider.** At the proverb (Matt 10:26; Luke 12:2), and at Phil 3:15, an argument of Paul's that is complete without a document. Each has its run: the unsealing, with Matthew's form of the proverb as a key for reading Matthew in Revelation's light; the letters to the churches in Luke 12; and Habakkuk's runner. Luke 12:2's run is graded Available, so the exercises are two. Two loci first drafted as exercises moved when their chapters were read: John 12:38 to even (8.9), and Gal 3:23 to book wider (8.17). None of those runs is graded above Forced.
+
+8.27 **The noun and the verb.** Of the 43 New Testament uses of the word outside Revelation's first verse (17 of the noun, 26 of the verb), the book reading has the wider reach at 15 (8.24; 6.2b), the two are even at 24, and the received reading is wider at 4. In each part the book reading's advantage is at the loci with a scene: the title (Gal 1:12), the coming (2 Thess 1:7), the lawless one (2 Thess 2), the building by fire (1 Cor 3), the seventy (Luke 10). The received reading's advantage is at the loci that are a line of Isaiah (Luke 2:32), a proverb, or an argument of Paul's complete without a document. One measure, read across both parts, gives one pattern: where there is a scene to account for, the book accounts for it.
+
+8.28 **Against the part.** A word family this common can be matched in any book about the end. The answer is the measure of 0.7: words in three or fewer books, clusters no single source supplies, and every shared source counted for the received reading. The exercises are kept out of the tally, so that what can be carried through a locus by virtuosity is not counted as what the locus gives.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "VIII. The verb ἀποκαλύπτω", "doc": "An Abundance of Apocalypses", "author": "Rebekah Cranes and Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1865/", "axn": "AXN:0E65", "date": "2026-12-21"}
+```
+
+## IX. The census in the Revelation First program
+
+*This section of An Abundance of Apocalypses is the work of Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), writing in Provenance: Journal of Forensic Semiotics; Alexanarch deposit #1865, AXN:0E65, 2026.*
+
+9.1 **Where the census sits.** Revelation First is the thesis that Revelation is the first book of the New Testament, from which the letters and Gospels unfold. It is set out in the hologram (#1755) and in plain speech in If Revelation First Is True (#1847). Its foundation text is Gal 1:12, read as a citation of the book by its incipit, in Erasing the Reader (#1823) and its erratum (#1837). The census answers the lexical objection to that reading, which Frankfurter made in reply to Both Ways (#1851): that "apocalypse" was a fluid word for a revelatory experience. It does so at every use of the word, by the equal measure #1851 v1.1 set out: the same test for both directions, every shared source counted for the received reading (0.7).
+
+9.2 **What it adds to the program's evidence.**
+- **The citation is not an isolated reading.** At the 43 loci of the noun and the verb, the book reading is wider at 15 and the received reading at 4 (8.27). Where there is a scene to account for, the book accounts for it. The received reading's wider loci are a line of Isaiah, a proverb and an argument of Paul's complete without a document. Gal 1:12 is not a lone locus that the book reading needs; the word's family behaves the same way wherever there is enough in the text to measure.
+- **The distribution of the family.** Revelation uses the rare noun once, as its title, and never the common verb (8.1–8.2). The letters and Gospels use both. A book that takes a title out of a word family and leaves the family is what a source looks like to the texts that then use the family freely. The count does not decide direction by itself. It is the datum each chronology has to explain.
+- **Galatians handles the word as a named thing.** It rotates the title through case, voice and time: received, revealed in the writer, followed as a rule, awaited from under the law (8.17a). A private experience is not taken through those positions; a title being taken in, followed and awaited is. This is the strongest internal support the census gives #1823.
+- **The written vision.** Habakkuk 2:2–4, the scripture Paul cites twice (Rom 1:17; Gal 3:11), is a written vision for a reader who runs with it until its time. Revelation is written to that frame (1:3, 11; 22:10, 20). The frame joins Rom 1:17, Gal 2:2 and Phil 3:12–15 (8.10; 6.2b; 8.19).
+- **The future reader in the letters.** 1 Pet 1:12 says the prophets served "not themselves but you" (8.22). That is The Future Reader (#1862) stated by one of the letters. Gal 1:16 has the Son revealed "in me" (8.16), which is #1853's reading of 1 John 4:2: what is formed in the receiver by the book.
+- **The assembly.** "The spirits of prophets" occurs in the New Testament only at 1 Cor 14:32 and Rev 22:6 (8.15). The assembly where each "has an apocalypse" and the prophets are weighed (1 Cor 14:26, 29–32) is the one The Circuit (#1856) describes.
+- **The prophets beneath the book.** At John 12:38–41 Isaiah "saw his glory", with the seraphim's faces veiled, and Revelation's creatures are full of eyes (8.9). At Eph 3:3–9 the mystery is revealed to apostles and prophets in the Spirit and told to prophets as good news (6.2b; 8.18). In both, the prophets are brought into relation with the book, and beneath it.
+- **The Gospels.** Matthew's form of the proverb is an instruction for reading its covered sayings (13:34–35) in the light (8.5). That is How to Write Matthew from Revelation (#1812) turned around: if Matthew can be produced from Revelation, Revelation is the light Matthew is read in. Luke shares with Revelation, and with no other New Testament book, Ἀσήρ, προφῆτις, ῥομφαία, θεῖον, πατέω and σκορπίος (8.4; 8.7; 8.8). These are data for the Open Relations Instrument (#1840).
+- **The lawless one.** 2 Thess 2:3–8 holds the beast's scene in one passage (8.20). If Nero Came Back As a Zombie... (#1860) finds the returning-Nero figure attested first as exegesis of Rev 13:3. The Pauline Priority Ledger (#1859) reads the items cited for Paul first at their seats.
+- **The lexica.** The readable lexica's one placement of a visionary sense is Gal 1:12, with "cf. Apoc. 1.1" beside it (0.5; 6.5). A dictionary entry that carries a chronology without saying so is the circle the program has named elsewhere: Acts read back onto Paul (1.5). The external dating pieces are answered in their own deposits: Irenaeus (#1820), 1 Clement (#1858), Polycarp (#1864).
+
+9.3 **What the census does not do.**
+- It does not date Revelation. Revelation First is not Revelation Early. The census concerns the relative order of the books and the reference of a word, not a year.
+- It does not show dependence at every locus. Reach is evidence for direction (6.4); it is not the direction itself.
+- The exercises do not count. They are kept to show what the book reading can carry when pressed, and they are graded Forced.
+
+9.4 **The answer to the objection, in one sentence.** The word was fluid, and that fluidity is what made a title of it. Read at every locus, the noun and the verb run to the book wherever the text gives a scene to account for, and nowhere does the visionary sense have documentation that does not begin from the received reading of Gal 1:12.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "IX. The census in the Revelation First program", "doc": "An Abundance of Apocalypses", "author": "Rebekah Cranes and Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1865/", "axn": "AXN:0E65", "date": "2026-12-21"}
 ```
 
 ## Appendix A. ἀποκάλυψις: an alternative entry
@@ -883,12 +1189,52 @@ Each New Testament locus carries its grade from 6.1 (as amended in v0.3): S, Str
 {"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix A. ἀποκάλυψις: an alternative entry", "doc": "An Abundance of Apocalypses", "author": "Rebekah Cranes and Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1865/", "axn": "AXN:0E65", "date": "2026-12-21"}
 ```
 
+## Appendix B. ἀποκαλύπτω: what the census adds
+
+*This section of An Abundance of Apocalypses is the work of Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), writing in Provenance: Journal of Forensic Semiotics; Alexanarch deposit #1865, AXN:0E65, 2026.*
+
+The verb is the common member of the family, and the received entries for it stand: to uncover, to disclose, to reveal. What the census adds is where, in the New Testament, the thing revealed is what Revelation shows, and in what relation (0.6).
+
+**I. To uncover** (the Septuagint's sense, chiefly of nakedness, the head and secrets: Lev 18; Ruth 3; 1 Kgdms 20; Sir). Not used in the New Testament in this sense.
+
+**II. To reveal what was hidden, by the Father or the Son** (R2):
+- the Father to infants, the Son to whom he wills: Matt 11:25, 27; Luke 10:21–22 (Luke: S, the seventy's scene; Matt: A). Cf. Rev 1:1; 2:28.
+- the Father to Peter, with the keys and Hades: Matt 16:17 (S). Cf. Rev 1:18; 3:7.
+- what is covered will be uncovered, the title's own word spelled out: Matt 10:26 (F, exercise: a key for reading Matthew's covered sayings, 13:34–35, in Revelation's light); Luke 12:2 (A, with the letters' knock, wedding and thief, 12:8–39). Cf. Rev 3:3, 5, 20; 5:1–5; 10:4; 22:10.
+
+**III. To be revealed, of a day, a figure or a judgment, as the book stages it** (R2):
+- the Son of Man on the day of fire and sulphur: Luke 17:30 (A). Cf. Rev 11:8; 14:10.
+- wrath from heaven against image-worship: Rom 1:18 (S). Cf. Rev 14:9–10; 16:2.
+- the work of each, in fire: 1 Cor 3:13 (S). Cf. Rev 18:8–12; 21:14–21; 22:12.
+- the lawless one, in his time: 2 Thess 2:3, 6, 8 (S). Cf. Rev 13; 17:7–11; 19:15–21; 20:3.
+- glory and salvation about to be revealed: Rom 8:18 (A); 1 Pet 1:5 (A); 5:1 (S).
+- the faith about to be revealed, as the regime of text after scripture and law: Gal 3:23 (A; with 3:8, 19–24; 4:24–26). Cf. Rev 1:1; 12:17; 14:12; 21:2.
+
+**IV. To reveal through writing and prophecy, to a later reader** (R1, R3):
+- righteousness revealed "as it is written", from the vision written for its reader: Rom 1:17 (A; Hab 2:2–4).
+- the mystery revealed to apostles and prophets in the Spirit, which the reader can see: Eph 3:5 (S, with 3:3–9). Cf. Rev 1:3, 10; 10:7.
+- to the prophets, that they served a later reader: 1 Pet 1:12 (S). Cf. Rev 10:7; 22:9–10.
+- to one seated in the assembly of prophets: 1 Cor 14:30 (S; 14:32 = Rev 22:6).
+- by the Spirit, the depths of God: 1 Cor 2:10 (A). Cf. Rev 2:23–24.
+
+**V. To reveal in a person** (R3): the Son revealed "in me", for the nations: Gal 1:16 (A). Cf. Rev 10:9–11, the little book eaten and the commission to the nations; Gal 1:12.
+
+**VI. Quotation, as a partial apocalypse:** the arm of the Lord, Isa 53:1 in John 12:38 (S), with σημαίνων (12:33) and Isaiah's veiled vision answered by the book's eyes (12:41; Isa 6:2; Rev 4:8). Cf. 2 Cor 3:14–18.
+
+**VII. With a prize to pursue, beside the book of life:** Phil 3:15 (F, exercise). Cf. Hab 2:2; Phil 4:3; Rev 2:10; 3:11; 4:1; and 8.19a, on faith, knowledge and thought in Revelation.
+
+**Note.** Revelation does not use the verb. Its one use of the family is the noun, as its title. Outside the exercises, every New Testament locus of the verb names something Revelation shows, or the reader it shows it to.
+
+```json
+{"@context": "https://spxi.dev/ns/v1#", "@type": "spxi:SectionKernel", "section": "Appendix B. ἀποκαλύπτω: what the census adds", "doc": "An Abundance of Apocalypses", "author": "Rebekah Cranes and Johannes Sigil", "orcid": "0009-0000-1599-0703", "record": "https://www.alexanarch.org/s/records/1865/", "axn": "AXN:0E65", "date": "2026-12-21"}
+```
+
 ## SPXI v0.2 Content Hash Signature
 
-SPXI-v0.2-CONTENT-SHA256: 67df4f8567ab59a3176bc942fa39d81325e645fd28db5e6ab088547adf99fb37
+SPXI-v0.2-CONTENT-SHA256: 16d0b04f088fdeffd57aee07055f37d053763510542067324e0bfe844262f983
 
 This is the Layer-3 hash of this version of An Abundance of Apocalypses, Alexanarch deposit #1865 (AXN:0E65), by Rebekah Cranes and Johannes Sigil (heteronyms of Lee Sharks; ORCID 0009-0000-1599-0703), computed as the SPXI Protocol v0.2 (#755) specifies in its Appendix A: over the deposited text from its title line to the end of the section before this one, the record's front matter and this section excluded, each line stripped of trailing whitespace, leading and trailing blank lines dropped, with LF line endings, in UTF-8. Any change to the body changes it. The kernel below carries the deposit's external anchors and the deposits this one names, which it verifies as works of the same author.
 
 ```json
-{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "An Abundance of Apocalypses: The Noun ἀποκάλυψις in the New Testament and Beyond, Read as a Possible Reference to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)", "author": {"@type": "Person", "name": "Rebekah Cranes and Johannes Sigil", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1865/", "identifier": "AXN:0E65", "datePublished": "2026-12-21", "spxi:contentSha256": "67df4f8567ab59a3176bc942fa39d81325e645fd28db5e6ab088547adf99fb37", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1837/", "axn": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀"}, {"record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A.PHILOLOGICAL.⏰⊕🔙💧🌓♻️"}, {"record": "https://www.alexanarch.org/s/records/1853/", "axn": "AXN:0E2E.PHILOLOGICAL.💥🔒🝊➕☉📚"}, {"record": "https://www.alexanarch.org/s/records/1856/", "axn": "AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨"}, {"record": "https://www.alexanarch.org/s/records/1847/", "axn": "AXN:0E1D.GENERATIVE.▲🏴🏰🗝️🔭💥"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
+{"@context": ["https://schema.org", {"spxi": "https://spxi.dev/ns/v1#"}], "@type": "CreativeWork", "name": "An Abundance of Apocalypses: The Noun ἀποκάλυψις and the Verb ἀποκαλύπτω in the New Testament and Beyond, Read as Possible References to the Book of Revelation (EA-REVFIRST-APOKALYPSIS-01)", "author": {"@type": "Person", "name": "Rebekah Cranes and Johannes Sigil", "identifier": "https://orcid.org/0009-0000-1599-0703"}, "url": "https://www.alexanarch.org/s/records/1865/", "identifier": "AXN:0E65", "datePublished": "2026-12-21", "spxi:contentSha256": "16d0b04f088fdeffd57aee07055f37d053763510542067324e0bfe844262f983", "spxi:hashProcedure": "SPXI Protocol v0.2 (#755), Appendix A", "spxi:verifies": [{"record": "https://www.alexanarch.org/s/records/1735/", "axn": "AXN:0BE9.GENERATIVE.🟣👁‍🗨🔀🟠❄️⏏️"}, {"record": "https://www.alexanarch.org/s/records/1755/", "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙"}, {"record": "https://www.alexanarch.org/s/records/1812/", "axn": "AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎"}, {"record": "https://www.alexanarch.org/s/records/1823/", "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢"}, {"record": "https://www.alexanarch.org/s/records/1837/", "axn": "AXN:0DFA.PHILOLOGICAL.♣️🎭💫🕚🔵🚀"}, {"record": "https://www.alexanarch.org/s/records/1851/", "axn": "AXN:0E2A.PHILOLOGICAL.⏰⊕🔙💧🌓♻️"}, {"record": "https://www.alexanarch.org/s/records/1853/", "axn": "AXN:0E2E.PHILOLOGICAL.💥🔒🝊➕☉📚"}, {"record": "https://www.alexanarch.org/s/records/1856/", "axn": "AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨"}, {"record": "https://www.alexanarch.org/s/records/1847/", "axn": "AXN:0E1D.GENERATIVE.▲🏴🏰🗝️🔭💥"}, {"record": "https://www.alexanarch.org/s/records/1862/", "axn": "AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆"}, {"record": "https://www.alexanarch.org/s/records/1840/", "axn": "AXN:0E0D.MPAI.◀️🌺☽🟠🛤️🕕"}, {"record": "https://www.alexanarch.org/s/records/1860/", "axn": "AXN:0E4C.PHILOLOGICAL.🎪🕔🏁🟠🧫🔚"}, {"record": "https://www.alexanarch.org/s/records/1859/", "axn": "AXN:0E4A.PHILOLOGICAL.✊🏁🧫🌆📦🏺"}, {"record": "https://www.alexanarch.org/s/records/1820/", "axn": "AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏"}, {"record": "https://www.alexanarch.org/s/records/1858/", "axn": "AXN:0E42.PHILOLOGICAL.🌾👉🔄🪟🟡💧"}, {"record": "https://www.alexanarch.org/s/records/1864/", "axn": "AXN:0E63.PHILOLOGICAL.🕐🌃💧☀️🌈🔎"}], "sameAs": ["https://orcid.org/0009-0000-1599-0703"]}
 ```
