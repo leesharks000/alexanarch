@@ -32,9 +32,14 @@ import requests
 api = HfApi(token=os.environ["HF_TOKEN"])
 api.create_repo(HF_REPO, repo_type="dataset", private=True, exist_ok=True)
 # Bundles and release assets are binary; the Hub refuses binary files outside LFS/Xet unless .gitattributes routes them there.
-api.upload_file(path_or_fileobj=("*.bundle filter=lfs diff=lfs merge=lfs -text\n"
-                                 "repos/*/releases/** filter=lfs diff=lfs merge=lfs -text\n").encode(),
-                path_in_repo=".gitattributes", repo_id=HF_REPO, repo_type="dataset", commit_message="route bundles and release assets to Xet")
+for attempt in range(8):
+    try:
+        api.upload_file(path_or_fileobj=("*.bundle filter=lfs diff=lfs merge=lfs -text\n"
+                                         "repos/*/releases/** filter=lfs diff=lfs merge=lfs -text\n").encode(),
+                        path_in_repo=".gitattributes", repo_id=HF_REPO, repo_type="dataset", commit_message="route bundles and release assets to Xet")
+        break
+    except Exception as e:                                     # the hourly commit limit clears within the hour
+        print("  .gitattributes retry", attempt + 1, str(e)[:200], flush=True); time.sleep(300)
 
 
 def gh(path, token=API_TOKEN):
@@ -67,14 +72,33 @@ def sha256(p):
     return h.hexdigest()
 
 
+# The Hub allows 128 commits an hour per repository, so files are staged under STAGE (laid out as they will sit in the dataset) and
+# committed in batches: one commit per ~2 GB, and one for any repository larger than that.
+STAGE = WORK / "stage"; STAGE.mkdir(parents=True, exist_ok=True)
+BATCH_BYTES = 2 * 1024**3
+
+
 def put(local, remote):
-    for attempt in range(4):
+    """Stage a file at its place in the dataset (moved, not copied)."""
+    dest = STAGE / remote; dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(local), dest)
+
+
+def staged_bytes():
+    return sum(f.stat().st_size for f in STAGE.rglob("*") if f.is_file())
+
+
+def flush(label):
+    if not any(f.is_file() for f in STAGE.rglob("*")): return
+    for attempt in range(6):
         try:
-            api.upload_file(path_or_fileobj=str(local), path_in_repo=remote, repo_id=HF_REPO, repo_type="dataset",
-                            commit_message=f"{remote} ({STAMP})"); return
+            api.upload_folder(folder_path=str(STAGE), path_in_repo="", repo_id=HF_REPO, repo_type="dataset",
+                              commit_message=f"{label} ({STAMP})"); break
         except Exception as e:
-            print("  upload retry", attempt + 1, e, flush=True); time.sleep(30 * (attempt + 1))
-    raise SystemExit(f"upload failed: {remote}")
+            print("  upload retry", attempt + 1, str(e)[:300], flush=True); time.sleep(120 * (attempt + 1))
+    else:
+        raise SystemExit(f"upload failed: {label}")
+    shutil.rmtree(STAGE); STAGE.mkdir(parents=True, exist_ok=True)
 
 
 def clone_url(name, private):
@@ -92,6 +116,7 @@ print(f"{len(repos)} repositories; private included: {bool(GH_TOKEN)}", flush=Tr
 
 for r in repos:
     name, private = r["name"], r.get("private", False)
+    if (r.get("size") or 0) * 1024 >= BATCH_BYTES: flush(f"before {name}")   # a large repository gets its own commit
     rec = {"private": private, "size_kb_reported": r.get("size"), "default_branch": r.get("default_branch"), "fork": r.get("fork", False),
            "description": r.get("description"), "homepage": r.get("homepage")}
     t0 = time.time(); print(f"── {name} ({r.get('size')} KB{', private' if private else ''})", flush=True)
@@ -106,7 +131,7 @@ for r in repos:
         shutil.rmtree(mirror)
         sh("git", "bundle", "verify", str(b))
         rec["bundle"] = {"path": f"repos/{name}/{name}.bundle", "bytes": b.stat().st_size, "sha256": sha256(b)}
-        put(b, rec["bundle"]["path"]); b.unlink()
+        put(b, rec["bundle"]["path"])
     except subprocess.CalledProcessError as e:
         rec["bundle_error"] = (e.stderr or "")[-500:].replace(GH_TOKEN, "***") if GH_TOKEN else (e.stderr or "")[-500:]
         print("  bundle failed:", rec["bundle_error"][-200:], flush=True)
@@ -142,16 +167,16 @@ for r in repos:
                     with requests.get(url, headers={"User-Agent": "alexanarch-backup", **hdr}, stream=True, timeout=600) as resp, open(ap, "wb") as f:
                         resp.raise_for_status(); shutil.copyfileobj(resp.raw, f)
                     entry["sha256"] = sha256(ap); entry["path"] = f"repos/{name}/releases/{rel.get('tag_name')}/{a['name']}"
-                    put(ap, entry["path"]); ap.unlink(); rec["releases"]["assets"].append(entry)
+                    put(ap, entry["path"]); rec["releases"]["assets"].append(entry)
     except Exception as e:
         rec["releases_error"] = str(e)[:300]
     shutil.rmtree(d, ignore_errors=True)
     rec["seconds"] = round(time.time() - t0)
     manifest["repositories"][name] = rec
-    mp = WORK / "MANIFEST.json"; mp.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-    put(mp, "MANIFEST.json")                                   # after every repository, so a stopped run still says what it holds
+    (STAGE / "MANIFEST.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")   # each commit carries the manifest so far
+    if staged_bytes() >= BATCH_BYTES: flush(f"through {name}")
 
-readme = WORK / "README.md"
+readme = STAGE / "README.md"
 readme.write_text(f"""# Custody copy of github.com/{OWNER}
 
 Private. Taken {STAMP} by .github/workflows/account-backup.yml in leesharks000/alexanarch. One folder per repository under `repos/`:
@@ -161,7 +186,8 @@ MANIFEST.json gives, for each repository, the commit of every branch at the time
 Restore a repository: download `repos/<name>/<name>.bundle`, then `git clone <name>.bundle <name>`.
 Check a copy: `git bundle verify <name>.bundle`, and compare `sha256sum` with MANIFEST.json.
 """, encoding="utf-8")
-put(readme, "README.md")
+(STAGE / "MANIFEST.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+flush("README and final manifest")
 try:
     api.super_squash_history(repo_id=HF_REPO, repo_type="dataset")   # keep the latest copy only, so the private quota holds
 except Exception as e:
