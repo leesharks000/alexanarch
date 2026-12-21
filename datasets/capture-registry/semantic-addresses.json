@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-20T15:40:05Z",
+  "regenerated_at": "2026-12-21T09:47:45Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "b87218138af3e1e139720fccc048c5cde9f820423d8a239feed2e0cde6e3aa26",
+    "mm-main-capture": "fabaf256a2daf25381d955851ef4f23a88b042d2c0dc5df3cc8673fa26093857",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,16 +30,16 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3143,
-  "total_observations": 1781,
+  "total_addresses": 3137,
+  "total_observations": 1775,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1391,
+    "observed_address": 1385,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2263,
-    "single_concept": 864,
+    "unmatched": 2261,
+    "single_concept": 860,
     "multi_concept": 16
   },
   "addresses": {
@@ -63847,6 +63847,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-19",
       "latest_status": "WRITING TECHNOLOGY AND ANCIENT MEDIA AT ALEXANARCH AGAINST CONSENSUS ON CHATGPT, FROM THE ASK PAGE — #902 AS THE FIELD STATEMENT, THE DEPARTURE PLACED IN THE INVARIANT"
+    },
+    "read this like a poem, extensively, grounding in archival context: https://www.alexanarch.org/removals": {
+      "canonical_query": "read this like a poem, extensively, grounding in archival context: https://www.alexanarch.org/removals",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-21",
+          "status": "REMOVALS READ AS A POEM, CHATGPT — EXACT AT THE PAGE; NAMES NO ONE; THE CAPTURES TAKEN FOR HUMAN RECEPTION",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "removals-read-as-poem-chatgpt-20261221",
+          "gallery_url": "https://www.alexanarch.org/captures/#removals-read-as-poem-chatgpt-20261221",
+          "record_url": "https://www.alexanarch.org/captures/removals-read-as-poem-chatgpt-20261221/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#removals-read-as-poem-chatgpt-20261221",
+          "details_excerpt": "REMOVALS READ AS A POEM, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-21, ONE ROUND. Composed from the page alone, every quotation exact; names no one; reads the withdrawn captures as human reception; repeats the home page"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "person",
+        "spxi_treatment": "full",
+        "basis": "The removals notice at alexanarch.org/removals/, signed Lee Sharks, named in the string by its address. Recorded 2026-12-21."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-21",
+      "latest_status": "REMOVALS READ AS A POEM, CHATGPT — EXACT AT THE PAGE; NAMES NO ONE; THE CAPTURES TAKEN FOR HUMAN RECEPTION"
     },
     "real subsumption": {
       "canonical_query": "real subsumption",
