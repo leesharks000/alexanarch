@@ -4,9 +4,6 @@ name: Account backup (custody copy off GitHub)
 # Reads only; changes no repository. See scripts/account_backup.py for what is copied and how to restore.
 # Private repositories are included once a read-only GitHub token is stored as the secret BACKUP_READ_TOKEN.
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/account-backup.yml', 'scripts/account_backup.py']
   schedule:
     - cron: '17 7 1 * *'   # monthly, the 1st, 07:17 UTC
   workflow_dispatch:

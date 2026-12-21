@@ -126,12 +126,15 @@ for r in repos:
         sh("git", "clone", "--mirror", "--quiet", clone_url(name, private), str(mirror))
         heads = sh("git", "for-each-ref", "--format=%(refname) %(objectname)", cwd=mirror).split("\n")
         rec["refs"] = {h.split(" ")[0]: h.split(" ")[1] for h in heads if h.strip()}
+        if not rec["refs"]: raise FileNotFoundError("empty")      # a repository with no commits has nothing to bundle
         b = d / f"{name}.bundle"
         sh("git", "bundle", "create", str(b), "--all", cwd=mirror)
         shutil.rmtree(mirror)
         sh("git", "bundle", "verify", str(b))
         rec["bundle"] = {"path": f"repos/{name}/{name}.bundle", "bytes": b.stat().st_size, "sha256": sha256(b)}
         put(b, rec["bundle"]["path"])
+    except FileNotFoundError:
+        rec["empty"] = True; shutil.rmtree(d / "mirror.git", ignore_errors=True); print("  empty repository: no commits", flush=True)
     except subprocess.CalledProcessError as e:
         rec["bundle_error"] = (e.stderr or "")[-500:].replace(GH_TOKEN, "***") if GH_TOKEN else (e.stderr or "")[-500:]
         print("  bundle failed:", rec["bundle_error"][-200:], flush=True)
@@ -192,6 +195,6 @@ try:
     api.super_squash_history(repo_id=HF_REPO, repo_type="dataset")   # keep the latest copy only, so the private quota holds
 except Exception as e:
     print("squash skipped:", e)
-missing = [n for n, v in manifest["repositories"].items() if "bundle" not in v]
+missing = [n for n, v in manifest["repositories"].items() if "bundle" not in v and not v.get("empty")]
 print(f"done: {len(manifest['repositories']) - len(missing)} of {len(manifest['repositories'])} bundled; not bundled: {missing}")
 sys.exit(1 if missing else 0)
