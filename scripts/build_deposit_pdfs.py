@@ -252,6 +252,47 @@ LACUNA_CLASSES = {"description_only", "stub_short", "severed_media", "missing"}
 POINTER_CLASSES = {"excerpt_crossref", "dataset_pointer", "site_canonical"}
 
 
+# ── ORCID check (2026-12-20, Lee Sharks: "my orcid gets printed only from lee sharks or one of the heteronyms, or so theres a check
+# rather than automated gen"). The ORCID is printed only when a creator is named in data/api/orcid-bearers.json; any other creator is
+# recorded in data/api/orcid-unmatched.json for a ruling, and the PDF carries no ORCID.
+_ORCID_BEARERS = None
+
+
+def _norm_name(x):
+    x = re.sub(r"\b(Dr|Rev|Prof)\.\s*", "", (x or "").strip()).strip(" .")
+    if "," in x:
+        last, first = [t.strip() for t in x.split(",", 1)]
+        x = f"{first} {last}".strip()
+    return re.sub(r"\s+", " ", x).lower()
+
+
+def orcid_for(dep):
+    """The ORCID to print for this deposit, or None (and the creator recorded) when no creator is a named bearer."""
+    global _ORCID_BEARERS
+    if _ORCID_BEARERS is None:
+        b = json.loads((REPO_ROOT / "data/api/orcid-bearers.json").read_text(encoding="utf-8"))
+        pats = []
+        for n in b["names"] + b.get("aliases", []):
+            parts = n.split()
+            forms = [re.escape(n)]
+            if len(parts) >= 2:                               # "Last, First" and "Last, F." as the registry also writes them
+                forms += [re.escape(parts[-1]) + r",\s*" + re.escape(" ".join(parts[:-1])), re.escape(parts[-1]) + r",\s*" + re.escape(parts[0][0]) + r"\."]
+            pats += [re.compile(r"(?<![\w-])(?:" + f + r")(?![\w-])", re.I) for f in forms]
+        _ORCID_BEARERS = (b["orcid"], pats)
+    orcid, pats = _ORCID_BEARERS
+    raw = str(dep.get("creator") or "")
+    if any(p.search(raw) for p in pats):
+        return orcid
+    up = REPO_ROOT / "data/api/orcid-unmatched.json"
+    try:
+        rec = json.loads(up.read_text(encoding="utf-8"))
+    except Exception:
+        rec = {"note": "Creators of deposits whose PDFs were built without the ORCID, because no creator is named in orcid-bearers.json. For the operator's ruling.", "deposits": {}}
+    rec["deposits"][str(dep.get("deposit_number"))] = str(dep.get("creator") or "")
+    up.write_text(json.dumps(rec, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    return None
+
+
 def _lacuna_header_block(dep: dict, bs: dict) -> str:
     """Machine-readable LACUNA status block for the first page (per Kimi's
     lacuna strategy: make the damage legible in the compression layer itself)."""
@@ -327,6 +368,10 @@ def build_wrapper_md(dep: dict, body: str) -> str:
     is_lacuna = cls in LACUNA_CLASSES
     is_pointer = cls in POINTER_CLASSES
 
+    orcid = orcid_for(dep)
+    orcid_head = f"\\\\\nORCID: \\href{{https://orcid.org/{orcid}}}{{{orcid}}}" if orcid else ""
+    orcid_item = f"- Author ORCID: \\href{{https://orcid.org/{orcid}}}{{{orcid}}}\n" if orcid else ""
+
     # JSON-LD payload
     jsonld = {
         "@context": "https://schema.org",
@@ -335,7 +380,7 @@ def build_wrapper_md(dep: dict, body: str) -> str:
         "author": {
             "@type": "Person",
             "name": creator,
-            "identifier": "https://orcid.org/0009-0000-1599-0703",
+            **({"identifier": f"https://orcid.org/{orcid}"} if orcid else {}),
             "affiliation": "Crimson Hexagonal Archive / Alexanarch",
         },
         "datePublished": date,
@@ -430,8 +475,7 @@ header-includes:
 
 \\vspace{{0.8em}}
 \\normalsize {creator_tex} \\\\
-Crimson Hexagonal Archive · Alexanarch \\\\
-ORCID: \\href{{https://orcid.org/0009-0000-1599-0703}}{{0009-0000-1599-0703}}
+Crimson Hexagonal Archive · Alexanarch{orcid_head}
 
 \\vspace{{0.4em}}
 {date} · Version {version}{f" · {ctype_tex}" if ctype_tex else ""}
@@ -485,8 +529,7 @@ This paper is deposit \\#{n} in Alexanarch, the self-governing successor to the 
 
 - Canonical URL: \\href{{{canonical_url}}}{{{canonical_url}}}
 - License: CC BY 4.0
-- Author ORCID: \\href{{https://orcid.org/0009-0000-1599-0703}}{{0009-0000-1599-0703}}
-- Provenance chain: \\href{{https://alexanarch.org/}}{{alexanarch.org}}
+{orcid_item}- Provenance chain: \\href{{https://alexanarch.org/}}{{alexanarch.org}}
 - Machine-readable dataset entry: \\href{{https://www.alexanarch.org/api/index.json}}{{/api/index.json}}
 - Full text (HTML): \\href{{{canonical_url}}}{{{canonical_url}}}
 
