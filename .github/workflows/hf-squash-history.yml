@@ -1,0 +1,48 @@
+name: Hugging Face — squash dataset histories
+# At the operator's word, 20 December 2026 (20:47): "yes we can clear hugging face version history, i wouldnt want a coordinated takedown
+# notice attack to disable both GitHub and my backup simultaneously". The public datasets on the Hub are projections of the archive, rebuilt
+# from it; their earlier versions are not the archive's record (the archive's own history is in git, and the custody copy holds it). This
+# squashes the commit history of every dataset under leesharks to its current state. The files as they stand now are kept.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/hf-squash-history.yml']
+  workflow_dispatch: {}
+concurrency:
+  group: hf-squash-history
+  cancel-in-progress: false
+jobs:
+  squash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q huggingface_hub
+      - name: Squash each dataset's history to its current state
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, time
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          names = sorted(d.id for d in api.list_datasets(author="leesharks"))
+          print(len(names), "datasets:", names)
+          bad = []
+          for n in names:
+              before = len(api.list_repo_commits(n, repo_type="dataset"))
+              for attempt in range(4):
+                  try:
+                      api.super_squash_history(repo_id=n, repo_type="dataset",
+                                               commit_message="history squashed to the current state (2026-12-20)")
+                      break
+                  except Exception as e:
+                      print("  retry", n, attempt + 1, str(e)[:200]); time.sleep(60 * (attempt + 1))
+              else:
+                  bad.append(n); continue
+              after = len(api.list_repo_commits(n, repo_type="dataset"))
+              print(f"{n}: {before} commits -> {after}")
+          if bad:
+              raise SystemExit(f"not squashed: {bad}")
+          PY
