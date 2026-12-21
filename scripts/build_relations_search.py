@@ -152,6 +152,8 @@ for pl in load("data/fleet-placements.json").get("placements", []):
     rec = f"r{int(pl['deposit_number'])}"
     for sf in pl.get("surfaces") or []:
         sname = sf.get("surface") or ""
+        if not re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,}", sname):   # "*" and other non-domain markers are not sites
+            continue
         sid = node(f"s:{sname}", "site", sname, "https://" + sname, "")
         pid = node(f"pg:{sname}:{pl['deposit_number']}", "page",
                    f"{pl.get('short','')} — on {sname} ({sf.get('form','')})", "https://" + sname, sf.get("note") or "")
