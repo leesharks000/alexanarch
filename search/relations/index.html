@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="canonical" href="https://www.alexanarch.org/search/relations/">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Relations Search — Alexanarch</title>
+<meta name="description" content="One search over every kind of thing the archive holds — sites, rooms, authors, records, compositions, pages, datasets, semantic addresses, captures — with results arranged by the relations between them. An experiment.">
+<style>@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");
+:root{--bg:#fafafa;--fg:#1a1a1a;--accent:#1a3a5c;--accent2:#c23b22;--dim:#777;--teal:#0a7c6a;--border:#e0e0e0;--surface:#fff;--sans:"IBM Plex Sans",sans-serif;--mono:"IBM Plex Mono",monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--bg);color:var(--fg);line-height:1.55;font-size:15px}
+.wrap{max-width:960px;margin:0 auto;padding:40px 20px}
+a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent2)}
+h1{font-size:1.4em;font-weight:600;color:var(--accent);margin-bottom:8px}
+.hint{color:var(--dim);font-size:.88em;margin-bottom:14px}
+input#q{width:100%;padding:12px 14px;font-size:1.05em;font-family:inherit;border:1px solid var(--border);background:var(--surface);border-radius:6px;color:var(--fg)}
+input#q:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(26,58,92,.08)}
+.status{color:var(--dim);font-size:.85em;margin:10px 0 14px}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.kinds span{font-family:var(--mono);font-size:.74em;padding:2px 8px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:#555}
+ul.tree,ul.tree ul{list-style:none}
+ul.tree ul{margin-left:14px;padding-left:12px;border-left:1px solid var(--border)}
+ul.tree ul.soft{border-left-style:dashed}
+li.n{margin:6px 0}
+.card{padding:4px 0}
+.k{font-family:var(--mono);font-size:.7em;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:3px;margin-right:6px;color:#fff;vertical-align:1px}
+.k0{background:#1a3a5c}.k1{background:#7a4b9a}.k2{background:#5b6b2a}.k3{background:#333}.k4{background:#6a3a1a}.k5{background:#0a7c6a}.k6{background:#2a6a9a}.k7{background:#9a6a1a}.k8{background:#c23b22}.k9{background:#8a2a5a}
+.t{font-weight:500}.ctx .t{color:#666;font-weight:400}.ctx .k{opacity:.55}
+.via{font-family:var(--mono);font-size:.72em;color:var(--dim);margin-right:6px}
+.via.soft{opacity:.6;font-style:italic}
+.d{color:#555;font-size:.84em;line-height:1.45;margin-top:2px}
+.lat{font-size:.78em;color:var(--dim);margin-top:2px}
+.more{font-size:.8em;color:var(--accent);cursor:pointer;background:none;border:none;font-family:inherit;padding:2px 0}
+.note{color:var(--dim);font-size:.82em;border-top:1px solid var(--border);margin-top:28px;padding-top:12px}
+.nav{display:flex;gap:12px;margin-bottom:24px;font-size:.85em;flex-wrap:wrap}
+mark{background:#fff3c4;padding:0 1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- NAV-START -->
+<nav class="nav"><style>body{overflow-wrap:anywhere}</style> <a href="/">Alexanarch</a> <span class="nav-cluster" style="color:#a0a0a0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;letter-spacing:0.09em;text-transform:uppercase;padding:0 2px 0 10px;margin-left:6px;border-left:1px solid #d9d9d0;">Library</span> <a href="/s/browse/">Browse</a> <a href="/search/">Search</a> <a href="/s/wiki/">Wiki</a> <a href="/s/graph/">Graph</a> <a href="/lexical/">Lexical</a> <a href="/citations/">Citations</a> <span class="nav-cluster" style="color:#a0a0a0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;letter-spacing:0.09em;text-transform:uppercase;padding:0 2px 0 10px;margin-left:6px;border-left:1px solid #d9d9d0;">Reception</span> <a href="/addresses/">Addresses</a> <a href="/captures/">Captures</a> <a href="/ask/">Ask</a> <a href="/non/">NonWiki</a> <a href="/observatory/">Observatory</a> <span class="nav-cluster" style="color:#a0a0a0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;letter-spacing:0.09em;text-transform:uppercase;padding:0 2px 0 10px;margin-left:6px;border-left:1px solid #d9d9d0;">Continuity</span> <a href="/resolve/">Resolve</a> <a href="/identifiers/">Identifiers</a> <a href="/datasets/">Datasets</a> <span class="nav-cluster" style="color:#a0a0a0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;letter-spacing:0.09em;text-transform:uppercase;padding:0 2px 0 10px;margin-left:6px;border-left:1px solid #d9d9d0;">Generative</span> <a href="/mint/stamp/">Stamp</a> <a href="/book/">Book</a> <a href="https://alexanarch.freeforums.net/" target="_blank" rel="noopener">Discussion</a> <span class="nav-cluster" style="color:#a0a0a0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;letter-spacing:0.09em;text-transform:uppercase;padding:0 2px 0 10px;margin-left:6px;border-left:1px solid #d9d9d0;">Governance</span> <a href="/principles/">Principles</a> <a href="/how/">How</a> <a href="/deposit/">Deposit</a> <a href="/guide/">Guide</a> <a href="/manifest/">Manifest</a> </nav>
+<!-- NAV-END -->
+<h1>Relations Search</h1>
+<p class="hint">One search over everything the archive holds: sites, rooms, authors, records, compositions, pages, datasets, semantic addresses and captures. The results come back arranged by relation. A hit nests under another hit when the archive's own files link them. Where two or more hits share something no query named, such as a room, a site or an author, that shared thing is shown in grey as context. Each nesting is labelled with its relation, and hovering shows the file it comes from. Dashed lines mark soft links (matched by title, keyword or body text), so they're never read as hard ones (matched by AXN, DOI, series or a declared relation). An experiment.</p>
+<input id="q" type="search" placeholder="e.g. Sappho 31, Revelation First, provenance erasure, Theophrastus" autocomplete="off" autofocus>
+<div class="status" id="status">Loading the index…</div>
+<div class="kinds" id="kinds"></div>
+<ul class="tree" id="out"></ul>
+<p class="note">Built by <code>scripts/build_relations_search.py</code> from <code>data/registry.json</code>, <code>data/axn-central-registry.json</code>, <code>data/axn-relations.json</code>, <code>data/citation-graph.json</code>, <code>data/capture-deposit-links.json</code>, <code>data/EA-WG-CAPTURES-01.json</code>, <code>data/hexagon-seats.json</code>, <code>data/fleet-domains.json</code>, <code>data/fleet-placements.json</code> and <code>datasets/catalog.json</code>. The index is <a href="data/nodes.json">nodes.json</a> and <a href="data/edges.json">edges.json</a>. Nothing in it is inferred: every edge is a relation one of those files already records.</p>
+</div>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+let K,N,E,B,adj,norm;
+const fold=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f\u0342\u0343\u0344\u0345]/g,"").toLowerCase();
+const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+Promise.all([fetch("data/nodes.json").then(r=>r.json()),fetch("data/edges.json").then(r=>r.json())]).then(([n,e])=>{
+  K=n.kinds;N=n.nodes;E=e.edges;B=e.bases;
+  norm=N.map(x=>[fold(x[1]),fold(x[3])]);
+  adj=N.map(()=>[]);
+  E.forEach((x,i)=>{adj[x[0]].push(i);adj[x[1]].push(i);});
+  const c={};N.forEach(x=>c[K[x[0]]]=(c[K[x[0]]]||0)+1);
+  $("#status").textContent=N.length.toLocaleString()+" objects, "+E.length.toLocaleString()+" relations. Type to search.";
+  $("#kinds").innerHTML=K.map((k,i)=>`<span><b class="k k${i}" style="margin:0 4px 0 0">${k}</b>${c[k]||0}</span>`).join("");
+  const q=new URLSearchParams(location.search).get("q");if(q){$("#q").value=q;run();}
+});
+let timer;$("#q").addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(run,180);});
+function score(i,toks,phrase){
+  const [t,d]=norm[i];let s=0,all=true;
+  for(const w of toks){const a=t.includes(w),b=d.includes(w);if(!a&&!b){all=false;continue;}s+=(a?5:0)+(b?1:0);}
+  if(!all)s*=.35; if(phrase&&toks.length>1&&(t.includes(phrase)||d.includes(phrase)))s+=8;
+  return s;
+}
+function run(){
+  if(!N)return;
+  const raw=$("#q").value.trim();const url=new URL(location);raw?url.searchParams.set("q",raw):url.searchParams.delete("q");history.replaceState(null,"",url);
+  if(!raw){$("#out").innerHTML="";return;}
+  const phrase=fold(raw),toks=phrase.split(/[^\p{L}\p{N}#]+/u).filter(w=>w.length>1||/\d/.test(w));
+  if(!toks.length){$("#out").innerHTML="";return;}
+  const sc=new Map(),full=new Set();N.forEach((_,i)=>{const s=score(i,toks,phrase);if(s>0){sc.set(i,s);if(toks.every(w=>norm[i][0].includes(w)||norm[i][1].includes(w)))full.add(i);}});
+  // partial matches (some words only) are kept only when few results match every word
+  if(full.size>=20)[...sc.keys()].forEach(i=>{if(!full.has(i))sc.delete(i);});
+  // keep the best hits, with room for every kind
+  const byKind={};[...sc.entries()].sort((a,b)=>b[1]-a[1]).forEach(([i,s])=>{const k=N[i][0];(byKind[k]=byKind[k]||[]).push(i);});
+  const hits=new Set();Object.values(byKind).forEach(L=>L.slice(0,30).forEach(i=>hits.add(i)));
+  // context: a lower-kind neighbour (not itself a hit) that two or more hits share
+  const share=new Map();
+  hits.forEach(h=>adj[h].forEach(ei=>{const x=E[ei],o=x[0]===h?x[1]:x[0];if(hits.has(o)||N[o][0]>=N[h][0]||x[4]<.5)return;
+    let m=share.get(o);if(!m)share.set(o,m=new Set());m.add(h);}));
+  const ctx=new Set([...share.entries()].filter(([o,m])=>m.size>=2).map(([o])=>o));
+  const inTree=new Set([...hits,...ctx]);
+  // parent: the linked node of lower kind, strongest edge first, then the more relevant
+  const parent=new Map();
+  inTree.forEach(h=>{let best=null;
+    adj[h].forEach(ei=>{const x=E[ei],o=x[0]===h?x[1]:x[0];if(!inTree.has(o)||N[o][0]>=N[h][0])return; if(x[4]<.5&&!hits.has(o))return;
+      const rank=[x[4],hits.has(o)?1:0,(sc.get(o)||0)+(share.get(o)?share.get(o).size:0),-N[o][0]];
+      if(!best||cmp(rank,best.rank)>0)best={o,ei,rank};});
+    if(best)parent.set(h,best);});
+  const kids=new Map();parent.forEach((p,h)=>{if(!kids.has(p.o))kids.set(p.o,[]);kids.get(p.o).push(h);});
+  // a context node left with fewer than two children is dropped, its children go up a level
+  const live=h=>hits.has(h)||(kids.get(h)||[]).length>=2;
+  const weight=new Map();const W=h=>{if(weight.has(h))return weight.get(h);let w=sc.get(h)||0;(kids.get(h)||[]).forEach(c=>w=Math.max(w,W(c)));weight.set(h,w);return w;};
+  const roots=[...inTree].filter(h=>!parent.has(h)||!live(parent.get(h).o)).filter(live);
+  const flatten=h=>{const out=[];(kids.get(h)||[]).forEach(c=>{live(c)?out.push(c):out.push(...flatten(c));});return out;};
+  const tot=new Map();const T=h=>{if(tot.has(h))return tot.get(h);let w=sc.get(h)||0;flatten(h).forEach(c=>w+=T(c));tot.set(h,w);return w;};
+  roots.sort((a,b)=>T(b)-T(a));
+  const html=roots.slice(0,60).map(r=>li(r,null,flatten,W,hits,sc,toks,0)).join("");
+  $("#out").innerHTML=html||'<li class="d">Nothing found.</li>';
+  $("#status").textContent=`${hits.size} hits${ctx.size?`, with ${[...ctx].filter(live).length} shared context nodes`:""}, arranged in ${Math.min(roots.length,60)} trees.`;
+  document.querySelectorAll("button.more").forEach(b=>b.onclick=()=>{b.previousElementSibling.querySelectorAll(":scope>li.hid").forEach(x=>x.classList.remove("hid"));b.remove();});
+}
+function cmp(a,b){for(let i=0;i<a.length;i++){if(a[i]!==b[i])return a[i]>b[i]?1:-1;}return 0;}
+function hl(s,toks){let t=esc(s);toks.forEach(w=>{if(w.length<2)return;const re=new RegExp("("+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");t=t.replace(re,"<mark>$1</mark>");});return t;}
+function li(h,via,flatten,W,hits,sc,toks,depth){
+  const x=N[h],isHit=hits.has(h);
+  let v="";if(via){const e=E[via];v=`<span class="via${e[4]>=.5&&e[4]<1?" soft":""}" title="${esc(B[e[3]])}">${esc(e[2])} ↳</span>`;}
+  const ch=flatten(h).sort((a,b)=>W(b)-W(a));
+  const soft=ch.length&&ch.every(c=>{const f=findEdge(c,h);return f!==null&&E[f][4]>=.5&&E[f][4]<1;});
+  // links to other hits of the same kind (lateral relations), shown but not nested
+  const lat=[];adj[h].forEach(ei=>{const e=E[ei],o=e[0]===h?e[1]:e[0];if(hits.has(o)&&N[o][0]===x[0]&&lat.length<4)lat.push(`<a href="${esc(N[o][2])}" title="${esc(B[e[3]])}">${esc(e[2])}: ${esc(N[o][1].slice(0,60))}</a>`);});
+  let out=`<li class="n${isHit?"":" ctx"}"><div class="card">${v}<b class="k k${x[0]}">${K[x[0]]}</b><a class="t" href="${esc(x[2])}">${hl(x[1],toks)}</a>`;
+  if(isHit&&x[3])out+=`<div class="d">${hl(x[3].slice(0,240),toks)}</div>`;
+  if(lat.length)out+=`<div class="lat">also: ${lat.join(" · ")}</div>`;
+  out+=`</div>`;
+  if(ch.length&&depth<6){out+=`<ul class="${soft?"soft":""}">`+ch.map((c,i)=>{const s=li(c,findEdge(c,h),flatten,W,hits,sc,toks,depth+1);return i>=12?s.replace('<li class="n','<li class="hid n'):s;}).join("")+`</ul>`;if(ch.length>12)out+=`<button class="more">show ${ch.length-12} more</button>`;}
+  return out+"</li>";
+}
+function findEdge(c,p){let best=null;adj[c].forEach(ei=>{const e=E[ei];if((e[0]===p&&e[1]===c)||(e[1]===p&&e[0]===c)){if(best===null||e[4]>E[best][4])best=ei;}});
+  return best;} /* null when the child came up through a dropped context node: then no relation is claimed */
+const st=document.createElement("style");st.textContent="li.hid{display:none}";document.head.appendChild(st);
+})();
+</script>
+<script data-goatcounter="https://alexanarch.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
