@@ -7,8 +7,8 @@ BANNER = """<div style="border:1px solid #d8a9a9;background:#fdf4f4;padding:14px
 margin:0 0 18px;border-radius:4px;font-size:.92em;line-height:1.6">
 <div style="font-family:ui-monospace,monospace;font-size:.78em;letter-spacing:.12em;
 text-transform:uppercase;color:#a41623;margin-bottom:6px">Withdrawn record — not the work</div>
-This deposit was withdrawn on 20 December 2026, under protest. Its title, attribution and content are not kept in public;
-the position and its identifiers are kept, because removing them would hide the withdrawal. Not to be cited as the work.
+This deposit was withdrawn on 20 December 2026, under protest. Its attribution and content are not kept in public;
+its title, the position and its identifiers are kept, because removing them would hide the withdrawal. Not to be cited as the work.
 <div style="margin-top:8px"><a href="/removals/" style="color:#1a3a5c">The notice of removal</a></div>
 </div>"""
 for n in (1539, 1568):
