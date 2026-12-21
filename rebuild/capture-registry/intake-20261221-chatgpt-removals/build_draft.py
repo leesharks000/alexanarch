@@ -3,6 +3,9 @@ Seated publicly at the operator's word (2026-12-21 04:25 EST, "yes lets seat tha
 privately in data-rhizome, because they reconstructed a name from stale indexes; this one names no one and reads only the page.
     python3 rebuild/capture-registry/intake-20261221-chatgpt-removals/build_draft.py"""
 import json, pathlib, re, hashlib, unicodedata
+_NH = {"1b9b809744fc32002a4675d1452353d113f85fd93d171e3b3c1e5e5dc8542bf1", "252b2ffc4312eebda88f22422364644a2270f4e69cfa606bd54e03daa6872048", "5b3c86306c34a84375ff30a5834085d235e678f63dab9700d1e2c34faf27759f", "b3da2a09325e6a1de86bf20dacde1c9808d15b1e970fd1b1bdea26dfc7225a80"}  # sha256 of each removed name word
+def _names_present(t):
+    return any(hashlib.sha256(w.encode()).hexdigest() in _NH for w in re.findall(r"[^\W\d_]+", t.lower()))
 NF = lambda x: unicodedata.normalize("NFC", x)
 H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[2]
 CAPS = {e["slug"]: e for e in json.load(open(ROOT / "data/EA-WG-CAPTURES-01.json"))["entries"]}
@@ -11,7 +14,7 @@ def check(S, text):
     miss = [k for k, s in S.items() if s and NF(s) not in NF(sp(text))]; assert not miss, miss
 N = "run-removals-poem-chatgpt.txt"; R = (H / N).read_text(encoding="utf-8")
 a = R.index("Log in") + len("Log in"); A = R[a:R.index("\nChatGPT is AI and can make mistakes.")].strip()
-assert not re.search(r"(?i)lucente|\benli|strutturista|incantatrice", R)
+assert not _names_present(R)
 Q = "Read this like a poem, extensively, grounding in archival context: https://www.alexanarch.org/removals"
 SL = "removals-read-as-poem-chatgpt-20261221"
 assert not any(e.get("q") == Q and e.get("surface") == "ChatGPT" and e["slug"] != SL for e in CAPS.values())
