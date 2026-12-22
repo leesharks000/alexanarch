@@ -23,8 +23,10 @@ for s in speakers:
     out.append(f'- {s.title() if s != s.upper() else s} · {first[s]} · {count[s]} word{"" if count[s]==1 else "s"}')
 out.append('')
 
+MARK = {'reader': '', 'text': '', 'room-text': '', 'inferred': ' °', 'room-inferred': ' †', 'delivery': ' ‡'}
+
 # --- Part IV: the play ------------------------------------------------------------------------------------------
-out += ['# Part IV. The play', '', '*The text is Nestle 1904 and the English is Jack Feist\'s (#1854). Headings in capitals, the scene titles and the bracketed directions are the edition\'s; nothing else is.*', '']
+out += ['# Part IV. The play', '', '*The text is Nestle 1904 and the English is Jack Feist\'s (#1854). Headings in capitals, the scene titles and the bracketed directions are the edition\'s; nothing else is. ° the speaker is inferred; † the room\'s line is inferred; ‡ the performer is not the textual speaker (II.9).*', '']
 prev = None
 for l in lines:
     if 'scene' in l:
@@ -32,7 +34,7 @@ for l in lines:
     if 'gk' not in l:
         out += [f'*{l["dir"]}*', '']; prev = None; continue
     if l['speaker'] != prev:
-        out += [f'**{l["speaker"]}**', '']
+        out += [f'**{l["speaker"]}**{MARK[l["basis"]]}', '']
         prev = l['speaker']
     if l.get('dir'):
         out += [f'*{l["dir"]}*', '']
@@ -42,6 +44,7 @@ for l in lines:
 gw = sum(len(l['gk'].split()) for l in lines if 'gk' in l)
 out += ['# Part V. Apparatus', '',
 'V.1. The check. The build joins the Greek parts in order and compares them, word for word, with Nestle 1904\'s Revelation as seated in the archive (data/corpora/gnt-nestle1904): ' + f'{gw} words, identical. It joins the English parts in order and compares them with the English of Revelation Last (#1854) run forward: identical, quotation marks aside. ' + f'{len([l for l in lines if "gk" in l])} parts, {len(speakers)} speakers, {len([l for l in lines if l.get("dir")])} directions, {len([l for l in lines if "scene" in l])} scenes. A unit of #1854 is divided only where the speaker changes; each part keeps the unit\'s label.', '',
+'V.1a. The marked assignments (II.9).', '', '| Part | Heading | Basis |', '|---|---|---|'] + [f'| {l["ref"]} | {l["speaker"]} | {dict(inferred="speaker inferred", **{"room-inferred": "the room, inferred", "delivery": "delivery"})[l["basis"]]} |' for l in [x for i, x in enumerate(lines) if 'gk' in x and x['basis'] in ('inferred', 'room-inferred', 'delivery') and not any('gk' in y and (y['ref'], y['speaker']) == (x['ref'], x['speaker']) for y in lines[:i])]] + ['',
 'V.2. What was changed in ChatGPT\'s v0.1 (Part I), checked on the seated texts.', '',
 '- The turn at the fourth strophe was taken on Mizrahi\'s word; it is checked here on 4Q403 1 i 9–29, with the transcription\'s restorations marked (the added phrase is partly restored at the fourth and fifth). Mizrahi is declared and not read; v0.1\'s status line, that the comparison "is checked against his article", is recorded as v0.1\'s report.',
 '- v0.1\'s range for the cycle, 4Q403 1 i 9–29, is confirmed on the seated transcription (the cycle opens at line 9; the first blessing begins at line 10). The four witnesses are v0.1\'s report; only 4Q403 is read.',
@@ -52,6 +55,7 @@ out += ['# Part V. Apparatus', '',
 '- Fletcher-Louis 2017 read in the accepted version before it was cited; the claims about Alexander and Newsom are given as his reports. The volume\'s editors (v0.1: Frey and Jost) are not given on the accepted version, and are not given here.',
 '- 4Q401 11: the bracketed name checked on the seated transcription.',
 '- The elder who explains (5:5; 7:13–14), the room ranked under its elders (Prob. 81), and the reading of 22:19 as binding this book were not in v0.1 or were in it in part; they are The Circuit\'s v1.1 (#1856).',
+'- At ChatGPT\'s review of 21 December (v0.3): the thunders kept as sound without words, apart from the silence of 8:1, and the claim that the book elsewhere always gives the words narrowed (14:3; 2:17; 19:12); the messengers named with the voice whose words they give; every assignment marked by its basis (II.9; V.1a); the gift to a station distinguished from the station (Part I §2). ChatGPT\'s statement that it consulted a reproduction of Mizrahi 2018 is recorded as its report.',
 '- Barr 1986, Newman 2018, Darby 2023, Miller 2019, Falk 1998, Newsom 1985 and 1998, and Mizrahi 2015 and 2017 are reported by v0.1 and not read here; they are marked so in the list below.', '',
 'V.3. Works cited.', '',
 'Seated texts: Revelation, Nestle 1904 (data/corpora/gnt-nestle1904); the Septuagint, ed. Swete (#1503); Philo, Opera, ed. Cohn–Wendland (#1505); the Dead Sea Scrolls, Abegg–Bowley–Cook electronic transcriptions (ETCBC Text-Fabric; EA-CORPORA-02/01), 1QS, 4Q401, 4Q403; Josephus, *Bellum Judaicum*.', '',
@@ -64,7 +68,7 @@ out += ['# Part V. Apparatus', '',
 'Miller, Shem. 2019. "Oral Tradition and the Dead Sea Scrolls." *Oral Tradition* 33.1: 3–22. [reported by v0.1; not read]', '',
 'Mizrahi, Noam. 2015. "The Cycle of Summons: A Hymn from the Seventh Song of the Sabbath Sacrifice (4Q403 1i 31–40)." *Dead Sea Discoveries* 22.1: 43–67. [reported by v0.1; not read]', '',
 'Mizrahi, Noam. 2017. "Earthly Liturgy and Celestial Music: The Poetics of the Cycle of Praises of the Sixth Sabbath Song." In *Gottesdienst und Engel im antiken Judentum und frühen Christentum*, 119–139. [reported by v0.1; not read]', '',
-'Mizrahi, Noam. 2018. "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice." *Journal for the Study of the New Testament* 41.1: 107–123. https://doi.org/10.1177/0142064X18788982 [declared; not read]', '',
+'Mizrahi, Noam. 2018. "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice." *Journal for the Study of the New Testament* 41.1: 107–123. https://doi.org/10.1177/0142064X18788982 [declared; not read here; ChatGPT reports consulting a reproduction]', '',
 'Newman, Judith H. 2018. *Before the Bible: The Liturgical Body and the Formation of Scriptures in Early Judaism*. Oxford University Press. [reported by v0.1; not read]', '',
 'Newsom, Carol A. 1985. *Songs of the Sabbath Sacrifice: A Critical Edition*. Atlanta: Scholars Press. [reported by v0.1; not read]', '',
 'Newsom, Carol A. 1998. "Shirot ‘Olat Hashabbat." In *Qumran Cave 4. VI: Poetical and Liturgical Texts, Part 1*, DJD XI, 173–401. Oxford: Clarendon. [reported by v0.1; not read]', '',
@@ -73,6 +77,7 @@ out += ['# Part V. Apparatus', '',
 'Wells, Sparrow. 2026. *The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly\'s Answer*. EA-REVFIRST-CIRCUIT-01, Alexanarch #1856 (v1.0; v1.1 in draft).', '',
 '## Version notes', '',
 'v0.1, 21 December 2026: ChatGPT\'s parallel draft, "The Score of the Testament", supplied by Lee Sharks; byline unassigned.', '',
-'v0.2, working draft, 21 December 2026; not deposited. Lee Sharks: "it should have a standalone edition that also transforms revelarion into a play." His rulings for it: Greek with facing English; every word kept, the only additions speaker headings, cues and directions set apart; Sparrow Wells and Jack Feist; v0.1 as the introduction, corrected. Part I corrected (V.2); Parts II–V new.', '']
-(HERE.parent / 'EA-REVFIRST-PERFORMANCE-01-v0.2-draft-2026-12-21.md').write_text('\n'.join(out), encoding='utf-8')
+'v0.2, working draft, 21 December 2026; not deposited. Lee Sharks: "it should have a standalone edition that also transforms revelarion into a play." His rulings for it: Greek with facing English; every word kept, the only additions speaker headings, cues and directions set apart; Sparrow Wells and Jack Feist; v0.1 as the introduction, corrected. Part I corrected (V.2); Parts II–V new.', '',
+'v0.3, working draft, 21 December 2026; not deposited. At ChatGPT\'s review of the three drafts, checked on the seated text before use (V.2).', '']
+(HERE.parent / 'EA-REVFIRST-PERFORMANCE-01-v0.3-draft-2026-12-21.md').write_text('\n'.join(out), encoding='utf-8')
 print('play.md', len('\n'.join(out).split()), 'words')

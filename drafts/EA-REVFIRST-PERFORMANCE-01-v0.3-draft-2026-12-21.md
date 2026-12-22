@@ -2,7 +2,7 @@
 
 **Sparrow Wells** (introduction and stage plan) **and Jack Feist** (the English); heteronyms of Lee Sharks, ORCID 0009-0000-1599-0703
 
-*Grammata: Journal of Operative Philology · EA-REVFIRST-PERFORMANCE-01 v0.2, working draft, 21 December 2026; not deposited · CC BY 4.0*
+*Grammata: Journal of Operative Philology · EA-REVFIRST-PERFORMANCE-01 v0.3, working draft, 21 December 2026; not deposited · CC BY 4.0*
 
 Companion to *In the Midst of the Seven* (EA-MIDST-01, #1758), *The Unfinished Original* (EA-REVFIRST-VISION-01, #1842), *Revelation Last* (EA-REVFIRST-LAST-01, #1854) and *The Circuit* (EA-REVFIRST-CIRCUIT-01, #1856).
 
@@ -36,7 +36,7 @@ Whether the voices were given by one performer or by many, they belong to a comp
 
 ## 2. At the fourth
 
-Noam Mizrahi, "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice" (2018), is reported to set the seven letters beside the close of the Sixth Sabbath Song, the cycle of blessings, and to find a change at the fourth strophe. The article is declared here and not read (it is not openly available). The Song is reported in four witnesses (4Q403, 4Q404, 4Q405, and a Masada manuscript); 4Q403 1 i 9–29 is read here (the cycle opens at line 9 and the first blessing at line 10), in the Abegg–Bowley–Cook transcription seated in the archive. Seven chief princes bless in turn, each "בשבעה דברי פלא", with seven words of wonder. The first three close plainly. From the fourth to the seventh each closing blessing carries one more element, a ל phrase giving its end: the fourth "לרחמי [כ]ב[וד׳ו ]", for the mercies of his glory; the fifth "[ל]הודי [פלא ]"; the sixth "ל[מ]שוב ר[חמי ]חסדי׳ו"; the seventh "למגני עוז" and "ד[ברי פלא ל]שלום עולמים". The brackets are the transcription's restorations: the added phrase is partly restored at the fourth and the fifth, and clear at the sixth and the seventh.
+Noam Mizrahi, "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice" (2018), sets the seven letters beside the close of the Sixth Sabbath Song, the cycle of blessings, and finds a change at the fourth strophe. That is ChatGPT's report: it says it consulted a full-text reproduction on the web, including the argument at pp. 114–115, not the publisher's page images. The article is not read here (it is not openly available); the check here is on the seated Hebrew. The Song is reported in four witnesses (4Q403, 4Q404, 4Q405, and a Masada manuscript); 4Q403 1 i 9–29 is read here (the cycle opens at line 9 and the first blessing at line 10), in the Abegg–Bowley–Cook transcription seated in the archive. Seven chief princes bless in turn, each "בשבעה דברי פלא", with seven words of wonder. The first three close plainly. From the fourth to the seventh each closing blessing carries one more element, a ל phrase giving its end: the fourth "לרחמי [כ]ב[וד׳ו ]", for the mercies of his glory; the fifth "[ל]הודי [פלא ]"; the sixth "ל[מ]שוב ר[חמי ]חסדי׳ו"; the seventh "למגני עוז" and "ד[ברי פלא ל]שלום עולמים". The brackets are the transcription's restorations: the added phrase is partly restored at the fourth and the fifth, and clear at the sixth and the seventh.
 
 At the same place in Revelation's series, the two closing parts of the letters change order.
 
@@ -50,11 +50,11 @@ At the same place in Revelation's series, the two closing parts of the letters c
 | 6 Philadelphia | 3:13 | 3:12 | promise, then hear |
 | 7 Laodicea | 3:22 | 3:21 | promise, then hear |
 
-The fourth letter is marked twice more, and no other letter is marked by either. It is the longest (in words of the Nestle text: 147, 98, 147, 230, 142, 194, 187), and its speaker is "ὁ Υἱὸς τοῦ Θεοῦ" (2:18), the one use of the title in the book. The conventional reading of the title first, in full: the letter accounts for it, because its promise is Psalm 2. In "καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ" (2:27) the Psalm's rod returns (Ps 2:9); "δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν" (2:26) answers Ps 2:8; and the gift is made "ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου" (2:28), as the Psalm's king receives the nations from the one who calls him son (Ps 2:7). What the Psalm does not give is why the promise, and the title with it, stands at the fourth letter. The promise ends on the morning star (2:28), and the speaker calls himself that star at the end (22:16): the one who speaks is implicated in what he gives.
+The fourth letter is marked twice more, and no other letter is marked by either. It is the longest (in words of the Nestle text: 147, 98, 147, 230, 142, 194, 187), and its speaker is "ὁ Υἱὸς τοῦ Θεοῦ" (2:18), the one use of the title in the book. The conventional reading of the title first, in full: the letter accounts for it, because its promise is Psalm 2. In "καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ" (2:27) the Psalm's rod returns (Ps 2:9); "δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν" (2:26) answers Ps 2:8; and the gift is made "ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου" (2:28), as the Psalm's king receives the nations from the one who calls him son (Ps 2:7). What the Psalm does not give is why the promise, and the title with it, stands at the fourth letter. Philo gives a reason for the place (below). The promise ends on the morning star (2:28), and the speaker calls himself that star at the end (22:16): the one who speaks is implicated in what he gives.
 
 A control. The book's three other sevens divide at four as well, the other way: four and then three. The first four seals are called out by the four living beings in turn (6:1–7); after the fourth trumpet an eagle sets the last three apart as woes (8:13); the first four bowls go where the first four trumpets went, to earth, sea, rivers and the lights (16:2–8; 8:7–12). A division at four is the book's habit. What is the letters' alone is its direction, three and then four, which is the Song's. And in the two sevens that strike the regions of the world, the fourth strikes the sun (8:12; 16:8).
 
-Now Philo. In *Quis rerum divinarum heres* 215–225 the sacred lampstand is a figure of the dividing Logos: its middle stem divides two threes, "ἑβδόμη δὲ αὐτὴ μέση, διαιροῦσα καὶ διακρίνουσα τὰς τριάδας" (216), and its lamps are a copy of the dance of the seven planets (221), whose middle is the sun (222). In *De vita Mosis* he counts the place: the sun, like the lampstand, is set in the middle of the six "ἐν τετάρτῃ χώρᾳ", in the fourth place, giving light to the three above and the three below (II.103). The seven is not an accumulation of seven like things. It is a middle by which six are related and divided. The two antecedents do not make the same move. Philo's figure is three, one, three, and the middle is a member alone; the Song's is three and four, and the fourth is where a changed operation begins. What they share is a marked fourth place, not a pattern. Philo's own order of the planets (Her. 224) runs Saturn, Jupiter, Mars, the Sun, Mercury, Venus, the Moon, and puts the Sun fourth. The planetary mapping governing #1758 puts the Sun at the seventh letter and Venus at the fourth. The order of address and the order of the lamps are two objects, and the book names no lamp's place; the coincidence at the fourth is to be tested without rearranging either to make it come out.
+Now Philo. In *Quis rerum divinarum heres* 215–225 the sacred lampstand is a figure of the dividing Logos: its middle stem divides two threes, "ἑβδόμη δὲ αὐτὴ μέση, διαιροῦσα καὶ διακρίνουσα τὰς τριάδας" (216), and its lamps are a copy of the dance of the seven planets (221), whose middle is the sun (222). In *De vita Mosis* he counts the place: the sun, like the lampstand, is set in the middle of the six "ἐν τετάρτῃ χώρᾳ", in the fourth place, giving light to the three above and the three below (II.103). The seven is not an accumulation of seven like things. It is a middle by which six are related and divided. The two antecedents do not make the same move. Philo's figure is three, one, three, and the middle is a member alone; the Song's is three and four, and the fourth is where a changed operation begins. What they share is a marked fourth place, not a pattern. Philo's own order of the planets (Her. 224) runs Saturn, Jupiter, Mars, the Sun, Mercury, Venus, the Moon, and puts the Sun fourth. The planetary mapping governing #1758 puts the Sun at the seventh letter and Venus at the fourth. The order of address and the order of the lamps are two objects, and the book names no lamp's place; the coincidence at the fourth is to be tested without rearranging either to make it come out. And what is given to a station is the giver's, not the station's: the morning star promised at Thyatira is the speaker's (22:16), and it does not by itself make the station Venus. Philo's straight order is a model specified by an earlier text rather than derived from the letters; #1758 keeps both models and owes the test between them.
 
 ## 3. Who is speaking?
 
@@ -125,7 +125,7 @@ II.2. The reader. One reader gives all the narration, and the seer's "I" with it
 
 II.3. The one in the midst. The voice behind the reader (1:10), the speaker of the vision (1:17–20), the one who dictates the letters, the first voice of 4:1, the one who breaks in at 16:15, and the "I" of the epilogue (22:7, 12–13, 16, 20). The book names him (1:1; 22:16) and the play heads his part by the place the book gives him, "ἐν μέσῳ τῶν λυχνιῶν" (1:13).
 
-II.4. The seven messengers. On The Circuit's reading the angel of each assembly is its messenger, the one who gives that assembly's letter aloud. The one in the midst gives each command, "Τῷ ἀγγέλῳ … γράψον"; the messenger rises and gives the letter, from "Τάδε λέγει" to its end, turning to the room at the call to hear. The order of the last two parts of each letter is the text's: in the first three the call to hear comes before the promise, in the last four after it (Part I §2).
+II.4. The seven messengers. On The Circuit's reading the angel of each assembly is its messenger, the one who gives that assembly's letter aloud. The speech the messenger gives stays the speech of the one in the midst, brought in by "Τάδε λέγει": the heading names the performer and the voice, THE MESSENGER OF EPHESUS, FOR THE ONE IN THE MIDST. That is how a delegated voice works; the edition keeps the textual speaker and the performer apart. The one in the midst gives each command, "Τῷ ἀγγέλῳ … γράψον"; the messenger rises and gives the letter, from "Τάδε λέγει" to its end, turning to the room at the call to hear. The order of the last two parts of each letter is the text's: in the first three the call to hear comes before the promise, in the last four after it (Part I §2).
 
 II.5. The elder who explains. One of the elders comes forward twice, at 5:5 and at 7:13–17, the part Philo gives to "ἕτερος … τῶν ἐμπειροτάτων" (Prob. 82).
 
@@ -133,9 +133,9 @@ II.6. The voices. Every quoted speech is given to the speaker the text names: th
 
 II.7. The room. The room is given the lines the book hands to its hearers: the Amen of the opening doxology (1:6), "ναί, ἀμήν" (1:7), "Ἔρχου" (22:17), and "Ἀμήν, ἔρχου Κύριε Ἰησοῦ" (22:20). When the reader says "ὁ ἔχων νοῦν ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου" (13:18), the one in the room who can count counts.
 
-II.8. The silences. Two places in the book are written as silence, and the play keeps them as silence. At the seventh seal, "ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον" (8:1), the room is silent for as long as it can keep it. At 10:3–4 the seven thunders speak and their words are sealed; the play gives nothing in their place, as the Sixth Song names its seven words of wonder and does not write them.
+II.8. Silence, and sound without words. The book has one silence, at the seventh seal: "ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον" (8:1), and the room is silent for as long as it can keep it. At 10:3–4 it has something else. The seven thunders "ἐλάλησαν … τὰς ἑαυτῶν φωνάς", spoke their own voices, and the seer, about to write, is forbidden to write what they said. The prohibition is on writing, not on sound: the thunders sound in the room, and no words are given, as the Sixth Song names its seven words of wonder and does not write them. The book withholds words elsewhere (the new song of 14:3; the unknown names of 2:17 and 19:12); what the thunders alone have is the prohibition.
 
-II.9. What is the text's and what is the staging's. Every word of every line is the text's. The headings, the scene divisions and the directions are the staging's. The scenes follow the book's own sevens: a prologue (1:1–8); I, the one in the midst and the letters (1:9–3:22); II, the throne and the book (4–5); III, the seals (6:1–8:1); IV, the trumpets (8:2–11:19); V, the woman, the dragon and the two beasts (12–14); VI, the bowls (15–16); VII, Babylon (17:1–19:10); VIII, the rider, the thousand years and the city (19:11–22:5); an epilogue (22:6–21).
+II.9. What is the text's and what is the staging's. Every word of every line is the text's. The headings, the scene divisions and the directions are the staging's. Each heading carries the basis of its assignment. Unmarked: the text names the speaker, in its own frame ("λέγει μοι", "λέγοντες") or by self-naming ("Ἐγὼ Ἰησοῦς"). Marked ° (inferred): the text gives the speech without naming who speaks, or names the speaker only as "he" or "they", and the edition infers the speaker (16:15; 22:7, 12–13, 20; 10:11; 11:1–3; 19:9–10; 22:6, 9–11). Marked † (the room, inferred): words the text does not hand to its hearers, given to them by the edition (the Amens of 1:6 and 1:7, and 22:20b); the room's line at 22:17 is the text's own instruction and is unmarked. Marked ‡ (delivery): the performer is not the textual speaker, or the words are reported speech given to those reported (the messengers; the reader as the seer; the kings, merchants and sailors of 18:9–19). Part V lists every marked part. The scenes follow the book's own sevens: a prologue (1:1–8); I, the one in the midst and the letters (1:9–3:22); II, the throne and the book (4–5); III, the seals (6:1–8:1); IV, the trumpets (8:2–11:19); V, the woman, the dragon and the two beasts (12–14); VI, the bowls (15–16); VII, Babylon (17:1–19:10); VIII, the rider, the thousand years and the city (19:11–22:5); an epilogue (22:6–21).
 
 # Part III. The cast
 
@@ -145,13 +145,13 @@ II.9. What is the text's and what is the staging's. Every word of every line is 
 - THE ROOM · 1:5b–1:6 · 8 words
 - THE LORD GOD · 1:8 · 7 words
 - THE ONE IN THE MIDST · 1:10b–1:11 · 270 words
-- THE MESSENGER OF EPHESUS · 2:1–2:7 · 140 words
-- THE MESSENGER OF SMYRNA · 2:8–2:11 · 90 words
-- THE MESSENGER OF PERGAMUM · 2:12–2:17 · 139 words
-- THE MESSENGER OF THYATIRA · 2:18–2:29 · 222 words
-- THE MESSENGER OF SARDIS · 3:1–3:6 · 134 words
-- THE MESSENGER OF PHILADELPHIA · 3:7–3:13 · 186 words
-- THE MESSENGER OF LAODICEA · 3:14–3:22 · 179 words
+- THE MESSENGER OF EPHESUS, FOR THE ONE IN THE MIDST · 2:1–2:7 · 140 words
+- THE MESSENGER OF SMYRNA, FOR THE ONE IN THE MIDST · 2:8–2:11 · 90 words
+- THE MESSENGER OF PERGAMUM, FOR THE ONE IN THE MIDST · 2:12–2:17 · 139 words
+- THE MESSENGER OF THYATIRA, FOR THE ONE IN THE MIDST · 2:18–2:29 · 222 words
+- THE MESSENGER OF SARDIS, FOR THE ONE IN THE MIDST · 3:1–3:6 · 134 words
+- THE MESSENGER OF PHILADELPHIA, FOR THE ONE IN THE MIDST · 3:7–3:13 · 186 words
+- THE MESSENGER OF LAODICEA, FOR THE ONE IN THE MIDST · 3:14–3:22 · 179 words
 - THE FOUR LIVING BEINGS · 4:8b · 17 words
 - THE TWENTY-FOUR ELDERS · 4:9–4:11 · 95 words
 - A STRONG ANGEL · 5:2 · 110 words
@@ -205,7 +205,7 @@ II.9. What is the text's and what is the staging's. Every word of every line is 
 
 # Part IV. The play
 
-*The text is Nestle 1904 and the English is Jack Feist's (#1854). Headings in capitals, the scene titles and the bracketed directions are the edition's; nothing else is.*
+*The text is Nestle 1904 and the English is Jack Feist's (#1854). Headings in capitals, the scene titles and the bracketed directions are the edition's; nothing else is. ° the speaker is inferred; † the room's line is inferred; ‡ the performer is not the textual speaker (II.9).*
 
 ## Prologue
 
@@ -241,7 +241,7 @@ John, to the seven assemblies in Asia: grace to you, and peace, from the one who
 
 To the one who loves us and loosed us from our sins by his blood, and made us a kingdom, priests to his God and Father: to him be the glory and the power forever and ever.
 
-**THE ROOM**
+**THE ROOM** †
 
 ⟨1:5b–1:6⟩ ἀμήν.
 
@@ -253,7 +253,7 @@ Amen.
 
 Look, he is coming with the clouds, and every eye will see him, even those who pierced him, and every tribe of the earth will mourn over him.
 
-**THE ROOM**
+**THE ROOM** †
 
 ⟨1:7⟩ ναί, ἀμήν.
 
@@ -327,7 +327,7 @@ Don’t be afraid. I am the first and the last, and the living one. I was dead, 
 
 To the angel of the assembly in Ephesus, write:
 
-**THE MESSENGER OF EPHESUS**
+**THE MESSENGER OF EPHESUS, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Ephesus rises.]*
 
@@ -351,7 +351,7 @@ To the one who conquers I will give to eat from the tree of life, which is in th
 
 And to the angel of the assembly in Smyrna, write:
 
-**THE MESSENGER OF SMYRNA**
+**THE MESSENGER OF SMYRNA, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Smyrna rises.]*
 
@@ -375,7 +375,7 @@ The one who conquers will not be harmed by the second death.
 
 And to the angel of the assembly in Pergamum, write:
 
-**THE MESSENGER OF PERGAMUM**
+**THE MESSENGER OF PERGAMUM, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Pergamum rises.]*
 
@@ -399,7 +399,7 @@ To the one who conquers I will give some of the hidden manna, and I will give a 
 
 And to the angel of the assembly in Thyatira, write:
 
-**THE MESSENGER OF THYATIRA**
+**THE MESSENGER OF THYATIRA, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Thyatira rises.]*
 
@@ -419,7 +419,7 @@ Whoever has an ear, let them hear what the Spirit says to the assemblies.
 
 And to the angel of the assembly in Sardis, write:
 
-**THE MESSENGER OF SARDIS**
+**THE MESSENGER OF SARDIS, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Sardis rises.]*
 
@@ -439,7 +439,7 @@ Whoever has an ear, let them hear what the Spirit says to the assemblies.
 
 And to the angel of the assembly in Philadelphia, write:
 
-**THE MESSENGER OF PHILADELPHIA**
+**THE MESSENGER OF PHILADELPHIA, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Philadelphia rises.]*
 
@@ -459,7 +459,7 @@ Whoever has an ear, let them hear what the Spirit says to the assemblies.
 
 And to the angel of the assembly in Laodicea, write:
 
-**THE MESSENGER OF LAODICEA**
+**THE MESSENGER OF LAODICEA, FOR THE ONE IN THE MIDST** ‡
 
 *[The messenger of Laodicea rises.]*
 
@@ -895,7 +895,7 @@ These dressed in white robes, who are they, and where did they come from?
 
 And I said to him,
 
-**THE READER, AS THE SEER**
+**THE READER, AS THE SEER** ‡
 
 ⟨7:14a⟩ Κύριέ μου, σὺ οἶδας.
 
@@ -1169,7 +1169,7 @@ and he cried out in a loud voice, the way a lion roars.
 
 And when he cried out, the seven thunders spoke their own voices.
 
-*[The seven thunders. Their words are not given.]*
+*[The seven thunders sound. Their words are not given.]*
 
 **THE READER**
 
@@ -1253,7 +1253,7 @@ And when I had eaten it, my stomach turned bitter.
 
 And they say to me,
 
-**THE STRONG ANGEL AND THE VOICE**
+**THE STRONG ANGEL AND THE VOICE** °
 
 ⟨10:11⟩ Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς.
 
@@ -1265,7 +1265,7 @@ You have to prophesy again, about many peoples and nations and tongues and kings
 
 And I was given a reed like a rod, with the words,
 
-**THE VOICE WITH THE REED**
+**THE VOICE WITH THE REED** °
 
 ⟨11:1–11:3⟩ Ἔγειρε καὶ μέτρησον τὸν ναὸν τοῦ Θεοῦ καὶ τὸ θυσιαστήριον καὶ τοὺς προσκυνοῦντας ἐν αὐτῷ. καὶ τὴν αὐλὴν τὴν ἔξωθεν τοῦ ναοῦ ἔκβαλε ἔξωθεν καὶ μὴ αὐτὴν μετρήσῃς, ὅτι ἐδόθη τοῖς ἔθνεσιν, καὶ τὴν πόλιν τὴν ἁγίαν πατήσουσιν μῆνας τεσσεράκοντα δύο. καὶ δώσω τοῖς δυσὶν μάρτυσίν μου, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκους.
 
@@ -1897,7 +1897,7 @@ And I saw, out of the mouth of the dragon and out of the mouth of the beast and 
 
 *[breaking in]*
 
-**THE ONE IN THE MIDST**
+**THE ONE IN THE MIDST** °
 
 ⟨16:15⟩ Ἰδοὺ ἔρχομαι ὡς κλέπτης· μακάριος ὁ γρηγορῶν καὶ τηρῶν τὰ ἱμάτια αὐτοῦ, ἵνα μὴ γυμνὸς περιπατῇ καὶ βλέπωσιν τὴν ἀσχημοσύνην αὐτοῦ.
 
@@ -2059,7 +2059,7 @@ Come out of her, my people, so that you do not share in her sins, and so that yo
 
 And the kings of the earth, who whored with her and lived in luxury, will weep and mourn over her when they see the smoke of her burning, standing far off for fear of her torment, saying,
 
-**THE KINGS OF THE EARTH**
+**THE KINGS OF THE EARTH** ‡
 
 *[far off]*
 
@@ -2073,7 +2073,7 @@ Woe, woe, the great city, Babylon, the strong city, because in one hour your jud
 
 And the merchants of the earth weep and grieve over her, because no one buys their cargo anymore, cargo of gold and silver and precious stone and pearls, and fine linen and purple and silk and scarlet, and every kind of citron wood, and every object of ivory, and every object of the most precious wood and bronze and iron and marble, and cinnamon and spice and incense and myrrh and frankincense, and wine and oil and fine flour and wheat, and cattle and sheep, and horses and carriages, and bodies, and human souls. And the fruit your soul longed for has gone from you, and all the rich and shining things are lost to you, and never again will they find them. The merchants of these things, who grew rich from her, will stand far off for fear of her torment, weeping and grieving, saying,
 
-**THE MERCHANTS OF THE EARTH**
+**THE MERCHANTS OF THE EARTH** ‡
 
 *[far off, weeping]*
 
@@ -2087,7 +2087,7 @@ Woe, woe, the great city, dressed in fine linen and purple and scarlet, gilded w
 
 And every captain, and everyone who sails anywhere, and sailors, and all who work the sea, stood far off, and cried out as they saw the smoke of her burning, saying,
 
-**THE SHIPMASTERS AND SAILORS**
+**THE SHIPMASTERS AND SAILORS** ‡
 
 *[far off]*
 
@@ -2101,7 +2101,7 @@ What city was like the great city?
 
 And they threw dust on their heads, and cried out, weeping and grieving, saying,
 
-**THE SHIPMASTERS AND SAILORS**
+**THE SHIPMASTERS AND SAILORS** ‡
 
 *[dust on their heads]*
 
@@ -2201,7 +2201,7 @@ For the fine linen is the righteous acts of the holy ones.
 
 And he says to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨19:9a⟩ Γράψον Μακάριοι οἱ εἰς τὸ δεῖπνον τοῦ γάμου τοῦ Ἀρνίου κεκλημένοι.
 
@@ -2213,7 +2213,7 @@ Write: Blessed are those who are called to the wedding supper of the Lamb.
 
 And he says to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨19:9b⟩ Οὗτοι οἱ λόγοι ἀληθινοὶ τοῦ Θεοῦ εἰσιν.
 
@@ -2229,7 +2229,7 @@ And I fell at his feet to bow to him.
 
 And he says to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨19:10b⟩ Ὅρα μή· σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν ἐχόντων τὴν μαρτυρίαν Ἰησοῦ· τῷ Θεῷ προσκύνησον· ἡ γὰρ μαρτυρία Ἰησοῦ ἐστιν τὸ πνεῦμα τῆς προφητείας.
 
@@ -2571,13 +2571,13 @@ And there will be no more night, and they have no need of lamplight or sunlight,
 
 And he said to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨22:6⟩ Οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί, καὶ ὁ Κύριος ὁ Θεὸς τῶν πνευμάτων τῶν προφητῶν ἀπέστειλεν τὸν ἄγγελον αὐτοῦ δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι ἐν τάχει.
 
 These words are faithful and true, and the Lord, the God of the spirits of the prophets, sent his angel to show his servants what has to happen soon.
 
-**THE ONE IN THE MIDST**
+**THE ONE IN THE MIDST** °
 
 ⟨22:7⟩ καὶ Ἰδοὺ ἔρχομαι ταχύ. μακάριος ὁ τηρῶν τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου.
 
@@ -2597,7 +2597,7 @@ And when I heard and saw them, I fell down to bow at the feet of the angel who s
 
 And he says to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨22:9⟩ Ὅρα μή· σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν προφητῶν καὶ τῶν τηρούντων τοὺς λόγους τοῦ βιβλίου τούτου· τῷ Θεῷ προσκύνησον.
 
@@ -2609,13 +2609,13 @@ Don’t. I am a fellow servant with you, and with your brothers and sisters the 
 
 And he says to me,
 
-**THE ANGEL WITH THE BOWL**
+**THE ANGEL WITH THE BOWL** °
 
 ⟨22:10–22:11⟩ Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου· ὁ καιρὸς γὰρ ἐγγύς ἐστιν. ὁ ἀδικῶν ἀδικησάτω ἔτι, καὶ ὁ ῥυπαρὸς ῥυπανθήτω ἔτι, καὶ ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι, καὶ ὁ ἅγιος ἁγιασθήτω ἔτι.
 
 Do not seal up the words of the prophecy of this book, for the time is near. Let the one who does wrong still do wrong, and the filthy still be filthy, and the just still do justice, and the holy still be holy.
 
-**THE ONE IN THE MIDST**
+**THE ONE IN THE MIDST** °
 
 ⟨22:12–22:13⟩ Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ὁ πρῶτος καὶ ὁ ἔσχατος, ἡ ἀρχὴ καὶ τὸ τέλος.
 
@@ -2679,13 +2679,13 @@ I bear witness to everyone who hears the words of the prophecy of this book: if 
 
 The one who bears witness to these things says,
 
-**THE ONE IN THE MIDST**
+**THE ONE IN THE MIDST** °
 
 ⟨22:20a⟩ Ναί, ἔρχομαι ταχύ.
 
 Yes, I am coming soon.
 
-**THE ROOM**
+**THE ROOM** †
 
 ⟨22:20b⟩ Ἀμήν, ἔρχου Κύριε Ἰησοῦ.
 
@@ -2705,6 +2705,37 @@ The grace of the Lord Jesus be with all.
 
 V.1. The check. The build joins the Greek parts in order and compares them, word for word, with Nestle 1904's Revelation as seated in the archive (data/corpora/gnt-nestle1904): 9832 words, identical. It joins the English parts in order and compares them with the English of Revelation Last (#1854) run forward: identical, quotation marks aside. 504 parts, 61 speakers, 36 directions, 10 scenes. A unit of #1854 is divided only where the speaker changes; each part keeps the unit's label.
 
+V.1a. The marked assignments (II.9).
+
+| Part | Heading | Basis |
+|---|---|---|
+| 1:5b–1:6 | THE ROOM | the room, inferred |
+| 1:7 | THE ROOM | the room, inferred |
+| 2:1–2:7 | THE MESSENGER OF EPHESUS, FOR THE ONE IN THE MIDST | delivery |
+| 2:8–2:11 | THE MESSENGER OF SMYRNA, FOR THE ONE IN THE MIDST | delivery |
+| 2:12–2:17 | THE MESSENGER OF PERGAMUM, FOR THE ONE IN THE MIDST | delivery |
+| 2:18–2:29 | THE MESSENGER OF THYATIRA, FOR THE ONE IN THE MIDST | delivery |
+| 3:1–3:6 | THE MESSENGER OF SARDIS, FOR THE ONE IN THE MIDST | delivery |
+| 3:7–3:13 | THE MESSENGER OF PHILADELPHIA, FOR THE ONE IN THE MIDST | delivery |
+| 3:14–3:22 | THE MESSENGER OF LAODICEA, FOR THE ONE IN THE MIDST | delivery |
+| 7:14a | THE READER, AS THE SEER | delivery |
+| 10:11 | THE STRONG ANGEL AND THE VOICE | speaker inferred |
+| 11:1–11:3 | THE VOICE WITH THE REED | speaker inferred |
+| 16:15 | THE ONE IN THE MIDST | speaker inferred |
+| 18:9–18:10 | THE KINGS OF THE EARTH | delivery |
+| 18:11–18:17a | THE MERCHANTS OF THE EARTH | delivery |
+| 18:17b–18:19 | THE SHIPMASTERS AND SAILORS | delivery |
+| 19:9a | THE ANGEL WITH THE BOWL | speaker inferred |
+| 19:9b | THE ANGEL WITH THE BOWL | speaker inferred |
+| 19:10b | THE ANGEL WITH THE BOWL | speaker inferred |
+| 22:6 | THE ANGEL WITH THE BOWL | speaker inferred |
+| 22:7 | THE ONE IN THE MIDST | speaker inferred |
+| 22:9 | THE ANGEL WITH THE BOWL | speaker inferred |
+| 22:10–22:11 | THE ANGEL WITH THE BOWL | speaker inferred |
+| 22:12–22:13 | THE ONE IN THE MIDST | speaker inferred |
+| 22:20a | THE ONE IN THE MIDST | speaker inferred |
+| 22:20b | THE ROOM | the room, inferred |
+
 V.2. What was changed in ChatGPT's v0.1 (Part I), checked on the seated texts.
 
 - The turn at the fourth strophe was taken on Mizrahi's word; it is checked here on 4Q403 1 i 9–29, with the transcription's restorations marked (the added phrase is partly restored at the fourth and fifth). Mizrahi is declared and not read; v0.1's status line, that the comparison "is checked against his article", is recorded as v0.1's report.
@@ -2716,6 +2747,7 @@ V.2. What was changed in ChatGPT's v0.1 (Part I), checked on the seated texts.
 - Fletcher-Louis 2017 read in the accepted version before it was cited; the claims about Alexander and Newsom are given as his reports. The volume's editors (v0.1: Frey and Jost) are not given on the accepted version, and are not given here.
 - 4Q401 11: the bracketed name checked on the seated transcription.
 - The elder who explains (5:5; 7:13–14), the room ranked under its elders (Prob. 81), and the reading of 22:19 as binding this book were not in v0.1 or were in it in part; they are The Circuit's v1.1 (#1856).
+- At ChatGPT's review of 21 December (v0.3): the thunders kept as sound without words, apart from the silence of 8:1, and the claim that the book elsewhere always gives the words narrowed (14:3; 2:17; 19:12); the messengers named with the voice whose words they give; every assignment marked by its basis (II.9; V.1a); the gift to a station distinguished from the station (Part I §2). ChatGPT's statement that it consulted a reproduction of Mizrahi 2018 is recorded as its report.
 - Barr 1986, Newman 2018, Darby 2023, Miller 2019, Falk 1998, Newsom 1985 and 1998, and Mizrahi 2015 and 2017 are reported by v0.1 and not read here; they are marked so in the list below.
 
 V.3. Works cited.
@@ -2740,7 +2772,7 @@ Mizrahi, Noam. 2015. "The Cycle of Summons: A Hymn from the Seventh Song of the 
 
 Mizrahi, Noam. 2017. "Earthly Liturgy and Celestial Music: The Poetics of the Cycle of Praises of the Sixth Sabbath Song." In *Gottesdienst und Engel im antiken Judentum und frühen Christentum*, 119–139. [reported by v0.1; not read]
 
-Mizrahi, Noam. 2018. "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice." *Journal for the Study of the New Testament* 41.1: 107–123. https://doi.org/10.1177/0142064X18788982 [declared; not read]
+Mizrahi, Noam. 2018. "The Poetics of Angelic Discourse: Revelation 2–3 and the Songs of the Sabbath Sacrifice." *Journal for the Study of the New Testament* 41.1: 107–123. https://doi.org/10.1177/0142064X18788982 [declared; not read here; ChatGPT reports consulting a reproduction]
 
 Newman, Judith H. 2018. *Before the Bible: The Liturgical Body and the Formation of Scriptures in Early Judaism*. Oxford University Press. [reported by v0.1; not read]
 
@@ -2759,3 +2791,5 @@ Wells, Sparrow. 2026. *The Circuit: Revelation Performed in the Assemblies, and 
 v0.1, 21 December 2026: ChatGPT's parallel draft, "The Score of the Testament", supplied by Lee Sharks; byline unassigned.
 
 v0.2, working draft, 21 December 2026; not deposited. Lee Sharks: "it should have a standalone edition that also transforms revelarion into a play." His rulings for it: Greek with facing English; every word kept, the only additions speaker headings, cues and directions set apart; Sparrow Wells and Jack Feist; v0.1 as the introduction, corrected. Part I corrected (V.2); Parts II–V new.
+
+v0.3, working draft, 21 December 2026; not deposited. At ChatGPT's review of the three drafts, checked on the seated text before use (V.2).

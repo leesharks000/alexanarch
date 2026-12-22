@@ -84,13 +84,13 @@ SPEC = {
 # The seven letters: the one in the midst gives the command; the messenger of the assembly gives the letter.
 for city, name in CITIES:
     lab = [u['source_label'] for u in U if city in u['text'] and 'γράψον' in u['text']][0]
-    msg = f'THE MESSENGER OF {name}'
+    msg = f'THE MESSENGER OF {name}, FOR THE ONE IN THE MIDST'
     SPEC[lab] = [(ONE, None, None, None), (msg, 'Τάδε λέγει', 'These are the words', f'[The messenger of {name.title()} rises.]'),
                  (msg, 'Ὁ ἔχων οὖς', 'Whoever has an ear', '[to the room]')]
 # Where the call to hear precedes the promise (the first three letters) the promise is the last part.
 for city, name in CITIES[:3]:
     lab = [u['source_label'] for u in U if city in u['text'] and 'γράψον' in u['text']][0]
-    msg = f'THE MESSENGER OF {name}'
+    msg = f'THE MESSENGER OF {name}, FOR THE ONE IN THE MIDST'
     SPEC[lab].append((msg, 'Τῷ νικῶντι' if city != 'Σμύρνῃ' else 'Ὁ νικῶν', 'To the one who conquers' if city != 'Σμύρνῃ' else 'The one who conquers', None))
 
 # Directions placed before a unit (by label), and scene headings.
@@ -99,7 +99,7 @@ BEFORE = {
  '1:3': '[The reader to the room.]',
  '5:5': '[One of the elders comes forward.]',
  '7:13': '[One of the elders comes forward.]',
- '10:4a': '[The seven thunders. Their words are not given.]',
+ '10:4a': '[The seven thunders sound. Their words are not given.]',
  '10:10a': '[The reader takes the little book from the angel.]',
  '16:15': '[breaking in]',
  '22:16': '[First light. The morning star.]',
@@ -150,6 +150,17 @@ def parts_of(u):
         out.append({'speaker': sp, 'gk': g[gi[k]:gi[k + 1]].strip(), 'en': e[ei[k]:ei[k + 1]].strip(), 'dir': dr, 'ref': lab})
     return out
 
+# The basis of each assignment (Part II.9). Default: the text names the speaker, in its frame or by self-naming.
+INFERRED = {'16:15', '22:7', '22:12–22:13', '22:20a', '10:11', '11:1–11:3', '19:9a', '19:9b', '19:10b', '22:6', '22:9', '22:10–22:11'}
+ROOM_INFERRED = {'1:5b–1:6', '1:7', '22:20b'}
+REPORTED = {'THE KINGS OF THE EARTH', 'THE MERCHANTS OF THE EARTH', 'THE SHIPMASTERS AND SAILORS'}
+def basis(sp, ref):
+    if sp == R: return 'reader'
+    if sp == ROOM: return 'room-inferred' if ref in ROOM_INFERRED else 'room-text'
+    if sp.startswith('THE MESSENGER OF') or sp == SEER or sp in REPORTED: return 'delivery'
+    if ref in INFERRED: return 'inferred'
+    return 'text'
+
 def clean_en(s):
     # quotation marks belong to the reported-speech form; a part spoken by its own speaker drops them
     return s.strip().strip('“”‘’').replace('”', '').replace('“', '').strip() if s else s
@@ -168,6 +179,7 @@ for u in U:
             p['en_display'] = p['en'].rstrip()
             if p['en_display'].endswith('“'):
                 p['en_display'] = p['en_display'][:-1].rstrip()
+        p['basis'] = basis(p['speaker'], lab)
         lines.append(p)
     if lab in AFTER:
         lines.append({'dir': AFTER[lab]})
