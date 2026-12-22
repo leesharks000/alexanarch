@@ -4,7 +4,9 @@ import json, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 P = json.load(open(HERE / 'play.json'))
 lines, speakers = P['lines'], P['speakers']
-front = (HERE / 'front.md').read_text(encoding='utf-8').rstrip()
+import sys
+DEPOSIT = len(sys.argv) > 1   # render.py <front.md> <out.md> <midst number> <circuit number>: the deposited form
+front = (pathlib.Path(sys.argv[1]) if DEPOSIT else HERE / 'front.md').read_text(encoding='utf-8').rstrip()
 for k, v in {'{PARTS}': len([l for l in lines if 'gk' in l]), '{SPEAKERS}': len(speakers), '{DIRS}': len([l for l in lines if l.get('dir')]), '{SCENES}': len([l for l in lines if 'scene' in l])}.items():
     front = front.replace(k, str(v))
 out = [front, '']
@@ -79,5 +81,15 @@ out += ['# Part V. Apparatus', '',
 'v0.1, 21 December 2026: ChatGPT\'s parallel draft, "The Score of the Testament", supplied by Lee Sharks; byline unassigned.', '',
 'v0.2, working draft, 21 December 2026; not deposited. Lee Sharks: "it should have a standalone edition that also transforms revelarion into a play." His rulings for it: Greek with facing English; every word kept, the only additions speaker headings, cues and directions set apart; Sparrow Wells and Jack Feist; v0.1 as the introduction, corrected. Part I corrected (V.2); Parts II–V new.', '',
 'v0.3, working draft, 21 December 2026; not deposited. At ChatGPT\'s review of the three drafts, checked on the seated text before use (V.2).', '']
-(HERE.parent / 'EA-REVFIRST-PERFORMANCE-01-v0.3-draft-2026-12-21.md').write_text('\n'.join(out), encoding='utf-8')
+if DEPOSIT:
+    mn, cn = sys.argv[3], sys.argv[4]
+    text = '\n'.join(out)
+    text = text.replace("Alexanarch #1758 (v1.3; v1.4 in draft).", f"Alexanarch #{mn} (v1.4; superseding #1758).")
+    text = text.replace("Alexanarch #1856 (v1.0; v1.1 in draft).", f"Alexanarch #{cn} (v1.1; superseding #1856).")
+    text = text.replace("- Added from #1758 v1.4:", f"- Added from In the Midst of the Seven v1.4 (#{mn}):")
+    text = text.replace("they are The Circuit\'s v1.1 (#1856)", f"they are The Circuit\'s v1.1 (#{cn})")
+    text = text.rstrip('\n') + '\n\nv1.0, 21 December 2026: deposited in Grammata: Journal of Operative Philology at Lee Sharks\'s word (20:26, "lets go ahead and version the two and deposit the third"; venue 20:52), with In the Midst of the Seven v1.4 (#' + mn + ') and The Circuit v1.1 (#' + cn + ').\n'
+    pathlib.Path(sys.argv[2]).write_text(text, encoding='utf-8')
+else:
+    (HERE.parent / 'EA-REVFIRST-PERFORMANCE-01-v0.3-draft-2026-12-21.md').write_text('\n'.join(out), encoding='utf-8')
 print('play.md', len('\n'.join(out).split()), 'words')

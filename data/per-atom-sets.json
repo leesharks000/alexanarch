@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 655,
- "with_atom_set": 651,
+ "count": 656,
+ "with_atom_set": 652,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -210491,6 +210491,268 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-21",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-21"
+  },
+  {
+   "id": "TGT-dep-1868-the-score-of-the-testament",
+   "name": "The Score of the Testament: Revelation as a Play, with Philo and the Songs of the Sabbath Sacrifice (EA-REVFIRST-PERFORMANCE-01)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Edition and dramatization (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) set as a play, with facing English': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1868,
+     "title_quote": "The Score of the Testament: Revelation as a Play, with Philo and the Songs of the Sabbath Sacrifice (EA-REVFIRST-PERFORMANCE-01)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Sparrow Wells",
+      "Wells, Sparrow",
+      "Jack Feist",
+      "Feist, Jack"
+     ],
+     "reference": "Sparrow Wells and Jack Feist",
+     "evidence": [
+      {
+       "record_quote": "Wells, Sparrow; Feist, Jack",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Score of the Testament",
+      "The Score of the Testament: Revelation as a Play, with Philo and the Songs of the Sabbath Sacrifice (EA-REVFIRST-PERFORMANCE-01)",
+      "EA-REVFIRST-PERFORMANCE-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Score of the Testament: Revelation as a Play, with Philo and the Songs of the Sabbath Sacrifice (EA-REVFIRST-PERFORMANCE-01)",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-21",
+      "21 December 2026",
+      "December 21, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-21",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The edition fails its rule if a word of Nestle 1904's Revelation is missing, doubled, added or moved, or if the English does not restore #1854's English; an assignment fails if the text names a different speaker for a part marked as named by the text; the introduction fails where a quotation does not stand in the seat it cites.",
+     "evidence": [
+      {
+       "record_quote": "The edition fails its rule if a word of Nestle 1904's Revelation is missing, doubled, added or moved, or if the English does not restore #1854's English; an assignment fails if the text names a different speaker for a part marked as named by the text; the",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Edition and dramatization (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) set as a play, with facing English",
+     "evidence": [
+      {
+       "record_quote": "Edition and dramatization (Grammata: Journal of Operative Philology); the Greek text of Revelation (Nestle 1904) set as a play, with facing English",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1854",
+      "Revelation Last",
+      "#1867",
+      "The Circuit",
+      "#1866",
+      "In the Midst of the Seven",
+      "#1842",
+      "The Unfinished Original",
+      "#1755",
+      "And the Last Shall Be First",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "Revelation Last (#1854), The Circuit (#1867), In the Midst of the Seven (#1866), The Unfinished Original (#1842), And the Last Shall Be First (#1755), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1854",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "#1867",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "#1866",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "#1842",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1868"
+      },
+      {
+       "record_quote": "#755",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1868",
+      "AXN:0E68",
+      "deposit 1868",
+      "0E68"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E68.COMPOSITIONAL.♌⏰🔝🌳🪄🔥",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1868"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1868 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-21",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-21"
   }
  ],
  "entity_pass": {
@@ -211340,6 +211602,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1867-the-circuit"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-21",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1868-the-score-of-the-testament"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
