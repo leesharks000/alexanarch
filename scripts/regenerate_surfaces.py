@@ -601,6 +601,11 @@ STATIC_URLS = [
     ("https://www.alexanarch.org/citations/", 0.8),
     ("https://www.alexanarch.org/captures/", 0.8),
     ("https://www.alexanarch.org/non/", 0.8),  # the Negative of the Negative; its entity pages are in sitemap-non.xml
+    # the two editions of the whole Book of Revelation, grouped (Lee Sharks, 2026-12-21 20:26: "put revelation as a play on its own page
+    # on alexanarch grouped with revelation last"); built by rebuild/revfirst-performance/build_editions_pages.py
+    ("https://www.alexanarch.org/editions/revelation/", 0.8),
+    ("https://www.alexanarch.org/editions/revelation/revelation-last/", 0.8),
+    ("https://www.alexanarch.org/editions/revelation/revelation-as-a-play/", 0.8),
     ("https://www.alexanarch.org/addresses/", 0.7),
     ("https://www.alexanarch.org/resolve/", 0.7),
     ("https://www.alexanarch.org/datasets/", 0.7),
