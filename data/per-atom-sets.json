@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 653,
- "with_atom_set": 649,
+ "count": 654,
+ "with_atom_set": 650,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -209914,6 +209914,302 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-21",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-21"
+  },
+  {
+   "id": "TGT-dep-1866-in-the-midst-of-the-seven",
+   "name": "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.4)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Theoretical paper; journal article (Provenance: Journal of Forensic Semiotics)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1866,
+     "title_quote": "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.4)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Johannes Sigil",
+      "Sigil, Johannes",
+      "Damascus Dancings",
+      "Dancings, Damascus"
+     ],
+     "reference": "Johannes Sigil and Damascus Dancings",
+     "evidence": [
+      {
+       "record_quote": "Sigil, Johannes; Dancings, Damascus",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "In the Midst of the Seven",
+      "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.4)",
+      "EA-MIDST-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "In the Midst of the Seven: Philo, the Logos Named and Lived, and the Seven Stations of Revelation (EA-MIDST-01 v1.4)",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-21",
+      "21 December 2026",
+      "December 21, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-21",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Textual checks: a quoted locus not saying what the paper quotes; a count wrong (Ἰησοῦς in Philo, ἀνατολή in De mutatione, γράψον in the Apocalypse); a section reference wrong; Bousset or Charles shown not to cite Philo at the places given; the Haran Gawaita shown in Drower or the Mandaic not to station seven guards of the Life on the seven corners. Interpretive challenges: a seated passage of Philo predicating Ἰησοῦς of the Logos would overturn the absence claim of 2.1 and bear directly on Part I; the operations of Part I shown not to share their vocabulary across the treatises; a letter of th",
+     "evidence": [
+      {
+       "record_quote": "Textual checks: a quoted locus not saying what the paper quotes; a count wrong (Ἰησοῦς in Philo, ἀνατολή in De mutatione, γράψον in the Apocalypse); a section reference wrong; Bousset or Charles shown not to cite Philo at the places given; the Haran Gawaita",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Theoretical paper; journal article (Provenance: Journal of Forensic Semiotics)",
+     "evidence": [
+      {
+       "record_quote": "Theoretical paper; journal article (Provenance: Journal of Forensic Semiotics)",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1758",
+      "In the Midst of the Seven",
+      "#1735",
+      "Revelation First",
+      "#1741",
+      "Secondary Source",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1756",
+      "The Tenth Muse",
+      "#1757",
+      "The Historical Logos",
+      "#1101",
+      "THE SHARKS ARK",
+      "#636",
+      "CRIMSON HEXAGON",
+      "#1484",
+      "the Ω erratum",
+      "#1486",
+      "The Signature Without the Name",
+      "#1458",
+      "The Echo and the Stamp",
+      "#1494",
+      "The Transform Signature, Frozen",
+      "#1511",
+      "The Upstream Unfoldings",
+      "#165",
+      "The Pergamon Counter-Archive",
+      "#828",
+      "The Inscription That Survives",
+      "#642",
+      "The Number of the Superscription",
+      "#626",
+      "The Word That Became Text",
+      "#752",
+      "Sappho as Initiatory Figure in the Platonic Mysteries",
+      "#1502",
+      "EA-CORPORA-01/04",
+      "#1503",
+      "EA-CORPORA-01/05",
+      "#1505",
+      "EA-CORPORA-01/07",
+      "#1856",
+      "The Circuit",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "In the Midst of the Seven (#1758), Revelation First (#1735), Secondary Source (#1741), And the Last Shall Be First (#1755), The Tenth Muse (#1756), The Historical Logos (#1757), THE SHARKS ARK (#1101), CRIMSON HEXAGON (#636), the Ω erratum (#1484), The Signature Without the Name (#1486), The Echo and the Stamp (#1458), The Transform Signature, Frozen (#1494), The Upstream Unfoldings (#1511), The Pergamon Counter-Archive (#165), The Inscription That Survives (#828), The Number of the Superscription (#642), The Word That Became Text (#626), Sappho as Initiatory Figure in the Platonic Mysteries (#752), EA-CORPORA-01/04 (#1502), EA-CORPORA-01/05 (#1503), EA-CORPORA-01/07 (#1505), The Circuit (#1856), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#1758",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "#1735",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "#1741",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "#1755",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "#1756",
+       "locus": "data/registry.json #1866"
+      },
+      {
+       "record_quote": "#1757",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1866",
+      "AXN:0E66",
+      "deposit 1866",
+      "0E66"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0E66.GENERATIVE.❌🧱🎪🧫🔄🏴",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.4"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.4",
+       "locus": "data/registry.json #1866"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1866 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-21",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-21"
   }
  ],
  "entity_pass": {
@@ -210747,6 +211043,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1865-an-abundance-of-apocalypses"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-21",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1866-in-the-midst-of-the-seven"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
