@@ -107,8 +107,7 @@ elif WHICH == "circuit":
             "dive of 21 December 2026, a ChatGPT parallel draft and a ChatGPT review he supplied, each checked against the seats before use (Version notes). Drafted in "
             "session by Claude (TACHYON; Claude Opus 5.5, Anthropic); every Greek and Hebrew quotation checked against the archive's seats by script. SPXI Protocol v0.2 "
             "treatment (#755) applied at deposit."),
-         "Keywords": ", ".join(list(dict.fromkeys(prev["keywords"] + ["Songs of the Sabbath Sacrifice", "4Q403", "seven thunders", "Revelation 10:4", "1QS",
-            "Community Rule", "Essenes", "Quod omnis probus", "the elder who explains", "dawn", "morning star", "Bellum Judaicum 2.124", "score"]))),
+         "Keywords": ", ".join(list(dict.fromkeys(prev["keywords"] + ["Songs of the Sabbath Sacrifice", "4Q403", "seven thunders", "1QS", "Essenes", "Quod omnis probus"]))),
          "Related Identifiers": rel_lines(1856, "The Circuit v1.0", prev) + f"\nAXN deposit #{N - 1} — In the Midst of the Seven v1.4 (the turn at the fourth letter)",
          "Version": "v1.1", "Methodology": prev["methodology"], "Falsification Conditions": prev["falsification_conditions"]}
     wiki = ("\"The Circuit\" (EA-REVFIRST-CIRCUIT-01) is a performance anthropology of the Book of Revelation and the New Testament letters by Sparrow Wells, a heteronym "

@@ -3,17 +3,17 @@
   "name": "Concept Map — work-level identity and current-version resolution",
   "description": "Restores the concept-identifier function lost with the terminated Zenodo account. Alexanarch mints a fresh hex per deposit, so every version of a work is an independent object with no link to its siblings; a reader arriving at an old version cannot learn that a newer one exists. Each concept here names a work and points at its current version. Programme families — distinct works sharing an identifier — are listed separately and carry no version pointer, because conflating the two would resolve one work to another. Every family records the basis on which it was detected so any confidence tier can be discarded independently.",
   "generated_by": "scripts/build_concept_map.py",
-  "generated_at": "2026-12-22T02:05:27Z",
+  "generated_at": "2026-12-22T02:27:47Z",
   "totals": {
-    "deposits": 1866,
-    "concepts": 117,
-    "deposits_in_concepts": 289,
-    "singletons": 1577,
+    "deposits": 1867,
+    "concepts": 118,
+    "deposits_in_concepts": 291,
+    "singletons": 1576,
     "needs_review": 15,
     "program_families": 57
   },
   "basis_counts": {
-    "version/declared": 55,
+    "version/declared": 56,
     "version/implicit": 40,
     "version/explicit": 8,
     "version/superseded": 2,
@@ -2211,6 +2211,49 @@
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/922/"
+        }
+      ]
+    },
+    {
+      "concept_id": "series-the-circuit",
+      "concept_url": "https://www.alexanarch.org/s/concept/series-the-circuit/",
+      "title_base": "the circuit revelation performed in the assemblies and the letters as the assembly s answer",
+      "basis": "version/declared",
+      "version_series_id": "SERIES-THE-CIRCUIT",
+      "root_axn_hex": "0E3A",
+      "ea_identifiers": [
+        "EA-REVFIRST-CIRCUIT-01"
+      ],
+      "member_count": 2,
+      "needs_review": false,
+      "current": {
+        "deposit_number": 1867,
+        "axn": "AXN:0E67.PHILOLOGICAL.☁️🌆👁️🕔❄️📌",
+        "title": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+        "date": "2026-12-21",
+        "version": "1.1",
+        "record_url": "https://www.alexanarch.org/s/records/1867/"
+      },
+      "versions": [
+        {
+          "deposit_number": 1856,
+          "axn": "AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨",
+          "title": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+          "date": "2026-12-16",
+          "version": "1.0",
+          "superseded_marker": true,
+          "is_current": false,
+          "record_url": "https://www.alexanarch.org/s/records/1856/"
+        },
+        {
+          "deposit_number": 1867,
+          "axn": "AXN:0E67.PHILOLOGICAL.☁️🌆👁️🕔❄️📌",
+          "title": "The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer (EA-REVFIRST-CIRCUIT-01)",
+          "date": "2026-12-21",
+          "version": "1.1",
+          "superseded_marker": false,
+          "is_current": true,
+          "record_url": "https://www.alexanarch.org/s/records/1867/"
         }
       ]
     },
