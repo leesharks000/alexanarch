@@ -1334,15 +1334,43 @@ def _known_names_in(s):
 
 
 
-def playback_html(d):
+def playback_html(d, registry=None):
     """AUDIO PLAYBACK (operator, 2026-11-21 21:54): "the audio gets embedded on the record page ... play button,
     nothing that changes the axn." 22:00: "somewhere prominent and visually pleasing". Recordings of machine
     read-alouds of the record (e.g. Chrome's AI playback), held in the registry's `playback` list and served
     beside the page; presentation only — the canonical file, and so the AXN, is untouched.
     Placement (operator, 2026-12-04 10:01): "consistency on location of the playbacks has not been maintained. i think
-    the sooner placement is be[st]" — directly under the byline, as on the pages rendered before the reflow of 2026-12-03."""
+    the sooner placement is be[st]" — directly under the byline, as on the pages rendered before the reflow of 2026-12-03.
+    Carried forward (operator, 2026-12-23 00:13): "on records like in the midst of the seven, where a previous embedded
+    playback exists, it should be carried forward, with a note it refers to a previous version, and which." A playback
+    whose `version_read` is not the record's current version carries that note; a later record in the same
+    version series shows the earlier records' playbacks, each noted with the version it reads and the record it came from."""
     esc = lambda x: htmlmod.escape(str(x)) if x else ''
-    pbs = [p for p in (d.get("playback") or []) if isinstance(p, dict) and p.get("file")]
+    import re as _re
+    base = lambda v: (_re.match(r"v\d+(?:\.\d+)*", str(v or "")) or [""])[0]
+    cur = base(d.get("version"))
+    pbs = [dict(p) for p in (d.get("playback") or []) if isinstance(p, dict) and p.get("file")]
+    for p in pbs:
+        vr = p.get("version_read")
+        if vr and base(vr) != cur:
+            p["_vnote"] = f"Reads a previous version: {vr}"
+    series = d.get("version_series_id")
+    if series and registry is None:   # mint and wire_deposit render without the registry; the series lookup still needs it
+        try:
+            registry = json.loads(_ppath.Path("data/registry.json").read_text(encoding="utf-8"))
+        except Exception:
+            registry = None
+    if registry and series:
+        have = {p["file"] for p in pbs}
+        prior = sorted((s for s in registry.get("deposits", []) if s.get("version_series_id") == series
+                        and s.get("deposit_number", 0) < d.get("deposit_number", 0)), key=lambda s: s["deposit_number"], reverse=True)
+        for s in prior:
+            for p in (s.get("playback") or []):
+                if isinstance(p, dict) and p.get("file") and p["file"] not in have:
+                    q = dict(p); have.add(q["file"])
+                    q["_vnote"] = (f"Reads a previous version: {q.get('version_read') or base(s.get('version'))}, "
+                                   f"carried forward from #{s['deposit_number']}")
+                    pbs.append(q)
     if not pbs:
         return ""
     def mmss(x):
@@ -1355,10 +1383,16 @@ def playback_html(d):
            '.pb .pbt{font-weight:600;font-size:.95em;line-height:1.3}.pb .pbs{font-size:.74em;opacity:.85;line-height:1.4;margin-top:2px}'
            '.pb .pbr{height:4px;background:rgba(255,255,255,.28);border-radius:2px;margin-top:8px;cursor:pointer;position:relative}'
            '.pb .pbr i{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff;border-radius:2px}'
-           '.pb .pbc{flex:none;font-family:var(--mono);font-size:.78em;opacity:.9}.pb a{color:#fff;text-decoration:underline}</style>']
+           '.pb .pbc{flex:none;font-family:var(--mono);font-size:.78em;opacity:.9}.pb a{color:#fff;text-decoration:underline}.pb .pbv{font-weight:600;opacity:1}</style>']
     for i, p in enumerate(pbs):
         src = esc(p["file"]); lab = esc(p.get("label") or "Listen")
         sub = " · ".join(f'<span style="white-space:nowrap">{x}</span>' for x in (esc(p.get("source") or ""), esc(p.get("recorded") or "")) if x)
+        if p.get("_vnote"):
+            href = _re.search(r"#(\d+)$", p["_vnote"])
+            vn = esc(p["_vnote"])
+            if href:
+                vn = vn[:-len(href.group(0))] + f'<a href="/s/records/{href.group(1)}/">{href.group(0)}</a>'
+            sub = f'<span class="pbv">{vn}</span> · ' + sub
         out.append(f'<div class="pb" role="group" aria-label="{lab}"><button type="button" aria-label="Play {lab}" data-pb="{i}">'
                    '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path class="pbi" d="M6 3.5v13l11-6.5z" fill="currentColor"/></svg></button>'
                    f'<div class="pbm"><div class="pbt">{lab}</div><div class="pbs">{sub} · <a href="{src}" download style="white-space:nowrap">download</a></div>'
@@ -2621,7 +2655,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {render_navbar()}
 <h1>{esc(d["title"])}</h1>
 <div style="font-size:.85em;color:#777;margin-bottom:10px">{esc(d["creator"])} · {esc(d["date"])} · {esc(d.get("content_type",""))}{f' · <span style="color:var(--accent);font-weight:500">{esc(version)}</span>' if (version and (version != 'v1.0' or series_id)) else ''}</div>
-{playback_html(d)}
+{playback_html(d, registry)}
 {_author_html}
 <div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>
 {version_banner}

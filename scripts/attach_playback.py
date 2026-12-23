@@ -20,6 +20,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("n", type=int); ap.add_argument("rec")
     ap.add_argument("--source", default="Chrome AI playback (Android)"); ap.add_argument("--recorded", default=None)
     ap.add_argument("--label", default="Listen: AI playback"); ap.add_argument("--note", default=None)
+    ap.add_argument("--version-read", dest="version_read", default=None)
     a = ap.parse_args()
     from record_modification import touch
     rp = ROOT / "data/registry.json"; reg = json.loads(rp.read_text())
@@ -40,7 +41,9 @@ def main():
                                           capture_output=True, text=True, check=True).stdout)["format"]["duration"])
     entry = {"file": f"/s/records/{a.n}/{name}", "label": a.label, "source": a.source, "recorded": a.recorded, "duration_s": round(dur, 2),
              "bytes": out.stat().st_size, "sha256": sha(out), "codec": codecs["audio"], "method": method,
-             "recording_sha256": sha(a.rec), "recording_bytes": os.path.getsize(a.rec), "note": a.note}
+             "recording_sha256": sha(a.rec), "recording_bytes": os.path.getsize(a.rec), "note": a.note,
+             # the version the playback reads (operator, 2026-12-23): a later reissue shows it as a previous version
+             "version_read": a.version_read or (__import__("re").match(r"v\d+(?:\.\d+)*", str(d.get("version") or "")) or [None])[0]}
     entry = {k2: v for k2, v in entry.items() if v is not None}
     d.setdefault("playback", []).append(entry)
     from zoneinfo import ZoneInfo
