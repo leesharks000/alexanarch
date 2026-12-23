@@ -20,6 +20,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  checks: write
 env:
   RUN_TAG: withdraw-20261223
 jobs:
@@ -29,11 +30,15 @@ jobs:
     steps:
       - name: Free disk (the bare repo is ~10.4 GB; the rewrite needs about twice that)
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
           sudo docker image prune --all --force >/dev/null 2>&1 || true
           df -h /
       - name: Install git-filter-repo
-        run: pip install -q 'git-filter-repo>=2.47'
+        run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
+          pip install -q 'git-filter-repo>=2.47'
+          git filter-repo --version
       - name: Read the path and blob lists from main
         uses: actions/checkout@v4
         with:
@@ -45,18 +50,21 @@ jobs:
           path: list
       - name: Refuse unless the frozen private copy exists
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           test -s list/data/custody/premigration-20261223.json
           grep -q '"verified_after_download": true' list/data/custody/premigration-20261223.json
       - name: Mirror clone
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           git clone --mirror --quiet "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /home/runner/repo.git
           cd /home/runner/repo.git
           git for-each-ref --format='%(objectname) %(refname)' refs/heads refs/tags > /home/runner/refs-before.txt
           echo "refs: $(wc -l < /home/runner/refs-before.txt)"
       - name: Classify the commits that will change (before rewriting)
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           cp list/.github/withdraw-paths.txt /home/runner/paths.txt
           cd /home/runner/repo.git
           mapfile -t P < <(grep -v '^[[:space:]]*$' ../paths.txt)
@@ -82,6 +90,7 @@ jobs:
           echo "range: $(wc -l < ../range.txt); excision: $(grep -c ' excision ' ../classes.txt)"
       - name: Rewrite
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           cd /home/runner/repo.git
           mapfile -t EXCL < ../boundary.txt
           mapfile -t REFS < <(git for-each-ref --format='%(refname)' refs/heads refs/tags)
@@ -90,6 +99,7 @@ jobs:
           cp filter-repo/commit-map ../commit-map.txt
       - name: Verify no branch or tag reaches a listed path or blob
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           cd /home/runner/repo.git
           bad=0
           while IFS= read -r p; do
@@ -103,6 +113,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           cd /home/runner/repo.git
           U="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           OLD=$(grep ' refs/heads/main$' ../refs-before.txt | cut -d' ' -f1)
@@ -112,6 +123,7 @@ jobs:
           git for-each-ref --format='%(objectname) %(refname)' refs/heads refs/tags > ../refs-after.txt
       - name: Build the ledger and the lookup page
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           python3 - <<'PY'
           import json, time, pathlib
           R = pathlib.Path("/home/runner")
@@ -174,6 +186,7 @@ jobs:
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           git init -q pub && cd pub
           git remote add origin "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           for i in 1 2 3 4 5; do
@@ -185,6 +198,14 @@ jobs:
             git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "CUSTODY: ledger of the twelve-file withdrawal from history (old→new commit IDs) and the lookup page /git/resolve/"
             git push -q origin main && exit 0; sleep 20
           done; exit 1
+      - name: Post the run log as a check run (counts, hashes and paths only)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          df -h / >> /home/runner/log.txt 2>&1 || true
+          t=$(tail -c 60000 /home/runner/log.txt 2>/dev/null | sed -E 's/x-access-token:[^@]*@/x-access-token:***@/g; s/gh[sopu]_[A-Za-z0-9]{20,}/***/g' || echo "no log")
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/check-runs" -f name=withdraw-log -f head_sha="${GITHUB_SHA}" -f status=completed -f conclusion=neutral -f "output[title]=withdraw log" -f "output[summary]=$t" >/dev/null
       - name: Keep the branch and tag heads after the run (hashes only) as an artifact
         if: always()
         uses: actions/upload-artifact@v4
