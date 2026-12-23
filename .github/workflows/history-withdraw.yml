@@ -126,8 +126,14 @@ jobs:
           mapfile -t EXCL < ../boundary.txt
           mapfile -t C < <(git rev-list --reverse --first-parent refs/heads/main "${EXCL[@]}")
           echo "main commits to send: ${#C[@]}"
-          step=100; k=0
-          for ((x=step-1; x<${#C[@]}; x+=step)); do
+          step=100; k=0; start=0
+          SOLD=$(git ls-remote "$U" refs/heads/withdraw-staging | cut -f1)
+          if [ -n "$SOLD" ]; then
+            for i in "${!C[@]}"; do [ "${C[$i]}" = "$SOLD" ] && { start=$((i+1)); break; }; done
+            if [ $start = 0 ]; then tpush "$U" :refs/heads/withdraw-staging || true; fi
+          fi
+          echo "staging resumes after $start"; prog "staging resumes after $start / ${#C[@]}"
+          for ((x=start+step-1; x<${#C[@]}; x+=step)); do
             ok=0; for a in 1 2 3; do tpush --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && { ok=1; break; }; echo "retry $a at $x"; prog "retry $a at $((x+1)) / ${#C[@]}"; sleep 30; done
             [ $ok = 1 ] || { prog "FAILED staging at $((x+1)) / ${#C[@]}"; echo "staging failed"; exit 1; }
             k=$((k+1)); echo "staged $((x+1)) / ${#C[@]}"; prog "staged $((x+1)) / ${#C[@]}"
