@@ -1,0 +1,103 @@
+name: Freeze the full history before the twelve-path withdrawal (one shot)
+# At the operator's word, 23 December 2026: a frozen, private copy of alexanarch's complete history — every branch,
+# tag and pull-request ref — taken before the twelve stored files are removed from public history. Held in its own
+# private Hugging Face dataset, never squashed (the monthly custody copy, leesharks/github-custody, is squashed each run
+# and would not keep it). The public receipt records only hashes: data/custody/premigration-20261223.json.
+# Runs once, when this file is pushed; re-run by editing RUN_TAG.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/freeze-premigration.yml']
+concurrency:
+  group: freeze-premigration
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  RUN_TAG: premigration-20261223
+  HF_REPO: leesharks/alexanarch-premigration-20261223
+jobs:
+  freeze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - name: Make room (the mirror is about 10.4 GB; mirror plus bundle needs about twice that)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo docker image prune --all --force >/dev/null 2>&1 || true
+          df -h /
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q huggingface_hub hf_xet
+      - name: Mirror clone (all refs, refs/pull included)
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone --mirror --quiet "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /home/runner/repo.git
+          cd /home/runner/repo.git
+          git show-ref > /home/runner/refs.txt
+          echo "refs: $(wc -l < /home/runner/refs.txt)  heads: $(grep -c ' refs/heads/' /home/runner/refs.txt)  tags: $(grep -c ' refs/tags/' /home/runner/refs.txt)  pull: $(grep -c ' refs/pull/' /home/runner/refs.txt)"
+          git count-objects -vH
+      - name: Bundle and verify
+        run: |
+          cd /home/runner/repo.git
+          git bundle create /home/runner/alexanarch-${RUN_TAG}.bundle --all
+          git bundle verify /home/runner/alexanarch-${RUN_TAG}.bundle >/dev/null && echo "bundle verifies"
+          cd /home/runner && rm -rf repo.git && df -h /
+      - name: Upload to the private dataset, download back, compare
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, time
+          from huggingface_hub import HfApi, hf_hub_download
+          tag, repo = os.environ["RUN_TAG"], os.environ["HF_REPO"]
+          b = pathlib.Path(f"/home/runner/alexanarch-{tag}.bundle"); refs = pathlib.Path("/home/runner/refs.txt")
+          def sha(p):
+              h = hashlib.sha256()
+              with open(p, "rb") as f:
+                  for c in iter(lambda: f.read(1 << 24), b""): h.update(c)
+              return h.hexdigest()
+          bs, rs = sha(b), sha(refs)
+          lines = refs.read_text().splitlines()
+          main = next(l.split()[0] for l in lines if l.endswith(" refs/heads/main"))
+          api = HfApi()
+          api.create_repo(repo, repo_type="dataset", private=True, exist_ok=True)
+          api.upload_file(path_or_fileobj=b"*.bundle filter=lfs diff=lfs merge=lfs -text\n", path_in_repo=".gitattributes",
+                          repo_id=repo, repo_type="dataset", commit_message="route bundles to Xet")
+          for attempt in range(6):
+              try:
+                  api.upload_folder(folder_path="/home/runner", allow_patterns=[b.name, "refs.txt"], path_in_repo="",
+                                    repo_id=repo, repo_type="dataset", commit_message=f"freeze {tag}: full history, every ref"); break
+              except Exception as e:
+                  print("upload retry", attempt + 1, str(e)[:300], flush=True); time.sleep(120 * (attempt + 1))
+          else:
+              raise SystemExit("upload failed")
+          info = api.dataset_info(repo)
+          assert info.private, "dataset is not private"
+          b.unlink()
+          got = hf_hub_download(repo, b.name, repo_type="dataset", local_dir="/home/runner/back")
+          back = sha(got)
+          print("bundle sha256", bs, "downloaded back", back)
+          if back != bs: raise SystemExit("DOWNLOADED COPY DOES NOT MATCH")
+          rec = {"what": "frozen private copy of alexanarch's complete git history, every ref, taken before the twelve-path withdrawal",
+                 "taken_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "workflow_run": os.environ.get("GITHUB_RUN_ID"),
+                 "held_at": f"private Hugging Face dataset {repo} (not public)",
+                 "bundle": {"name": b.name, "sha256": bs, "bytes": pathlib.Path(got).stat().st_size, "verified_after_download": True},
+                 "refs": {"count": len(lines), "heads": sum(" refs/heads/" in l for l in lines), "tags": sum(" refs/tags/" in l for l in lines),
+                          "pull": sum(" refs/pull/" in l for l in lines), "show_ref_sha256": rs, "main": main}}
+          p = pathlib.Path("data/custody"); p.mkdir(parents=True, exist_ok=True)
+          (p / f"{tag}.json").write_text(json.dumps(rec, indent=1), encoding="utf-8")
+          print(json.dumps(rec, indent=1))
+          PY
+      - name: Commit the public receipt (hashes only)
+        run: |
+          git init -q receipt && cd receipt
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth 1 --filter=blob:none origin main && git checkout -q -B main FETCH_HEAD
+            mkdir -p data/custody && cp ../data/custody/${RUN_TAG}.json data/custody/
+            git add data/custody/${RUN_TAG}.json
+            git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "CUSTODY: frozen private copy of the full history before the twelve-path withdrawal (receipt, hashes only)"
+            git push -q origin main && exit 0; sleep 20
+          done; exit 1
