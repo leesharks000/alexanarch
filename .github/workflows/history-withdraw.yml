@@ -66,6 +66,8 @@ jobs:
         run: |
           exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
           cp list/.github/withdraw-paths.txt /home/runner/paths.txt
+          cp list/.github/withdraw-blobs.txt /home/runner/blobs.txt
+          test "$(grep -c . /home/runner/blobs.txt)" -eq 12
           cd /home/runner/repo.git
           mapfile -t P < <(grep -v '^[[:space:]]*$' ../paths.txt)
           mapfile -t INTRO < <(git log --branches --tags --format=%H --diff-filter=AM -- "${P[@]}" | sort -u)
@@ -106,7 +108,7 @@ jobs:
             [ -z "$p" ] && continue
             n=$(git log --branches --tags --format=%H -- "$p" | wc -l); echo "$n  path"; [ "$n" -eq 0 ] || bad=1
           done < ../paths.txt
-          n=$(git rev-list --objects --branches --tags | cut -d' ' -f1 | grep -c -F -x -f ../list/.github/withdraw-blobs.txt || true)
+          n=$(git rev-list --objects --branches --tags | cut -d' ' -f1 | grep -c -F -x -f ../blobs.txt || true)
           echo "$n  blobs reachable"; [ "$n" -eq 0 ] || bad=1
           [ "$bad" -eq 0 ] || { echo "STILL REACHABLE — not pushing"; exit 1; }
       - name: Force-push main (only if main has not moved since the clone), then the other branches and tags
