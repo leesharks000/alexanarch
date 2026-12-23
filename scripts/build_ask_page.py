@@ -272,12 +272,15 @@ def build():
     irows = ''.join(row(cap(n[4:] if n.startswith('the ') else n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q['institution_templates'], L['institution_templates'])], sub=True) for n in Q['institutions'])
     N_HEX += len(jn) * len(Q['journal_templates']) + len(Q['institutions']) * len(Q['institution_templates'])
     sec.append(f'<section id="institutions"><h2>Journals, presses and institutions</h2><details><summary>Journals and presses <span class="c">{len(jn)}</span></summary>{jrows}</details><details><summary>Institutions <span class="c">{len(Q["institutions"])}</span></summary>{irows}</details></section>')
-    disc = ''
+    disc = ''; fam = None
     for dsc in Q['disciplines']:
+        if dsc.get('family') and dsc['family'] != fam:   # families from the fields index of 2026-12-23 (display only)
+            fam = dsc['family']; disc += f'<h3 style="margin:1.2em 0 .4em;font-size:1em">{E(fam)}</h3>'
         top = row('the field', [ask_link(fill(t, field=dsc['name']), lt) for t, lt in zip(Q['discipline_templates'], L['discipline_templates'])])
         subs = ''.join(row(s_, [ask_link(fill(t, field=s_), lt) for t, lt in zip(Q['subdiscipline_templates'], L['subdiscipline_templates'])], sub=True) for s_ in dsc['subs'])
         disc += f'<details><summary>{E(cap(dsc["name"]))} <span class="c">{len(dsc["subs"])} subfield{"s" if len(dsc["subs"]) != 1 else ""}</span></summary>{top}{subs}</details>'
-    sec.append(f'<section id="disciplines"><h2>By discipline and subdiscipline</h2>{disc}</section>')
+    n_df = len(Q['disciplines']); n_ds = sum(len(d['subs']) for d in Q['disciplines'])
+    sec.append(f'<section id="disciplines"><h2>By discipline and subdiscipline</h2><p style="font-size:.85em;color:var(--dim)">{n_df} fields and {n_ds} subfields, by family: the fields index composed by ChatGPT on 23 December 2026 (<a href="/captures/fields-index-chatgpt-20261223/">its capture</a>, which froze inside its thirtieth field), finished from the archive\'s holdings.</p>{disc}</section>')
     for key, title in (('works', 'By core work'), ('programmes', 'By programme'), ('themes', 'By theme'), ('practices', 'By practice')):
         tk = key[:-1] + '_templates'
         body = ''.join(row(cap(n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q[tk], L[tk])]) for n in Q[key])
