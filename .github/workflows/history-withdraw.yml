@@ -111,18 +111,40 @@ jobs:
           n=$(git rev-list --objects --branches --tags | cut -d' ' -f1 | grep -c -F -x -f ../blobs.txt || true)
           echo "$n  blobs reachable"; [ "$n" -eq 0 ] || bad=1
           [ "$bad" -eq 0 ] || { echo "STILL REACHABLE — not pushing"; exit 1; }
-      - name: Force-push main (only if main has not moved since the clone), then the other branches and tags
+      - name: Push in stages (rewritten commits first, through a staging branch), then swap main if it has not moved
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
+          exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== push $(date -u +%T)"
           cd /home/runner/repo.git
+          git config http.postBuffer 1048576000
           U="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mapfile -t EXCL < ../boundary.txt
+          mapfile -t C < <(git rev-list --reverse --first-parent refs/heads/main "${EXCL[@]}")
+          echo "main commits to send: ${#C[@]}"
+          step=250; k=0
+          for ((x=step-1; x<${#C[@]}; x+=step)); do
+            for a in 1 2 3; do git push -q --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && break; echo "retry $a at $x"; sleep 30; done
+            k=$((k+1)); echo "staged $((x+1)) / ${#C[@]}"
+          done
           OLD=$(grep ' refs/heads/main$' ../refs-before.txt | cut -d' ' -f1)
           git push --force-with-lease=refs/heads/main:$OLD "$U" refs/heads/main:refs/heads/main
-          git push --force "$U" $(git for-each-ref --format='%(refname):%(refname)' refs/heads | grep -v '^refs/heads/main:')
-          git push --force "$U" 'refs/tags/*:refs/tags/*' || true
+          echo "main swapped"
+          mapfile -t B < <(git for-each-ref --format='%(refname):%(refname)' refs/heads | grep -v '^refs/heads/main:')
+          for ((x=0; x<${#B[@]}; x+=40)); do
+            for a in 1 2 3; do git push -q --force "$U" "${B[@]:x:40}" && break; echo "retry branches $x"; sleep 30; done
+          done
+          echo "branches: ${#B[@]}"
+          mapfile -t T < <(git for-each-ref --format='+%(refname):%(refname)' refs/tags)
+          for ((x=0; x<${#T[@]}; x+=100)); do
+            for a in 1 2 3; do git push -q "$U" "${T[@]:x:100}" && break; echo "retry tags $x"; sleep 30; done
+          done
+          echo "tags: ${#T[@]}"
+          git push -q "$U" :refs/heads/withdraw-staging || true
           git for-each-ref --format='%(objectname) %(refname)' refs/heads refs/tags > ../refs-after.txt
+          git ls-remote "$U" 'refs/heads/*' 'refs/tags/*' | awk '{print $1" "$2}' | sort > ../remote-after.txt
+          sort ../refs-after.txt > ../local-after.txt
+          echo "refs differing between rewritten copy and GitHub: $(comm -3 ../local-after.txt ../remote-after.txt | wc -l)"
       - name: Build the ledger and the lookup page
         run: |
           exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
