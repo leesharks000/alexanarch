@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commit lookup · Alexanarch</title><meta name="robots" content="noindex">
+<style>body{font:16px/1.5 Georgia,serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222}code,input{font:14px ui-monospace,monospace}
+input{width:100%;padding:.5rem;box-sizing:border-box}dt{font-weight:bold;margin-top:.6rem}dd{margin:0}.m{color:#666}</style></head>
+<body><p><a href="/">Alexanarch</a></p><h1>Commit lookup</h1>
+<p>On 23 December 2026 twelve stored files were removed from every branch and tag of this archive's git history. Commits from that range have new IDs. Enter an old commit ID (full, or at least 7 characters) to find its current one.</p>
+<p class="m">The ledger: <a href="/data/custody/withdraw-20261223-ledger.json">withdraw-20261223-ledger.json</a>. The frozen private copy of the original history: <a href="/data/custody/premigration-20261223.json">receipt</a>.</p>
+<input id="q" placeholder="commit ID" autocomplete="off" spellcheck="false"><div id="r"></div>
+<script>
+let L=null;const r=document.getElementById('r'),q=document.getElementById('q'),G='https://github.com/leesharks000/alexanarch/commit/';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function show(v){v=(v||'').trim().toLowerCase();if(!/^[0-9a-f]{7,40}$/.test(v)){r.innerHTML='';return}
+if(!L){r.textContent='Loading…';return}
+const h=L.commits.filter(c=>c.old.startsWith(v)||c.new.startsWith(v));
+if(!h.length){r.innerHTML='<p>Not in the ledger: this commit ID is unchanged.</p>';return}
+if(h.length>1&&v.length<40){r.innerHTML='<p>'+h.length+' matches; enter more characters.</p>';return}
+const c=h[0];r.innerHTML='<dl><dt>Old commit</dt><dd><code>'+esc(c.old)+'</code></dd><dt>Current commit</dt><dd><a href="'+G+esc(c.new)+'"><code>'+esc(c.new)+'</code></a></dd><dt>Change</dt><dd>'+esc(L.classes[c.class])+'</dd><dt>Authored</dt><dd>'+esc(c.authored)+'</dd></dl>'}
+fetch('/data/custody/withdraw-20261223-ledger.json').then(x=>x.json()).then(j=>{L=j;show(q.value)});
+q.addEventListener('input',()=>show(q.value));
+const u=new URLSearchParams(location.search).get('c');if(u){q.value=u;show(u)}
+</script></body></html>
