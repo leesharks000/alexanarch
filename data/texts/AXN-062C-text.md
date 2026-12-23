@@ -7,7 +7,7 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Instrument specification and audit-method proposal — extension to Self-Audit Module v3.1
 license: CC-BY-SA-4.0
-substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper, named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands,. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese is reproduced at every load-bearing point so the reading can be checked against the pages.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
+substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper, named at deposit with her consent, which she withdrew on 2026-10-22; the observations remain the correspondent's. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese is reproduced at every load-bearing point so the reading can be checked against the pages.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
 version: v9.6
 related_ids: "https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1, extended here); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3)"
 axn_schema_version: v2
@@ -867,7 +867,7 @@ Proposed records, in the module's existing shape:
 
 ## 9. ATTRIBUTION
 
-**The originating observation is a correspondent's**, published independently as a correspondent's paper, in Japanese, against an unrelated corpus, without access to this programme's vocabulary.. Named at deposit with her consent, which she withdrew on 2026-10-22; the attribution stands. The title, *Absence-as-Nonexistence*, is the author's naming of his own work.
+**The originating observation is a correspondent's**, published independently as a correspondent's paper, in Japanese, against an unrelated corpus, without access to this programme's vocabulary.. Named at deposit with her consent, which she withdrew on 2026-10-22; the observations remain the correspondent's. The title, *Absence-as-Nonexistence*, is the author's naming of his own work.
 
 **The formalization and instrument specification are the author's.** ABN, EC, the concordance table and Π_d(appraisal) as constructs are this document's; **the originating observations they formalize are hers.**
 

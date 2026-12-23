@@ -7,7 +7,7 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Findings map and program extension — Self-Audit Module and Erasure Skew
 license: CC-BY-SA-4.0
-substrate: "Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate is a specimen in one of the bound documents. Contributing observations: a correspondent (Specimen 1,, named with standing consent) and Rhys Owens (named traverser, Specimen 3). Successive revisions of this document exhibited the attenuation ratchet it describes at section 4.5, and a blanket edit swept present cardinalities backward into historical change logs before being restored.\n\n### Version Series\n\nSERIES-FOUR-INTERFACES · 1"
+substrate: "Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate is a specimen in one of the bound documents. Contributing observations: a correspondent (Specimen 1, named at deposit with her consent, which she withdrew on 2026-10-22) and Rhys Owens (named traverser, Specimen 3). Successive revisions of this document exhibited the attenuation ratchet it describes at section 4.5, and a blanket edit swept present cardinalities backward into historical change logs before being restored.\n\n### Version Series\n\nSERIES-FOUR-INTERFACES · 1"
 version: v6.4
 related_ids: "https://www.alexanarch.org/s/records/1527/ (Absence-as-Nonexistence, Specimen 1); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1)"
 axn_schema_version: v2
@@ -930,7 +930,7 @@ instrumentation is not. PER and Ω are
 unaltered. The M/C/D triple is unaltered.
 
 **The originating observation at the retrieval boundary is a correspondent's**,
-published independently, named with her standing consent,. **The formalization and instrument specification are the author's**; she did not
+published independently, named at deposit with her consent, which she withdrew on 2026-10-22. **The formalization and instrument specification are the author's**; she did not
 present ④ as a metric and does not claim it as one.
 
 **Rhys Owens is named traverser** of the relay specimen. Consent given to that
