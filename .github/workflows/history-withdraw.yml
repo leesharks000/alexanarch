@@ -17,7 +17,7 @@ on:
     paths: ['.github/workflows/history-withdraw.yml']
 concurrency:
   group: history-withdraw
-  cancel-in-progress: false
+  cancel-in-progress: true
 permissions:
   contents: write
   checks: write
@@ -119,32 +119,38 @@ jobs:
           cd /home/runner/repo.git
           git config http.postBuffer 1048576000
           U="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          export GH_TOKEN="$TOKEN"
+          CR=$(gh api -X POST "repos/${GITHUB_REPOSITORY}/check-runs" -f name=withdraw-progress -f head_sha="${GITHUB_SHA}" -f status=in_progress -f "output[title]=push progress" -f "output[summary]=starting" --jq .id)
+          prog(){ gh api -X PATCH "repos/${GITHUB_REPOSITORY}/check-runs/$CR" -f "output[title]=push progress" -f "output[summary]=$(date -u +%T) $1" >/dev/null 2>&1 || true; }
+          tpush(){ timeout 900 git push -q "$@"; }
           mapfile -t EXCL < ../boundary.txt
           mapfile -t C < <(git rev-list --reverse --first-parent refs/heads/main "${EXCL[@]}")
           echo "main commits to send: ${#C[@]}"
-          step=250; k=0
+          step=100; k=0
           for ((x=step-1; x<${#C[@]}; x+=step)); do
-            for a in 1 2 3; do git push -q --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && break; echo "retry $a at $x"; sleep 30; done
-            k=$((k+1)); echo "staged $((x+1)) / ${#C[@]}"
+            ok=0; for a in 1 2 3; do tpush --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && { ok=1; break; }; echo "retry $a at $x"; prog "retry $a at $((x+1)) / ${#C[@]}"; sleep 30; done
+            [ $ok = 1 ] || { prog "FAILED staging at $((x+1)) / ${#C[@]}"; echo "staging failed"; exit 1; }
+            k=$((k+1)); echo "staged $((x+1)) / ${#C[@]}"; prog "staged $((x+1)) / ${#C[@]}"
           done
           OLD=$(grep ' refs/heads/main$' ../refs-before.txt | cut -d' ' -f1)
-          git push --force-with-lease=refs/heads/main:$OLD "$U" refs/heads/main:refs/heads/main
-          echo "main swapped"
+          tpush --force-with-lease=refs/heads/main:$OLD "$U" refs/heads/main:refs/heads/main || { prog "main swap FAILED (main moved, or push refused)"; exit 1; }
+          echo "main swapped"; prog "main swapped"
           mapfile -t B < <(git for-each-ref --format='%(refname):%(refname)' refs/heads | grep -v '^refs/heads/main:')
           for ((x=0; x<${#B[@]}; x+=40)); do
-            for a in 1 2 3; do git push -q --force "$U" "${B[@]:x:40}" && break; echo "retry branches $x"; sleep 30; done
+            for a in 1 2 3; do tpush --force "$U" "${B[@]:x:40}" && break; echo "retry branches $x"; sleep 30; done
           done
           echo "branches: ${#B[@]}"
           mapfile -t T < <(git for-each-ref --format='+%(refname):%(refname)' refs/tags)
           for ((x=0; x<${#T[@]}; x+=100)); do
-            for a in 1 2 3; do git push -q "$U" "${T[@]:x:100}" && break; echo "retry tags $x"; sleep 30; done
+            for a in 1 2 3; do tpush "$U" "${T[@]:x:100}" && break; echo "retry tags $x"; sleep 30; done
           done
-          echo "tags: ${#T[@]}"
+          echo "tags: ${#T[@]}"; prog "main, ${#B[@]} branches and ${#T[@]} tags pushed"
           git push -q "$U" :refs/heads/withdraw-staging || true
           git for-each-ref --format='%(objectname) %(refname)' refs/heads refs/tags > ../refs-after.txt
           git ls-remote "$U" 'refs/heads/*' 'refs/tags/*' | awk '{print $1" "$2}' | sort > ../remote-after.txt
           sort ../refs-after.txt > ../local-after.txt
-          echo "refs differing between rewritten copy and GitHub: $(comm -3 ../local-after.txt ../remote-after.txt | wc -l)"
+          d=$(comm -3 ../local-after.txt ../remote-after.txt | wc -l); echo "refs differing between rewritten copy and GitHub: $d"
+          gh api -X PATCH "repos/${GITHUB_REPOSITORY}/check-runs/$CR" -f status=completed -f conclusion=success -f "output[title]=push progress" -f "output[summary]=$(date -u +%T) done; refs differing: $d" >/dev/null 2>&1 || true
       - name: Build the ledger and the lookup page
         run: |
           exec > >(tee -a /home/runner/log.txt) 2>&1; echo "=== $GITHUB_ACTION $(date -u +%T)"
