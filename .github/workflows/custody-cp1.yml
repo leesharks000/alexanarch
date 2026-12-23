@@ -1,0 +1,31 @@
+# Constitution §VI (CP-1, ratified 2026-12-23). After a registration writes an entry, give it the CP-1 custody block
+# (scripts/custody_cp1.py): licence from the depositor's recorded assent; a stored core without assent recorded as a breach.
+name: custody-cp1
+on:
+  push:
+    branches: [main]
+    paths: ['data/symbolon-registry/entries/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: custody-cp1
+  cancel-in-progress: false
+jobs:
+  custody:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Apply CP-1 custody to entries registered from ratification
+        run: python3 scripts/custody_cp1.py
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- data/symbolon-registry/entries; then echo "nothing to change"; exit 0; fi
+          git config user.name "custody-cp1"
+          git config user.email "custody-cp1@users.noreply.github.com"
+          git add data/symbolon-registry/entries
+          git commit -m "custody: CP-1 terms on entries registered from 2026-12-23 (Constitution §VI)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
