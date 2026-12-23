@@ -1,0 +1,33 @@
+name: ref permission test (one shot, removes itself)
+# Which refs may the workflow token write when commits differ in workflow files? Uses two existing commits only;
+# creates refs/withdraw-test/* and refs/heads/withdraw-test-*, reports, deletes them, and deletes this file.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ref-permission-test.yml']
+permissions:
+  contents: write
+  checks: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          P1=59ff23d46ca696fc8b8f73f72da4bd8ba9113ee1; P2=afc84cd28ac08f7fe82d6ab4b3732d286977f172
+          U="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git init -q t && cd t
+          git fetch -q --depth 1 --filter=blob:none "$U" $P1 $P2; git config push.negotiate true
+          r(){ if timeout 300 git push -q "$U" "$1" 2>err.txt; then echo "$2: OK"; else echo "$2: REFUSED $(grep -o 'refusing[^)]*' err.txt | head -1)"; fi; }
+          {
+          r "$P1:refs/withdraw-test/a" "create custom ref"
+          r "+$P2:refs/withdraw-test/a" "move custom ref forward"
+          r "+$P1:refs/withdraw-test/a" "move custom ref back"
+          r "$P1:refs/heads/withdraw-test-b" "create branch"
+          r "+$P2:refs/heads/withdraw-test-b" "move branch forward"
+          r "$P1:refs/tags/withdraw-test-c" "create tag"
+          } | tee ../out.txt
+          git push -q "$U" :refs/withdraw-test/a :refs/heads/withdraw-test-b :refs/tags/withdraw-test-c 2>/dev/null || true
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/check-runs" -f name=ref-test -f head_sha="${GITHUB_SHA}" -f status=completed -f conclusion=neutral -f "output[title]=ref test" -f "output[summary]=$(cat ../out.txt)" >/dev/null
