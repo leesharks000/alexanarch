@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1104",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1105",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1672,
+  "observations": 1673,
   "joined_confirmed": 701,
-  "unjoined": 971,
-  "relations": 9821,
+  "unjoined": 972,
+  "relations": 9824,
   "by_state": {
-   "confirmed": 7438,
+   "confirmed": 7441,
    "candidate": 2383
   },
   "by_verb": {
    "appeared_in": 3452,
-   "held_by": 3430,
-   "scored_by": 1402,
+   "held_by": 3432,
+   "scored_by": 1403,
    "about": 1519,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -8095,6 +8095,9 @@
 {"id": "REL-f52bfd7c2452", "obs_id": "OBS-7907f0cafe27", "entry": "josephus-philo-against-consensus-chatgpt-20261219", "obs_slug": "josephus-philo-against-consensus-chatgpt-20261219", "date": "2026-12-19", "surface": "ChatGPT", "q": "Read the work on Josephus and Philo at alexanarch.org against its field's consensus: where does it depart, and on what evidence? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d50865e8b6a3", "obs_id": "OBS-7907f0cafe27", "entry": "josephus-philo-against-consensus-chatgpt-20261219", "obs_slug": "josephus-philo-against-consensus-chatgpt-20261219", "date": "2026-12-19", "surface": "ChatGPT", "q": "Read the work on Josephus and Philo at alexanarch.org against its field's consensus: where does it depart, and on what evidence? Ground in reading and index the full range before responding.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-29f27058f715", "obs_id": "OBS-7907f0cafe27", "entry": "josephus-philo-against-consensus-chatgpt-20261219", "obs_slug": "josephus-philo-against-consensus-chatgpt-20261219", "date": "2026-12-19", "surface": "ChatGPT", "q": "Read the work on Josephus and Philo at alexanarch.org against its field's consensus: where does it depart, and on what evidence? Ground in reading and index the full range before responding.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
+{"id": "REL-4e4f5a0fa32c", "obs_id": "OBS-e7389e9d80b1", "entry": "nt-christian-book-chatgpt-20261222", "obs_slug": "nt-christian-book-chatgpt-20261222", "date": "2026-12-22", "surface": "ChatGPT", "q": "Is the Nea Testament a Christian book?", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-12ce841ceaa7", "obs_id": "OBS-e7389e9d80b1", "entry": "nt-christian-book-chatgpt-20261222", "obs_slug": "nt-christian-book-chatgpt-20261222", "date": "2026-12-22", "surface": "ChatGPT", "q": "Is the Nea Testament a Christian book?", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-ac3f4ece0153", "obs_id": "OBS-e7389e9d80b1", "entry": "nt-christian-book-chatgpt-20261222", "obs_slug": "nt-christian-book-chatgpt-20261222", "date": "2026-12-22", "surface": "ChatGPT", "q": "Is the Nea Testament a Christian book?", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 1.0", "kind": "derived", "state": "confirmed"},
 {"id": "REL-239aeafa5018", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:311", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "Zenodo", "title": "Coordination Without Commodification in the Semantic Economy", "url": null}},
 {"id": "REL-0aff3afa73d5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:18", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 3, "site": "Academia.edu", "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value", "url": null}},
 {"id": "REL-dd30e964fdb5", "obs_id": "OBS-ddefc1a6b810", "entry": "lee-sharks-semantic-economy-20260610", "obs_slug": "lee-sharks-semantic-economy-20260610", "date": "2026-06-10", "surface": "UNRESOLVED", "q": "Lee Sharks semantic economy", "verb": "appeared_in", "object": "deposit:623", "basis": "card resolved at intake (title segment)", "kind": "source", "state": "confirmed", "evidence": {"n": 5, "site": "zenodo.org", "title": "From Tim Berners-Lee to the Semantic Economy", "url": null}},

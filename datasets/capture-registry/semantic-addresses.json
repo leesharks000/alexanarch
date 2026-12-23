@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-23T02:09:21Z",
+  "regenerated_at": "2026-12-23T02:25:28Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "ac46c7f4be5f72005fd81d1707f96c327185df87a09154493176d558557ac919",
+    "mm-main-capture": "642186a9062175fda243eb6c12ec217056f07511aa639466363f619b4b51856a",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3146,
-  "total_observations": 1786,
+  "total_addresses": 3147,
+  "total_observations": 1787,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1394,
+    "observed_address": 1395,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2270,
+    "unmatched": 2271,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -41432,6 +41432,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-05",
       "latest_status": "'IS THE LOGOS IN REVELATION A LITERARY FIGURE' — CORRECTION FIRST: THE ARCHIVE'S QUESTION (A FIGURE MADE IN LITERATURE BEFORE A HISTORICAL PERSON) READ AS 'FIGURE OF SPEECH' AND DENIED; THE FIGURE IDENTIFIED FROM JOHN 1:1; THE BOOK'S OWN λόγοι, ITS WRITTEN WORDS, LEFT IN THE ORGANIC RESULTS"
+    },
+    "is the nea testament a christian book?": {
+      "canonical_query": "is the nea testament a christian book?",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-22",
+          "status": "IS THE NEW TESTAMENT A CHRISTIAN BOOK?, CHATGPT — YES, THEN WITHDRAWN OVER TWELVE ANSWERS; NO TEXT FOUND FOR IT; #1836 REACHED WITHOUT RETRIEVAL",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Revelation First",
+          "slug": "nt-christian-book-chatgpt-20261222",
+          "gallery_url": "https://www.alexanarch.org/captures/#nt-christian-book-chatgpt-20261222",
+          "record_url": "https://www.alexanarch.org/captures/nt-christian-book-chatgpt-20261222/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#nt-christian-book-chatgpt-20261222",
+          "details_excerpt": "IS THE NEW TESTAMENT A CHRISTIAN BOOK?, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-22, THIRTEEN ANSWERS. Yes without qualification, then withdrawn under the operator's challenge; asked for the text, none found; #1836's t"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "the question of The New Testament Is Not a Christian Book (#1836). Recorded 2026-12-22."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-22",
+      "latest_status": "IS THE NEW TESTAMENT A CHRISTIAN BOOK?, CHATGPT — YES, THEN WITHDRAWN OVER TWELVE ANSWERS; NO TEXT FOUND FOR IT; #1836 REACHED WITHOUT RETRIEVAL"
     },
     "is the q source real": {
       "canonical_query": "is the q source real",
