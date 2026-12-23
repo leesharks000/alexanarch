@@ -123,6 +123,12 @@ Fill in the metadata below. When you click <strong>Submit Deposit</strong>, the 
   <div id="preview-reading" style="font-size:0.82em;color:#555;margin-top:6px;font-style:italic"></div>
 </div>
 
+<label>Terms <span class="req">required</span></label>
+<label style="font-weight:normal;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="f-rights" style="margin-top:4px;width:auto"> <span>I hold the rights necessary to publish this deposit and to grant its stated license. Third-party material in it is appropriately licensed, included with sufficient authorization, in the public domain, or used under an applicable legal exception; any exclusion from the license is identified.</span></label>
+<label style="font-weight:normal;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="f-basis" style="margin-top:4px;width:auto"> <span>Any claim in it of collaboration, formal participation or endorsement rests on an appropriate basis; where such a claim depends on a person's authorization, that authorization is held (it need not be published).</span></label>
+<label style="font-weight:normal;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="f-withdrawal" style="margin-top:4px;width:auto"> <span>I have read the <a href="/axn/constitution/#vi">withdrawal terms (AXN Constitution §VI)</a>: a withdrawal ends current serving; the tombstone keeps the identifiers and title; the history is not rewritten.</span></label>
+<div class="hint">Ordinary citation, acknowledgment, criticism and accurate description of documented events need no one's consent because they identify a person.</div>
+
 <button class="submit-btn" onclick="submitDeposit()">Submit Deposit →</button>
 </div>
 
@@ -173,10 +179,13 @@ function submitDeposit(){
     method:document.getElementById('f-method').value,
     falsify:document.getElementById('f-falsify').value,
   };
+  if(!document.getElementById('f-rights').checked||!document.getElementById('f-basis').checked||!document.getElementById('f-withdrawal').checked){
+    alert('Please confirm the three terms (rights, basis, withdrawal) before submitting.');return;
+  }
   if(!fields.title||!fields.creator||!fields.date||!fields.desc||!fields.type||!fields.license||!fields.substrate){
     alert('Please fill in all required fields (title, creator, date, description, content type, license, substrate disclosure).');return;
   }
-  const body=`### Protocol Version\n\nalexanarch-deposit-protocol/v1\n\n### Title\n\n${fields.title}\n\n### Creator\n\n${fields.creator}\n\n### ORCID\n\n${fields.orcid||'_No response_'}\n\n### Date\n\n${fields.date||new Date().toISOString().split('T')[0]}\n\n### Description\n\n${fields.desc}\n\n### Content Type\n\n${fields.type}\n\n### License\n\n${fields.license}\n\n### Substrate Disclosure\n\n${fields.substrate}\n\n### Keywords\n\n${fields.keywords||'_No response_'}\n\n### Related Identifiers\n\n${fields.related||'_No response_'}\n\n### Version\n\n${fields.version||'_No response_'}\n\n### Methodology\n\n${fields.method||'_No response_'}\n\n### Falsification Conditions\n\n${fields.falsify||'_No response_'}\n\n### Files\n\n_Attach files below_\n\n### Terms\n\n- [x] I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json\n- [x] I confirm this work is deposited under the stated license\n- [x] I confirm the substrate disclosure is accurate\n- [x] I understand that deposited content will NOT be used to train enforcement classifiers`;
+  const body=`### Protocol Version\n\nalexanarch-deposit-protocol/v1\n\n### Title\n\n${fields.title}\n\n### Creator\n\n${fields.creator}\n\n### ORCID\n\n${fields.orcid||'_No response_'}\n\n### Date\n\n${fields.date||new Date().toISOString().split('T')[0]}\n\n### Description\n\n${fields.desc}\n\n### Content Type\n\n${fields.type}\n\n### License\n\n${fields.license}\n\n### Substrate Disclosure\n\n${fields.substrate}\n\n### Keywords\n\n${fields.keywords||'_No response_'}\n\n### Related Identifiers\n\n${fields.related||'_No response_'}\n\n### Version\n\n${fields.version||'_No response_'}\n\n### Methodology\n\n${fields.method||'_No response_'}\n\n### Falsification Conditions\n\n${fields.falsify||'_No response_'}\n\n### Files\n\n_Attach files below_\n\n### Terms\n\n- [x] I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json\n- [x] I confirm this work is deposited under the stated license\n- [x] I hold the rights necessary to publish this deposit and to grant its stated license. Third-party material in it is appropriately licensed, included with sufficient authorization, in the public domain, or used under an applicable legal exception; any exclusion from the license is identified.\n- [x] Any claim in it of collaboration, formal participation or endorsement rests on an appropriate basis; where such a claim depends on a person's authorization, that authorization is held (it need not be published).\n- [x] I have read the withdrawal terms (AXN Constitution §VI, https://www.alexanarch.org/axn/constitution/#vi): a withdrawal ends current serving; the tombstone keeps the identifiers and title; the history is not rewritten.\n- [x] I confirm the substrate disclosure is accurate\n- [x] I understand that deposited content will NOT be used to train enforcement classifiers`;
   const title=encodeURIComponent('[DEPOSIT] '+fields.title);
   const bodyEnc=encodeURIComponent(body);
   const labels=encodeURIComponent('deposit');

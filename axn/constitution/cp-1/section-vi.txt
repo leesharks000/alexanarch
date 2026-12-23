@@ -1,0 +1,20 @@
+AXN Constitution — Section VI. Storage, licence and withdrawal
+Added by Change Proposal 1 (CP-1), ratified 2026-12-23.
+
+Terms used. The current record is what the archive serves now. The tombstone is the permanent entry: identifier, position, witnessed tuple, title, dates, version lineage, content hashes, and publication status.
+
+1. Storage is publication. The identifier is computed in the depositor's browser; nothing is sent unless the depositor elects storage. A stored sealed core is published: anyone may download it, it is listed in the archive's manifests and checksums, mirrors may copy it, and it enters the archive's public version history. That history is kept as an append-only record and is not rewritten in the ordinary course of withdrawal or correction. Where applicable law requires an exception, the intervention is documented and provenance is preserved as far as the law allows (§VI.7).
+
+2. Licence. Because mirrors copy what is stored, a stored core carries an open licence covering the whole stored object: CC BY 4.0, CC BY-SA 4.0 or CC0 1.0, chosen by the depositor; none is preselected. The depositor declares that they hold the rights necessary to publish the material and to grant that licence, and understands that a licence granted cannot ordinarily be withdrawn from recipients who comply with it. A work that cannot be openly licensed in whole is stamped and registered without storage. The declaration, the licence, the version and hash of these terms, the time, and the kernel of the stored bytes are recorded with the entry.
+
+3. Withdrawal. Withdrawal is a change in publication status, not a retroactive change in the fact of publication. On request from the depositor or another rights holder, the archive stops serving the stored core in the current record and records the removal as a dated commit. The tombstone remains. A withdrawal does not rewrite history, recall copies held by others, or retract a licence already granted.
+
+4. What the tombstone keeps. Identifiers and publication status are always kept where lawful. Title, dates, version lineage and content hashes are kept by default. Personal attribution is removed from the current record on the request of the person named. Content is withdrawn from current publication on request under §VI.3.
+
+5. Other people's work. Storage is not for another person's unpublished work, private correspondence or images of their manuscripts; cite them and link to where they are published. If such material has been stored and the person whose work it is asks for its removal, the archive acts under §VI.3, and under §VI.7 where the law applies.
+
+6. The archive's own continuity. No hosting is promised beyond the archive's own operation. If it ceases, §III governs; identifiers and tombstones remain valid as published.
+
+7. The law. Nothing here limits a right the law gives a person over personal data about them. Where such a right applies, the archive acts as the law requires. Where the law requires erasure, the tombstone records that an erasure was made and does not carry the erased data.
+
+8. Application. These terms apply to storage elected from 2026-12-23. Entries registered earlier keep the terms they were registered under. A depositor may adopt these terms for an earlier entry by request, recorded as a dated amendment to that entry.

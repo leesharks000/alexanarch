@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AXN Constitution — Change Proposal 1: storage, licence and withdrawal | Alexanarch</title>
+<meta name="description" content="Change Proposal 1 to the AXN Constitution, ratified 2026-12-23: storage is publication; open licence for stored cores; what a withdrawal does and does not do.">
+<link rel="canonical" href="https://www.alexanarch.org/axn/constitution/cp-1/">
+<style>:root{--teal:#0f766e;--ink:#1a1a1a;--dim:#666;--border:#ddd;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}body{font-family:Georgia,serif;color:var(--ink);max-width:720px;margin:0 auto;padding:24px 18px;line-height:1.65}h1{font-size:1.6em}h2{color:var(--teal);margin-top:1.6em}code{font-family:var(--mono);background:#f4f4f4;padding:1px 5px;border-radius:4px;font-size:.88em}.rule{background:#f0f7f5;border-left:4px solid var(--teal);padding:12px 16px;border-radius:6px;margin:14px 0}.no{background:#fef3f2;border-left:4px solid #b91c1c;padding:12px 16px;border-radius:6px;margin:14px 0}a{color:var(--teal)}footer{margin-top:3em;font-size:.85em;color:var(--dim);border-top:1px solid var(--border);padding-top:12px}</style></head><body>
+<nav style="font-size:.9em"><a href="/">Alexanarch</a> · <a href="/axn/constitution/">The AXN Constitution</a> · <a href="/mint/stamp/">Stamp &amp; Verify</a></nav>
+<h1>Change Proposal 1 — storage, licence and withdrawal</h1>
+<p><em>Ratified by the archive's editorial authority (MANUS), 2026-12-23. Amends §I, §IV and adds §VI of <a href="/axn/constitution/">the AXN Constitution</a>.</em></p>
+
+<h2>The gap</h2>
+<p>The constitution said what the archive would not do with a stored file — delete it silently, or promise to host it forever — and the stamp offered storage in one line. It did not say, before storage, that a stored file is published and mirrored and enters a history that is not rewritten; it asked for no licence; and it did not say what a withdrawal does. The transition between registration, storage, publication, licensing and withdrawal was underspecified. This proposal specifies it, and puts it in front of the depositor before anything is stored.</p>
+
+<h2>What changes</h2>
+<p><strong>§I.</strong> The worked example becomes <code>AXN:0706.GOVERNANCE.🐚🟠🔆🗡️🎇📚</code> (EA-ACT-ANALOG-01), the example axnidentifiers.org uses. The previous example was a stamp withdrawn on 2026-10-22.</p>
+<p><strong>§IV.</strong> Adds: <em>Stored ≠ private. A stored sealed core is published.</em></p>
+<p><strong>§VI.</strong> Added in full: <a href="/axn/constitution/cp-1/section-vi.txt">section-vi.txt</a> (sha256 <code>afbedfa154efd78a002acb25672d15282c6d2ae0034aeadda271962d310ac8cc</code>), as shown in the constitution. In short: storage is publication; a stored core carries an open licence chosen by the depositor (CC BY 4.0, CC BY-SA 4.0 or CC0 1.0, none preselected) with a declaration of the rights to grant it; withdrawal changes publication status, not the fact of publication, and leaves a tombstone keeping identifiers, title, dates, lineage and hashes; storage is not for other people's unpublished work, correspondence or manuscript images; the law's rights over personal data are honoured, and an erasure is recorded without the erased data.</p>
+<p><strong>The stamp.</strong> The storage box states the consequence of storing. When it is ticked, a licence and the rights declaration are required, and the stamp records the depositor's assent in the sidecar it sends and returns: <code>custody_assent</code> with <code>terms_version</code>, <code>terms_uri</code>, <code>terms_sha256</code>, <code>licence_spdx</code>, <code>licence_uri</code>, <code>rights_declaration</code>, <code>accepted_at</code>, <code>core_sha256</code> and <code>storage_elected</code>. The assent is bound to the kernel of the stored bytes.</p>
+<p><strong>Deposits.</strong> The deposit form's Terms section adds the rights declaration, the basis for any claim of collaboration or endorsement, and the withdrawal terms. Ordinary citation, acknowledgment, criticism and accurate description of documented events need no one's consent because they identify a person.</p>
+
+<h2>Test vectors</h2>
+<p>None change. CP-1 touches no canonical bytes, derivation, glyph table or schema field of the identifier; every published vector and every existing kernel stands. The worked example <code>AXN:0706</code> has kernel <code>7ac2ec5ae849a417da7d6134f0050be8411f935c2558d2d99a849cec9e2adda8</code>.</p>
+
+<h2>Migration impact</h2>
+<p>Entries registered before 2026-12-23 keep the terms they were registered under; a depositor may adopt CP-1 for an earlier entry by request, recorded as a dated amendment. Earlier documents that used the previous worked example keep it as issued; a later version may update it. The registration service's own custody wording is updated to CP-1 in a following change; until then the depositor's recorded assent (<code>custody_assent</code>) states the terms that govern a stored core from 2026-12-23.</p>
+<footer style="margin-top:2em;font-size:.85em;color:var(--dim)">AXN Constitution · Change Proposal 1 · Alexanarch · ∮ = 1</footer>
+</body></html>

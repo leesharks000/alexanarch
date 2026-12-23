@@ -55,7 +55,8 @@ button:hover{background:#086354}button:disabled{background:#aaa;cursor:default}
 <p style="font-size:.8em;color:var(--dim);margin-top:4px">The family joins the hex position and kernel to compose the full AXN at registration. The stamp itself carries the kernel — true independently of any registry.</p>
 
 <h2>3 · Storage (optional)</h2>
-<label style="text-transform:none;font-size:.85em;color:#333;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="storeit" style="margin-top:4px"> <span>Also <strong>store the sealed core</strong> with the archive (files ≤ 3 MB), so this AXN can retrieve the file itself. Storing enables full verification — your bytes are hash-checked at ingest and the record upgrades to <em>witnessed-verified</em>. Leave unchecked and only the identity crosses the wire; larger works flow through the <a href="/deposit/">deposit transport</a>.</span></label>
+<label style="text-transform:none;font-size:.85em;color:#333;display:flex;gap:8px;align-items:flex-start"><input type="checkbox" id="storeit" style="margin-top:4px"> <span><strong>Publish the file with the archive</strong> (files ≤ 3 MB). Your file becomes public: anyone can download it, mirrors may copy it, and it stays in the archive's public history, which is not rewritten except where the law requires (<a href="/axn/constitution/#vi">Constitution §VI</a>). If you withdraw it later, the archive stops serving it and keeps the identifier, title and a tombstone. Publishing enables full verification — your bytes are hash-checked at ingest and the record upgrades to <em>witnessed-verified</em>. Leave this unticked and only the identifier leaves your device; larger works flow through the <a href="/deposit/">deposit transport</a>.</span></label>
+<div id="assent" style="display:none;margin:10px 0 0 26px;font-size:.85em;color:#333"><div style="margin-bottom:4px"><strong>Licence of the published copy</strong> (required; it must cover the whole file)</div><label style="text-transform:none;display:block"><input type="radio" name="lic" value="CC-BY-4.0"> <strong>CC BY 4.0</strong> — anyone may share and adapt it, crediting you (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">deed</a>)</label><label style="text-transform:none;display:block"><input type="radio" name="lic" value="CC-BY-SA-4.0"> <strong>CC BY-SA 4.0</strong> — as CC BY, and adaptations must carry the same licence (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">deed</a>)</label><label style="text-transform:none;display:block"><input type="radio" name="lic" value="CC0-1.0"> <strong>CC0 1.0</strong> — no conditions; you waive your rights as far as the law allows (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">deed</a>)</label><label style="text-transform:none;display:flex;gap:8px;align-items:flex-start;margin-top:8px"><input type="checkbox" id="rightsdecl" style="margin-top:4px"> <span>I hold the rights necessary to publish this file and to grant the licence I have chosen, for the whole file. I understand that a licence granted cannot ordinarily be withdrawn from people who comply with it.</span></label><div style="margin-top:6px;color:var(--dim)">A work that cannot be openly licensed in whole can still be stamped and registered: leave publishing unticked.</div><div id="assentmsg" style="margin-top:6px;color:var(--accent2)"></div></div>
 
 <h2>4 · Stamp</h2>
 <button id="go" disabled>Stamp it</button>
@@ -264,6 +265,9 @@ function stampText(buf,axn0g,axn0h,addr){
 }
 
 go.onclick=async()=>{
+  const PUB=document.getElementById('storeit').checked, LIC=document.querySelector('input[name=lic]:checked'), DEC=document.getElementById('rightsdecl').checked;
+  if(PUB&&(!LIC||!DEC)){document.getElementById('assentmsg').textContent='To publish the file, choose a licence and confirm the rights declaration — or untick publishing.';return;}
+  document.getElementById('assentmsg').textContent='';
   try{
     go.disabled=true;go.textContent='Stamping…';
     const buf=new Uint8Array(await FILE.arrayBuffer());
@@ -290,6 +294,9 @@ go.onclick=async()=>{
       family:document.getElementById("fam").value,
       registration:"kernel is authority-independent; registry witnessing via https://www.alexanarch.org/deposit/ or by sending this sidecar to the archive"
     };
+    // Constitution §VI (CP-1, 2026-12-23): the depositor's assent to publication, bound to the kernel of the bytes to be stored.
+    if(PUB){const LU={"CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/", "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/"};
+      seedA.custody_assent={terms_version:'CP-1',terms_uri:'https://www.alexanarch.org/axn/constitution/cp-1/section-vi.txt',terms_sha256:'afbedfa154efd78a002acb25672d15282c6d2ae0034aeadda271962d310ac8cc',storage_elected:true,licence_spdx:LIC.value,licence_uri:LU[LIC.value],rights_declaration:"I hold the rights necessary to publish this file and to grant the licence I have chosen, for the whole file. I understand that a licence granted cannot ordinarily be withdrawn from people who comply with it.",accepted_at:new Date().toISOString(),core_sha256:h0};}
     const sBlob=new Blob([JSON.stringify(seedA,null,1)],{type:'application/json'});
     const fBlob=new Blob([res.bytes],{type:k==='pdf'?'application/pdf':(k==='text'?'text/plain':'image/png')});
     const dS=document.getElementById('dlStamped'), dJ=document.getElementById('dlSeed');
@@ -312,7 +319,8 @@ go.onclick=async()=>{
           ro.innerHTML='✓ '+j.status+' — <a href="'+j.record+'">registry record</a>'+(j.retrieval?' · <a href="'+j.retrieval+'">stored file</a>':'')
             +(axnStr?'<div style="margin-top:10px"><div style="font-size:.72em;color:var(--dim);text-transform:uppercase;letter-spacing:.05em">your AXN — tap to copy</div><div id="axnbox" style="margin-top:5px;padding:10px 12px;background:#f0f7f5;border:1px solid var(--teal);border-radius:6px;font-family:var(--mono);font-size:.9em;word-break:break-all;cursor:pointer;-webkit-user-select:all;user-select:all">'+axnStr+'</div><div id="axncopied" style="font-size:.78em;color:var(--teal);margin-top:4px;display:none">copied ✓</div></div>':'');
           // Step 2 — optional storage, only if requested and safely small; failure never undoes the witnessing above.
-          if(document.getElementById('storeit').checked && !j.retrieval){
+          if(document.getElementById('storeit').checked && !j.retrieval && !seedA.custody_assent){ ro.innerHTML+=' <span style="color:var(--accent2)">· not published: publishing was ticked after stamping; stamp again with publishing ticked to record your licence and declaration.</span>'; }
+          if(document.getElementById('storeit').checked && !j.retrieval && seedA.custody_assent){
             const SAFE=2600000; // ~2.6MB raw → ~3.5MB b64, comfortably under the platform body limit
             if(buf.length>SAFE){ ro.innerHTML+=' <span style="color:var(--accent2)">· file too large to store here ('+(buf.length/1048576).toFixed(1)+' MB); identity is witnessed — use the <a href="/deposit/">deposit transport</a> to store the file.</span>'; }
             else{
@@ -392,4 +400,5 @@ go.onclick=async()=>{
 </script>
 <script src="https://www.themandalaoracle.com/embed/sigil.js" defer></script>
 <script data-goatcounter="https://alexanarch.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var b=document.getElementById('storeit'),a=document.getElementById('assent');if(b&&a){var f=function(){a.style.display=b.checked?'block':'none'};b.addEventListener('change',f);f();}})();</script>
 </body></html>
