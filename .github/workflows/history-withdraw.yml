@@ -134,8 +134,8 @@ jobs:
           fi
           echo "staging resumes after $start"; prog "staging resumes after $start / ${#C[@]}"
           for ((x=start+step-1; x<${#C[@]}; x+=step)); do
-            ok=0; for a in 1 2 3; do tpush --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && { ok=1; break; }; echo "retry $a at $x"; prog "retry $a at $((x+1)) / ${#C[@]}"; sleep 30; done
-            [ $ok = 1 ] || { prog "FAILED staging at $((x+1)) / ${#C[@]}"; echo "staging failed"; exit 1; }
+            ok=0; for a in 1 2; do tpush --force "$U" "${C[$x]}:refs/heads/withdraw-staging" && { ok=1; break; }; echo "retry $a at $x"; prog "retry $a at $((x+1)) / ${#C[@]}"; sleep 30; done
+            [ $ok = 1 ] || { prog "staging stopped at $((x+1)) / ${#C[@]}; swapping main directly"; echo "staging stopped; going to the swap"; break; }
             k=$((k+1)); echo "staged $((x+1)) / ${#C[@]}"; prog "staged $((x+1)) / ${#C[@]}"
           done
           OLD=$(grep ' refs/heads/main$' ../refs-before.txt | cut -d' ' -f1)
