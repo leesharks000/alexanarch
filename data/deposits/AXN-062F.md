@@ -7,7 +7,7 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Instrument specification — module version
 license: CC-BY-SA-4.0
-substrate: "The originating observation is a correspondent's, published independently as a correspondent's paper on 2026-08-20, named with her standing consent,. The formalization and instrument specification are the author's. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw.\n\n### Version Series\n\nSERIES-SELF-AUDIT-MODULE · 4"
+substrate: "The originating observation is a correspondent's, published independently as a correspondent's paper on 2026-08-20, named at deposit with her consent, which she withdrew on 2026-10-22. The formalization and instrument specification are the author's. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw.\n\n### Version Series\n\nSERIES-SELF-AUDIT-MODULE · 4"
 version: v3.2
 related_ids: "https://www.alexanarch.org/s/records/817/ (v3.1, the family module, superseded here); https://www.alexanarch.org/s/records/156/ (v3.0); https://www.alexanarch.org/s/records/780/ (v2); https://www.alexanarch.org/s/records/1527/ (Absence-as-Nonexistence, the full specification these additions are drawn from); https://www.alexanarch.org/s/records/1528/ (Four Interfaces map)"
 axn_schema_version: v2
