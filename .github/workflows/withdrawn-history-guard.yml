@@ -1,0 +1,37 @@
+name: Withdrawn-history guard
+# At Lee Sharks's word, 23 December 2026. On 23 December twelve stored files were removed from this repository's history
+# (ledger: data/custody/withdraw-20261223-ledger.json). A clone made before then still holds the old history; if one
+# pulls and pushes, the old commits — and the twelve files — come back into main. This records that, it does not block:
+# on every push to main it asks whether an old commit from the rewritten range is again an ancestor of main, and if so
+# opens one issue (or comments on the open one) naming the push.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: withdrawn-history-guard
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          # first commit the rewrite changed, and the commit of the 22 October removal: both old IDs.
+          # main's commits only (no trees or blobs); an old ID present among them means it is back in main's history.
+          git clone -q --bare --filter=tree:0 --single-branch --branch main "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" m.git
+          bad=""
+          for old in 54ee2f3cd3b9c54368f4eb511434ed2301396515 df02afc7e99a510e3bd59af593a1b5d0aac3690a; do
+            if git -C m.git cat-file -e "${old}^{commit}" 2>/dev/null && git -C m.git merge-base --is-ancestor "$old" "$SHA" 2>/dev/null; then bad="$bad $old"; echo "$old: IN MAIN"; else echo "$old: not in main"; fi
+          done
+          [ -z "$bad" ] && { echo "clean"; exit 0; }
+          T="[GUARD] withdrawn history is back in main"
+          B="Push ${SHA} (by ${ACTOR}) has old commit(s)${bad} in main's history again. That brings back the history removed on 23 December 2026, and the twelve files with it. Most likely a clone made before 23 December was pulled and pushed. See data/custody/withdraw-20261223-ledger.json."
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$T\" in:title" --json number --jq '.[0].number' 2>/dev/null)
+          if [ -n "$n" ]; then gh issue comment "$n" -R "$GITHUB_REPOSITORY" --body "$B"; else gh issue create -R "$GITHUB_REPOSITORY" --title "$T" --body "$B"; fi
