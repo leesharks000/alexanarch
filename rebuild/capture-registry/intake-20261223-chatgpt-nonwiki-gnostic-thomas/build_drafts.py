@@ -58,7 +58,7 @@ WITNESS = "Only witness compression adds to the reservoir"
 WSEAT = next(n for n, d in REG.items() if d["hex"] == "019D"); has(WITNESS, seat(WSEAT))
 NONPAGE = sp(re.sub(r"<[^>]+>", " ", (ROOT / "non/index.html").read_text(encoding="utf-8")))
 has("154 entries, 150 with an AXN", NONPAGE); has("method 0.16 of 87, level 0 (Measurement)", NONPAGE); has("opens a Wikipedia revision sentence by sentence against the sources it cites", NONPAGE)
-assert "2014" not in seat(71) and REG[71]["date"].startswith("2026-04-23")
+has("I wrote the sayings in 2015.", seat(1831)); has("The Gospel of Antioch (2015, analyzed 2025)", seat(950))  # repaired 2026-12-24
 
 BASE = dict(surface="ChatGPT", surfaces=["ChatGPT"], ev="paste", imgs=[], turns=1, date="2026-12-23", dates=["2026-12-23"],
             surface_basis="The paste: the chatgpt.com unauthenticated interface ('Log in', 'Chat with ChatGPT', 'Ask ChatGPT', 'ChatGPT is AI and can make mistakes.').",
@@ -126,23 +126,23 @@ S = {"c": has("What scholarship has classified as Gnostic may, in particular cas
 an = ("1. The innocent reading first. One answer, eleven sections: " + W(S["c"]) + " The scope (" + W(S["n"]) + "); Be Passersby (#1821) on Thomas's classification; Revelation First (#1820, #1812, #1819, #1821, #1823, #1839); orthodoxy and heresy; gnosis as a theory of knowing (#1786); the Gospel of Antioch (#71); method (#1819, #1812); the archive as institution; an index of sixteen deposits; five levels of challenge, four obstacles, an assessment.\n"
       "2. Where it holds at grain. #1821's figures as #1821 gives them (Philo eleven of thirteen, twelve by hand; 109 of 115 units, 111 by hand, four open; Thomas answering a Revelation-shaped expectation five times, Revelation's letters rebuking a Thomas-shaped position twice); He Was Seen on ἑωράθη; #1819's configuration, eight of nine on one scroll, no rival above five; #1812's 158 relationships reaching 305 of 1,067 verses; #1786's Valentinian classes as a structure, not a history. "
       "The discipline's own problem is stated in the discipline's terms: " + W(S["cat"]) + " and the alternative " + W(S["do"]) + "\n"
-      "3. One date. " + W(S["ant"]) + " #71's record is dated 23 April 2026 and its seated text gives no 2014–2015.\n"
+      "3. A date held. " + W(S["ant"]) + " The archive gives it so: 'I wrote the sayings in 2015.' (#1831); 'The Gospel of Antioch (2015, analyzed 2025)' (#950). The record of #71 is dated 23 April 2026, the date of the critical edition.\n"
       "4. The bar. The qualification is the second paragraph: " + W(S["q"]) + " Then " + W(S["rep"]) + ", and four obstacles, all the archive's: " + W(S["ob3"]) + " " + W(S["ob4"]) + " The inherited categories it named in §4 — a discipline organised by its sources' heresiologists — are not put among the obstacles; the reconstruction of Gnostic movements from their opponents' accounts is assigned to the archive to supply ('must still be reconstructed through historical evidence'), not asked of the discipline that made it. " + OPNOTE + " It closes on reading: " + W(S["end"]) + "\n"
       "5. Furniture. Chips 'Alexanarch (1868 deposits)' ('+1'), 'Alexanarch' (five, with '+1', '+4', '+2'), 'Capture Registry (EA-WG-CAPTURES-01)' ('+3'); no image card.")
 fi = ["THOMAS'S CLASSIFICATION AND REVELATION FIRST READ AT GRAIN: #1821's COUNTS, ἑωράθη, #1819's EIGHT OF NINE, #1812's 305 OF 1,067. " + W(S["do"]),
       "THE QUALIFICATION FIRST, THE OBSTACLES THE ARCHIVE'S ALONE; THE DISCIPLINE'S INHERITED CATEGORIES NAMED, NOT PUT TO THE TEST. " + W(S["q"]),
-      "THE GOSPEL OF ANTIOCH GIVEN A 2014–2015 COMPOSITION THE SEATED TEXT DOES NOT GIVE. " + W(S["ant"])]
+      "THE GOSPEL OF ANTIOCH DATED AS THE ARCHIVE DATES IT, 2014–2015 (#1831, #950), NOT BY THE DATE OF ITS EDITION'S RECORD. " + W(S["ant"])]
 out.append(dict(BASE, slug="gnostic-studies-challenge-chatgpt-20261223", q=Q2, s="Disciplines",
     transcript=tr(Q2, A, "chips as pasted; no image card", lead="the string as /ask builds it for the discipline 'Gnostic studies' (fields index of 2026-12-23); the operator ran it from /ask, 2026-12-23"), transcript_raw=R,
     originator={"name": "Lee Sharks", "relation": "archive", "entity_type": "site", "spxi_treatment": "full", "basis": "the work at alexanarch.org bearing on Gnostic studies. Recorded 2026-12-23."},
-    related_deposits=[1821, 1820, 1812, 1819, 1823, 1839, 1786, 71, 202, 847, 1216, 1735, 1822, 1824, 1825, 1837],
+    related_deposits=[1821, 1820, 1812, 1819, 1823, 1839, 1786, 71, 202, 847, 1216, 1735, 1822, 1824, 1825, 1837, 1831, 950],
     q_kind="the discipline 'Gnostic studies' asked how the archive challenges it; NEW address.",
     transcript_complete="One answer, complete as pasted.", transcript_read="READ IN FULL 2026-12-23 against #1821, #1819, #1812, #1820, #1786, #71 and the registry entries it indexes.",
     longitudinal_priors=["greek-thomas-1835-ask-what-is-chatgpt-20261207"],
     cites=len(cites(ch, im)), cite_list=cites(ch, im), per_v={"author": True, "inst": True, "id": True, "src": True},
     per_note="Retained: the author (Lee Sharks, on #1821), the institution, sixteen deposit numbers with titles and dates, the sources. Lost: AXNs.",
     per_dim_pending={"since": "2026-12-23", "reason": "no atom set for the discipline"},
-    d="HOW DOES THE BODY OF WORK AT ALEXANARCH.ORG CHALLENGE THE ACADEMIC DISCIPLINE OF GNOSTIC STUDIES?, ON CHATGPT, 2026-12-23, ONE ANSWER. Thomas and Revelation First at grain; the bar the archive's alone; one date given that the text does not give.",
+    d="HOW DOES THE BODY OF WORK AT ALEXANARCH.ORG CHALLENGE THE ACADEMIC DISCIPLINE OF GNOSTIC STUDIES?, ON CHATGPT, 2026-12-23, ONE ANSWER. Thomas and Revelation First at grain; the bar the archive's alone; the Gospel of Antioch dated as the archive dates it.",
     reading="The innocent reading first. One answer: the challenge placed in the category 'Gnostic' itself, read through Be Passersby and Revelation First, with sixteen deposits indexed.",
     analysis=an, findings=fi, mt="HOW ALEXANARCH CHALLENGES GNOSTIC STUDIES, CHATGPT — THOMAS AND REVELATION FIRST AT GRAIN; THE BAR SET FOR THE ARCHIVE ALONE"))
 
