@@ -363,7 +363,7 @@ Withdrawn. The translation provenance stands as a declared limitation. The Japan
 
 **The consent clause is dated.** The substrate disclosure and §9 said the observations were named *with her standing consent*, a present state. The naming was made with her consent at deposit, and she withdrew it on 2026-10-22. The attribution stands, and the title is the author's naming of his own work.
 
-**Her correspondence enters no public record.** Her notice of 2026-10-22 invokes §3 of the signed approval instrument: *"Your correspondence remains private and enters no publication, deposit, or public record."* The reviews of v2.0 through v6.0 came by correspondence, so the change log and the correction notes no longer report what was reviewed, returned or confirmed. Each correction stays, as the author's change. One passage of §1 on the record's provenance, whose source could not be fixed as a correspondent's paper or the correspondence, is removed. A correspondent's paper, its quotations and the declared translation provenance are unchanged.
+**The review history is removed.** The reviews of v2.0 through v6.0 were private, and no correspondence from them was published. The change log and the correction notes no longer attribute what was reviewed, returned or confirmed; each correction stays, as the author's change. One passage of §1 on the record's provenance, whose source could not be fixed, is removed. A correspondent's paper, its quotations and the declared translation provenance are unchanged.
 
 **Two stale sentences are removed** from §7, each saying that transcription supplied by the observer *is being incorporated*.
 

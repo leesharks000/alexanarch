@@ -66,9 +66,14 @@ The external correspondent withdrew consent to the continued publication of her 
 
 ## 2026-10-22 — v1.2 reissue (versioned, same day)
 
-The correspondent's notice also invokes §3 of the signed approval instrument: her correspondence remains private and enters no publication, deposit or public record. v1.1 still carried residue of the private review correspondence, and v1.2 removes it.
+v1.1 still carried the archive's own notes on the private review, and v1.2 removes them; no correspondence from the review was published.
 
-- Removed from §P and the version notes: the announcement of the companion provenance essay "The Hand and the Act", which was to record the dated correspondence (withdrawn; it will not be issued); the division-of-authority statement entered at her request; the logged content of the reviewer corrections. Removed from the Methodology: the statement that reviewer corrections were incorporated verbatim. The author's sole responsibility for the technical content is stated in the author's own words.
+- Removed from §P and the version notes: the announcement of the companion provenance essay "The Hand and the Act", (withdrawn; it will not be issued); the division-of-authority statement entered at her request; the logged content of the reviewer corrections. Removed from the Methodology: the statement that reviewer corrections were incorporated verbatim. The author's sole responsibility for the technical content is stated in the author's own words.
 - New files: `EA-SPXI-ANALOG-01-v1.2.html` (SHA-256 `c6e593d0a29d16539b57ea143914c94c3d4d1dfe322dc89582f449d29e4e3f2c`) and `EA-SPXI-ANALOG-01-v1.2.pdf` (SHA-256 `b2e5542dd8b7e245bbc9c436361b8b8ae9ab1a311cbfad41abb886a9cc10dbe9`), the PDF printed from the v1.2 HTML.
 - Withdrawn from display: `EA-SPXI-ANALOG-01-v1.1.html` (SHA-256 `168cfa6c01a6948ebbe74fd58ac1629f3cb70c53e17f36b50e88a753a2b55e6e`) and `EA-SPXI-ANALOG-01-v1.1.pdf` (SHA-256 `8ca8e18b637b188180149ef59e434a65129076e01b0406ac46fc9ca96b1567ba`).
 - The countersigned approval instrument stays private in data-rhizome and is not published.
+
+
+## 2026-12-24 — wording of the removal notes
+
+The notes above, the record's text and its registry entry described the archive's own notes on the private review as the residue of review correspondence and quoted §3 of the approval instrument as the reason. They are reworded to name what was removed; no correspondence from the review was published. The v1.2 HTML and PDF editions keep their 2026-10-22 wording and hashes. Operator, 2026-12-24.

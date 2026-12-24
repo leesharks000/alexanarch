@@ -112,7 +112,7 @@ Added the incentive analysis at §1 — **three of four outcomes reward weakenin
 
 ## 0.6 CHANGES AT v0.7 — REISSUED IN PLACE
 
-**The worked packet at A.1 brought into line with EA-PER-CORRESPONDENT-01 v9.6 (#1527).** `contributing_observation.consent` is dated: consent given at deposit, withdrawn on 2026-10-22, attribution standing. `deposit_condition` is marked WITHDRAWN, after #1527 v9.2 withdrew the invented condition; the packet was authored against v9.0 and keeps the field as its historical state. The §6.3 stagnation example, which shows that condition as pending, is marked historical. Two provenance fields that attributed a constraint selection and a weakening to review by the observer now name the author's revision, since her correspondence enters no public record (her notice of 2026-10-22, invoking §3 of the approval instrument).
+**The worked packet at A.1 brought into line with EA-PER-CORRESPONDENT-01 v9.6 (#1527).** `contributing_observation.consent` is dated: consent given at deposit, withdrawn on 2026-10-22, attribution standing. `deposit_condition` is marked WITHDRAWN, after #1527 v9.2 withdrew the invented condition; the packet was authored against v9.0 and keeps the field as its historical state. The §6.3 stagnation example, which shows that condition as pending, is marked historical. Two provenance fields that attributed a constraint selection and a weakening to review by the observer now name the author's revision; the review was private, and no correspondence from it was published.
 
 **Line breaks.** Hard-coded breaks inside prose paragraphs are joined.
 
