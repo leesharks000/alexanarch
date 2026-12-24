@@ -4,7 +4,7 @@
  "family": "UNCLASSIFIED",
  "registered": "2026-08-05T04:37:13.235Z",
  "status": "witnessed-verified",
- "retrieval": "https://www.alexanarch.org/data/symbolon-registry/files/6b48617ee0e64e8f-3d699cba6f49dcab564a228028f29354.jpg",
+ "retrieval": null,
  "note": "The registry witnesses the tuple and its internal consistency (glyphs recomputed from hashes at ingest). Seed B was not seen; verification against bytes is a separate act per SPEC §9.",
  "spec": "AXN-SYMBOLON-SPEC v0.2 · https://www.alexanarch.org/s/records/1432/",
  "tuple": {
@@ -68,8 +68,16 @@
  ],
  "last_verified_at": "2026-12-22T02:46:59Z",
  "verification_method": "sha256 of stored bytes compared to the entry's AXN0 kernel; the identifier is the expected hash, so verification is self-contained",
- "core_stored": true,
+ "core_stored": false,
  "core_bytes": 246811,
  "core_path": "/data/symbolon-registry/files/6b48617ee0e64e8f-3d699cba6f49dcab564a228028f29354.jpg",
- "glyph_table": "v2.0 (registered before the table revision of 2026-10-27; its glyphs verify under AXN_GLYPHS_V20)"
+ "glyph_table": "v2.0 (registered before the table revision of 2026-10-27; its glyphs verify under AXN_GLYPHS_V20)",
+ "core_removed": {
+  "date": "2026-12-24",
+  "path_was": "/data/symbolon-registry/files/6b48617ee0e64e8f-3d699cba6f49dcab564a228028f29354.jpg",
+  "bytes": 246811,
+  "reason": "The archive has withdrawn this stored core. Its witnessed tuple and identifier remain unchanged.",
+  "note": "The registry records historical witnessing, not continuing storage."
+ },
+ "retrieval_was": "https://www.alexanarch.org/data/symbolon-registry/files/6b48617ee0e64e8f-3d699cba6f49dcab564a228028f29354.jpg"
 }
