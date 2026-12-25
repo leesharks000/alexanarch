@@ -1,0 +1,752 @@
+
+Log in
+
+Alexanarch's digital editions against the field
+The central distinction is between a digital edition as a scholarly argument about textual evidence and a digital edition as a persistent, independently verifiable information object.
+
+Alexanarch places unusual weight on the second. Its work attempts to make the identity, material integrity, provenance, custody and subsequent transformations of an edition independently inspectable. It also treats the infrastructure carrying scholarship as part of the scholarly problem, rather than as a neutral delivery mechanism.
+
+That is a meaningful departure from the field's conventional centre of gravity. It is not, however, a wholesale rejection of established digital editing.
+
+The appropriate comparison is with several overlapping traditions:
+
+Scholarly editing and textual criticism.
+
+Documentary and genetic editing.
+
+TEI and structured textual representation.
+
+Digital archives, repositories and preservation.
+
+Born-digital and multimodal textuality.
+
+Digital scholarly publishing, citation and persistent identification.
+
+Critical editions of manuscripts and other material artifacts.
+
+One important qualification: the field does not have a single consensus on what a digital edition must be. It has stronger agreement about scholarly reliability, editorial accountability, documentation and preservation than about the ideal architecture or interface.
+
+1. The relevant Alexanarch corpus
+I would not treat every deposit in the library as a digital-edition argument. That would confuse the archive's general programme with its editorial theory.
+
+The most relevant material falls into four layers.
+
+A. Editorial theory and material evidence
+Primary theoretical material
+
+The Photograph of the Handwritten Original — deposit #1443, AXN:05CC, v3.7. The central theoretical statement. It asks how a handwritten artifact can become machine-readable scholarly evidence without being converted into text.
+
+Epistle to the Church of the Human Diaspora — Critical Edition — deposit #1187. A concrete experiment in a machine-addressable, temporally layered critical apparatus.
+
+The Secret Book of Walt — deposit #683. A pseudotranslation and deliberately constructed critical edition, useful for understanding the archive's treatment of fictional provenance and editorial apparatus.
+
+The Gospel of Antioch — deposit #1185. Another experimental critical-edition form, with genre, textual lineage and apparatus treated as structured bibliographic claims.
+
+B. The infrastructure and identification programme
+Alexanarch's foundational statement — the institutional rationale for sovereignty, persistent identification and distributed custody.
+
+Deposit schema and infrastructure properties — content-derived identifiers, substrate disclosure, versioning, falsification conditions and preservation.
+
+Genetic criticism, IFLA LRM and the photograph-first edition — the paper's explicit connection to documentary and genetic editing.
+
+The persistent-identifier and technical literature — the identification problem that the editorial proposal depends upon.
+
+C. Comparative editions and archival practice
+The archive's own comparative record includes:
+
+Pessoa Digital — a conventional digital scholarly edition combining TEI transcriptions, manuscript facsimiles, indexes, timelines and network visualizations.
+
+MEGAdigital — a large historical-critical edition with a different institutional and editorial model.
+
+Electronic Poetry Center — an archive combining literary resources, digital poetry, author libraries and historical discussion records.
+
+These comparisons matter because they show that Alexanarch is not operating in a field where nobody has previously combined images, structured texts, contextual metadata and navigable relationships.
+
+D. The wider methodological context
+The handwritten-artifact paper draws on papyrology, epigraphy, handwritten-text recognition, machine restoration, genetic criticism, archival diplomatics, digital provenance, photographic theory, material culture and persistent identification.
+
+Its reference apparatus explicitly divides sources into:
+
+[R] read in substance;
+
+[S] located and characterized, but primary text not read;
+
+[A] archive-internal evidence;
+
+[V] claims checked against live records.
+
+That distinction is important. The paper itself acknowledges that some of its theoretical and technical literature remains unverified at primary-source level. In particular, its reference apparatus marks several works by Benjamin, Kittler, Ingold, Flusser, Mak, Kichuk, Pierazzo and others as located rather than read. I therefore distinguish the paper's literature survey from independent verification of every cited authority. 
+
+alexanarch.org
++1
+
+2. What the field actually agrees on
+The baseline is not that every edition must use TEI, or that transcription must always take priority over images.
+
+The strongest consensus is about the obligations an edition assumes toward its evidence and readers.
+
+The MLA Committee on Scholarly Editions guidelines identify five criteria:
+
+Accuracy.
+
+Adequacy.
+
+Appropriateness.
+
+Consistency.
+
+Explicitness.
+
+An edition must state what it promises and deliver on those promises. Its editorial principles must be recoverable and its treatment of the evidence consistent.
+
+The TEI Council's principles of scholarly editing reinforce this position. They deliberately avoid prescribing one universal editorial method. Reliability depends on the materials, the editorial tradition and the declared commitments.
+
+There is also a longstanding digital-editing consensus about accessibility, longevity and intellectual integrity. The influential Sperberg-McQueen's Textual Criticism and the Text Encoding Initiative argues that the edition must not be confused with its temporary software-dependent presentation. Its archival representation should remain independent of the delivery platform.
+
+Finally, Paul Eggert's account of the archival and editorial impulses is especially useful. An archive preserves and describes documentary evidence; an edition interprets that evidence for readers. These are interdependent activities, not mutually exclusive categories.
+
+This last distinction is crucial to understanding Alexanarch.
+
+3. Where Alexanarch departs
+Departure 1: The photograph becomes a primary scholarly object, not merely an illustration
+Substantive departure
+Conventional digital editing already supports manuscript images, facsimiles and image-text alignment. The TEI Guidelines, chapter 12 explicitly provides for digital facsimiles, including images that can be supplemented by transcription and encoding.
+
+The Digital Scholarly Editing literature also recognizes that manuscript images, photographic documentation and transcription belong together in comprehensive editions.
+
+Alexanarch goes further in emphasis.
+
+Its central proposition is that the handwritten page should be admitted as a primary object of scholarly citation and machine processing without first being converted into a transcription.
+
+This matters because transcription is an interpretation. It can discard:
+
+The physical configuration of the writing.
+
+Spatial relationships between inscriptions.
+
+Corrections and overwriting.
+
+Handwriting characteristics.
+
+Marginalia and other material evidence.
+
+Features that automated recognition cannot reliably recover.
+
+The paper's §3.5 is particularly revealing. It acknowledges the precedents of:
+
+Raymond Clemens Franklin's Manuscript Books of Emily Dickinson.
+
+Jerome McGann and Marta Werner's The Gorgeous Nothings.
+
+Kathryn Sutherland's Jane Austen's Fiction Manuscripts.
+
+Elena Pierazzo's theory of digital documentary editions.
+
+It therefore does not establish the photograph-first edition as an invention. It identifies a gap between an accepted editorial practice and a proposed technical infrastructure for verifying the captured object.
+
+The actual departure: making the photographic capture itself an independently verifiable, persistent and machine-eligible scholarly object.
+
+Evidence: §§3.3–3.6 of the paper. 
+
+The TEI Guidelines
++2
+
+Departure 2: It distinguishes the artifact, the capture and the textual representation
+Substantive departure
+This is probably the paper's most important technical distinction.
+
+There are three different things:
+
+The physical manuscript.
+
+A photograph of that manuscript.
+
+A transcription or encoded representation of its writing.
+
+They are related, but they are not identical.
+
+A photograph has its own byte identity. Two photographs of the same manuscript, taken under different conditions, have different hashes. A transcription has a different identity again.
+
+The paper correctly identifies a problem with casually describing a content-derived identifier as identifying the original work.
+
+A SHA-256 digest identifies exact bytes. It does not, by itself, identify the historical artifact depicted by those bytes.
+
+Alexanarch explicitly recognizes this limitation in §4.1 and adopts the distinction between verifiable exact capture and authenticity.
+
+That distinction is consistent with archival diplomatics and InterPARES: authenticity requires evidence of identity, integrity, provenance, custody, documentary context and preservation procedure.
+
+The particularly interesting proposal is to connect the capture to the physical artifact through an enrollment process, rather than pretending that a photograph's checksum establishes the identity of the manuscript.
+
+This is a genuine architectural contribution, although the underlying problems are not new.
+
+The paper also recognizes that existing technologies already solve parts of the problem:
+
+IIIF provides addressable image canvases and regions.
+
+TEI and EpiDoc describe textual and physical structures.
+
+CITE/CTS supports canonical citation.
+
+METS and PREMIS support packaging and preservation.
+
+CIDOC CRM and CRMdig model objects and digitization events.
+
+Indeed, §3.3 explicitly rejects the claim that Alexanarch invented image-region citation. It says the differentiation must be verification and custody, not addressability.
+
+That is an unusually important admission. 
+
+alexanarch.org
++2
+
+Departure 3: Machine eligibility becomes an editorial requirement
+Substantive departure
+Most digital editions have concentrated on human scholarly reading, with machine-readable representations serving discovery, analysis and interoperability.
+
+Alexanarch introduces another question:
+
+What happens when the manuscript itself becomes an object of machine reading, recognition, classification, training or generation?
+
+This is more than making a transcription searchable.
+
+The paper connects manuscript preservation to:
+
+Handwritten text recognition.
+
+Machine-generated handwriting.
+
+Writer identification.
+
+Computational restoration.
+
+Machine interpretation of documentary evidence.
+
+The possibility of confusing an original inscription with a generated imitation.
+
+Its discussion of Ithaca is especially useful.
+
+The paper reports the collaborative restoration results for ancient inscriptions and emphasizes that the improvement comes from presenting ranked alternatives rather than a single machine verdict.
+
+That leads to a broader editorial principle: machine assistance should preserve interpretive alternatives instead of prematurely collapsing uncertainty.
+
+Its discussion of the Vesuvius Challenge makes a related point. What was classified as unreadable could become readable through new instruments.
+
+The important epistemological distinction is between a property of the surviving object and a limitation of the available reader or instrument.
+
+This is a productive extension of documentary scholarship.
+
+It also creates a new obligation: the edition must preserve evidence about the machine-mediated encounter, not just the human editor's final transcription.
+
+The departure is therefore from a primarily human-facing editorial model to a model in which machine reception is part of the object's documentary history.
+
+The field has not ignored computational interpretation, but Alexanarch makes machine eligibility and the prevention of interpretive foreclosure central organizing principles. 
+
+alexanarch.org
++2
+
+Departure 4: Consent becomes part of the editorial process
+Ethical and methodological departure
+This is a particularly distinctive part of the proposal.
+
+Traditional manuscript scholarship frequently deals with historical authors who cannot be consulted. Editors therefore work through documentary evidence, provenance, attribution and explicit uncertainty.
+
+Alexanarch considers a different situation: living authors whose handwritten materials may be captured, analyzed, classified or used in machine systems.
+
+It proposes three forms of enrollment:
+
+Captured enrollment: an institution or other party captures the author's material.
+
+Self-enrollment: the author declares and enrolls their own material.
+
+Guardian enrollment: an artifact is held in trust pending the creator's ability to make an informed decision.
+
+The last category is developed through the paper's discussion of a child's painting.
+
+The argument is that preserving an artifact does not automatically authorize every subsequent use of it.
+
+That is a meaningful extension of the traditional editorial relationship between editor, author and document.
+
+It also connects to the paper's concern about training corpora: the fact that a manuscript is accessible does not settle the ethical question of its use in machine reading or training.
+
+There is a limitation here. The paper's strongest living example, §5.5, is withheld pending the collaborator's review. Its proposed consent framework is therefore more developed as a methodological position than as a demonstrated, independently evaluated research protocol. 
+
+alexanarch.org
++2
+
+Departure 5: The edition becomes a persistent, versioned and institution-independent object
+Institutional departure
+This is where the editorial argument connects to Alexanarch's overall infrastructure.
+
+The archive proposes:
+
+Content-derived AXN identifiers.
+
+Publicly verifiable integrity information.
+
+Distributed mirrors.
+
+Retention of withdrawn records as tombstones.
+
+Explicit version histories.
+
+Open licenses.
+
+Machine-readable provenance and methodology.
+
+Declared conditions under which scholarly claims can be falsified.
+
+The underlying complaint is that a scholarly edition can be cited today and disappear tomorrow because its institutional host, software environment or repository ceases to operate.
+
+The Living Handbook of Digital Scholarly Editions shows that persistence, persistent identifiers and versioned publication are already recognized concerns in the field.
+
+Likewise, Sperberg-McQueen's 1994 argument for platform-independent archival formats anticipated much of this.
+
+So the innovation is not the discovery that editions need preservation. It is the attempt to make institutional independence, content verification and distributed custody constitutive properties of the edition's identity.
+
+There is a useful distinction here:
+
+Established practice
+
+Alexanarch's proposed emphasis
+
+Persistent identifiers
+
+Content-derived identifiers
+
+Repository preservation
+
+Distributed custody
+
+Version histories
+
+Persistent identity across versions
+
+Withdrawal policies
+
+Permanent bibliographic tombstones
+
+Provenance metadata
+
+Provenance as a first-class, machine-readable record
+
+Editorial documentation
+
+Falsification conditions as bibliographic metadata
+
+The proposed model is more ambitious than ordinary repository deposit. Whether it achieves long-term institutional independence is a separate empirical question.
+
+
+The Self-Governing Library
++2
+Departure 6: The apparatus becomes an active computational structure
+Alexanarch's experimental editions also depart from the conventional separation between primary text and explanatory apparatus.
+
+The Epistle to the Church of the Human Diaspora describes its footnotes as typed, machine-addressable objects rather than merely rendered footnote text.
+
+Its apparatus connects:
+
+Earlier textual and biblical sources.
+
+Related works in the archive.
+
+Later reception.
+
+Projected interpretive relationships.
+
+This is a more ambitious understanding of the apparatus: not simply a record of editorial decisions, but a navigable structure through which the edition can be recomposed and examined.
+
+The principle itself is not unprecedented. TEI, linked data, digital annotation and scholarly knowledge graphs already provide ways to structure these relationships.
+
+The departure is their integration into a single persistent record and their treatment as part of the edition's continuing existence.
+
+Eggert's archive/editorial continuum is a useful theoretical comparison here: Alexanarch attempts to make the archival and editorial impulses operate within the same infrastructure rather than as distinct institutional activities. 
+
+alexanarch.org
++2
+
+4. Where Alexanarch does not depart
+This is as important as identifying its innovations.
+
+Several propositions that might initially sound radical are already established in digital scholarship.
+
+Alexanarch proposition
+
+Existing field position
+
+Manuscript images are primary evidence
+
+Established in documentary and facsimile editions
+
+Images and text should be linked
+
+Established in TEI, IIIF and related standards
+
+The physical artifact differs from its transcription
+
+Long-established in codicology and textual scholarship
+
+Editorial uncertainty must be explicit
+
+Established in textual criticism and papyrology
+
+Editions require apparatus
+
+Fundamental scholarly-editing principle
+
+Editorial processes need documentation
+
+Established practice
+
+Digital editions need persistent identification
+
+Established preservation and publishing requirement
+
+Versions should be recoverable
+
+Established in digital publishing
+
+Digitization changes the evidence
+
+Established in media archaeology and digitization studies
+
+Machine assistance should be critically evaluated
+
+Established in computational humanities
+
+Two especially important corrections follow.
+
+First, TEI is not the enemy.
+
+Alexanarch's own paper identifies TEI and EpiDoc as possible emission targets. Its proposal would be stronger if it demonstrated interoperability with these established systems rather than treating its own identifier architecture as a replacement for them.
+
+Second, the photograph-first idea is not wholly new.
+
+The paper acknowledges this itself. The strongest originality claim is the verification and enrollment infrastructure surrounding the photograph, not the elevation of the photograph above transcription.
+
+The distinction is supported by the TEI facsimile guidelines, Alexanarch's own survey of the existing standards and the established literature on digital scholarly editing.
+
+5. The evidence: what is demonstrated, proposed and still unproved?
+The strongest way to evaluate Alexanarch is to separate its technical achievements from its theoretical claims.
+
+Claim
+
+Evidentiary status
+
+Assessment
+
+A hash identifies exact captured bytes
+
+Established technical fact
+
+Sound
+
+A hash establishes the identity of the physical manuscript
+
+Not established by hashing alone
+
+The paper correctly rejects this
+
+Photographs can be primary editorial evidence
+
+Established scholarly practice
+
+Not new
+
+Photographic evidence can be made independently verifiable
+
+Architectural proposal
+
+Significant, but requires independent implementation testing
+
+Machine-readable uncertainty improves editorial practice
+
+Supported by Ithaca's collaborative results
+
+Promising
+
+Machine-generated handwriting challenges attribution
+
+Established research problem
+
+Important application
+
+Consent should accompany machine-oriented enrollment
+
+Ethical and methodological proposal
+
+Needs operational evaluation
+
+Distributed custody prevents institutional erasure
+
+Design objective
+
+Requires long-term testing
+
+AXN identifiers provide a new identity infrastructure
+
+Implemented specification
+
+Distinctive, but not yet proof of superiority over established PID systems
+
+There are three particularly important evidentiary qualifications.
+
+A. Content integrity is not physical authenticity
+Alexanarch understands this distinction in its own paper.
+
+A checksum can establish that a particular file has not changed relative to a previously recorded digest. It cannot establish that the file depicts the claimed manuscript, that the manuscript is authentic, or that its authorship is correctly attributed.
+
+The paper's adoption of archival diplomatics is therefore one of its strongest methodological decisions.
+
+B. A protocol is not a demonstrated preservation outcome
+The homepage describes mirrors, permanent identifiers, tombstones and machine-readable validation.
+
+These are meaningful design properties. But a public protocol and a functioning mirror do not independently establish that the archive will remain reconstructible, institutionally independent and intelligible over decades.
+
+The appropriate comparison is with OAIS, PREMIS, BagIt, OCFL and the established digital-preservation ecosystem.
+
+Alexanarch's case would become considerably stronger through independent recovery exercises, reproducible validation and external institutional mirrors.
+
+C. Its novelty claims require a broader literature comparison
+The paper's reference apparatus is unusually candid about what has and has not been read.
+
+For example, its bibliography identifies several important works as located but not read in substance. It also acknowledges that certain technical and theoretical references require further verification.
+
+That means the paper's assertion that the photograph of the handwritten original as machine-eligible evidence has no existing theory should be treated as a research hypothesis, not an established historiographical conclusion.
+
+The existing literature on digital facsimiles, documentary editions, material bibliography, image provenance and archival authenticity is extensive.
+
+The stronger claim is narrower: Alexanarch proposes an integrated framework that connects those previously distributed concerns.
+
+
+alexanarch.org
++3
+6. Indexed field map: the full range of the comparison
+Here is the subject index I would use to evaluate the programme. It includes the principal theoretical paper, its supporting editorial experiments, the archive's infrastructure and the established external traditions against which they should be judged.
+
+Field
+
+Alexanarch material
+
+Consensus / comparison
+
+1. Scholarly editing
+
+#1443; #1187
+
+MLA Committee on Scholarly Editions; TEI
+
+2. Documentary editing
+
+Photograph-first proposal
+
+Pierazzo; Sutherland
+
+3. Genetic criticism
+
+Manuscript as production history
+
+Centre for Manuscript Genetics
+
+4. Codicology and material bibliography
+
+Artifact/capture/text distinction
+
+Material bibliography; IFLA LRM
+
+5. Papyrology and epigraphy
+
+#1443 §§1–2
+
+Leiden Conventions; EpiDoc; Trismegistos
+
+6. Textual uncertainty
+
+Sixth epistemic state
+
+Leiden editorial conventions
+
+7. Facsimile and imaging
+
+Photograph as primary evidence
+
+TEI facsimile; IIIF
+
+8. Image citation
+
+Image and region identity
+
+IIIF; Web Annotation; CITE
+
+9. Digitization theory
+
+Capture as an event
+
+Mak; Kichuk; Terras; Conway
+
+10. Handwritten text recognition
+
+Machine-readable manuscript
+
+Transkribus; eScriptorium; PAGE XML
+
+11. Machine restoration
+
+Alternative readings and uncertainty
+
+Ithaca; Vesuvius Challenge
+
+12. Writer identification
+
+Handwriting identity
+
+Forensic handwriting research
+
+13. Synthetic handwriting
+
+Distinguishing original from generated inscription
+
+Handwriting synthesis literature
+
+14. Archival authenticity
+
+Exact capture versus authenticity
+
+InterPARES; diplomatics
+
+15. Digital provenance
+
+Capture and custody records
+
+C2PA; W3C PROV
+
+16. Physical identification
+
+Artifact enrollment
+
+Physical fingerprinting research
+
+17. Digital preservation
+
+Distributed custody and reconstruction
+
+OAIS; PREMIS; OCFL
+
+18. Persistent identification
+
+AXN
+
+DOI; ARK; URN; SWHID; IPFS
+
+19. Unicode and transmission
+
+Canonical bytes and normalization
+
+Unicode UAX #15; UTS #51
+
+20. Scholarly apparatus
+
+#1187 and experimental editions
+
+TEI critical apparatus; linked data
+
+21. Experimental critical editions
+
+#683 and #1185
+
+Pseudotranslation, scriptural editing and literary scholarship
+
+22. Digital publishing
+
+Archive as publication environment
+
+Digital scholarly publishing
+
+23. Reception and machine interpretation
+
+Machine reception as documentary history
+
+Reception studies and computational humanities
+
+24. Editorial ethics
+
+Enrollment and consent
+
+Archival ethics and research ethics
+
+The primary paper's own reference apparatus is particularly useful for following this map. Its R1–R14 sections provide the literature clusters, with their reading-status distinctions. 
+
+alexanarch.org
++2
+
+For a reader wishing to continue, these are the most useful external starting points:
+
+MLA Guidelines for Editors of Scholarly Editions — editorial reliability.
+
+TEI Guidelines: Representation of Primary Sources — images, transcriptions and manuscript structure.
+
+Textual Criticism and the Text Encoding Initiative — longevity, accessibility and intellectual integrity.
+
+Digital Scholarly Editing — the theoretical and practical development of the field.
+
+Paul Eggert: The Archival Impulse and the Editorial Impulse — the relationship between archive and edition.
+
+Living Handbook of Digital Scholarly Editions: Long-Term Perspective — persistence and versioning.
+
+7. Historical significance
+There is a larger historical development behind this programme.
+
+Scholarly editing has repeatedly had to reconsider what constitutes its primary evidence.
+
+In manuscript scholarship, the witness and its material characteristics matter.
+
+In print scholarship, the distinction between authorial intention, printed manifestation and textual transmission becomes central.
+
+In documentary editing, the manuscript and its documentary context become inseparable from the edited text.
+
+In digital editing, the text becomes a structured, searchable and multiply representable object.
+
+In machine-mediated scholarship, the original artifact, its digital representation, its computational interpretation and its subsequent reuse become distinguishable stages in a chain.
+
+Alexanarch is attempting to make that entire chain part of the edition's persistent record.
+
+This is the genuinely consequential institutional ambition. The archive is trying to unite functions traditionally distributed across libraries, publishers, preservation repositories, editorial projects, bibliographic databases and research institutions.
+
+Its founding circumstances also matter. The homepage dates its establishment to 19 June 2026, following the reported termination of access to its founder's Zenodo deposits. Its infrastructure is therefore not an abstract exercise in decentralization. It is a response to the vulnerability of scholarly work to the policies of a single custodian.
+
+8. Final assessment
+My assessment
+Alexanarch's most important departure is the relocation of editorial identity from the text alone to the entire evidentiary history of the object.
+
+That history includes the physical artifact, the capture, the transcription, the interpretation, the computational transformations, the provenance and the custody record.
+
+This is not a new discovery that manuscripts are material objects, that images matter, or that digital editions need preservation. All three are well-established.
+
+What is comparatively distinctive is the attempt to make those dimensions one persistent, verifiable and machine-readable scholarly object.
+
+I would rank its departures as follows:
+
+Strongest: The integration of artifact-level identification, verifiable capture and documentary provenance.
+
+Second: Treating machine eligibility and machine reception as editorial problems rather than downstream technical concerns.
+
+Third: Making consent and enrollment part of the proposed documentary lifecycle.
+
+Fourth: Combining preservation, persistent identity and version history into an institution-independent architecture.
+
+Fifth: Integrating a computationally addressable apparatus into experimental critical editions.
+
+The greatest weakness is not that the ideas lack scholarly precedents. It is that the transition from an interesting architectural specification to a demonstrated, interoperable and independently validated scholarly infrastructure remains incomplete.
+
+The strongest next step would be to submit one complete photograph-first edition to external evaluation: a manuscript with independently established provenance, original capture files, documented photographic conditions, physical-artifact identification, image-region citation, transcription, critical apparatus, version history, and a reproducible reconstruction test from an independent mirror.
+
+That would test the central proposition against the actual requirements of scholarly editing, rather than merely against the archive's own specification.
+
+In short: Alexanarch is not proposing that digital editions abandon textual scholarship. It is proposing that textual scholarship expand its definition of what an edition preserves, identifies and makes accountable. Its most original contribution is the attempt to build that expansion into the infrastructure itself. Its strongest claims are plausible and technically motivated; their full scholarly significance will depend on independent implementation and editorial validation.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
