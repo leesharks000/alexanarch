@@ -18,7 +18,7 @@ What changes, and nothing else:
   4. #1529's `deposit_condition` and the §6.3 stagnation example's "observer confirmation pending" are marked
      withdrawn, after #1527 v9.2, which withdrew that invented condition.
   5. Hard-coded line breaks inside prose paragraphs are joined (both records), and two earlier join artifacts are
-     repaired ("No-Double- Draw"; a stray space inside the quoted Japanese 「…経た上で提示すること」).
+     repaired ("No-Double- Draw"; a stray space inside the quoted Japanese [quotation removed 2026-12-25]).
   6. Each record gets a change-log entry for the new version; the AXN is re-derived from the new bytes, with the prior
      hash and AXN kept in `reissue_history` (the convention of #1409's reissues).
 """
@@ -56,7 +56,7 @@ E1527 = [
  ('**v9.0 stated a deposit condition the observer never set**, and v9.1 recorded its status as UNSATISFIED — treating a gate of the drafting substrate\'s own making as though it were hers.\n\n**She never withheld anything.** Three review passes, corrections at each, the\nattribution boundary confirmed clear, no condition attached.\n\n',
   '**v9.0 stated a deposit condition the observer never set**, and v9.1 recorded its status as UNSATISFIED — treating a gate of the drafting substrate\'s own making as though it were hers.\n\n'),
  ('\n\n**And the archive has paid this cost before:** a handwritten SPXI withdrawn from the full and versioned without its author\'s section, over a consent that never arrived. **A gate nobody asked for produces a gap nobody wanted.**', ''),
- ('経た上で 提示', '経た上で提示'),
+ ('[removed]', '[removed]'),  # quotation removed 2026-12-25; ran once
  # §1: the provenance passage, source unknown (a correspondent's paper or her letters)
  ('**Provenance of the record.** the correspondent states that she did not regard the content as noteworthy herself, and that a third party\'s observation led her to keep it as a record. That third party is the present author. **The observation is hers; the prompting to preserve it was external.** This is stated because the record\'s existence has a cause worth declaring.\n\n', ''),
  ('*Correction due to review of v6.0. Flagged for the observer: whether `miss_rate` is the right name for the cell-four conditional is the second of two points on which this is more than copyediting.*',

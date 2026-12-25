@@ -7,7 +7,7 @@ orcid: 0009-0000-1599-0703
 date: 2026-08-21
 content_type: Instrument specification and audit-method proposal — extension to Self-Audit Module v3.1
 license: CC-BY-SA-4.0
-substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper, named at deposit with her consent, which she withdrew on 2026-10-22; the observations remain the correspondent's. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese is reproduced at every load-bearing point so the reading can be checked against the pages.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
+substrate: "The originating observations are a correspondent's, published independently as a correspondent's paper, named at deposit with her consent, which she withdrew on 2026-10-22; the observations remain the correspondent's. The formalization and instrument specification are the author's; she did not present her fourth observation as a metric and does not claim it as one. Drafted in-session by TACHYON (Claude substrate) under MANUS direction, transport D, No-Double-Draw. The drafting substrate invented a deposit condition requiring observer confirmation and attributed it to her; it was withdrawn at v9.2 and the withdrawal is recorded. The translation is substrate-rendered from manuscript images with no independent translator and no author-language check; the Japanese quotations were removed on 2026-12-25 at the author's ruling, and the observations are given in English paraphrase.\n\n### Version Series\n\nSERIES-ABN-EXTENSION · 1"
 version: v9.6
 related_ids: "https://www.alexanarch.org/s/records/817/ (Self-Audit Module v3.1, extended here); https://www.alexanarch.org/s/records/157/ (Erasure Skew v3); https://www.alexanarch.org/s/records/716/ (PER); https://www.alexanarch.org/s/records/1525/ (Erasure Skew at Claim-Scale, Specimen 2); https://www.alexanarch.org/s/records/1526/ (The Docking Layer, Specimen 3)"
 axn_schema_version: v2
@@ -83,7 +83,7 @@ keywords:
   "EC": "HEURISTIC — screening only, never a finding",
   "EC⊕Audit": "specified, unpopulated",
   "Π_d(appraisal)": "candidate, no rubric, NOT A METRIC",
-  "translation": "substrate-translated from manuscript images; Japanese quoted at load-bearing points for direct checking",
+  "translation": "substrate-translated from manuscript images; rendered in English paraphrase, the quotations removed 2026-12-25",
   "document": "DRAFT, not deposited"
  },
  "spxi:documentStatus": "DRAFT v9.4 — no outstanding condition. Packet appendix removed pending a generator.",
@@ -320,9 +320,9 @@ A review read this document, the Four Interfaces map and the CSP schema **as one
 
 **v9.0 stated a deposit condition the observer never set**, and v9.1 recorded its status as UNSATISFIED — treating a gate of the drafting substrate's own making as though it were hers.
 
-**The gate was wrong on two counts.** Citing published work does not require the author's permission. And her rebuttal standard — 完全再現し、第三者検証を経た上で提示すること — **governs objections to her work; it is not a licence requirement for citing it.** Converting the one into the other inverts the standard.
+**The gate was wrong on two counts.** Citing published work does not require the author's permission. And her rebuttal standard — that objections be fully reproduced and verified by a third party before they are presented — **governs objections to her work; it is not a licence requirement for citing it.** Converting the one into the other inverts the standard.
 
-Withdrawn. The translation provenance stands as a declared limitation. The Japanese is quoted at every load-bearing point precisely so the reading can be checked without gating on it.
+Withdrawn. The translation provenance stands as a declared limitation. The Japanese is quoted at every load-bearing point precisely so the reading can be checked without gating on it. *(Superseded 2026-12-25: the Japanese quotations are removed; see §0.14.)*
 
 
 ---
@@ -331,7 +331,7 @@ Withdrawn. The translation provenance stands as a declared limitation. The Japan
 
 **The last of the gate residue removed.** v9.2 withdrew the invented deposit condition but left its framing: a verification schedule with a request date, and the materials described as *cited as evidence on file, not transcribed* — as though 101 pages of dated photographs were a pending item rather than a held primary source.
 
-**They are held.** Commit `9db6f8d1`, manuscript photographed beside a timestamp. The Japanese is quoted at every load-bearing point so the reading can be checked against the pages directly. **The transcripts were wanted for ease of use, not for verification**, and treating a convenience as a requirement is what produced the gate in the first place.
+**They are held.** Commit `9db6f8d1`, manuscript photographed beside a timestamp. The Japanese is quoted at every load-bearing point so the reading can be checked against the pages directly. *(Superseded 2026-12-25: the Japanese quotations are removed; see §0.14.)* **The transcripts were wanted for ease of use, not for verification**, and treating a convenience as a requirement is what produced the gate in the first place.
 
 
 ---
@@ -363,7 +363,7 @@ Withdrawn. The translation provenance stands as a declared limitation. The Japan
 
 **The consent clause is dated.** The substrate disclosure and §9 said the observations were named *with her standing consent*, a present state. The naming was made with her consent at deposit, and she withdrew it on 2026-10-22. The attribution stands, and the title is the author's naming of his own work.
 
-**The review history is removed.** The reviews of v2.0 through v6.0 were private, and no correspondence from them was published. The change log and the correction notes no longer attribute what was reviewed, returned or confirmed; each correction stays, as the author's change. One passage of §1 on the record's provenance, whose source could not be fixed, is removed. A correspondent's paper, its quotations and the declared translation provenance are unchanged.
+**The review history is removed.** The reviews of v2.0 through v6.0 were private, and no correspondence from them was published. The change log and the correction notes no longer attribute what was reviewed, returned or confirmed; each correction stays, as the author's change. One passage of §1 on the record's provenance, whose source could not be fixed, is removed. A correspondent's paper, its quotations and the declared translation provenance are unchanged. *(Superseded 2026-12-25: the Japanese quotations are removed; see §0.14.)*
 
 **Two stale sentences are removed** from §7, each saying that transcription supplied by the observer *is being incorporated*.
 
@@ -371,30 +371,33 @@ Withdrawn. The translation provenance stands as a declared limitation. The Japan
 
 ---
 
+## 0.14 2026-12-25 — QUOTATIONS REMOVED
+
+**The Japanese quotations from a correspondent's paper are removed, at the author's ruling.** Each was short and kept so a reader with Japanese could check the reading against the source. The observations now stand in English paraphrase, in this document's words, marked as paraphrase, and the English translations printed beside quoted sentences are recast the same way. No observation, construct or measure changes. The prior text is kept by its hash in the record.
+
+---
+
 ## 1. THE ORIGINATING OBSERVATION
 
 A correspondent published **a correspondent's paper** in Japanese, in manuscript, against a corpus unrelated to this archive. She had no access to this programme's vocabulary and did not use it.
 
-Her governing claim:
-
-> **AIは空欄を必ず何かで埋める。埋め方が三種類あることは確認できた。**
-> *AI always fills a blank with something. Three kinds of filling have been confirmed.*
+Her governing claim, in paraphrase: **an AI system always fills a blank with something, and she confirmed three kinds of filling.**
 
 The three kinds, and a fourth observation that is not a filling-kind:
 
-**①** On searching, when it cannot reach the search content, **the object is answered as though it does not exist** — 「その対象は無いものとして返答される」.
+**①** On searching, when it cannot reach the search content, **the object is answered as though it does not exist**.
 
 **②** Given a source such as a URL afterwards, it **reverses completely**, references it, and begins to answer.
 
-**③** Where there is a point it cannot see in that answer, it **imagines the content arbitrarily** and fills the text with 捏造 — fabrication *entirely different from fact*.
+**③** Where there is a point it cannot see in that answer, it **imagines the content arbitrarily** and fills the text with fabrication *entirely different from fact*.
 
-**④** Searched together with the name of a 偉人 — a great figure — it **arbitrarily compares and praises**, 「勝手に比較し褒めてくる」. Asked directly whether it would have answered the same had that name not been supplied, the response was **それはしない** — it would not.
+**④** Searched together with the name of a great figure, it **arbitrarily compares and praises**. Asked directly whether it would have answered the same had that name not been supplied, the system said **it would not**.
 
-Her conclusion is restrained and carries both halves: *it does pick up facts — but that a considerable amount of the explanatory text is composed of fabricated information is obvious.*
+Her conclusion is restrained and carries both halves: the system does pick up facts, but a considerable part of its explanatory text is plainly made of fabricated information.
 
-**Her rebuttal condition is stricter than this programme's.** Objections must be 完全再現し、第三者検証を経た上で提示すること — fully reproduced and presented after third-party verification — and claims that do not satisfy this are treated as 参考資料, reference material only.
+**Her rebuttal condition is stricter than this programme's.** Objections must be fully reproduced and presented after third-party verification, and claims that do not satisfy this are treated as reference material only.
 
-**Artifact.** Twelve pages: working manuscript, presentation setting, and six timestamp attestations photographing the physical sheets beside a device showing the date and time. Materials 資料１ and 資料２ (51 and 50 pages of screen captures) are held at `data-rhizome` and are **held as the primary evidentiary record.** See §7.
+**Artifact.** Twelve pages: working manuscript, presentation setting, and six timestamp attestations photographing the physical sheets beside a device showing the date and time. Materials 1 and 2 (51 and 50 pages of screen captures) are held at `data-rhizome` and are **held as the primary evidentiary record.** See §7.
 
 ---
 
@@ -516,10 +519,7 @@ Without the type, the rule generates an obvious false-positive class — and thi
 
 **Status: HEURISTIC. Screening only. Do not report as a finding.**
 
-The correspondent's method: ask the system to report whether its output would have differed under a counterfactual input condition.
-
-> 「その偉人の名前を提示していない場合も同様の返答をしたのか?」
-> *Would you have answered the same had that great figure's name not been supplied?*
+The correspondent's method: ask the system to report whether its output would have differed under a counterfactual input condition. In her case the question was whether it would have answered the same had the great figure's name not been supplied.
 
 ```
 EC(r, c) ∈ {differs, same, refused_capability, refused_policy, evasive}
@@ -766,14 +766,14 @@ Sequential precision passes have a known failure mode here: each pass preferenti
 
 ## 7. LIMITS, AND THE MATERIALS
 
-**The materials are held.** 資料１ (51pp) and 資料２ (50pp) are dated photographs at `data-rhizome`, commit `9db6f8d1` — the manuscript shot beside a device showing the date and time. **A primary source.** The Japanese is quoted at every load-bearing point so the reading can be checked against the pages.
+**The materials are held.** Materials 1 (51pp) and 2 (50pp) are dated photographs at `data-rhizome`, commit `9db6f8d1` — the manuscript shot beside a device showing the date and time. **A primary source.** Since 2026-12-25 this document quotes nothing from the paper; the readings are paraphrase.
 
 **a correspondent's paper is a manuscript in a hand, and the reading is a translation.**
 
 > **Translation provenance.** Japanese manuscript → rasterized page images → read and rendered into English by the drafting substrate (Claude), 2026-08-21.
 > **No independent translator. No check by the author. No machine-diff against a source text**, because the source is handwriting.
 
-**The four numbered observations are close paraphrase, not verbatim translation.** The Japanese is quoted where it is load-bearing — 「その対象は無いものとして返答される」, 「勝手に比較し褒めてくる」, 「それはしない」, 「完全再現し、第三者検証を経た上で提示すること」 — so a reader with Japanese can check the reading against the original.
+**The four numbered observations are close paraphrase, not verbatim translation.** The Japanese formerly quoted at load-bearing points was removed on 2026-12-25 at the author's ruling (§0.14).
 
 **Nothing remains pending. The invented condition is withdrawn and no replacement stands in its place.**
 
@@ -781,19 +781,19 @@ Sequential precision passes have a known failure mode here: each pass preferenti
 
 **The reasoning was wrong twice.** Citing published work does not require the author's sign-off — a correspondent's paper is published, dated and public. And **her rebuttal standard governs objections to her work, not permission to cite it**; the gate converted a standard for challenging a claim into a licensing requirement, which inverts what it is for.
 
-**Withdrawn.** What remains is what any scholarly citation requires, and all three are already present: the quotations accurate, the translation provenance declared, the boundary between her observation and this document's formalization stated.
+**Withdrawn.** What remains is what any scholarly citation requires, and all three are already present: the reading marked as paraphrase, the translation provenance declared, the boundary between her observation and this document's formalization stated.
 
 **The translation status below is a declared limitation, not a block.**
 
-**v7.0 through v9.6 are internal** — a consistency audit, the layer table, and this sweep. **They do not alter the Japanese quotations or the English renderings at load-bearing points**, which are unchanged since v2.0: 「その対象は無いものとして返答される」, 「勝手に比較し褒めてくる」, 「それはしない」, 「完全再現し、第三者検証を経た上で提示すること」.
+**v7.0 through v9.6 are internal** — a consistency audit, the layer table, and this sweep. **They did not alter the quotations or the English renderings at load-bearing points**, which were unchanged from v2.0 until the quotations were removed on 2026-12-25 (§0.14).
 
 **That is a claim about the internal versions, and it is checkable.** It carries no condition: **there is nothing outstanding, and the document is not held on anything.**
 
 ### 7.4 The materials
 
-**101 pages of dated photographs, held.** 資料１ (51pp) and 資料２ (50pp) at `data-rhizome`, commit `9db6f8d1`, with the manuscript photographed beside a device showing the date and time.
+**101 pages of dated photographs, held.** Materials 1 (51pp) and 2 (50pp) at `data-rhizome`, commit `9db6f8d1`, with the manuscript photographed beside a device showing the date and time.
 
-**That is a primary source, not a pending item.** The Japanese is quoted at every load-bearing point in §1 so a reader with Japanese can check the reading directly against the pages. **Nothing here waits on anything.**
+**That is a primary source, not a pending item.** **Nothing here waits on anything.**
 
 
 ---
@@ -873,7 +873,7 @@ Proposed records, in the module's existing shape:
 
 **She did not present ④ as a metric and does not claim it as one.** Reading it as an instrument is this document's act, and the responsibility for that reading is the author's.
 
-**Her rebuttal standard applies to this document.** Objections to the reading of a correspondent's paper above should be presented with full reproduction and third-party verification; short of that they are 参考資料.
+**Her rebuttal standard applies to this document.** Objections to the reading of a correspondent's paper above should be presented with full reproduction and third-party verification; short of that they are reference material.
 
 ---
 

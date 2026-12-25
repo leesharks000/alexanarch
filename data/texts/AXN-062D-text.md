@@ -424,17 +424,17 @@ reason §7 exists.
 Independent, in Japanese, against an unrelated corpus, without access to this
 program's vocabulary.
 
-**AIは空欄を必ず何かで埋める** — *AI always fills a blank with something.* Three
+In paraphrase: **an AI system always fills a blank with something.** Three
 kinds of filling; and a fourth observation that is not a filling-kind.
 
-> **Translation status.** Japanese wording from a correspondent's paper; English gloss
+> **Translation status.** English paraphrase of a correspondent's paper, the Japanese quotations removed 2026-12-25;
 > **substrate-translated from manuscript images, pending observer
 > confirmation.** No independent translator, no author check, no machine-diff
 > against a source text, the source being handwriting. Carried here because a
 > document whose principle is *status must travel with the object* cannot
 > exempt its own evidence.
 
-The load-bearing two: **①** where it cannot reach the content, the object is answered as though it does not exist. **④** searched together with a great figure's name, it arbitrarily compares and praises — and asked directly whether it would have answered the same absent that name, replied **それはしない**, it would not.
+The load-bearing two: **①** where it cannot reach the content, the object is answered as though it does not exist. **④** searched together with a great figure's name, it arbitrarily compares and praises — and asked directly whether it would have answered the same absent that name, replied that **it would not**.
 
 *Standing: independent publication. Observation hers; the prompting to preserve
 it as a record was external, and she states so.*
@@ -942,8 +942,8 @@ designation.
 cited as establishing rate, frequency or magnitude.
 
 **the correspondent's rebuttal standard governs objections to the reading of a correspondent's paper**:
-完全再現し、第三者検証を経た上で提示すること — full reproduction and third-party
-verification, short of which an objection is 参考資料.
+full reproduction and third-party
+verification, short of which an objection is reference material only.
 
 ---
 

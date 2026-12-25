@@ -653,7 +653,7 @@ appraisal-transfer  --interprets-->  c-4     licenses: null
    "id": "c-1",
    "claim_kind": "observation",
    "target": {
-    "exact": "その対象は無いものとして返答される",
+    "exact": "the object is answered as though it does not exist",
     "section": "§1",
     "planned_anchor": "csp:c-1",
     "anchor_present_in_document": false
@@ -682,12 +682,12 @@ appraisal-transfer  --interprets-->  c-4     licenses: null
    "id": "c-4",
    "claim_kind": "observation",
    "target": {
-    "exact": "勝手に比較し褒めてくる",
+    "exact": "arbitrarily compares and praises",
     "section": "§1",
     "planned_anchor": "csp:c-4",
     "anchor_present_in_document": false
    },
-   "gloss": "The correspondent ④ - compare-and-praise under name co-occurrence; on interrogation, それはしない",
+   "gloss": "The correspondent ④ - compare-and-praise under name co-occurrence; on interrogation, it said it would not",
    "_gloss_is_non_normative": true,
    "kind_adjudicated_by": {
     "who": "MANUS",
