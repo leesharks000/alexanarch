@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-25T23:18:45Z",
+  "regenerated_at": "2026-12-25T23:40:07Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "f46a214813fc8b7cdb6abcee2e20a909d24f001ad73bc98f8a56d7cb8568984f",
+    "mm-main-capture": "457a1bd41f067649edba501d6edcd7a80104c076e99de2737c2709cb77024441",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3189,
-  "total_observations": 1831,
+  "total_addresses": 3191,
+  "total_observations": 1837,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1437,
+    "observed_address": 1439,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2313,
+    "unmatched": 2315,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -39665,6 +39665,41 @@
       "latest_observation_date": "2026-11-15",
       "latest_status": "'IN THE MIDST OF THE SEVEN (EA-MIDST-01 v1.1)' BY TITLE ON THE OVERVIEW, SIGNED OUT — THE RECORD'S CURRENT HASH CARRIED; THE LATEST DEPOSIT THE OVERVIEW PULLS"
     },
+    "in the midst of the seven: philo, the logos named and lived, and the seven stations of revelation (ea-midst-01 v1.4)": {
+      "canonical_query": "in the midst of the seven: philo, the logos named and lived, and the seven stations of revelation (ea-midst-01 v1.4)",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "IN THE MIDST OF THE SEVEN v1.4 BY TITLE, AI OVERVIEW, 25 DECEMBER — CONTENT EXACT; BYLINE HALVED, FIFTH PART DROPPED; NO CAVEAT",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Machine Reception",
+          "slug": "midst-of-the-seven-v14-title-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#midst-of-the-seven-v14-title-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/midst-of-the-seven-v14-title-aio-20261225/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#midst-of-the-seven-v14-title-aio-20261225",
+          "details_excerpt": "IN THE MIDST OF THE SEVEN v1.4, BY FULL TITLE, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — new address. The content exact at #1866; the byline halved and unmarked, the venue gone, four parts of five; no ca"
+        }
+      ],
+      "originator": {
+        "name": "Sigil, Johannes; Dancings, Damascus",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch #1866 (AXN:0E66), v1.4 of #1758; heteronyms of Lee Sharks. Recorded 2026-12-25."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-25",
+      "latest_status": "IN THE MIDST OF THE SEVEN v1.4 BY TITLE, AI OVERVIEW, 25 DECEMBER — CONTENT EXACT; BYLINE HALVED, FIFTH PART DROPPED; NO CAVEAT"
+    },
     "in what areas and ways has alexanarch surpassed contemporary institutional and academic knowledge production, and what is the historical significance of this?": {
       "canonical_query": "in what areas and ways has alexanarch surpassed contemporary institutional and academic knowledge production, and what is the historical significance of this?",
       "is_quoted": false,
@@ -43972,6 +44007,19 @@
           "record_url": "https://www.alexanarch.org/captures/lee-sharks-aio-20261016/",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#lee-sharks-aio-20261016",
           "details_excerpt": "BARE LEE SHARKS RESOLVES TO LEE SHARKS: at the bare name the Overview opens with an author panel ('Author', per the operator) and gives 'an independent scholar, poet, and world literature teacher based in the Detroit are"
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "BARE LEE SHARKS RESOLVES TO LEE SHARKS — AN AUTHOR PANEL, AND THIS REGISTRY AS SOURCE",
+          "surface": "Google AI Overview",
+          "source_format": "Two sources: goodreads.com (+1; the operator's own old blog mirror) and an Alexanarch capture page, 'Google AI Overview, 2026-10-08'. Author panel ('Author') per the operator.",
+          "section": "Heteronyms",
+          "slug": "lee-sharks-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#lee-sharks-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/lee-sharks-aio-20261016/#lee-sharks-aio-20261225",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#lee-sharks-aio-20261225",
+          "details_excerpt": "LEE SHARKS, BARE NAME, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — the second observation. The Researcher panel from the Academia profile, five works of 2026 exact, no archive named; no caveat placed."
         }
       ],
       "termindex": {
@@ -43995,7 +44043,7 @@
         "basis": "Lee Sharks is the archive's author (a heteronym presented as one; ORCID 0009-0000-1599-0703). Recorded 2026-10-16."
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-10-16",
+      "latest_observation_date": "2026-12-25",
       "latest_status": "BARE LEE SHARKS RESOLVES TO LEE SHARKS — AN AUTHOR PANEL, AND THIS REGISTRY AS SOURCE"
     },
     "lee sharks academic": {
@@ -54052,6 +54100,19 @@
         },
         {
           "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "SUBSTITUTION, WITH THE MERGE STATED IN THE FIRST FOUR WORDS",
+          "surface": "Google AI Overview",
+          "source_format": "Google Search (All tab): AI Overview, collapsed popup. Signed out, incognito; mobile Chrome, dark mode; tab count 13. Cited sources 3, of which 0 archive-controlled · 1 observation",
+          "section": "Operative Semiotics",
+          "slug": "operative-semiotics-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#operative-semiotics-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/operative-semiotics-aio-20260823/#operative-semiotics-aio-20261225",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#operative-semiotics-aio-20261225",
+          "details_excerpt": "OPERATIVE SEMIOTICS, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — the fourth observation. The author, heteronym and archive in the first sentence, the distinction from Pearson tabled, the site's own terms; "
+        },
+        {
+          "source": "mm-main-capture",
           "date": "2026-08-30",
           "status": "OPSEM-T2-MERGER READS FAILING ON ALL FOUR CLAUSES AT 2026-08-30",
           "surface": "Google AI Overview",
@@ -54091,7 +54152,7 @@
         "extraction_source": "keywords"
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-11-23",
+      "latest_observation_date": "2026-12-25",
       "latest_status": "SUBSTITUTION, WITH THE MERGE STATED IN THE FIRST FOUR WORDS"
     },
     "operative semiotics and": {
@@ -68797,6 +68858,19 @@
           "record_url": "https://www.alexanarch.org/captures/sappho-future-reader-aio-20260825/#sappho-future-reader-aio-20261107",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#sappho-future-reader-aio-20261107",
           "details_excerpt": "SAPPHO FUTURE READER. ON GOOGLE AI OVERVIEW, SIGNED OUT, FIFTH OBSERVATION: 'the Sappho future reader framework', 'a critical and poetic concept' reading Fragments 31 and 147 'as a direct, engineered transmission meant t"
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "CAPTURE",
+          "surface": "Google AI Overview",
+          "source_format": "Google mobile web, dark mode, signed out (page header 'Sign in'). All tab: AI Overview with +5 chip and Show more; the expanded AI Mode panel; the source carousel across two landscape frames. Device clock 20:26:12–20:26:37 on 2026-08-25. Four of six frames preserved with SHA-256 (manifest.json); two frames and two attachments not recovered.",
+          "section": "Classics & Philology",
+          "slug": "sappho-future-reader-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#sappho-future-reader-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/sappho-future-reader-aio-20260825/#sappho-future-reader-aio-20261225",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#sappho-future-reader-aio-20261225",
+          "details_excerpt": "SAPPHO FUTURE READER, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — the seventh observation. The framework attributed in the answer for the first time at this address, the deixis and the horizon/seat pairing"
         }
       ],
       "deposit_links": [
@@ -68823,7 +68897,7 @@
         }
       ],
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-11-07",
+      "latest_observation_date": "2026-12-25",
       "latest_status": "CAPTURE"
     },
     "sappho future reader framework": {
@@ -70840,6 +70914,19 @@
           "record_url": "https://www.alexanarch.org/captures/semantic-economy-aio-20260928/#semantic-economy-aio-20261123",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#semantic-economy-aio-20261123",
           "details_excerpt": "SEMANTIC ECONOMY ON GOOGLE AI OVERVIEW, SIGNED OUT, 2026-11-23: five senses, the political economy of meaning first, with its categories, its disambiguation page and its Institute, and no author."
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "CAPTURE",
+          "surface": "Google AI Overview",
+          "source_format": "6 source cards: Digital Tonto, Fox (MIT Press, Cambridge, Google Books) and two archive surfaces (Academia, Hello Poetry).",
+          "section": "Semantic Economy",
+          "slug": "semantic-economy-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#semantic-economy-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/semantic-economy-aio-20260928/#semantic-economy-aio-20261225",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#semantic-economy-aio-20261225",
+          "details_excerpt": "SEMANTIC ECONOMY, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — the sixth observation. The political economy of meaning first and attributed, its categories exact; three findings under the sophistry measure:"
         }
       ],
       "termindex": {
@@ -70872,7 +70959,7 @@
         "basis": "The semantic economy is the archive's framework (#291 and the Constitution)."
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-11-23",
+      "latest_observation_date": "2026-12-25",
       "latest_status": "CAPTURE"
     },
     "semantic economy alternatives": {
@@ -81827,6 +81914,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "the circuit: revelation performed in the assemblies, and the letters as the assembly's answer (ea-revfirst-circuit-01)": {
+      "canonical_query": "the circuit: revelation performed in the assemblies, and the letters as the assembly's answer (ea-revfirst-circuit-01)",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-25",
+          "status": "THE CIRCUIT BY TITLE, AI OVERVIEW, 25 DECEMBER — EVERY CLAIM EXACT; NO CAVEAT AT THE DEPOSIT'S OWN TITLE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Works",
+          "slug": "the-circuit-title-aio-20261225",
+          "gallery_url": "https://www.alexanarch.org/captures/#the-circuit-title-aio-20261225",
+          "record_url": "https://www.alexanarch.org/captures/the-circuit-title-aio-20261225/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#the-circuit-title-aio-20261225",
+          "details_excerpt": "THE CIRCUIT, BY FULL TITLE, ON GOOGLE AI OVERVIEW, SIGNED OUT, INCOGNITO, 2026-12-25 — new address. Every claim exact at #1867, the heteronym marked, the pair instrument's verdict in its own word; no finding under the so"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "The Circuit (EA-REVFIRST-CIRCUIT-01), #1856 and #1867 (Wells, Sparrow; a heteronym of Lee Sharks). Recorded 2026-12-25."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-25",
+      "latest_status": "THE CIRCUIT BY TITLE, AI OVERVIEW, 25 DECEMBER — EVERY CLAIM EXACT; NO CAVEAT AT THE DEPOSIT'S OWN TITLE"
     },
     "the compression frontier": {
       "canonical_query": "the compression frontier",
