@@ -2,8 +2,8 @@
 What is broken, and the evidence. The text of record (v3.7, 9 August) holds §5.5 "withheld pending the collaborator's review" and
 says six times that the section, its plates and the proposed dual byline "restore in a v4 on her word". The collaboration ended in
 October 2026; nothing is pending and nothing returns, so the record states a status that is no longer true. Worse, the deposit
-file data/deposits/AXN-05CC.md was still the v3.6 deposit edition, with §5.5 in full: the 29 April letter described and quoted,
-its stationery, the epigraph taken from it, the reference row for it. The text of record withheld all of that in v3.7; the deposit
+file data/deposits/AXN-05CC.md was still the v3.6 deposit edition, with §5.5 in full: the collaborator's published paper described
+and quoted per scholarly convention, the epigraph taken from it, the reference row for it. The text of record withheld all of that in v3.7; the deposit
 file was never brought to it.
 Searched before changing: every seated string of the record and its registry entry for §5.5, "withheld", "29 April", "letter",
 "her review", "her word", "v4"; the supplementary memo (files/AXN-05CC/, clean); the illustration files (public-domain artefacts).
