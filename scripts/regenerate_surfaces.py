@@ -736,6 +736,7 @@ def regenerate_sitemap(reg, dry_run=False):
     # sitemap lists canonicals only. The pages, their noindex, their banners
     # and their successor links are untouched; they are simply not submitted.
     skipped = 0
+    works = []  # 2026-12-25: sitemap-works.xml, the current works alone (see below)
     for d in deposits:
         n = d.get("deposit_number") or d.get("issue_number")
         if not n:
@@ -759,6 +760,8 @@ def regenerate_sitemap(reg, dry_run=False):
             f'  <url><loc>https://www.alexanarch.org/s/records/{n}/</loc>'
             f'<lastmod>{last}</lastmod><priority>0.8</priority></url>'
         )
+        if d.get("status") not in ("SUPERSEDED", "DRAFT") and not d.get("superseded_by_deposit_number") and not d.get("superseded_by"):
+            works.append(f'  <url><loc>https://www.alexanarch.org/s/records/{n}/</loc><lastmod>{last}</lastmod></url>')
         # PDFs demoted from the sitemap 2026-07-19 (Canonical Record Convergence
         # P0.7, MANUS-directed searchability pass): the /papers/ layer remains
         # fully published and linked from every record page as a representation,
@@ -787,6 +790,16 @@ def regenerate_sitemap(reg, dry_run=False):
     with open(target, "w", encoding="utf-8") as f:
         f.write(out)
     print(f"  ✓ sitemap.xml ({len(out):,} bytes, {len(deposits)-skipped} deposit URLs; {skipped} stub/withdrawn records not listed)")
+    # SITEMAP-WORKS (2026-12-25, operator: "yup, lets make the cheap changes"). The current works alone: series heads, not
+    # superseded, not drafts, not stubs or withdrawn — the same URLs and dates as their lines in sitemap.xml, nothing new
+    # asserted. Its use is a separate coverage report in Search Console, so the works can be read apart from the resolver
+    # pages (sitemap-axn, sitemap-doi) and the captures. Superseded records stay listed in sitemap.xml and stay indexable.
+    wout = "\n".join(['<?xml version="1.0" encoding="UTF-8"?>',
+                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'] + works + ["</urlset>"]) + "\n"
+    wtarget = REPO_ROOT / "sitemap-works.xml"
+    _receipt(wtarget)
+    wtarget.write_text(wout, encoding="utf-8")
+    print(f"  ✓ sitemap-works.xml ({len(works)} current works)")
 
 
 # ──────────────────────────────────────────────────────────────────────────────
