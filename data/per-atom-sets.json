@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 658,
- "with_atom_set": 654,
+ "count": 659,
+ "with_atom_set": 655,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -211362,6 +211362,308 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-26",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-26"
+  },
+  {
+   "id": "TGT-dep-1871-the-hypocrisy-measure",
+   "name": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.9)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Specification (measurement instrument, with a philological reading); journal article (Transactions on Substrate Engineering)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1871,
+     "title_quote": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.9)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Damascus Dancings",
+      "Dancings, Damascus",
+      "Crimson Hexagonal Archive"
+     ],
+     "reference": "Damascus Dancings and Crimson Hexagonal Archive",
+     "evidence": [
+      {
+       "record_quote": "Dancings, Damascus; Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Hypocrisy Measure",
+      "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.9)",
+      "EA-HYPOCRISY-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.9)",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-26",
+      "26 December 2026",
+      "December 26, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-26",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "An operator is narrowed, revised or suspended if it systematically classifies acknowledged failure as hypocritical operation, cannot be reliably separated from its neighbour, depends on an inward state unavailable to the observer, or fails controlled counterexamples (§8.4). The instrument fails if two readers running the witness object on the same case cannot agree at the floor of #1727 §4.4; if its negative controls, the self-tests and the context-restoring cases included, return findings their expected results exclude, or it does not give up an accusation when withheld context is supplied (§",
+     "evidence": [
+      {
+       "record_quote": "An operator is narrowed, revised or suspended if it systematically classifies acknowledged failure as hypocritical operation, cannot be reliably separated from its neighbour, depends on an inward state unavailable to the observer, or fails controlled",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Transactions on Substrate Engineering (Trans. Substrate Eng.)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Transactions on Substrate Engineering (Trans. Substrate Eng.)",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Specification (measurement instrument, with a philological reading); journal article (Transactions on Substrate Engineering)",
+     "evidence": [
+      {
+       "record_quote": "Specification (measurement instrument, with a philological reading); journal article (Transactions on Substrate Engineering)",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1870",
+      "The Hypocrisy Measure",
+      "#1869",
+      "#1727",
+      "The Sophistry Measure",
+      "#1525",
+      "Erasure Skew at Claim-Scale",
+      "#769",
+      "Erasure Skew",
+      "#157",
+      "#146",
+      "Erasure Skew (Ω) is Power-Conditioned, not Demographic",
+      "#398",
+      "The Soteriological Operator Framework",
+      "#770",
+      "Institutional-Prior Foreclosure",
+      "#528",
+      "THE BAAL EFFIGY AS EFFECTIVE ACT How a Crude Naming Foreclosed Every Response Except Confirmation",
+      "#923",
+      "Reflexive Foreclosure and the Worst-Case Surface",
+      "#630",
+      "RENDER UNTO CAESAR",
+      "#99",
+      "The Abraham Principle",
+      "#1469",
+      "The Three Dimensions of Provenance Erasure",
+      "#1694",
+      "EA-PER-RECALC-01",
+      "#1690",
+      "The Negative of the Negative, v2",
+      "#1726",
+      "#1703",
+      "SPXI-gnΩsis",
+      "#109",
+      "The Semantic Deviation Principle (v0.2 Final)",
+      "#110",
+      "Measuring Semantic Deviation",
+      "#1373",
+      "The Semantic Deviation Principle (v2.0",
+      "#771",
+      "Directionality of Semantic Labor",
+      "#1545",
+      "EA-MPAI-SEMANTIC-PROLETARIAT-01 v1.0",
+      "#275",
+      "EFFECTIVE ACT"
+     ],
+     "reference": "The Hypocrisy Measure (#1870), The Hypocrisy Measure (#1869), The Sophistry Measure (#1727), Erasure Skew at Claim-Scale (#1525), Erasure Skew (#769), Erasure Skew (#157), Erasure Skew (Ω) is Power-Conditioned, not Demographic (#146), The Soteriological Operator Framework (#398), Institutional-Prior Foreclosure (#770), THE BAAL EFFIGY AS EFFECTIVE ACT How a Crude Naming Foreclosed Every Response Except Confirmation (#528), Reflexive Foreclosure and the Worst-Case Surface (#923), RENDER UNTO CAESAR (#630), The Abraham Principle (#99), The Three Dimensions of Provenance Erasure (#1469), EA-PER-RECALC-01 (#1694), The Negative of the Negative, v2 (#1690), The Negative of the Negative, v2 (#1726), SPXI-gnΩsis (#1703), The Semantic Deviation Principle (v0.2 Final) (#109), Measuring Semantic Deviation (#110), The Semantic Deviation Principle (v2.0 (#1373), Directionality of Semantic Labor (#771), EA-MPAI-SEMANTIC-PROLETARIAT-01 v1.0 (#1545), EFFECTIVE ACT (#275)",
+     "evidence": [
+      {
+       "record_quote": "#1870",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "#1869",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "#1727",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "#1525",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "#769",
+       "locus": "data/registry.json #1871"
+      },
+      {
+       "record_quote": "#157",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1871",
+      "AXN:0EB0",
+      "deposit 1871",
+      "0EB0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0EB0.OPERATIVE.⛩️👐🐝♊📚📌",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v0.9"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v0.9",
+       "locus": "data/registry.json #1871"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1871 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-26",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-26"
   }
  ],
  "entity_pass": {
@@ -212235,6 +212537,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1870-the-hypocrisy-measure"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-26",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1871-the-hypocrisy-measure"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
