@@ -1,0 +1,512 @@
+
+Log in
+
+The most radical arguments in knowledge representation and reasoning at Alexanarch
+The relevant starting point is the Alexanarch Ask / By Programme index, which identifies Knowledge Representation and Reasoning as a research field and lists nine subfields, including ontologies, knowledge graphs, and entity resolution.
+
+A central distinction runs through the archive's approach: knowledge representation is not merely a technical process of encoding facts. It also determines which objects can be recognized, which distinctions survive formalization, which claims acquire authority, and how conclusions can be revised.
+
+The following index presents the arguments in that conceptual framework, without assessing their validity or scholarly standing.
+
+I. The foundational arguments
+1. Representation precedes inference
+Central proposition: The representation of an object determines what can subsequently be inferred about it.
+
+A reasoning system may execute a perfectly valid inference while operating on a representation that has already:
+
+Misidentified the object.
+
+Suppressed a relevant distinction.
+
+Confused two entities.
+
+Misrepresented a relationship.
+
+Converted a conditional proposition into a universal one.
+
+Consequently, improving inference does not necessarily improve knowledge.
+
+The archive calls attention to the problem of construal before count: before determining whether a proposition is true, false, or supported, the system must determine what object and proposition it is actually considering.
+
+Related work: Critique of Pure Inference. 
+
+alexanarch.org
++1
+
+2. A representation must preserve distinctions required by its questions
+Central proposition: A representation that erases a distinction necessary to answer a question cannot recover that distinction through subsequent reasoning.
+
+The argument is developed formally.
+
+Suppose two different source objects become identical under a representation, although the question being asked requires different answers about them.
+
+No function operating exclusively on that representation can consistently recover the distinction.
+
+The archive formulates this as a condition on the factorization of a target determination through a representation.
+
+Its implications include:
+
+Semantic compression must preserve distinctions relevant to the intended inquiry.
+
+Entity resolution must not collapse entities whose differences matter.
+
+Formalization must preserve the qualifications of the original proposition.
+
+Information loss can create impossibility before inference begins.
+
+Related work: Critique of Pure Inference, Proposition 3.19. 
+
+alexanarch.org
+
+3. Provenance is part of epistemic content
+Central proposition: Knowing that a proposition exists is different from knowing who asserted it, under what conditions, with what authority, and in what epistemic capacity.
+
+The archive treats provenance as something that can govern inference rather than merely accompany information as descriptive metadata.
+
+This involves distinguishing:
+
+A statement from the truth of that statement.
+
+A quotation from an author's own position.
+
+An editorial conjecture from attested evidence.
+
+A conditional conclusion from an unconditional conclusion.
+
+A reported belief from an established fact.
+
+A source's authority to establish that something was said from its authority to establish what was said.
+
+The associated programme is provenance-aware knowledge representation.
+
+Related work: Critique of Pure Inference. 
+
+alexanarch.org
++1
+
+4. Inference does not confer epistemic entitlement
+Central proposition: The validity of an inference does not independently establish the epistemic standing of its conclusion.
+
+The archive separates several questions that are often combined:
+
+What is the object?
+
+What evidence has been admitted?
+
+What representation has been constructed?
+
+What inference connects the evidence to the conclusion?
+
+What degree of warrant does that inference provide?
+
+What public standing should the conclusion receive?
+
+What conditions would require its revision?
+
+This challenges the assumption that a conclusion becomes established merely because its derivation is valid, its sources are cited, or it is repeatedly accepted.
+
+Related work: Critique of Pure Inference, particularly its distinction between discovery, justification, and reception. 
+
+Alexanarch
++1
+
+II. The political economy of knowledge representation
+5. Knowledge representation is a form of epistemic governance
+Central proposition: Whoever controls the systems through which knowledge is represented also exercises power over what can be recognized as knowledge.
+
+This extends the archive's concept of meaning feudalism into knowledge representation.
+
+Ontologies, knowledge graphs, entity resolution, classification systems, indexing and semantic search are not treated as neutral technical intermediaries.
+
+They participate in determining:
+
+Which entities become recognizable.
+
+Which relationships become expressible.
+
+Which sources are associated with an entity.
+
+Which distinctions are retained.
+
+Which interpretations become retrievable.
+
+Which contributions disappear from practical circulation.
+
+The underlying question becomes not merely how knowledge is represented, but who controls the conditions of its representation.
+
+Related work: The Most Radical Arguments in Information Science. 
+
+alexanarch.org
++1
+
+6. Semantic production and semantic infrastructure are separate forms of ownership
+Central proposition: Producing knowledge and controlling the infrastructure that represents and distributes knowledge are distinct economic activities.
+
+The archive extends Marxian political economy into the semantic domain.
+
+Its principal concepts are:
+
+Semantic capital: accumulated intellectual recognition, meaning, attribution and interpretive authority.
+
+Semantic extraction: appropriation of value generated by intellectual production.
+
+Semantic proletariat: producers of meaning who lack control over the infrastructure through which their production is processed and circulated.
+
+Semantic alienation: separation between intellectual producers and the meanings subsequently generated from their work.
+
+Semantic rent: continuing extraction of value through control over semantic resources.
+
+Reclamation of the means of semantic production: restoration of producer control over the techniques and infrastructure of meaning production.
+
+The distinction between content ownership and technique ownership is particularly important: possessing an intellectual work does not necessarily mean controlling the systems that transform, classify, interpret and distribute it.
+
+
+alexanarch.org
++1
+7. Machine legibility should not require surrendering intellectual sovereignty
+Central proposition: Intellectual work should be representable and discoverable by machines without its creator surrendering authority over its identity and meaning.
+
+The archive's position connects machine-readable metadata, formal vocabularies, semantic schemas and persistent identifiers with intellectual independence.
+
+It distinguishes:
+
+Being discoverable from being controlled by a discovery platform.
+
+Having a machine-readable identity from having an identity assigned exclusively by a platform.
+
+Being classified from being exhaustively defined by a classification.
+
+Being represented from consenting to every subsequent representation.
+
+The associated technical architecture includes content-derived identifiers, typed relationships and provenance chains.
+
+Related work: Logotic Programming: A Method for Encoding Conditions of Intelligibility for Machine and Human Intelligence. 
+
+alexanarch.org
++1
+
+III. The technical and formal arguments
+8. Relations should be represented as typed intellectual objects
+Central proposition: A knowledge graph should preserve the particular meaning of the relationship connecting two entities, rather than merely recording that a relationship exists.
+
+The archive's typed-relation vocabulary includes:
+
+Relation
+
+Meaning
+
+CITES
+
+One work cites another
+
+EXTENDS
+
+One work develops another
+
+SUPERSEDES
+
+One work replaces another
+
+REVISES
+
+One work modifies another
+
+RESPONDS_TO
+
+One work answers another
+
+COMPLEMENTS
+
+One work complements another
+
+FOUNDS
+
+One work establishes another
+
+IMPLEMENTS
+
+One work implements another
+
+CONTRADICTS
+
+One work contradicts another
+
+COMPLETES
+
+One work completes another
+
+These relations make intellectual history queryable as a structured network.
+
+They also distinguish fundamentally different forms of connection that an undifferentiated graph edge would collapse.
+
+Related work: The Logotic Technique Catalogue. 
+
+alexanarch.org
++1
+
+9. An ontology should encode conditions of intelligibility, not just categories
+Central proposition: An ontology should describe not only what entities exist within a domain but also the conditions governing their recognition, relationships, transformations and interpretation.
+
+The Logotic Programming specification expresses this through a formal structure:
+
+Σ
+=
+⟨
+E
+,
+R
+,
+A
+,
+V
+,
+S
+,
+W
+,
+B
+⟩
+Σ=⟨E,R,A,V,S,W,B⟩
+Where:
+
+E
+E: entities.
+
+R
+R: typed relations.
+
+A
+A: externally anchored entities.
+
+V
+V: invariant constraints.
+
+S
+S: substitution function.
+
+W
+W: witness or validation function.
+
+B
+B: boundary conditions.
+
+This makes the ontology an architecture for intelligibility and traversal rather than simply a catalogue of concepts.
+
+It also introduces the distinction:
+
+Anchors are not authority. Anchors are ontic mass.
+
+Persistent identifiers help establish continuity and resistance to erasure, but do not themselves establish the truth or authority of an entity's claims.
+
+Related work: Logotic Programming. 
+
+alexanarch.org
+
+10. Verification must distinguish representation, evidence and inference
+Central proposition: Verification cannot be reduced to checking whether a conclusion follows from a formally represented set of premises.
+
+A complete verification process must also examine:
+
+Whether the correct object was represented.
+
+Whether relevant source distinctions survived.
+
+Whether the evidence was appropriately admitted.
+
+Whether the provenance of claims was retained.
+
+Whether the inference was appropriate to the evidence.
+
+Whether the conclusion's scope matches its warrant.
+
+Whether counterevidence can trigger revision.
+
+This is closely connected to the archive's distinction between inference and the subsequent public settlement of a conclusion.
+
+
+Alexanarch
++1
+IV. The radical consequences for AI and machine reasoning
+11. Automated classification can become self-reinforcing
+Central proposition: Automated classification systems can reproduce their own previous classifications until their representations become increasingly restrictive.
+
+The archive calls this classifier model collapse.
+
+The associated concerns include:
+
+A classifier's earlier decisions becoming training or retrieval assumptions.
+
+New material being interpreted through existing categories.
+
+Alternative interpretations becoming increasingly difficult to recognize.
+
+The system's own representations being mistaken for independent evidence.
+
+This connects knowledge representation to the politics of admissibility.
+
+
+alexanarch.org
++1
+12. Repeated conclusions can become settlements
+Central proposition: A conclusion can lose the visibility of its original inferential basis through repetition.
+
+The sequence is:
+
+Original evidence
+
+Initial inference
+
+Citation, teaching, summarization and repetition
+
+Settlement: conclusion received as established information
+
+The original inference may no longer be visible when subsequent systems encounter the conclusion.
+
+The archive applies this argument to scholarly institutions, knowledge graphs, search engines, AI-generated summaries and language models.
+
+Related work: Critique of Pure Inference. 
+
+Alexanarch
+
+13. Machine-mediated representations should themselves become objects of knowledge
+Central proposition: The representations produced by an AI system about an intellectual object are themselves observable intellectual events.
+
+This is the basis of Machine-Mediated Reception Studies (MMRS).
+
+Rather than treating an AI answer as a transparent description of a source, the approach investigates:
+
+What the machine says about the source.
+
+Which documents it retrieves.
+
+Which documents it omits.
+
+How it assigns authorship.
+
+Which conceptual distinctions it preserves.
+
+How it transforms the source's claims.
+
+Whether its representation changes over time.
+
+The machine's response becomes an object that can be captured, dated, compared and studied.
+
+This extends knowledge representation from the representation of objects to the representation of how other systems represent those objects.
+
+
+alexanarch.org
++1
+V. The archive's nine knowledge-representation subfields
+The Ask / By Programme index explicitly organizes Knowledge Representation and Reasoning into these nine areas:
+
+Subfield
+
+Principal question
+
+1. Ontologies
+
+What entities and categories can be represented?
+
+2. Knowledge graphs
+
+How are entities and their connections structured?
+
+3. Entity resolution
+
+When should different references be recognized as the same entity?
+
+4. Typed relations
+
+What kinds of relationships exist between entities?
+
+5. Semantic schemas
+
+What structures govern the representation of meaning?
+
+6. Formal vocabularies
+
+How are concepts and their permissible meanings specified?
+
+7. Machine-readable metadata
+
+How can intellectual objects be represented computationally?
+
+8. Provenance-aware knowledge representation
+
+How do origin, authorship and evidential history affect representation?
+
+9. Inference and verification
+
+Under what conditions can conclusions be derived and established?
+
+The Ask page provides separate prompts for each subfield, including contributes, against consensus, what it would cost and what it could gain.
+
+These are the archive's declared research categories, rather than nine independently established philosophical doctrines. 
+
+Alexanarch
++1
+
+VI. The central intellectual synthesis
+The arguments above can be brought together in six propositions:
+
+1. Representation is epistemically prior to inference. What a system can infer depends on what it has successfully represented.
+
+2. Distinctions are conditions of knowledge. Erasing a distinction can make a correct answer impossible, regardless of subsequent reasoning capacity.
+
+3. Provenance is epistemically consequential. The origin, authorship and status of information affect what can legitimately be inferred from it.
+
+4. Knowledge representation is political. Control over classification, discoverability, attribution and semantic infrastructure is a form of control over knowledge.
+
+5. Machine reception is itself knowledge-bearing material. What an AI system says about a work should be preserved as an inspectable event, not treated as an invisible intermediary.
+
+6. Inference must remain corrigible. A conclusion must retain its evidential grade and remain open to correction that can actually change the practices governed by it.
+
+The unifying thesis is:
+
+The sovereignty of knowledge requires sovereignty over the conditions of its intellectual existence.
+
+This is a synthesis of the archive's broader arguments, not a verbatim title of a single knowledge-representation paper.
+
+VII. Primary documents and research trail
+For following the arguments into their technical and philosophical development, these are the most relevant starting documents:
+
+The Big Typescript: TS 213 | Ludwig Wittgenstein, C. Grant Aue Luckhardt, Maximilian A. | First Edition
+ 
+1. Critique of Pure Inference
+
+The central philosophical treatment of representation, warrant, inference, epistemic standing and correction.
+
+ScholKG
+ 
+2. Logotic Programming
+
+The formal architecture of entities, typed relations, anchors, invariants and validation.
+
+Introduction to Knowledge Graphs | Graphlit Blog
+ 
+3. The Logotic Technique Catalogue
+
+Typed relationships, graph structures and the formalization of intellectual connections.
+
+Using Tropy to Track Duplicates | Tropy
+ 
+4. The Most Radical Arguments in Information Science
+
+The broader political economy of representation, semantic extraction and intellectual infrastructure.
+
+Illustration of abstract stream. Artificial intelligence. Big data, technology, AI, data transfer, data flow, large language model, generative AI, binary concept
+ 
+5. Critique of Pure Inference programme
+
+The relationship between formal logic, epistemology, machine reasoning and the historical settlement of conclusions.
+
+Scope note: The nine-subfield taxonomy comes directly from Alexanarch's Ask index. The thirteen arguments are an analytical reconstruction across its related documents and programmes. They should not be mistaken for thirteen verbatim entries in a single published KRR manifesto. The presentation above preserves that distinction and does not evaluate the arguments.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

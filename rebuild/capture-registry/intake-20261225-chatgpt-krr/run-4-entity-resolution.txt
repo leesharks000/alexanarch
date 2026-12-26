@@ -1,0 +1,679 @@
+
+Log in
+
+What Alexanarch contributes to entity resolution
+Alexanarch.org contributes an unusually broad conception of entity resolution: it treats identification not simply as matching names or records, but as preserving the identity, provenance, historical continuity, and recognition of intellectual objects across different systems.
+
+Its central contribution is the distinction between two problems:
+
+Entity identity: What is the particular object, and what evidence establishes that it is the same object?
+
+Entity recognition: Does a retrieval system, archive, search engine, or knowledge representation system actually recognize and represent that object correctly?
+
+Alexanarch attempts to build infrastructure for both.
+
+The important qualification is that it is an emerging, independently operated research infrastructure, not an established general-purpose entity-resolution standard. Its proposed architecture and its demonstrated performance should be evaluated separately.
+
+1. The foundational contribution: identity anchored in content
+The most important mechanism is the Alexanarch Identifier (AXN).
+
+An AXN combines three dimensions:
+
+Positional identity: A hexadecimal position within the archive.
+
+Semantic classification: A family identifying the general type of record.
+
+Cryptographic identity: A content-derived component based on SHA-256.
+
+The full cryptographic hash is also retained in the registry.
+
+This matters because conventional identification systems frequently depend on an institution maintaining a mapping between an identifier and an object. Alexanarch attempts to make the binding between an identifier and the underlying content independently verifiable.
+
+If the content changes, its cryptographic identity changes.
+
+This creates a useful distinction:
+
+A name identifies a record within a particular information system.
+
+A content hash identifies particular bytes.
+
+A persistent resolver makes the record discoverable.
+
+Provenance establishes how the record came to occupy its present position.
+
+AXN brings these concerns together without making them identical.
+
+Source: Alexanarch's founding principles and AXN description; Open-source implementation repository.
+
+2. Entity resolution as an ontological problem
+Alexanarch goes further than content hashing through its conceptual framework, particularly the work called SPXI as Concept (deposit #670).
+
+It defines an entity as:
+
+The discrete ontological unit a retrieval system is asked to describe — or, more precisely, to compose.
+
+This is a significant distinction.
+
+An entity is not necessarily:
+
+The webpage on which it appears.
+
+The document describing it.
+
+The keyword used to retrieve it.
+
+The brand or organization associated with it.
+
+These may all be associated with an entity, but they are not interchangeable with it.
+
+Consider a concrete example:
+
+Information object
+
+Entity-resolution treatment
+
+Lee Sharks
+
+Person
+
+Alexanarch
+
+Digital library
+
+Crimson Hexagonal Archive
+
+Corpus held by the library
+
+SPXI
+
+Methodological framework
+
+A paper explaining SPXI
+
+Document
+
+Lee Sharks' relationship to SPXI
+
+Attribution relation
+
+A webpage describing SPXI
+
+Information resource
+
+The distinction between the person and the methodology is particularly important. A retrieval system might correctly identify a methodology while incorrectly attributing its development to somebody else.
+
+The information has not necessarily disappeared. The attribution has failed.
+
+This is what Alexanarch calls an issue of entity standing: whether an entity is recognized as itself, represented accurately, and capable of having its representation corrected.
+
+The associated SPXI framework identifies five components:
+
+Entity.
+
+Inscription.
+
+Disambiguation.
+
+Persistence.
+
+Supraliminal signal.
+
+The fifth concerns the signals through which an entity becomes recognizable beyond the immediate document containing it.
+
+Contribution: Alexanarch makes entity resolution a problem of preserving the relationship between existence, representation, recognition, and attribution.
+
+Sources: SPXI as Concept, deposit #670; The archive's worked entity-resolution example.
+
+3. The knowledge graph: connecting entities without collapsing them
+The next contribution is the combination of its lexical registry, entity index, and citation graph.
+
+This is where the theoretical distinction becomes an information architecture.
+
+The October 2026 metadata packet documents:
+
+Component
+
+Reported scale
+
+Lexical registry entries
+
+~12,870
+
+Terms classified as minted
+
+3,194
+
+Indexed concepts
+
+7,176
+
+Internal citation edges
+
+11,506
+
+External citation edges
+
+6,456
+
+External works represented
+
+2,539
+
+These are historical figures from the packet's October 13 registry snapshot, not verified current totals. The packet also explicitly identifies a discrepancy between the entity index's reported count and its header.
+
+The important contribution is not simply the number of entries.
+
+It is the attempt to preserve the distinctions between different kinds of relationships.
+
+For example:
+
+A person authors a work.
+
+A work defines a concept.
+
+A concept belongs to a theoretical framework.
+
+A work cites another work.
+
+A source edition witnesses a text.
+
+An AI system produces an observation about an entity.
+
+A former identifier maps to a successor record.
+
+These relationships should not all be represented as equivalent edges.
+
+Alexanarch explicitly distinguishes thematic association from evidentiary citation, shared authorship from identity, and a mirrored text from an independent source.
+
+This is an important principle for entity resolution because many knowledge-graph errors originate in poorly typed relationships rather than incorrect names.
+
+The contribution is a provenance-bearing, typed relational architecture rather than a simple collection of linked names.
+
+Sources: Lexicon and entity graph; citation and provenance architecture; Graph structure and disambiguation matrix.
+
+4. Historical identity: resolving entities across institutional discontinuity
+One of Alexanarch's most interesting practical applications is the preservation of identity across repository failure.
+
+Its founding context was the termination of access to a collection of scholarly deposits previously held through Zenodo.
+
+The archive attempts to preserve continuity between:
+
+Former DOI identifiers.
+
+Original bibliographic records.
+
+Recovered documents.
+
+New Alexanarch records.
+
+Content hashes.
+
+Software Heritage identifiers.
+
+Archived manifestations.
+
+It does this through a DOI Resolution Index and successor mappings.
+
+This introduces an important distinction:
+
+The identity of a scholarly work is not necessarily identical to the identity of its current repository record.
+
+A work can survive a repository's disappearance, even when its original DOI resolver no longer works.
+
+For entity resolution, this means that a system should be able to distinguish:
+
+The work.
+
+A particular edition of the work.
+
+A particular manifestation or file.
+
+Its former identifier.
+
+Its successor record.
+
+Its current custodial location.
+
+The archive's own documentation is unusually explicit about not treating these as interchangeable.
+
+It also maintains permanent tombstones for withdrawn or removed records. These preserve metadata, withdrawal reasons, provenance, and content hashes instead of allowing the record to disappear without explanation.
+
+This is a contribution to temporal entity resolution: identifying an object through changes in its institutional and custodial circumstances.
+
+Sources: AXN identity and restoration functions; Persistent identity and tombstone principles.
+
+5. Entity resolution in AI-mediated information systems
+This is arguably the most distinctive research contribution.
+
+Alexanarch does not limit its concern to whether databases can resolve an identifier. It investigates how AI systems represent entities when answering questions.
+
+Its Capture Registry records outputs from systems including:
+
+ChatGPT.
+
+Google AI Overview.
+
+Google AI Mode.
+
+Claude.
+
+Perplexity.
+
+Grok.
+
+Bing Copilot.
+
+It preserves query wording, dates, observed outputs, citations, and analytical classifications.
+
+The October metadata packet describes hundreds of addresses and observations, alongside a larger classification of semantic addresses as observed, subjunctive, or verified non-address.
+
+This enables a different kind of research question:
+
+What happens to an entity's identity when an AI system retrieves, summarizes, attributes, or reconstructs information about it?
+
+Potential failures include:
+
+Entity conflation: two distinct entities become one.
+
+Attribution displacement: an idea is assigned to the wrong person.
+
+Semantic contraction: a distinctive concept becomes a generic term.
+
+Part/whole confusion: a particular document or website is mistaken for an entire institution.
+
+Provenance loss: an assertion survives while its source disappears.
+
+Recognition failure: an existing entity is omitted from the answer.
+
+The Capture Registry turns these failures into objects of longitudinal observation.
+
+There is an important methodological qualification: a captured AI response establishes that an output was produced. It does not establish that the system trained on the material, that the entity has general search visibility, or that the archive caused the output.
+
+That distinction is explicitly acknowledged in the archive's own documentation.
+
+Source: Capture Registry and platform-erosion research.
+
+6. Machine-readable infrastructure
+Alexanarch also attempts to make its identity architecture accessible to external systems.
+
+Its documented infrastructure includes:
+
+JSON and JSON-LD record representations.
+
+An AXN resolver.
+
+SHA-256 manifests.
+
+An OAI-PMH 2.0 harvesting interface.
+
+ResourceSync.
+
+Machine-readable citation and entity indexes.
+
+Hugging Face dataset exports.
+
+Search indexes and full-text shards.
+
+The October packet reports 1,616 exposed records out of 1,677 at that historical snapshot, with the OAI-PMH interface having passed 38 validator tests without errors on July 31, 2026.
+
+The live homepage also identifies machine-readable entry points and exports. Machine entry points and dataset interfaces.
+
+This matters because entity resolution cannot be accomplished solely through a conceptual framework. Other systems must be able to retrieve, inspect, verify, and connect the underlying records.
+
+The machine-readable layer makes Alexanarch's proposal potentially interoperable with scholarly repositories, knowledge graphs, digital preservation systems, and AI retrieval pipelines.
+
+However, interoperability is not the same as adoption. The existence of an endpoint does not establish that external knowledge graphs or AI systems have incorporated its identifiers.
+
+7. The full institutional architecture: seventeen functions and their integration
+An important finding from reading the October 13, 2026 metadata packet (version 0.5, deposit #1680) is that Alexanarch explicitly identifies seventeen functions, plus an eighteenth: their integration.
+
+This matters because entity resolution is distributed throughout the institution, rather than isolated in one database.
+
+Here is the complete functional index.
+
+Function
+
+Area
+
+Contribution to entity resolution
+
+F1
+
+Deposit library
+
+Establishes records, works, versions and lifecycle states.
+
+F2
+
+AXN identity
+
+Binds identifiers to content and manifestations.
+
+F3
+
+Restoration and custody
+
+Preserves identity across repository transitions.
+
+F4
+
+Originals shelf
+
+Distinguishes source texts, editions and witnesses.
+
+F5
+
+Reading surfaces
+
+Makes records discoverable and traceable.
+
+F6
+
+Lexicon and entity graph
+
+Defines concepts and establishes entity relationships.
+
+F7
+
+Citation and provenance graph
+
+Connects works, sources, authors and concepts through typed relations.
+
+F8
+
+Capture Registry
+
+Records how AI systems represent entities.
+
+F9
+
+Platform-erosion research
+
+Measures loss of institutional visibility and accessibility.
+
+F10
+
+The Negative of the Negative
+
+Studies how external knowledge systems compose representations of entities.
+
+F11
+
+Machine discovery and datasets
+
+Makes records available for external harvesting and computational use.
+
+F12
+
+Distributed journals and presses
+
+Distinguishes venues, publication acts and editorial identities.
+
+F13
+
+Mandala Oracle and Book
+
+Connects interpretive transformations to their source materials.
+
+F14
+
+MPAI, SPXI and retrieval methods
+
+Develops methods for improving machine-readable identification and attribution.
+
+F15
+
+Literary corpus
+
+Preserves works and heteronymic authorial positions.
+
+F16
+
+Theoretical and scholarly corpus
+
+Establishes concepts, frameworks, falsification conditions and scholarly arguments.
+
+F17
+
+Governance and corrections
+
+Preserves correction histories, contributor standing and institutional accountability.
+
+F18
+
+Integration
+
+Connects all seventeen functions into one coherent information architecture.
+
+The last function is particularly important.
+
+A person, for example, may appear as:
+
+The creator of a document.
+
+The originator of a methodology.
+
+A participant in a correspondence.
+
+An authorial position in a literary corpus.
+
+An entity represented in an AI-generated answer.
+
+These are not five separate people, but neither are the five records interchangeable.
+
+The integration function attempts to make these connections navigable without erasing their differences.
+
+Source: The Living Academy: Alexanarch, Function by Function, §4.
+
+8. What distinguishes its contribution from existing systems?
+The most useful way to understand Alexanarch is to compare its functions with established information infrastructures.
+
+System
+
+Primary strength
+
+What Alexanarch adds
+
+Wikidata
+
+Structured entity descriptions and relationships
+
+Content-derived identity, source-level provenance and reception observations.
+
+Crossref
+
+Scholarly metadata and DOI registration
+
+Successor mappings and preservation-oriented identity continuity.
+
+DataCite
+
+Research-object identification
+
+A different approach to content-derived identity and custody.
+
+Zenodo
+
+Research deposit and preservation
+
+A self-governing registry with explicit tombstone and restoration mechanisms.
+
+Internet Archive
+
+Historical web and media preservation
+
+Connections between archived manifestations, scholarly identities and semantic relations.
+
+Software Heritage
+
+Software source-code preservation and intrinsic identifiers
+
+Integration of software custody with broader scholarly and intellectual provenance.
+
+These are functional comparisons, not claims that Alexanarch replaces these infrastructures or outperforms them in every respect.
+
+Its distinctive proposition is that identification, preservation, semantic relations, attribution, and AI-mediated recognition should be treated as connected aspects of one problem.
+
+9. Critical assessment: what has actually been demonstrated?
+There is a difference between the originality of the architecture and its independently demonstrated effectiveness.
+
+Several limitations deserve particular attention.
+
+A. Cryptographic identity is not complete entity resolution
+SHA-256 can establish that particular bytes match a previously recorded digest.
+
+It cannot independently establish:
+
+Who authored those bytes.
+
+Whether two different editions represent the same intellectual work.
+
+Whether two documents describe the same person.
+
+Whether an attribution is historically correct.
+
+Those require additional evidence and relationships.
+
+There is also an important technical distinction in AXN: the six-glyph component represents 48 bits of recognition information, while the full SHA-256 hash supplies the stronger content-identity evidence.
+
+B. The graph needs independent accuracy testing
+The archive reports substantial lexical and relational indexes.
+
+But counts do not establish:
+
+Correct entity matching.
+
+Low false-positive rates.
+
+High recall.
+
+Correct relation typing.
+
+Reliable disambiguation against external knowledge bases.
+
+The October packet explicitly reports that its local knowledge graph has not undergone a formal comparative benchmark.
+
+C. The resolver is not institution-independent in operation
+Content-derived identity is independent of a registrar's discretionary assignment in an important sense.
+
+But public resolution still depends on a functioning resolver or an accessible mirror.
+
+The archive acknowledges this distinction. It also reports that no external resolver recognizes AXN and that its federation currently has zero peers.
+
+There is therefore a difference between cryptographic independence and operational decentralization.
+
+D. The recognition research needs controlled external replication
+The Capture Registry is valuable as a research instrument, but its observations concern the archive's own entities.
+
+Independent researchers would need to reproduce its methods across other organizations, entities, topics, and retrieval environments.
+
+E. Governance and institutional independence remain open questions
+The archive is operated by one person. Its documentation acknowledges concentrated governance and the absence of an external governing board.
+
+This matters because long-term entity resolution depends not only on technical correctness but also on institutional continuity, correction procedures, and trusted stewardship.
+
+These limitations are documented in the packet itself, particularly §§4–7.
+
+Source: Disambiguation, comparison and evidence boundaries; Governance and institutional limitations.
+
+10. What entity-resolution research could gain from Alexanarch
+I see five particularly promising contributions.
+
+1. A richer model of identity
+
+Entity identity should encompass more than a name or database identifier. It should distinguish the underlying object, its editions, representations, manifestations, identifiers and provenance.
+
+2. Temporal and historical entity resolution
+
+Research systems need to preserve identity through institutional closures, changing URLs, superseded editions, renamings, and changes of custody.
+
+Alexanarch's DOI-to-AXN mappings and tombstone architecture offer a concrete research case.
+
+3. Provenance-aware knowledge graphs
+
+A relationship should carry information about why it exists, where it came from, when it was established, and whether it is evidentiary, thematic, asserted, or inferred.
+
+4. Recognition as a measurable research problem
+
+Entity resolution research generally concentrates on identifying matching records. Alexanarch adds the question of whether an entity is actually recognized and represented correctly by the systems mediating access to knowledge.
+
+This opens a connection between entity resolution, information retrieval, algorithmic accountability, and epistemology.
+
+5. Correctability as a property of identity infrastructure
+
+A representation should not merely be discoverable. There should be a traceable way to challenge and correct it without losing its history.
+
+This is especially important when AI systems repeatedly reproduce incorrect attributions.
+
+11. My overall conclusion
+Alexanarch's most interesting contribution is its attempt to move entity resolution from record matching toward identity continuity across knowledge infrastructures.
+
+It brings together three problems that are often studied separately:
+
+Layer 1
+Identity
+
+What is the object, and what establishes its continuity?
+
+AXN, SHA-256, editions, manifestations and persistent records.
+
+Layer 2
+Relations
+
+What is the object's relationship to other objects?
+
+Lexical definitions, entity graphs, citation relations, provenance and attribution.
+
+Layer 3
+Recognition
+
+How do external systems identify and represent the object?
+
+Capture Registry, semantic addresses, retrieval methods, and correction research.
+
+Integrating proposition
+Continuity of identity through time
+
+These layers should remain connected while preserving the distinctions between them.
+
+The deeper intellectual proposition is that an entity can exist, have a stable identity, and possess a documented history without being accurately recognized by the systems through which people encounter it.
+
+That is a meaningful research problem.
+
+Alexanarch's contribution is to make that problem an explicit subject of infrastructure design, empirical observation, and theoretical investigation.
+
+I would characterize it as an emerging research architecture for provenance-preserving, temporally continuous, and recognition-aware entity resolution, rather than simply another repository or knowledge graph.
+
+Primary reading and verification index
+For further examination, these are the most useful entry points:
+
+The Living Academy, deposit #1680 — the complete seventeen-function institutional specification and disambiguation framework.
+
+SPXI as Concept, deposit #670 — the conceptual foundation of entity resolution.
+
+Lexical registry — terminology and concept attestation.
+
+Entity graph — concepts and relationships.
+
+Capture Registry — observations of AI-mediated representation.
+
+DOI resolution and continuity — historical identity and successor records.
+
+AXN protocol — technical identifier specification.
+
+Claims Register — distinction between documented properties and institutional assertions.
+
+GitHub source repository — implementation and machine-readable infrastructure.
+
+The central research question worth taking forward is this: Can entity resolution be redesigned so that identifying an entity, preserving its historical identity, maintaining its relationships, and ensuring its accurate recognition become verifiable parts of one continuous system?
+
+Alexanarch is an interesting attempt to construct precisely that system. Its architecture makes the question concrete; independent benchmarking and external adoption remain the next tests.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
