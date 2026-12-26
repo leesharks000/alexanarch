@@ -971,7 +971,7 @@ def main():
         page = re.sub(r'<p class="sub">The <a href="/records/\?id=3">Capture Registry</a> \(deposit #3\) records .*?</p>\n?', "", page, count=1, flags=re.S)
         last = sup.get("last_severed_count")
         cur = (f'<p id="cap-current" style="font-size:.9em;margin:8px 0 12px;padding:8px 10px;border-left:3px solid var(--teal)">'
-               f'<b>The canonical Capture Registry (EA-WG-CAPTURES-01, <a href="/records/?id=3">deposit #3</a>): version '
+               f'<b>The canonical Capture Registry (EA-WG-CAPTURES-01, <a href="/s/records/3/">deposit #3</a>): version '
                f'{html.escape(str(r.get("version") or ""))}, {html.escape(str(r.get("date") or ""))}; {len(entries)} addresses, {n_obs} observations.</b> '
                f'It records MACHINE-MEDIATED RECEPTION EVENTS across composition, retrieval, selection, aggregation and related computational '
                f'surfaces. Each record is a SEMANTIC ADDRESS; each dated encounter with it is an OBSERVATION with its own conditions, evidence '

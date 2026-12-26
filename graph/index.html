@@ -185,11 +185,11 @@ Promise.all([
       if(e.reference_count && e.reference_count > 0){
         phaseCFooter = '<div style="margin-top:8px;font-size:0.78em;color:var(--dim);border-top:1px dotted var(--border);padding-top:6px">'+
           '<strong style="color:var(--teal)">Referenced across '+e.reference_count+' deposits</strong>'+
-          (e.defined_in_deposit?' · <a href="/records/?id='+e.defined_in_deposit+'">defined in #'+e.defined_in_deposit+'</a>':'')+
+          (e.defined_in_deposit?' · <a href="/s/records/'+e.defined_in_deposit+'/">defined in #'+e.defined_in_deposit+'</a>':'')+
           '</div>';
       } else if(e.defined_in_deposit){
         phaseCFooter = '<div style="margin-top:8px;font-size:0.78em;color:var(--dim);border-top:1px dotted var(--border);padding-top:6px">'+
-          '<a href="/records/?id='+e.defined_in_deposit+'">defined in #'+e.defined_in_deposit+'</a></div>';
+          '<a href="/s/records/'+e.defined_in_deposit+'/">defined in #'+e.defined_in_deposit+'</a></div>';
       }
       // Wire-in (8.4): semantic-address overlay — when this entity is the
       // refers_to target of one or more canonical queries, show them with

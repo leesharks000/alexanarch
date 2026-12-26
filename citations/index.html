@@ -192,10 +192,10 @@ Promise.all([
     var slice = pool.slice(page*pageSize, (page+1)*pageSize);
     document.getElementById('edges').innerHTML = slice.map(function(g){
       var srcInfo = depositMap[g.src] || {};
-      var srcLink = srcInfo.issue_number ? '/records/?id='+srcInfo.issue_number : '/records/?id='+g.src;
+      var srcLink = '/s/records/'+g.src+'/';
       var rows = g.edges.map(function(e){
         var tgtInfo = depositMap[e.target_deposit] || {};
-        var tgtLink = tgtInfo.issue_number ? '/records/?id='+tgtInfo.issue_number : '/records/?id='+e.target_deposit;
+        var tgtLink = '/s/records/'+e.target_deposit+'/';
         var tgtTitle = tgtInfo.title ? ' — '+tgtInfo.title.substring(0, 50) : '';
         return '<div class="edge-row">'+
           '<span class="edge-via">'+(e.via||'')+'</span>'+

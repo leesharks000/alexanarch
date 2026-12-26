@@ -82,8 +82,8 @@ Promise.all([
   // Also map deposit titles and AXNs to record links
   var recordLinks={};
   deps.forEach(function(d){
-    recordLinks[d.title]='/records/?id='+d.issue_number;
-    recordLinks[d.axn]='/records/?id='+d.issue_number;
+    recordLinks[d.title]='/s/records/'+d.deposit_number+'/';
+    recordLinks[d.axn]='/s/records/'+d.deposit_number+'/';
   });
   
   // Sort entity names by length descending so longer matches take priority
@@ -180,13 +180,13 @@ Promise.all([
       
       return '<div style="margin-bottom:32px">'+
         '<div class="axn-badge">'+d.axn+'</div>'+
-        '<h1 style="font-size:1.3em;margin-bottom:4px"><a href="/records/?id='+d.issue_number+'" style="color:var(--accent)">'+d.title+'</a></h1>'+
+        '<h1 style="font-size:1.3em;margin-bottom:4px"><a href="/s/records/'+d.deposit_number+'/" style="color:var(--accent)">'+d.title+'</a></h1>'+
         '<div class="meta">'+d.creator+' · '+d.date+' · '+d.content_type+'</div>'+
         '<div class="article">'+articleHtml+'</div>'+
         (concepts.length?'<div class="defines"><strong style="color:var(--teal)">Defines:</strong> '+conceptLinks+'</div>':'')+
         refConceptsHtml +
         refTotalHtml +
-        '<div style="margin-top:8px;font-size:0.82em"><a href="/records/?id='+d.issue_number+'">Full record →</a></div>'+
+        '<div style="margin-top:8px;font-size:0.82em"><a href="/s/records/'+d.deposit_number+'/">Full record →</a></div>'+
         '</div>';
     }).join('');
   }

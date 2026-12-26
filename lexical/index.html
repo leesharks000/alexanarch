@@ -235,7 +235,7 @@ Promise.all([
     var slice = pool.slice(page*pageSize, (page+1)*pageSize);
     document.getElementById('terms').innerHTML = slice.map(function(t){
       var dn = t.defined_in_deposit;
-      var dnLink = dn ? '<a href="/records/?id='+dn+'">#'+dn+'</a>' : '';
+      var dnLink = dn ? '<a href="/s/records/'+dn+'/">#'+dn+'</a>' : '';
       var title = t.defined_in_title ? ' · '+t.defined_in_title.substring(0, 60) : '';
       var ovRow = overlay[t.term];
       var engBadge = renderEngagementBadge(ovRow);
