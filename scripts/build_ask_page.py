@@ -285,6 +285,21 @@ def build():
         tk = key[:-1] + '_templates'
         body = ''.join(row(cap(n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q[tk], L[tk])]) for n in Q[key])
         sec.append(f'<section id="{key}"><h2>{title}</h2>{body}</section>')
+    # 2026-12-25 23:19 (Lee Sharks): "an /ask section for the socratic abstracts - truth justice beauty piety etc. multiple forms. what does it
+    # say, in what ways is it a practice of X, etc, and perhaps for legacies - How does the corpus at Alexanarch carry, advance, or contest the
+    # legacy of Sappho / Marx / Socrates / Whitman / etc". His strings are the first templates, so his runs' buttons open seated addresses.
+    if Q.get('abstracts'):
+        def alab(a_):
+            extra = f' <span class="n">{E(a_["gk"])}{(" · " + E(a_["locus"])) if a_.get("locus") else ""}</span>'
+            return a_['name'], extra
+        ab_rows = ''
+        for a_ in Q['abstracts']:
+            nm, extra = alab(a_)
+            ab_rows += row(cap(nm), [ask_link(fill(t, name=nm), lt) for t, lt in zip(Q['abstract_templates'], L['abstract_templates'])]).replace('</span><span class="bs">', extra + '</span><span class="bs">', 1)
+        sec.append('<section id="abstracts"><h2>The abstracts: truth, justice, beauty, piety</h2><p class="n">The Socratic questions asked of the corpus as a whole, each in several forms: what the corpus says about it, in what ways the corpus is a practice of it, in what ways it bears witness to it, and what it is as the corpus understands it, with where the corpus falls short. The Greek and the dialogue that asks the question are given beside each; they do not enter the query.</p>' + ab_rows + '</section>')
+    if Q.get('legacies'):
+        lg_rows = ''.join(row(cap(n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q['legacy_templates'], L['legacy_templates'])]) for n in Q['legacies'])
+        sec.append('<section id="legacies"><h2>Legacies</h2><p class="n">How the corpus carries, advances or contests the legacy of a figure it works on, and what it receives from them.</p>' + lg_rows + '</section>')
     PERTURB = ('<div class="roll pert" hidden><button type="button" class="rb" data-roll="perturb">Perturb a query from this section</button>'
                '<p class="rq"></p><a class="q b ra" hidden target="_blank" rel="noopener" href="#">Ask ChatGPT</a></div>')
     for i, x in enumerate(sec):
@@ -300,7 +315,7 @@ def build():
     sec_asked = (f'<section id="asked"><h2>Asked before <span class="c">{len(asked)} archive-level addresses</span></h2>'
                  f'<p class="n">Each was asked as written and its composition is seated. The link reopens the query; "capture" opens what came back.</p><ul class="asked">{ab}</ul>{more}</section>')
 
-    n_q = sum(len(Q['timescales']['templates']) * len(Q['timescales']['windows']) for _ in [0]) + len(Q['whole']) + len(Q['valuation_scopes']) * len(Q['valuation_templates']) + len(Q['tools']) * len(Q['tool_templates']) + sum(len(g['items']) for g in Q.get('literary_groups', [])) * len(Q.get('literary_templates', [])) + len(Q['mantle_items']) * len(Q['mantle_templates']) + len(Q['cast']) + len(Q['heteronyms']) * len(Q['heteronym_templates']) + N_HEX + sum(len(Q['discipline_templates']) + len(d['subs']) * len(Q['subdiscipline_templates']) for d in Q['disciplines']) + sum(len(Q[k]) * len(Q[k[:-1] + '_templates']) for k in ('works', 'programmes', 'themes', 'practices')) + sum(len(g['prompts']) for g in Q.get('weird', {}).get('groups', []))
+    n_q = sum(len(Q['timescales']['templates']) * len(Q['timescales']['windows']) for _ in [0]) + len(Q['whole']) + len(Q['valuation_scopes']) * len(Q['valuation_templates']) + len(Q['tools']) * len(Q['tool_templates']) + sum(len(g['items']) for g in Q.get('literary_groups', [])) * len(Q.get('literary_templates', [])) + len(Q['mantle_items']) * len(Q['mantle_templates']) + len(Q['cast']) + len(Q['heteronyms']) * len(Q['heteronym_templates']) + N_HEX + sum(len(Q['discipline_templates']) + len(d['subs']) * len(Q['subdiscipline_templates']) for d in Q['disciplines']) + sum(len(Q[k]) * len(Q[k[:-1] + '_templates']) for k in ('works', 'programmes', 'themes', 'practices')) + sum(len(g['prompts']) for g in Q.get('weird', {}).get('groups', [])) + len(Q.get('abstracts', [])) * len(Q.get('abstract_templates', [])) + len(Q.get('legacies', [])) * len(Q.get('legacy_templates', []))
     first = min(e['date'] for e in ENTS)
     stats = (f'<div class="stats"><div><b>{n_q:,}</b>queries on this page</div><div><b>{n_addr:,}</b>addresses seated since {first}</div>'
              f'<div><b>{n_obs:,}</b>observations</div><div><b>{len(arch):,}</b>archive-level addresses</div>'
@@ -447,6 +462,7 @@ else{{st.textContent="Not sent: "+(x[1].error||"error")+".";dl(o)}}}}).catch(fun
 
 GROUPS = [('Start here', ['own', 'outlines']),
           ('Read the archive', ['time', 'whole', 'works', 'literary', 'heteronyms', 'rooms']),
+          ('Ask after the abstracts', ['abstracts', 'legacies']),
           ('Evaluate', ['valuation', 'mantles']),
           ('By field', ['disciplines', 'programmes', 'themes', 'practices', 'institutions']),
           ('Use the tools', ['tools']),
@@ -454,7 +470,7 @@ GROUPS = [('Start here', ['own', 'outlines']),
           ('The record', ['accrue', 'asked', 'submit'])]
 TOCNAME = {'own': 'Your own question', 'outlines': 'From an outline', 'time': 'Over time', 'whole': 'As a whole', 'valuation': 'Valuation', 'tools': 'Protocols &amp; methods', 'literary': 'Sites as literary works', 'mantles': 'Mantle-bearing', 'heteronyms': 'Heteronyms',
            'rooms': 'The Crimson Hexagon', 'disciplines': 'Disciplines', 'works': 'Core works', 'programmes': 'Programmes', 'themes': 'Themes', 'practices': 'Practices',
-           'institutions': 'Journals &amp; institutions', 'weird': 'Weird-ass prompts', 'accrue': 'What accrues', 'asked': 'Asked before', 'submit': 'Submit a transcript'}
+           'institutions': 'Journals &amp; institutions', 'abstracts': 'The abstracts', 'legacies': 'Legacies', 'weird': 'Weird-ass prompts', 'accrue': 'What accrues', 'asked': 'Asked before', 'submit': 'Submit a transcript'}
 UNFOLDED = {'own', 'outlines'}
 ORG_CSS = ('#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border);padding:.35em 0;margin:0 0 .6em;display:flex;align-items:center;justify-content:space-between;gap:.6em;flex-wrap:wrap}'
            '#bar .sw{margin:0} #bar a.top{font-size:.8em;color:var(--accent);text-decoration:none}'
