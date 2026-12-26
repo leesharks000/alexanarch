@@ -1409,6 +1409,54 @@ def playback_html(d, registry=None):
                'r.onclick=function(e){if(!a.duration){a.play();return}var x=r.getBoundingClientRect();a.currentTime=a.duration*Math.max(0,Math.min(1,(e.clientX-x.left)/x.width))}})})();</script>')
     return "".join(out)
 
+
+# WORK SERIES (2026-12-25, operator 21:22: "adopted" — the Endogenous Sophon and Meaning Feudalism memberships). A record's
+# registry entry may carry work_series {id, name, role}: membership in a series of works the operator has ruled, apart from
+# version_series_id (a version chain) and a text's own front-matter series. Rendered as a block listing the series'
+# members by role, and as a CreativeWorkSeries in the record's JSON-LD isPartOf.
+WORK_SERIES_ROLES = {
+    "EA-SEI-ENDOGENOUS-SOPHON": [("core", "The manifesto and its June companions"), ("family", "The classifier-foreclosure family"),
+                                 ("battery", "The collider battery"), ("extension", "Later extensions")],
+    "EA-SEM-MEANING-FEUDALISM": [("installment", "Installments"), ("panel", "The security-law panel")],
+}
+
+
+def _add_work_series(ld, d):
+    ws = d.get("work_series") or {}
+    if not ws.get("id"):
+        return
+    item = {"@type": "CreativeWorkSeries", "name": ws.get("name") or ws["id"], "identifier": ws["id"]}
+    cur = ld.get("isPartOf")
+    cur = [] if cur is None else (cur if isinstance(cur, list) else [cur])
+    if not any(isinstance(c, dict) and c.get("identifier") == ws["id"] for c in cur):
+        cur.append(item)
+    ld["isPartOf"] = cur
+
+
+def _work_series_html(d, registry, esc):
+    ws = d.get("work_series") or {}
+    if not ws.get("id") or not registry:
+        return ""
+    dn = d.get("deposit_number")
+    mem = sorted((x for x in registry.get("deposits", []) if (x.get("work_series") or {}).get("id") == ws["id"]),
+                 key=lambda x: x.get("deposit_number", 0))
+    groups = []
+    for role, label in WORK_SERIES_ROLES.get(ws["id"], [(None, "Members")]):
+        rows = [x for x in mem if role is None or (x.get("work_series") or {}).get("role") == role]
+        if not rows:
+            continue
+        li = []
+        for x in rows:
+            n = x.get("deposit_number"); t = esc(str(x.get("title") or "")[:140])
+            tail = ' <span style="color:#999;font-size:.85em">(superseded)</span>' if x.get("status") == "SUPERSEDED" else ""
+            li.append(f'<li style="font-weight:500">● #{n} {t}{tail} <span style="color:#777;font-weight:normal">← this deposit</span></li>' if n == dn
+                      else f'<li>○ <a href="/s/records/{n}/">#{n}</a> {t}{tail}</li>')
+        groups.append(f'<div style="margin:.4rem 0 .1rem;font-size:.85em;color:#555">{esc(label)}</div>'
+                      f'<ul style="list-style:none;padding-left:0;font-size:.9em;line-height:1.7;margin:0">' + "".join(li) + "</ul>")
+    return (f'<h2 id="work-series">Part of a series: {esc(ws.get("name") or ws["id"])}</h2>'
+            f'<p class="subtle" style="color:#777;font-size:.85em;margin-bottom:6px">Series: <code style="font-family:var(--mono);font-size:.85em">{esc(ws["id"])}</code> · {len(mem)} works</p>'
+            + "".join(groups))
+
 def regenerate_static_page(d, eidx, registry=None):
     _kernel_html = ''
     """Regenerate the static HTML page for a deposit with full enrichment.
@@ -1690,6 +1738,7 @@ def regenerate_static_page(d, eidx, registry=None):
         _ld["author"] = {"@type": "Person", "name": d['creator'], "url": _hets[0][1]}
     if _acct:
         _ld["accountablePerson"] = {"@type": "Person", "name": "Lee Sharks", "identifier": f"https://orcid.org/{_SHARKS_ORCID}"}
+    _add_work_series(_ld, d)
     jsonld = json.dumps(_ld, ensure_ascii=False)
     
     # Read full text
@@ -1819,6 +1868,7 @@ def regenerate_static_page(d, eidx, registry=None):
                     {"@type": "PublicationIssue", "name": str(_fm['series'])},
                 ]
                 _ld["identifier"] = [d['axn'], str(_fm['series'])]
+            _add_work_series(_ld, d)
             jsonld = json.dumps(_ld, ensure_ascii=False)
             # W13 TIER 1 (MANUS word 2026-08-04): display-level unglue for the
             # collapsed-formatting class (580 records, capture-pipeline origin).
@@ -2162,6 +2212,7 @@ def regenerate_static_page(d, eidx, registry=None):
     # Version chain blocks (banner for superseded/draft, history list for series)
     version_banner = ''
     version_history = ''
+    work_series_html = _work_series_html(d, registry, esc)
     status = d.get('status', 'ACTIVE')
     version = d.get('version', '')
     series_id = d.get('version_series_id')
@@ -2689,6 +2740,7 @@ def regenerate_static_page(d, eidx, registry=None):
 {forward_html}
 {external_metadata_html}
 {version_history}
+{work_series_html}
 {mods_html}
 {traversal_html}
 <script data-goatcounter="https://alexanarch.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
