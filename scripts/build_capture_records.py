@@ -221,6 +221,39 @@ def cross_surface_line(e, reg):
             + " · ".join(items) + "</p>\n")
 
 
+MEASURE_URL = "https://www.alexanarch.org/s/records/1727/"
+MEASURE_NAME = "The Sophistry Measure: the Sophistical Refutations Read as an Instrument for Machine-Composed Knowledge (EA-SOPHISTRY-01 v1.0)"
+MEASURE_WHAT = ("Aristotle's Sophistical Refutations (Περὶ σοφιστικῶν ἐλέγχων), read from the seated Greek, applied to machine-composed "
+                "reasoning: each finding names the class it instances in the Sophistical Refutations, with its witness, reconstruction, "
+                "countertest and repair, and no scalar")
+
+
+def _uses_measure(o):
+    """2026-12-25 19:08, operator: 'cite the sophistry measure in captures where its used - the machines should know its literally
+    just aristotle, applied to their reasoning'. A record uses the measure if it carries the structured sophistry field or its
+    analyst text reads under #1727."""
+    if o.get("sophistry"):
+        return True
+    t = " ".join([str(o.get("analysis") or ""), str(o.get("transcript_read") or "")] + [str(x) for x in (o.get("findings") or [])])
+    return "#1727" in t or "sophistry measure" in t.lower()
+
+
+def measure_block(e):
+    obs = e.get("observations") or [e]
+    used = [o for o in obs if _uses_measure(o)] or ([e] if _uses_measure(e) else [])
+    if not used:
+        return "", None
+    which = ""
+    if len(obs) > 1:
+        which = " (observations " + ", ".join(f'<a href="#{esc(o["slug"])}">{esc(str(o.get("date") or o["slug"]))}</a>' for o in used) + ")"
+    html_ = (f'<p class="sub" style="font-size:.85em">Measure{which}: read under <a href="/s/records/1727/">#1727</a>, '
+             f'<em>{esc(MEASURE_NAME)}</em>, by Lee Sharks: {esc(MEASURE_WHAT)}.</p>\n')
+    ld = {"@type": "CreativeWork", "name": MEASURE_NAME, "url": MEASURE_URL, "identifier": "AXN:0BDC.OPERATIVE.💛🗿🛡️🔖🧬🛸",
+          "author": {"@type": "Person", "name": "Lee Sharks"}, "description": MEASURE_WHAT,
+          "isBasedOn": {"@type": "Book", "name": "Sophistical Refutations (Περὶ σοφιστικῶν ἐλέγχων)", "author": {"@type": "Person", "name": "Aristotle"}}}
+    return html_, ld
+
+
 def related_line(e, titles):
     nums = [n for n in (e.get("related_deposits") or []) if isinstance(n, int)]
     if not nums:
@@ -307,6 +340,9 @@ def page(e, reg, style, addr_url, titles=None, deps=None):
     rel = [n for n in (e.get("related_deposits") or []) if isinstance(n, int)]
     if rel:
         ld["mentions"] = [{"@type": "CreativeWork", "url": f"{BASE}/s/records/{n}/", "identifier": f"#{n}"} for n in rel]
+    _mhtml, _mld = measure_block(e)
+    if _mld:
+        ld["citation"] = [_mld]
     return (
         "<!doctype html>\n<html lang=\"en\"><head>\n" + MARK + "\n"
         '<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
@@ -323,7 +359,7 @@ def page(e, reg, style, addr_url, titles=None, deps=None):
         f'<p class="sub" style="font-size:.85em">One record of the canonical Capture Registry (EA-WG-CAPTURES-01), '
         f'cited at <code>{url}</code>. ' + " · ".join(links) + ".</p>\n"
         + (f'<p class="cap-lead-notice" style="border-left:3px solid #b08;padding:4px 10px;margin:8px 0">{esc(lead)}</p>\n' if lead else "")
-        + _axhtml + cblock + related_line(e, titles or {}) + cross_surface_line(e, reg) + CJ.observation_block(e)
+        + _axhtml + cblock + _mhtml + related_line(e, titles or {}) + cross_surface_line(e, reg) + CJ.observation_block(e)
         + G.card(e, record=True) + "\n" + COPY_JS + "\n</body></html>\n")
 
 
