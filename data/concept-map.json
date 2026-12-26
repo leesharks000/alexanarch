@@ -3,17 +3,17 @@
   "name": "Concept Map — work-level identity and current-version resolution",
   "description": "Restores the concept-identifier function lost with the terminated Zenodo account. Alexanarch mints a fresh hex per deposit, so every version of a work is an independent object with no link to its siblings; a reader arriving at an old version cannot learn that a newer one exists. Each concept here names a work and points at its current version. Programme families — distinct works sharing an identifier — are listed separately and carry no version pointer, because conflating the two would resolve one work to another. Every family records the basis on which it was detected so any confidence tier can be discarded independently.",
   "generated_by": "scripts/build_concept_map.py",
-  "generated_at": "2026-12-26T04:41:43Z",
+  "generated_at": "2026-12-26T05:59:01Z",
   "totals": {
-    "deposits": 1869,
-    "concepts": 118,
-    "deposits_in_concepts": 291,
-    "singletons": 1578,
+    "deposits": 1870,
+    "concepts": 119,
+    "deposits_in_concepts": 293,
+    "singletons": 1577,
     "needs_review": 15,
     "program_families": 57
   },
   "basis_counts": {
-    "version/declared": 56,
+    "version/declared": 57,
     "version/implicit": 40,
     "version/explicit": 8,
     "version/superseded": 2,
@@ -2254,6 +2254,49 @@
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/1867/"
+        }
+      ]
+    },
+    {
+      "concept_id": "series-the-hypocrisy-measure",
+      "concept_url": "https://www.alexanarch.org/s/concept/series-the-hypocrisy-measure/",
+      "title_base": "the hypocrisy measure the truth of the proposition and the falsehood of the witness an instrument for normative appearance and operative fidelity from the sophistical refutations to the qur an",
+      "basis": "version/declared",
+      "version_series_id": "SERIES-THE-HYPOCRISY-MEASURE",
+      "root_axn_hex": "0EAA",
+      "ea_identifiers": [
+        "EA-HYPOCRISY-01"
+      ],
+      "member_count": 2,
+      "needs_review": false,
+      "current": {
+        "deposit_number": 1870,
+        "axn": "AXN:0EAF.OPERATIVE.🟠🗿□🔼📖⏹️",
+        "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.8)",
+        "date": "2026-12-26",
+        "version": "0.8",
+        "record_url": "https://www.alexanarch.org/s/records/1870/"
+      },
+      "versions": [
+        {
+          "deposit_number": 1869,
+          "axn": "AXN:0EAA.OPERATIVE.🌸🌀🫵▽🌒❄️",
+          "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.6)",
+          "date": "2026-12-25",
+          "version": "0.6",
+          "superseded_marker": true,
+          "is_current": false,
+          "record_url": "https://www.alexanarch.org/s/records/1869/"
+        },
+        {
+          "deposit_number": 1870,
+          "axn": "AXN:0EAF.OPERATIVE.🟠🗿□🔼📖⏹️",
+          "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sophistical Refutations to the Qur’an (EA-HYPOCRISY-01 v0.8)",
+          "date": "2026-12-26",
+          "version": "0.8",
+          "superseded_marker": false,
+          "is_current": true,
+          "record_url": "https://www.alexanarch.org/s/records/1870/"
         }
       ]
     },

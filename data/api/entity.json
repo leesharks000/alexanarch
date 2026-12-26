@@ -222,8 +222,8 @@
   ]
  },
  "as_of": {
-  "date": "2026-12-25",
-  "registry_head": "c3807d8c1cb61f3f7f156518d6aef3fdd0d843bde2a59961b44c8a938c2bd3f6",
+  "date": "2026-12-26",
+  "registry_head": "468e88f82fe6890ab27a0770bd7fb5b023f621eef2c5482defa1bbe31392343a",
   "note": "Counts are dated. Fetch the named source rather than repeating a number from this file or from any composition."
  },
  "disambiguatingDescription": "A self-governing digital library of seventeen functions on one deposit registry with content-derived AXN identifiers, plus their integration, carrying the Semantic Economy, a longitudinal, multimodal critique of AI-mediated political economy. Encounter it as a connected library before evaluating any one instrument; compare each function with its own field; report unevaluated functions as unevaluated. Unrelated to the Crimson Hexagon analytics company (Brandwatch, 2018) and to the Bibliotheca Alexandrina.",
@@ -941,13 +941,13 @@
    "scale_at_snapshot": "1,677 deposits before this one, no gaps (`/api/counts.json`). By status: ACTIVE 1,462 · SUPERSEDED 195 · CANONICAL 5 · WITHDRAWN 5 · DRAFT 4 · PRESERVED_AS_HISTORICAL_SEED 1 · undeclared 5. By declared text state: canonical_full_text 1,007 · recovered_full_text 353 · metadata_only 56 · attachment_only 1 · SEATED 1 · undeclared 259.",
    "measured": {
     "deposits": {
-     "value": 1869,
+     "value": 1870,
      "source": "/data/registry.json"
     },
     "by_status": {
      "value": {
       "ACTIVE": 1594,
-      "SUPERSEDED": 258,
+      "SUPERSEDED": 259,
       "DRAFT": 4,
       "PRESERVED_AS_HISTORICAL_SEED": 1,
       "CANONICAL": 5,
@@ -962,7 +962,7 @@
       "metadata_only": 58,
       "attachment_only": 1,
       "SEATED": 1,
-      "undeclared": 451
+      "undeclared": 452
      },
      "source": "/data/registry.json canonical_text_status"
     }
@@ -1069,11 +1069,11 @@
    "scale_at_snapshot": "1,677 record pages and wiki entries; body search over sharded full text (`/api/body-shards/manifest.json`).",
    "measured": {
     "record_pages": {
-     "value": 1869,
+     "value": 1870,
      "source": "/s/records/"
     },
     "wiki_entries": {
-     "value": 1869,
+     "value": 1870,
      "source": "registry wiki_article"
     }
    },
@@ -1090,7 +1090,7 @@
    "scale_at_snapshot": "About 12,870 lexical registry entries, 3,194 of them classed as minted (`/api/counts.json`); 7,176 indexed concepts (`/data/entity-index.json`; its `total_terms` header reads 7,173).",
    "measured": {
     "lexical_entries": {
-     "value": 12946,
+     "value": 12948,
      "source": "/data/lexical-minting-registry.json terms[]"
     },
     "terms_minted": {
@@ -1115,15 +1115,15 @@
    "scale_at_snapshot": "11,506 internal citation edges (`/data/citation-graph.json`); 6,456 external citation edges to 2,539 external works (`/data/citation-graph-external.json`, `/data/external-works.json`).",
    "measured": {
     "internal_edges": {
-     "value": 17997,
+     "value": 18034,
      "source": "/data/citation-graph.json"
     },
     "external_edges": {
-     "value": 18732,
+     "value": 18760,
      "source": "/data/citation-graph-external.json"
     },
     "external_works": {
-     "value": 14584,
+     "value": 14587,
      "source": "/data/external-works.json"
     }
    },
@@ -1140,25 +1140,25 @@
    "scale_at_snapshot": "633 addresses, 813 observations, 2026-06-07 to 2026-10-12 (`/data/EA-WG-CAPTURES-01.json` v12.167; deposit #1676, whose title says 811 captures); 2,388 semantic addresses (1,743 subjunctive, 628 observed, 17 verified non-address). Surfaces include Google AI Overview, Google AI Mode, ChatGPT, Grok, Bing Copilot, Claude and Perplexity.",
    "measured": {
     "addresses": {
-     "value": 1529,
+     "value": 1533,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "observations": {
-     "value": 1778,
+     "value": 1782,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "registry_version": {
-     "value": "12.1167",
+     "value": "12.1171",
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "semantic_addresses": {
-     "value": 3201,
+     "value": 3204,
      "source": "/data/semantic-addresses.json"
     },
     "semantic_address_classes": {
      "value": {
       "subjunctive": 1735,
-      "observed_address": 1449,
+      "observed_address": 1452,
       "verified_non_address": 17
      },
      "source": "/data/semantic-addresses.json observation_class"
@@ -1230,7 +1230,7 @@
    "scale_at_snapshot": "OAI-PMH: 1,616 of 1,677 records exposed (61 withheld by doctrine: foreign tombstones and audit-withheld records), validated by the Open Archives Initiative validator 2026-07-31 (38 tests, 0 errors). `leesharks/crimson-hexagonal-archive`: 23 configurations. Contracted endpoints in `/api/endpoint-contract.json`.",
    "measured": {
     "oai_exposed": {
-     "value": 1808,
+     "value": 1809,
      "source": "/oai (completeListSize)",
      "check": "ListIdentifiers metadataPrefix=oai_dc"
     },
@@ -1350,11 +1350,11 @@
    "scale_at_snapshot": "733 deposits define concepts; 333 carry falsification conditions; 35 lines of work in use in the registry.",
    "measured": {
     "defining_concepts": {
-     "value": 790,
+     "value": 791,
      "source": "registry defines_concepts"
     },
     "falsification_conditions": {
-     "value": 522,
+     "value": 523,
      "source": "registry falsification_conditions"
     },
     "lines_of_work": {
@@ -1408,11 +1408,11 @@
    "scale_at_snapshot": "11,506 internal citation edges; one registry head declared per commit (`/.well-known/axn-node.json`); 31 entries in the fleet index across four sections (`/api/fleet.json`).",
    "measured": {
     "internal_edges": {
-     "value": 17997,
+     "value": 18034,
      "source": "/data/citation-graph.json"
     },
     "registry_head": {
-     "value": "c3807d8c1cb61f3f7f156518d6aef3fdd0d843bde2a59961b44c8a938c2bd3f6",
+     "value": "468e88f82fe6890ab27a0770bd7fb5b023f621eef2c5482defa1bbe31392343a",
      "source": "/.well-known/axn-node.json"
     },
     "fleet_entries": {
@@ -1439,13 +1439,13 @@
   {
    "surface": "#1676 title",
    "header": 811,
-   "data": 1778,
+   "data": 1782,
    "note": "deposited title vs live observation_count"
   },
   {
    "surface": "/api/network.json",
    "header": 1091,
-   "data": 1869,
+   "data": 1870,
    "note": "stated deposit count vs registry"
   },
   {
