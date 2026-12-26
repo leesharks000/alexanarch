@@ -17,6 +17,7 @@ a{color:var(--accent);text-decoration:none}a:hover{color:var(--accent2);text-dec
 .tagline{font-size:1.05em;color:var(--dim);font-weight:300;margin-bottom:30px}
 p{margin-bottom:14px;font-size:0.92em;color:#444;line-height:1.7}
 .footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}
+table{border-collapse:collapse;width:100%;margin:0 0 14px;font-size:.86em}th,td{border:1px solid var(--border);padding:6px 8px;text-align:left;vertical-align:top;color:#444}th{font-weight:500;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -24,13 +25,24 @@ p{margin-bottom:14px;font-size:0.92em;color:#444;line-height:1.7}
 <h1><a href="/">Alexanarch</a></h1>
 <div class="tagline">The self-governing library.</div>
 <h2>Removals · 20 December 2026</h2>
+<p>Accurate attribution of published work is not, as attribution, a wrong. Citing, naming, discussing and criticizing publicly available work are the ordinary operations of research; they assert no collaboration, endorsement or association. Nothing removed here is evidence that they are unlawful.</p>
 <p>These materials were removed under protest, in response to a notice that raised the prospect of legal action. I made these removals under that pressure, not by agreement.</p>
 <p>I do not concede that wholesale removal was legally required, that the original publications were unauthorized, or that valid Creative Commons licenses were revoked. Removal is undertaken to end the association and dispute, without admission of liability and with all rights reserved.</p>
 <p>I especially do not concede that another party has authority over my own publications, or over how my own works attribute the work of others.</p>
+<p>Removal is not adjudication. No claim in the notice has been tested, and complying with a demand to avoid the cost of contesting it does not establish the demand. The notice is private correspondence and is not published; what it asked for is stated below, in my words. Its absence from this page is a limit on the record, not evidence of anything in it.</p>
 <p>— Lee Sharks</p>
 <h2>Scope of the removals</h2>
 <p>The removals went beyond contributed materials. The notice disputed the continued association of four works of mine with the complainant, #1094, #1409, #1527 and #1528, and asked that they be deleted from my ORCID record. These are works of my own authorship that included attribution of, or reference to, her work. I do not concede that the complainant has authority over them, and I did not remove them. I revised them, and the active published versions of my other works that mentioned her, to take out ordinary scholarly attribution and references to her publicly available work. The removal of attribution was not required. I carried the scrub through to every mention so that the contact would end.</p>
 <p>The four works named in the notice are listed below. Each remains available in its revised version. Each now carries a new AXN, derived from its revised text; its record keeps the earlier AXN and content hash as prior forms. They are listed so that the scope of the intervention stays on the record: the removal of an attribution should not erase the fact that it was removed.</p>
+<table>
+<tr><th>What was done</th><th>What remains in public</th></tr>
+<tr><td>Two contributed works withdrawn (#1539, #1568)</td><td>Tombstones: identifier, original AXN, title</td></tr>
+<tr><td>Seven reception captures withdrawn</td><td>Tombstones: identifiers</td></tr>
+<tr><td>Four works of mine named in the notice, which asked that they be deleted from my ORCID record: revised, not removed</td><td>The revised works; each record keeps its earlier AXNs and content hashes</td></tr>
+<tr><td>Attribution of her publicly available work removed from those works and from others not named in the notice; not required</td><td>The fact of the removal, on this page</td></tr>
+<tr><td>Twelve files removed from the public git history</td><td>The <a href="/data/custody/withdraw-20261223-ledger.json">ledger</a>, mapping every rewritten commit to its current ID</td></tr>
+<tr><td>The complete original history, kept privately</td><td>Its <a href="/data/custody/premigration-20261223.json">manifest</a>: the bundle’s SHA-256, the ref listing’s SHA-256, the original head of main</td></tr>
+</table>
 <h2>Withdrawn works</h2>
 <p style="font-size:.9em">Kept as tombstones with their identifiers (the original AXN shown); each tombstone carries the original title, for bibliographic identification. Attribution and content are not kept in public.</p>
 <ul style="font-size:.9em;margin:0 0 14px 20px">
@@ -51,7 +63,8 @@ p{margin-bottom:14px;font-size:0.92em;color:#444;line-height:1.7}
 <div class="footer">Alexanarch · alexanarch.org</div>
 <h2 id="history">History rewrite · 23 December 2026</h2>
 <p>Twelve files stored through the symbolon stamp were removed from every branch and tag of this archive's git history. Commits from that range have new IDs; the <a href="/git/resolve/">commit lookup</a> and the <a href="/data/custody/withdraw-20261223-ledger.json">ledger</a> map each old ID to its current one.</p>
-<p>This was a voluntary and expensive removal, made under the threat of possible legal action, to end the dispute, not to acknowledge the claims. The complainant's notice of 20 December 2026 (EST) named these twelve files in this repository's history. The rewrite runs against the practice of this archive, which keeps its history whole; the complete original history is kept, privately.</p>
+<p>This was an expensive removal, made by my own decision and under no formal compulsion, to avoid the disruption that a takedown notice can impose whether or not it has merit. It ends the dispute; it does not acknowledge the claims. The complainant's notice of 20 December 2026 (EST) named these twelve files in this repository's history. The rewrite runs against the practice of this archive, which keeps its history whole; the complete original history is kept, privately.</p>
+<p>The private copy can be checked against the public record. Its <a href="/data/custody/premigration-20261223.json">manifest</a> gives the SHA-256 of the full bundle and of its ref listing, and the original head of main; the ledger maps each of the 4,838 rewritten commits to its current ID, and every original commit ID is itself a hash of the original tree. Produced, the original history reproduces those values or it does not.</p>
 <p>— Lee Sharks</p>
 </div>
 <script src="https://www.themandalaoracle.com/embed/sigil.js" defer></script>
