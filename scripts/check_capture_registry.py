@@ -59,6 +59,9 @@ def main():
         #     slug and the date, and nothing else, so a removal leaves no name in the registry.
         sh8 = lambda s: __import__("hashlib").sha256(s.encode()).hexdigest()
         removed = {s for s in pb if sh8(s) in {r.get("slug_sha256") for r in (P.get("_removals") or [])}}
+        # (d) A hold at the operator's ruling (2026-12-27): `_held` lists the SHA-256 of each held slug and its date; the
+        #     observation is kept privately and its AXN position, with the hash of the sealed observation, stays HELD.
+        removed |= {s for s in pb if sh8(s) in {r.get("slug_sha256") for r in (P.get("_held") or [])}}
         missing = set(pb) - set(cur) - held - redirected - removed
         if missing: fails.append(f"NO-LOSS entries removed: {sorted(missing)[:5]}")
     except subprocess.CalledProcessError:

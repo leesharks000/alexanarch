@@ -405,6 +405,53 @@ the position and its identifiers are kept, because removing them would hide the 
 term set: <a href="/s/axn/">AXN identifier set</a> &middot;
 machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
 </body></html>""")
+    # Held capture positions (2026-12-27, MANUS: "lets build it privately ... and yes, lets move the live 22 there"): seated, then
+    # held privately for review before seating again. Position, root, observation AXNs, the SHA-256 each was derived from, date and
+    # surface; no query, transcript, analysis or measures while held. noindex. The hash fixes each observation's date in public.
+    if _cl.exists():
+        for hx, a in sorted(((json.load(open(_cl)).get('held') or {}).get('positions') or {}).items()):
+            if hx in idx:
+                print(f"axn resolver: held capture position {hx} collides; not written", file=_sys_axd.stderr); continue
+            axn_url = f"https://www.alexanarch.org/s/axn/{hx}/"
+            idx[hx] = {"source": "capture", "status": "HELD", "root": a['root'], "record": None,
+                       "observations": [{"axn": o['axn'], "sha256": o['sha256'], "date": o.get('date'), "surface": o.get('surface')} for o in a['observations']]}
+            cap_lm[hx] = a.get('held_at') or a.get('allocated') or ''
+            rows = "".join(f"<section><h2><code>{html.escape(o['axn'])}</code></h2>\n<dl><dt>Observation</dt><dd>{html.escape(str(o.get('surface') or ''))}, "
+                           f"{html.escape(str(o.get('date') or ''))}</dd><dt>SHA-256 of the sealed observation</dt><dd><code>{o['sha256']}</code></dd></dl></section>"
+                           for o in a['observations'])
+            ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "@id": axn_url, "url": axn_url, "name": a['root'], "termCode": a['root'],
+                  "identifier": [{"@type": "PropertyValue", "propertyID": "AXN-root", "value": a['root']},
+                                 {"@type": "PropertyValue", "propertyID": "AXN-hex", "value": hx}]
+                                + [{"@type": "PropertyValue", "propertyID": "AXN", "value": o['axn']} for o in a['observations']],
+                  "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": "https://www.alexanarch.org/s/axn/", "url": "https://www.alexanarch.org/s/axn/"},
+                  "description": f"{a['root']} is a held position of the Capture Registry: the observation is sealed and its hash kept; the record is not yet public.",
+                  "additionalProperty": [{"@type": "PropertyValue", "name": "family", "value": "CAPTURE"},
+                                         {"@type": "PropertyValue", "name": "status", "value": "HELD"}]}
+            d = ROOT/'s/axn'/hx; d.mkdir(exist_ok=True)
+            (d/'index.html').write_text(f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{html.escape(a['root'])} — held — Alexanarch AXN resolver</title>
+<link rel="canonical" href="{axn_url}">
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="{html.escape(a['root'])}: a held position of the Capture Registry, kept with its identifiers and the hash of its sealed observation.">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
+<div style="border:1px solid #c9b98a;background:#fbf8ef;padding:14px 18px;margin:0 0 18px;border-radius:4px;font-size:.92em;line-height:1.6">
+<div style="font-family:ui-monospace,monospace;font-size:.78em;letter-spacing:.12em;text-transform:uppercase;color:#7a5c12;margin-bottom:6px">Held capture — sealed, not yet public</div>
+This observation was seated and is held for review before it is seated again. Its query, transcript, analysis and measures are not public while it is held;
+the position, its identifiers and the SHA-256 of the sealed observation are kept, so the observation's date is fixed.
+</div>
+<h1>{html.escape(a['root'])}</h1>
+<dl>
+<dt>Status</dt><dd>HELD, {html.escape(str(a.get('held_at') or ''))}</dd>
+<dt>Hex position</dt><dd><code>{hx}</code> (allocated {html.escape(str(a.get('allocated') or ''))})</dd>
+<dt>Family</dt><dd><code>CAPTURE</code></dd>
+<dt>Ledger</dt><dd><a href="/data/captures/axn.json">/data/captures/axn.json</a> (held positions)</dd>
+</dl>
+{rows}
+<p>Resolver rule: <code>alexanarch.org/axn/&lt;HEX&gt;</code> &middot;
+term set: <a href="/s/axn/">AXN identifier set</a> &middot;
+machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
+</body></html>""")
     # /non register positions (2026-10-27, MANUS: "yes, they should probably also have a[n axn]"): one position per
     # address of the /non register, one AXN per observation sealed with its reading and measures; an observation seated in
     # both registers carries the Capture Registry's AXN and is shown with it.
