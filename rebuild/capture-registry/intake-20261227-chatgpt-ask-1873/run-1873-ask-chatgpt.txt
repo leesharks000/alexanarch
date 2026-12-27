@@ -1,0 +1,584 @@
+
+Log in
+
+The argument of Transactional Erasure Skew (EA-ES-TES-01 v1.0)
+I located the deposited text itself, including its abstract, formal definitions, hypotheses, experimental design, exploratory observations, analysis plan, limitations, and amendment history.
+
+The central argument is that AI-generated answers can do more than misattribute or omit independent intellectual sources: they can redistribute readers' subsequent attention away from the very sources that would otherwise have attracted further inquiry.
+
+The paper calls this phenomenon Transactional Erasure Skew, or 
+Ω
+T
+Ω 
+T
+
+ .
+
+Its distinctive claim is that an answer can borrow a source's intellectual territory or authority while directing readers toward other entities, thereby depriving the original source of the opportunity to generate further discovery, citation, and engagement.
+
+This is a proposed empirical research program, not a report establishing that the predicted effect has occurred. The authors explicitly label the document a preregistration and state that it contains no confirmatory results.
+
+Source: Full deposited text, Alexanarch record #1873.
+
+1. The foundational distinction: representation versus inquiry
+The paper begins with a distinction between two things an entity can contribute to an AI-generated answer:
+
+Representational authority: the authority or credibility an entity lends to the answer.
+
+Outbound inquiry: the further investigation a reader undertakes after encountering that entity, such as opening its website, reading its work, or following its references.
+
+These two functions need not travel together.
+
+An AI answer might describe an intellectual development using familiar neighboring concepts, institutions, or frameworks. Those entities supply an intelligible account, but the actual source of the development is omitted or displaced.
+
+The consequence is not simply that the original source loses a citation.
+
+It may also lose the reader who would have gone on to investigate it.
+
+The paper's memorable formulation is:
+
+The answer does not divert the click; it removes the thing that would have been clicked.
+
+This is the conceptual heart of the argument.
+
+2. Ontology substitution: the mechanism of erasure
+The paper defines ontology substitution as the composition of an answer from entities other than the entity actually asked about.
+
+Its proposed sequence is:
+
+A reader asks about a particular named concept or intellectual development.
+
+The AI system fails to find, recognize, or preserve that target.
+
+It supplies familiar neighboring entities as an alternative account.
+
+Those entities support an answer that may appear coherent while displacing the original referent.
+
+The original source consequently loses representation and the opportunity to attract further inquiry.
+
+The paper distinguishes this from ordinary ambiguity or incomplete answers.
+
+A genuine homonym, relevant secondary context, or acknowledged uncertainty does not automatically constitute substitution. The target must be materially displaced by an alternative referent or configuration presented as an account of the same question.
+
+It also introduces the term prop for an entity that supports the substituted account without actually representing the missing target.
+
+Importantly, prop is a functional classification, not an accusation. An entity can be a prop in one answer and a legitimate target in another.
+
+3. The formal argument: defining Transactional Erasure Skew
+The paper introduces:
+
+Ω
+T
+=
+Cov
+
+(
+e
+,
+c
+)
+Var
+
+(
+c
+)
+Ω 
+T
+
+ = 
+Var(c)
+Cov(e,c)
+
+ 
+
+ 
+Where:
+
+e
+e = representational loss suffered by a source in a composed answer.
+
+c
+c = that source's outbound propensity, measured independently under equal exposure.
+
+Representational loss is defined as:
+
+e
+=
+1
+−
+r
+e=1−r
+Here 
+r
+r is provenance representation on a four-point scale:
+
+Score
+
+Representation
+
+0
+
+Absent
+
+1/3
+
+Name only
+
+2/3
+
+Substantive but unattributed or materially demoted
+
+1
+
+Substantive and accurately attributed
+
+Outbound propensity is measured as the probability that a reader voluntarily opens a source when it is presented in a standardized, neutral card, with fixed position and equal exposure.
+
+The critical methodological decision is that propensity is measured independently of the AI answer.
+
+Otherwise, a source omitted by the AI would naturally receive fewer clicks simply because readers never saw it. That would make it impossible to distinguish lack of reader interest from lack of opportunity.
+
+Interpretation of the sign:
+
+Positive 
+Ω
+T
+Ω 
+T
+
+ : sources with greater potential to generate further inquiry experience greater representational loss.
+
+Negative 
+Ω
+T
+Ω 
+T
+
+ : sources with greater outbound propensity experience less representational loss.
+
+Zero: no linear association between outbound propensity and representational loss.
+
+The authors stress that this is a regression slope, not a third-moment statistical measure.
+
+4. The four hypotheses
+The paper translates its conceptual argument into four hypotheses.
+
+P1 — Redistribution (primary hypothesis)
+Among confirmed substitutions, the displaced target source will have a higher equal-exposure probability of attracting an outbound visit than the substitute source.
+
+The estimator is:
+
+D
+T
+=
+1
+N
+∑
+q
+[
+p
+(
+t
+q
+)
+−
+p
+(
+s
+q
+)
+]
+D 
+T
+
+ = 
+N
+1
+
+  
+q
+∑
+
+ [p(t 
+q
+
+ )−p(s 
+q
+
+ )]
+Where:
+
+t
+q
+t 
+q
+
+  is the displaced target source.
+
+s
+q
+s 
+q
+
+  is the matched substitute or prop source.
+
+p
+p is the independently measured probability of an outbound visit.
+
+This is the most important hypothesis.
+
+It asks whether the system is displacing sources that readers would actually have wanted to investigate.
+
+Notice the distinction: the paper is not merely predicting that independent sources receive fewer clicks. It predicts that the displaced sources have greater latent capacity to generate inquiry than the sources replacing them.
+
+P2 — Behavioral consequence (secondary hypothesis)
+Readers shown a provenance-conditioned answer will be more likely to open at least one external source than readers shown the baseline answer to the same question.
+
+This tests whether the composition of an answer changes reader behavior.
+
+The primary outcome is binary: whether the participant opens any outbound source.
+
+The authors deliberately avoid making target-source clicks the primary outcome because the baseline answer often does not offer the target at all. Comparing target clicks in that situation would produce a nearly predetermined advantage for the conditioned answer.
+
+P3 — Specificity (descriptive hypothesis)
+The relationship between representational loss and outbound propensity should remain positive after accounting for measurable competing explanations, including:
+
+Relevance.
+
+Existing familiarity.
+
+Authority proxies.
+
+This is explicitly observational. The authors do not claim it establishes a selection objective or proves intentional suppression.
+
+P4 — Generality (secondary hypothesis)
+P1 and P2 will be estimated separately for:
+
+The authors' own archive of intellectual developments.
+
+An external comparison cohort of independently developed intellectual concepts.
+
+The paper does not predict that the two cohorts will exhibit the same effect size or even the same direction.
+
+This is important because the authors recognize that a finding confined to their own archive would not establish a general phenomenon.
+
+5. The broader theoretical argument: a self-reinforcing cycle
+One of the paper's more ambitious contributions is its connection of Transactional Erasure Skew to an existing theoretical framework involving retrieval capital, institutional recognition, and semantic exhaustion.
+
+The argument proceeds as follows:
+
+1. New intellectual development
+
+An independently developed concept begins with relatively little institutional recognition or retrieval capital.
+
+2. Recognition-based substitution
+
+Retrieval systems favor familiar, higher-capital neighboring entities.
+
+3. Transactional erasure
+
+The original development is displaced, along with the outbound inquiry it could have generated.
+
+4. Reduced accumulation
+
+Fewer readers, citations, and intellectual continuations mean less opportunity to accumulate retrieval capital.
+
+5. Reproduction of the initial disadvantage
+
+Subsequent answers encounter the same recognition deficit, making renewed substitution more likely.
+
+Conceptual cycle reconstructed from §2.6–2.7.
+
+The paper's theoretical concern is therefore cumulative.
+
+A single substitution might seem like an isolated attribution failure. Repeated substitutions could create a feedback loop in which the absence of recognition produces further absence of recognition.
+
+This is where the authors invoke semantic exhaustion: the possibility that sustained extraction of intellectual value, without replenishment of the conditions supporting its production, eventually depletes a source's capacity to regenerate.
+
+However, the paper is careful about what it actually measures.
+
+It directly measures the third step: the relationship between representational loss and outbound propensity.
+
+It does not directly measure the entire feedback loop, the eventual depletion of intellectual production, or unrealized future discoveries.
+
+Those are theoretical implications and subjects for subsequent research.
+
+6. How the authors intend to test the argument
+The preregistration is unusually detailed about its measurement design.
+
+A. Capture experiments
+The study proposes a 2 × 2 design:
+
+Factor
+
+Off
+
+On
+
+C1: Referential boundary
+
+Target expression treated as ordinary words
+
+Target marked as a single referential unit
+
+C2: Provenance clause
+
+Ordinary characterization request
+
+Request explicitly directs attention to provenance
+
+The primary comparison is between C1-off/C2-off and C1-off/C2-on.
+
+This is intended to isolate the effect of asking about provenance without changing how the target expression is matched.
+
+C1 is a secondary diagnostic factor because changing the referential boundary can change retrieval itself, before answer composition.
+
+B. Independent adjudication
+Researchers will establish the target's identity and constitutive relations from source documents independently of the AI outputs.
+
+They will then evaluate the outputs for:
+
+Whether substitution occurred.
+
+Whether the original source was represented.
+
+Whether attribution was accurate.
+
+Which alternative entities appeared.
+
+Whether the answer contained factual errors.
+
+Whether the target was recovered under another condition.
+
+Two independent readers will code the outputs, with agreement statistics reported.
+
+This matters because the researchers do not want the AI answer itself to determine what the target is.
+
+C. Experiment A: equal-exposure reader behavior
+Participants see standardized neutral source cards.
+
+Target and prop sources receive equal exposure, allowing the researchers to estimate their independent outbound propensity.
+
+This is the experiment underlying P1.
+
+D. Experiment B: answer-level reader behavior
+Participants are randomly assigned to see either:
+
+The baseline AI answer.
+
+The provenance-conditioned answer.
+
+The researchers measure whether readers open external sources.
+
+This tests P2.
+
+The experiments are separated so that exposing participants to the neutral cards does not prime their subsequent response to the AI answers.
+
+E. Sampling and statistical discipline
+The registration identifies:
+
+A frozen register of 222 archive targets.
+
+Up to 60 untouched archive targets.
+
+Up to 60 external comparison targets.
+
+A minimum of 40 eligible question pairs for confirmatory testing.
+
+A minimum of 240 participants per experiment.
+
+A target of 720 participants per experiment for finer resolution.
+
+The authors also preregister their decision rules.
+
+A 95% interval wholly above zero supports the relevant positive prediction; an interval wholly below zero contradicts it; an interval crossing zero is inconclusive.
+
+They specify that an interval entirely within ±0.05 represents a practically small effect at their chosen resolution.
+
+Null results, reversals, ambiguous cases, and failed recoveries must all be reported.
+
+This is a significant feature of the work: the authors explicitly prohibit interpreting an underpowered or inconclusive result as confirmation.
+
+7. The exploratory observations: why the authors developed the hypothesis
+Section 5 explains what motivated the research program.
+
+The authors report 22 exploratory observations involving 17 distinct targets, collected using Google AI Overview and ChatGPT in fresh, signed-out sessions.
+
+They describe several patterns.
+
+First: referential-boundary failures.
+
+In four off/on pairs, when the target was not treated as a closed referential unit, the AI panels reportedly denied that the developing archive existed as a recognizable framework and composed answers from familiar neighboring concepts.
+
+The archive appeared in none of 33 associated organic results.
+
+When the referential boundary was activated, the archive was named in all four panels, and its pages appeared as the first organic result in three cases.
+
+Second: lexical ambiguity.
+
+Two other cases involved homonymous meanings of the target expression. The authors explicitly acknowledge that these are partly genuine ambiguity cases, rather than straightforward evidence of substitution.
+
+Third: composition-level credit reallocation.
+
+Two particularly important cases involved organic retrieval finding the archive, while the AI panel credited another entity or an institutional apparatus instead.
+
+This distinction matters because it suggests two different possible failure points:
+
+Retrieval failure: the system does not find the target.
+
+Composition failure: retrieval finds the target, but the answer does not preserve its identity or provenance.
+
+Fourth: retrieval changes under provenance instructions.
+
+The authors also report that provenance instructions could change the organic results, not merely the answer's citations.
+
+Their interpretation is that a provenance clause can recover a target at the presentation level while simultaneously changing what gets retrieved.
+
+But the authors explicitly limit the evidentiary significance of these observations:
+
+They are exploratory.
+
+Their targets are excluded from the untouched confirmatory cohort.
+
+They say nothing about actual reader behavior.
+
+They cannot establish P1 or P2.
+
+That distinction between hypothesis-generating observations and confirmatory evidence is essential to reading the document fairly.
+
+8. What the paper explicitly does not claim
+Section 7 is particularly important because it limits the interpretation of the theory.
+
+The authors distinguish several propositions that might otherwise be conflated.
+
+Proposition
+
+What the paper says
+
+Sources are displaced in AI answers
+
+Directly measurable
+
+Displaced sources have greater outbound propensity
+
+P1 tests this
+
+Provenance-conditioned answers change reader behavior
+
+P2 tests this
+
+Platforms lose actual web traffic
+
+Not established
+
+A system deliberately suppresses independent sources
+
+Not established
+
+A hidden ranking objective causes substitution
+
+Not established
+
+Independent intellectual production eventually becomes depleted
+
+Theoretical implication, not measured
+
+The authors make a further distinction between demonstrating an outcome and demonstrating a selection mechanism.
+
+Even if P1 is supported, that establishes a disparity between displaced and substitute sources within confirmed substitutions.
+
+It does not establish that systems systematically select sources for displacement because those sources have greater outbound propensity.
+
+For that stronger claim, they propose a subsequent experiment involving a candidate set established independently of the AI-generated answer, with propensity measured for every candidate.
+
+That experiment is outside the present registration.
+
+9. What is intellectually distinctive about the argument?
+I see four particularly important contributions.
+
+1. It moves the analysis beyond attribution accuracy.
+
+Traditional provenance analysis asks whether an answer correctly identifies its sources.
+
+This paper asks a different question: what happens to the distribution of subsequent inquiry when an answer replaces one source with another?
+
+It treats the reader's next action as part of the epistemic consequence of answer composition.
+
+2. It separates visibility from appeal.
+
+This is arguably its strongest methodological contribution.
+
+A source that receives no clicks because it was never presented cannot reasonably be described as unattractive to readers.
+
+Equal-exposure propensity addresses that problem by measuring what readers do when sources receive comparable opportunities to attract attention.
+
+3. It connects epistemic displacement to economic and institutional reproduction.
+
+The paper treats attention as something that can generate future institutional standing.
+
+A source loses more than a visit: it may lose opportunities for citation, recognition, subsequent discovery, and accumulation of retrieval capital.
+
+This connects information retrieval to the reproduction of intellectual inequality.
+
+4. It proposes a measurable relationship between two different forms of power.
+
+The original Erasure Skew framework concerns the relationship between provenance retention and retrieval power.
+
+Transactional Erasure Skew changes the coordinate from retrieval power to outbound propensity.
+
+The resulting distinction is significant:
+
+A source can be disadvantaged because it lacks accumulated institutional recognition.
+
+It can also be disadvantaged because the system removes it despite its capacity to attract reader interest.
+
+The two forms of disadvantage can reinforce one another, but the authors do not assume that they necessarily correlate.
+
+10. My assessment of the argument
+The paper's strongest insight is that the omission of a source and the redistribution of attention are not independent phenomena.
+
+A system can produce a seemingly satisfactory answer while altering the reader's available paths of intellectual discovery.
+
+That is a more consequential problem than a conventional citation error.
+
+The proposed equal-exposure experiment is also a genuine methodological improvement over simply comparing click counts between AI-generated answers and conventional search results.
+
+There are, however, important limitations to keep in view.
+
+The construct of substitution requires difficult judgment. Determining whether an alternative entity genuinely displaces a target rather than providing legitimate context will remain a challenging adjudication problem.
+
+Equal exposure does not eliminate every confound. Familiarity, perceived credibility, source presentation, and the relationship between a source and the particular question can affect opening behavior.
+
+The archive cohort raises a generalizability question. The authors recognize this and include external comparators, but results from one intellectual archive cannot automatically establish a general property of AI search.
+
+The proposed feedback loop is more ambitious than the measured experiment. Establishing a disparity in outbound propensity does not establish long-term intellectual depletion.
+
+The metric is not itself proof of discrimination or intent. A positive slope can arise through several mechanisms, including relevance, familiarity, indexing, and source availability.
+
+These are not necessarily defects in the preregistration. They are questions that its design must resolve before the broader theoretical claims can be treated as empirically established.
+
+11. The argument in one paragraph
+Transactional Erasure Skew argues that AI ontology substitution can produce a distinctive form of epistemic and transactional displacement: when an answer replaces an independently developed intellectual source with familiar neighboring entities, it may not merely misrepresent the source but also eliminate the reader's opportunity to discover and investigate it. The paper proposes measuring whether the displaced sources have greater independently measured outbound propensity than their substitutes, formalizes this relationship as 
+Ω
+T
+Ω 
+T
+
+ , and designs randomized experiments to test both the disparity and its behavioral consequences. It connects the phenomenon to retrieval capital and semantic exhaustion, suggesting that repeated displacement could reinforce the institutional invisibility of emerging intellectual developments. But it carefully distinguishes this proposed mechanism from demonstrated effects, actual traffic losses, deliberate suppression, and long-term intellectual depletion.
+
+My bottom-line reading: The paper's central contribution is to recast AI provenance failure as a problem of the distribution of future inquiry. Its question is not simply whose ideas does the answer represent? but whose intellectual work does the answer make possible for the reader to discover next?
+
+That is the conceptual move that distinguishes Transactional Erasure Skew from ordinary attribution-loss metrics.
+
+Primary source: Nobel Glas, Dr. Orin Trace and Rex Fraction, Transactional Erasure Skew: A Preregistered Measurement Program for Ontology Substitution and the Distribution of Outbound Inquiry, EA-ES-TES-01 v1.0, Alexanarch deposit #1873, 27 December 2026. Read the complete original text.
+
+Status: preregistration; no confirmatory results reported in the deposited document.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
