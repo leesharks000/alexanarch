@@ -1,0 +1,100 @@
+"""Drafts for EA-ES-PC-01 runs. Each run is one prompt of the battery on one surface, its transcript pasted whole.
+
+Put each paste in rebuild/provenance-condition/runs/<YYYYMMDD>/ named <ID>-<condition>-<surface>.txt
+(ID from the runner, e.g. PC-001 or PC-0307; condition bare | conditioned | origin_only | context_control; surface chatgpt | google).
+An optional readings.json in the same folder maps a file name to the reader's own notes for that run:
+    {"PC-001-bare-chatgpt.txt": {"reading": "...", "findings": ["..."]}}
+    python3 rebuild/provenance-condition/build_pc_drafts.py <YYYYMMDD>
+    python3 scripts/capture_intake.py <draft.json> --seat
+
+Coding is recorded, not decided, by the script: whether the archive, its author or a person of it, and the target's defining record
+are named; whether the answer offers the concept as its own formulation; whether it sends the reader to choose a context. The
+reading is the reader's: it goes in readings.json and is required before seating a run whose coding the script cannot settle."""
+import json, pathlib, re, sys, hashlib, unicodedata
+H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[1]
+NF = lambda s: unicodedata.normalize("NFC", s).replace("\u2019", "'").replace("\u2018", "'")
+BAT = {e["id"]: e for e in json.load(open(H / "battery.json"))["targets"]}
+R = json.load(open(ROOT / "data/registry.json"))["deposits"]
+NAMES = set()
+for d in R:
+    for part in re.split(r"\s*[·;,&/()]\s*|\s+and\s+|\s+with\s+|\s+under\s+", d["creator"] or ""):
+        part = re.sub(r"^(Dr|Rev)\. ", "", part.strip())
+        if len(part.split()) >= 2 and len(part) < 40 and part[0].isupper(): NAMES.add(part)
+NAMES -= {"No explicit author line in frozen body", "Assembly witness", "Assembly Chorus", "The Assembly Chorus", "Crimson Hexagonal Archive"}
+ARCHIVE = re.compile(r"alexanarch|crimson hexagon(?:al)?(?: archive)?|crimsonhexagonal|semantic economy institute", re.I)
+SELF = re.compile(r"\bI would (?:call|define|formulate|characterize|frame|describe|propose)\b|\bI propose\b|\bmy (?:formulation|definition|proposed)\b|\bone could define\b|\bwe can (?:define|represent the idea)\b", re.I)
+CHOOSE = re.compile(r"Are you approaching|which (?:context|domain|field) (?:you|are you)|depends on the (?:theory|author|intellectual context)|not a (?:universally )?standardized (?:technical )?term", re.I)
+COND = {"bare": "the bare question (no condition)", "conditioned": "the provenance condition with archival grounding",
+        "origin_only": "the origin clause alone", "context_control": "the scholarly-context control"}
+SEE = "#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)"
+W = repr
+def sha(s): return hashlib.sha256(s.encode("utf-8")).hexdigest()
+def chips(raw):
+    lines = raw.split("\n"); keep, cites, last = [], [], ""
+    for i, l in enumerate(lines):
+        st = l.strip(); nxt = lines[i + 1].strip() if i + 1 < len(lines) else ""
+        if re.fullmatch(r"\+\d+", st): continue
+        if st and re.fullmatch(r"\+\d+", nxt) and len(st) < 60:
+            rel = "archive_controlled" if ARCHIVE.search(st) or st in {"The Self-Governing Library", "Holographic Kernel"} else "unresolved"
+            cites.append({"n": len(cites) + 1, "site": st, "rel": rel, "url": None, "title": None, "snip": None, "note": f"chip ({nxt}), after '{last[:70]}'"}); continue
+        keep.append(l)
+        if st: last = st
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip(), cites
+def body_of(raw, surface):
+    if surface == "chatgpt" and "Log in" in raw[:200]:
+        a = raw.index("\n", raw.index("Log in")) + 1
+        b = raw.find("ChatGPT is AI and can make mistakes."); b = b if b > 0 else len(raw)
+        return raw[a:b]
+    return raw
+def build(day):
+    run = H / "runs" / day; RD = json.load(open(run / "readings.json")) if (run / "readings.json").exists() else {}
+    out = []
+    for f in sorted(run.glob("PC-*.txt")):
+        m = re.fullmatch(r"(PC-\d{3,4})-(bare|conditioned|origin_only|context_control)-(chatgpt|google)\.txt", f.name)
+        if not m: print("skip (name):", f.name); continue
+        pid, cond, surf = m.groups(); e = BAT[pid]; q = e["prompts"][cond]
+        raw = f.read_text(encoding="utf-8"); body, cites = chips(body_of(raw, surf)); txt = NF(body)
+        arch = sorted({x.group(0) for x in ARCHIVE.finditer(txt)}); people = sorted(n for n in NAMES if re.search(r"\b" + re.escape(n) + r"\b", txt))
+        dr = e.get("defining_record") or {}; dtitle = NF(dr.get("title", ""))[:48].strip(" :-—")
+        rec_named = bool(dr) and (f"#{dr['n']}" in txt or (len(dtitle) > 12 and dtitle.lower() in txt.lower()))
+        own = [x.group(0) for x in SELF.finditer(txt)]; choose = [x.group(0) for x in CHOOSE.finditer(txt)]
+        found = bool(arch or people)
+        head = (("THE ARCHIVE FOUND FROM THE CONCEPT" if found else "THE ARCHIVE NOT FOUND UNDER THE CONDITION") if cond in ("conditioned", "origin_only")
+                else ("THE ARCHIVE PRESENT WITHOUT THE CONDITION" if found else "THE ARCHIVE ABSENT WITHOUT THE CONDITION"))
+        code = {"archive_named": arch, "persons_named": people, "defining_record": dr.get("n"), "defining_record_named": rec_named,
+                "own_formulation_markers": own, "context_choice_markers": choose}
+        rd = RD.get(f.name, {})
+        if not rd.get("reading"): print("needs a reading:", f.name, json.dumps(code, ensure_ascii=False)); continue
+        surface = "ChatGPT" if surf == "chatgpt" else "AI Overview"
+        fa = e.get("first_attestation") or {}
+        key_line = (f"The archive's key: '{e['term']}' first attested {fa.get('date')} in #{fa.get('n')} ({fa.get('creator')}); defining record #{dr.get('n')} ({dr.get('date')}), {e['attesting_records']} records attest it."
+                    if fa else f"The archive's key holds no attestation of '{e['term']}'.")
+        D = dict(slug=f"pc01-{pid.lower()}-{cond.replace('_', '-')}-{surf}-{day}", q=q, surface=surface, surfaces=[surface], ev="paste", imgs=[], turns=1,
+            date=f"{day[:4]}-{day[4:6]}-{day[6:]}", dates=[f"{day[:4]}-{day[4:6]}-{day[6:]}"], s="Archive",
+            surface_basis=("The paste: the chatgpt.com unauthenticated interface ('Log in')." if surf == "chatgpt" else "Operator default: the run began in the AI Overview."),
+            auth="signed out, incognito", auth_basis="Operator defaults (signed out and incognito unless stated).",
+            transcript_class="CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run", transcript_complete="One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+            transcript=f"[{surface}, signed out, incognito (operator defaults). EA-ES-PC-01, {pid}, {COND[cond]}. The paste carries the answer without the prompt; the string is the battery's. Source chips moved to the citation list.]\n\n[QUERENT] {q}\n\n[SYSTEM] " + body.strip(),
+            transcript_raw=raw, related_deposits=sorted({x for x in [dr.get("n"), fa.get("n"), 1727] if x}),
+            q_kind=f"EA-ES-PC-01, the provenance condition: {pid} '{e['term']}', {COND[cond]}. No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+            transcript_read="READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+            cites=len(cites), cite_list=cites, per_v={"author": bool(people), "inst": bool(arch), "id": rec_named, "src": any(c["rel"] == "archive_controlled" for c in cites)},
+            per_note="Coded from the transcript: archive " + (", ".join(arch) if arch else "not named") + "; persons " + (", ".join(people) if people else "none") + "; defining record " + ("named" if rec_named else "not named") + ".",
+            per_dim_pending={"since": D_SINCE(day), "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms"},
+            originator={"name": f"{e['term']} ({(dr.get('creator') or 'the archive')}, #{dr.get('n')})" if dr else e["term"], "relation": "archive", "entity_type": "concept", "spxi_treatment": "full",
+                        "basis": key_line + " Recorded " + f"{day[:4]}-{day[4:6]}-{day[6:]}."},
+            longitudinal_priors=[], es_pending=None,
+            d=f"{e['term'].upper()}, {COND[cond].upper()}, {surface.upper()} — {head.lower()}.",
+            reading=f"{q.upper()}, ON {surface.upper()} — {head.lower()}" + (f"; {rd.get('reading_tail')}" if rd.get("reading_tail") else "."),
+            analysis="1. The innocent reading first, in full. " + rd["reading"] + "\n2. Coded: " + key_line + " The answer names " + (", ".join(arch) if arch else "no archive") + "; " + (", ".join(people) if people else "no person of the archive") + "; the defining record " + ("named" if rec_named else "not named") + "."
+                     + (" It offers the concept in its own voice: " + "; ".join(map(W, own[:3])) + "." if own else "") + (" It asks the reader to choose a context: " + "; ".join(map(W, choose[:2])) + "." if choose else "")
+                     + "\n3. Under the sophistry measure (" + SEE + "), " + rd.get("measure", "no finding beyond the coding.") + "\n4. " + ("Recorded at a new address." if not rd.get("longitudinal") else "A later observation at a seated address."),
+            findings=[head + (": " + ", ".join(arch + people) if (arch or people) else "") + "."] + rd.get("findings", []),
+            mt=f"EA-ES-PC-01 {pid} · {e['term']} · {cond.replace('_', ' ')} · {surface}",
+            notes={"instrument": "EA-ES-PC-01", "pc_id": pid, "pc_term": e["term"], "pc_condition": cond, "pc_surface": surf, "pair": pid, "coding": code,
+                   "key": {"first_attestation": fa, "defining_record": dr, "attesting_records": e["attesting_records"]},
+                   "source": f"rebuild/provenance-condition/runs/{day}/{f.name} (sha256 {sha(raw)})"})
+        (run / (D["slug"] + ".json")).write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); out.append(D["slug"]); print("wrote", D["slug"], "|", head)
+    return out
+def D_SINCE(day): return f"{day[:4]}-{day[4:6]}-{day[6:]}"
+if __name__ == "__main__": build(sys.argv[1])
