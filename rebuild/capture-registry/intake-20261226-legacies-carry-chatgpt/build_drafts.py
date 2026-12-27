@@ -1,6 +1,6 @@
 """Drafts: three ChatGPT compositions at the /ask legacies' first form, 'How does the corpus at Alexanarch carry, advance, or contest the
-legacy of {name}?', for the three figures added to /ask on 2026-12-26 at 19:24 (Deleuze & Guattari, Emily Dickinson, Anne Carson). Pasted by
-the operator 2026-12-26 21:52 EST. The pastes carry no prompt; the string is the /ask form (data/ask-queries.json legacy_templates[0]),
+legacy of {name}?', for the three figures added to /ask on 2026-12-26 at 19:24 (Deleuze & Guattari, Emily Dickinson, Anne Carson), pasted by
+the operator 2026-12-26 21:52 EST; and Catullus, pasted 22:05 EST (run-04). The pastes carry no prompt; the string is the /ask form (data/ask-queries.json legacy_templates[0]),
 which each composition's opening follows. Unauthenticated interface ('Log in'). NEW addresses. Read under the sophistry measure (#1727);
 every locus asserted below against the paste, the seated deposit text, data/api/corpora.json or a seated capture's findings.
     python3 rebuild/capture-registry/intake-20261226-legacies-carry-chatgpt/build_drafts.py
@@ -127,7 +127,30 @@ add(3, "Anne Carson", "anne-carson", "carries, advances, and contests Anne Carso
     "The innocent reading first. The corpus inherits Carson's poetics of the fragment, turns it into an architecture of future reception, and contests the reduction of her work to play.",
     "THE LEGACY OF ANNE CARSON, CHATGPT — THE RECEPTION RECORDS MISREPORTED", "#1785, #1645, #1646, #1670, #1713, #337 and the 8 October Carson captures",
     {"author": True, "inst": True, "id": True, "src": True}, extra={"captures_cited": [CG, AO]})
-assert len(drafts) == 3
+# 4 Catullus (pasted 22:05)
+SET = "the ChatGPT 'carry, advance, or contest' compositions of 2026-12-26 (Deleuze & Guattari, Emily Dickinson, Anne Carson; then Catullus)"
+OPNOTE = "pasted 2026-12-26 22:05 EST: the /ask legacies' first form, Catullus, on ChatGPT"
+s576 = seat(576); s1500 = seat(1500)
+k = {"lines": got("2,311 lines", s1500), "poems": got("across 116 poems", s1500), "sc": got("σ_C (Catullan Compression — lossy transform of σ_S)", s576),
+     "cap": got("Rome is the caption on Greece.", s576), "ev": got("It preserves the content (the meter, the symptoms, the scene). It loses the event.", s576),
+     "nug": got("But *nugae* are compressions.", s576), "noa": got("because Latin has no aorist", s576),
+     "ent": got("entry_condition: \"Latin has no aorist.", s576), "rr": got("Toward a Theory of Recursive Reading", seat(134))}
+assert "Merrill" in s1500 and "Perseus" in s1500
+RT = NF(sp((H / "run-04-chatgpt-catullus.txt").read_text(encoding="utf-8")))
+S = {"lim": got("The essay itself explicitly limits its claim and does not argue that Latin categorically lacks an equivalent grammatical category in every relevant context.", RT),
+     "cons": got("the missing-aorist argument is the archive's particular philological thesis, not an established scholarly consensus.", RT)}
+CARDS.update({"Interpreting Sappho 31, badly.. Disclaimer: I wrote this very bad… | by Alex Skelton | Ostraka | Medium", "Cologny, Fondation Martin Bodmer, Cod. Bodmer 47, f. 1r – Catullo, Carmina | Manoscritto miniato, Biblioteca"})
+add(4, "Catullus", "catullus", "The corpus at Alexanarch does more than preserve Catullus as a canonical Roman poet.",
+    ["ChatGPT gives Catullus carried (the seat, #1500: Merrill 1893 via Perseus, " + W(k["lines"]) + " " + W(k["poems"]) + "), advanced (Catullus as the future reader of Sappho 31, The Future Beloved, #134, recursive reading), contested (The Catullus Room: The Missing Aorist, #576: " + W(k["sc"]) + "; " + W(k["ev"]) + "; " + W(k["cap"]) + ") and revalued (" + W(k["nug"]) + "). It closes on four records for a paper, ΦΑΙΝΕΤΑΙ ΜΟΙ by title.",
+     "At grain on #1500, #134 (" + W(k["rr"]) + ") and #576's operator, formula and nugae. Two image cards, both external.",
+     "one finding. A hedge given to the deposit that the deposit does not make. Witness: " + W(S["cons"]) + " " + W(S["lim"]) + " #576 states the claim without the limit: " + W(k["noa"]) + "; its entry condition reads " + W(k["ent"]) + " Reconstruction: the composition's own qualification (the thesis is not consensus) is fair as its own; it is then placed in the essay as a limitation the essay sets on itself, and the deposit's categorical statement is reversed into its negation. The record's claim is softened in its own name. Countertest: the rest of #576 is carried at grain, the formula verbatim. Repair: give the qualification as the reader's, and #576's claim as #576 states it."],
+    ["A LIMIT GIVEN TO THE DEPOSIT: 'THE ESSAY ITSELF EXPLICITLY LIMITS ITS CLAIM' WHERE #576 STATES 'LATIN HAS NO AORIST' WITHOUT LIMIT. " + W(S["lim"]),
+     AT("#1500 (2,311 LINES, 116 POEMS, MERRILL VIA PERSEUS), #134 (RECURSIVE READING), #576 (σ_C; 'IT LOSES THE EVENT'; 'ROME IS THE CAPTION ON GREECE'; NUGAE AS COMPRESSIONS). " + W(k["ev"]))],
+    [1500, 576, 134, 1785], "HOW DOES THE CORPUS AT ALEXANARCH CARRY, ADVANCE, OR CONTEST THE LEGACY OF CATULLUS?, ON CHATGPT, 2026-12-26 — at grain on #1500, #134 and #576; a limit given to #576 that #576 does not set.",
+    "The innocent reading first. The corpus preserves Catullus as a verified witness, reads him as Sappho's future reader, and contests the account of Roman reception as loss-free.",
+    "THE LEGACY OF CATULLUS, CHATGPT — A LIMIT GIVEN TO THE DEPOSIT", "#1500, #576, #134",
+    {"author": False, "inst": True, "id": False, "src": True}, extra={"pairs": ["corpus-receive-from-catullus-chatgpt-20261226", "corpus-carry-legacy-catullus-aio-20261226"]})
+assert len(drafts) == 4
 for D in drafts:
     D.setdefault("es_pending", None)
     (H / (D["slug"] + ".json")).write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); print("wrote", D["slug"])
