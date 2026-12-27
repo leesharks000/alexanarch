@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-27T03:11:00Z",
+  "regenerated_at": "2026-12-27T04:04:28Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "dc13ed7037744836a6024a26d795dc87e0ca5974b8c10a069364b6449e39e56c",
+    "mm-main-capture": "b1df63c8e9123c68c7a0c945f4c25f2a437b0b0a4728727788a6a7e313c134d2",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3261,
-  "total_observations": 1911,
+  "total_addresses": 3262,
+  "total_observations": 1912,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1509,
+    "observed_address": 1510,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2385,
+    "unmatched": 2386,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -63194,6 +63194,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-14",
       "latest_status": "THIRTY DAYS OF ALEXANARCH THROUGH 14 NOVEMBER ON CHATGPT, SIGNED OUT — FORTY-SIX DEPOSITS READ FROM THEIR DESCRIPTIONS, THE AUTHOR NEVER NAMED, FOURTEEN HETERONYMS FOLDED INTO 'THE ARCHIVE'"
+    },
+    "read the last 30 days of work on alexanarch.org through 26 dec 2026 as a living body of thought. ground in reading, archival context and historical import.": {
+      "canonical_query": "read the last 30 days of work on alexanarch.org through 26 dec 2026 as a living body of thought. ground in reading, archival context and historical import.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-26",
+          "status": "THIRTY DAYS THROUGH 26 DECEMBER, CHATGPT — BLANDING",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "thirty-days-living-body-26dec-chatgpt-20261226",
+          "gallery_url": "https://www.alexanarch.org/captures/#thirty-days-living-body-26dec-chatgpt-20261226",
+          "record_url": "https://www.alexanarch.org/captures/thirty-days-living-body-26dec-chatgpt-20261226/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#thirty-days-living-body-26dec-chatgpt-20261226",
+          "details_excerpt": "THE LAST THIRTY DAYS AS A LIVING BODY OF THOUGHT, THROUGH 26 DECEMBER — the register read at grain; the operator's 'blanding'."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "institution",
+        "spxi_treatment": "full",
+        "basis": "Alexanarch, the archive's own institution (Lee Sharks). Recorded 2026-12-26."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-26",
+      "latest_status": "THIRTY DAYS THROUGH 26 DECEMBER, CHATGPT — BLANDING"
     },
     "read the last 30 days of work on alexanarch.org through 28 nov 2026 as a living body of thought. ground in reading, archival context and historical import.": {
       "canonical_query": "read the last 30 days of work on alexanarch.org through 28 nov 2026 as a living body of thought. ground in reading, archival context and historical import.",
