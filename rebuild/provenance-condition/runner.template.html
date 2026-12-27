@@ -33,4 +33,6 @@ $('#export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({
 $('#import').addEventListener('click',()=>$('#importfile').click());
 $('#importfile').addEventListener('change',async e=>{try{const j=JSON.parse(await e.target.files[0].text());for(const[k,v]of Object.entries(j.progress||{}))P[k]={...P[k],...v};save();render()}catch{alert('Not a progress file')}});
 render()})();
-</script></main></body></html>
+</script></main><script src="https://www.themandalaoracle.com/embed/sigil.js" defer></script>
+<script data-goatcounter="https://alexanarch.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
