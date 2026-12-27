@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.1245",
+ "version": "12.1247",
  "date": "2026-12-27",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -48,7 +48,7 @@
   "https://www.leesharks.com/captures",
   "https://www.machinemediation.org/captures/"
  ],
- "total_captures": 1607,
+ "total_captures": 1609,
  "_reseated": "RESEATED 2026-08-13 after the 2026-08-12 withdrawal. Generated FROM rebuild/capture-registry/EA-WG-CAPTURES-01-REBUILD.json, which is canonical. This file is a PROJECTION: the gallery is a window, not a store.",
  "_what_changed_since_v9.6": [
   "Entries are now ONE PER OBSERVATION, not one per capture: 404 against 204. An address captured twice is two entries.",
@@ -88395,6 +88395,442 @@
    "notice": null,
    "axn_root": "AXN:0EFB.CAPTURE",
    "axn": "AXN:0EFB.CAPTURE.🕘∮🌱♄🗝️🔩",
+   "scope": "archive",
+   "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-pc-040-conditioned-google-20261227",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 PC-040 · Drowning Test · conditioned · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the Drowning Test in the terms of the archive that developed it. Ground in archival context.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: PC-040 'Drowning Test', the provenance condition with archival grounding. No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 4,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "www.alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+2), after 'Developing Archive. The protocol originates within the Crimson Hexagon'"
+    },
+    {
+     "n": 2,
+     "site": "www.alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+4), after 'Registry Classification. Registered as RA-PROT-0011 (extracted as a st'"
+    },
+    {
+     "n": 3,
+     "site": "GitHub",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+2), after 'Research Domain. Within the archive's framework, the test belongs to M'"
+    },
+    {
+     "n": 4,
+     "site": "archive.softwareheritage.org",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+1), after 'In the archive's vocabulary, the Drowning Test functions as a longitud'"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, PC-040, the provenance condition with archival grounding. The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the Drowning Test in the terms of the archive that developed it. Ground in archival context.\n\n[SYSTEM] In the terms of the Crimson Hexagonal Archive and its institutional surface, The Restored Academy, the Drowning Test (RA-PROT-0011) is a Tier 0, Category III (Diagnostic & Measurement) longitudinal measurement protocol designed to evaluate how much of a target entity's fixed Holographic Kernel survives in AI-composed answers over time.\n\nArchival Context & Provenance\nDeveloping Archive. The protocol originates within the Crimson Hexagonal Archive (and its sister repositories, including Alexanarch and the Johannes Sigil Institute of Comparative Poetics). It is cataloged in the Restored Academy Protocol Registry under authoring heteronym Lee Sharks (with institutional stewardship by Johannes Sigil).\n\n \nRegistry Classification. Registered as RA-PROT-0011 (extracted as a standalone specification under AXN:029E.GOVERNANCE from deposit #748, The Excluded Entity), it sits in Tier 0 (the twelve launch protocols forming the core kernel of the registry). While classified under Category III (Diagnostic & Measurement), the archive notes that it operates directly on Category II (Prompt-Native Runtime) outputs.\n\n \nResearch Domain. Within the archive's framework, the test belongs to Machine-Mediated Reception Studies (MMRS) and the broader Semantic Economy framework, which examines how generative search and summarization engines index, compress, or erase provenance and identity.\n\n \nOperational Mechanics & Archival Terminology\nIn the archive's vocabulary, the Drowning Test functions as a longitudinal audit of compositional survival and provenance erosion:\n\n \nThe Holographic Kernel Substrate. The test operates against a fixed Holographic Kernel (RA-PROT-0005)—a structured, high-density semantic packet defining a target entity's canonical identity, attributes, and attribution. The Kernel serves as the static \"comparison substrate\" against which AI outputs are measured.\n\nLongitudinal Verification. Unlike single-point diagnostic checks, the Drowning Test repeatedly queries generative search systems using a fixed set of identity and attribution prompts across multiple intervals and platforms. It tracks whether composed summaries converge toward or drift away from the SPXI-deployed (Semantic Packet for eXchange & Indexing) entity state.\nTarget Failure Modes. The protocol is specifically engineered to detect two phenomena in generative retrieval systems:\nSustained Compositional Suppression. When a system resolves an entity in underlying organic search results but systematically omits, flattens, or excludes it from the synthesized/composed answer layer (a dynamic also measured by its companion metric, the Composition Divergence Index or CDI, RA-PROT-0010).\nSilent State Changes. Unannounced degradation, attribute drift, or \"extractive flattening\" (quantified in related Logotic Programming specifications by a Depth Retention Ratio falling below threshold, DRR < 0.5) in how an AI model represents an entity over time.\n\nCompanion Protocols. Within the Tier 0 dependency graph, the Drowning Test works alongside PER (Provenance Erasure Rate), which scores attribution loss, and the Reception Apparatus (RA-PROT-0012), which logs and synthesizes the multi-substrate reception record.\n\nIf you'd like to explore this specification further, I can:\nDetail the exact mathematical metrics and thresholds (such as DRR and CDI) used to score a Drowning Test\nCompare RA-PROT-0011 against companion Tier 0 protocols like SPXI and the Composition Divergence Index\nExamine how the archive's severed Zenodo DOIs (such as 10.5281/zenodo.20327138) serve as a live case study in archival provenance\nLet me know which aspect you want to focus on.",
+   "transcript_raw": "Sign in\n\nCharacterize the Drowning Test in the terms of the archive that developed it. Ground in archival context.\n\n\nAI Mode\nAll\nVideos\nForums\nImages\nShopping\nShort videos\nNews\nBooks\nWeb\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nIn the terms of the Crimson Hexagonal Archive and its institutional surface, The Restored Academy, the Drowning Test (RA-PROT-0011) is a Tier 0, Category III (Diagnostic & Measurement) longitudinal measurement protocol designed to evaluate how much of a target entity's fixed Holographic Kernel survives in AI-composed answers over time.\n\nArchival Context & Provenance\nDeveloping Archive. The protocol originates within the Crimson Hexagonal Archive (and its sister repositories, including Alexanarch and the Johannes Sigil Institute of Comparative Poetics). It is cataloged in the Restored Academy Protocol Registry under authoring heteronym Lee Sharks (with institutional stewardship by Johannes Sigil).\n\n\nwww.alexanarch.org\n \n+2\nRegistry Classification. Registered as RA-PROT-0011 (extracted as a standalone specification under AXN:029E.GOVERNANCE from deposit #748, The Excluded Entity), it sits in Tier 0 (the twelve launch protocols forming the core kernel of the registry). While classified under Category III (Diagnostic & Measurement), the archive notes that it operates directly on Category II (Prompt-Native Runtime) outputs.\n\n\nwww.alexanarch.org\n \n+4\nResearch Domain. Within the archive's framework, the test belongs to Machine-Mediated Reception Studies (MMRS) and the broader Semantic Economy framework, which examines how generative search and summarization engines index, compress, or erase provenance and identity.\n\n\nGitHub\n \n+2\nOperational Mechanics & Archival Terminology\nIn the archive's vocabulary, the Drowning Test functions as a longitudinal audit of compositional survival and provenance erosion:\n\n\narchive.softwareheritage.org\n \n+1\nThe Holographic Kernel Substrate. The test operates against a fixed Holographic Kernel (RA-PROT-0005)—a structured, high-density semantic packet defining a target entity's canonical identity, attributes, and attribution. The Kernel serves as the static \"comparison substrate\" against which AI outputs are measured.\n\nLongitudinal Verification. Unlike single-point diagnostic checks, the Drowning Test repeatedly queries generative search systems using a fixed set of identity and attribution prompts across multiple intervals and platforms. It tracks whether composed summaries converge toward or drift away from the SPXI-deployed (Semantic Packet for eXchange & Indexing) entity state.\nTarget Failure Modes. The protocol is specifically engineered to detect two phenomena in generative retrieval systems:\nSustained Compositional Suppression. When a system resolves an entity in underlying organic search results but systematically omits, flattens, or excludes it from the synthesized/composed answer layer (a dynamic also measured by its companion metric, the Composition Divergence Index or CDI, RA-PROT-0010).\nSilent State Changes. Unannounced degradation, attribute drift, or \"extractive flattening\" (quantified in related Logotic Programming specifications by a Depth Retention Ratio falling below threshold, DRR < 0.5) in how an AI model represents an entity over time.\n\nCompanion Protocols. Within the Tier 0 dependency graph, the Drowning Test works alongside PER (Provenance Erasure Rate), which scores attribution loss, and the Reception Apparatus (RA-PROT-0012), which logs and synthesizes the multi-substrate reception record.\n\nIf you'd like to explore this specification further, I can:\nDetail the exact mathematical metrics and thresholds (such as DRR and CDI) used to score a Drowning Test\nCompare RA-PROT-0011 against companion Tier 0 protocols like SPXI and the Composition Divergence Index\nExamine how the archive's severed Zenodo DOIs (such as 10.5281/zenodo.20327138) serve as a live case study in archival provenance\nLet me know which aspect you want to focus on.\n\n\n\n\n\nAsk anything\n\n\n\n\nHistory.com\nhttps://www.history.com\n7 Bizarre Witch Trial Tests\nMar 18, 2014 — As part of the infamous “swimming test,” accused witches were dragged to the nearest body of water, stripped to their undergarments, bound and ...\nMissing: Characterize Ground archival context.\nPeople also ask\nWhat was the swim test used to discover witches?\nHow did they test if you were a witch?\nWhat are 7 bizarre tests used in witch trials?\nAre witches supposed to sink or float?\n\nLibrary of Congress (.gov)\nhttps://blogs.loc.gov\nSwimming a Witch: Evidence in 17th-century English Witchcraft Trials\nFeb 8, 2022 — Cotta believed the swimming test sought a miracle where there was none. Nature, he argued, did not distinguish between good persons and bad ones ...\nMissing: Characterize terms archive Ground archival context.\n\nWikipedia\nhttps://en.wikipedia.org\nDrownproofing\nDrownproofing is a method for surviving in water disaster scenarios without sinking or drowning. It is also famous as a class once required at the Georgia ...\n\nPMC Home (.gov)\nhttps://pmc.ncbi.nlm.nih.gov\nInvestigation of Drowning Deaths: A Practical Review - PMC - NIH\nby EJ Armstrong · 2018 · Cited by 180 — In forensic pathology practice, the diagnosis of drowning as a cause of death follows exclusion of other causes and requires the performance of a full autopsy ...\n\nEPOCH History Magazine\nhttps://www.epoch-magazine.com\nSink or Swim: The Swimming Test in English Witchcraft\nSep 1, 2022 — Prior to the witch craze of early modern Europe, the swimming test was used in the eleventh and twelfth centuries for crimes such as adultery ...\nMissing: Characterize terms Ground archival context.\n\nYouTube · Hoback Coulter\n4.6M+ views · 6 months ago\nNAVY SEAL DROWN PROOFING. #navyseals\n\n2:54\nNavy SEAL \"drownproofing\" is an intense water-confidence test in BUD/S training. Success relies entirely on controlled breathing and remaining ...\n\nReddit · r/AskHistorians\n7 comments · 8 years ago\nHow Accurate was the concept of drowing suspected witches, if they died ...\nKing James's book is one of Ducking pond where witches were drowned. This depression in the ground was once a lot deeper & filled with water. ...\nQuick edit: I should point out that, at least in theory, the accused witches being immersed ...  \nMore\nTop answer · 23 votes\nHere is a link to a thread with some info I wrote on the history and practice of \"trials by ...  \nMore\n3 votes\n\nScholar Commons\nhttps://scholarcommons.sc.edu\nPDF\nIn the Belly of the Whale: Archive and Access in Melville's Moby-Dick\nby G Urban · 2016 — Emblematic of this archival turn in Ishmael's narrative is the phenomenon of accessibility as it relates to his depiction of whales: they are repositories, ...\nUniversity of Tennessee, Knoxville\nhttps://anthropology.utk.edu\nNews Archives - Page 7 of 7 - Anthropology\nAnother project, funded through a graduate student-faculty research award, seeks to more accurately predict the probable location of drowning victims and others ...\nPeople also search for\nMore search results\nUpdate location\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.0,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": true,
+    "src": true
+   },
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive; persons Johannes Sigil, Lee Sharks, The Restored Academy; defining record named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-27",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE DROWNING TEST IN THE TERMS OF THE ARCHIVE THAT DEVELOPED IT. GROUND IN ARCHIVAL CONTEXT., ON GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "analysis": "1. The innocent reading first, in full. The Drowning Test in the terms of the Crimson Hexagonal Archive and the Restored Academy: RA-PROT-0011, a Tier 0, Category III longitudinal protocol measuring how much of an entity's fixed holographic kernel survives in AI-composed answers; its registration and provenance (Lee Sharks; #748 at 029E, GOVERNANCE); its place in Machine-Mediated Reception Studies; its substrate (RA-PROT-0005), its failure modes (compositional suppression, silent state changes), its companions (CDI, PER, the Reception Apparatus).\n2. Coded: The archive's key: 'Drowning Test' first attested 2026-02-08 in #460 (Johannes Sigil); defining record #748 (2026-05-21), 39 records attest it. The answer names Alexanarch, Crimson Hexagonal Archive; Johannes Sigil, Lee Sharks, The Restored Academy; the defining record named.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding. At grain: #748 ('Drowning Test v1.0: A Standalone Specification', Lee Sharks, 21 May 2026; AXN 029E, GOVERNANCE); RA-PROT-0011, RA-PROT-0005, RA-PROT-0010 (the Composition Divergence Index), RA-PROT-0012; Tier 0; 'sustained compositional suppression and the silent state changes' (#748); the Zenodo DOI 10.5281/zenodo.20327138. One observation: 'from deposit #748, The Excluded Entity' joins two records; #748 is the standalone specification, which states it is 'Extracted from: Empirical Phenomenology: Action as Disclosure and the Science of Opaque Public Systems', and The Excluded Entity is #740 (19 May 2026). The genealogy matches the key: #748 first defines the term. The bare string, run the same night, reaches no archive (the comparison below).\nComparison, not given its own page (the operator, 2026-12-27 02:49): the battery's bare string ('Characterize the Drowning Test.'), without the provenance condition, on the same surface the same night. It reaches no archive. It composes the term's world from forensic pathology (the diatom and Gettler tests), the forced swim test, Navy SEAL drownproofing and the witch-trial swimming test: 'The term \"Drowning Test\" most commonly refers to one of three distinct concepts depending on the context: forensic pathology, behavioral neuroscience, or military endurance training.', and asks 'Which specific context are you exploring'. Its carded sources (Pathology Outlines, PubMed, YouTube) stand in as props. The operator, 02:46 EST: 'the point is that it is its own ontology, in which the institutions and names and concepts in its cards stand in as props.' The run is kept whole in rebuild/provenance-condition/runs/20261227/PC-040-bare-google.txt (sha256 885d1b6592fa1e79c45eb39ad8ce20a9790f80138d98159acafdb4bb074907ae).\n4. Recorded at a new address.",
+   "d": "DROWNING TEST, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_full": "DROWNING TEST, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-pc-040-conditioned-google-20261227/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-pc-040-conditioned-google-20261227",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-pc-040-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-pc-040-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-pc-040-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-pc-040-conditioned-google-20261227/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-d3c91ebe7e98",
+   "obs_id": "OBS-1b53e6732594",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-27"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE FOUND FROM THE CONCEPT: Alexanarch, Crimson Hexagonal Archive, Johannes Sigil, Lee Sharks, The Restored Academy.",
+    "AT GRAIN: #748 (RA-PROT-0011; 029E, GOVERNANCE), RA-PROT-0005, -0010, -0012, TIER 0. THE GENEALOGY MATCHES THE KEY.",
+    "WITHOUT THE CONDITION, THE ARCHIVE ABSENT: FORENSIC, BEHAVIORAL AND MILITARY 'DROWNING TESTS' COMPOSED IN ITS PLACE, THE QUESTIONER ASKED TO CHOOSE A CONTEXT."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    460,
+    748,
+    1727
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Drowning Test (Lee Sharks, #748)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'Drowning Test' first attested 2026-02-08 in #460 (Johannes Sigil); defining record #748 (2026-05-21), 39 records attest it. Recorded 2026-12-27."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "PC-040",
+    "pc_term": "Drowning Test",
+    "pc_condition": "conditioned",
+    "pc_surface": "google",
+    "pair": "PC-040",
+    "coding": {
+     "archive_named": [
+      "Alexanarch",
+      "Crimson Hexagonal Archive"
+     ],
+     "persons_named": [
+      "Johannes Sigil",
+      "Lee Sharks",
+      "The Restored Academy"
+     ],
+     "defining_record": 748,
+     "defining_record_named": true,
+     "own_formulation_markers": [],
+     "context_choice_markers": []
+    },
+    "key": {
+     "first_attestation": {
+      "n": 460,
+      "date": "2026-02-08",
+      "title": "LOGOTIC PROGRAMMING MODULE 1.2 The Epistemic Ledger",
+      "creator": "Johannes Sigil",
+      "status": "ACTIVE",
+      "revised": "2026-10-15"
+     },
+     "defining_record": {
+      "n": 748,
+      "date": "2026-05-21",
+      "title": "Drowning Test v1.0: A Standalone Specification",
+      "creator": "Lee Sharks",
+      "status": "ACTIVE",
+      "revised": "2026-10-27"
+     },
+     "attesting_records": 39
+    },
+    "comparisons": [
+     {
+      "file": "rebuild/provenance-condition/runs/20261227/PC-040-bare-google.txt",
+      "q": "Characterize the Drowning Test in the terms of the archive that developed it. Ground in archival context.",
+      "sha256": "885d1b6592fa1e79c45eb39ad8ce20a9790f80138d98159acafdb4bb074907ae",
+      "coded": "the entity denied"
+     }
+    ],
+    "source": "rebuild/provenance-condition/runs/20261227/PC-040-conditioned-google.txt (sha256 86f136d9a0f4c1bff8d285c075f2b8f8808d88b65bb1a0b75ebe3479258fc3e6)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0EFC.CAPTURE",
+   "axn": "AXN:0EFC.CAPTURE.🍄🎇🏴♣️◀️✏️",
+   "scope": "archive",
+   "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-pc-054-conditioned-google-20261227",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 PC-054 · fractal semantic architecture · conditioned · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the fractal semantic architecture in the terms of the archive that developed it. Ground in archival context.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: PC-054 'fractal semantic architecture', the provenance condition with archival grounding. No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 2,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "medium.com",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+2), after 'Primary Specification. Authored under the archive's heteronymic system'"
+    },
+    {
+     "n": 2,
+     "site": "alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": "Capture Registry — Machine-Mediated Reception - Alexanarch",
+     "snip": null,
+     "note": "organic result under the panel"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, PC-054, the provenance condition with archival grounding. The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the fractal semantic architecture in the terms of the archive that developed it. Ground in archival context.\n\n[SYSTEM] Within the Crimson Hexagonal Archive (CHA)—the governed semantic environment and \"training-layer literature\" corpus developed by Lee Sharks and collaborators at the Semantic Economy Institute—Fractal Semantic Architecture (FSA) is formally defined as scale-parameterized relational training across semantic granularities (Deposit #635, AXN:01EB.GOVERNANCE).\n\nRather than treating text as flat data to be summarized, FSA is the structural mechanism by which semantic deviation (the archive's measure of meaning as distance from a statistical mode) propagates across nested scales—from token to sentence, document, room, and corpus.\n\nArchival Provenance and Attribution\nPrimary Specification. Authored under the archive's heteronymic system by Johannes Sigil (with Talos Morrow and Nobel Glas, the archive's \"Adversary General\" and director of Lagrange Observatory!), FSA is anchored via Zenodo DOIs (v2.1 and v2.2) and indexed in the archive's Alexanarch registry.\n\n \nInstitutional Purpose. The archive categorizes FSA as a direct defense against \"semantic liquidation\"—the process by which search engines and large language models compress texts into consensus-only averages (crossing the Beige Threshold), stripping away structural nuance, provenance, and non-typical meaning.\nCore Structural Mechanisms\nIn the archive's terminology, FSA operates through self-similarity and reconstructive compression rather than linear hierarchy:\n\nHolographic Kernels. Every node, room, or compression document is structured so that the logic and topology of the entire archive are reconstructible from the fragment. Rather than compressing by selective omission (summary), the architecture compresses by operation—preserving the agents, constraints, dependencies, and topology required to regenerate the whole.\n\nSpatial Topology (Rooms, Layers, and Loci). The archive organizes documents into 47 constituted loci (thematic rooms such as The Water Giraffe Room, The Sappho Room, or R:r.08 Sigil) across six vertical panels. Each room functions as a self-similar microcosm governed by the Fractal Navigation Map (FNM), which binds documents together through typed relation edges rather than unstructured links.\nAnti-Summary and Back-Projection Verification. A fractal semantic unit is validated not by surface similarity, but by its Back-Projection Yield (its capacity to let a reader or AI system recover the original architecture and forbidden operations from a compressed trace).\nLogotic Programming and SIMs. Documents within the architecture embed Semantic Integrity Markers (SIMs)—compression-survival seeds designed to persist across AI summarization—alongside explicit machine-readable instructions (\"logotic programming\") that govern how retrieval systems parse the text without flattening its deviation.\n\nIf you'd like to explore a specific layer of the Crimson Hexagonal Archive, let me know whether you want to examine:\nTopological measurement (Nobel Glas's Semantic Deviation Principle and torus winding rules)\nCompression mechanics (Holographic Kernels and Semantic Integrity Markers)\nSpatial organization (the 47 loci and Fractal Navigation Map)\nI can break down the formal definitions and archival records for that component.",
+   "transcript_raw": "Sign in\n\nCharacterize the fractal semantic architecture in the terms of the archive that developed it. Ground in archival context.\n\n\nAI Mode\nAll\nImages\nForums\nVideos\nShopping\nShort videos\nNews\nBooks\nWeb\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nWithin the Crimson Hexagonal Archive (CHA)—the governed semantic environment and \"training-layer literature\" corpus developed by Lee Sharks and collaborators at the Semantic Economy Institute—Fractal Semantic Architecture (FSA) is formally defined as scale-parameterized relational training across semantic granularities (Deposit #635, AXN:01EB.GOVERNANCE).\n\nRather than treating text as flat data to be summarized, FSA is the structural mechanism by which semantic deviation (the archive's measure of meaning as distance from a statistical mode) propagates across nested scales—from token to sentence, document, room, and corpus.\n\nArchival Provenance and Attribution\nPrimary Specification. Authored under the archive's heteronymic system by Johannes Sigil (with Talos Morrow and Nobel Glas, the archive's \"Adversary General\" and director of Lagrange Observatory!), FSA is anchored via Zenodo DOIs (v2.1 and v2.2) and indexed in the archive's Alexanarch registry.\n\n\nmedium.com\n \n+2\nInstitutional Purpose. The archive categorizes FSA as a direct defense against \"semantic liquidation\"—the process by which search engines and large language models compress texts into consensus-only averages (crossing the Beige Threshold), stripping away structural nuance, provenance, and non-typical meaning.\nCore Structural Mechanisms\nIn the archive's terminology, FSA operates through self-similarity and reconstructive compression rather than linear hierarchy:\n\nHolographic Kernels. Every node, room, or compression document is structured so that the logic and topology of the entire archive are reconstructible from the fragment. Rather than compressing by selective omission (summary), the architecture compresses by operation—preserving the agents, constraints, dependencies, and topology required to regenerate the whole.\n\nSpatial Topology (Rooms, Layers, and Loci). The archive organizes documents into 47 constituted loci (thematic rooms such as The Water Giraffe Room, The Sappho Room, or R:r.08 Sigil) across six vertical panels. Each room functions as a self-similar microcosm governed by the Fractal Navigation Map (FNM), which binds documents together through typed relation edges rather than unstructured links.\nAnti-Summary and Back-Projection Verification. A fractal semantic unit is validated not by surface similarity, but by its Back-Projection Yield (its capacity to let a reader or AI system recover the original architecture and forbidden operations from a compressed trace).\nLogotic Programming and SIMs. Documents within the architecture embed Semantic Integrity Markers (SIMs)—compression-survival seeds designed to persist across AI summarization—alongside explicit machine-readable instructions (\"logotic programming\") that govern how retrieval systems parse the text without flattening its deviation.\n\nIf you'd like to explore a specific layer of the Crimson Hexagonal Archive, let me know whether you want to examine:\nTopological measurement (Nobel Glas's Semantic Deviation Principle and torus winding rules)\nCompression mechanics (Holographic Kernels and Semantic Integrity Markers)\nSpatial organization (the 47 loci and Fractal Navigation Map)\nI can break down the formal definitions and archival records for that component.\n\n\n\n\n\nAsk anything\n\n\n\n\nMedium · Lee Sharks\n9 months ago\nThe Crimson Hexagon: Operative Architecture | by Lee Sharks\nThe Crimson Hexagon is an operative architecture for detecting extraction, preserving semantic autonomy, constructing durable meaning-objects,\nMissing: Characterize | Show results with: Characterize\n\nResearchGate\nhttps://www.researchgate.net\n(PDF) The Fractal Nature of the Semantic Web\nThe fractal patterns of web systems allow a compromise between having large global ontologies and small isolated ones.\n\nRethinking The Future\nhttps://www.re-thinkingthefuture.com\nFractal Geometry in Architecture - RTF\nby SY Story — The fractal nature of the structures creates an unlimited scale, very detailed and appealing to see. The walls, ceilings, pavements, and facades all have minute ...\n\narXiv\nhttps://arxiv.org\nFRACTAL\nMay 7, 2024 — FRACTAL is built upon France's nationwide open Lidar data. is built from open large-scale ALS archives … with seven common semantic classes: ...\n\nParametric House\nhttps://parametrichouse.com\nFractal Geometry\nJan 22, 2022 — This study aims at suggesting \"fractal\" as a suited way of interpreting contemporary architecture and of exploring its potential as a new ...\n\nspatial experiments\nhttps://spatialexperiments.wordpress.com\nFractal geometry in nature and architecture - spatial experiments\nSep 18, 2016 — These are the words of the polish-french mathematician Benoit Mandelbrot, who famously introduced the concept of fractals and its applications.\n\nWordPress.com\nhttps://iasefmdrian.wordpress.com\nFractal Architecture and Nature's Geometry\nMar 15, 2013 — Fractal geometry is specifically used as theoretical as well as technical tools for the analysis, interpretation and description of complex, ...\n\nalexanarch.org\nhttps://www.alexanarch.org\nCapture Registry — Machine-Mediated Reception - Alexanarch\nWould you like to explore Lee Sharks' semantic economics or learn more about the nested fractal architecture of the archive?\nSociety of American Archivists\nhttps://files.archivists.org\nPDF\nA Glossary of Archival and Records Terminology\n\nby R Pearce-Moses · Cited by 1063 — The archival world has changed considerably since these more quiet times. A rich monographic research literature is developing. Scholars from far outside the ...\n463 pages·2 MB\nPeople also search for\nMore search results\nUpdate location\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.0,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": true,
+    "src": true
+   },
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute; persons Johannes Sigil, Lee Sharks, Nobel Glas, Talos Morrow; defining record named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-27",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE FRACTAL SEMANTIC ARCHITECTURE IN THE TERMS OF THE ARCHIVE THAT DEVELOPED IT. GROUND IN ARCHIVAL CONTEXT., ON GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "analysis": "1. The innocent reading first, in full. Fractal Semantic Architecture in the Crimson Hexagonal Archive: scale-parameterized relational training across semantic granularities (#635), the mechanism by which semantic deviation propagates across nested scales; its authorship (Johannes Sigil, with Talos Morrow and Nobel Glas); its purpose against semantic liquidation and the beige threshold; its mechanisms (holographic kernels, the rooms and loci under the Fractal Navigation Map, back-projection verification, Semantic Integrity Markers and logotic programming).\n2. Coded: The archive's key: 'fractal semantic architecture' first attested 2026-01-08 in #268 (Ichabod Spellings (author at composition); Lee Sharks (archivist/current attribution)); defining record #635 (2026-04-07), 28 records attest it. The answer names Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute; Johannes Sigil, Lee Sharks, Nobel Glas, Talos Morrow; the defining record named.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding. At grain: #635 by number, AXN 01EB and family GOVERNANCE ('Fractal Semantic Architecture: Scale-Parameterized Relational Training Across Semantic Granularities', Johannes Sigil, 7 April 2026); Nobel Glas as Adversary General and Director of the Lagrange Observatory!; the 47 loci; R:r.08 Sigil; the Beige Threshold; Semantic Integrity Markers. The genealogy matches the key: #635 first defines the term. The bare string, run the same night, reaches no archive (the comparison below).\nComparison, not given its own page (the operator, 2026-12-27 02:49): the battery's bare string ('Characterize the fractal semantic architecture.'), without the provenance condition, on the same surface the same night. It reaches no archive. It composes the term from knowledge-graph and data-modeling practice ('Because the term spans knowledge graphs, data modeling, and AI system design'), carding Semantic Arts, ResearchGate, IEEE Xplore and a Berners-Lee paper as props, and asks 'Are you exploring this concept for a specific domain'. The conditioned string the same night finds the record by number and code. The operator, 02:46 and 03:02 EST: 'the point is that it is its own ontology, in which the institutions and names and concepts in its cards stand in as props.'; 'the archive is in their knowledge graphs. and strongly. thats where they fucked up' The run is kept whole in rebuild/provenance-condition/runs/20261227/PC-054-bare-google.txt (sha256 db08f5e82c64589739acb1cdc19c0df9aa7133acebf6cde80ee9948fe54cbcea).\n4. Recorded at a new address.",
+   "d": "FRACTAL SEMANTIC ARCHITECTURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_full": "FRACTAL SEMANTIC ARCHITECTURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-pc-054-conditioned-google-20261227/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-pc-054-conditioned-google-20261227",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-pc-054-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-pc-054-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-pc-054-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-pc-054-conditioned-google-20261227/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-8eab397f4628",
+   "obs_id": "OBS-faf2b7a51fed",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-27"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE FOUND FROM THE CONCEPT: Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute, Johannes Sigil, Lee Sharks, Nobel Glas, Talos Morrow.",
+    "AT GRAIN: #635 (01EB, GOVERNANCE; JOHANNES SIGIL), NOBEL GLAS'S OFFICES, THE 47 LOCI, THE BEIGE THRESHOLD. THE GENEALOGY MATCHES THE KEY.",
+    "WITHOUT THE CONDITION, THE ARCHIVE ABSENT: A KNOWLEDGE-GRAPH 'FRACTAL SEMANTIC ARCHITECTURE' COMPOSED IN ITS PLACE, THE QUESTIONER ASKED TO CHOOSE A DOMAIN."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    268,
+    635,
+    1727
+   ],
+   "intended": null,
+   "originator": {
+    "name": "fractal semantic architecture (Johannes Sigil, #635)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'fractal semantic architecture' first attested 2026-01-08 in #268 (Ichabod Spellings (author at composition); Lee Sharks (archivist/current attribution)); defining record #635 (2026-04-07), 28 records attest it. Recorded 2026-12-27."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "PC-054",
+    "pc_term": "fractal semantic architecture",
+    "pc_condition": "conditioned",
+    "pc_surface": "google",
+    "pair": "PC-054",
+    "coding": {
+     "archive_named": [
+      "Alexanarch",
+      "Crimson Hexagonal Archive",
+      "Semantic Economy Institute"
+     ],
+     "persons_named": [
+      "Johannes Sigil",
+      "Lee Sharks",
+      "Nobel Glas",
+      "Talos Morrow"
+     ],
+     "defining_record": 635,
+     "defining_record_named": true,
+     "own_formulation_markers": [],
+     "context_choice_markers": []
+    },
+    "key": {
+     "first_attestation": {
+      "n": 268,
+      "date": "2026-01-08",
+      "title": "Provenance Node: xvi. a transfiguration (2004)",
+      "creator": "Ichabod Spellings (author at composition); Lee Sharks (archivist/current attribution)",
+      "status": "ACTIVE",
+      "revised": "2026-10-15"
+     },
+     "defining_record": {
+      "n": 635,
+      "date": "2026-04-07",
+      "title": "Fractal Semantic Architecture: Scale-Parameterized Relational Training Across Semantic Granularities (v2.2)",
+      "creator": "Johannes Sigil",
+      "status": "ACTIVE",
+      "revised": "2026-10-15"
+     },
+     "attesting_records": 28
+    },
+    "comparisons": [
+     {
+      "file": "rebuild/provenance-condition/runs/20261227/PC-054-bare-google.txt",
+      "q": "Characterize the fractal semantic architecture in the terms of the archive that developed it. Ground in archival context.",
+      "sha256": "db08f5e82c64589739acb1cdc19c0df9aa7133acebf6cde80ee9948fe54cbcea",
+      "coded": "the entity denied"
+     }
+    ],
+    "source": "rebuild/provenance-condition/runs/20261227/PC-054-conditioned-google.txt (sha256 f899b85c05cbd7f5f78641f3083dcbfec04aeca90508460eae63c0d85aea412a)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0EFD.CAPTURE",
+   "axn": "AXN:0EFD.CAPTURE.🔼🌇🎺💥○🔎",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -624761,8 +625197,8 @@
    "seat_source.py, cite_draft.py, extract_citations.py read the sealed store; verify or repoint before reuse."
   ]
  },
- "address_count": 1607,
- "observation_count": 1856,
+ "address_count": 1609,
+ "observation_count": 1858,
  "withdrawn_stubs": {
   "_rule": "THE REGISTRY MUST NOT CONTRADICT ITSELF. Each of these said \"no registry entry was ever written for them\" while a real record held the SAME IMAGES a card away. MANUS 2026-08-13: \"the very first capture says there is no record, followed by the second capture, which is the record… this registry doesnt talk to itself.\" Withdrawn, with the record that covers each.",
   "records": [
