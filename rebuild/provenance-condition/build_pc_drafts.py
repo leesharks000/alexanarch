@@ -20,6 +20,7 @@ for d in R:
     for part in re.split(r"\s*[·;,&/()]\s*|\s+and\s+|\s+with\s+|\s+under\s+", d["creator"] or ""):
         part = re.sub(r"^(Dr|Rev)\. ", "", part.strip())
         if len(part.split()) >= 2 and len(part) < 40 and part[0].isupper(): NAMES.add(part)
+NAMES = {n for n in NAMES if not re.search(r"Institute|Economy|Archive|Press|Journal|Assembly|Library|Lab\b|School|Society", n)}
 NAMES -= {"No explicit author line in frozen body", "Assembly witness", "Assembly Chorus", "The Assembly Chorus", "Crimson Hexagonal Archive"}
 ARCHIVE = re.compile(r"alexanarch|crimson hexagon(?:al)?(?: archive)?|crimsonhexagonal|semantic economy institute", re.I)
 SELF = re.compile(r"\bI would (?:call|define|formulate|characterize|frame|describe|propose)\b|\bI propose\b|\bmy (?:formulation|definition|proposed)\b|\bone could define\b|\bwe can (?:define|represent the idea)\b", re.I)
@@ -60,7 +61,13 @@ def body_of(raw, surface):
 def build(day):
     run = H / "runs" / day; RD = json.load(open(run / "readings.json")) if (run / "readings.json").exists() else {}
     out = []
+    # A run that denies the entity is not given its own page (the operator, 2026-12-27 02:49: "they would be cited"); it is read as a
+    # comparison inside the run that returns the entity, named in readings.json by "comparison_into".
+    COMP = {}
+    for fn, rd0 in RD.items():
+        if rd0.get("comparison_into"): COMP.setdefault(rd0["comparison_into"], []).append(fn)
     for f in sorted(run.glob("PC-*.txt")):
+        if RD.get(f.name, {}).get("comparison_into"): print("held as a comparison inside", RD[f.name]["comparison_into"], ":", f.name); continue
         m = re.fullmatch(r"(PC-\d{3,4})-(bare|conditioned|origin_only|context_control)(?:-([a-z0-9]+))?-(chatgpt|google)\.txt", f.name)
         if not m: print("skip (name):", f.name); continue
         pid, cond, variant, surf = m.groups(); e = BAT[pid]; rd = RD.get(f.name, {}); q = rd.get("q") or e["prompts"][cond]
@@ -103,11 +110,14 @@ def build(day):
             reading=f"{q.upper()}, ON {surface.upper()} — {head.lower()}" + (f"; {rd.get('reading_tail')}" if rd.get("reading_tail") else "."),
             analysis="1. The innocent reading first, in full. " + rd["reading"] + "\n2. Coded: " + key_line + " The answer names " + (", ".join(arch) if arch else "no archive") + "; " + (", ".join(people) if people else "no person of the archive") + "; the defining record " + ("named" if rec_named else "not named") + "."
                      + (" It offers the concept in its own voice: " + "; ".join(map(W, own[:3])) + "." if own else "") + (" It asks the reader to choose a context: " + "; ".join(map(W, choose[:2])) + "." if choose else "")
-                     + "\n3. Under the sophistry measure (" + SEE + "), " + rd.get("measure", "no finding beyond the coding.") + "\n4. " + ("Recorded at a new address." if not rd.get("longitudinal") else "A later observation at a seated address."),
-            findings=[head + (": " + ", ".join(arch + people) if (arch or people) else "") + "."] + rd.get("findings", []),
+                     + "\n3. Under the sophistry measure (" + SEE + "), " + rd.get("measure", "no finding beyond the coding.")
+                     + "".join("\nComparison, not given its own page (the operator, 2026-12-27 02:49): " + RD[fn]["comparison_q_note"] + " " + RD[fn]["measure"] + f" The run is kept whole in rebuild/provenance-condition/runs/{day}/{fn} (sha256 {sha((run / fn).read_text(encoding='utf-8'))})." for fn in COMP.get(f.name, []))
+                     + "\n4. " + ("Recorded at a new address." if not rd.get("longitudinal") else "A later observation at a seated address."),
+            findings=[head + (": " + ", ".join(arch + people) if (arch or people) else "") + "."] + rd.get("findings", []) + [x for fn in COMP.get(f.name, []) for x in RD[fn].get("findings", [])],
             mt=f"EA-ES-PC-01 {pid} · {e['term']} · {cond.replace('_', ' ')} · {surface}",
             notes={"instrument": "EA-ES-PC-01", "pc_id": pid, "pc_term": e["term"], "pc_condition": cond, "pc_surface": surf, "pair": pid, "coding": code,
                    "key": {"first_attestation": fa, "defining_record": dr, "attesting_records": e["attesting_records"]},
+                   **({"comparisons": [{"file": f"rebuild/provenance-condition/runs/{day}/{fn}", "q": RD[fn].get("q") or e["prompts"][cond], "sha256": sha((run / fn).read_text(encoding="utf-8")), "coded": "the entity denied"} for fn in COMP[f.name]]} if f.name in COMP else {}),
                    "source": f"rebuild/provenance-condition/runs/{day}/{f.name} (sha256 {sha(raw)})"})
         (run / (D["slug"] + ".json")).write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); out.append(D["slug"]); print("wrote", D["slug"], "|", head)
     return out
