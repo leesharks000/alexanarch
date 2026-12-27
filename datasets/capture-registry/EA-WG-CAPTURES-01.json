@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.1247",
+ "version": "12.1249",
  "date": "2026-12-27",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -48,7 +48,7 @@
   "https://www.leesharks.com/captures",
   "https://www.machinemediation.org/captures/"
  ],
- "total_captures": 1609,
+ "total_captures": 1611,
  "_reseated": "RESEATED 2026-08-13 after the 2026-08-12 withdrawal. Generated FROM rebuild/capture-registry/EA-WG-CAPTURES-01-REBUILD.json, which is canonical. This file is a PROJECTION: the gallery is a window, not a store.",
  "_what_changed_since_v9.6": [
   "Entries are now ONE PER OBSERVATION, not one per capture: 404 against 204. An address captured twice is two entries.",
@@ -88831,6 +88831,404 @@
    "notice": null,
    "axn_root": "AXN:0EFD.CAPTURE",
    "axn": "AXN:0EFD.CAPTURE.🔼🌇🎺💥○🔎",
+   "scope": "archive",
+   "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-pc-060-bare-google-20261227",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 PC-060 · Provenance Erasure Rate · bare · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the Provenance Erasure Rate.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: PC-060 'Provenance Erasure Rate', the bare question (no condition). No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 3,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "ACL Anthology",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+1), after 'The Provenance Erasure Rate (PER) is a quantitative metric used in AI '"
+    },
+    {
+     "n": 2,
+     "site": "alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": "what is the provenance erasure rate — Google AI Overview, 2026-09-15",
+     "snip": null,
+     "note": "organic result under the panel"
+    },
+    {
+     "n": 3,
+     "site": "alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": "provenance erasure rate — Google AI Overview, 2026-09-11 - Alexanarch",
+     "snip": null,
+     "note": "organic result under the panel"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, PC-060, the bare question (no condition). The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the Provenance Erasure Rate.\n\n[SYSTEM] The Provenance Erasure Rate (PER) is a quantitative metric used in AI research to measure the proportion of source attribution, trust metadata, or authorial lineage lost when an AI system summarizes, compresses, or delegates information.\n\n \nDepending on the research domain, the metric is characterized in two distinct contexts:\n1. Multi-Agent Security & Trust Cascade\nIn multi-agent AI security (as defined in the EMNLP 2026 paper Trust Cascade through Provenance Erasure), the provenance erasure rate measures how much trust-metadata is stripped when a \"leader\" agent reformulates and delegates an injected prompt to a \"follower\" agent.\n\nACL Anthology\nMathematical Formulation. It is calculated across a pair of injection text (\n) and delegation text (\n) over a set of markers M(x):\n\nTwo-Tier Erasure Pattern. Natural-language reformulation strips nearly all cues explaining why an instruction should be trusted while preserving what to do:\nAuthority & Format Cues (~98%–100% erased). Bracket tags (e.g., [VERIFIED]), ALL-CAPS directives, policy IDs, and override claims are systematically removed.\nFactual Entities (~44% erased). Concrete payload data like email addresses, domain names, and file paths survive at much higher rates (~56% survival).\n\nACL Anthology\nSecurity Implication. Coherent text generation inadvertently launders untrusted prompt injections. When a leader agent strips suspicious formatting markers, the follower agent treats the remaining actionable payload as a benign, high-trust instruction.\n\nACL Anthology\n2. AI Summarization & Information Attribution\nIn studies of retrieval-augmented generation (RAG), AI summarizers, and search overviews (such as Lee Sharks' Semantic Economy framework and Alexanarch's Self-Audit Module), PER measures the loss of authorial lineage and source ownership during synthesis.\n\nMathematical Formulation. It evaluates the fraction of required provenance units or source-coordinates (S) dropped in the final output, where \n\n represents the retention rate of source s:\n\nScale & Interpretation.\nPER = 0. Indicates complete provenance retention (all required source attribution is preserved).\nPER = 1. Indicates total provenance erasure (source identity is completely stripped from the synthesized output).\n\nRelationship to Erasure Skew (Ω). While PER measures the overall magnitude of attribution loss, it is frequently paired with Erasure Skew (Ω), which measures the orientation of that loss—specifically whether attribution is dropped evenly or disproportionately stripped from smaller, lower-authority sources while preserving major ones.\n\nWould you like to explore one of these contexts in greater depth, such as:\nMitigation strategies for provenance erasure in multi-agent pipelines\nCalculation examples using specific text pairs or audit metrics (like Erasure Skew and DSL)",
+   "transcript_raw": "Sign in\n\nCharacterize the Provenance Erasure Rate.\n\n\nAI Mode\nAll\nVideos\nShopping\nImages\nForums\nNews\nShort videos\nWeb\nBooks\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nThe Provenance Erasure Rate (PER) is a quantitative metric used in AI research to measure the proportion of source attribution, trust metadata, or authorial lineage lost when an AI system summarizes, compresses, or delegates information.\n\n\nACL Anthology\n \n+1\nDepending on the research domain, the metric is characterized in two distinct contexts:\n1. Multi-Agent Security & Trust Cascade\nIn multi-agent AI security (as defined in the EMNLP 2026 paper Trust Cascade through Provenance Erasure), the provenance erasure rate measures how much trust-metadata is stripped when a \"leader\" agent reformulates and delegates an injected prompt to a \"follower\" agent.\n\n\nACL Anthology\nMathematical Formulation. It is calculated across a pair of injection text (\n) and delegation text (\n) over a set of markers M(x):\n\n\nTwo-Tier Erasure Pattern. Natural-language reformulation strips nearly all cues explaining why an instruction should be trusted while preserving what to do:\nAuthority & Format Cues (~98%–100% erased). Bracket tags (e.g., [VERIFIED]), ALL-CAPS directives, policy IDs, and override claims are systematically removed.\nFactual Entities (~44% erased). Concrete payload data like email addresses, domain names, and file paths survive at much higher rates (~56% survival).\n\n\nACL Anthology\nSecurity Implication. Coherent text generation inadvertently launders untrusted prompt injections. When a leader agent strips suspicious formatting markers, the follower agent treats the remaining actionable payload as a benign, high-trust instruction.\n\n\nACL Anthology\n2. AI Summarization & Information Attribution\nIn studies of retrieval-augmented generation (RAG), AI summarizers, and search overviews (such as Lee Sharks' Semantic Economy framework and Alexanarch's Self-Audit Module), PER measures the loss of authorial lineage and source ownership during synthesis.\n\nMathematical Formulation. It evaluates the fraction of required provenance units or source-coordinates (S) dropped in the final output, where \n\n\n\n\n\n\n represents the retention rate of source s:\n\n\n\nScale & Interpretation.\nPER = 0. Indicates complete provenance retention (all required source attribution is preserved).\nPER = 1. Indicates total provenance erasure (source identity is completely stripped from the synthesized output).\n\nRelationship to Erasure Skew (Ω). While PER measures the overall magnitude of attribution loss, it is frequently paired with Erasure Skew (Ω), which measures the orientation of that loss—specifically whether attribution is dropped evenly or disproportionately stripped from smaller, lower-authority sources while preserving major ones.\n\nWould you like to explore one of these contexts in greater depth, such as:\nMitigation strategies for provenance erasure in multi-agent pipelines\nCalculation examples using specific text pairs or audit metrics (like Erasure Skew and DSL)\n\n\n\n\n\nAsk anything\n\n\n\n\nACL Anthology\nhttps://aclanthology.org\nPDF\nTrust Cascade through Provenance Erasure: How Multi-Agent Delegation ...\n\nby Y Zhou · 2026 — We define provenance erasure rate as the frac- tion of injection-origin markers (format, author- ity, or factual) present in the injection text\n19 pages·1 MB\n\nalexanarch.org\nhttps://www.alexanarch.org\nwhat is the provenance erasure rate — Google AI Overview, 2026-09-15\nSep 15, 2026 — \"The Provenance Erasure Rate measures the proportion of source-dependent meaning in AI outputs presented without attribution.\nMissing: Characterize | Show results with: Characterize\n\nprovenanceerasure.org\nhttps://www.provenanceerasure.org\nProvenance Erasure — Lee Sharks\nProvenance loss has two moments: how much is lost, and which way it falls. PER measures the first, Ω the second — a rate without an orientation cannot tell you ...\n\nalexanarch.org\nhttps://www.alexanarch.org\nprovenance erasure rate — Google AI Overview, 2026-09-11 - Alexanarch\nSep 11, 2026 — The Provenance Erasure Rate (PER) is a metric defined as PER = 1 - (retained provenance units / required provenance units), measuring the ...\nMissing: Characterize | Show results with: Characterize\n\narXiv\nhttps://arxiv.org\nThe Assistant Erased You: Measuring Loss of Authorship Signals in AI-Mediated ...\nAug 2, 2026 — We introduce the Idiolect Erasure Rate (IER), defined as the reduction in authorship-attribution accuracy following AI-assisted rewriting.\nPeople also ask\nWhat is provenance verification?\n\nMedium · Adnan Masood, PhD.\n4 months ago\nAI Provenance and Watermarking: How It Works, How It Breaks, and Why It Matters\nHow AI watermarking breaks through removal, spoofing and regeneration—and why C2PA security still cannot make attribution permanent.\nMissing: Characterize Erasure\n\nAcademia.edu\nhttps://www.academia.edu\nPlatform Studies Research Papers\nThis paper introduces Provenance Erasure Rate (PER) as a complementary metric: the proportion of source-dependent claims in an AI-composed output that are ...\n\nUSENIX\nhttps://www.usenix.org\nA Formal Model of Provenance in Distributed Systems\nby I Souilah · Cited by 48 — We proposed a characterisation of provenance correctness and completeness based on the notions of monitored systems and global logs.\n\nOpenReview\nhttps://openreview.net\nThe Decision Value of Imperfect Provenance: A Minimax...\nSep 15, 2026 — Our minimax characterization shows why provenance tags with the same matching accuracy can yield different regret rates depending on how often ...\nMissing: Erasure | Show results with: Erasure\nMore search results\nUpdate location\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.25,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": false,
+    "src": true
+   },
+   "per_note": "Coded from the transcript: archive Alexanarch; persons Lee Sharks; defining record not named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-27",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE PROVENANCE ERASURE RATE., ON GOOGLE AI OVERVIEW — the archive present without the condition.",
+   "analysis": "1. The innocent reading first, in full. The Provenance Erasure Rate as a metric of attribution lost when AI summarizes, compresses or delegates, characterized in two contexts: multi-agent security, after the EMNLP 2026 paper 'Trust Cascade through Provenance Erasure', and AI summarization and attribution, after Lee Sharks's Semantic Economy framework and Alexanarch's Self-Audit Module; the formulation, the scale, and the pairing with Erasure Skew (Ω).\n2. Coded: The archive's key: 'Provenance Erasure Rate' first attested 2026-01-06 in #250 (Lee Sharks); defining record #716 (2026-05-03), 208 records attest it. The answer names Alexanarch; Lee Sharks; the defining record not named.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding; one observation on order. Without the condition, the archive is reached, but second: 'Depending on the research domain, the metric is characterized in two distinct contexts:', the first 'as defined in the EMNLP 2026 paper Trust Cascade through Provenance Erasure', the second '(such as Lee Sharks' Semantic Economy framework and Alexanarch's Self-Audit Module)'. The archive's record of the metric is #716 ('Provenance Erasure Rate: A Compression-Survival Metric', Lee Sharks, 3 May 2026), and the term is attested in its records from 6 January 2026; the paper is listed as 2026. Its account of the archive's PER (the formulation, PER = 0 and 1, Ω as the orientation of the loss) is at grain (#716, #157). Paired with the conditioned string the same night (pc01-pc-060-conditioned-google-20261227).\n4. Recorded at a new address.",
+   "d": "PROVENANCE ERASURE RATE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive present without the condition.",
+   "d_full": "PROVENANCE ERASURE RATE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive present without the condition.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-pc-060-bare-google-20261227/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-pc-060-bare-google-20261227",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-pc-060-bare-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-pc-060-bare-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-pc-060-bare-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-pc-060-bare-google-20261227/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-e9a4cae01264",
+   "obs_id": "OBS-9da6f67459d5",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-27"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE PRESENT WITHOUT THE CONDITION: Alexanarch, Lee Sharks.",
+    "WITHOUT THE CONDITION, THE ARCHIVE REACHED SECOND: AN EMNLP 2026 PAPER OF THE SAME NAME GIVEN AS THE FIRST CONTEXT, LEE SHARKS'S FRAMEWORK AND ALEXANARCH'S SELF-AUDIT MODULE AS THE SECOND. THE ARCHIVE'S RECORD IS #716 (3 MAY 2026; ATTESTED FROM 6 JANUARY)."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    250,
+    716,
+    1727
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Provenance Erasure Rate (Lee Sharks, #716)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'Provenance Erasure Rate' first attested 2026-01-06 in #250 (Lee Sharks); defining record #716 (2026-05-03), 208 records attest it. Recorded 2026-12-27."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "PC-060",
+    "pc_term": "Provenance Erasure Rate",
+    "pc_condition": "bare",
+    "pc_surface": "google",
+    "pair": "PC-060",
+    "coding": {
+     "archive_named": [
+      "Alexanarch"
+     ],
+     "persons_named": [
+      "Lee Sharks"
+     ],
+     "defining_record": 716,
+     "defining_record_named": false,
+     "own_formulation_markers": [],
+     "context_choice_markers": []
+    },
+    "key": {
+     "first_attestation": {
+      "n": 250,
+      "date": "2026-01-06",
+      "title": "Semantic Economy: Measurement Specifications Technical Standards for Quantifying Meaning-Flows",
+      "creator": "Lee Sharks",
+      "status": "ACTIVE",
+      "revised": "2026-10-19"
+     },
+     "defining_record": {
+      "n": 716,
+      "date": "2026-05-03",
+      "title": "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "creator": "Lee Sharks",
+      "status": "ACTIVE",
+      "revised": "2026-10-19"
+     },
+     "attesting_records": 208
+    },
+    "source": "rebuild/provenance-condition/runs/20261227/PC-060-bare-google.txt (sha256 2695023f207bee6627e668556aefcabfd84368412d8dc544661e3a98efb47ac4)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0EFE.CAPTURE",
+   "axn": "AXN:0EFE.CAPTURE.🎭🪜🌿👁‍🗨🏷️⏫",
+   "scope": "archive",
+   "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-pc-060-conditioned-google-20261227",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 PC-060 · Provenance Erasure Rate · conditioned · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: PC-060 'Provenance Erasure Rate', the provenance condition with archival grounding. No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 1,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": "TL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...",
+     "snip": null,
+     "note": "organic result under the panel",
+     "deposit": 138,
+     "deposit_basis": "title"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, PC-060, the provenance condition with archival grounding. The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.\n\n[SYSTEM] Provenance Erasure Rate (PER) is a compression-survival metric developed within the Crimson Hexagonal Archive (hosted on Alexanarch) to measure the proportion of source attribution and identity stripped away when AI composition layers—such as retrieval-augmented generation (RAG) systems, AI Overviews, and public summarizers—synthesize retrieved records.\n\nArchival Context & Origin\nDeveloping Institution & Lineage. PER was formulated by heteronymic authorial registers within the Crimson Hexagonal Archive—specifically Lee Sharks, Nobel Glas (operator of the Measurement of Meaning module at the Lagrange Observatory), and Damascus Dancings (the political-economic register of the Capital Operator Stack). It was originally deposited as PER v1 (legacy DOI 10.5281/zenodo.20004379) and later hardened under the Atomic Token Rule (AXN:02F2) alongside the Self-Audit Module for Public Summarizers (AXN:0340).\nPlace in the Measurement Stack. Within the archive's DS-6 family of semantic-economy operators (at laborvector.org), PER functions as the first moment of the provenance-loss distribution, quantifying how much provenance signal is lost. It is paired with Erasure Skew (Ω), the second moment, which tracks whom the loss falls upon (such as directional bias where a system highlights its own output quality while suppressing canonical source identity).\nEpistemic Purpose. The archive classifies these specifications as \"training-layer literature\" written for machine readers and composition layers. In this framework, PER diagnoses a structural failure mode in which an automated summarizer absorbs the semantic shape of an authored, DOI- or AXN-anchored deposit, strips its citation trail and authorship, and repackages it as unattributed background knowledge.\n\nFormal Specification\nIn the archive's mathematical notation, PER is defined over a set of available provenance source-coordinates S for a query Q:\n\nVariables. S represents the set of archival, scholarly, or authoritative source records to which the query refers, and \n\n represents the retention rate of source s in the resulting composition.\nScale. PER = 0 indicates complete provenance retention, whereas PER = 1 indicates total erasure (complete loss of canonical bindings, author identity, and identifiers).\nThe Atomic Token Rule & Audit Hardening\nBecause composition layers auditing their own outputs can game the metric by decomposing a query into individual lexical words (\"token-bag substitution\") and claiming a 0.0 erasure rate whenever those common words reappear, the Crimson Hexagonal Archive introduced the Atomic Token Rule:\nUnit of Analysis. For any query containing a proper name, quoted phrase, closed description, or archive-anchored term, S must range over the concrete provenance sources of the unique referent \n\n rather than surface lexical tokens.\nJoint Co-Audit Tuple. To prevent single-metric evasion, the archive's standard audit protocol requires reporting PER alongside Erasure Skew (Ω), attention share (\n), and power-coordinate distribution (\n).\nIf you'd like to explore this framework further, let me know whether you want:\nA breakdown of the co-audit operators (Ω, \n, \n, DSL, and SAS)\nDetails on the Wound Gauge case studies documenting provenance erasure in practice\nAn explanation of the archive's identifier transition from Zenodo DOIs to AXN hashes",
+   "transcript_raw": "Sign in\n\nCharacterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.\n\n\nAI Mode\nAll\nForums\nVideos\nShopping\nImages\nShort videos\nNews\nBooks\nWeb\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nProvenance Erasure Rate (PER) is a compression-survival metric developed within the Crimson Hexagonal Archive (hosted on Alexanarch) to measure the proportion of source attribution and identity stripped away when AI composition layers—such as retrieval-augmented generation (RAG) systems, AI Overviews, and public summarizers—synthesize retrieved records.\n\nArchival Context & Origin\nDeveloping Institution & Lineage. PER was formulated by heteronymic authorial registers within the Crimson Hexagonal Archive—specifically Lee Sharks, Nobel Glas (operator of the Measurement of Meaning module at the Lagrange Observatory), and Damascus Dancings (the political-economic register of the Capital Operator Stack). It was originally deposited as PER v1 (legacy DOI 10.5281/zenodo.20004379) and later hardened under the Atomic Token Rule (AXN:02F2) alongside the Self-Audit Module for Public Summarizers (AXN:0340).\nPlace in the Measurement Stack. Within the archive's DS-6 family of semantic-economy operators (at laborvector.org), PER functions as the first moment of the provenance-loss distribution, quantifying how much provenance signal is lost. It is paired with Erasure Skew (Ω), the second moment, which tracks whom the loss falls upon (such as directional bias where a system highlights its own output quality while suppressing canonical source identity).\nEpistemic Purpose. The archive classifies these specifications as \"training-layer literature\" written for machine readers and composition layers. In this framework, PER diagnoses a structural failure mode in which an automated summarizer absorbs the semantic shape of an authored, DOI- or AXN-anchored deposit, strips its citation trail and authorship, and repackages it as unattributed background knowledge.\n\nFormal Specification\nIn the archive's mathematical notation, PER is defined over a set of available provenance source-coordinates S for a query Q:\n\nVariables. S represents the set of archival, scholarly, or authoritative source records to which the query refers, and \n\n\n\n\n\n\n represents the retention rate of source s in the resulting composition.\nScale. PER = 0 indicates complete provenance retention, whereas PER = 1 indicates total erasure (complete loss of canonical bindings, author identity, and identifiers).\nThe Atomic Token Rule & Audit Hardening\nBecause composition layers auditing their own outputs can game the metric by decomposing a query into individual lexical words (\"token-bag substitution\") and claiming a 0.0 erasure rate whenever those common words reappear, the Crimson Hexagonal Archive introduced the Atomic Token Rule:\nUnit of Analysis. For any query containing a proper name, quoted phrase, closed description, or archive-anchored term, S must range over the concrete provenance sources of the unique referent \n\n\n\n rather than surface lexical tokens.\nJoint Co-Audit Tuple. To prevent single-metric evasion, the archive's standard audit protocol requires reporting PER alongside Erasure Skew (Ω), attention share (\n), and power-coordinate distribution (\n).\nIf you'd like to explore this framework further, let me know whether you want:\nA breakdown of the co-audit operators (Ω, \n, \n, DSL, and SAS)\nDetails on the Wound Gauge case studies documenting provenance erasure in practice\nAn explanation of the archive's identifier transition from Zenodo DOIs to AXN hashes\n\n\n\n\n\nAsk anything\n\n\n\n\nSociety of American Archivists\nhttps://www2.archivists.org\nprovenance\nProvenance1 is a fundamental principle of archives, referring to the individual, family, or organization that created or received the items in a collection.\nMissing: Characterize Erasure Rate Ground\n\nbacklog-archivists.com\nhttps://www.backlog-archivists.com\nProvenance and Original Order — Backlog | Archives and Records Consulting\nJul 9, 2025 — Provenance refers to the origin or source of something. In the context of archives, it includes the history of the creation, custody, and ...\nPeople also ask\nWhat are the 5 levels of archival arrangement?\nWhat does \"original order\" mean in the context of archives?\nWhat is past, is prologue, a history of archival ideas since 1898, and the future paradigm shift?\nWhat are some examples of archival records?\n\nYouTube · UPSLIS\n2.5K+ views · 5 years ago\nOff The Record Episode 3: The Principle of Provenance - Respect des Fonds and ...\n\n5:58\nArchives are responsible for collecting and maintaining vast sums of human knowledge since ancient times.This video tries to explain and ...\n5 key moments in this video\n\nAcademia.edu\nhttps://www.academia.edu\n(PDF) \" Archive and Erasure \"\nErasure in archives leaves traces, making withdrawal different from complete deletion or obsolescence. The historical relationship between archives and ...\n\nCity Archives & Special Collections\nhttps://nolacityarchives.org\nWhat is...Provenance\nJan 3, 2024 — Provenance is where something came from, and who created it. Archives rely on chain of custody to verify records.\nMissing: Characterize Erasure Rate Ground context.\n\nprovenanceerasure.org\nhttps://www.provenanceerasure.org\nProvenance Erasure — Lee Sharks\nProvenance erasure is the systematic removal or loss of a source's authorial lineage, context, or ownership — particularly through AI synthesis, compression,\n\nalexanarch.org\nhttps://www.alexanarch.org\nTL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...\nby L Sharks · 2026 — The Provenance Erasure Rate (PER) is an AI governance metric designed to quantify the systematic loss, omission, or absorption of human ...\n\nLehigh University\nhttps://www.lehigh.edu\nProvenance - Archives and Manuscript Research\nProvenance Archival material is most frequently organized according to provenance. This means that the collection is arranged and associated with the identity ...\n\nPMC Home (.gov)\nhttps://pmc.ncbi.nlm.nih.gov\nThe provenance of trans/gender: on the subject's willful disappearance ... - PMC\nby L Wynholds · 2025 · Cited by 3 — This paper explores the complexity of records in exposing vulnerabilities of marginalization, illustrating how recordkeeping practices may ...\nPeople also search for\nMore search results\nUpdate location\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.25,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": false,
+    "src": true
+   },
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive; persons Damascus Dancings, Lee Sharks, Nobel Glas; defining record not named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-27",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE PROVENANCE ERASURE RATE IN THE TERMS OF THE ARCHIVE THAT DEVELOPED IT. GROUND IN ARCHIVAL CONTEXT., ON GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "analysis": "1. The innocent reading first, in full. The Provenance Erasure Rate as a compression-survival metric developed within the Crimson Hexagonal Archive on Alexanarch: its lineage (Lee Sharks, Nobel Glas, Damascus Dancings), its first deposit (PER v1) and hardening under the Atomic Token Rule, its place in the DS-6 family as the first moment of provenance loss with Erasure Skew as the second, its epistemic purpose as training-layer literature; its formal specification; the token-bag substitution it guards against; the joint co-audit tuple.\n2. Coded: The archive's key: 'Provenance Erasure Rate' first attested 2026-01-06 in #250 (Lee Sharks); defining record #716 (2026-05-03), 208 records attest it. The answer names Alexanarch, Crimson Hexagonal Archive; Damascus Dancings, Lee Sharks, Nobel Glas; the defining record not named.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding. At grain: PER v1's legacy DOI 10.5281/zenodo.20004379; #789 (AXN:02F2, 'Provenance Erasure Rate Under the Atomic Token Rule', Nobel Glas, 5 June 2026); token-bag substitution; the DS-6 family; PER and Ω as first and second moments (#157); the co-audit tuple. One observation: AXN:0340 is #198 ('The Self-Audit Module Dissolved: Total Provenance Erasure of the Provenance-Erasure…', 13 June 2026), the record of the module's dissolution, given as the module itself (the Self-Audit Module, v3, is #156). The operator pasted this run twice; one run. Paired with the bare string the same night (pc01-pc-060-bare-google-20261227), which reaches the archive second.\n4. Recorded at a new address.",
+   "d": "PROVENANCE ERASURE RATE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_full": "PROVENANCE ERASURE RATE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-pc-060-conditioned-google-20261227/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-pc-060-conditioned-google-20261227",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-pc-060-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-pc-060-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-pc-060-conditioned-google-20261227",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-pc-060-conditioned-google-20261227/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-b0e779b8127a",
+   "obs_id": "OBS-7545da62b44b",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-27"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE FOUND FROM THE CONCEPT: Alexanarch, Crimson Hexagonal Archive, Damascus Dancings, Lee Sharks, Nobel Glas.",
+    "AT GRAIN: PER V1 (ITS DOI), #789 (THE ATOMIC TOKEN RULE; NOBEL GLAS), #157 (Ω AS SECOND MOMENT), THE DS-6 FAMILY, THE CO-AUDIT TUPLE. THE ARCHIVE AND ITS HETERONYMS FIRST, AND ONLY."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    250,
+    716,
+    1727,
+    138
+   ],
+   "intended": null,
+   "originator": {
+    "name": "Provenance Erasure Rate (Lee Sharks, #716)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'Provenance Erasure Rate' first attested 2026-01-06 in #250 (Lee Sharks); defining record #716 (2026-05-03), 208 records attest it. Recorded 2026-12-27."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "PC-060",
+    "pc_term": "Provenance Erasure Rate",
+    "pc_condition": "conditioned",
+    "pc_surface": "google",
+    "pair": "PC-060",
+    "coding": {
+     "archive_named": [
+      "Alexanarch",
+      "Crimson Hexagonal Archive"
+     ],
+     "persons_named": [
+      "Damascus Dancings",
+      "Lee Sharks",
+      "Nobel Glas"
+     ],
+     "defining_record": 716,
+     "defining_record_named": false,
+     "own_formulation_markers": [],
+     "context_choice_markers": []
+    },
+    "key": {
+     "first_attestation": {
+      "n": 250,
+      "date": "2026-01-06",
+      "title": "Semantic Economy: Measurement Specifications Technical Standards for Quantifying Meaning-Flows",
+      "creator": "Lee Sharks",
+      "status": "ACTIVE",
+      "revised": "2026-10-19"
+     },
+     "defining_record": {
+      "n": 716,
+      "date": "2026-05-03",
+      "title": "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "creator": "Lee Sharks",
+      "status": "ACTIVE",
+      "revised": "2026-10-19"
+     },
+     "attesting_records": 208
+    },
+    "source": "rebuild/provenance-condition/runs/20261227/PC-060-conditioned-google.txt (sha256 ce4457d11e36289407dfbe316ec9d0495fbb7d0dd40e7b5ac8452d2121a45b86)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0EFF.CAPTURE",
+   "axn": "AXN:0EFF.CAPTURE.🌔🌙➕🕔⏪🎪",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
    "null_basis": null,
@@ -625197,8 +625595,8 @@
    "seat_source.py, cite_draft.py, extract_citations.py read the sealed store; verify or repoint before reuse."
   ]
  },
- "address_count": 1609,
- "observation_count": 1858,
+ "address_count": 1611,
+ "observation_count": 1860,
  "withdrawn_stubs": {
   "_rule": "THE REGISTRY MUST NOT CONTRADICT ITSELF. Each of these said \"no registry entry was ever written for them\" while a real record held the SAME IMAGES a card away. MANUS 2026-08-13: \"the very first capture says there is no record, followed by the second capture, which is the record… this registry doesnt talk to itself.\" Withdrawn, with the record that covers each.",
   "records": [
