@@ -1,10 +1,10 @@
 {
  "description": "Central AXN registry: every allocated position across all mint routes, position- and kernel-keyed.",
- "generated": "2026-12-27T08:08:11Z",
- "positions_count": 3795,
+ "generated": "2026-12-27T08:12:06Z",
+ "positions_count": 3797,
  "symbolon_entries": 86,
  "non_entries": 150,
- "capture_positions": 1611,
+ "capture_positions": 1613,
  "release_positions": 60,
  "panel_positions": 28,
  "contested_count": 6,
@@ -27780,7 +27780,8 @@
     "AXN:0A39.RELEASE.↗️▶️🪟♠️🏁☉",
     "AXN:0A39.RELEASE.↙️⏬🗿🌪️🌕🌔",
     "AXN:0A39.RELEASE.👇🌃🪐⏰☁️💎",
-    "AXN:0A39.RELEASE.➗🧊🧪🏁🚀🚀"
+    "AXN:0A39.RELEASE.➗🧊🧪🏁🚀🚀",
+    "AXN:0A39.RELEASE.🔽🦋⊕🟢🎲🛡️"
    ]
   },
   "0A3A": {
@@ -42917,6 +42918,30 @@
    "allocated": "2026-12-27",
    "observations": {
     "pc01-pc-060-conditioned-google-20261227": "AXN:0EFF.CAPTURE.🌔🌙➕🕔⏪🎪"
+   }
+  },
+  "0F00": {
+   "axn": "AXN:0F00.CAPTURE",
+   "root": "AXN:0F00.CAPTURE",
+   "source": "capture",
+   "family": "CAPTURE",
+   "record": "https://www.alexanarch.org/captures/pc01-pc-061-bare-google-20261227/",
+   "q": "Characterize the Erasure Skew.",
+   "allocated": "2026-12-27",
+   "observations": {
+    "pc01-pc-061-bare-google-20261227": "AXN:0F00.CAPTURE.🤲🗡️🍁🌃🕕⏹️"
+   }
+  },
+  "0F01": {
+   "axn": "AXN:0F01.CAPTURE",
+   "root": "AXN:0F01.CAPTURE",
+   "source": "capture",
+   "family": "CAPTURE",
+   "record": "https://www.alexanarch.org/captures/pc01-pc-061-conditioned-google-20261227/",
+   "q": "Characterize the Erasure Skew in the terms of the archive that developed it. Ground in archival context.",
+   "allocated": "2026-12-27",
+   "observations": {
+    "pc01-pc-061-conditioned-google-20261227": "AXN:0F01.CAPTURE.🍂🚨🎵⛳🌖🧭"
    }
   }
  },
@@ -82962,6 +82987,26 @@
    "date": "2026-12-27",
    "surface": "Google AI Overview"
   },
+  "b15a77e267f7050c0ae46cdce712888f52566765a71653ff22be0c0c60d054c0": {
+   "role": "capture-observation",
+   "axn": "AXN:0F00.CAPTURE.🤲🗡️🍁🌃🕕⏹️",
+   "root": "AXN:0F00.CAPTURE",
+   "source": "capture",
+   "observation": "pc01-pc-061-bare-google-20261227",
+   "sealed": "/data/captures/sealed/pc01-pc-061-bare-google-20261227.json",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview"
+  },
+  "78c08754055071dab8aaa0f235dd129b2ad4f062569d896f12b92e7adf441de6": {
+   "role": "capture-observation",
+   "axn": "AXN:0F01.CAPTURE.🍂🚨🎵⛳🌖🧭",
+   "root": "AXN:0F01.CAPTURE",
+   "source": "capture",
+   "observation": "pc01-pc-061-conditioned-google-20261227",
+   "sealed": "/data/captures/sealed/pc01-pc-061-conditioned-google-20261227.json",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview"
+  },
   "9e8035653207b5c622507de9ec7c5aa1d4188b211e9ce47701d4482b4c754a60": {
    "role": "capture-observation",
    "axn": "AXN:076D.CAPTURE.■♠️🧲🕓⚙️🌘",
@@ -98271,6 +98316,16 @@
    "label": "12.1249",
    "basis": "manifest",
    "manifest": "/data/releases/manifests/capture-registry/12.1249.sha256"
+  },
+  "d57c96c48d2de87a0ef24d0b8c212d67f9a3f764a51f00a7fc1049f3e5dc4b34": {
+   "role": "release",
+   "axn": "AXN:0A39.RELEASE.🔽🦋⊕🟢🎲🛡️",
+   "root": "AXN:0A39.RELEASE",
+   "source": "release",
+   "object": "capture-registry",
+   "label": "12.1251",
+   "basis": "manifest",
+   "manifest": "/data/releases/manifests/capture-registry/12.1251.sha256"
   },
   "d522f0a689f1353ba899def27376c198827452d879b45fe0bc5f1f71275e67a9": {
    "role": "release",

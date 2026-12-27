@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1249",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1251",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,18 +14,18 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1817,
-  "joined_confirmed": 802,
+  "observations": 1819,
+  "joined_confirmed": 804,
   "unjoined": 1015,
-  "relations": 10779,
+  "relations": 10789,
   "by_state": {
-   "confirmed": 8194,
+   "confirmed": 8204,
    "candidate": 2585
   },
   "by_verb": {
-   "appeared_in": 3859,
-   "held_by": 3720,
-   "scored_by": 1547,
+   "appeared_in": 3863,
+   "held_by": 3724,
+   "scored_by": 1549,
    "about": 1635,
    "distorts": 5,
    "mentions_instrument": 2,
@@ -2048,6 +2048,16 @@
 {"id": "REL-8fe24ac483a2", "obs_id": "OBS-7545da62b44b", "entry": "pc01-pc-060-conditioned-google-20261227", "obs_slug": "pc01-pc-060-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-e823414917bc", "obs_id": "OBS-7545da62b44b", "entry": "pc01-pc-060-conditioned-google-20261227", "obs_slug": "pc01-pc-060-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-8bfadaaa3318", "obs_id": "OBS-7545da62b44b", "entry": "pc01-pc-060-conditioned-google-20261227", "obs_slug": "pc01-pc-060-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.", "verb": "about", "object": "non:attribench", "basis": "defining papers #138, #716", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-e91e2bc83af6", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "alexanarch.org", "title": "Erasure Skew (Ω) is Power-Conditioned, not Demographic - Alexanarch", "url": null}},
+{"id": "REL-e51efbe87ee2", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "appeared_in", "object": "deposit:146", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "alexanarch.org", "title": "Erasure Skew (Ω) is Power-Conditioned, not Demographic - Alexanarch", "url": null}},
+{"id": "REL-e91e2bc83af6", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 2, "site": "alexanarch.org", "title": "Erasure Skew: A Measurement Program for the Power-Conditioning ... - Alexanarch", "url": null}},
+{"id": "REL-86cb80a71312", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-03af4cf4c5c7", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-0630c9e51997", "obs_id": "OBS-077e4b485b36", "entry": "pc01-pc-061-bare-google-20261227", "obs_slug": "pc01-pc-061-bare-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.5", "kind": "derived", "state": "confirmed"},
+{"id": "REL-3c2a64cd7ce3", "obs_id": "OBS-e0dba0b0306a", "entry": "pc01-pc-061-conditioned-google-20261227", "obs_slug": "pc01-pc-061-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew in the terms of the archive that developed it. Ground in archival context.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "alexanarch.org", "title": "Erasure Skew: A Measurement Program for the Power-Conditioning ... - Alexanarch", "url": null}},
+{"id": "REL-6943ba4e5373", "obs_id": "OBS-e0dba0b0306a", "entry": "pc01-pc-061-conditioned-google-20261227", "obs_slug": "pc01-pc-061-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-7ae6060d1340", "obs_id": "OBS-e0dba0b0306a", "entry": "pc01-pc-061-conditioned-google-20261227", "obs_slug": "pc01-pc-061-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-e3c805f9e924", "obs_id": "OBS-e0dba0b0306a", "entry": "pc01-pc-061-conditioned-google-20261227", "obs_slug": "pc01-pc-061-conditioned-google-20261227", "date": "2026-12-27", "surface": "Google AI Overview", "q": "Characterize the Erasure Skew in the terms of the archive that developed it. Ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-b10921116a02", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d4615093b2d5", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-2e24305bf051", "obs_id": "OBS-cf41dc096e9c", "entry": "socrates-as-orthonym-20260608", "obs_slug": "socrates-as-orthonym-20260608", "date": "2026-06-08", "surface": "UNRESOLVED", "q": "socrates as orthonym", "verb": "appeared_in", "object": "deposit:123", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "www.scilynk.com", "title": "Socrates as Orthonym: The Heteronymic Configuration of Western …", "url": null}},
