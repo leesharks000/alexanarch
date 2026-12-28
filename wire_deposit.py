@@ -1419,6 +1419,13 @@ WORK_SERIES_ROLES = {
                                  ("battery", "The collider battery"), ("extension", "Later extensions")],
     "EA-SEM-MEANING-FEUDALISM": [("installment", "Installments"), ("panel", "The security-law panel")],
     # 2026-12-28, operator 02:52: the disciplinary and journal critique series, named in its own records "the combined audit".
+    # 2026-12-28, operator 03:18/03:41: occasional pieces on contemporary political events and figures, by occasion, in order.
+    "EA-OCCASIONS": [("maduro", "The capture of Maduro (January 2026)"), ("effigy", "The Epstein files and the Baal effigy (January–March 2026)"),
+                     ("twenty", "The face on the twenty (February 2026)"), ("left", "r/LeftistsForAI and the left's internal critique (February–October 2026)"),
+                     ("pentagon", "The Anthropic–Pentagon dispute (February 2026)"), ("thiel", "Peter Thiel's Revelation (2025–2026)"),
+                     ("epicfury", "Operation Epic Fury (March 2026)"), ("sharpie", "The president's signature on the currency (March 2026)"),
+                     ("ontario", "The Kimberly-Clark warehouse fire (April 2026)"), ("june", "The June executive order and the export-control directive (June 2026)"),
+                     ("biden", "A prediction: Hunter Biden (August 2026)")],
     # 2026-12-28, operator 03:41 ("yes, adopted for all"): the series named by its founding paper #610 (EA-SEI-MINT-01).
     "EA-SEI-MINT": [("founding", "The founding paper"), ("triptych", "The Thousand Dollar Sharpie triptych"),
                     ("face", "Whose Face Is on the Twenty?"), ("coin", "The coin and its superscription")],
