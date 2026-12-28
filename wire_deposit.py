@@ -1418,6 +1418,8 @@ WORK_SERIES_ROLES = {
     "EA-SEI-ENDOGENOUS-SOPHON": [("core", "The manifesto and its June companions"), ("family", "The classifier-foreclosure family"),
                                  ("battery", "The collider battery"), ("extension", "Later extensions")],
     "EA-SEM-MEANING-FEUDALISM": [("installment", "Installments"), ("panel", "The security-law panel")],
+    # 2026-12-28, operator 02:52: the disciplinary and journal critique series, named in its own records "the combined audit".
+    "EA-COMBINED-AUDIT": [("station", "The stations"), ("evidence", "The evidence")],
 }
 
 
