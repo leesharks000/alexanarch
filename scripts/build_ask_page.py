@@ -71,6 +71,7 @@ def ask_link(q, text=None, cls='q b'):
 
 
 L = Q['labels']
+TKEY = {'works': 'work_templates', 'programmes': 'programme_templates', 'instruments': 'instrument_templates', 'series': 'series_templates', 'themes': 'theme_templates', 'practices': 'practice_templates'}
 
 
 def row(label, buttons, sub=False):
@@ -281,10 +282,13 @@ def build():
         disc += f'<details><summary>{E(cap(dsc["name"]))} <span class="c">{len(dsc["subs"])} subfield{"s" if len(dsc["subs"]) != 1 else ""}</span></summary>{top}{subs}</details>'
     n_df = len(Q['disciplines']); n_ds = sum(len(d['subs']) for d in Q['disciplines'])
     sec.append(f'<section id="disciplines"><h2>By discipline and subdiscipline</h2><p style="font-size:.85em;color:var(--dim)">{n_df} fields and {n_ds} subfields, by family: the fields index composed by ChatGPT on 23 December 2026 (<a href="/captures/fields-index-chatgpt-20261223/">its capture</a>, which froze inside its thirtieth field), finished from the archive\'s holdings.</p>{disc}</section>')
-    for key, title in (('works', 'By core work'), ('programmes', 'By programme'), ('themes', 'By theme'), ('practices', 'By practice')):
-        tk = key[:-1] + '_templates'
+    # 2026-12-28 (Lee Sharks, 03:21–03:41): programmes split; instruments and series of works stand as their own sections.
+    for key, title in (('works', 'By core work'), ('programmes', 'By programme'), ('instruments', 'By instrument'), ('series', 'By series'), ('themes', 'By theme'), ('practices', 'By practice')):
+        tk = TKEY[key]
+        note = Q.get(key + '_note')
+        head = f'<p class="n">{E(note.split(" (")[0])}.</p>' if key in ('instruments', 'series') and note else ''
         body = ''.join(row(cap(n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q[tk], L[tk])]) for n in Q[key])
-        sec.append(f'<section id="{key}"><h2>{title}</h2>{body}</section>')
+        sec.append(f'<section id="{key}"><h2>{title}</h2>{head}{body}</section>')
     # 2026-12-25 23:19 (Lee Sharks): "an /ask section for the socratic abstracts - truth justice beauty piety etc. multiple forms. what does it
     # say, in what ways is it a practice of X, etc, and perhaps for legacies - How does the corpus at Alexanarch carry, advance, or contest the
     # legacy of Sappho / Marx / Socrates / Whitman / etc". His strings are the first templates, so his runs' buttons open seated addresses.
@@ -315,7 +319,7 @@ def build():
     sec_asked = (f'<section id="asked"><h2>Asked before <span class="c">{len(asked)} archive-level addresses</span></h2>'
                  f'<p class="n">Each was asked as written and its composition is seated. The link reopens the query; "capture" opens what came back.</p><ul class="asked">{ab}</ul>{more}</section>')
 
-    n_q = sum(len(Q['timescales']['templates']) * len(Q['timescales']['windows']) for _ in [0]) + len(Q['whole']) + len(Q['valuation_scopes']) * len(Q['valuation_templates']) + len(Q['tools']) * len(Q['tool_templates']) + sum(len(g['items']) for g in Q.get('literary_groups', [])) * len(Q.get('literary_templates', [])) + len(Q['mantle_items']) * len(Q['mantle_templates']) + len(Q['cast']) + len(Q['heteronyms']) * len(Q['heteronym_templates']) + N_HEX + sum(len(Q['discipline_templates']) + len(d['subs']) * len(Q['subdiscipline_templates']) for d in Q['disciplines']) + sum(len(Q[k]) * len(Q[k[:-1] + '_templates']) for k in ('works', 'programmes', 'themes', 'practices')) + sum(len(g['prompts']) for g in Q.get('weird', {}).get('groups', [])) + len(Q.get('abstracts', [])) * len(Q.get('abstract_templates', [])) + len(Q.get('legacies', [])) * len(Q.get('legacy_templates', []))
+    n_q = sum(len(Q['timescales']['templates']) * len(Q['timescales']['windows']) for _ in [0]) + len(Q['whole']) + len(Q['valuation_scopes']) * len(Q['valuation_templates']) + len(Q['tools']) * len(Q['tool_templates']) + sum(len(g['items']) for g in Q.get('literary_groups', [])) * len(Q.get('literary_templates', [])) + len(Q['mantle_items']) * len(Q['mantle_templates']) + len(Q['cast']) + len(Q['heteronyms']) * len(Q['heteronym_templates']) + N_HEX + sum(len(Q['discipline_templates']) + len(d['subs']) * len(Q['subdiscipline_templates']) for d in Q['disciplines']) + sum(len(Q[k]) * len(Q[TKEY[k]]) for k in ('works', 'programmes', 'instruments', 'series', 'themes', 'practices')) + sum(len(g['prompts']) for g in Q.get('weird', {}).get('groups', [])) + len(Q.get('abstracts', [])) * len(Q.get('abstract_templates', [])) + len(Q.get('legacies', [])) * len(Q.get('legacy_templates', []))
     first = min(e['date'] for e in ENTS)
     stats = (f'<div class="stats"><div><b>{n_q:,}</b>queries on this page</div><div><b>{n_addr:,}</b>addresses seated since {first}</div>'
              f'<div><b>{n_obs:,}</b>observations</div><div><b>{len(arch):,}</b>archive-level addresses</div>'
@@ -464,12 +468,12 @@ GROUPS = [('Start here', ['own', 'outlines']),
           ('Read the archive', ['time', 'whole', 'works', 'literary', 'heteronyms', 'rooms']),
           ('Ask after the abstracts', ['abstracts', 'legacies']),
           ('Evaluate', ['valuation', 'mantles']),
-          ('By field', ['disciplines', 'programmes', 'themes', 'practices', 'institutions']),
+          ('By field', ['disciplines', 'programmes', 'instruments', 'series', 'themes', 'practices', 'institutions']),
           ('Use the tools', ['tools']),
           ('Under form and constraint', ['weird']),
           ('The record', ['accrue', 'asked', 'submit'])]
 TOCNAME = {'own': 'Your own question', 'outlines': 'From an outline', 'time': 'Over time', 'whole': 'As a whole', 'valuation': 'Valuation', 'tools': 'Protocols &amp; methods', 'literary': 'Sites as literary works', 'mantles': 'Mantle-bearing', 'heteronyms': 'Heteronyms',
-           'rooms': 'The Crimson Hexagon', 'disciplines': 'Disciplines', 'works': 'Core works', 'programmes': 'Programmes', 'themes': 'Themes', 'practices': 'Practices',
+           'rooms': 'The Crimson Hexagon', 'disciplines': 'Disciplines', 'works': 'Core works', 'programmes': 'Programmes', 'instruments': 'Instruments', 'series': 'Series', 'themes': 'Themes', 'practices': 'Practices',
            'institutions': 'Journals &amp; institutions', 'abstracts': 'The abstracts', 'legacies': 'Legacies', 'weird': 'Weird-ass prompts', 'accrue': 'What accrues', 'asked': 'Asked before', 'submit': 'Submit a transcript'}
 UNFOLDED = {'own', 'outlines'}
 ORG_CSS = ('#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border);padding:.35em 0;margin:0 0 .6em;display:flex;align-items:center;justify-content:space-between;gap:.6em;flex-wrap:wrap}'
