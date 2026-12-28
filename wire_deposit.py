@@ -1419,46 +1419,67 @@ WORK_SERIES_ROLES = {
                                  ("battery", "The collider battery"), ("extension", "Later extensions")],
     "EA-SEM-MEANING-FEUDALISM": [("installment", "Installments"), ("panel", "The security-law panel")],
     # 2026-12-28, operator 02:52: the disciplinary and journal critique series, named in its own records "the combined audit".
+    # 2026-12-28, operator 03:19: "lets start with a series just for google". Strata as the map #112 sets them (May 2026).
+    "EA-GOOGLE-CRITIQUE": [("map", "The maps"), ("s1", "I. Political-Semantic Analysis"), ("s2", "II. Empirical Documentation"),
+                           ("s3", "III. Traversal Logs (TL;DR Series)"), ("s4", "IV. Technical Architecture and Protocols"),
+                           ("s5", "V. Compression and Provenance Theory"), ("s6", "VI. Governance and Constraint Analysis"),
+                           ("s7", "VII. Summarizer Studies (Foundational Stratum)"), ("s8", "VIII. Liquidation Studies")],
     "EA-COMBINED-AUDIT": [("antecedent", "Before the stations"), ("station", "The stations"), ("evidence", "The evidence"),
                           ("seating", "The seatings the stations read"), ("companion", "A companion audit")],
 }
 
 
+def _ws_list(d):
+    """work_series may be one membership {id, name, role} or, since 2026-12-28 (a record in more than one series:
+    the Google critique beside Meaning Feudalism), a list of them."""
+    ws = d.get("work_series")
+    return [w for w in (ws if isinstance(ws, list) else [ws]) if isinstance(w, dict) and w.get("id")]
+
+
+def _ws_role(x, sid):
+    for w in _ws_list(x):
+        if w["id"] == sid:
+            return w.get("role")
+    return None
+
+
 def _add_work_series(ld, d):
-    ws = d.get("work_series") or {}
-    if not ws.get("id"):
-        return
-    item = {"@type": "CreativeWorkSeries", "name": ws.get("name") or ws["id"], "identifier": ws["id"]}
-    cur = ld.get("isPartOf")
-    cur = [] if cur is None else (cur if isinstance(cur, list) else [cur])
-    if not any(isinstance(c, dict) and c.get("identifier") == ws["id"] for c in cur):
-        cur.append(item)
-    ld["isPartOf"] = cur
+    for ws in _ws_list(d):
+        item = {"@type": "CreativeWorkSeries", "name": ws.get("name") or ws["id"], "identifier": ws["id"]}
+        cur = ld.get("isPartOf")
+        cur = [] if cur is None else (cur if isinstance(cur, list) else [cur])
+        if not any(isinstance(c, dict) and c.get("identifier") == ws["id"] for c in cur):
+            cur.append(item)
+        ld["isPartOf"] = cur
 
 
 def _work_series_html(d, registry, esc):
-    ws = d.get("work_series") or {}
-    if not ws.get("id") or not registry:
+    if not registry:
         return ""
     dn = d.get("deposit_number")
-    mem = sorted((x for x in registry.get("deposits", []) if (x.get("work_series") or {}).get("id") == ws["id"]),
-                 key=lambda x: x.get("deposit_number", 0))
-    groups = []
-    for role, label in WORK_SERIES_ROLES.get(ws["id"], [(None, "Members")]):
-        rows = [x for x in mem if role is None or (x.get("work_series") or {}).get("role") == role]
-        if not rows:
-            continue
-        li = []
-        for x in rows:
-            n = x.get("deposit_number"); t = esc(str(x.get("title") or "")[:140])
-            tail = ' <span style="color:#999;font-size:.85em">(superseded)</span>' if x.get("status") == "SUPERSEDED" else ""
-            li.append(f'<li style="font-weight:500">● #{n} {t}{tail} <span style="color:#777;font-weight:normal">← this deposit</span></li>' if n == dn
-                      else f'<li>○ <a href="/s/records/{n}/">#{n}</a> {t}{tail}</li>')
-        groups.append(f'<div style="margin:.4rem 0 .1rem;font-size:.85em;color:#555">{esc(label)}</div>'
-                      f'<ul style="list-style:none;padding-left:0;font-size:.9em;line-height:1.7;margin:0">' + "".join(li) + "</ul>")
-    return (f'<h2 id="work-series">Part of a series: {esc(ws.get("name") or ws["id"])}</h2>'
-            f'<p class="subtle" style="color:#777;font-size:.85em;margin-bottom:6px">Series: <code style="font-family:var(--mono);font-size:.85em">{esc(ws["id"])}</code> · {len(mem)} works</p>'
-            + "".join(groups))
+    blocks = []
+    for k, ws in enumerate(_ws_list(d)):
+        sid = ws["id"]
+        mem = sorted((x for x in registry.get("deposits", []) if any(w["id"] == sid for w in _ws_list(x))),
+                     key=lambda x: x.get("deposit_number", 0))
+        groups = []
+        for role, label in WORK_SERIES_ROLES.get(sid, [(None, "Members")]):
+            rows = [x for x in mem if role is None or _ws_role(x, sid) == role]
+            if not rows:
+                continue
+            li = []
+            for x in rows:
+                n = x.get("deposit_number"); t = esc(str(x.get("title") or "")[:140])
+                tail = ' <span style="color:#999;font-size:.85em">(superseded)</span>' if x.get("status") == "SUPERSEDED" else ""
+                li.append(f'<li style="font-weight:500">● #{n} {t}{tail} <span style="color:#777;font-weight:normal">← this deposit</span></li>' if n == dn
+                          else f'<li>○ <a href="/s/records/{n}/">#{n}</a> {t}{tail}</li>')
+            groups.append(f'<div style="margin:.4rem 0 .1rem;font-size:.85em;color:#555">{esc(label)}</div>'
+                          f'<ul style="list-style:none;padding-left:0;font-size:.9em;line-height:1.7;margin:0">' + "".join(li) + "</ul>")
+        hid = "work-series" if k == 0 else "work-series-" + re.sub(r"[^a-z0-9]+", "-", sid.lower())
+        blocks.append(f'<h2 id="{hid}">Part of a series: {esc(ws.get("name") or sid)}</h2>'
+                      f'<p class="subtle" style="color:#777;font-size:.85em;margin-bottom:6px">Series: <code style="font-family:var(--mono);font-size:.85em">{esc(sid)}</code> · {len(mem)} works</p>'
+                      + "".join(groups))
+    return "".join(blocks)
 
 def regenerate_static_page(d, eidx, registry=None):
     _kernel_html = ''
