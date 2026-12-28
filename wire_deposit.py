@@ -1419,6 +1419,9 @@ WORK_SERIES_ROLES = {
                                  ("battery", "The collider battery"), ("extension", "Later extensions")],
     "EA-SEM-MEANING-FEUDALISM": [("installment", "Installments"), ("panel", "The security-law panel")],
     # 2026-12-28, operator 02:52: the disciplinary and journal critique series, named in its own records "the combined audit".
+    # 2026-12-28, operator 03:41 ("yes, adopted for all"): the series named by its founding paper #610 (EA-SEI-MINT-01).
+    "EA-SEI-MINT": [("founding", "The founding paper"), ("triptych", "The Thousand Dollar Sharpie triptych"),
+                    ("face", "Whose Face Is on the Twenty?"), ("coin", "The coin and its superscription")],
     # 2026-12-28, operator 03:19: "lets start with a series just for google". Strata as the map #112 sets them (May 2026).
     "EA-GOOGLE-CRITIQUE": [("map", "The maps"), ("s1", "I. Political-Semantic Analysis"), ("s2", "II. Empirical Documentation"),
                            ("s3", "III. Traversal Logs (TL;DR Series)"), ("s4", "IV. Technical Architecture and Protocols"),
