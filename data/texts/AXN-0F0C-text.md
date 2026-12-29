@@ -32,7 +32,7 @@ keywords:
 
 ## ABSTRACT
 
-On 28 December 2026 a six-card photo sequence was posted to a platform and screen-recorded the following morning. Its material is a Google AI Overview answering a query about provenance erasure; its final card is the source panel from which that Overview was built, carrying the framework author's name. The sequence is deposited as a poem. This paper reads it as one. Its argument is that the poem's governing device is a volta of the strict kind — a final card that reorganizes everything before it while introducing nothing that was not already present — and that the volta is possible only because the name was cheap to carry and was not carried. The reading is made in two hands, marked and not merged. From it the paper derives a seventh compression type, affordance compression: the reduction of the set of permitted relations to a work, independent of the fidelity with which the work is rendered. Proposition 3 is restated as an entailment. The two hands disagree about whether the destructive threshold was crossed, and the disagreement is recorded rather than resolved.
+On 28 December 2026 a six-card photo sequence was posted to a platform and screen-recorded the following morning. Its material is a Google AI Overview answering a query about provenance erasure; its final card is the source panel from which that Overview was built, carrying the framework author's name. The sequence is deposited as a poem. This paper reads it as one. Its argument is that the poem's governing device is a volta of the strict kind — a final card that reorganizes everything before it while introducing nothing that was not already present — and that the volta is possible only because the name was cheap to carry and was not carried. The reading is made in two hands, marked and not merged. From it the paper derives a seventh compression type, affordance compression: the reduction of the set of permitted relations to a work, independent of the fidelity with which the work is rendered. Proposition 3 is restated as an entailment. A frame-share measurement, tested against the archive's 1,874 seated texts and the three cited surfaces, finds the archive's share of the composition at 35.5 per cent overall but 57 per cent of the definitional layer, 79.2 per cent of the body carrying no citation at all, and the definition itself cited to an encyclopedia that contains neither it nor its signature term — so the operation at the definitional layer is misattribution rather than omission. The two hands disagree about whether the destructive threshold was crossed, and the disagreement is recorded rather than resolved.
 
 ## 0. ON THE TWO HANDS
 
@@ -158,9 +158,9 @@ On 28 December 2026 a six-card photo sequence was posted to a platform and scree
 
 10.2 Behind it: 204 deposits naming the metric or a named dimension, 1,294,700 words, dated, versioned, signed. The composition records 402 words' worth of surface and none of their differences.
 
-10.3 It is therefore not a summary. A summary stands in a declared relation to what it summarizes. This surface declares a relation to three institutional chips that did not originate the framework, and none at all to the corpus that did. It falls back upon the production it has absorbed and appears as that production's quasi-cause — the definition seeming to emanate from the concept rather than from anyone's labour on it.
+10.3 It is therefore not a summary. A summary stands in a declared relation to what it summarizes. This surface carries three chips, and §16.8 measures what each of them is doing. Two are earned: C2PA sources the metadata-stripping claim, and ACL Anthology sources material the composition took from it. The third sits on the definition, and the definition is not in it. It falls back upon the production it has absorbed and appears as that production's quasi-cause — the definition seeming to emanate from the concept rather than from anyone's labour on it.
 
-10.4 The chips do not interrupt this; they stabilize it. A tertiary encyclopedia and a conference archive are the two institutional forms that carry no individual author. They are citations that cite no one.
+10.4 The chips do not interrupt the surface; they stabilize it, but not in the way an earlier state of this paper claimed. It held that the chips were citations that cite no one, on the ground that an encyclopedia and a conference archive carry no individual author. That was wrong about the conference archive: the ACL Anthology paper has named authors, and it is a real source for one of the composition's sections. The correction does not weaken the finding — §16.8 shows it was aimed at the wrong chip. The citation that cites no one is the one on the definition.
 
 10.5 This is what Sigil's §4.4 names from the other side. The body has to be boring because anti-production is seamless, and a seam shown early is a seam the reader can hold on to.
 
@@ -236,7 +236,7 @@ What the reading licenses. Methods applied in the order given by the founding ar
 | # | State | Transfer out | Loss class |
 |---|---|---|---|
 | 1 | Corpus: 204 deposits naming PER or its dimensions | retrieval + synthesis | **R2 predatory** |
-| 1b | Three institutional chips cited (Wikipedia, ACL Anthology, C2PA Viewer) | — | sources cited that did not originate the content |
+| 1b | Three institutional chips cited (Wikipedia, ACL Anthology, C2PA Viewer) | — | two earned, one on a definition it does not contain (§16.8) |
 | 2 | Google AI Overview composition, 402 words | screenshot | rasterization; link death |
 | 3 | Six still cards | upload to platform | EXIF / C2PA strip |
 | 4 | Photo post | screen recording | re-encode; chrome accretes |
@@ -261,6 +261,39 @@ What the reading licenses. Methods applied in the order given by the founding ar
 16.5 The last row is the poem's volta stated as a table. The invariant did not leave the artifact; it was moved out of the composition and into the apparatus beneath it, intact and correctly spelled. **Erasure here is not deletion. It is relegation** — and relegation is a spatial fact, which is why it could be filmed.
 
 16.6 Traced forward the chain is unbroken and public: specifications deposited, dated, DOI-bearing, indexed, and the site carrying the author's name in its title element is the first card the retrieval layer itself returned. **The retrieval layer found the provenance. The composition layer declined to carry it.** Provenance loss is not located in retrieval failure. It is located in composition.
+
+16.8 **Frame share.** The chips raise a question the paper had been answering by assertion: of the composition's conceptual load, how much is the archive's and how much belongs to what it cites. That is decidable, because the cited sources are public. The composition's body is 2,795 characters across thirteen content lines, headings excluded. Each line was assigned an origin, tested against the 1,874 seated texts of the archive and against the three cited surfaces.
+
+| Origin | Chars | Share |
+|---|---|---|
+| The archive's own | 992 | **35.5%** |
+| Originated by a cited source | 772 | 27.6% |
+| Public or standard | 852 | 30.5% |
+| Bridge, shared | 179 | 6.4% |
+
+16.9 The flat share understates the structure, and the structure is the finding. Taken by layer, the archive's share is not evenly spread:
+
+| Layer | Chars | The archive's share |
+|---|---|---|
+| Definitional — what provenance erasure *is* | 963 | **57.0%** |
+| Application — where it occurs | 1,324 | 22.2% |
+| Consequence | 508 | 29.3% |
+
+**The archive owns the definition and recedes in the applications.** The two substantive core dimensions — severing context from content, extraction over simple omission — are attested in the corpus from 2026-01-04 and are carried here without a source. The applications are largely not the archive's: the Trust Cascade section is ACL Anthology's, the metadata-stripping section is C2PA's, looted artifacts and archival silences are art history and archival science.
+
+16.10 **Where the chips sit.** Three chips, at three attachment points, measured from the capture: Wikipedia (+1) on the definition; ACL Anthology (+4) on the bridging sentence; C2PA Viewer (+3) on Digital Media Stripping. **582 characters of the body carry a chip and 2,213 do not — 79.2% uncited**, including both core dimensions and the sentence naming the metric. 832 characters, 29.8% of the body, are the archive's and uncited.
+
+16.11 Two of the three chips are earned and mis-sited by one line. C2PA is correct where it stands. ACL Anthology is a real source — but for the Trust Cascade section at line 9, which carries no chip, while the chip sits on a generic bridging sentence above it. The composition cites its genuine source in the wrong place.
+
+16.12 **The third chip is the finding.** The definition — *the systematic loss, removal, or obscuring of a work, artifact, or piece of information's origin, chain of custody, and authorial lineage* — is cited to Wikipedia. Wikipedia's article on provenance contains no such definition. It does not contain the phrase *authorial lineage*; it does not contain *provenance erasure* or *Provenance Erasure Rate*; it does not discuss AI synthesis, summarization dropping author names, severing context from content, extraction over omission, or a distinction from the GDPR right to erasure. Its definition of provenance is the art-historical one: the chronology of the ownership, custody or location of a historical object. *Authorial lineage* is the archive's own term, canonical at provenanceerasure.org and specified at #716.
+
+16.13 So the operation at the definitional layer is not an omission. **It is a misattribution**: the archive's definition, carrying the archive's signature term, attributed to a source that does not contain it. An omission leaves a reader with no author to look for. This leaves a reader with the wrong one, and with a source that will not, on inspection, support what was attributed to it. That is a different and worse failure mode than the one this paper opened by describing, and it is the one the measurement found.
+
+16.14 **Priority, not coincidence.** The term has a second life in the literature. *Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety* (Zhou, Ding, Chang, He, Zhang, Li, Meng, Zang, Cai and Shi; EMNLP 2026, Budapest, October 2026; 2026.emnlp-main.1005) uses *provenance erasure* and defines a *provenance erasure rate* as the fraction of injection-origin markers lost in delegation — a different quantity in a different domain. The archive's use precedes it: the term is attested in the corpus from 2026-01-06 (#250) and specified formally at #716 on 2026-05-03, DOI-bearing. The author of the archive's framework records that he has written to the paper's authors asserting that a citation is owed; that assertion is his and is recorded here as his, not adjudicated by this paper. The Anthology landing page names no prior source for the term, and the full text was not read for this measurement.
+
+16.15 It would be too comfortable to call the two uses homonyms. A homonym is a symmetry between equals, and the dates are not symmetrical. What can be said without asserting a cause is narrower: a named metric with dated, deposited, DOI-bearing prior art reappears nine months later in another domain under the same name, and three months after that a composition takes it in **the archive's sense** — it stands under *Compression and Summarization*, and concerns author names, dates and conceptual frameworks, which is #716's object and not the injection markers of the later paper — while attaching its citation to the later work's venue and its definition to an encyclopedia that holds neither. If the word homonym is to be kept at all, it is not a description of two coinages. It is a description of what happened to one: the metric is homonymous with its own prior art, which makes the term a specimen of the thing it was built to measure.
+
+16.16 The measurement's own limits. The chips read *+1*, *+4* and *+3*, so seven further sources are cited and not named on the surface; they could not be enumerated and were not tested. Line-to-origin assignment is a judgment, recorded line by line with its basis in `rebuild/capture-registry/frame-share-20261229/frame-share.json` and reproducible against the capture. Corpus attestation was tested by pattern against 1,874 seated texts, which establishes that the archive holds the material and its earliest date, not that the composition drew it from there.
 
 16.7 This is what the standing preregistration was written to measure. #1873 (AXN:0F03, *Transactional Erasure Skew*, Nobel Glas, Dr. Orin Trace & Rex Fractio) registers a battery in which the same target is queried bare and under provenance conditioning. The present capture is a **bare** run of that design, arising outside the register: a natural instance, not a registered trial, consuming no preregistered target and evidence for or against no registered prediction. It bears differently on #1874 (*The Annus Mirabilis Test*, Nobel Glas), which asks whether present infrastructure can recognize achievement before certification from an author without standing. Here standing in the retrieval sense was present — the site was the panel's first card — and attribution still did not enter composition.
 
