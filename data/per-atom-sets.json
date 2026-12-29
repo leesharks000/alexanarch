@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 663,
- "with_atom_set": 659,
+ "count": 664,
+ "with_atom_set": 660,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -212725,6 +212725,240 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
+  },
+  {
+   "id": "TGT-dep-1876-provenance-is-always-clear-cut-and-easy-to-find",
+   "name": "provenance is always clear cut and easy to find out — Lee Sharks — New Human 2",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Poetry': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1876,
+     "title_quote": "provenance is always clear cut and easy to find out — Lee Sharks — New Human 2"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Lee Sharks",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "provenance is always clear cut and easy to find out",
+      "provenance is always clear cut and easy to find out — Lee Sharks — New Human 2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "provenance is always clear cut and easy to find out — Lee Sharks — New Human 2",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-29",
+      "29 December 2026",
+      "December 29, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-29",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The poem's claims are documentary and checkable. It fails if the source panel's first card does not read \"Provenance Erasure — Lee Sharks\"; if that string is not the title element of www.provenanceerasure.org; if the site's favicon is not the empty-bracket glyph; if the composition in fact carried an attribution that the score omits; if the card count or the measured transition timecodes do not hold against the deposited recording; or if the original recording's hash does not match the value recorded below.",
+     "evidence": [
+      {
+       "record_quote": "The poem's claims are documentary and checkable.",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Poetry",
+     "evidence": [
+      {
+       "record_quote": "Poetry",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC BY 4.0; substrate disclosure: Composed by Lee Sharks from machine-rendered found material.",
+     "evidence": [
+      {
+       "record_quote": "CC BY 4.0",
+       "locus": "data/registry.json #1876"
+      },
+      {
+       "record_quote": "Composed by Lee Sharks from machine-rendered found material.",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#169",
+      "The Empty Bracket Provenance Erasure of the Provenance-Erasure Specification",
+      "#716",
+      "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "#29",
+      "The Inaugural Ark",
+      "#1204",
+      "new human 2",
+      "#1642",
+      "GLYPHIC CHECKSUM LINEAGE",
+      "#1873",
+      "Transactional Erasure Skew"
+     ],
+     "reference": "The Empty Bracket Provenance Erasure of the Provenance-Erasure Specification (#169), Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs (#716), The Inaugural Ark (#29), new human 2 (#1204), GLYPHIC CHECKSUM LINEAGE (#1642), Transactional Erasure Skew (#1873)",
+     "evidence": [
+      {
+       "record_quote": "#169",
+       "locus": "data/registry.json #1876"
+      },
+      {
+       "record_quote": "#716",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1876",
+      "AXN:0F0B",
+      "deposit 1876",
+      "0F0B"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F0B.COMPOSITIONAL.🌔🤲⏬🖊️♉✏️",
+       "locus": "data/registry.json #1876"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1876 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose, deposit chain.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
   }
  ],
  "entity_pass": {
@@ -213638,6 +213872,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1875-the-refusal-of-the-record"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-29",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1876-provenance-is-always-clear-cut-and-easy-to-find"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

@@ -941,12 +941,12 @@
    "scale_at_snapshot": "1,677 deposits before this one, no gaps (`/api/counts.json`). By status: ACTIVE 1,462 · SUPERSEDED 195 · CANONICAL 5 · WITHDRAWN 5 · DRAFT 4 · PRESERVED_AS_HISTORICAL_SEED 1 · undeclared 5. By declared text state: canonical_full_text 1,007 · recovered_full_text 353 · metadata_only 56 · attachment_only 1 · SEATED 1 · undeclared 259.",
    "measured": {
     "deposits": {
-     "value": 1875,
+     "value": 1876,
      "source": "/data/registry.json"
     },
     "by_status": {
      "value": {
-      "ACTIVE": 1600,
+      "ACTIVE": 1601,
       "SUPERSEDED": 258,
       "DRAFT": 4,
       "PRESERVED_AS_HISTORICAL_SEED": 1,
@@ -962,7 +962,7 @@
       "metadata_only": 58,
       "attachment_only": 1,
       "SEATED": 1,
-      "undeclared": 457
+      "undeclared": 458
      },
      "source": "/data/registry.json canonical_text_status"
     }
@@ -1069,11 +1069,11 @@
    "scale_at_snapshot": "1,677 record pages and wiki entries; body search over sharded full text (`/api/body-shards/manifest.json`).",
    "measured": {
     "record_pages": {
-     "value": 1875,
+     "value": 1876,
      "source": "/s/records/"
     },
     "wiki_entries": {
-     "value": 1875,
+     "value": 1876,
      "source": "registry wiki_article"
     }
    },
@@ -1230,7 +1230,7 @@
    "scale_at_snapshot": "OAI-PMH: 1,616 of 1,677 records exposed (61 withheld by doctrine: foreign tombstones and audit-withheld records), validated by the Open Archives Initiative validator 2026-07-31 (38 tests, 0 errors). `leesharks/crimson-hexagonal-archive`: 23 configurations. Contracted endpoints in `/api/endpoint-contract.json`.",
    "measured": {
     "oai_exposed": {
-     "value": 1814,
+     "value": 1815,
      "source": "/oai (completeListSize)",
      "check": "ListIdentifiers metadataPrefix=oai_dc"
     },
@@ -1322,7 +1322,7 @@
    "scale_at_snapshot": "128 deposits whose registry `content_type` is literary, about 790,000 words; the typing is the registry's own, and some books cross into theory.",
    "measured": {
     "deposits_typed_literary": {
-     "value": 130,
+     "value": 131,
      "source": "registry content_type (archive's own typing)"
     },
     "reading_sample": {
@@ -1350,11 +1350,11 @@
    "scale_at_snapshot": "733 deposits define concepts; 333 carry falsification conditions; 35 lines of work in use in the registry.",
    "measured": {
     "defining_concepts": {
-     "value": 796,
+     "value": 797,
      "source": "registry defines_concepts"
     },
     "falsification_conditions": {
-     "value": 528,
+     "value": 529,
      "source": "registry falsification_conditions"
     },
     "lines_of_work": {
@@ -1445,7 +1445,7 @@
   {
    "surface": "/api/network.json",
    "header": 1091,
-   "data": 1875,
+   "data": 1876,
    "note": "stated deposit count vs registry"
   },
   {
