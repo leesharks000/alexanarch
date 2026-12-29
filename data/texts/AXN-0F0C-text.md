@@ -156,7 +156,7 @@ On 28 December 2026 a six-card photo sequence was posted to a platform and scree
 
 10.1 At 0:03 the keyboard retracts and the composition is already written. No interval of production is visible. The Overview has no seam, no draft state, no trace of the labour it consumed.
 
-10.2 Behind it: 204 deposits naming the metric or a named dimension, 1,294,700 words, dated, versioned, signed. The composition records 402 words' worth of surface and none of their differences.
+10.2 Behind it: 319 deposits naming the metric or a named dimension, 2,579,779 words, dated, versioned, signed. The composition records 402 words' worth of surface and none of their differences.
 
 10.3 It is therefore not a summary. A summary stands in a declared relation to what it summarizes. This surface carries three chips, and §16.8 measures what each of them is doing. Two are earned: C2PA sources the metadata-stripping claim, and ACL Anthology sources material the composition took from it. The third sits on the definition, and the definition is not in it. It falls back upon the production it has absorbed and appears as that production's quasi-cause — the definition seeming to emanate from the concept rather than from anyone's labour on it.
 
@@ -212,15 +212,17 @@ What the reading licenses. Methods applied in the order given by the founding ar
 
 15.1 The volta depends on a factual condition: that the name was available and was not carried. If carrying it had been costly, the turn at card 6 would be a turn about scarcity, and a far weaker poem. The measurement establishes which poem this is.
 
-15.2 Counting rule. Characters are counted with spaces; the 31 characters of `Provenance Erasure — Lee Sharks` include its two spaces around the em dash and the dash itself, and the 5-word count treats the em dash as a token. Body length is the composition's prose lines with source chips and pagination excluded. The corpus figure is the **available** corpus — the 204 deposits naming the metric or a named dimension — not a confirmed ingestion set; no claim below requires that the composition processed all 204.
+15.2 Counting rule. Characters are counted with spaces; the 31 characters of `Provenance Erasure — Lee Sharks` include its two spaces around the em dash and the dash itself, and the 5-word count treats the em dash as a token. Body length is the composition's prose lines with source chips and pagination excluded. The corpus figure is the **available** corpus — the 319 deposits naming the metric or a named dimension — not a confirmed ingestion set; no claim below requires that the composition processed all 319.
+
+15.2a **Corpus counting rule, stated.** A corpus count without its pattern is not a measurement, so the pattern is given here. Deposits are matched case-insensitively across the archive's seated deposit texts at registry head 2026-12-29, excluding this study and its companion poem (#1876, #1877), which are the specimen. **Rule A**, the full metric name alone: 206 deposits, 1,429,903 words. **Rule B**, the name or a named dimension (PER-M, PER-C, PER-D): **319 deposits, 2,579,779 words**. Rule B is the figure used throughout this study, as the dimensional names are part of the metric's specification. An earlier version of this text gave 204 deposits and 1,294,700 words; that figure reproduces under no rule this study can state, and is superseded.
 
 | Quantity | Value |
 |---|---|
 | Composition body | 402 words / 2,951 characters |
 | `<title>` element of the retrieved page | 31 characters |
 | **Bearing cost of full attribution** | **1.05% of characters; 1.24% of words** |
-| Available corpus (204 deposits) | 1,294,700 words |
-| Available corpus : output | **3,221 : 1** |
+| Available corpus (319 deposits, Rule B) | 2,579,779 words |
+| Available corpus : output | **6,417 : 1** |
 | Nearest single specification (#716, 3,074 words) : output | **7.6 : 1** |
 
 15.3 The framework was compressed at that ratio and survived. Its author cost 1% and did not survive in the composition — he survives in the apparatus, which is §17's subject and the poem's.
@@ -235,7 +237,7 @@ What the reading licenses. Methods applied in the order given by the founding ar
 
 | # | State | Transfer out | Loss class |
 |---|---|---|---|
-| 1 | Corpus: 204 deposits naming PER or its dimensions | retrieval + synthesis | **R2 predatory** |
+| 1 | Corpus: 319 deposits naming PER or its dimensions | retrieval + synthesis | **R2 predatory** |
 | 1b | Three institutional chips cited (Wikipedia, ACL Anthology, C2PA Viewer) | — | two earned, one on a definition it does not contain (§16.8) |
 | 2 | Google AI Overview composition, 402 words | screenshot | rasterization; link death |
 | 3 | Six still cards | upload to platform | EXIF / C2PA strip |
@@ -311,7 +313,7 @@ What the reading licenses. Methods applied in the order given by the founding ar
 
 ## 18. PROPOSITIONS
 
-18.1 **Proposition 1, Architectural Survival** — *supported, qualitatively*. Architecture, metric name and dimensional taxonomy back-projected against an available corpus 3,221× the output's length; the worked-example stratum was generalized to a category. A claim of no detectable loss would require a scored back-projection test, which this specimen does not carry.
+18.1 **Proposition 1, Architectural Survival** — *supported, qualitatively*. Architecture, metric name and dimensional taxonomy back-projected against an available corpus 6,417× the output's length; the worked-example stratum was generalized to a category. A claim of no detectable loss would require a scored back-projection test, which this specimen does not carry.
 
 18.2 **Proposition 2, Destructive Threshold** — *see §21; the two hands disagree*.
 
@@ -375,7 +377,7 @@ Page: www.provenanceerasure.org, `<title>Provenance Erasure — Lee Sharks</titl
 `/favicon.ico`, 16×16 and 32×32, empty-bracket glyph.
 Post: TikTok photo post, six cards, `Lee Sharks · Photo`, 136 views at time of recording.
 Link: https://www.tiktok.com/t/ZTa8PxD8V/
-Corpus measure: 204 deposits naming PER or a named dimension, 1,294,700 words.
+Corpus measure: 319 deposits naming PER or a named dimension, 2,579,779 words (Rule B, §15.2a).
 
 ---
 

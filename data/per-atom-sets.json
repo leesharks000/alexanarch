@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 665,
- "with_atom_set": 661,
+ "count": 666,
+ "with_atom_set": 662,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -213207,6 +213207,224 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
+  },
+  {
+   "id": "TGT-dep-1878-provenance-erasure-rate",
+   "name": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Metadata Packet for AI Indexing",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Metadata packet; disambiguation (directional), forensic and provenance (MPAI v2.0, #1677 §2)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1878,
+     "title_quote": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Metadata Packet for AI Indexing"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Lee Sharks",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Provenance Erasure Rate",
+      "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Metadata Packet for AI Indexing"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Metadata Packet for AI Indexing",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-29",
+      "29 December 2026",
+      "December 29, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-29",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The priority claim fails if a public use of Provenance Erasure Rate as a named metric before 2026-01-06 is produced, or if #250 §C2 is shown not to state the formula, variables, scale and thresholds attributed to it. The citation finding fails if the published paper's reference list is shown to contain the archive, its author, its site or its DOI. The disambiguation fails if the two measures are shown not to differ in the three respects given at §3. The operation named at §7 fails if capture PC-060 is shown not to display the attributive asymmetry recorded, or if that asymmetry is shown to be ",
+     "evidence": [
+      {
+       "record_quote": "The priority claim fails if a public use of Provenance Erasure Rate as a named metric before 2026-01-06 is produced, or if #250 §C2 is shown not to state the formula, variables, scale and thresholds attributed to it.",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Metadata packet; disambiguation (directional), forensic and provenance (MPAI v2.0, #1677 §2)",
+     "evidence": [
+      {
+       "record_quote": "Metadata packet; disambiguation (directional), forensic and provenance (MPAI v2.0, #1677 §2)",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The packet records formal family, dates and the documented search result, asserts no channel of transmission and no knowledge on the later authors' part, and preserves the narrow scoping of their own novelty claim.",
+     "evidence": [
+      {
+       "record_quote": "The packet records formal family, dates and the documented search result, asserts no channel of transmission and no knowledge on the later authors' part, and preserves the narrow scoping of their own novelty claim.",
+       "locus": "data/registry.json #1878"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC BY 4.0; substrate disclosure: Composed with machine assistance under the operator's direction and ruling; all primary records, dates, formulas and search results verified against seated deposit texts and the published PDF of the later work.",
+     "evidence": [
+      {
+       "record_quote": "CC BY 4.0",
+       "locus": "data/registry.json #1878"
+      },
+      {
+       "record_quote": "Composed with machine assistance under the operator's direction and ruling; all primary records, dates, formulas and search results verified against seated deposit texts and the published PDF of the later work.",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1878",
+      "AXN:0F0F",
+      "deposit 1878",
+      "0F0F"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F0F.MPAI.🏛️☀️🌺🟡🔀🏷️",
+       "locus": "data/registry.json #1878"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "identifier"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1878 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, lineage, deposit chain.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
   }
  ],
  "entity_pass": {
@@ -214136,6 +214354,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1877-the-bearing-cost-of-a-name"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-29",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1878-provenance-erasure-rate"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
