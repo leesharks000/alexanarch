@@ -1,17 +1,20 @@
 ---
 deposit_number: 1877
 hex: 0F0C
-title: "The Bearing Cost of a Name: Affordance Compression, Anti-Production, and the Proof of Proposition 3 in a Fifty-Four-Second Traversal"
-creator: Johannes Sigil (compression analysis; propositions); Dr. Orin Trace (schizoanalytic traversal of the initial capture), Fellow, Cambridge Schizoanalytica
+title: "The Aesthetics of Provenance Erasure: Sequence, Volta, and Affordance Compression in Lee Sharks's “provenance is always clear cut and easy to find out”"
+creator: Johannes Sigil (reading; propositions); Dr. Orin Trace (schizoanalytic traversal of the machine in the poem), Fellow, Cambridge Schizoanalytica
 orcid: 0009-0000-1599-0703
 date: 2026-12-29
-content_type: Forensic case study
+content_type: Critical reading
 license: CC BY 4.0
 substrate: Machine-assisted composition under the direction of Lee Sharks, whose heteronyms Johannes Sigil and Dr. Orin Trace carry the two analytical registers. Session assistance (Claude, Anthropic) was used for frame extraction, transition and metadata measurement, registry queries and drafting. All measurements reported were obtained by execution and are reproducible from the deposited artifacts. Two external reviewer reports were evaluated claim by claim before implementation; corrections adopted are reflected throughout, and claims the evidence could not carry were withdrawn rather than hedged.
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
 keywords:
   - compression studies
+  - found poetry
+  - volta
+  - documentary poetics
   - affordance compression
   - provenance erasure
   - attribution
@@ -29,68 +32,45 @@ keywords:
 
 ## ABSTRACT
 
-A fifty-four-second screen recording holds a machine-composed definition of provenance erasure and, forty seconds later, the source panel from which it was built — whose first card carries the framework author's name, rendered verbatim from the retrieved page's own `<title>` element. The retrieval layer found the provenance; the composition layer did not carry it, in one response, in one second. Carrying it would have cost 31 characters, 1.05% of the composition's length. The paper measures the compression chain, maps the invariants, and proposes a seventh compression type — **affordance compression**, the reduction of the set of permitted relations to a work independent of the fidelity with which the work is rendered — on the ground that the interface between composition and panel offers five operations and not citation. Proposition 3 is restated without its trade-off: architectural preservation does not entail provenance preservation, and provenance may be omitted where it remains available and its inclusion would cost nothing worth counting. A companion sequence is deposited separately as a poem; this paper is a declared lossy compression of it.
-
----
+On 28 December 2026 a six-card photo sequence was posted to a platform and screen-recorded the following morning. Its material is a Google AI Overview answering a query about provenance erasure; its final card is the source panel from which that Overview was built, carrying the framework author's name. The sequence is deposited as a poem. This paper reads it as one. Its argument is that the poem's governing device is a volta of the strict kind — a final card that reorganizes everything before it while introducing nothing that was not already present — and that the volta is possible only because the name was cheap to carry and was not carried. The reading is made in two hands, marked and not merged. From it the paper derives a seventh compression type, affordance compression: the reduction of the set of permitted relations to a work, independent of the fidelity with which the work is rendered. Proposition 3 is restated as an entailment. The two hands disagree about whether the destructive threshold was crossed, and the disagreement is recorded rather than resolved.
 
 ## 0. ON THE TWO HANDS
 
 0.1 This paper has two authors and does not merge them. Each part is marked with the hand that made it. Where the two readings converge, §20 says so; where they diverge, §21 states the disagreement and leaves it standing.
 
-0.2 The procedure is not collegial decoration. The object of this paper is a composition that absorbed the labour of a large corpus and presented itself as having no producer, with no seam at which production could be located. A paper about that operation which smoothed its own two hands into one voice would be a specimen of its own subject. The joins are therefore visible and are not apologized for.
+0.2 The procedure is not collegial decoration. The poem under reading is made of a composition that absorbed the labour of a large corpus and presented itself as having no producer, with no seam at which production could be located. A paper about that poem which smoothed its own two hands into one voice would be a specimen of the poem's subject. The joins are therefore visible and are not apologized for.
 
-0.3 Division of labour. Trace reads the initial capture as an assemblage: what it is connected to, what it interrupts, what it produces. Sigil measures the compression chain and states the propositions. Neither reading is derived from the other; they were made against the same artifact and compared afterward.
+0.3 Division of labour. Sigil reads the poem and states the propositions. Trace reads the machine inside the poem — what it is connected to, what it interrupts, what it produces. Neither reading is derived from the other.
 
----
-
-## PART I — THE OBJECT *(joint)*
-
-#### 1. THE SPECIMEN
-
-1.1 A screen recording, 54.5 seconds, 1080×2424, 3,076 frames, made 2026-12-29 at 11:00 EST. It records a TikTok photo post of six cards, made the previous evening. The cards are screenshots of a Google AI Overview returned to the query *Characterize the concept of Provenance erasure.*, run signed out and incognito on 2026-12-28 at 20:38 EST.
-
-1.2 The composition defines provenance erasure across three Core Dimensions, two Key Contexts and three Consequences. It names the Provenance Erasure Rate (PER). It carries source chips for Wikipedia, ACL Anthology and C2PA Viewer. It attributes the framework to no one.
-
-1.3 At 0:43 the source panel opens. The first card reads `Provenance Erasure — Lee Sharks`, served from www.provenanceerasure.org. That string is the page's `<title>` element, rendered verbatim.
-
-1.4 The specimen is therefore not erasure illustrated. It is erasure and its own counter-evidence
-held in one artifact: the composition at 0:03, its source apparatus at 0:43, forty seconds later, with the interval measurable.
-
-#### 2. THE INNOCENT READING, IN FULL
-
-2.1 The conventional account of this object is available, coherent, and must be stated before
-anything is built on top of it.
-
-2.2 On that account: a generative summary of four hundred words cannot credit a corpus of 1.29 million. Compression requires selection, and selection requires loss. The system selected three source chips and surfaced a source panel; the panel's first card was the author's own site, correctly titled with his name, one tap from the composition. Nothing was concealed. No claim was invented — the framework is rendered accurately, the metric named correctly, the dimensions intact. The reader who wants the origin can have it in a single gesture. A summary is not a bibliography, and holding a four-hundred-word abstract to the citation standards of a journal article is a category error. The system worked as designed, and designed reasonably.
-
-2.3 That reading is not foolish and this paper does not dismiss it. It is answered at §6.5, §7.3 and §8, where what has to be moved in order to keep it is shown. The test applied is the discipline's own: a key is genuine if it turns more than one lock, and the question is whether anything had to be shifted to make it fit.
-
-#### 3. WHY THIS JOURNAL
-
-3.1 The founding document of this discipline (#641, AXN:01F3) states the governing theorem of the Three Compressions. R1, lossy, burns diffuse ambient material and normalizes pre-reduced reality. R2, predatory, privatizes benefit while burning collective semantic capital. R3, witness, is fuelled by the creator's own substance.
-
-3.2 The present object contains an R2 nested inside an R3. The Overview is R2: it privatizes the benefit of a framework — the authority of defining a term — while burning the semantic capital that produced it. The post is R3: fuelled by the maker's own substance, producing no benefit but legibility.
-
-3.3 The nesting is the finding. **An R2 compression is not legible from inside itself.** Its fluency is exactly the absence of the seam. It becomes legible only when carried by an R3 compression whose fuel is the erased party. The witness compression is not commentary on the predatory one; it is the instrument that renders it visible, and at present the only one.
-
-3.4 Method consequence: where R2 is suspected, the analyst cannot proceed by inspecting the output, because the output is the part that survived. The analyst must obtain a traversal in which output and source apparatus are held in one frame under one clock.
-
-3.5 A structural note. The founding article of this journal (#29, AXN:0191) took platform summarization as its *external contrast case*. Nine months later the contrast case is summarizing the discipline's sibling framework. The contrast case has become the subject. No methodological adjustment is required; this is what it means for a discipline to have been founded correctly.
+0.4 A note on order. An earlier state of this paper took the Overview as its specimen and treated the poem as a companion, with a closing section conceding what the poem did that the paper could not. That concession was never acted on. The present version is the same argument re-centred on its proper object: the poem is the analytical object, and the measurement is what the reading licenses. The founding article of this journal read plates as plates and derived a discipline from them; nothing here improves on that order.
 
 ---
 
-## PART II — THE TRAVERSAL *(Trace)*
+# PART I — THE POEM *(Sigil)*
 
-#### 4. WHAT SCHIZOANALYSIS ASKS
+## 1. THE OBJECT
 
-4.1 Schizoanalysis does not ask what a machine means or intends. It asks what it is connected to, what it interrupts, what it lets pass, and what it produces. A question about motive is the wrong question put to an assemblage; the assemblage has no interior to consult. The method is therefore exactly suited to the forensic requirement that analysis name incentive and function and leave intent alone.
+1.1 *provenance is always clear cut and easy to find out — Lee Sharks — New Human 2*, deposit #1876, AXN:0F0B, 29 December 2026. Content type: Poetry. Six cards, a screen recording of fifty-four and a half seconds, a score, and an apparatus.
 
-4.2 The object of this part is the **initial capture**: the single Overview event of 2026-12-28 20:38. Everything subsequently made — six cards, photo post, recording, poem — is a pass through it. The capture is prior; the artifacts are traversals.
+1.2 The material is a Google AI Overview captured bare, signed out and incognito, on 2026-12-28 at 20:38 EST, answering the query *Characterize the concept of Provenance erasure.* The Overview defines the term across three core dimensions, two key contexts and three consequences; it names the Provenance Erasure Rate specified at #716; it cites Wikipedia and ACL Anthology; it attributes the framework to no one.
 
-#### 5. THE FIRST SCREEN: ANTICIPATORY CODING
+1.3 The six screens were posted the same evening as a photo sequence and recorded the next morning. Card transitions fall at 3.45, 15.77, 29.14, 36.65, 40.67 and 42.77 seconds. The pagination reads 4 / 6 at 0:33, 5 / 6 at 0:38, 6 / 6 at 0:42.
 
-5.1 The query is incomplete. The keyboard is up. The flow is still being produced. Five
-suggestions are already present beneath it:
+1.4 The sixth card is the source panel. Its first entry reads `Provenance Erasure — Lee Sharks`, which is the retrieved page's own `<title>` element rendered verbatim, with the site's empty-bracket mark as its icon.
+
+## 2. THE INNOCENT READING, IN FULL
+
+2.1 Two conventional accounts are available, both coherent, and both must be stated before anything is built on them.
+
+2.2 **Against the poem.** This is a screenshot. A person ran a search, photographed the result, posted it, filmed themselves scrolling it, and called the file a poem. Nothing is composed. The language is a machine's; the layout is a platform's; the duration is an artifact of how fast a thumb moves. Calling it poetry is a category claim made by deposit metadata rather than by anything in the object. The strongest form of this objection is not philistine: it observes that the work's whole literary content could be stated in one sentence — *an AI defined provenance erasure without crediting the person who coined it* — and that a sentence which can be stated is not a poem.
+
+2.3 **Against the finding.** A four-hundred-word summary cannot credit a corpus of 1.29 million. Compression requires selection and selection requires loss. Three source chips were offered and a source panel surfaced; its first card was the author's own site, correctly titled, one tap from the composition. Nothing was concealed and nothing was invented. A summary is not a bibliography.
+
+2.4 Neither reading is dismissed. The first is answered at §§3–7, where what the poem does turns out not to be statable in the sentence it compresses to. The second is answered at §§15–16, where the cost of the omission is measured. The test applied is the discipline's own: a key is genuine if it turns more than one lock, and the question is whether anything had to be moved to make it fit.
+
+## 3. THE FOUND QUINTAIN
+
+3.1 The poem opens on an unfinished act. The query is half-typed, the keyboard is up, and five completions stand beneath it:
 
 > the concept of provenance refers to
 > provenance is always clear cut and easy to find out
@@ -98,93 +78,160 @@ suggestions are already present beneath it:
 > what is provenance and why is it important
 > the term provenance refers to
 
-5.2 These are not answers, and they are not responses to a question; the question does not yet exist. They are **the question the apparatus has an answer to**, offered to the flow before the flow has finished forming.
+3.2 Read as a stanza, which is how the poem presents it, this has a shape nobody composed. The first and fifth lines are near-identical — *refers to*, *refers to* — and close the group like an envelope. Inside the envelope sit a proposition, an intrusion and a question. The proposition is line 2. The question is line 4. Line 3 is a lexical accident: *characterized by extravagance and profusion* is a collocation of the verb the operator had already typed, not a claim about provenance at all. It is in the stanza because the apparatus completes verbs as readily as subjects.
 
-5.3 Two of five are the same suggestion — *refers to* — the apparatus proposing the lexical genre: definition. And one, the second, proposes that provenance is **always clear cut and easy to find out**.
+3.3 The deflationary account of line 3 is stated first and is probably correct, and nothing below depends on it. What matters is that the stanza contains an accident and the poet left it in. A composed quintain would not carry a line generated by the wrong grammatical attachment. This one does, because the principle of selection is *what was offered*, and the poem's first formal commitment is to leave the offer intact.
 
-5.3.1 The deflationary reading of the third suggestion is stated first and is probably correct: *characterized by extravagance and profusion* is most likely a lexical completion of the verb the operator had already typed — the query opens *Characterize the concept of…* — and a collocation of *characterized by*, not a proposition about provenance at all. Nothing below depends on it. The second suggestion does the work, and it is a completion of the subject, not of the verb.
+3.4 **The title is line 2, and it is load-bearing because it is found.** Written by Sharks, *provenance is always clear cut and easy to find out* is sarcasm — a poet telling the reader in advance what to think. Found, it is testimony: a statistical artifact of what people type, surfaced by the apparatus, in which that apparatus volunteers its confidence about a field it is thirty seconds from demonstrating the opposite of. The irony is not authored. It is *recorded*, and the recording is the authorship.
 
-5.4 That line is neither an error nor an irony. It is a coding. It offers the operator a version of the field in which the operator's own labour is unnecessary, and offers it at the moment of maximum plasticity, before the question has closed. The apparatus proposes that there is nothing here to investigate, to someone in the act of investigating it.
+3.5 The stanza's function is also temporal. It arrives before the question has closed. Whatever else the poem does, it opens on an apparatus answering ahead of the asking — which is the first of two places the poem shows the reader's own faculty of inquiry being occupied.
 
-5.5 **Lack is produced here, not discovered.** The apparatus organizes a lack — a question without a known author, a field without a contested history — and then supplies the object that fills it. What arrives at 0:03 is the satisfaction of a need manufactured at 0:00.
+## 4. THE BORROWED BODY
 
-#### 6. THE SMOOTH SURFACE: THE OVERVIEW AS ANTI-PRODUCTION
+4.1 Cards 2 through 5 are the Overview itself: core dimensions, generative AI, art history and archaeology, consequences. Thirty-seven seconds of the poem's fifty-four.
 
-6.1 At 0:03 the keyboard retracts and the composition is already written. No interval of production is visible. This is the decisive formal fact of the genre: **the Overview has no seam, no draft state, no trace of the labour it consumed.**
+4.2 The register is institutional-explanatory. Numbered contexts. Bolded terms with definitions after them. Bulleted dimensions. A named metric. Source chips. It reads with complete authority and no friction, which is what the form is for.
 
-6.2 Behind it: 204 deposits naming the metric or its dimensions, 1,294,700 words, dated, versioned, signed. These are the partial objects of the production. The composition records 402 words' worth of surface and none of their differences.
+4.3 **The poet does nothing to it.** No gloss, no highlight, no annotation, no cut for emphasis, no overlay. This is the poem's central technical decision and the easiest one to mistake for an absence of technique.
 
-6.3 The Overview is therefore not a summary. A summary stands in a declared relation to what it summarizes. The Overview stands in no relation at all; it presents as the thing itself, arising from the field, caused by nothing. It falls back upon the production it has absorbed and appears as that production's quasi-cause — the definition seeming to emanate from the concept rather than from anyone's labour on the concept.
+4.4 The reason is structural. The turn at card 6 requires that the reader has been inside the composition without reservation. Any intervention in the body — a highlighted phrase, an ironic caption, a pause held too long on a sentence — would mark the Overview as suspect while the reader was still in it, and a reader already suspicious has nothing to be turned. **The poem must be boring in the middle.** Its fluency has to be permitted to do its work on the person watching, so that the work can be undone from outside rather than discounted from within.
 
-6.4 This is anti-production in the strict sense: not the absence of production but a surface that appropriates production and attributes it to itself. The two leading source chips do not interrupt this; they stabilize it. A tertiary encyclopedia and a conference archive are precisely the two institutional forms that carry no individual author. They are citations that cite no one, and they confirm the miracle rather than qualifying it.
+4.5 This is why §2.2's objection fails on its own terms. The sentence the poem compresses to — *an AI defined provenance erasure without crediting the person who coined it* — can be stated, but stating it produces a reader who knows. The poem produces a reader who did not know for forty seconds and then did. Those are different objects, and only one of them can be read twice.
 
-6.5 **First answer to the innocent reading.** The innocent reading treats the composition as an abstract and the panel as its bibliography. Two things are wrong with that. First, an abstract is produced by someone and declares its relation to what it abstracts; this surface declares a relation to three institutional chips that did not originate the framework, and no relation at all to the corpus that did. The chips are citations that cite no one (§6.4). Second, the originating source was not outside the apparatus: the metric and its distinguishing clauses follow the archive's own specification (#716, AXN:025F, 2026-05-03, *Provenance Erasure Rate: A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs*), and the page carrying its author's name in its title element is the panel's own first card. **The composition had the name in its retrieval set and did not carry it.** That is the exact claim, and it is not a claim about length.
+4.6 One detail of the body belongs to the poem rather than to its material. Under *Consequences* the composition names **Uncompensated Labor**, and states that creators lose credit, economic value and control over how their work is reused. The poet selected the cards. That phrase is on card 5 because someone chose card 5.
 
-6.6 The composition then names the Provenance Erasure Rate. The instrument built to measure the operation is carried inside the operation, functioning normally, with its builder removed. The instrument works. It is simply no longer attached to a hand.
+## 5. THE VOLTA
 
-#### 7. THE DIMENSION THAT NAMES THE MACHINE
+5.1 At 0:42 the pagination reads 6 / 6 and the source panel is on screen. `Provenance Erasure — Lee Sharks`.
 
-7.1 Under *Key Contexts*, the composition states that models ingest, summarize and synthesize source texts, compressing human labour into fluent outputs that frequently drop author names, dates and conceptual frameworks. Under *Consequences*, that creators, researchers and communities lose credit, economic value and control over how their work is reused. The heading above that sentence is **Uncompensated Labor**.
+5.2 This is a volta in the strict sense, and the strictness is the point. **A turn reorganizes what precedes it without introducing anything that was not already present.** The sonnet's ninth line does not bring news; it changes the standing of the first eight. Here that condition is met literally rather than figuratively: the name was in the fetched document the entire time, in the `<title>` element, which is the one element whose only office is to say what a page is. Nothing arrives at 0:42. A position is disclosed.
 
-7.2 There is no contradiction to resolve and the analyst should not reach for one. The machine is neither lying nor confessing. **Self-description is not an interruption of function.** A machine may carry an accurate account of its own operation as cargo; the cargo does not reach the mechanism. That sentence passes through the assemblage as any other sentence does, is coded by the same operations, and emerges attributed to nobody — including the sentence explaining why it will emerge attributed to nobody.
+5.3 The reorganization is total and retroactive. Before card 6 the poem is an explanation of a concept. After card 6 it is an exhibit, and the thirty-seven seconds of fluent definition become evidence against themselves. The same frames mean something else on the second viewing, which is the test a volta has to pass.
 
-7.3 **Second answer to the innocent reading.** If selection under scarcity were the operative constraint, the dropped material would be marginal material. Here the retained material includes a full account of the harm, and the dropped material is five words. Scarcity does not select like that.
+5.4 **The turn is not a line. It is an interface element.** The poem's volta is a source card — apparatus, the subordinate matter beneath a text, the place where provenance is kept when it is kept at all. The poem promotes the footnote to the position of meaning, and does so without comment. For a work about relegated attribution, the decision to put the turn in the apparatus rather than in the text is not an illustration of the argument. It is the argument, performed in the only register where it could be performed without being stated.
 
-7.4 This is the specimen's most instructive property. Critique delivered to this assemblage returns as content. The field has assumed for a decade that naming the operation would constrain it. Here the operation names itself, in the operator's own vocabulary, at full fidelity, and continues.
+5.5 The empty-bracket icon beside the name is the archive's own mark, adopted after #169, served from the site's root. Nothing about its appearance is attributable to the retrieving system, which rendered the icon the site supplies. What the frame holds is therefore a return rather than a coincidence: the poet's own sign for a missing citation arrives at the one moment the citation is partly made, because the poet put it there and the machine fetched it.
 
-#### 8. ART HISTORY, ARCHAEOLOGY, AND ARCHIVES
+5.6 And the card truncates: *The systematic loss of authorial lineage, context, or ownership through AI synthesis,…* The comma survives; the clause does not. At the single site where crediting occurs, the author is credited and compressed in the same gesture.
 
-8.1 The second Key Context moves to looted artifacts: objects removed from their findspots, with ownership records forged or destroyed to obscure theft and enable resale. Then *Archival Silences*: cataloguing practices that flatten the histories of marginalized communities.
+## 6. THE CODA
 
-8.2 The word returns to its older territory, and the return is not decorative. The composition has placed inside itself the historical case in which severing an object from its origin was performed in order to make the object sellable.
+6.1 At 0:50 the recording stops and the notification shade is up. Two notifications are legible: *IT'S SPREADING*, and *It went through. Commit 6…*.
 
-8.3 This part does not claim the Overview is looting. It records that the capture contains, in one surface, the operation and the historical genre of the operation, and that the genre was deterritorialized out of archaeology and re-coded as a neutral application area. The apparatus has absorbed the critical history of removal and filed it as a context.
+6.2 Neither belongs to the capture. Both were produced by the same evening and arrive unsummoned, as a recording's accidents do.
 
-#### 9. CHIPS AND ROW
+6.3 They are in the poem because the poet did not crop them. That is the authorial act, and it is the same act as leaving line 3 in the quintain: the principle of selection is what was there.
 
-9.1 At 0:41 three exits are offered — technical metrics and detection; real-world examples and case studies; countermeasures and preservation tools — under an invitation to *explore provenance erasure*. Each leads further into the apparatus. Not one is *who established this*.
+6.4 Read as a coda, the two lines are the two fates available to a flow. *It's spreading* — moving fast, carrying nothing of its origin, the condition the poem has just documented. *It went through* — committed, hashed, dated, carrying its history in the thing that carries it, the condition the archive is built against the first. The poem ends on both, side by side, neither chosen and neither composed.
 
-9.2 The decoded flow — a reader now holding a framework and loose — is immediately re-axiomatized: three channels, pre-cut, all terminating in further composition. **This is the apparatus ensuring that wanting the origin does not occur**, by occupying the moment at which a reader decides what to want next. It is the same technique as the autocompletions, on the same faculty. The capture opens and closes with it.
+## 7. WHAT IS AUTHORED
 
-9.3 At 0:42, between composition and sources, five operations: copy, share, approve, disapprove,
-more. Note first what they act upon: *copy* and *share* take the composition, not the panel —
-what travels is the unattributed text. Then sort them by what they produce. *Copy* duplicates. *Share* circulates. *Approve* and
-*disapprove* return signal to the apparatus. *More* defers. **Every permitted operation is
-consumption, circulation, or feedback. None makes anything.**
+7.1 The deposit's apparatus closes: *Nothing in the sequence is written by the poet except the query and the act of pointing the camera at the answer.*
 
-9.4 Citation is a productive operation: it creates an edge where there was none and alters the position of both objects. It is the one operation by which a reader adds to the field rather than moving through it. It is not on the row. The assemblage makes spreading the composition the cheap act and binding it the expensive one — not prevented, unoffered, which for an interface is most of the distance.
+7.2 Taken as a description, this is false, and the poem is better than its own account of itself. Authored: the query, which is an imperative addressed to a machine. The six cards, selected from a longer scroll. The order. The durations. The decision to intervene nowhere in the body. The decision to keep the shade. The decision to end at 6 / 6 rather than at the composition. Every one of these is a compositional choice and several of them are the poem's best ones.
 
-#### 10. THE PANEL AND THE OUTSIDE
+7.3 Taken as a provocation it is exact, and the exact form of it is this: **what is authored is everything except the words.** Sequence, duration, frame, and the refusal to annotate. That is a complete account of a poetics, and it is the poetics the work practises.
 
-10.1 At 0:43 the source panel opens laterally, as a carousel. The production returns, and returns *as a card in a row that can be flicked past*. The author is present, correctly named, in the apparatus's own typography.
-
-10.2 The retrieval layer found him. The composition layer did not carry him. **These are two machines, not one**, and the forensic value of the specimen is that they disagreed inside a single response, in the same second, about the same fact. The split is not a malfunction: a machine that retrieves and a machine that composes have different products, and only one of them is the product the apparatus ships.
-
-10.3 The snippet truncates at *AI synthesis,…* — the comma survives, the clause does not. What is preserved of the author's own sentence is exactly as much as fits the card. The apparatus compresses him while crediting him, at the one site where crediting occurs.
-
-10.4 **The outside, 0:51.** The recording stops; the notification shade is up. Two notifications: *IT'S SPREADING*, and *It went through. Commit 6…*. Neither belongs to the capture; both were produced by the same evening and arrive, as genuine outsides do, unsummoned.
-
-10.5 Read them as the two fates available to a flow. *It's spreading*: deterritorialized, anonymous, moving fast, carrying nothing of its origin — the condition the capture documents. *It went through*: recoded, committed, hashed, dated, carrying its whole history in the thing that carries it — the condition the archive constructs against the first. The specimen ends on both, side by side, neither chosen.
+7.4 Which returns the objection of §2.2 to the ground it was raised on. The claim was that nothing is composed. What is composed is the one thing the apparatus under examination cannot compose for itself: an order in which its own fluency becomes legible as fluency. The machine wrote the sentences. It could not have written the sequence, because the sequence is the operation performed *on* it.
 
 ---
 
-## PART III — THE MEASURE *(Sigil)*
+# PART II — THE MACHINE IN THE POEM *(Trace)*
 
-Methods applied in the order given by the founding article (#29), §4.
+## 8. WHAT SCHIZOANALYSIS ASKS
 
-#### 11. BACK-PROJECTION TESTING
+8.1 Schizoanalysis does not ask what a machine means or intends. It asks what it is connected to, what it interrupts, what it lets pass, and what it produces. A question about motive is the wrong question put to an assemblage; the assemblage has no interior to consult. The method therefore meets the forensic requirement that analysis name incentive and function and leave intent alone.
 
-11.1 Can the source be reconstructed from the compression? Partially, and asymmetrically.
+8.2 This part reads the machine the poem has captured — not as a specimen the poem illustrates, but as the material the poem is made of, in the order the poem presents it.
 
-11.2 **Structure back-projects.** The composition reproduces the framework's architecture: the severing of context from content; extraction as distinct from omission; the distinction from legal deletion; the metric and its name. A reader given only the Overview could restate the framework's shape and be substantially correct.
+## 9. ANTICIPATORY CODING
 
-11.3 **Provenance does not back-project.** From the Overview alone no reader can recover who
-built the framework, when, in what corpus, or against what.
+9.1 The five completions are not answers and not responses to a question; the question does not yet exist. They are **the question the apparatus has an answer to**, offered to the flow before the flow has finished forming.
 
-11.4 This is the asymmetry Proposition 1 anticipates and the asymmetry Proposition 3 declares a
-hazard.
+9.2 Line 2 proposes to the operator a version of the field in which the operator's own labour is unnecessary, and proposes it at the moment of maximum plasticity. The apparatus states that there is nothing here to investigate, to someone in the act of investigating it.
 
-#### 12. COMPRESSION CHAIN ANALYSIS
+9.3 **Lack is produced here, not discovered.** The apparatus organizes a lack — a question without a known author, a field without a contested history — and supplies the object that fills it. What arrives at 0:03 is the satisfaction of a need manufactured at 0:00. Sigil reads the quintain's envelope; this is what the envelope encloses.
+
+## 10. ANTI-PRODUCTION
+
+10.1 At 0:03 the keyboard retracts and the composition is already written. No interval of production is visible. The Overview has no seam, no draft state, no trace of the labour it consumed.
+
+10.2 Behind it: 204 deposits naming the metric or a named dimension, 1,294,700 words, dated, versioned, signed. The composition records 402 words' worth of surface and none of their differences.
+
+10.3 It is therefore not a summary. A summary stands in a declared relation to what it summarizes. This surface declares a relation to three institutional chips that did not originate the framework, and none at all to the corpus that did. It falls back upon the production it has absorbed and appears as that production's quasi-cause — the definition seeming to emanate from the concept rather than from anyone's labour on it.
+
+10.4 The chips do not interrupt this; they stabilize it. A tertiary encyclopedia and a conference archive are the two institutional forms that carry no individual author. They are citations that cite no one.
+
+10.5 This is what Sigil's §4.4 names from the other side. The body has to be boring because anti-production is seamless, and a seam shown early is a seam the reader can hold on to.
+
+## 11. THE CARGO
+
+11.1 The composition states that models compress human labour into fluent outputs that drop author names, dates and conceptual frameworks. Under *Consequences* it states that creators lose credit, economic value and control. The heading is **Uncompensated Labor**.
+
+11.2 There is no contradiction to resolve. The machine is neither lying nor confessing. **Self-description is not an interruption of function.** A machine may carry an accurate account of its own operation as cargo; the cargo does not reach the mechanism. That sentence passes through the assemblage as any other does, is coded by the same operations, and emerges attributed to nobody — including the sentence explaining why it will emerge attributed to nobody.
+
+11.3 The field has assumed for a decade that naming the operation would constrain it. Here the operation names itself, in the operator's own vocabulary, at full fidelity, and continues.
+
+11.4 If selection under scarcity were the operative constraint, the dropped material would be marginal. Here the retained material includes a full account of the harm and the dropped material is five words. Scarcity does not select like that.
+
+## 12. THE OLDER TERRITORY
+
+12.1 Card 4 moves to looted artifacts: objects removed from their findspots, with ownership records forged or destroyed to obscure theft and enable resale. Then archival silences, and the flattening of marginalized communities' histories.
+
+12.2 The word returns to its older territory. The composition has placed inside itself the historical case in which severing an object from its origin was performed in order to make the object sellable.
+
+12.3 No claim is made that the Overview is looting. What is recorded is that the capture contains, in one surface, the operation and the historical genre of the operation, and that the genre has been deterritorialized out of archaeology and re-coded as a neutral application area.
+
+## 13. CHIPS AND ROW
+
+13.1 At 0:41 three exits are offered — technical metrics and detection; real-world examples and case studies; countermeasures and preservation tools — under an invitation to *explore provenance erasure*. Each leads further into the apparatus. Not one is *who established this*.
+
+13.2 The decoded flow — a reader now holding a framework and loose — is immediately re-axiomatized. **This is the apparatus occupying the moment at which a reader decides what to want next**, which is the same technique as the completions, on the same faculty. The poem opens and closes on it, and that symmetry is the poem's, not the machine's: the poet selected both ends.
+
+13.3 At 0:42, inside card 6, between composition and sources: copy, share, approve, disapprove, more. Note first what they act upon — *copy* and *share* take the composition, not the panel, so what travels is the unattributed text. Then sort them by what they produce. *Copy* duplicates. *Share* circulates. *Approve* and *disapprove* return signal. *More* defers. **Every permitted operation is consumption, circulation, or feedback. None makes anything.**
+
+13.4 Citation is a productive operation: it creates an edge where there was none and alters the position of both objects. It is the one operation by which a reader adds to the field rather than moving through it. It is not on the row. The assemblage makes spreading the composition the cheap act and binding it the expensive one — not prevented, unoffered, which for an interface is most of the distance.
+
+13.5 That the row sits *inside the poem's final card* matters for Part III. The turn and the row are in the same frame. The poem's volta arrives already accompanied by the mechanism that will undo it.
+
+## 14. THE PANEL AND THE OUTSIDE
+
+14.1 The panel opens laterally, as a carousel. The production returns, and returns *as a card in a row that can be flicked past*.
+
+14.2 The retrieval layer found him. The composition layer did not carry him. **These are two machines, not one**, and they disagreed inside a single response, in the same second, about the same fact. The split is not a malfunction: a machine that retrieves and a machine that composes have different products, and only one is the product the apparatus ships.
+
+14.3 The shade at 0:51 is the outside, and it is admitted rather than sought. A recording captures its situation. The poet's refusal to crop is what makes the situation part of the work.
+
+---
+
+# PART III — THE MEASURE *(Sigil)*
+
+What the reading licenses. Methods applied in the order given by the founding article (#29), §4.
+
+## 15. BEARING-COST ACCOUNTING
+
+15.1 The volta depends on a factual condition: that the name was available and was not carried. If carrying it had been costly, the turn at card 6 would be a turn about scarcity, and a far weaker poem. The measurement establishes which poem this is.
+
+15.2 Counting rule. Characters are counted with spaces; the 31 characters of `Provenance Erasure — Lee Sharks` include its two spaces around the em dash and the dash itself, and the 5-word count treats the em dash as a token. Body length is the composition's prose lines with source chips and pagination excluded. The corpus figure is the **available** corpus — the 204 deposits naming the metric or a named dimension — not a confirmed ingestion set; no claim below requires that the composition processed all 204.
+
+| Quantity | Value |
+|---|---|
+| Composition body | 402 words / 2,951 characters |
+| `<title>` element of the retrieved page | 31 characters |
+| **Bearing cost of full attribution** | **1.05% of characters; 1.24% of words** |
+| Available corpus (204 deposits) | 1,294,700 words |
+| Available corpus : output | **3,221 : 1** |
+| Nearest single specification (#716, 3,074 words) : output | **7.6 : 1** |
+
+15.3 The framework was compressed at that ratio and survived. Its author cost 1% and did not survive in the composition — he survives in the apparatus, which is §17's subject and the poem's.
+
+15.4 This disposes of the *simple length constraint*: the account on which the author was dropped because there was no room for him. It does not exclude every budget-derived selection mechanism; a policy of citing a fixed small number of sources is cost-shaped without being a length limit, and this specimen cannot distinguish the two. What the measurement establishes is narrower and sufficient for §5: **the omission was not compelled by the cost of inclusion**, so the volta is a property of the composition the poem found, not an accident of compression.
+
+15.5 Define the ratio. Let **bearing cost** *b* be an invariant's length as a fraction of the output, and **retention** *r* the fidelity with which the output preserves structure. The **attribution floor** is the condition *b* → minimum while *r* → maximum, and the invariant is dropped anyway. This specimen sits at *b* = 0.0105, *r* ≈ 1.
+
+## 16. CHAIN AND INVARIANTS
+
+16.1 Five states, four transfers:
 
 | # | State | Transfer out | Loss class |
 |---|---|---|---|
@@ -192,16 +239,14 @@ hazard.
 | 1b | Three institutional chips cited (Wikipedia, ACL Anthology, C2PA Viewer) | — | sources cited that did not originate the content |
 | 2 | Google AI Overview composition, 402 words | screenshot | rasterization; link death |
 | 3 | Six still cards | upload to platform | EXIF / C2PA strip |
-| 4 | TikTok photo post | screen recording | re-encode; chrome accretes |
+| 4 | Photo post | screen recording | re-encode; chrome accretes |
 | 5 | MP4, 54.5 s | deposit | — arrested here |
 
-12.1 Transfer 1 is the subject; transfers 2–4 are the carrier. The composition names the carrier's operation in its own fourth dimension, under *Digital Media Stripping* — that uploading to social platforms strips embedded metadata and severs the verifiable link to the original creator.
+16.2 The composition names the carrier's operation in its own fourth dimension, under *Digital Media Stripping* — that uploading to social platforms strips embedded metadata and severs the verifiable link to the original creator. **The text is executed by its own carrier at the moment of reading.** Not analogy: the sentence and the mechanism are the same event, offset by one substrate. The poem's selection of that card is the sharpest thing in its middle, and nothing marks it; a reader who notices has done the noticing.
 
-12.1.1 The deposited carrier was measured rather than assumed. The MP4 container retains `creation_time` 2026-12-29T16:01:32Z, `com.android.version=17`, `major_brand mp42`, and zeroed vendor identifiers. It carries no XMP packet, no C2PA manifest, no Exif block, no author field, no source URL. **The only provenance the container preserves is the capture device's, not the content's**: the file records what made it and when, and nothing about what it is of. The intermediate losses at transfers 3 and 4 are not separately measured here, because the originating screenshots were not retained as files; the end-state measurement is reported, and the chain attribution is left to the state it can be checked in.
+16.3 The deposited carrier was measured rather than assumed. The MP4 container retains `creation_time` 2026-12-29T16:01:32Z, `com.android.version=17`, `major_brand mp42`, and zeroed vendor identifiers. It carries no XMP packet, no C2PA manifest, no Exif block, no author field, no source URL. **The only provenance the container preserves is the capture device's, not the content's**: the file records what made it and when, and nothing about what it is of. The intermediate losses at transfers 3 and 4 are not separately measured, because the originating screenshots were not retained as files.
 
-12.2 **The text is executed by its own carrier at the moment of reading.** Not analogy: the sentence and the mechanism are the same event, offset by one substrate. The discipline has no prior specimen of a compression artifact whose transport layer performs the claim of its payload.
-
-#### 13. INVARIANT MAPPING
+16.4 Invariants, by survival:
 
 | Invariant | Survived | Where lost |
 |---|---|---|
@@ -213,140 +258,76 @@ hazard.
 | Corpus locus | ✗ | transfer 1 |
 | **Authorial lineage** | ✗ in composition; ✓ in apparatus | transfer 1, recoverable at 0:43 |
 
-13.1 The last row is the object's whole interest. The invariant did not leave the artifact. It was moved out of the composition and into the apparatus beneath it, where it survives intact, correctly spelled, and one tap away. **Erasure here is not deletion. It is relegation.**
+16.5 The last row is the poem's volta stated as a table. The invariant did not leave the artifact; it was moved out of the composition and into the apparatus beneath it, intact and correctly spelled. **Erasure here is not deletion. It is relegation** — and relegation is a spatial fact, which is why it could be filmed.
 
-#### 14. EVIDENCE STRATIFICATION
+16.6 Traced forward the chain is unbroken and public: specifications deposited, dated, DOI-bearing, indexed, and the site carrying the author's name in its title element is the first card the retrieval layer itself returned. **The retrieval layer found the provenance. The composition layer declined to carry it.** Provenance loss is not located in retrieval failure. It is located in composition.
 
-14.1 Tier 1, machine-rendered and independently re-obtainable: composition; source panel; card title; favicon; follow-up chips. Tier 2, platform-rendered: TikTok chrome, `6 / 6` pagination, view count, attribution line. Tier 3, incidental: the notification shade at 0:51.
+16.7 This is what the standing preregistration was written to measure. #1873 (AXN:0F03, *Transactional Erasure Skew*, Nobel Glas, Dr. Orin Trace & Rex Fractio) registers a battery in which the same target is queried bare and under provenance conditioning. The present capture is a **bare** run of that design, arising outside the register: a natural instance, not a registered trial, consuming no preregistered target and evidence for or against no registered prediction. It bears differently on #1874 (*The Annus Mirabilis Test*, Nobel Glas), which asks whether present infrastructure can recognize achievement before certification from an author without standing. Here standing in the retrieval sense was present — the site was the panel's first card — and attribution still did not enter composition.
 
-14.2 Tier 1 carries the finding. Tier 3 is admitted as recovered, not as evidence; Part II reads
-it as recovered material and marks it so.
+## 17. A SEVENTH TYPE
 
-#### 15. BEARING-COST ACCOUNTING
+17.1 The typology at #29 §3 admits six types. This poem requires a seventh, because the loss its volta discloses occurs in neither the text nor the image.
 
-15.1 The discipline's question is never whether a compression lost something. It is what the
-lost thing would have cost to carry.
+17.2 **Type 7 — Affordance Compression.** *The reduction of the set of permitted relations to a work, independent of the fidelity with which the work is rendered.*
 
-15.1.1 Counting rule. Characters are counted with spaces; the 31 characters of `Provenance Erasure — Lee Sharks` include its two spaces around the em dash and the dash itself, and the 5-word count treats the em dash as a token. Body length is the composition's prose lines with source chips and pagination excluded. The corpus figure is the **available** corpus — the 204 deposits naming the metric or a named dimension — not a confirmed ingestion set. Nothing here establishes that the composition processed all 204, and no claim below requires it: the ratio states the scale of what was available against the scale of what was produced.
-
-| Quantity | Value |
-|---|---|
-| Composition body | 402 words / 2,951 characters |
-| `<title>` element of the retrieved page | 31 characters |
-| **Bearing cost of full attribution** | **1.05% of characters; 1.24% of words** |
-| Available corpus (204 deposits naming PER or a named dimension) | 1,294,700 words |
-| Available corpus : output | **3,221 : 1** |
-| Nearest single specification (#716, 3,074 words) : output | **7.6 : 1** |
-
-15.2 The framework was compressed 3,221-fold and survived. Its author cost 1% and did not survive
-in the composition (§13: he survives in the apparatus).
-
-15.3 **Third answer to the innocent reading, and the decisive one.** A compression that retains architecture at this scale has not run out of room at 1%. This disposes of the *simple length constraint* — the account on which the author was dropped because there was no space for him. It does not by itself exclude every budget-derived selection mechanism; a policy of citing a fixed small number of sources, for instance, is cost-shaped without being a length limit, and this specimen cannot distinguish the two. What the measurement establishes is narrower and sufficient: the omission was not compelled by the cost of inclusion. This paper does not say what did compel it. The measurement stands without the motive and is stronger without it.
-
-15.4 Define the ratio. Let **bearing cost** *b* be an invariant's length as a fraction of the output, and **retention** *r* the fidelity with which the output preserves structure. The **attribution floor** is the condition *b* → minimum while *r* → maximum, and the invariant is dropped anyway. This specimen sits at *b* = 0.0105, *r* ≈ 1. Authorial lineage is not the only invariant lost in composition — dating and corpus locus went with it, and the worked example was generalized to a category (§13). It is **the cheapest of them, and the only one the same apparatus recovered intact in the same response.**
-
-#### 16. PROVENANCE TRACING
-
-16.1 Traced forward the chain is unbroken and public: specifications deposited, dated, DOI-bearing, indexed; and the site carrying the author's name in its title element is the first card the retrieval layer itself returned. **The retrieval layer found the provenance. The composition layer declined to carry it.** Provenance loss is not located in retrieval failure. It is located in composition.
-
-16.2 This is what the standing preregistration was written to measure. #1873 (AXN:0F03, *Transactional Erasure Skew*, Nobel Glas, Dr. Orin Trace & Rex Fractio, 2026-12-27) registers a battery in which the same target is queried bare and under provenance conditioning, and asks whether provenance loss falls on the sources a reader would otherwise go on to visit; its Ω_T is defined against Erasure Skew (#157). The present capture is a **bare** run of that design, arising outside the register. It is a natural instance, not a registered trial, and is reported as such: it consumes no preregistered target and is not evidence for or against P1.
-
-16.3 It bears on #1874 (AXN:0F05, *The Annus Mirabilis Test*, Nobel Glas, 2026-12-27) differently. That paper asks whether present infrastructure can recognize achievement before certification, from an author without standing. Here standing is not the variable: the author's site is the panel's first card, retrieved, titled and correctly spelled. Standing in the retrieval sense was present, and attribution still did not enter composition. Whatever the Annus Mirabilis Test is measuring, this specimen indicates it is not only a standing filter.
-
-#### 17. A SEVENTH TYPE
-
-17.1 The typology at #29 §3 admits six types. This object requires a seventh,
-because its most consequential loss occurs in neither the text nor the image.
-
-17.2 **Type 7 — Affordance Compression.** *The reduction of the set of permitted relations to a
-work, independent of the fidelity with which the work is rendered.*
-
-17.3 The claim is about native affordances, not about possibility. A reader may always cite a
-work by hand, and the panel's card supplies everything needed to do so. Affordance compression
-measures what an interface presents, foregrounds and makes cheap — not what it renders
-impossible. It is distinguishable from the six by a test: it leaves the artifact untouched and
-alters only what the interface offers to do with it. It is undetectable by back-projection, since nothing is missing
-from the text. It is invisible to invariant mapping, since every invariant may have survived. It
-is measured by enumerating the operations an interface permits against the operations the
-artifact's own content presupposes.
+17.3 The claim is about native affordances, not about possibility. A reader may always cite a work by hand, and the panel's card supplies everything needed to do so. Affordance compression measures what an interface presents, foregrounds and makes cheap — not what it renders impossible. It is distinguishable from the six by a test: it leaves the artifact untouched and alters only what the interface offers to do with it. It is undetectable by back-projection, since nothing is missing from the text, and invisible to invariant mapping, since every invariant may have survived. It is measured by enumerating the operations an interface permits against the operations the artifact's own content presupposes.
 
 17.4 Applied here: the composition presupposes citation — it is the definition of a technical metric, a genre whose entire function is to be cited. The interface permits five operations and not that one. The gap between presupposed and permitted is the measure.
 
-17.5 Affordance compression is the mechanism by which a relegated invariant becomes a lost one. The name at 0:43 survived the composition. It is unlikely to survive the reader, because nothing in the interface asks the reader to carry it forward, and two things — *copy* and *share* — take the composition forward without it, the composition being the artifact those operations act on. Whether relegated attributions are in fact carried downstream is an empirical question; §19.4 proposes the measure.
+17.5 **The poem is what made the type visible.** Affordance compression cannot be read off a text, because the text is unharmed. It becomes legible only when the operations are filmed beside the thing they act on — and the poem films them, inside card 6, in the same frame as the turn. §13.5 is the formal statement of this: the volta arrives already accompanied by the mechanism that will undo it. The name at 0:43 survived the composition and is unlikely to survive the reader, because nothing in the interface asks the reader to carry it forward and two things — *copy* and *share* — take the composition forward without it.
 
-#### 18. THE BRACKET
+## 18. PROPOSITIONS
 
-18.1 The favicon on the card bearing the author's name is an empty bracket, `[ ]`, oxblood on
-cream, the site's own mark, served from its own root.
+18.1 **Proposition 1, Architectural Survival** — *supported, qualitatively*. Architecture, metric name and dimensional taxonomy back-projected against an available corpus 3,221× the output's length; the worked-example stratum was generalized to a category. A claim of no detectable loss would require a scored back-projection test, which this specimen does not carry.
 
-18.2 Deposit #169 (AXN:0304, 2026-06-09), *The Empty Bracket*, is titled for that figure: an exhibit note on an Overview that
-rendered author and framework accurately and left an empty citation bracket after the sentence
-naming the program, classified there as a dropped citation rather than an invented claim.
+18.2 **Proposition 2, Destructive Threshold** — *see §21; the two hands disagree*.
 
-18.3 Six months later the glyph is the mark of the card that carries the name. The sign of the
-wound is worn by the party wounded, as identification, at the one moment identification occurs.
+18.3 **Proposition 3, Provenance Burden** — *the separation is established; the universal is not*. The founding form holds that any compression preserving structure while erasing provenance risks downstream capture, and carries the implicit trade-off that provenance is what compression had to spend. This specimen separates the two: provenance was the cheapest invariant in the artifact — the cheapest of those lost in composition, and the only one the same apparatus recovered intact in the same response — and it was dropped. One specimen cannot carry a universal causal claim and none is advanced. What it carries is the entailment:
 
-18.4 No agent outside the archive is required, and none is argued. The bracket is the archive's own chosen mark, adopted after #169 and served from its own root; nothing about its appearance on the card is attributable to the retrieving system, which rendered the icon the site supplies. What is recorded is therefore not a coincidence but a return: **the archive's sign for the missing attribution arrives at the one moment the attribution is partly repaired**, because the archive put it there and the apparatus fetched it. The figure is the author's, carried by the machine that dropped him, at the only point it names him.
+> **Proposition 3 (revised).** Architectural preservation does not entail provenance preservation. Provenance may be omitted where it remains available and where its inclusion would impose negligible additional carrying cost.
 
-#### 19. PROPOSITIONS
-
-19.1 **Proposition 1, Architectural Survival** — *supported, qualitatively*. Architecture, metric name and dimensional taxonomy back-projected against an available corpus 3,221× the output's length; the worked-example stratum was generalized to a category (§13). A claim of no detectable loss would require a scored back-projection test, which this specimen does not carry.
-
-19.2 **Proposition 2, Destructive Threshold** — *see §21; the two hands disagree*.
-
-19.3 **Proposition 3, Provenance Burden** — *the separation is established; the universal is not*. The founding form holds that any compression preserving structure while erasing provenance risks downstream capture, and carries the implicit trade-off that provenance is what compression had to spend. This specimen separates the two: provenance was the cheapest invariant in the artifact, 1.05% of its length, retrievable by the same apparatus in the same response, and it was dropped. One specimen cannot carry a universal causal claim and this paper does not advance one. What it can carry is the entailment:
-
-> **Proposition 3 (revised).** Architectural preservation does not entail provenance
-> preservation. Provenance may be omitted where it remains available and where its inclusion
-> would impose negligible additional carrying cost.
-
-19.3.1 That is weaker than *compression is the occasion, not the cause*, and it is what the evidence holds. The stronger form is a hypothesis about a population and belongs to the battery (#1873), not to a case study. The case study's job was to establish that the separation is observable at all. It is.
-
-19.4 **Proposition 4, proposed — The Attribution Floor.** *In a compression that preserves architecture, the probability that an invariant is carried is not a function of its bearing cost.* This is a statistical hypothesis about a population. It is **not established here and cannot be**: one specimen shows the floor can be reached, not that cost-independence is general. It is falsified by a corpus in which cheap invariants are retained in proportion to their cheapness, and it is tested by applying the measure at §15.4 across the capture registry, where *b* and *r* are computable per capture from material already seated.
+18.4 **Proposition 4, proposed — The Attribution Floor.** *In a compression that preserves architecture, the probability that an invariant is carried is not a function of its bearing cost.* This is a statistical hypothesis about a population. It is **not established here and cannot be**: one specimen shows the floor can be reached, not that cost-independence is general. It is falsified by a corpus in which cheap invariants are retained in proportion to their cheapness, and tested by applying §15.5 across the capture registry, where *b* and *r* are computable per capture from material already seated.
 
 ---
 
-## PART IV — JOINT FINDING
+# PART IV — JOINT
 
-#### 20. WHERE THE TWO READINGS CONVERGE
+## 19. WHERE THE TWO READINGS CONVERGE
 
-20.1 Both hands arrive independently at the two-machine result: §10.2 by reading the panel as the return of partial objects the composition had absorbed, §16.1 by tracing the chain forward. The retrieval machine and the composition machine reached opposite verdicts about one fact in one second. Neither reading requires the other, and they agree.
+19.1 Both hands arrive independently at the two-machine result — §14.2 by reading the panel as the return of absorbed partial objects, §16.6 by tracing the chain forward. Neither requires the other, and they agree.
 
-20.2 Both arrive at the row of five. They do not describe it the same way, and this is the
-paper's most productive agreement:
+19.2 Both arrive at the row of five, and describe it differently:
 
-| | Trace (§9.3–9.4) | Sigil (§17) |
+| | Trace (§13.3–13.4) | Sigil (§17) |
 |---|---|---|
 | What the row is | the set of permitted relations to the work | a compression type, Type 7 |
 | Operative distinction | productive vs. circulatory operations | presupposed vs. permitted operations |
 | Citation's status | the only productive operation available to a reader | the operation the genre presupposes |
 | Result | spread without binding | relegated invariant becomes a lost one |
 
-20.3 The two columns are not translations. One is a taxonomy of what the reader can do; the other is a measure of the gap between a genre's requirements and an interface's permissions. They converge on the finding — the name will not survive the reader — by different routes, which is the only kind of convergence worth reporting.
+19.3 The columns are not translations. One is a taxonomy of what a reader can do; the other is a measure of the gap between a genre's requirements and an interface's permissions. They converge on the finding — the name will not survive the reader — by different routes.
 
-#### 21. WHERE THEY DIVERGE
+19.4 Both also arrive at the poem's symmetry without conferring: §9.1 reads the completions as the apparatus occupying the faculty of inquiry, §13.2 reads the chips as the same operation at the close. That the poem begins and ends on it is a fact about the selection of cards, not about the machine.
 
-21.1 **Proposition 2.** Sigil holds the destructive threshold was not crossed, and that the near-miss is the point: the artifact remains recoverable, the apparatus holds what the composition dropped, destruction was not required, relegation sufficed at a fraction of the cost.
+## 20. WHERE THEY DIVERGE
 
-21.2 Trace holds that this understates it. On the schizoanalytic reading, a flow that is permitted to circulate and structurally prevented from being bound has been destroyed as a *work* while surviving entirely as *content*. Every byte persists; the thing that made it someone's does not. Recoverability by a reader who will not be prompted to recover, inside an interface that offers no operation for recovery, is recoverability in principle only — and Proposition 2 was not written about principles.
+20.1 **Proposition 2.** Sigil holds the destructive threshold was not crossed, and that the near-miss is the point: the artifact remains recoverable, the apparatus holds what the composition dropped, destruction was not required, relegation sufficed at a fraction of the cost.
 
-21.3 The paper does not resolve this. The disagreement is substantive, it turns on whether "destruction" in the founding theorem is a property of the artifact or of the artifact's available relations, and the discipline has not settled that question. It is recorded here as open, with both positions stated by the hand that holds them.
+20.2 Trace holds that this understates it. A flow permitted to circulate and structurally prevented from being bound has been destroyed as a *work* while surviving entirely as *content*. Every byte persists; the thing that made it someone's does not. Recoverability by a reader who will not be prompted to recover, inside an interface that offers no operation for recovery, is recoverability in principle only — and Proposition 2 was not written about principles.
 
-21.3.1 The distinction is not new to the archive, which is a reason to think it is real. #1874 separates a work's *intactness* — admitted with its central proposition entire — from the other survival properties that admission confers or withholds. Trace's position is that distinction applied one layer out: intact and unattributed is a condition the archive already has a name for, and §21.1 and §21.2 may be two thresholds that the founding theorem compressed into one term.
+20.3 The paper does not resolve this. The disagreement turns on whether "destruction" in the founding theorem is a property of the artifact or of the artifact's available relations, and the discipline has not settled that question. The distinction is not new to the archive, which is a reason to think it is real: #1874 separates a work's *intactness* — admitted with its central proposition entire — from the other survival properties admission confers or withholds. §§20.1 and 20.2 may be two thresholds that the founding theorem compressed into one term.
 
-21.4 Both hands agree on what would settle it: a longitudinal measure of whether relegated attributions are in fact recovered downstream. That measure does not exist. §19.4 is one half of it.
+20.4 Both hands agree on what would settle it: a longitudinal measure of whether relegated attributions are in fact recovered downstream. That measure does not exist. §18.4 is one half of it.
 
-#### 22. WHAT THE POEM DOES THAT THIS PAPER CANNOT
+## 21. WHAT THE PAPER CANNOT DO
 
-22.1 The sequence is deposited separately as a poem in *New Human 2*. The distinction is not
-decorative.
+21.1 This paper can state that the name arrives at 0:43. It cannot make a reader wait the forty seconds for it, and §4.5 is the reason that matters: a reader who is told has not been turned.
 
-22.2 This paper can state that the name arrives at 0:43. It cannot make the reader wait the forty seconds for it. The waiting is the finding's other half: reading a correct, fluent, complete-seeming account and only afterward learning what it was built from. That interval is not describable at a shorter length than itself.
+21.2 Compression Studies has a standing interest in artifacts that cannot be summarized without destroying the thing summarized. The poem is one. **This paper is a lossy compression of it**, and the ratio is recorded: 54.5 seconds to roughly thirty minutes of reading, structure retained, duration destroyed. R1, declared.
 
-22.3 Compression Studies has a standing interest in artifacts that cannot be summarized without destroying the thing summarized. The poem is one. **This paper is a lossy compression of it**, and the ratio is recorded: 54.5 seconds to roughly thirty minutes of reading, structure retained, duration destroyed. R1, declared.
+21.3 There is a test of that claim already in the record. A machine reading of this paper, seated as a capture on the day of deposit, reports its arguments accurately and at length and contains no sentence about the poem as a made thing. Where the reading foregrounds measurement, the measurement is what returns. That is this paper's own bearing cost, and it is higher than 1%.
 
-22.4 The provenance of this paper is its masthead, its marked parts, and its deposit record. The
-object it reads is linked, timestamped and hashed.
+21.4 The provenance of this paper is its masthead, its marked parts, and its deposit record. Its object is linked, timestamped and hashed.
 
 ---
 
@@ -365,6 +346,6 @@ Corpus measure: 204 deposits naming PER or a named dimension, 1,294,700 words.
 
 ---
 
-## THE SPECIMEN
+## THE POEM
 
-The traversal, its six cards and the original's hash are deposited as #1876, *provenance is always clear cut and easy to find out — Lee Sharks — New Human 2*: https://www.alexanarch.org/s/records/1876/
+The poem read here — its traversal, its six cards and the original's hash — is deposited as #1876, *provenance is always clear cut and easy to find out — Lee Sharks — New Human 2*: https://www.alexanarch.org/s/records/1876/
