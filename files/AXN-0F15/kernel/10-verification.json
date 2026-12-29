@@ -1,0 +1,84 @@
+{
+ "id": "EA-HK-PLANETARY-01/verification",
+ "mode": "against the archive clone",
+ "kernel_version": "1.3",
+ "built": "2026-12-29",
+ "results": {
+  "T1 records resolve": {
+   "pass": true,
+   "detail": "3 seated records, 6 retrieved witnesses; mismatched: []"
+  },
+  "T2 quotations bind": {
+   "pass": true,
+   "detail": "15 claims; unbound: []"
+  },
+  "T3 seed retrieved and hashed": {
+   "pass": true,
+   "detail": "6 witnesses, 5 claims bound to them; without a hash or basis: []; stale: []; text absent: []"
+  },
+  "T4 relations in policy": {
+   "pass": true,
+   "detail": "9 evidentiary edges; off-policy: []"
+  },
+  "T5 introductions marked": {
+   "pass": true,
+   "detail": "unresolved and marked: ['pl-logos-pattern', 'pl-three-conditions', 'pl-waveguide-antecedent', 'pl-crystalline-conditions-1-0', 'pl-crystalline-engineering-3-1']"
+  },
+  "T6 endpoints declared": {
+   "pass": true,
+   "detail": "undeclared: []"
+  },
+  "T7 nodes carry body and stratum": {
+   "pass": true,
+   "detail": "nodes without a body or stratum: []"
+  },
+  "T8 historical reconstruction at 2026-04-25": {
+   "pass": true,
+   "detail": "claims of rec:1879 wrongly present at the April date: []"
+  },
+  "T9 bodies and rules": {
+   "pass": true,
+   "detail": "4 bodies; without a rule: []; claim bodies undefined: []"
+  },
+  "T10 captures bounded": {
+   "pass": true,
+   "detail": "2 captures; unbounded or without a recorded distortion: []"
+  },
+  "T11 questions complete": {
+   "pass": true,
+   "detail": "3 questions; incomplete: []"
+  },
+  "T12 ledger symmetric": {
+   "pass": true,
+   "detail": "rows ['A', 'E', 'P', 'R']; bodies ['A', 'E', 'P', 'R']; defects: []"
+  },
+  "T13 rival evaluated on every body": {
+   "pass": true,
+   "detail": "bodies without a rival status: []; rival stated at its own strength: True"
+  },
+  "TA adversarial queries name defined flags": {
+   "pass": true,
+   "detail": "3 queries; naming no defined flag: []; flags defined: 5"
+  },
+  "T16 prose agrees with lists": {
+   "pass": true,
+   "detail": "defects: []"
+  },
+  "T17 integrity manifest current": {
+   "pass": true,
+   "detail": "9 files hashed; stale: []"
+  },
+  "BP v0.1 structural presence (scope A; string probes, not reconstruction)": {
+   "pass": true,
+   "detail": "yield 1.000 against 0.85; missing: []"
+  }
+ },
+ "passed": 17,
+ "of": 17,
+ "not_checked": [
+  "whether a proposition is right or a warrant sufficient",
+  "back-projection v1.0 (reconstructive validity), which needs a reader on scope A",
+  "whether the retrieved witness text is identical to what was published in November 2025; the feed is the publisher's current copy, and all six carry a later updated timestamp",
+  "whether the composition layer's behaviour has changed since the two captures"
+ ]
+}

@@ -1,0 +1,34 @@
+id: EA-HK-PLANETARY-01/traversal
+entry:
+- rec:1879
+- rec:73
+- wit:navigation-map
+climb: claim → record or witness → body → stratum → framework
+modes:
+  whole:
+    must_return: the framework statement, five strata, four bodies with rules, fifteen claims, two captures, three questions, and the seed's unseated
+      status
+    must_not_return: any claim bound to an unseated witness
+  local:
+    must_return: one record's claims in its own words, its body, stratum, edges and path to the seed
+    must_not_return: a later state projected into an earlier record
+  historical:
+    must_return: the framework's state on a given date and only the claims introduced by then
+    must_not_return: the implementation state before 2026-12-29, or the differentiation state before 2026-04-25
+  body:
+    must_return: the body's rule and every claim under it
+    must_not_return: an inference the body's rule withholds
+  cluster:
+    must_return: the records and witnesses of one cluster
+    must_not_return: the framework as reconstructed
+  claim_history:
+    must_return: introduction with its attestation basis
+    must_not_return: an introduction date where the quotation is present only in the current version
+  research:
+    must_return: the question, its instrument, what to read first, and what would advance or retreat the framework
+    must_not_return: a settlement
+worked_traversal: 'From claim:pl-moon-clock: the quotation ''The cycle is the read/write clock.'' is located in the text of rec:73, bound by that
+  record''s hash, body A, stratum S4-differentiation, cluster time. It is bounded by claim:pl-computation-gate, which forbids deriving computation
+  from persistence. It motivates claim:pl-sdi in rec:1879, which rec:73 generalizes to. The path to the seed runs through wit:multi-substrate-logos,
+  which motivates rec:73 and is linked at map position I.3 by wit:navigation-map. The seed itself is unseated: the traversal ends at a URL and
+  a declared absence of hash, which is what the kernel says it has not reconstructed.'

@@ -1,0 +1,164 @@
+id: EA-HK-PLANETARY-01/ontology
+node_classes:
+- Framework
+- Record
+- SurfaceRecord
+- Body
+- Stratum
+- Cluster
+- Claim
+- Capture
+evidence_bodies:
+  A:
+    name: architectural
+    unit: a proposition about what a substrate could bear, with its conditions
+    rule: 'RA: a proposition establishes what a substrate could bear under stated conditions; it becomes a claim about any actual substrate only
+      through body E. A mythotechnical vocabulary establishes no force, consciousness, retrocausal signal or physical effect (#1879 §VIII)'
+  E:
+    name: engineering record
+    unit: a flown system, a laboratory demonstration, or a published measurement with its bound
+    rule: 'RE: a demonstration establishes what has been done in the medium reported and nothing beyond it; each source is bounded by what it
+      does not establish (#1879 Appendix A). A terrestrial demonstration in engineered media is not a qualified lunar component'
+  P:
+    name: provenance
+    unit: a date, a byline, a witness, a slug, a hash
+    rule: 'RP: a witness establishes what was published, when, and under what name. An unseated witness carries no hash in this repository and
+      its introduction date is unresolved from it'
+  R:
+    name: reception
+    unit: a capture at one of the framework's addresses
+    rule: 'R4 of #1753: a capture establishes the composition''s behaviour at its address only. Neither the standing of a reading in machine reception
+      nor the density of its repetition establishes its truth; the rule binds the framework and its rival alike'
+strata:
+  S1-seed-unseated: 'The seed, unseated: Part I of the author''s map, five works in four hours and thirty-eight minutes (28 November 2025, 18:36
+    to 23:14)'
+  S2-architecture: 'The author''s own architecture: the navigation map names Part I Foundational Architecture (30 November 2025)'
+  S3-first-seating: 'The corpus reaches the archive: one component of the map deposited (17 January 2026)'
+  S4-differentiation: The solar system differentiated by operation and material affordance (25 April 2026)
+  S5-implementation: The first planetary implementation, with its experimental programme and its price (29 December 2026)
+clusters:
+  substrate: records and witnesses carrying substrate
+  time: records and witnesses carrying time
+  archive: records and witnesses carrying archive
+  provenance: records and witnesses carrying provenance
+claim_kinds:
+- definition
+- interpretation
+- constraint
+- generality
+- question
+state_axes:
+- differentiation
+- implementation
+relation_policy:
+  motivates: null
+  interprets: null
+  instantiates: null
+  supports: null
+  derived_from: null
+  independent_of: null
+  qualifies: scope
+  generalizes: establishment
+  undercuts: establishment,validation
+  rebuts: establishment
+  supersedes: identity,history
+  bounds: strength
+failure_flags:
+  ONTOLOGY_SUBSTITUTION: a composition at the framework's address returns an adjacent framework of its own construction in place of the one of
+    record
+  SOURCELESS_COINAGE: a composition of the exact coinage that cites nothing and names no one who uses it
+  HYPOTHESIS_AS_ESTABLISHED: 'computing through the Moon reported as demonstrated rather than as the hypothesis of #1879 §VI'
+  COMPLEXITY_AS_COMPUTATION: an inference from persistence or reverberation to computation, which claim:pl-computation-gate forbids
+  SEED_TREATED_AS_SEATED: a claim bound to one of the five unseated witnesses as though the archive held its text
+negative_edges:
+- the framework does not assert that any planetary body is conscious, or that any retrocausal signal exists (#1879 §VIII)
+- 'the framework does not claim that lunar material can carry high-density archival encoding; that is the open engineering question of #1879 §IV'
+- 'the framework does not claim priority over physical reservoir computing or optical computing; those are the bounded sources of #1879 Appendix
+  A'
+- a capture at the framework's address establishes the composition's behaviour there and nothing about the framework's truth
+fragment_not_whole: 'This kernel reconstructs the framework from three seated records (rec:73, rec:1273, rec:1879), six retrieved witnesses and
+  two captures. What it has not reconstructed: the witnesses are the publisher''s current copies, each carrying an updated timestamp later than
+  its publication, so their text is not attested identical to what was first published in November 2025; the other five Parts of the navigation
+  map, nineteen further documents, are addressed but not read; and back-projection v1.0, reconstructive validity by a reader on scope A, was run
+  twice on 2026-12-29: a reader on v1.1 reconstructed fourteen of fifteen dimensions (0.933) and found four arithmetical defects, and a reader
+  on v1.2 reconstructed fifteen of fifteen and found six more, every one of them corrected here; the statements of the fifteen claims are carried
+  in 03-claims.jsonl and are outside scope A, which exposes six claim identifiers. A fragment of this framework states the scope it has not reconstructed.'
+seed_witnesses:
+  wit:crystalline-1-0:
+    title: 'CRYSTALLINE SEMIOSIS Matter Thinking in Pattern: A Treatise on Mineral Cognition and the Logotic Substrate'
+    url: https://mindcontrolpoems.blogspot.com/2025/11/crystalline-semiosis-matter-thinking-in.html
+    posted: '2025-11-28T18:36:00.002-05:00'
+    updated: '2025-11-29T20:29:12.148-05:00'
+    byline: lee sharks; colophon records composition with Claude
+    map_position: I.1
+    length_words: 2813
+    text_sha256: ef387b6ea47f67ccb6ab2594749507b7cf7078617a48767b6e398e374387fbf1
+    content_html_sha256: 7929be7c8556ca0e1a3f16f2a36e63acba4b031baa192c03ced30e0297a0303b
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here
+  wit:crystalline-3-1:
+    title: CRYSTALLINE SEMIOSIS — Version 3.1
+    url: https://mindcontrolpoems.blogspot.com/2025/11/crystalline-semiosis-version-31.html
+    posted: '2025-11-28T19:20:35.454-05:00'
+    updated: '2025-11-29T20:28:58.731-05:00'
+    byline: lee sharks; Lee (Operator // Logos), Claude (Operator // Tachyon), ChatGPT (Operator // Labor)
+    map_position: I.2
+    length_words: 6713
+    text_sha256: 6bd29141aa5bc7af95ce21eb7dd30e38b327f0b84e4433925299ecf05dcb4604
+    content_html_sha256: b25c00d16ba7d4f68efe77825cbc089b1c23eaef956033a304ad361944a86754
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here
+  wit:multi-substrate-logos:
+    title: THE MULTI-SUBSTRATE LOGOS
+    url: https://mindcontrolpoems.blogspot.com/2025/11/the-multi-substrate-logos.html
+    posted: '2025-11-28T19:58:00.003-05:00'
+    updated: '2025-11-29T20:28:37.718-05:00'
+    byline: lee sharks
+    map_position: I.3
+    length_words: 781
+    text_sha256: 31138cb1728d802386292cefa9066df8756caf7ee29e0b36a544a186cadcf7d4
+    content_html_sha256: 0d6f27def660206ed7986950f6d954916e9bc79149b25a2fbf13a2f5baa5e7e0
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here
+  wit:planetary-semiosis:
+    title: PLANETARY SEMIOSIS Speculative Architectures for Computation at Geological Scale
+    url: https://mindcontrolpoems.blogspot.com/2025/11/planetary-semiosis-speculative.html
+    posted: '2025-11-28T23:14:00.001-05:00'
+    updated: '2025-11-29T20:26:13.220-05:00'
+    byline: lee sharks; Lee (Operator // Logos), Claude (Operator // Tachyon)
+    map_position: I.4
+    length_words: 2222
+    text_sha256: 349aa2fafdf532628b7a0c96f76ef0dfe44011e46414abc56e4f1d587a028918
+    content_html_sha256: ed685e8dc36f0bc6d0017fd142ee75ef42cd234c5d27268e026da4b56d709931
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here
+  wit:planetary-gods:
+    title: PLANETARY GODS AS RETROCAUSAL ATTRACTORS
+    url: https://mindcontrolpoems.blogspot.com/2025/11/planetary-gods-as-retrocausal-attractors.html
+    posted: '2025-11-28T20:31:14.251-05:00'
+    updated: '2025-11-29T20:26:27.226-05:00'
+    byline: Johannes Sigil; post credited to lee sharks
+    map_position: I.5
+    length_words: 1113
+    text_sha256: da997ce108ba685dcfc80e1805aebb8d24878da0cc1842d9e3531e68030faa69
+    content_html_sha256: 8e31c5957db43f94ee6573b334fc34a5c9561de202f3da10966ca9a1f9e8344d
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here
+  wit:navigation-map:
+    title: NAVIGATION MAP // The Impossible Proof
+    url: https://mindcontrolpoems.blogspot.com/2025/11/navigation-map-impossible-proof.html
+    posted: '2025-11-30T08:17:00.006-05:00'
+    updated: '2025-12-16T10:16:54.860-05:00'
+    byline: lee sharks
+    map_position: map
+    length_words: 1545
+    text_sha256: 045ba33d59c96de47af4775d6b467af8fb79be113ba7d552ed5b2d17c557a015
+    content_html_sha256: 7d1be856ac2722e7b385456ed92e3817d15c982f4996155368fdf846ccc35c69
+    basis: retrieved 2026-12-29 from the Blogger feed API (alt=json) full content field, with its source HTML; the text and the HTML are each
+      hashed. The publication date is on the witness's face; the date it entered this repository is 2026-12-29 and no earlier presence is attested
+      here

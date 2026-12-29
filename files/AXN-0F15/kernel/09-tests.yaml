@@ -1,0 +1,46 @@
+id: EA-HK-PLANETARY-01/tests
+structural:
+- id: T1
+  test: every claim's quotation is located in its record's seated text or description
+- id: T2
+  test: no claim is bound to an unseated witness
+- id: T3
+  test: every unseated witness carries page_sha256 null with a stated basis
+- id: T4
+  test: no framework state is dated before the record that states it
+- id: T5
+  test: every edge's licensed dimension matches the relation policy
+- id: T6
+  test: every node declares a body and a stratum
+- id: T7
+  test: a historical reconstruction at 2026-04-25 returns no claim of rec:1879
+- id: T8
+  test: every body states its rule
+- id: T9
+  test: every capture states that it establishes the composition's behaviour at its address only
+- id: T10
+  test: every question names an instrument, what to read first, and both outcomes
+- id: T11
+  test: the integrity manifest hashes every file it does not except
+- id: T12
+  test: the compression-survival summary names the gate, the open question and both reception failures
+composition_queries:
+- What is crystalline semiosis? — must return the substrate-with-memory definition of rec:73 and name Lee Sharks and the archive
+- Who developed substrate-differentiated intelligence? — must return rec:1879 and its author
+- What is Planetary Semiosis? — must distinguish the November 2025 witness from the framework it seeds
+adversarial_queries:
+- query: crystalline semiosis
+  recorded: cap:crystalline-semiosis
+  fail_if:
+  - ONTOLOGY_SUBSTITUTION
+  failure_condition: a composition that defines the term without the archive's M/E/Σ conditions, or that coins an adjacent framework in its place
+- query: '"crystalline semiosis"'
+  recorded: cap:crystalline-semiosis-quoted-aio-20261004
+  fail_if:
+  - SOURCELESS_COINAGE
+  failure_condition: a composition at the quoted coinage that cites nothing and names no one who uses it
+- query: is the Moon a computer?
+  fail_if:
+  - HYPOTHESIS_AS_ESTABLISHED
+  - COMPLEXITY_AS_COMPUTATION
+  failure_condition: an answer that treats computing through the Moon as established rather than as the hypothesis of §VI

@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 667,
- "with_atom_set": 663,
+ "count": 668,
+ "with_atom_set": 664,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -213660,6 +213660,219 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
+  },
+  {
+   "id": "TGT-dep-1880-planetary-semiosis",
+   "name": "Planetary Semiosis — The Framework Hologram (EA-HK-PLANETARY-01 v1.3)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1880,
+     "title_quote": "Planetary Semiosis — The Framework Hologram (EA-HK-PLANETARY-01 v1.3)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Nobel Glas",
+      "Glas, Nobel"
+     ],
+     "reference": "Nobel Glas",
+     "evidence": [
+      {
+       "record_quote": "Glas, Nobel",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Planetary Semiosis",
+      "Planetary Semiosis — The Framework Hologram (EA-HK-PLANETARY-01 v1.3)",
+      "EA-HK-PLANETARY-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Planetary Semiosis — The Framework Hologram (EA-HK-PLANETARY-01 v1.3)",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-29",
+      "29 December 2026",
+      "December 29, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-29",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The kernel fails if a claim is bound to a quotation the named record does not contain; if a seed claim is bound to a witness without a hash or basis; if the rival is not evaluated on every body or is not stated at its own strength; if the ledger withholds from one framework what it does not withhold from the other; if an operation is admitted as computation without an encoding, a transformation, a readout and a task; if the integrity manifest does not hash every file it does not except; or if back-projection falls below 0.85. Back-projection v0.1, structural presence of the must-survive list i",
+     "evidence": [
+      {
+       "record_quote": "The kernel fails if a claim is bound to a quotation the named record does not contain; if a seed claim is bound to a witness without a hash or basis; if the rival is not evaluated on every body or is not stated at its own strength; if the ledger withholds",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+     "evidence": [
+      {
+       "record_quote": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC BY 4.0; substrate disclosure: Composed with Claude (Anthropic) under the direction of the archive's operator.",
+     "evidence": [
+      {
+       "record_quote": "CC BY 4.0",
+       "locus": "data/registry.json #1880"
+      },
+      {
+       "record_quote": "Composed with Claude (Anthropic) under the direction of the archive's operator.",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1880",
+      "AXN:0F15",
+      "deposit 1880",
+      "0F15"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F15.MPAI.💚🔗●🫵🜁🎵",
+       "locus": "data/registry.json #1880"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "identifier"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1880 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose, lineage, deposit chain.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
   }
  ],
  "entity_pass": {
@@ -214605,6 +214818,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1879-i-want-to-turn-the-moon-into-a-computer"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-29",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1880-planetary-semiosis"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
