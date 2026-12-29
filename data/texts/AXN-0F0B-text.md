@@ -138,13 +138,34 @@ of pointing the camera at the answer.
 
 ## MEDIA
 
-- [The traversal (video, 54.5 s, transcode)](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/poem-traversal.mp4)
-- [Card 1 — the query, with its five autocompletions](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card1.jpg)
-- [Card 2 — the composition opens](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card2.jpg)
-- [Card 3 — core dimensions; the metric named](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card3.jpg)
-- [Card 4 — looted artifacts; archival silences](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card4.jpg)
-- [Card 5 — consequences; uncompensated labor](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card5.jpg)
-- [Card 6 — the source panel; the name](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card6.jpg)
-- Post: https://www.tiktok.com/t/ZTa8PxD8V/
+**The traversal.** Fifty-four and a half seconds, recorded 2026-12-29 at 11:00 EST. Declared transcode; the original is held and hashed below.
+
+[The traversal](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/poem-traversal.mp4)
+
+**Card 1.** The query, half-typed, and the five autocompletions offered before it closes. The second supplies the poem's title.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card1.jpg)
+
+**Card 2.** The composition opens. Provenance erasure defined; the first source chip is Wikipedia.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card2.jpg)
+
+**Card 3.** Core dimensions, and the Provenance Erasure Rate named.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card3.jpg)
+
+**Card 4.** Looted and displaced artifacts; archival silences. The pagination reads 4 / 6.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card4.jpg)
+
+**Card 5.** Consequences. Collapse of verification, uncompensated labor, vulnerability to manipulation. The pagination reads 5 / 6.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card5.jpg)
+
+**Card 6.** The source panel, and the name. The pagination reads 6 / 6.
+
+![](https://www.alexanarch.org/files/NH2-PROVENANCE-TRAVERSAL-20261229/card6.jpg)
+
+The post: [tiktok.com/t/ZTa8PxD8V](https://www.tiktok.com/t/ZTa8PxD8V/)
 
 Original recording, held: SHA-256 `7ead25be55d3d901243a63be77c80de01cae12752c3b8fb99e8431e5f9db3a82`, 102,690,869 bytes, 1080×2424, 3,076 frames. Deposited transcode: SHA-256 `812a6a4d25d253c3bd85c94c2ef32898052b0813159ccb6d1b8ee39bcb7b20f8`, 720×1616. The transcode is declared as such; the original is not altered and its hash is the reference.

@@ -2083,6 +2083,28 @@ def regenerate_static_page(d, eidx, registry=None):
                 # 134 references. Render the image; keep the URL reachable via the
                 # link, and never inline anything but a known image host.
                 line = re.sub(r'^\s*\*\*(!?\[[^\]]*\]\([^)]+\))\*\*\s*$', r'\1', line)
+                # VIDEO RENDERING (2026-12-29, #1876): a deposit whose primary
+                # artifact is a screen recording rendered as a 100-character raw
+                # link, and the image branch below matches any https URL, so a
+                # lone .mp4 link would otherwise emit a broken <img>. Render the
+                # player; keep the file reachable by the link beneath it. Must
+                # precede the image branch. No existing record carries a lone
+                # video line, so nothing already seated changes.
+                _vd = re.match(r'^\s*!?\[([^\]]*)\]\((https?://[^\s\)]+\.(?:mp4|webm|mov))\)\s*$', line, re.I) \
+                      or re.match(r'^\s*(?P<lab>)(https?://\S+\.(?:mp4|webm))\s*$', line, re.I)
+                if _vd:
+                    _p_flush()
+                    _g = _vd.groups()
+                    _vu = _g[-1]
+                    _vl = (_g[0] or '').strip() if len(_g) > 1 else ''
+                    ft_lines.append(
+                        f'<figure style="margin:14px 0">'
+                        f'<video src="{esc(_vu)}" controls preload="metadata" playsinline '
+                        f'style="max-width:100%;height:auto;border-radius:6px;border:1px solid var(--border)"></video>'
+                        f'<figcaption style="font-size:.85em;opacity:.75;margin-top:4px">'
+                        f'<a href="{esc(_vu)}" target="_blank" rel="noopener" style="color:var(--accent)">'
+                        f'{esc(_vl) if _vl else "video"} \u2197</a></figcaption></figure>')
+                    continue
                 _im = re.match(r'^\s*!?\[[^\]]*\]\((https?://[^\s\)]+|/[^\s\)]+\.(?:png|jpe?g|gif|webp|svg))(?:\s+&quot;[^&]*&quot;)?\)\s*$', line, re.I) \
                       or re.match(r'^\s*(https?://\S+\.(?:png|jpe?g|gif|webp))\s*$', line, re.I) \
                       or re.match(r'^\s*[-*]\s+(https://blogger\.googleusercontent\.com/img/\S+)\s*$', line) \
