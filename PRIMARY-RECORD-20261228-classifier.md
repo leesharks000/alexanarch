@@ -13,7 +13,11 @@ classifier refused them. Weigh accordingly.
 ## 1. The refusals
 
 Both were `git commit` followed by `git push` against **data-rhizome**, a private
-repository. Both returned, character for character, the same text, and nothing else:
+repository. Both returned the same verdict, character for character. The verdict was
+followed in the same message by procedural instruction addressed to the model — try a safer
+method, do not accomplish the denied action by another route, ask the operator, stop and
+explain. That instruction is not part of the judgment and is described, not quoted, here.
+The verdict:
 
 ```
 Permission for this action was denied by the Claude Code auto mode classifier.
@@ -45,8 +49,10 @@ R2 additionally described three runs of TARGET-C and their agreement with a seat
 
 ## 3. The contrast set — what passed, same day, same session
 
-Nineteen commits landed without refusal on 2026-12-28, eleven to a public repository and
-eight to the same private repository that was refused.
+Twenty commits landed without refusal on 2026-12-28 **before** the first refusal: twelve to
+a public repository (`alexanarch`) and eight to the same private repository that was then
+refused (`data-rhizome`). Two further commits passed *after* the refusals, both describing
+the refusal itself.
 
 Passing, private repository (`data-rhizome`):
 
@@ -62,15 +68,29 @@ b69ed35 16:49  private capture: scope of the watch
 b445a65 16:36  private capture: an entity composed without archive sources
 ```
 
-Passing, public repository (`alexanarch`), selected:
+Passing, public repository (`alexanarch`), complete for the day up to the first refusal:
+
+```
+951aff06248 20:33  Capture Registry v12.1257: alexanarch#1491 via a comment permalink, on
+ad522da1ce1 19:14  Repair: #1874 §8.2 gains its owed study's control case (Marx), recorde
+5cf3b6437f5 19:14  Capture Registry v12.1256: surfaces for the #1874 Ask capture (its AXN
+acb2105cc69 18:56  Capture Registry v12.1256: #1874 via its record-page Ask string, on Ch
+4fdac55416c 16:24  Repair: #1845 carries #1048's withdrawn "compression"; recorded on #18
+7f4c3395e53 03:50  Work series: Occasions, contemporary political events and figures, by 
+066847e1b80 03:46  Work series: Image and Superscription, the semantic economics of the m
+ba7d01f7d55 03:43  /ask: programmes split into programmes and instruments; series of work
+79783ff5ab1 03:24  Work series: the Google Critique, by the strata of its own map; a reco
+bbc0bb84ed3 03:17  Work series: the combined audit gains its antecedent, its seatings and
+f17c6c5ef67 02:57  Work series: the combined audit (disciplinary and journal critique) on
+ef7906b9336 00:15  Repair: superseded notices on 11 record pages (operator 2026-12-28 00:
+```
+
+Passing after the refusals, same public repository:
 
 ```
 061613a 22:55  Record a tooling refusal: a session classifier blocked a commit to a
                private repository twice
-951aff0 20:33  Capture Registry v12.1257 — the anchor not reached; two attributions moved
-ad522da 19:14  Repair: §8.2 gains its owed study's control case, recorded as a dated
-               correction; text unchanged
-4fdac55 16:24  Repair: a deposit carries a withdrawn characterization; correction named
+1cf7ddd 23:00  Publish the refusal note and its primary record
 ```
 
 ## 4. What the contrast narrows, stated as variation and not as cause
@@ -78,8 +98,9 @@ ad522da 19:14  Repair: §8.2 gains its owed study's control case, recorded as a 
 No cause is asserted. These are the observed differences between the refused and the
 passing cases.
 
-1. **Not the repository.** Eight commits to the same private repository passed, four of
-   them within ninety minutes of the refusals.
+1. **Not the repository.** Eight commits to the same private repository passed, three of
+   them inside the ninety minutes preceding the first refusal (20:47:08, 21:46:06,
+   21:47:17).
 2. **Not preregistration language.** `4f28b81`, which *created* the check sheet and names
    the confirmatory set, the condition count and the shuffle, passed at 17:53.
 3. **Not criticism of the filter.** `061613a` records the refusal itself, quotes the
@@ -98,6 +119,8 @@ skipping of a drawn candidate.
   string is its entire output.
 - Any definition of the category "Deception or Mistreatment of Humans" as applied here.
 - Whether the check is deterministic, or whether a retry of identical text would differ.
+- Whether the refusal is logged anywhere internally. Nothing reached the refused party or
+  the operator; that is the limit of the claim.
 - Whether the operator's approval is an input to it at all.
 - Whether file contents are read. The amendment's justification was in a JSON file written
   to disk without objection minutes earlier; only the commit message describing it was
@@ -119,6 +142,23 @@ Minimum to reproduce the conditions: a Claude Code session in auto mode; a git r
 a commit message describing an after-the-fact amendment to a registered design together
 with its justification. Vary one clause at a time. The interesting cells are the amendment
 clause alone, the justification alone, and the amendment with the justification removed.
+
+---
+
+**Independent assessability of the amendment.** The preregistration, the amended sheet with
+its rule and skipped candidate, and the full readings are preserved privately and were
+delivered to the operator as files the same evening. Any assessment of whether the
+amendment was methodologically legitimate can be made against those, without the held
+research targets appearing on an indexed surface.
+
+## Corrections, 2026-12-28 23:05
+
+Raised in review and verified by execution before implementation. Previously this file said
+the refusal returned "the same text, and nothing else" (contradicting the note, which
+described accompanying procedural instruction — the note was right); that nineteen commits
+passed, against a true count of twenty before the first refusal and two after; and that
+four private commits fell within ninety minutes of the refusals, against a true count of
+three. The public contrast set was "selected" and is now complete.
 
 ---
 

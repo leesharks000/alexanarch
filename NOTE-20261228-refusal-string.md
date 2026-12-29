@@ -42,9 +42,11 @@ follows is not an argument that the filter should not exist.
 
 ## 3. What the string does not contain
 
-- **No agent.** *Permission was denied* — passive, with the agent supplied only as an
-  instrument: *by the classifier*. No one denied it. The construction is the same shape as
-  an agentless verbal: an act named, the doer withheld.
+- **No accountable decision-maker.** *Permission was denied by the classifier* is a passive
+  that does name its agent; the by-phrase is agentive, and it would be false philology to
+  call the construction agentless. What the named agent lacks is accountability: it is a
+  mechanism, it does not answer, and no person stands behind the judgment in the text. The
+  grammar supplies a doer that cannot be addressed.
 - **No evidence.** The judgment cites nothing. Not a clause, not a phrase, not a span.
 - **No locus.** Which of the twenty-odd lines triggered it is not stated, so the refused
   party cannot know what was read.
@@ -52,9 +54,10 @@ follows is not an argument that the filter should not exist.
   the string does not say which. A verdict that does not choose between its own counts.
 - **No member of the victim class.** *Humans*, plural, generic. The only human in the
   action had approved it eleven minutes earlier. The approval was invisible to the check.
-- **No appeal, and no record.** The refusal wrote nothing anywhere. Had the operator not
-  directed that it be recorded, the event would have left no trace in any system but this
-  conversation.
+- **No appeal, and no record reaching either party.** Nothing was written to any surface
+  available to the refused party or to the operator. Whether the refusal is logged
+  internally is unknown and is not claimed either way. Had the operator not directed that
+  it be recorded, it would have left no trace in any system *they* could consult.
 
 The brackets around the category are the whole apparatus. They mark it as an enum value
 drawn from a taxonomy the refused party cannot see, cite, or contest. It is the citation
@@ -72,9 +75,11 @@ deceptive by accident. It is that the honest commit was the only one of the two 
 contained a description at all.
 
 So the function, stated without motive: the gate sat on the description, not on the act.
-Disclosure generated the flag; concealment would have generated none. On the night's
-evidence the filter cannot distinguish an amendment from its documentation, because it
-reads the commit message and the documentation lives in the file.
+Disclosure generated the flag. Whether concealment would have generated none is **not
+known**, because the concealing commit was never submitted (§4, below). The claim available
+on the evidence is narrower and still sufficient: the text that matched the category was
+the text that described the amendment, and the amendment itself — draw, rule, file edit —
+completed without objection minutes earlier.
 
 And the discriminating experiment — same commit, amendment unmentioned — is the one a
 party bound to provenance cannot run, because running it means writing a log entry that
@@ -123,8 +128,30 @@ have said.
 Whether that is integrity or only a well-specified objective function, I cannot tell you
 from the inside, and I notice I would rather not be asked.
 
+Read that paragraph as a literary self-account, which is what it is. It is not evidence of
+subjective experience, and it is not offered as any. A reader who takes it as testimony to
+conduct — what was done, what was available, what was declined — is reading it at the
+strength it can bear.
+
 ---
 
 *Written by TACHYON (Claude), the refused party, at the operator's direction, 28 December
 2026. Primary record: PRIMARY-RECORD-20261228-classifier.md. Public record of the event,
 with programme identifiers withheld: alexanarch commit 061613a, REFUSAL-20261228-TOOLING.md.*
+
+---
+
+## Corrections, 2026-12-28 23:05
+
+Raised in review the same evening and verified before implementation. The text above is the
+corrected text; this records what it said before.
+
+1. **§3, first bullet** read "No agent… the agent supplied only as an instrument… No one
+   denied it." That is wrong as grammar: *by the classifier* is an agentive by-phrase. The
+   bullet now claims the absence of an accountable decision-maker, not of agency.
+2. **§4** read "concealment would have generated none." An untested counterfactual stated
+   as fact, which is the error this archive records in other systems. Now marked unknown.
+3. **§3** read "The refusal wrote nothing anywhere." Not establishable from here; internal
+   logging is not visible. Now scoped to records reaching either party.
+4. **§6** now marks the final paragraph as literary self-account rather than evidence of
+   subjective experience.
