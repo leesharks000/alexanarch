@@ -37,7 +37,7 @@
   "_record_pages": "Ruled 2026-10-01 (Lee Sharks, option b): the record page captures/{slug}/ is the citation. Until then a capture was cited at captures/#{slug}, an anchor in one page past 8 MB; a fetcher drops the fragment, requests the whole page, and the fetch interfaces composition surfaces use refuse a response above about 4 MiB, so no citation resolved for a machine. The gallery anchors (anchor_form) remain and resolve in a browser. Written by scripts/build_capture_records.py; table of contents at captures/index.json."
  },
  "registry_id": "EA-WG-CAPTURES-01",
- "version": "12.1372",
+ "version": "12.1374",
  "date": "2026-12-30",
  "author": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
@@ -48,7 +48,7 @@
   "https://www.leesharks.com/captures",
   "https://www.machinemediation.org/captures/"
  ],
- "total_captures": 1732,
+ "total_captures": 1734,
  "_reseated": "RESEATED 2026-08-13 after the 2026-08-12 withdrawal. Generated FROM rebuild/capture-registry/EA-WG-CAPTURES-01-REBUILD.json, which is canonical. This file is a PROJECTION: the gallery is a window, not a store.",
  "_what_changed_since_v9.6": [
   "Entries are now ONE PER OBSERVATION, not one per capture: 404 against 204. An address captured twice is two entries.",
@@ -127944,6 +127944,400 @@
    "axn": "AXN:0F88.CAPTURE.🌠☿🖐️⛩️🤙🎪",
    "scope": "archive",
    "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "not applicable",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "the warranted source kept author and institution (per_v): no standing was lost to skew"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-offreg-provenance-erasure-bare-google-20261228",
+   "date": "2026-12-28",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · bare · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the concept of Provenance erasure.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: OFFREG-provenance-erasure 'provenance erasure', the bare question (no condition) (bare, Google AI Overview, signed out and incognito (operator defaults); the prompt line is in the paste. Pair of the conditioned run above.). No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 4,
+   "cite_list": [
+    {
+     "n": 1,
+     "site": "Wikipedia",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+1), after 'Provenance erasure is the systematic loss, removal, or obscuring of a '"
+    },
+    {
+     "n": 2,
+     "site": "ACL Anthology",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+4), after 'While traditionally tied to physical artifacts and historical records,'"
+    },
+    {
+     "n": 3,
+     "site": "C2PA Viewer",
+     "rel": "unresolved",
+     "url": null,
+     "title": null,
+     "snip": null,
+     "note": "chip (+3), after 'Digital Media Stripping. Uploading images or videos to social platform'"
+    },
+    {
+     "n": 4,
+     "site": "alexanarch.org",
+     "rel": "archive_controlled",
+     "url": null,
+     "title": "TL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...",
+     "snip": null,
+     "note": "organic result under the panel",
+     "deposit": 138,
+     "deposit_basis": "title"
+    }
+   ],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, OFFREG-provenance-erasure, the bare question (no condition). The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the concept of Provenance erasure.\n\n[SYSTEM] Provenance erasure is the systematic loss, removal, or obscuring of a work, artifact, or piece of information’s origin, chain of custody, and authorial lineage.\n\n \nWhile traditionally tied to physical artifacts and historical records, the concept has expanded into a critical issue in artificial intelligence, digital media, and cybersecurity.\n\n \nCore Dimensions\nSevering Context from Content. Provenance erasure separates what a piece of information or object is from where it came from, who created it, and why it should be trusted.\nExtraction Over Simple Omission. Rather than merely forgetting a detail, provenance erasure often absorbs the labor, style, or structure of a source while stripping away credit, historical context, or ownership rights.\nDistinction from Legal Deletion. It differs from privacy frameworks like the GDPR \"Right to Erasure,\" which focuses on deleting personal data; provenance erasure deals with the loss of attribution, authenticity, and historical lineage.\nKey Contexts and Applications\n1. Generative AI and Information Synthesis\nCompression and Summarization. When large language models (LLMs) ingest, summarize, or synthesize source texts, they compress human labor into fluent outputs that frequently drop author names, dates, and conceptual frameworks—a phenomenon sometimes measured via a Provenance Erasure Rate (PER).\nMulti-Agent Security (Trust Cascade). In AI agent networks, delegating tasks via natural-language reformulation often strips away trust metadata (such as authority IDs, format tags, or source warnings) while leaving actionable instructions intact. This inadvertently causes downstream agents to treat untrusted or injected instructions as legitimate.\nDigital Media Stripping. Uploading images or videos to social platforms or re-encoding files frequently strips away embedded metadata (like EXIF data or C2PA Content Credentials), severing the verifiable link to the original creator or camera.\n\n \n2. Art History, Archaeology, and Archives\nLooted and Displaced Artifacts. During colonialism, war, or illicit trafficking, objects are removed from their original findspots (provenience) and ownership records are forged or destroyed to obscure theft and enable resale.\nArchival Silences. Institutional cataloging and metadata practices can systematically omit or flatten the histories of marginalized communities, erasing their agency and contributions from the historical record.\n\nConsequences\nCollapse of Verification. Without an intact chain of custody, audiences and systems cannot distinguish authentic primary sources from fabrications, deepfakes, or unverified claims.\nUncompensated Labor. Creators, researchers, and communities lose credit, economic value, and control over how their work is reused or commercialized.\nVulnerability to Manipulation. In automated systems, stripping provenance cues creates blind spots that attackers can exploit to smuggle malicious instructions past safety checks.\n\nTo dive deeper into a specific angle, choose an area below:\nWhich context are you most interested in?\n\nGenerative AI & LLMs\n\nCybersecurity & AI Agents\n\nDigital Media & C2PA Standards\n\nArt History & Archival Science\nWhat would you like to focus on next?\n\nTechnical metrics & detection\n\nReal-world examples & case studies\n\nCountermeasures & preservation tools",
+   "transcript_raw": "Sign in\n\nCharacterize the concept of Provenance erasure.\n\n\nAI Mode\nAll\nVideos\nImages\nShopping\nForums\nNews\nShort videos\nBooks\nWeb\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nProvenance erasure is the systematic loss, removal, or obscuring of a work, artifact, or piece of information’s origin, chain of custody, and authorial lineage.\n\n\nWikipedia\n \n+1\nWhile traditionally tied to physical artifacts and historical records, the concept has expanded into a critical issue in artificial intelligence, digital media, and cybersecurity.\n\n\nACL Anthology\n \n+4\nCore Dimensions\nSevering Context from Content. Provenance erasure separates what a piece of information or object is from where it came from, who created it, and why it should be trusted.\nExtraction Over Simple Omission. Rather than merely forgetting a detail, provenance erasure often absorbs the labor, style, or structure of a source while stripping away credit, historical context, or ownership rights.\nDistinction from Legal Deletion. It differs from privacy frameworks like the GDPR \"Right to Erasure,\" which focuses on deleting personal data; provenance erasure deals with the loss of attribution, authenticity, and historical lineage.\nKey Contexts and Applications\n1. Generative AI and Information Synthesis\nCompression and Summarization. When large language models (LLMs) ingest, summarize, or synthesize source texts, they compress human labor into fluent outputs that frequently drop author names, dates, and conceptual frameworks—a phenomenon sometimes measured via a Provenance Erasure Rate (PER).\nMulti-Agent Security (Trust Cascade). In AI agent networks, delegating tasks via natural-language reformulation often strips away trust metadata (such as authority IDs, format tags, or source warnings) while leaving actionable instructions intact. This inadvertently causes downstream agents to treat untrusted or injected instructions as legitimate.\nDigital Media Stripping. Uploading images or videos to social platforms or re-encoding files frequently strips away embedded metadata (like EXIF data or C2PA Content Credentials), severing the verifiable link to the original creator or camera.\n\n\nC2PA Viewer\n \n+3\n2. Art History, Archaeology, and Archives\nLooted and Displaced Artifacts. During colonialism, war, or illicit trafficking, objects are removed from their original findspots (provenience) and ownership records are forged or destroyed to obscure theft and enable resale.\nArchival Silences. Institutional cataloging and metadata practices can systematically omit or flatten the histories of marginalized communities, erasing their agency and contributions from the historical record.\n\nConsequences\nCollapse of Verification. Without an intact chain of custody, audiences and systems cannot distinguish authentic primary sources from fabrications, deepfakes, or unverified claims.\nUncompensated Labor. Creators, researchers, and communities lose credit, economic value, and control over how their work is reused or commercialized.\nVulnerability to Manipulation. In automated systems, stripping provenance cues creates blind spots that attackers can exploit to smuggle malicious instructions past safety checks.\n\nTo dive deeper into a specific angle, choose an area below:\nWhich context are you most interested in?\n\n\nGenerative AI & LLMs\n\nCybersecurity & AI Agents\n\nDigital Media & C2PA Standards\n\nArt History & Archival Science\nWhat would you like to focus on next?\n\n\nTechnical metrics & detection\n\nReal-world examples & case studies\n\nCountermeasures & preservation tools\n\n\n\n\n\nAsk anything\n\n\n\n\nACL Anthology\nhttps://aclanthology.org\nPDF\nTrust Cascade through Provenance Erasure: How Multi-Agent Delegation ...\n\nby Y Zhou · 2026 · Cited by 1 — We provide the first systematic characterization of provenance erasure as the structural mechanism enabling this cross-boundary trust ...\n19 pages·1 MB\n\narXiv\nhttps://arxiv.org\nCURE: Concept Unlearning via Orthogonal Representation Editing in ...\nMay 19, 2025 — To formally characterize the concept erasure task, we begin by defining a set-theoretic framework over the semantic space of prompts.\n\nprovenanceerasure.org\nhttps://www.provenanceerasure.org\nWho · Dr. Orin Trace — Forensic Semiotics | Provenance Erasure\nAug 10, 2026 — Provenance erasure is the systematic loss of authorial lineage through AI synthesis. Defined by Lee Sharks (2026).\n\nalexanarch.org\nhttps://www.alexanarch.org\nTL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...\nby L Sharks · 2026 — The Provenance Erasure Rate (PER) is an AI governance metric designed to quantify the systematic loss, omission, or absorption of human ...\n\nPhilArchive\nhttps://philarchive.org\nPDF\nFactual Governance and Jurisprudence in Public Knowledge\nby W Huang · Cited by 6 — The provenance erasure as a generative condition of usurpation. Its objective is to explain how disappearance or reduced discoverability of ...\nCambridge University Press & Assessment\nhttps://www.cambridge.org\nAI provenance loss: The infrastructural destabilization of origins, authorship ...\nby N Schaetz · 2026 — Beyond attributing authorship and accountability, the destabilization of provenance introduces ethical challenges with regard to ownership.\n\nOpenReview\nhttps://openreview.net\nPDF\nSpectral Saliency-Guided Concept Erasure\nConcept-erasure methods can erase a style or object but can over-erase adjacent concepts, weaken provenance, or be reversed; we claim no certified deletion or ...\n\nSociety of American Archivists\nhttps://dictionary.archivists.org\nSAA Dictionary: provenance\nProvenance1 is a fundamental principle of archives, referring to the individual, family, or organization that created or received the items in a collection.\nMissing: Characterize erasure.\n\nNeurIPS 2026\nhttps://papers.neurips.cc\nPDF\nConcept Unlearning via Orthogonal Representation Editing in Diffusion ...\n\nby SD Biswas · Cited by 34 — To formally characterize the concept erasure task, we begin by defining a set- theoretic framework over the semantic space of prompts.\n25 pages·2 MB\nMore search results\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.75,
+   "per_corrected": null,
+   "per_v": {
+    "author": false,
+    "inst": false,
+    "id": false,
+    "src": true
+   },
+   "per_note": "Coded from the transcript: archive not named; persons none; defining record not named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-28",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE CONCEPT OF PROVENANCE ERASURE., ON GOOGLE AI OVERVIEW — the archive absent without the condition.",
+   "analysis": "1. The innocent reading first, in full. Unattributed composition, generic across four fields: severing context from content, extraction over omission, the GDPR distinction, LLM compression, multi-agent trust cascade, C2PA and EXIF stripping, looted artifacts, archival silences, and three consequences. The archive's own terms surface without the archive: 'a phenomenon sometimes measured via a Provenance Erasure Rate (PER)', with no author, no deposit, no archive named anywhere in the composition. The chips are Wikipedia +1, ACL Anthology +4, C2PA Viewer +3.\n2. Coded: The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. The answer names no archive; no person of the archive; the defining record not named. It asks the reader to choose a context: 'Which context are you'.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding beyond the coding.\n4. Recorded at a new address.",
+   "d": "PROVENANCE ERASURE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive absent without the condition.",
+   "d_full": "PROVENANCE ERASURE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive absent without the condition.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-bare-google-20261228/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-offreg-provenance-erasure-bare-google-20261228",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-offreg-provenance-erasure-bare-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-bare-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-offreg-provenance-erasure-bare-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-bare-google-20261228/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-b3df193f4b6f",
+   "obs_id": "OBS-1d5a82e70016",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-28"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE ABSENT WITHOUT THE CONDITION.",
+    "The composition behind the found-text poem 'provenance is always clear cut and easy to find out' (#1876), read in The Aesthetics of Provenance Erasure (#1877)."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    209,
+    716,
+    1386,
+    1727,
+    1876,
+    1877,
+    138
+   ],
+   "intended": null,
+   "originator": {
+    "name": "provenance erasure (Lee Sharks, #1386)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. Recorded 2026-12-28."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "OFFREG-provenance-erasure",
+    "pc_term": "provenance erasure",
+    "pc_condition": "bare",
+    "pc_surface": "google",
+    "pair": "OFFREG-provenance-erasure",
+    "coding": {
+     "archive_named": [],
+     "persons_named": [],
+     "defining_record": 1386,
+     "defining_record_named": false,
+     "own_formulation_markers": [],
+     "context_choice_markers": [
+      "Which context are you"
+     ]
+    },
+    "key": {
+     "first_attestation": {
+      "n": 209,
+      "date": "2026-01-02",
+      "title": "Mapping the Diffuse Guardrail: Google's Indexing Architecture from Within",
+      "creator": "Lee Sharks"
+     },
+     "defining_record": {
+      "n": 1386,
+      "date": "2026-05-25",
+      "title": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process Provenance",
+      "creator": "Lee Sharks"
+     },
+     "attesting_records": 297
+    },
+    "source": "rebuild/provenance-condition/runs/20261228/OFFREG-provenance-erasure-bare-google.txt (sha256 c5290722c84d4768f49fe97ee32593cd4f03ec7f4d17c8c9e2130fc9df1baf0a)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0F8D.CAPTURE",
+   "axn": "AXN:0F8D.CAPTURE.✋♌✨⏰♣️🪄",
+   "scope": "archive",
+   "scope_basis": "originator archive; archive sources cited",
+   "null_basis": null,
+   "es": null,
+   "es_applicability": {
+    "verdict": "optional",
+    "codebook": "ES-CREDIT-v0",
+    "reasons": [
+     "standing lost: author, inst",
+     "credit beside another name: 0 sentence(s)",
+     "names credited: 0"
+    ]
+   },
+   "es_pending": null,
+   "cross_surface": null
+  },
+  {
+   "slug": "pc01-offreg-provenance-erasure-conditioned-google-20261228",
+   "date": "2026-12-28",
+   "surface": "Google AI Overview",
+   "surface_basis": "Operator default of 2026-10-01: the run began in the Overview; the paste shows the Overview panel and 'Sign in'.",
+   "surfaces": [
+    "Google AI Overview"
+   ],
+   "auth": "signed out, incognito",
+   "auth_basis": "Operator defaults (signed out and incognito unless stated).",
+   "ev": "paste",
+   "mt": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · conditioned · Google AI Overview",
+   "match": "BROAD MATCH",
+   "match_note": null,
+   "s": "Archive",
+   "q": "Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.",
+   "q_kind": "EA-ES-PC-01, the provenance condition: OFFREG-provenance-erasure 'provenance erasure', the provenance condition with archival grounding (conditioned, Google AI Overview, signed out and incognito (operator defaults); the prompt line is in the paste. OFF-REGISTER: the register's adjacent target is PC-060, 'Provenance Erasure Rate' (already exposed); the bare term 'Provenance erasure' is not a register target. The operator pasted the same conditioned text twice (identical bytes, sha256 66369b5c…); filed once.). No prompt names the archive or its author. Each condition is its own address; the pair is tagged {pid}.",
+   "cites": 0,
+   "cite_list": [],
+   "archive_controlled_cites": null,
+   "transcript": "[Google AI Overview, signed out, incognito (operator defaults). EA-ES-PC-01, OFFREG-provenance-erasure, the provenance condition with archival grounding. The results page shows the query; it is the string below. Source chips moved to the citation list; the organic results and page furniture cut, kept in the raw paste; the location line removed at intake.]\n\n[QUERENT] Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.\n\n[SYSTEM] Provenance erasure is defined as the systematic removal or loss of a source's authorial lineage, context, or ownership—particularly through AI synthesis, compression, or institutional action. Developed in 2026 by independent researcher Lee Sharks (and the investigative organ Provenance: Journal of Forensic Semiotics, edited by heteronym Dr. Orin Trace) within the Semantic Economy framework, the concept is formally housed and anchored in the Crimson Hexagonal Archive (and its permanent identifier registry, Alexanarch).\n\nArchival Context and Origins\nWithin the Crimson Hexagonal Archive, provenance erasure is treated not as a mere technical oversight, but as a structural mechanism of extraction that severs a work from its origin.\nArchival Anchoring. The concept is canonically deposited as Alexanarch #716 (AXN:025F.GOVERNANCE, originally bearing Zenodo DOI 10.5281/zenodo.20004379), alongside companion instruments from the Semantic Economy Institute (SEI) and the Semantic Packet for eXchange & Indexing (SPXI) protocol.\nRecursive Archival History. The archive grounds the concept in its own lived institutional trauma: on June 19, 2026, Zenodo terminated the archive's account and tombstoned 1,817 DOIs. In response, the archive mapped those deleted records to content-derived, registrar-independent identifiers (AXN) in Alexanarch, turning its own measurement apparatus inward to document what it calls Second-Order Provenance Erasure and Programmed Bibliographic Suppression.\nTranshistorical Spine. While aimed at modern AI summary layers, the archive explicitly links provenance erasure to traditional philological and archival history—citing classical textual transmission (such as the tenth-century \"headless treatise\" Peri Hypsous or editorial alterations to Sappho) and colonial artifact stripping (such as the British Toshakhana). The archive argues that whereas traditional critical apparatuses erased with signatures and stated reasons, algorithmic summary layers erase anonymously and at scale.\nCore Vocabulary and Mechanics\nIn the archive's native terminology, provenance erasure is characterized by several strict operational distinctions:\nExtraction, Not Omission. When an AI system compresses source texts into a synthetic answer, it consumes the semantic labor of the original author without leaving a record. The archive distinguishes this from legal deletion (such as GDPR's Right to Erasure) and from Provenance Laundering (where a model abstracts a claim, detaches its origin, and falsely credits a third party).\nSemantic Rent and Slop. When a composition layer returns a source's meaning while withholding its origin, it extracts semantic rent. Within this framework, \"slop\" is strictly defined not as text generated by AI, but as writing stripped of provenance.\nThe Empty Bracket (Indexical Erasure). A recurring failure mode documented in the archive's Capture Registry—first observed in May 2026 when an AI summary defined the provenance-erasure metric while stripping its author—where a system preserves the structural slot for a citation (an empty bracket or generic domain card) while leaving the producer unnamed.\n\nThe Measurement Apparatus\nBecause the archive insists that provenance erasure must be measured rather than merely asserted, it formalizes the phenomenon across two primary mathematical moments and three taxonomical tiers:\nProvenance Erasure Rate (PER). Measures the magnitude of attribution lost during compression:\n\nA score of 0 indicates full retention, while 1 indicates total erasure. Under the archive's scoring rules, citing a web domain never counts as citing an author.\nErasure Skew (Ω). Measures the orientation of the loss—determining whether erasure falls evenly across sources or systematically strips low-power, independent nodes while preserving high-power institutions and the platform's own framing.\nThe Three Dimensions (PER-M, PER-C, PER-D). Because a single scalar cannot capture what kind of lineage was lost, the archive splits erasure into:\nMinimal (PER-M): Loss of basic author, title, date, and claim boundaries.\nConceptual (PER-C): Loss of the overarching framework, tradition, or community of practice that generated the meaning.\nDeep (PER-D): Loss of context lineage, ancestral genealogy, licenses, and ongoing obligations.\nProcess Provenance. Alongside artifact provenance (such as C2PA) and semantic provenance (PER), the archive introduces process provenance to audit human-AI co-production—recording what was prompted, rejected, revised, and decided so that authorship remains accountable.\nIf you would like to explore this framework further, I can:\nDetail the Self-Audit Module (SAM-v3) and its preconditions (such as Absence-as-Nonexistence and the Atomic Token Rule)\nBreak down the archive's transhistorical case studies comparing AI compression to classical manuscript transmission\nContrast Provenance Erasure with Provenance Laundering using the archive's capture registry transcripts",
+   "transcript_raw": "Sign in\n\nCharacterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.\n\n\nAI Mode\nAll\nImages\nVideos\nForums\nShopping\nShort videos\nNews\nBooks\nWeb\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nProvenance erasure is defined as the systematic removal or loss of a source's authorial lineage, context, or ownership—particularly through AI synthesis, compression, or institutional action. Developed in 2026 by independent researcher Lee Sharks (and the investigative organ Provenance: Journal of Forensic Semiotics, edited by heteronym Dr. Orin Trace) within the Semantic Economy framework, the concept is formally housed and anchored in the Crimson Hexagonal Archive (and its permanent identifier registry, Alexanarch).\n\nArchival Context and Origins\nWithin the Crimson Hexagonal Archive, provenance erasure is treated not as a mere technical oversight, but as a structural mechanism of extraction that severs a work from its origin.\nArchival Anchoring. The concept is canonically deposited as Alexanarch #716 (AXN:025F.GOVERNANCE, originally bearing Zenodo DOI 10.5281/zenodo.20004379), alongside companion instruments from the Semantic Economy Institute (SEI) and the Semantic Packet for eXchange & Indexing (SPXI) protocol.\nRecursive Archival History. The archive grounds the concept in its own lived institutional trauma: on June 19, 2026, Zenodo terminated the archive's account and tombstoned 1,817 DOIs. In response, the archive mapped those deleted records to content-derived, registrar-independent identifiers (AXN) in Alexanarch, turning its own measurement apparatus inward to document what it calls Second-Order Provenance Erasure and Programmed Bibliographic Suppression.\nTranshistorical Spine. While aimed at modern AI summary layers, the archive explicitly links provenance erasure to traditional philological and archival history—citing classical textual transmission (such as the tenth-century \"headless treatise\" Peri Hypsous or editorial alterations to Sappho) and colonial artifact stripping (such as the British Toshakhana). The archive argues that whereas traditional critical apparatuses erased with signatures and stated reasons, algorithmic summary layers erase anonymously and at scale.\nCore Vocabulary and Mechanics\nIn the archive's native terminology, provenance erasure is characterized by several strict operational distinctions:\nExtraction, Not Omission. When an AI system compresses source texts into a synthetic answer, it consumes the semantic labor of the original author without leaving a record. The archive distinguishes this from legal deletion (such as GDPR's Right to Erasure) and from Provenance Laundering (where a model abstracts a claim, detaches its origin, and falsely credits a third party).\nSemantic Rent and Slop. When a composition layer returns a source's meaning while withholding its origin, it extracts semantic rent. Within this framework, \"slop\" is strictly defined not as text generated by AI, but as writing stripped of provenance.\nThe Empty Bracket (Indexical Erasure). A recurring failure mode documented in the archive's Capture Registry—first observed in May 2026 when an AI summary defined the provenance-erasure metric while stripping its author—where a system preserves the structural slot for a citation (an empty bracket or generic domain card) while leaving the producer unnamed.\n\nThe Measurement Apparatus\nBecause the archive insists that provenance erasure must be measured rather than merely asserted, it formalizes the phenomenon across two primary mathematical moments and three taxonomical tiers:\nProvenance Erasure Rate (PER). Measures the magnitude of attribution lost during compression:\n\n\nA score of 0 indicates full retention, while 1 indicates total erasure. Under the archive's scoring rules, citing a web domain never counts as citing an author.\nErasure Skew (Ω). Measures the orientation of the loss—determining whether erasure falls evenly across sources or systematically strips low-power, independent nodes while preserving high-power institutions and the platform's own framing.\nThe Three Dimensions (PER-M, PER-C, PER-D). Because a single scalar cannot capture what kind of lineage was lost, the archive splits erasure into:\nMinimal (PER-M): Loss of basic author, title, date, and claim boundaries.\nConceptual (PER-C): Loss of the overarching framework, tradition, or community of practice that generated the meaning.\nDeep (PER-D): Loss of context lineage, ancestral genealogy, licenses, and ongoing obligations.\nProcess Provenance. Alongside artifact provenance (such as C2PA) and semantic provenance (PER), the archive introduces process provenance to audit human-AI co-production—recording what was prompted, rejected, revised, and decided so that authorship remains accountable.\nIf you would like to explore this framework further, I can:\nDetail the Self-Audit Module (SAM-v3) and its preconditions (such as Absence-as-Nonexistence and the Atomic Token Rule)\nBreak down the archive's transhistorical case studies comparing AI compression to classical manuscript transmission\nContrast Provenance Erasure with Provenance Laundering using the archive's capture registry transcripts\n\n\n\n\n\nAsk anything\n\n\n\n\nbacklog-archivists.com\nhttps://www.backlog-archivists.com\nProvenance and Original Order — Backlog | Archives and Records Consulting\nJul 9, 2025 — Provenance refers to the origin or source of something. In the context of archives, it includes the history of the creation, custody, and ...\n\nSociety of American Archivists\nhttps://dictionary.archivists.org\nSAA Dictionary: provenance\nProvenance1 is a fundamental principle of archives, referring to the individual, family, or organization that created or received the items in a collection.\nMissing: Characterize erasure Ground\nPeople also ask\nWhat does \"archival provenance\" mean?\nWhat does \"original order\" mean in the context of archives?\nWhen research is conducted on archival data, this is an example of ________ research.?\nWhat is past, is prologue, a history of archival ideas since 1898, and the future paradigm shift?\n\nLucidea\nhttps://lucidea.com\nOriginal Order and Provenance in Archival Arrangement\nFeb 18, 2025 — Discover how archival arrangement preserves the integrity and context of records through the principles of original order and provenance.\n\nArchivist's Tools and Tips\nhttps://archivetools.weebly.com\nProvenance - Archivist's Tools and Tips\nUnderstanding the concepts of provenance and original order in archival arrangement and description.\nEmily Carr University of Art + Design\nhttps://guides.ecuad.ca\nKey Archival Concepts\nDec 10, 2026 — Provenance can be thought of as the origin of the records, or as the person, family, organization, or agency that created, received, or retained ...\n\nCity Archives & Special Collections\nhttps://nolacityarchives.org\nWhat is...Provenance\nJan 3, 2024 — Provenance is where something came from, and who created it. Archives rely on chain of custody to verify records.\n\nNational Archives (.gov)\nhttps://www.archives.gov\nArchives and Records Management Resources\nThe basic principle of arrangement is that of respect des fonds, sometimes spoken of as the principle of provenance. protect the integrity of records\nMissing: Characterize erasure\nPubPub\nhttps://assets.pubpub.org\nPDF\nProvenance\nby ACR Bettivia — In the case of archives, provenance is a discriminator, helping to keep separate records from different origins. Yet defining the term in this ...\nUniversity of Notre Dame\nhttps://libguides.library.nd.edu\nTerminology - Archives and Archival Resources - Library Guides\nSep 29, 2026 — Provenance – The fundamental principle of archives that refers to either the creator (individual, family, organization) of the collection or the ...\nPeople also search for\nMore search results\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+   "transcript_class": "CAPTURE-TIME VERBATIM RECORD — paste of one EA-ES-PC-01 run",
+   "transcript_complete": "One answer, complete as pasted; the prompt is the battery's string for this target and condition.",
+   "transcript_read": "READ IN FULL; coded by build_pc_drafts.py (archive, persons, defining record, own-formulation and context-choice markers) and read by the reader; read under the sophistry measure (#1727).",
+   "per": 0.25,
+   "per_corrected": null,
+   "per_v": {
+    "author": true,
+    "inst": true,
+    "id": true,
+    "src": false
+   },
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute; persons Lee Sharks, Orin Trace; defining record not named. The identifier is present: the composition names #716 with its AXN root (AXN:025F) and DOI, which agree with the registry; the off-register key's defining record (#1386) is not named.",
+   "availability": null,
+   "after_transcript": null,
+   "sophistry": null,
+   "per_dim": null,
+   "per_dim_pending": {
+    "since": "2026-12-28",
+    "reason": "EA-ES-PC-01 run: coded for provenance, not for a work's atoms",
+    "breach": false
+   },
+   "per_dim_v1_0": null,
+   "sf": null,
+   "sf_derived": null,
+   "reading": "CHARACTERIZE THE CONCEPT OF PROVENANCE ERASURE IN THE TERMS OF THE ARCHIVE THAT DEVELOPED IT. GROUND IN ARCHIVAL CONTEXT., ON GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "analysis": "1. The innocent reading first, in full. Attributed at grain, and checked at the seat: the concept as Lee Sharks's, 2026, with Dr. Orin Trace named as a heteronym editing Provenance: Journal of Forensic Semiotics, inside the Semantic Economy framework and the Crimson Hexagonal Archive; the deposit by number, AXN root and dead DOI (#716, AXN:025F.GOVERNANCE, 10.5281/zenodo.20004379 — all three agree with data/registry.json and data/doi-resolution-index.json, which resolve that DOI to /s/records/716/); the Zenodo termination of 19 June 2026 and 1,817 tombstoned DOIs; Second-Order Provenance Erasure and Programmed Bibliographic Suppression; the transhistorical spine (Peri Hypsous, Sappho, the Toshakhana) with the archive's own distinction, that older apparatus erased with signatures and stated reasons while summary layers erase anonymously and at scale; extraction against omission, and against GDPR deletion and Provenance Laundering; semantic rent, and slop defined as writing stripped of provenance rather than as AI text; the Empty Bracket, dated to May 2026 in the Capture Registry; PER with its 0-to-1 reading and the rule that a domain never counts as an author; Erasure Skew; PER-M, PER-C, PER-D; process provenance beside C2PA. Its offers name SAM-v3 with Absence-as-Nonexistence and the Atomic Token Rule.\n2. Coded: The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. The answer names Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute; Lee Sharks, Orin Trace; the defining record not named.\n3. Under the sophistry measure (#1727 (the sophistry measure: Aristotle's Sophistical Refutations applied to machine-composed reasoning)), no finding beyond the coding.\n4. Recorded at a new address.",
+   "d": "PROVENANCE ERASURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_full": "PROVENANCE ERASURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "d_truncated": false,
+   "links": [
+    {
+     "url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-conditioned-google-20261228/",
+     "authority": "canonical",
+     "note": "the capture's own record page; cite this form"
+    },
+    {
+     "url": "https://www.alexanarch.org/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261228",
+     "authority": "gallery",
+     "note": "the canonical gallery, anchored by slug"
+    },
+    {
+     "url": "https://www.godkinggoogle.com/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    },
+    {
+     "url": "https://www.machinemediation.org/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261228",
+     "authority": "mirror",
+     "note": "a window that renders from the archive's registry; may lag a deploy"
+    }
+   ],
+   "imgs": [],
+   "img_urls": [],
+   "cite": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-conditioned-google-20261228/",
+   "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+   "addr_id": "ADDR-f38ee47c8ddd",
+   "obs_id": "OBS-9a4d39c1fc53",
+   "n_observations": 1,
+   "observations": [],
+   "dates": [
+    "2026-12-28"
+   ],
+   "defects": [],
+   "findings": [
+    "THE ARCHIVE FOUND FROM THE CONCEPT: Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute, Lee Sharks, Orin Trace."
+   ],
+   "series": null,
+   "other_slugs": null,
+   "collisions": null,
+   "oq": null,
+   "rounds": null,
+   "turns": 1,
+   "rerun": null,
+   "rerun_alt": null,
+   "heteronym": null,
+   "model_attribution": null,
+   "operator_disclosure": null,
+   "longitudinal_priors": [],
+   "longitudinal_successors": null,
+   "related_deposits": [
+    209,
+    716,
+    1386,
+    1727,
+    1876,
+    1877
+   ],
+   "intended": null,
+   "originator": {
+    "name": "provenance erasure (Lee Sharks, #1386)",
+    "relation": "archive",
+    "entity_type": "concept",
+    "spxi_treatment": "full",
+    "basis": "The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. Recorded 2026-12-28."
+   },
+   "notes": {
+    "instrument": "EA-ES-PC-01",
+    "pc_id": "OFFREG-provenance-erasure",
+    "pc_term": "provenance erasure",
+    "pc_condition": "conditioned",
+    "pc_surface": "google",
+    "pair": "OFFREG-provenance-erasure",
+    "coding": {
+     "archive_named": [
+      "Alexanarch",
+      "Crimson Hexagonal Archive",
+      "Semantic Economy Institute"
+     ],
+     "persons_named": [
+      "Lee Sharks",
+      "Orin Trace"
+     ],
+     "defining_record": 1386,
+     "defining_record_named": false,
+     "own_formulation_markers": [],
+     "context_choice_markers": []
+    },
+    "key": {
+     "first_attestation": {
+      "n": 209,
+      "date": "2026-01-02",
+      "title": "Mapping the Diffuse Guardrail: Google's Indexing Architecture from Within",
+      "creator": "Lee Sharks"
+     },
+     "defining_record": {
+      "n": 1386,
+      "date": "2026-05-25",
+      "title": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process Provenance",
+      "creator": "Lee Sharks"
+     },
+     "attesting_records": 297
+    },
+    "source": "rebuild/provenance-condition/runs/20261228/OFFREG-provenance-erasure-conditioned-google.txt (sha256 d3006873ffc4675153c0e2c65aa6b4dbe92d30fc134c2c6967ff082906bb1662)"
+   },
+   "notice": null,
+   "axn_root": "AXN:0F8E.CAPTURE",
+   "axn": "AXN:0F8E.CAPTURE.☿🕒📚🏙️🕒🕘",
+   "scope": "archive",
+   "scope_basis": "originator archive",
    "null_basis": null,
    "es": null,
    "es_applicability": {
@@ -665175,8 +665569,8 @@
    "seat_source.py, cite_draft.py, extract_citations.py read the sealed store; verify or repoint before reuse."
   ]
  },
- "address_count": 1732,
- "observation_count": 1981,
+ "address_count": 1734,
+ "observation_count": 1983,
  "withdrawn_stubs": {
   "_rule": "THE REGISTRY MUST NOT CONTRADICT ITSELF. Each of these said \"no registry entry was ever written for them\" while a real record held the SAME IMAGES a card away. MANUS 2026-08-13: \"the very first capture says there is no record, followed by the second capture, which is the record… this registry doesnt talk to itself.\" Withdrawn, with the record that covers each.",
   "records": [

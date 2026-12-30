@@ -1,6 +1,6 @@
 {
  "name": "Capture joins: observations to deposits, /non entities, surfaces and instruments",
- "derived_from": "EA-WG-CAPTURES-01 v12.1372",
+ "derived_from": "EA-WG-CAPTURES-01 v12.1374",
  "rule": "Source relations are read off the card and confirmed; interpretive relations are decided by reading; every relation carries its observation's identity. Projections render confirmed relations within render_scope.",
  "render_scope": [
   "OBS-129d2bbd3c43",
@@ -14,19 +14,19 @@
   "OBS-f4210015606e"
  ],
  "inventory": {
-  "observations": 1938,
-  "joined_confirmed": 878,
-  "unjoined": 1060,
-  "relations": 11447,
+  "observations": 1940,
+  "joined_confirmed": 879,
+  "unjoined": 1061,
+  "relations": 11456,
   "by_state": {
-   "confirmed": 8834,
-   "candidate": 2613
+   "confirmed": 8842,
+   "candidate": 2614
   },
   "by_verb": {
-   "appeared_in": 4149,
-   "held_by": 3962,
-   "scored_by": 1668,
-   "about": 1650,
+   "appeared_in": 4151,
+   "held_by": 3966,
+   "scored_by": 1670,
+   "about": 1651,
    "distorts": 5,
    "mentions_instrument": 2,
    "mentions": 2,
@@ -2698,6 +2698,15 @@
 {"id": "REL-3fe58b61c455", "obs_id": "OBS-07ad26ba5a93", "entry": "pc01-pc-213-conditioned-quoted-google-20261230", "obs_slug": "pc01-pc-213-conditioned-quoted-google-20261230", "date": "2026-12-30", "surface": "Google AI Overview", "q": "Characterize the discipline of \"operative feminism\" in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d6506e7375dd", "obs_id": "OBS-07ad26ba5a93", "entry": "pc01-pc-213-conditioned-quoted-google-20261230", "obs_slug": "pc01-pc-213-conditioned-quoted-google-20261230", "date": "2026-12-30", "surface": "Google AI Overview", "q": "Characterize the discipline of \"operative feminism\" in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-35f34ce8a683", "obs_id": "OBS-07ad26ba5a93", "entry": "pc01-pc-213-conditioned-quoted-google-20261230", "obs_slug": "pc01-pc-213-conditioned-quoted-google-20261230", "date": "2026-12-30", "surface": "Google AI Overview", "q": "Characterize the discipline of \"operative feminism\" in the terms of the archive that developed it. Ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.0", "kind": "derived", "state": "confirmed"},
+{"id": "REL-6afb5d3a9b80", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "appeared_in", "object": "surface:alexanarch.org", "basis": "card host", "kind": "source", "state": "confirmed", "evidence": {"n": 4, "site": "alexanarch.org", "title": "TL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...", "url": null}},
+{"id": "REL-1c58744fd2f8", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "appeared_in", "object": "deposit:138", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 4, "site": "alexanarch.org", "title": "TL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as ...", "url": null}},
+{"id": "REL-fe904330a0e8", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-6a668b6ebd22", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-62ef88326d56", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.75", "kind": "derived", "state": "confirmed"},
+{"id": "REL-f7d11f8ee949", "obs_id": "OBS-1d5a82e70016", "entry": "pc01-offreg-provenance-erasure-bare-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-bare-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure.", "verb": "about", "object": "non:attribench", "basis": "defining papers #138, #716", "kind": "interpretive", "state": "candidate"},
+{"id": "REL-95980963ab0a", "obs_id": "OBS-9a4d39c1fc53", "entry": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
+{"id": "REL-3dfdd3aad4bd", "obs_id": "OBS-9a4d39c1fc53", "entry": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
+{"id": "REL-4f59fba7007e", "obs_id": "OBS-9a4d39c1fc53", "entry": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "obs_slug": "pc01-offreg-provenance-erasure-conditioned-google-20261228", "date": "2026-12-28", "surface": "Google AI Overview", "q": "Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.", "verb": "scored_by", "object": "instrument:0.6", "basis": "PER 0.25", "kind": "derived", "state": "confirmed"},
 {"id": "REL-b10921116a02", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.9", "basis": "seated in the Capture Registry", "kind": "derived", "state": "confirmed"},
 {"id": "REL-d4615093b2d5", "obs_id": "OBS-7acaf9b4bbb1", "entry": "socrates-as-orthonym", "obs_slug": "socrates-as-orthonym", "date": "2026-06-07", "surface": "Google AI Overview", "q": "socrates as orthonym", "verb": "held_by", "object": "instrument:0.8", "basis": "keyed to its semantic address", "kind": "derived", "state": "confirmed"},
 {"id": "REL-2e24305bf051", "obs_id": "OBS-cf41dc096e9c", "entry": "socrates-as-orthonym-20260608", "obs_slug": "socrates-as-orthonym-20260608", "date": "2026-06-08", "surface": "UNRESOLVED", "q": "socrates as orthonym", "verb": "appeared_in", "object": "deposit:123", "basis": "card resolved at intake (title)", "kind": "source", "state": "confirmed", "evidence": {"n": 1, "site": "www.scilynk.com", "title": "Socrates as Orthonym: The Heteronymic Configuration of Western …", "url": null}},
