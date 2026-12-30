@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 668,
- "with_atom_set": 664,
+ "count": 669,
+ "with_atom_set": 665,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -213873,6 +213873,258 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
+  },
+  {
+   "id": "TGT-dep-1881-the-testament",
+   "name": "THE TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.1)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Methodological specification': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1881,
+     "title_quote": "THE TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.1)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "THE TESTAMENT",
+      "THE TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.1)",
+      "EA-TESTAMENT-KS-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "THE TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.1)",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-29",
+      "29 December 2026",
+      "December 29, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-29",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The plan fails as a guide if any reward is activated before its object or service is demonstrable; if a research edition is relabelled as a commercial one; if an illustration is presented as a photograph of a manufactured sample; if the Apostle is offered without a completed structural dummy and a firm written quote; if a funding goal is set without per-unit economics computed at low, base and high quantities with paid labour as a line item; if a textual edition is printed whose spoken or set text does not reconcile word for word with its declared source; or if the historical reconstruction is",
+     "evidence": [
+      {
+       "record_quote": "The plan fails as a guide if any reward is activated before its object or service is demonstrable; if a research edition is relabelled as a commercial one; if an illustration is presented as a photograph of a manufactured sample; if the Apostle is offered",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Methodological specification",
+     "evidence": [
+      {
+       "record_quote": "Methodological specification",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence All rights reserved; substrate disclosure: Written and developed with Claude (Anthropic) and earlier sessions under the direction of the archive's operator, whose rulings govern it and are recorded with their dates in §9.",
+     "evidence": [
+      {
+       "record_quote": "All rights reserved",
+       "locus": "data/registry.json #1881"
+      },
+      {
+       "record_quote": "Written and developed with Claude (Anthropic) and earlier sessions under the direction of the archive's operator, whose rulings govern it and are recorded with their dates in §9.",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1842",
+      "The Unfinished Original",
+      "#1843",
+      "#1848",
+      "Testament",
+      "#1850",
+      "#1852",
+      "#1857",
+      "#1867",
+      "The Circuit",
+      "#1835",
+      "The Greek Thomas",
+      "#1844",
+      "The Epistle of Philip",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#1817",
+      "Secret Works II",
+      "#683",
+      "THE SECRET BOOK OF WALT Hidden Teachings of Walt Whitman, Cowboy of Time Translated from the Forty-Six Golden Tickets by"
+     ],
+     "reference": "The Unfinished Original (#1842), The Unfinished Original (#1843), Testament (#1848), Testament (#1850), Testament (#1852), Testament (#1857), The Circuit (#1867), The Greek Thomas (#1835), The Epistle of Philip (#1844), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), Secret Works II (#1817), THE SECRET BOOK OF WALT Hidden Teachings of Walt Whitman, Cowboy of Time Translated from the Forty-Six Golden Tickets by (#683)",
+     "evidence": [
+      {
+       "record_quote": "#1848",
+       "locus": "data/registry.json #1881"
+      },
+      {
+       "record_quote": "#1850",
+       "locus": "data/registry.json #1881"
+      },
+      {
+       "record_quote": "#1852",
+       "locus": "data/registry.json #1881"
+      },
+      {
+       "record_quote": "#1857",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1881",
+      "AXN:0F18",
+      "deposit 1881",
+      "0F18"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F18.OPERATIVE.🔖🪧🔒💫🔍🧭",
+       "locus": "data/registry.json #1881"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1881 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: framework, purpose, deposit chain.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-29",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-29"
   }
  ],
  "entity_pass": {
@@ -214826,6 +215078,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1880-planetary-semiosis"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-29",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1881-the-testament"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
