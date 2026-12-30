@@ -572,7 +572,7 @@ def render_pdf(wrapper_md: str, out_path: Path, timeout: int = 120,
         )
         if r1.returncode != 0:
             return False, "body-pass: " + (r1.stderr or r1.stdout)[-400:]
-        wrapper_md = wrapper_md.replace("__BODY_TEX_PATH__", tmp_body_tex)
+        wrapper_md = wrapper_md.replace("\\input{__BODY_TEX_PATH__}", "```{=latex}\n" + Path(tmp_body_tex).read_text(encoding="utf-8") + "\n```")  # inline: sandboxed xelatex sees only files named like the document (2026-12-30)
 
         with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as tf:
             tf.write(wrapper_md)
