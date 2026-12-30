@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 671,
- "with_atom_set": 667,
+ "count": 672,
+ "with_atom_set": 668,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -214609,6 +214609,251 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
+  },
+  {
+   "id": "TGT-dep-1886-testament",
+   "name": "TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.3)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Methodological specification': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1886,
+     "title_quote": "TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.3)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "TESTAMENT",
+      "TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.3)",
+      "EA-TESTAMENT-KS-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "TESTAMENT — Kickstarter: Work Plan, Materials Inventory and Campaign Development (EA-TESTAMENT-KS-01 v1.3)",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-30",
+      "30 December 2026",
+      "December 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-30",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Methodological specification",
+     "evidence": [
+      {
+       "record_quote": "Methodological specification",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence All rights reserved; substrate disclosure: Written and developed with Claude (Anthropic) and earlier sessions under the direction of the archive's operator, whose rulings govern it and are recorded with their dates in §9.",
+     "evidence": [
+      {
+       "record_quote": "All rights reserved",
+       "locus": "data/registry.json #1886"
+      },
+      {
+       "record_quote": "Written and developed with Claude (Anthropic) and earlier sessions under the direction of the archive's operator, whose rulings govern it and are recorded with their dates in §9.",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1881",
+      "THE TESTAMENT",
+      "#1848",
+      "Testament",
+      "#1850",
+      "#1852",
+      "#1857"
+     ],
+     "reference": "THE TESTAMENT (#1881), Testament (#1848), Testament (#1850), Testament (#1852), Testament (#1857)",
+     "evidence": [
+      {
+       "record_quote": "#1881",
+       "locus": "data/registry.json #1886"
+      },
+      {
+       "record_quote": "#1848",
+       "locus": "data/registry.json #1886"
+      },
+      {
+       "record_quote": "#1850",
+       "locus": "data/registry.json #1886"
+      },
+      {
+       "record_quote": "#1852",
+       "locus": "data/registry.json #1886"
+      },
+      {
+       "record_quote": "#1857",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1886",
+      "AXN:0F1C",
+      "deposit 1886",
+      "0F1C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F1C.OPERATIVE.📝✋🌈🕙💜♠️",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.3"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.3",
+       "locus": "data/registry.json #1886"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1886 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: claim boundary, framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
   }
  ],
  "entity_pass": {
@@ -215586,6 +215831,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1885-engineered-erasure"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1886-testament"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
