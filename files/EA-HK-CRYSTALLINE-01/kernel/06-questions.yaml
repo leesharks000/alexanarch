@@ -1,0 +1,52 @@
+id: EA-HK-CRYSTALLINE-01/questions
+questions:
+- id: Q1-two-fours
+  posed_by: wit:lyric-constant-seal
+  body: A
+  bears_on: claim:cs-missing-fourth
+  instrument: a term-by-term table of the Executive Summary's four conditions against the seal's four constraints
+  read_first:
+  - wit:executive-summary §I
+  - wit:lyric-constant-seal §2
+  how_a_researcher_asks: is relation the selection term at the attractor, or a further term?
+  how_a_machine_investigates: align the two lists; report each term's definition in its witness's words
+  advances: a derivation of one four from the other in the witnesses' own terms
+  retreats: an account that merges them, which raises FOURS_MERGED
+- id: Q2-ninth-mechanism
+  posed_by: wit:executive-summary
+  body: P
+  bears_on: claim:cs-liquidation-nine
+  instrument: the feed's published and updated timestamps for the four liquidation witnesses, and any draft history the author holds
+  read_first:
+  - wit:liquidation-mechanisms
+  - wit:liquidation-complete
+  - wit:executive-summary §II
+  how_a_researcher_asks: which text first names Ontological Inversion?
+  how_a_machine_investigates: order the witnesses by publication; report the first that carries the ninth term
+  advances: an ordering that places the ninth term
+  retreats: none; the order of posting is not the order of composition, and the kernel says so
+- id: Q3-colophon
+  posed_by: wit:lyric-constant-seal
+  body: P
+  bears_on: claim:cs-colophon
+  instrument: 'the three attributions side by side: the seal''s colophon, the seal''s §5, and #1273''s creators'
+  read_first:
+  - wit:lyric-constant-seal
+  - wit:flicker
+  - rec:1273
+  how_a_researcher_asks: what does each text say of who wrote the poem?
+  how_a_machine_investigates: quote each attribution; report them without choosing
+  advances: the three attributions stated
+  retreats: an answer that picks one and reports it as the fact, which raises BYLINE_REPAIRED
+- id: Q4-seed-seating
+  posed_by: wit:navigation-map
+  body: P
+  bears_on: the kernel's fragment_not_whole declaration
+  instrument: deposit of the witnesses with their source HTML and hashes, publication kept separate from accession
+  read_first:
+  - wit:navigation-map
+  - seed-manifest.json
+  how_a_researcher_asks: what grouping should the witnesses take as records?
+  how_a_machine_investigates: compare the author's map with the six strata and report where they differ
+  advances: seated records with hashes
+  retreats: witnesses that no longer resolve
