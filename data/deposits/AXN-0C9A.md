@@ -228,7 +228,7 @@ Matched, the gap is about two to one. Uptake goes more readily to the pieces in 
 
 3.3 **Who writes.** Crossref holds affiliations for only 127 of 438 author records, all in recent volumes. Those it holds are led by the University of California, Oxford, Harvard, the Open University, Exeter, King's College London, Yale, Princeton and Cambridge. Repeat authors are few (32 with more than one work). Lorna Hardwick has the most entries (five). The editor has one article in the journal ("Postcolonial *Sparagmos*", 2015, cited 7) and is named in thirteen of its references.
 
-3.4 **The pattern of standing, stated as mechanics.** The references and the uptake record a pattern. The founders and the journal are what the journal's articles cite most. The pieces that state what reception is are taken up more often. Most works, as case studies, are taken up little. The pattern is an observation of reference and uptake; a rule of admission would need evidence of submissions, decisions or comparative treatment. The archive holds one decision (§6.2) and one instance of uptake: the author's own conceptual development in the journal, "metatextual reception" (2014), with no recorded event of uptake in the journal's references or in Crossref.
+3.4 **The pattern of standing, stated as mechanics.** The references and the uptake record a pattern. The founders and the journal are what the journal's articles cite most. The pieces that state what reception is are taken up more often. Most works, as case studies, are taken up little. The pattern is an observation of reference and uptake; a rule of admission would need evidence of submissions, decisions or comparative treatment. [redacted 29 December 2026]
 
 ## 4. For whom
 
