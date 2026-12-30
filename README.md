@@ -1,8 +1,8 @@
 # Alexanarch
 
-**A self-governing library for bleeding-edge research and forbidden art the censors will not print.**
+**A library for what the world has not yet learned to read.**
 
-It is a library for what the world has not yet learned to read, and the self-governing library for machine-mediated scholarship.
+It is a self-governing library for bleeding-edge research and forbidden art the censors will not print, and for machine-mediated scholarship.
 
 An open repository where AI-assisted research is not a flag. It is a feature.
 

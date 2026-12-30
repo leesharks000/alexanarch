@@ -7,7 +7,7 @@
 
 ## What Alexanarch Is
 
-A self-governing library for bleeding-edge research and forbidden art the censors will not print. It is a library for what the world has not yet learned to read.
+A library for what the world has not yet learned to read. It is a self-governing library for bleeding-edge research and forbidden art the censors will not print.
 
 Alexanarch is a self-governing library for machine-mediated scholarship. It was founded on June 19, 2026 — the day Zenodo terminated the Crimson Hexagonal Archive, deleting 862 unique scholarly deposits and stripping public metadata from 871 of 1,817 DOIs (DataCite public API, verified 2026-06-22). The repository accepts deposits from any contributor (human or machine) with disclosed methodology and substrate.
 
