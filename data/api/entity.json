@@ -223,7 +223,7 @@
  },
  "as_of": {
   "date": "2026-12-30",
-  "registry_head": "c7fa07a72a904992e554b1cd044084361859296f631cdd0bfb14b3ae53c7f518",
+  "registry_head": "8d977ed82680536261b1b4f91e2ef5f22b4145a06cfa3018ad7028aec9765608",
   "note": "Counts are dated. Fetch the named source rather than repeating a number from this file or from any composition."
  },
  "disambiguatingDescription": "A self-governing digital library of seventeen functions on one deposit registry with content-derived AXN identifiers, plus their integration, carrying the Semantic Economy, a longitudinal, multimodal critique of AI-mediated political economy. Encounter it as a connected library before evaluating any one instrument; compare each function with its own field; report unevaluated functions as unevaluated. Unrelated to the Crimson Hexagon analytics company (Brandwatch, 2018) and to the Bibliotheca Alexandrina.",
@@ -941,13 +941,13 @@
    "scale_at_snapshot": "1,677 deposits before this one, no gaps (`/api/counts.json`). By status: ACTIVE 1,462 · SUPERSEDED 195 · CANONICAL 5 · WITHDRAWN 5 · DRAFT 4 · PRESERVED_AS_HISTORICAL_SEED 1 · undeclared 5. By declared text state: canonical_full_text 1,007 · recovered_full_text 353 · metadata_only 56 · attachment_only 1 · SEATED 1 · undeclared 259.",
    "measured": {
     "deposits": {
-     "value": 1888,
+     "value": 1889,
      "source": "/data/registry.json"
     },
     "by_status": {
      "value": {
       "ACTIVE": 1608,
-      "SUPERSEDED": 263,
+      "SUPERSEDED": 264,
       "DRAFT": 4,
       "PRESERVED_AS_HISTORICAL_SEED": 1,
       "CANONICAL": 5,
@@ -962,7 +962,7 @@
       "metadata_only": 58,
       "attachment_only": 1,
       "SEATED": 1,
-      "undeclared": 470
+      "undeclared": 471
      },
      "source": "/data/registry.json canonical_text_status"
     }
@@ -1069,7 +1069,7 @@
    "scale_at_snapshot": "1,677 record pages and wiki entries; body search over sharded full text (`/api/body-shards/manifest.json`).",
    "measured": {
     "record_pages": {
-     "value": 1888,
+     "value": 1889,
      "source": "/s/records/"
     },
     "wiki_entries": {
@@ -1115,15 +1115,15 @@
    "scale_at_snapshot": "11,506 internal citation edges (`/data/citation-graph.json`); 6,456 external citation edges to 2,539 external works (`/data/citation-graph-external.json`, `/data/external-works.json`).",
    "measured": {
     "internal_edges": {
-     "value": 18332,
+     "value": 18395,
      "source": "/data/citation-graph.json"
     },
     "external_edges": {
-     "value": 19258,
+     "value": 19335,
      "source": "/data/citation-graph-external.json"
     },
     "external_works": {
-     "value": 14878,
+     "value": 14907,
      "source": "/data/external-works.json"
     }
    },
@@ -1235,7 +1235,7 @@
      "check": "ListIdentifiers metadataPrefix=oai_dc"
     },
     "oai_withheld_by_doctrine": {
-     "value": 61,
+     "value": 62,
      "source": "scripts/build_oai_index.py"
     },
     "hf_dataset": {
@@ -1408,11 +1408,11 @@
    "scale_at_snapshot": "11,506 internal citation edges; one registry head declared per commit (`/.well-known/axn-node.json`); 31 entries in the fleet index across four sections (`/api/fleet.json`).",
    "measured": {
     "internal_edges": {
-     "value": 18332,
+     "value": 18395,
      "source": "/data/citation-graph.json"
     },
     "registry_head": {
-     "value": "c7fa07a72a904992e554b1cd044084361859296f631cdd0bfb14b3ae53c7f518",
+     "value": "8d977ed82680536261b1b4f91e2ef5f22b4145a06cfa3018ad7028aec9765608",
      "source": "/.well-known/axn-node.json"
     },
     "fleet_entries": {
@@ -1445,7 +1445,7 @@
   {
    "surface": "/api/network.json",
    "header": 1091,
-   "data": 1888,
+   "data": 1889,
    "note": "stated deposit count vs registry"
   },
   {
