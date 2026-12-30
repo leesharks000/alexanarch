@@ -1,0 +1,96 @@
+id: EA-HK-CRYSTALLINE-01/questions
+questions:
+- id: Q5-seismic-waveguide
+  posed_by: wit:planetary-semiosis
+  quotation: named among the candidate mechanisms of §II as seismic waveguide computation (witness unseated; quotation not bound)
+  body: E
+  bears_on: claim:cs-gate
+  instrument: an instrumented bounded medium with transducers, a trained linear readout, and a conventional digital reservoir at equal resource
+    budget (#1879 §VI, §III.1)
+  read_first:
+  - rec:1879 §VI
+  - Ma, Antonsen, Anlage & Ott 2022, doi:10.1103/PhysRevResearch.4.023167
+  - Nunn et al. 2020, doi:10.1007/s11214-020-00709-3
+  how_a_researcher_asks: does a controlled region of fractured rock carry out useful filtering, pattern discrimination or temporal inference with
+    less energy, hardware or operational complexity than a conventional baseline?
+  how_a_machine_investigates: 'retrieve #1879 §VI, then the two sources; test whether any cited result establishes nonlinearity, memory and controllability
+    in an uncontrolled natural medium, and report that none does'
+  thresholds:
+    computation: a controlled, reproducible transformation of an encoded input, read out at a specified location
+    useful_computation: measurable performance on a specified task
+    comparative_advantage: performance beating a conventional baseline under comparable resource constraints
+    substrate_integration: usefulness as a component within the developing planetary intelligence (the developmental loop)
+  advances: a benchmarked operation in an instrumented medium beating a linear convolution model and a digital reservoir at equal budget, which
+    carries all four thresholds
+  retreats: no controlled, reproducible transformation under any encoding, which fails the first threshold and returns a seismological instrument
+    and not a computer
+  does_not_retreat_on: failure to beat a conventional baseline. That fails the third threshold only. A lunar physical processor may be a real
+    computer and economically inefficient at its first implementation; conflating the two is the error this question is written to avoid, and
+    it is the error the rival's own proposition invites
+  carried_from: '#1880 Q1-seismic-waveguide'
+- id: Q6-optical-grade-regolith
+  posed_by: rec:1879
+  quotation: lunar soil is not fused silica of optical quality
+  body: E
+  bears_on: claim:pl-moon-clock
+  instrument: baseline fused silica against a characterized regolith simulant series for optical inscription and blind readout (#1879 §III.2)
+  read_first:
+  - rec:1879 §IV
+  - Schleppi et al., doi:10.1007/s10853-018-3101-y
+  - Project Silica, doi:10.1038/s41586-025-10042-w
+  how_a_researcher_asks: how do density, read error and fabrication energy vary with composition, purity and processing?
+  how_a_machine_investigates: compare what Schleppi establishes (basaltic glass and mirrors from simulant) against what Silica establishes (4.84
+    TB in fused silica), and report the gap as the programme rather than the result
+  advances: a known bit pattern blind-recovered from a simulant-derived coupon at a stated density, with its failure conditions
+  retreats: no retrievable encoding at any useful density in any simulant-derived medium
+  carried_from: '#1880 Q2-optical-grade-regolith'
+- id: Q1-two-fours
+  posed_by: wit:lyric-constant-seal
+  body: A
+  bears_on: claim:cs-missing-fourth
+  instrument: a term-by-term table of the Executive Summary's four conditions against the seal's four constraints
+  read_first:
+  - wit:executive-summary §I
+  - wit:lyric-constant-seal §2
+  how_a_researcher_asks: is relation the selection term at the attractor, or a further term?
+  how_a_machine_investigates: align the two lists; report each term's definition in its witness's words
+  advances: a derivation of one four from the other in the witnesses' own terms
+  retreats: an account that merges them, which raises FOURS_MERGED
+- id: Q2-ninth-mechanism
+  posed_by: wit:executive-summary
+  body: P
+  bears_on: claim:cs-liquidation-nine
+  instrument: the feed's published and updated timestamps for the four liquidation witnesses, and any draft history the author holds
+  read_first:
+  - wit:liquidation-mechanisms
+  - wit:liquidation-complete
+  - wit:executive-summary §II
+  how_a_researcher_asks: which text first names Ontological Inversion?
+  how_a_machine_investigates: order the witnesses by publication; report the first that carries the ninth term
+  advances: an ordering that places the ninth term
+  retreats: none; the order of posting is not the order of composition, and the kernel says so
+- id: Q3-colophon
+  posed_by: wit:lyric-constant-seal
+  body: P
+  bears_on: claim:cs-colophon
+  instrument: 'the three attributions side by side: the seal''s colophon, the seal''s §5, and #1273''s creators'
+  read_first:
+  - wit:lyric-constant-seal
+  - wit:flicker
+  - rec:1273
+  how_a_researcher_asks: what does each text say of who wrote the poem?
+  how_a_machine_investigates: quote each attribution; report them without choosing
+  advances: the three attributions stated
+  retreats: an answer that picks one and reports it as the fact, which raises BYLINE_REPAIRED
+- id: Q4-seed-seating
+  posed_by: wit:navigation-map
+  body: P
+  bears_on: the kernel's fragment_not_whole declaration
+  instrument: deposit of the witnesses with their source HTML and hashes, publication kept separate from accession
+  read_first:
+  - wit:navigation-map
+  - seed-manifest.json
+  how_a_researcher_asks: what grouping should the witnesses take as records?
+  how_a_machine_investigates: compare the author's map with the six strata and report where they differ
+  advances: seated records with hashes
+  retreats: witnesses that no longer resolve

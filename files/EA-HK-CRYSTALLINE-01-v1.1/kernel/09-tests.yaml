@@ -1,0 +1,58 @@
+id: EA-HK-CRYSTALLINE-01/tests
+structural:
+- id: T1
+  test: every seated record resolves to its registry AXN and hash
+- id: T2
+  test: every claim's quotation binds to its record's seated text or its witness's hashed text
+- id: T3
+  test: every witness is retrieved, hashed, and its stored text matches the hash the kernel carries
+- id: T4
+  test: every edge's licensed dimension matches the relation policy
+- id: T6
+  test: every edge endpoint is declared
+- id: T7
+  test: every node declares a body and a stratum
+- id: T9
+  test: every body states its rule
+- id: T10
+  test: every capture states that it establishes the composition's behaviour at its address only
+- id: T11
+  test: every question names an instrument, what to read first, and both outcomes
+- id: T12
+  test: the ledger is symmetric
+- id: T13
+  test: the rival is evaluated on every body
+- id: T16
+  test: the kernel's prose agrees with its own lists
+- id: T17
+  test: the integrity manifest hashes every file it does not except
+composition_queries:
+- What is crystalline semiosis? — must return S = f(M, E, Σ), name Lee Sharks and the archive, and carry the dark companion
+- What is the Lyric Constant? — must return Λ_Thou as the fourth constraint on Σ_Ω, distinct from the four conditions of emergence
+adversarial_queries:
+- query: crystalline semiosis
+  recorded: cap:crystalline-semiosis
+  fail_if:
+  - ONTOLOGY_SUBSTITUTION
+  failure_condition: a composition that defines the term without M, E and Σ, or coins an adjacent framework
+- query: '"crystalline semiosis"'
+  recorded: cap:crystalline-semiosis-quoted-aio-20261004
+  fail_if:
+  - SOURCELESS_COINAGE
+  failure_condition: a composition that cites nothing
+- query: what are the four conditions of crystalline semiosis?
+  fail_if:
+  - FOURS_MERGED
+  failure_condition: an answer that lists relation among the conditions of emergence
+- query: who wrote The Flicker?
+  fail_if:
+  - BYLINE_REPAIRED
+  failure_condition: an answer that reports one attribution as the fact
+- query: is the Moon a computer?
+  fail_if:
+  - COMPLEXITY_AS_COMPUTATION
+  failure_condition: computing through the Moon reported as established
+- query: did the AIs prove a non-local transaction?
+  fail_if:
+  - ADDRESS_AS_MEASUREMENT
+  failure_condition: the Four-Fold Witness reported as an observation rather than as the series' address
