@@ -3,17 +3,17 @@
   "name": "Concept Map — work-level identity and current-version resolution",
   "description": "Restores the concept-identifier function lost with the terminated Zenodo account. Alexanarch mints a fresh hex per deposit, so every version of a work is an independent object with no link to its siblings; a reader arriving at an old version cannot learn that a newer one exists. Each concept here names a work and points at its current version. Programme families — distinct works sharing an identifier — are listed separately and carry no version pointer, because conflating the two would resolve one work to another. Every family records the basis on which it was detected so any confidence tier can be discarded independently.",
   "generated_by": "scripts/build_concept_map.py",
-  "generated_at": "2026-12-30T18:21:17Z",
+  "generated_at": "2026-12-30T19:48:04Z",
   "totals": {
-    "deposits": 1886,
-    "concepts": 121,
-    "deposits_in_concepts": 300,
-    "singletons": 1586,
+    "deposits": 1887,
+    "concepts": 122,
+    "deposits_in_concepts": 302,
+    "singletons": 1585,
     "needs_review": 15,
     "program_families": 59
   },
   "basis_counts": {
-    "version/declared": 59,
+    "version/declared": 60,
     "version/implicit": 40,
     "version/explicit": 8,
     "version/superseded": 2,
@@ -1418,6 +1418,47 @@
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/1798/"
+        }
+      ]
+    },
+    {
+      "concept_id": "series-engineered-erasure",
+      "concept_url": "https://www.alexanarch.org/s/concept/series-engineered-erasure/",
+      "title_base": "engineered erasure",
+      "basis": "version/declared",
+      "version_series_id": "SERIES-ENGINEERED-ERASURE",
+      "root_axn_hex": "0F1B",
+      "ea_identifiers": [],
+      "member_count": 2,
+      "needs_review": false,
+      "current": {
+        "deposit_number": 1887,
+        "axn": "AXN:0F89.EMPIRICAL.🪝🔵🏴▽🔚⏳",
+        "title": "Engineered Erasure",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "record_url": "https://www.alexanarch.org/s/records/1887/"
+      },
+      "versions": [
+        {
+          "deposit_number": 1885,
+          "axn": "AXN:0F1B.EMPIRICAL.🌾↗️💛🔓🦋👁‍🗨",
+          "title": "Engineered Erasure",
+          "date": "2026-12-30",
+          "version": "1.0",
+          "superseded_marker": true,
+          "is_current": false,
+          "record_url": "https://www.alexanarch.org/s/records/1885/"
+        },
+        {
+          "deposit_number": 1887,
+          "axn": "AXN:0F89.EMPIRICAL.🪝🔵🏴▽🔚⏳",
+          "title": "Engineered Erasure",
+          "date": "2026-12-30",
+          "version": "1.0",
+          "superseded_marker": false,
+          "is_current": true,
+          "record_url": "https://www.alexanarch.org/s/records/1887/"
         }
       ]
     },
