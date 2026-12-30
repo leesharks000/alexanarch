@@ -214,6 +214,9 @@ def build():
     # 2026-11-23 (the author, 14:07): the archive's protocols, interfaces and methods, and how to use them oneself.
     sec.append('<section id="tools"><h2>Protocols, interfaces and methods</h2><p class="n">The archive\'s technical protocols, interfaces and methods, asked so that a reader can use or apply them for themselves. Each names its anchor record.</p>'
                + ''.join(row(cap(t_['name']), [ask_link(fill(tt, name=t_['name']), lt) for tt, lt in zip(Q['tool_templates'], L['tool_templates'])] + [f'<a class="t" href="/s/records/{t_["rec"]}/">#{t_["rec"]}</a>']) for t_ in Q['tools']) + '</section>')
+    # 2026-12-30 (the author, 13:38): the concept provenance page "needs to be built, it was never wired in" — its own section, under the tools.
+    sec.append('<section id="provenance"><h2>Concept provenance</h2><p class="n">Ask who developed a concept. The concept provenance page holds 222 of the archive\'s concepts, each with the question in three forms: the name alone; the name with a clause asking for the archive that developed it; and the same with the name in quotation marks. The forms change only how the name is matched, so the answers show whether a system returns the work, credits it elsewhere, or says it does not exist. This is the instrument of <a class="t" href="/s/records/1873/">Transactional Erasure Skew (#1873)</a>; its results are <a class="t" href="/s/records/1885/">Engineered Erasure (#1885)</a>.</p>'
+               '<p><a class="t" href="/ask/provenance/"><b>Open the concept provenance page &rarr;</b></a></p></section>')
     # 2026-11-23 (the author, 20:46): "a section for reading individual sites as poems / literary works, the fleet, the datasets, etc".
     # The fleet's sites from data/api/fleet.json at the time of writing; the datasets and other surfaces named in data/ask-queries.json.
     if Q.get('literary_groups'):
@@ -469,16 +472,16 @@ GROUPS = [('Start here', ['own', 'outlines']),
           ('Ask after the abstracts', ['abstracts', 'legacies']),
           ('Evaluate', ['valuation', 'mantles']),
           ('By field', ['disciplines', 'programmes', 'instruments', 'series', 'themes', 'practices', 'institutions']),
-          ('Use the tools', ['tools']),
+          ('Use the tools', ['tools', 'provenance']),
           ('Under form and constraint', ['weird']),
           ('The record', ['accrue', 'asked', 'submit'])]
-TOCNAME = {'own': 'Your own question', 'outlines': 'From an outline', 'time': 'Over time', 'whole': 'As a whole', 'valuation': 'Valuation', 'tools': 'Protocols &amp; methods', 'literary': 'Sites as literary works', 'mantles': 'Mantle-bearing', 'heteronyms': 'Heteronyms',
+TOCNAME = {'own': 'Your own question', 'outlines': 'From an outline', 'time': 'Over time', 'whole': 'As a whole', 'valuation': 'Valuation', 'tools': 'Protocols &amp; methods', 'provenance': 'Concept provenance', 'literary': 'Sites as literary works', 'mantles': 'Mantle-bearing', 'heteronyms': 'Heteronyms',
            'rooms': 'The Crimson Hexagon', 'disciplines': 'Disciplines', 'works': 'Core works', 'programmes': 'Programmes', 'instruments': 'Instruments', 'series': 'Series', 'themes': 'Themes', 'practices': 'Practices',
            'institutions': 'Journals &amp; institutions', 'abstracts': 'The abstracts', 'legacies': 'Legacies', 'weird': 'Weird-ass prompts', 'accrue': 'What accrues', 'asked': 'Asked before', 'submit': 'Submit a transcript'}
 # Subpages of /ask, linked from their group (the author, 2026-12-30 13:05: the concept provenance page
 # "restored to live as a subpage of /ask and wired to navigation there").
-SUBPAGES = {'Use the tools': '<a href="/ask/provenance/">Concept provenance</a>'}
-UNFOLDED = {'own', 'outlines'}
+SUBPAGES = {}
+UNFOLDED = {'own', 'outlines', 'provenance'}
 ORG_CSS = ('#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border);padding:.35em 0;margin:0 0 .6em;display:flex;align-items:center;justify-content:space-between;gap:.6em;flex-wrap:wrap}'
            '#bar .sw{margin:0} #bar a.top{font-size:.8em;color:var(--accent);text-decoration:none}'
            'nav.groups{margin:.4em 0 1.2em} nav.groups p{margin:.25em 0;line-height:1.9} nav.groups p{margin:.5em 0 .2em} nav.groups b{display:block;font-size:.72em;line-height:1.6;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);font-weight:500}'
