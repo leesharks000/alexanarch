@@ -475,6 +475,9 @@ GROUPS = [('Start here', ['own', 'outlines']),
 TOCNAME = {'own': 'Your own question', 'outlines': 'From an outline', 'time': 'Over time', 'whole': 'As a whole', 'valuation': 'Valuation', 'tools': 'Protocols &amp; methods', 'literary': 'Sites as literary works', 'mantles': 'Mantle-bearing', 'heteronyms': 'Heteronyms',
            'rooms': 'The Crimson Hexagon', 'disciplines': 'Disciplines', 'works': 'Core works', 'programmes': 'Programmes', 'instruments': 'Instruments', 'series': 'Series', 'themes': 'Themes', 'practices': 'Practices',
            'institutions': 'Journals &amp; institutions', 'abstracts': 'The abstracts', 'legacies': 'Legacies', 'weird': 'Weird-ass prompts', 'accrue': 'What accrues', 'asked': 'Asked before', 'submit': 'Submit a transcript'}
+# Subpages of /ask, linked from their group (the author, 2026-12-30 13:05: the concept provenance page
+# "restored to live as a subpage of /ask and wired to navigation there").
+SUBPAGES = {'Use the tools': '<a href="/ask/provenance/">Concept provenance</a>'}
 UNFOLDED = {'own', 'outlines'}
 ORG_CSS = ('#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border);padding:.35em 0;margin:0 0 .6em;display:flex;align-items:center;justify-content:space-between;gap:.6em;flex-wrap:wrap}'
            '#bar .sw{margin:0} #bar a.top{font-size:.8em;color:var(--accent);text-decoration:none}'
@@ -516,7 +519,7 @@ def organize(page):
             body.append(f'<section id="{k}">{inner}</section>' if k in UNFOLDED else fold(k, inner))
     page = page[:first] + '\n'.join(body) + page[last:]
     toc = '<nav class="groups" aria-label="Sections">' + ''.join(
-        f'<p><b>{g}</b>' + ''.join(f'<a href="#{k}">{TOCNAME[k]}</a>' for k in ids) + '</p>' for g, ids in GROUPS) + '</nav>'
+        f'<p><b>{g}</b>' + ''.join(f'<a href="#{k}">{TOCNAME[k]}</a>' for k in ids) + SUBPAGES.get(g, '') + '</p>' for g, ids in GROUPS) + '</nav>'
     page, n = _re.subn(r'<p class="toc">.*?</p>', lambda m: toc, page, count=1, flags=_re.S); assert n == 1
     page = page.replace('<div class="roll rtop"', '<div id="bar"><span class="bh"></span><a class="top" href="#">Top</a></div>\n<div class="roll rtop"', 1)
     page = page.replace('</style>', ORG_CSS + '</style>', 1)
