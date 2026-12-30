@@ -11,6 +11,6 @@ Until this date the batch was held privately (see README.md, written while it wa
 - `preregistrations/confirmatory-runsheet-20261230.json`, `CODING-RUBRIC-v1.md`, `confirmatory-coding-v1.json`, `covariates-v1.json`, `nesting-check-20261228.json` — the run sheet, rubric, coding and covariates.
 - `ENGINEERED-ERASURE-CAPTURE-REPORT.md` — the supplementary document to the deposit: the full registration-form report, with Addendum 3 to the registration (§10).
 
-PC-086 (conditioned, Google, 27 December) is released verbatim at the editor-aperture's ruling of 27 December 13:40.
+A third party's name is removed from seven files at the editor-aperture's ruling (30 December, 13:05). The removal is listed in REDACTIONS.md, with each file's hash as released; MANIFEST.json keeps the hash each file had when it was received.
 
-The `-DRAFT` files are released under the names they had when held. Nothing in the batch was edited for release.
+The `-DRAFT` files are released under the names they had when held. Apart from that removal, nothing in the batch was edited for release.

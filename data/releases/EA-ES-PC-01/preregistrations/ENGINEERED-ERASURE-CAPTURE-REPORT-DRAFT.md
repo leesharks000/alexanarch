@@ -161,7 +161,7 @@ Nobel Glas, Dr. Orin Trace & Rex Fraction · editor-aperture Lee Sharks. Results
 
 9.2. **Deposited.** The registration (#1873, AXN:0F03) and Addendum 2 (#1884, AXN:0F1A), whose deposit note gives the draft's hash; the draft is in the release for checking.
 
-9.3. **Open.** A second coder over the 78 grades. PC-086 is released verbatim at the editor-aperture's ruling.
+9.3. **Open.** A second coder over the 78 grades. A third party's name is removed from seven files at release (REDACTIONS.md).
 
 
 ## 10. Addendum 3 to the registration: the reader term
