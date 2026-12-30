@@ -3,17 +3,17 @@
   "name": "Concept Map — work-level identity and current-version resolution",
   "description": "Restores the concept-identifier function lost with the terminated Zenodo account. Alexanarch mints a fresh hex per deposit, so every version of a work is an independent object with no link to its siblings; a reader arriving at an old version cannot learn that a newer one exists. Each concept here names a work and points at its current version. Programme families — distinct works sharing an identifier — are listed separately and carry no version pointer, because conflating the two would resolve one work to another. Every family records the basis on which it was detected so any confidence tier can be discarded independently.",
   "generated_by": "scripts/build_concept_map.py",
-  "generated_at": "2026-12-30T19:48:04Z",
+  "generated_at": "2026-12-30T20:49:44Z",
   "totals": {
-    "deposits": 1887,
-    "concepts": 122,
-    "deposits_in_concepts": 302,
-    "singletons": 1585,
+    "deposits": 1888,
+    "concepts": 123,
+    "deposits_in_concepts": 304,
+    "singletons": 1584,
     "needs_review": 15,
     "program_families": 59
   },
   "basis_counts": {
-    "version/declared": 60,
+    "version/declared": 61,
     "version/implicit": 40,
     "version/explicit": 8,
     "version/superseded": 2,
@@ -1436,7 +1436,7 @@
         "axn": "AXN:0F89.EMPIRICAL.🪝🔵🏴▽🔚⏳",
         "title": "Engineered Erasure",
         "date": "2026-12-30",
-        "version": "1.0",
+        "version": "1.1",
         "record_url": "https://www.alexanarch.org/s/records/1887/"
       },
       "versions": [
@@ -1455,7 +1455,7 @@
           "axn": "AXN:0F89.EMPIRICAL.🪝🔵🏴▽🔚⏳",
           "title": "Engineered Erasure",
           "date": "2026-12-30",
-          "version": "1.0",
+          "version": "1.1",
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/1887/"
@@ -1643,6 +1643,49 @@
           "superseded_marker": false,
           "is_current": true,
           "record_url": "https://www.alexanarch.org/s/records/1405/"
+        }
+      ]
+    },
+    {
+      "concept_id": "series-i-want-to-turn-the-moon-into-a-computer-ea-lunar-comp",
+      "concept_url": "https://www.alexanarch.org/s/concept/series-i-want-to-turn-the-moon-into-a-computer-ea-lunar-comp/",
+      "title_base": "i want to turn the moon into a computer",
+      "basis": "version/declared",
+      "version_series_id": "SERIES-I-WANT-TO-TURN-THE-MOON-INTO-A-COMPUTER-EA-LUNAR-COMPUTE-01-V1-1",
+      "root_axn_hex": "0F12",
+      "ea_identifiers": [
+        "EA-LUNAR-COMPUTE-01"
+      ],
+      "member_count": 2,
+      "needs_review": false,
+      "current": {
+        "deposit_number": 1888,
+        "axn": "AXN:0F8A.GENERATIVE.🪧🔼🌑♊📦🜁",
+        "title": "I Want to Turn the Moon into a Computer (EA-LUNAR-COMPUTE-01 v1.1)",
+        "date": "2026-12-30",
+        "version": "1.1",
+        "record_url": "https://www.alexanarch.org/s/records/1888/"
+      },
+      "versions": [
+        {
+          "deposit_number": 1879,
+          "axn": "AXN:0F12.GENERATIVE.🛡️🫶♅☽▲🪝",
+          "title": "I Want to Turn the Moon into a Computer (EA-LUNAR-COMPUTE-01 v1.0)",
+          "date": "2026-12-29",
+          "version": "1.0",
+          "superseded_marker": true,
+          "is_current": false,
+          "record_url": "https://www.alexanarch.org/s/records/1879/"
+        },
+        {
+          "deposit_number": 1888,
+          "axn": "AXN:0F8A.GENERATIVE.🪧🔼🌑♊📦🜁",
+          "title": "I Want to Turn the Moon into a Computer (EA-LUNAR-COMPUTE-01 v1.1)",
+          "date": "2026-12-30",
+          "version": "1.1",
+          "superseded_marker": false,
+          "is_current": true,
+          "record_url": "https://www.alexanarch.org/s/records/1888/"
         }
       ]
     },
