@@ -160,7 +160,7 @@ def esc_xml(s):
 
 BROWSE_HEADER = """<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Browse — Alexanarch ({total} deposits)</title>
-<meta name="description" content="Complete registry of {total} deposits in the Alexanarch self-governing library.">
+<meta name="description" content="Complete registry of {total} deposits in Alexanarch. A library for what the world has not yet learned to read.">
 <script type="application/ld+json">{jsonld}</script>
 <style>@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap");:root{{--bg:#fafafa;--fg:#1a1a1a;--accent:#1a3a5c;--teal:#0a7c6a;--border:#e0e0e0;--sans:"IBM Plex Sans",sans-serif;--mono:"IBM Plex Mono",monospace}}*{{margin:0;padding:0;box-sizing:border-box}}body{{font-family:var(--sans);background:var(--bg);color:var(--fg);line-height:1.6;font-size:15px}}.wrap{{max-width:720px;margin:0 auto;padding:60px 24px}}a:hover{{background:#f8f8ff}}.nav{{display:flex;gap:12px;margin-bottom:20px;font-size:.85em;overflow-x:auto;white-space:nowrap}}.nav a{{color:#777;font-weight:500;text-decoration:none}}.nav a:hover{{color:var(--accent);background:none}}.footer{{margin-top:40px;padding-top:12px;border-top:1px solid var(--border);font-size:.75em;color:#777}}</style>
 </head><body><div class="wrap">
@@ -208,7 +208,7 @@ def regenerate_browse(reg, dry_run=False):
         "@type": "DataCatalog",
         "@id": "https://www.alexanarch.org/s/browse/",
         "name": "Alexanarch — Complete Deposit Registry",
-        "description": f"Self-governing library for machine-mediated scholarship. {total} deposits with content-derived AXN identifiers.",
+        "description": f"A library for what the world has not yet learned to read. A self-governing library for bleeding-edge research and forbidden art the censors will not print. {total} deposits with content-derived AXN identifiers.",
         "url": "https://www.alexanarch.org/s/browse/",
         "creator": {
             "@type": "Person",
@@ -668,7 +668,7 @@ def regenerate_feed(reg, dry_run=False):
         '<?xml version="1.0" encoding="utf-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom">',
         '  <title>Alexanarch — recent deposits</title>',
-        '  <subtitle>The self-governing library for machine-mediated scholarship. '
+        '  <subtitle>A library for what the world has not yet learned to read. A self-governing library for bleeding-edge research and forbidden art the censors will not print. '
         'Content-derived AXN identifiers; every deposit auditable.</subtitle>',
         '  <link href="https://www.alexanarch.org/feed.xml" rel="self" type="application/atom+xml"/>',
         '  <link href="https://www.alexanarch.org/" rel="alternate" type="text/html"/>',
