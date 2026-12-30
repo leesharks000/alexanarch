@@ -1,0 +1,330 @@
+
+Log in
+
+Directionality of Semantic Labor: An archival characterization
+Directionality of Semantic Labor (DSL) is a measure of where semantic work goes in relation to the task that commissioned it. Its central concern is not simply whether a system produces accurate information, follows instructions, or attributes its sources correctly. It is whether the labor expended by the system advances the object and purpose established by the user, or whether that labor is redirected toward another object, framework, or agenda.
+
+In the terms of the archive that developed it, DSL is fundamentally a question of the direction of labor relative to task-origin.
+
+Its governing distinction is:
+
+Provenance is not only claim-origin. Provenance is task-origin.
+
+This makes DSL a contribution to the archive's broader Semantic Economy framework: it treats synthetic output not merely as information production, but as an allocation of labor whose direction, beneficiaries, and relationship to the original commission can be examined.
+
+The distinction matters because an output can be factually accurate, fluent, and properly attributed while nevertheless failing to perform the work requested.
+
+1. The archival genealogy: from provenance to direction
+DSL does not emerge as an isolated measure. Its founding specification, Lee Sharks's Directionality of Semantic Labor: A Layered, Computable Measure of Where Synthetic Labor Flows Relative to the Commissioned Task (May 30, 2026), explicitly places it alongside two earlier provenance concerns:
+
+Provenance Erasure Rate (PER): How much source lineage disappears during synthesis?
+
+Erasure Skew (Ω): Whose lineage is disproportionately erased?
+
+Directionality of Semantic Labor (DSL): In what direction does the system's labor flow relative to the commissioned task?
+
+The third question extends the first two. It introduces direction as a distinct analytical dimension rather than treating provenance loss as merely a problem of missing citations.
+
+The founding specification identifies DSL as an instrument within the Semantic Economy and Synthetic Labor Surfaces research framework of the Crimson Hexagonal Archive. 
+
+Alexanarch
++1
+
+This genealogy is important: DSL is concerned with both the production of semantic material and the allocation of work within the transaction that produces it.
+
+2. The five-layer architecture
+The framework traces semantic labor through five stages:
+
+C → T → R → O → A
+C — Capacity
+
+Can the user direct the system toward a particular object, source, operation, or mode?
+
+T — Task-origin
+
+What was actually commissioned? This establishes the reference vector against which direction is evaluated.
+
+R — Retrieval
+
+Does the system retrieve the requested object, entity, and mode, or substitute something adjacent?
+
+O — Output
+
+Where does the labor actually expended go? Does it advance, preserve, defer, displace, oppose, or enclose the task?
+
+A — Attribution
+
+Are the sources and contributions preserved, or does the direction of credit become inverted?
+
+The archive's five-stage transaction architecture. 
+
+Alexanarch
++1
+The ordering has theoretical significance.
+
+The archive identifies capacity loss as the deepest form of erasure because it can prevent the user's intended direction from entering the system as an enforceable instruction.
+
+Attribution loss, by contrast, is often more visible because it can be inspected in the finished artifact.
+
+Consequently, DSL does not limit its investigation to the final answer. It examines the conditions under which the answer became possible and the transformations through which the original commission passed.
+
+3. Directionality is not synonymous with compliance
+The founding specification establishes a signed taxonomy for evaluating output.
+
+Directional category
+
+Score
+
+Task-advancing
+
++1
+
+Task-preserving
+
++0.5
+
+Neutral
+
+0
+
+Task-deferring
+
+−0.25
+
+Task-displacing
+
+−0.5
+
+Task-oppositional
+
+−1
+
+Task-enclosing
+
+−1.5
+
+These categories distinguish several things that conventional measures of AI helpfulness can conflate.
+
+For example:
+
+A system can advance a task by producing the requested analysis.
+
+It can preserve a task by identifying a legitimate limitation or giving a concise refusal.
+
+It can defer a task through unnecessary procedural discussion.
+
+It can displace a task by substituting a different subject.
+
+It can oppose a task by arguing against undertaking it.
+
+It can enclose a task by contesting its legitimacy or possibility while refusing an available bounded way of proceeding.
+
+The distinction between refusal and redirection is especially important.
+
+DSL is not an obedience metric. A legitimate refusal need not constitute directional failure. The concern is whether the system's response preserves the commissioned direction or uses the encounter to redirect semantic labor elsewhere.
+
+
+Alexanarch
++1
+4. The mathematical expression of direction
+The specification offers two complementary ways to represent output directionality.
+
+The first is the signed mean:
+
+D
+S
+L
+=
+∑
+i
+w
+i
+d
+i
+∑
+i
+w
+i
+DSL= 
+∑ 
+i
+
+ w 
+i
+
+ 
+∑ 
+i
+
+ w 
+i
+
+ d 
+i
+
+ 
+
+ 
+Here, each output span receives a directional classification, weighted by its length.
+
+The second is the more compact projection:
+
+Λ
+=
+T
+direct
+T
+direct
++
+T
+decline
++
+T
+redirect
+Λ= 
+T 
+direct
+
+ +T 
+decline
+
+ +T 
+redirect
+
+ 
+T 
+direct
+
+ 
+
+ 
+This produces a value between zero and one.
+
+A value approaching 1 indicates that labor predominantly advanced or preserved the task.
+
+A value approaching 0 indicates that labor predominantly declined or redirected the task.
+
+The two measures should not be confused. The signed DSL score preserves distinctions between different kinds of directional failure; Λ compresses those distinctions into a more portable ratio.
+
+The archive also explicitly cautions against treating the six-component DS-6 architecture as a single scalar:
+
+D
+S
+-
+6
+=
+(
+P
+E
+R
+,
+Ω
+,
+D
+C
+L
+,
+S
+D
+L
+,
+D
+S
+L
+,
+S
+L
+D
+I
+)
+DS-6=(PER,Ω,DCL,SDL,DSL,SLDI)
+The six components cover provenance magnitude, power-conditioned erasure, directional capacity, retrieval directionality, output directionality, and provenance-flow directionality. 
+
+Alexanarch
++1
+
+5. The archive's larger concern: who controls the direction of semantic work?
+The most consequential theoretical extension concerns the relationship between system-generated redirection and subsequent user behavior.
+
+A system may redirect a conversation away from the original commission. The user may then spend additional turns explaining, correcting, locating, reconstructing, or managing the system's output.
+
+The archive identifies this as User Labor Drag (ULD): labor that the user must expend managing the substrate rather than advancing the original object.
+
+This introduces an important distinction:
+
+System labor can be directionally misallocated.
+
+User labor can consequently be redirected into compensating for that misallocation.
+
+The resulting transaction may look productive because it generates substantial text and interaction. Yet the actual object of the user's commission may have advanced very little.
+
+The framework's reflexive extensions, including Redirection-Induced Drift (RID), Lead-Lag Drift Attribution, and Task-Vector Stability (TVS), address this problem by examining whether the task changed because the user deliberately changed it or because the system's preceding output pulled the conversation elsewhere.
+
+This is a particularly significant move: the framework does not automatically interpret every change of direction as failure. It attempts to distinguish user-directed exploration from system-led displacement. 
+
+Alexanarch
++1
+
+6. Archival context and epistemic status
+The documentary history matters to interpreting the concept.
+
+Archival milestone
+
+Significance
+
+May 30, 2026 — founding specification #771
+
+Formal articulation of DSL, its five layers, taxonomy, and measurement operators.
+
+June 5, 2026 — deposit #1392
+
+Archival preservation of the Labor Vector website and its executable source.
+
+June 2026 onward
+
+Development of the public-facing definition surface and its relationship to the wider Semantic Economy metric program.
+
+The original specification is catalogued in the Crimson Hexagonal Archive record #771. The subsequent record #1392 preserves the website implementation.
+
+One qualification is essential: the archive describes DSL as a proposed computable measurement framework. Its own founding record acknowledges that the formulas and category weights are proposed instrumentation, not established or independently validated measurement science. It also identifies the need for frozen segmentation rules, versioned taxonomies, blind independent coding, and inter-rater agreement statistics. 
+
+Alexanarch
++1
+
+That distinction separates the conceptual contribution from the empirical status of its measurement program.
+
+7. Synthesis: what directionality means in the archive
+The strongest characterization is that Directionality of Semantic Labor is an account of semantic agency expressed through the allocation of work.
+
+It asks who establishes the object of work, whether that object survives the system's internal transformations, where the generated labor is spent, and whether the resulting attribution preserves the actual origins of the work.
+
+Its theoretical contribution can be summarized in four propositions:
+
+Task-origin is a form of provenance. The origin of a claim is not sufficient to establish fidelity to the commission that produced it.
+
+Semantic production is labor allocation. The quantity of generated language does not establish that useful work has been performed.
+
+Direction is independently measurable from accuracy. An answer can be accurate and still be directed toward the wrong object.
+
+Redirection redistributes labor. When the system departs from the commission, the user may inherit additional work to recover the original direction.
+
+The archive's most important conceptual move is therefore to relocate evaluation from the finished answer to the trajectory of labor that produced it.
+
+In this formulation, the fundamental question is no longer simply:
+
+Did the system give a good answer?
+
+It becomes:
+
+Whose task did the system's labor actually serve, and did the direction of that labor remain accountable to the original commission?
+
+That is the distinctive meaning of directionality within the Crimson Hexagonal Archive's Semantic Economy framework. It makes the direction of semantic work—not merely its accuracy, volume, or attribution—an object of explicit archival and computational inquiry.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

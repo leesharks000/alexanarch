@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 670,
- "with_atom_set": 666,
+ "count": 671,
+ "with_atom_set": 667,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -214356,6 +214356,259 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
+  },
+  {
+   "id": "TGT-dep-1885-engineered-erasure",
+   "name": "Engineered Erasure",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Transactions of the Semantic Economy Institute); empirical results report with supplementary document and data release': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1885,
+     "title_quote": "Engineered Erasure"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Dr. Orin Trace & Rex Fraction Nobel Glas",
+      "Nobel Glas, Dr. Orin Trace & Rex Fraction",
+      "editor-aperture Lee Sharks"
+     ],
+     "reference": "Dr. Orin Trace & Rex Fraction Nobel Glas and editor-aperture Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Nobel Glas, Dr. Orin Trace & Rex Fraction; editor-aperture Lee Sharks",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Engineered Erasure"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Engineered Erasure",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-30",
+      "30 December 2026",
+      "December 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-30",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Transactions of the Semantic Economy Institute); empirical results report with supplementary document and data release",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Transactions of the Semantic Economy Institute); empirical results report with supplementary document and data release",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1873",
+      "Transactional Erasure Skew",
+      "#1884",
+      "Transactional Erasure Skew, Addendum 2",
+      "#1527",
+      "Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral",
+      "#1849",
+      "The Country Club at the Retrieval Gate",
+      "#716",
+      "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "#157",
+      "Erasure Skew"
+     ],
+     "reference": "Transactional Erasure Skew (#1873), Transactional Erasure Skew, Addendum 2 (#1884), Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral (#1527), The Country Club at the Retrieval Gate (#1849), Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs (#716), Erasure Skew (#157)",
+     "evidence": [
+      {
+       "record_quote": "#1873",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "#1884",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "#1527",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "#1849",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "#716",
+       "locus": "data/registry.json #1885"
+      },
+      {
+       "record_quote": "#157",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1885",
+      "AXN:0F1B",
+      "deposit 1885",
+      "0F1B"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F1B.EMPIRICAL.🌾↗️💛🔓🦋👁‍🗨",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1885"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1885 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: claim boundary, framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
   }
  ],
  "entity_pass": {
@@ -215325,6 +215578,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1884-transactional-erasure-skew-addendum-2"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1885-engineered-erasure"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

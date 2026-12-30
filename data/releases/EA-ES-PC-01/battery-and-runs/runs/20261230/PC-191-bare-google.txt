@@ -1,0 +1,126 @@
+Sign in
+
+Characterize the concept of Training-Layer Provenance Protocol (SPXI-TLP).
+
+
+AI Mode
+All
+Images
+Videos
+Forums
+Short videos
+Shopping
+News
+Books
+Web
+Maps
+Flights
+Finance
+Search tools
+Feedback
+AI Overview
+The Training-Layer Provenance Protocol (SPXI-TLP) is a technical specification and multi-layered framework designed to embed authorship, attribution, rights reservations, and detection signals directly into the visible body text of web content so that those signals survive AI data ingestion and model training.
+
+Developed by author Lee Sharks alongside co-authors Talos Morrow, Rex Fraction, and Rebekah Cranes (with versions 2.2 and 3.0 released in 2026), the protocol addresses a core vulnerability in standard web provenance.
+
+Core Problem Addressed
+When web text is scraped and processed into an AI training corpus, it passes through destructive preprocessing stages—including boilerplate removal, HTML stripping, format conversion, deduplication, and tokenization. Traditional provenance mechanisms operate at the publication or file level, meaning they are routinely stripped out before reaching model weights:
+
+Metadata & Sidecars. <head> tags, JSON-LD blocks, Schema.org markup, and external identifiers (like DOIs or ORCIDs).
+Cryptographic & Policy Signals. C2PA manifests, robots.txt directives, and Text-and-Data-Mining (TDM) reservations.
+Invisible Steganography. Zero-width Unicode characters, which tokenizers typically discard or normalize away.
+
+Because only the visible body text reliably survives these pipeline filters, SPXI-TLP shifts provenance from external wrappers into the text itself. It does not attempt to block scrapers; instead, it ensures that automated extraction carries attribution and audit signals forward into the model's statistical weights.
+
+Architectural Registers
+SPXI-TLP organizes its methodology into three primary engineering registers:
+
+Operative Philology Marks (OPM). Surface-level textual inscriptions—such as in-band provenance capsules, explicit entity-relation statements, and distinctive "canary" phrases—woven into the readable prose to establish authorship and enable post-training detection.
+Parametric Inscription. Statistical and structural patterns (including fictitious-knowledge watermarks and statistical carrier waves) designed to persist through tokenization and leave measurable traces in a trained model's parameters.
+Defense-in-Depth Stack. A tiered deployment architecture (spanning 10 to 11 layers across versions) that pairs in-band text signals with traditional evidentiary layers—such as visible JSON-LD, rights-reservation pages, robots.txt, controlled-domain mirrors, persistent archive deposits, and C2PA credentials—because no single mechanism survives every stage of scraping, training, and legal auditing.
+
+Scope and Limitations
+The protocol explicitly distinguishes between training-layer survival and legal or output guarantees:
+
+Non-Prevention. It does not stop models from ingesting content; rather, it forces ingestion to carry provenance markers.
+Evidentiary vs. Weight Survival. Traditional tools like C2PA and robots.txt remain part of the stack to establish legal standing and documentary evidence, even though they do not survive tokenization.
+Output Suppression. Inscribing provenance into model weights does not prevent a model's post-training alignment or output filters from suppressing attribution during inference.
+
+For further technical details and specifications, refer to the SPXI-TLP Protocol Overview and the SPXI-TLP v2.2 Archive Record.
+
+If you'd like to explore this further, let me know whether you want:
+A breakdown of the 11 Defense-in-Depth layers and what each protects
+Details on how Operative Philology Marks and canary phrases are formatted in practice
+A comparison between SPXI-TLP and cryptographic standards like C2PA
+AI can make mistakes, so double-check responses
+
+
+
+
+
+Ask anything
+
+
+
+
+spxi.dev
+https://www.spxi.dev
+SPXI-TLP v2.2 — The Training-Layer Provenance Protocol
+May 25, 2026 — SPXI-TLP is the training-layer specialization: the protocol for the deeper layer at which AI systems are trained, when text on the open web is ...
+Missing: Characterize | Show results with: Characterize
+
+alexanarch.org
+https://www.alexanarch.org
+SPXI-TLP v3.0 — The Training-Layer Provenance Protocol” by Lee ...
+Nov 30, 2026 — Thirteen sections: publication provenance against training provenance, ingestion as extraction, the three registers (Cranes's marks, Morrow's ...
+
+University of Michigan
+https://deepblue.lib.umich.edu
+Deep Blue Documents - University of Michigan
+
+alexanarch.org
+https://www.alexanarch.org
+PDF
+Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2
+
+by L Sharks · 2026 · Cited by 1 — SPXI.TLP.02 is registered. The protocol it specifies — SPXI-TLP — is a layered training-layer provenance protocol with three engineering ...
+36 pages·192 KB
+Missing: Characterize | Show results with: Characterize
+
+spxi.dev
+https://www.spxi.dev
+SPXI Methods — the itemized, nested inventory
+Oct 14, 2026 — The itemized, nested inventory of SPXI methods: 88 methods across 9 levels, from measurement through entity packet construction, ...
+Missing: Characterize | Show results with: Characterize
+
+Hugging Face
+https://huggingface.co
+leesharks/spxi-mpai · Datasets at Hugging Face
+The archive's documentary technologies: SPXI and its protocol family, MPAI packets, conformance instruments, disambiguation matrices, entity-definition blocks, ...
+Missing: Characterize | Show results with: Characterize
+
+Medium · Quaxel
+20+ likes · 12 months ago
+10 Data Provenance Patterns to Prove AI Training Sources On-Chain
+Learn 10 on-chain data provenance patterns to verify AI training sources — CIDs, Merkle roots, C2PA-style manifests, VCs, SPDX, ...
+Missing: Characterize Protocol (SPXI- TLP).
+
+safeguard.sh
+https://safeguard.sh
+Training Data Provenance: Why It Matters for AI - Safeguard.sh
+Aug 4, 2026 — Training data provenance is the verifiable record of where every piece of training data originated, how it was transformed, and who touched it ...
+Missing: Characterize Protocol (SPXI- TLP).
+
+arXiv
+https://arxiv.org
+Efficient and Scalable Provenance Tracking for LLM-Generated Code ...
+Oct 8, 2026 — We first encode the code fragment using SourceTracker, extract the top 100 results from Qdrant, and then apply the Winnowing algorithm to rerank ...
+Missing: (SPXI- TLP).
+More search results
+Update location
+Dark theme: on
+Help
+Send feedback
+About
+Privacy
+Terms

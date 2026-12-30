@@ -1,0 +1,140 @@
+Sign in
+
+Characterize the hexagonal licensing protocol.
+
+
+AI Mode
+All
+Images
+Shopping
+Videos
+Forums
+Short videos
+News
+Web
+Books
+Maps
+Flights
+Finance
+Search tools
+Feedback
+AI Overview
+There is no single, standardized "hexagonal licensing protocol" in computer science or law. Depending on your context, this phrase almost always refers to one of three distinct concepts:
+1. Hexagon AB Software Licensing Protocols
+If you are referring to Hexagon AB (the global sensor, software, and autonomous solutions company), their software licensing relies on centralized entitlement management and cloud-based or network-hosted license servers:
+
+Hexagon License Manager (HLM) & Client License Manager (CLM). Software-based licensing tools that replace older physical HASP USB dongles. They verify permissions using an Entitlement ID (EID) over an internet connection.
+
+
+Hexagon Nexus
+ 
++2
+Intergraph Smart Licensing (ISL). Used for plant design and engineering suites (such as CADWorx and Smart 3D), ISL acts as a cloud-hosted license server. It allows administrators to manage concurrent seats and set time limits on offline license checkouts.
+
+
+openit.com
+License Metrics. Across divisions (like Manufacturing Intelligence and Geosystems), protocols enforce permissions via Node-Locked (tied to one machine), Floating/Network (concurrent seats checked out from a local or wide-area server), Named-User (cloud subscriptions), or Token-Based models (like MSC One, which consumes feature tokens upon login).
+
+
+wiki.licenseware.io
+ 
++1
+2. Licensing Patterns in Hexagonal Architecture
+In software engineering, Hexagonal Architecture (also known as the Ports and Adapters pattern) isolates core business logic from external dependencies. If you are designing a licensing system using this pattern:
+
+
+YouTube
+·Alex Hyett
+ 
++1
+Core Domain. Contains pure business rules regarding entitlements, feature flags, seat limits, and expiration dates, completely agnostic to how the license is verified.
+Driven (Secondary) Ports & Adapters. Define interfaces for checking license validity. The core calls a generic LicenseValidator port, while external adapters implement the actual protocol—such as querying a remote SaaS API, validating a local cryptographic key file, or checking a hardware dongle.
+
+
+YouTube
+·Marco Lenzo
+ 
++1
+3. UK "Hex" Vehicle Registration Plates
+In automotive contexts (primarily in the UK), "hex licensing" can refer to the legal regulations governing hexagonal number plates:
+
+
+Driven Digits
+ 
++1
+Design & Legality. Shortened plates with angled, six-sided edges are road-legal in the UK provided they adhere to strict BS AU 145e standards regarding character font, spacing, and reflective margins.
+Verification Protocol. To legally obtain one, a registered supplier must verify the buyer's identity (e.g., passport or driving licence) and proof of entitlement to the registration number (e.g., a V5C logbook).
+
+
+JDM Plates
+ 
++1
+Could you clarify which domain you are working in so I can provide more specific details?
+Hexagon AB enterprise software (e.g., PC-DMIS, Intergraph, or Leica setup and troubleshooting)
+Software engineering (implementing licensing within a Ports and Adapters architecture)
+Another technical or legal standard
+
+
+
+
+
+Ask anything
+
+
+
+
+Hexagon Nexus
+https://nexus.hexagon.com
+CLM Licensing Procedure QuickStart Guide
+Apr 30, 2026 — The Hexagon CLM Licensing tools are installed with the Hexagon software product (PC-DMIS, DataPage+, and so on) which creates desktop shortcuts ...
+
+wiki.licenseware.io
+https://wiki.licenseware.io
+Hexagon licensing
+Oct 2, 2026 — Hexagon licenses through many group companies, and the licensor is often the entity named in the installer or order. Catalog rows cite hexagon.
+
+Thales
+https://cpl.thalesgroup.com
+Hexagon Streamlines Software Licensing with Thales Sentinel - Case Study
+Discover how Hexagon AICON ETALON streamlined software deployments, improved security, and boosted efficiency using Thales Sentinel licensing solutions.
+
+openit.com
+https://openit.com
+Hexagon ISL Cloud License Server - OpenIT
+Hexagon PPM's Intergraph Smart Licensing (ISL), launched in 2020, replaces both HASP hardware locks and SmartPlant License Manager (SPLM) with 100% backward ...
+support.hexagonsafetyinfrastructure.com
+https://support.hexagonsafetyinfrastructure.com
+Reprise Failover Licensing - Support
+Oct 4, 2016 — To request a Reprise failover license, send an email to license@hexagonsi.com with Reprise Failover License Request in the email subject ...
+files.ms.hexagonmi.com
+https://files.ms.hexagonmi.com
+PDF
+Hexagon Metrology/Wilcox license server setup instructions 1. Install the CLM ...
+
+This application allows you to view the licenses that are currently installed in trusted storage, as well as install new licenses using an entitlement number.
+7 pages·559 KB
+Appalachian State University
+https://geo.appstate.edu
+PDF
+Page 1 of 10 Quick Start to Licensing Geospatial 2013 & higher Products
+
+Intergraph Corporation has elected to do business as: “Hexagon Safety & Infrastructure,” in certain public safety, utility, communications, transportation, and ...
+10 pages·728 KB
+winprotocoldoc.z19.web.core.windows.net
+https://winprotocoldoc.z19.web.core.windows.net
+DOC
+[MS-RDPELE]-170601.docx - Microsoft .NET
+The licensing protocol sequence is started by the server during the Remote Desktop Protocol (RDP) standard connection sequence after receiving the Client Info ...
+
+Wikipedia
+https://en.wikipedia.org
+Hexagonal architecture
+It aims at creating loosely coupled application components that can be easily connected to their software environment by means of ports and adapters. This makes ...
+More search results
+Update location
+Dark theme: on
+Help
+Send feedback
+About
+Privacy
+Terms
