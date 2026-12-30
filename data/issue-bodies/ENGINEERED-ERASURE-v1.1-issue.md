@@ -44,7 +44,7 @@ Engineered Erasure, Transactional Erasure Skew, AI Overview, ontology substituti
 
 ### Version
 
-v1.0
+v1.1
 
 ### Body
 
