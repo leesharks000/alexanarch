@@ -305,7 +305,7 @@ def build():
             ab_rows += row(cap(nm), [ask_link(fill(t, name=nm), lt) for t, lt in zip(Q['abstract_templates'], L['abstract_templates'])]).replace('</span><span class="bs">', extra + '</span><span class="bs">', 1)
         sec.append('<section id="abstracts"><h2>The abstracts: truth, justice, beauty, piety</h2><p class="n">The Socratic questions asked of the corpus as a whole, each in several forms: what the corpus says about it, in what ways the corpus is a practice of it, in what ways it bears witness to it, and what it is as the corpus understands it, with where the corpus falls short. The Greek and the dialogue that asks the question are given beside each; they do not enter the query.</p>' + ab_rows + '</section>')
     if Q.get('legacies'):
-        lg_rows = ''.join(row(cap(n), [ask_link(fill(t, name=n), lt) for t, lt in zip(Q['legacy_templates'], L['legacy_templates'])]) for n in Q['legacies'])
+        lg_rows = ''.join(row(cap(n), [ask_link(fill(t, name=n, cname=Q.get('legacy_compositional_names', {}).get(n, n)), lt) for t, lt in zip(Q['legacy_templates'], L['legacy_templates'])]) for n in Q['legacies'])
         sec.append('<section id="legacies"><h2>Legacies</h2><p class="n">How the corpus carries, advances or contests the legacy of a figure it works on, and what it receives from them.</p>' + lg_rows + '</section>')
     PERTURB = ('<div class="roll pert" hidden><button type="button" class="rb" data-roll="perturb">Perturb a query from this section</button>'
                '<p class="rq"></p><a class="q b ra" hidden target="_blank" rel="noopener" href="#">Ask ChatGPT</a></div>')
