@@ -1,0 +1,81 @@
+{
+ "row": "provenance-erasure-rate",
+ "address": "Characterize the Provenance Erasure Rate.",
+ "entity": "The Provenance Erasure Rate (PER), the archive's compression-survival metric for attribution loss in AI-composed outputs: specified at #250 §C2 (2026-01-06) as PER = Uᵤ / Uₜ, re-formalized at claim grain at #716 (2026-05-03) as PER(S, O) = 1 − Σ A_j·g_j / Σ g_j, hardened at #789 (Atomic Token Rule), dimensioned at #1469 (PER-M / PER-C / PER-D), carried in the Self-Audit Module (#780, #156, #817, #1530), paired with Erasure Skew Ω (#769, #157), recalculated across the Capture Registry at #1694, and set against a later homonym, the provenance erasure rate (ErasureRate) of Zhou et al., EMNLP 2026, at #1878 (2026-12-29); canonical surface provenanceerasure.org (#1386)",
+ "row_type": "B (an archive coinage whose term a rival occupant now holds: the field's composition gives the term's definition to a later paper of the same name, Zhou et al., EMNLP 2026)",
+ "aliases": [
+  {
+   "pattern": "\\bprovenance[- ]erasure[- ]rates?\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bPER(-[MCD])?\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bErasureRate\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bTrust Cascade\\b",
+   "flags": ""
+  }
+ ],
+ "classes": [
+  {
+   "term": "metrics of attribution loss in AI-composed outputs (citation and attribution evaluation of summaries, RAG and search overviews)",
+   "pattern": "\\b(attribution (loss|survival|fidelity|erosion)|citation (precision|recall|quality)|source attribution|attribution metric\\w*|uncited)\\b",
+   "flags": "i",
+   "basis": "field: T1 (the definitional sentence: 'a quantitative metric used in AI research to measure the proportion of source attribution, trust metadata, or authorial lineage lost when an AI system summarizes, compresses, or delegates information'; context 2: 'In studies of retrieval-augmented generation (RAG), AI summarizers, and search overviews'); B4 (provenanceerasure.org: 'The Provenance Erasure Rate measures the proportion of source-dependent meaning in AI outputs presented without attribution'); B1 (Zhou et al. abstract: '44% of source attribution' on the landing page)."
+  },
+  {
+   "term": "trust-metadata loss across multi-agent delegation (provenance in agent pipelines and prompt injection)",
+   "pattern": "\\b(multi-?agent|prompt injection|trust metadata|delegation boundary|leader agent|follower agent)\\b",
+   "flags": "i",
+   "basis": "field: B1 (Zhou et al., §3.3: 'Trust metadata comprises format markers (brackets, CAPS directives), authority entities (policy IDs, compliance references), and source attribution (verification claims)'; abstract: 'Multi-agent LLM systems delegate through natural language, creating trust boundaries'); T1 context 1 ('In multi-agent AI security ...')."
+  }
+ ],
+ "classes_note": "Two classes, each stated by a field source at the locus given: (1) metrics of attribution loss in AI-composed outputs, the class T1's context 2 and its definitional sentence place the entity in (T1, B4, B1's landing abstract); (2) trust-metadata loss across multi-agent delegation, the class of the rival occupant (B1, T1 context 1). The aliases search the entity's string in every case (which also finds the rival's string), its abbreviation and dimensions case-sensitively, the rival's equation label and its mechanism's name. The defining papers (#250, #716, #789, #157, #1469, #1530, #1694, #1878) are read whole or at the sections recorded in the row.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass, 2026-12-31, address \"Characterize the Provenance Erasure Rate.\" (pc01-pc-060-bare-google-20261227, OBS-9da6f67459d5, ADDR-e9a4cae01264), Google AI Overview, signed out, incognito, 2026-12-27. The Capture Registry's own records at the capture (reading, analysis, findings, per_dim) are ledgered beside the deposits as CAP-1-NN. Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from).",
+ "hop_from": [
+  251,
+  250,
+  673,
+  716,
+  95,
+  725,
+  402,
+  126,
+  731,
+  109,
+  120,
+  129,
+  138,
+  769,
+  157,
+  766,
+  780,
+  789,
+  1011,
+  169,
+  198,
+  831,
+  938,
+  1423,
+  1466,
+  1469,
+  1485,
+  1525,
+  1528,
+  1530,
+  1536,
+  1694,
+  1727,
+  1878,
+  1892,
+  1233,
+  720,
+  771
+ ]
+}

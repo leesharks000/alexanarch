@@ -321,6 +321,23 @@ def lineage_rail(row):
             f'{len(used)} of {len(bykey)} sources; {len(own)} keep their own card. Expand a lineage for its instances.</p>'
             f'<div class="rail" aria-label="Sources, one card per lineage">{"".join(out)}</div>')
 
+def ranked_pool(row):
+    """The ranked pool B_O (v0.11 draft §3.1, ruled 2026-12-31): the ordinary results beneath the composition, in order,
+    kept apart from B_D and B_R and never read as what the composition drew on; with the delta's 'ranked, not composed'
+    findings (§6.2) for the results the archive or the entity's own sites hold."""
+    pool = (row.get("field_by_origin") or {}).get("pool_ranked") or {}
+    rnc = (row.get("delta") or {}).get("ranked_not_composed") or []
+    if not pool and not rnc:
+        return ""
+    items = "".join(f'<li>{x["n"]}. {esc(x.get("site", ""))} — {esc(x.get("title", ""))}'
+                    + (' <span class="pill ok">archive or own site</span>' if x.get("archive_or_own_site") else "") + '</li>'
+                    for x in pool.get("results", []))
+    finds = "".join(f'<li><strong>{x["n"]}. {esc(x.get("site", ""))}</strong>: {md_inline(x.get("finding", ""))}</li>' for x in rnc)
+    return ('<h3>Ranked, not composed</h3><p class="meta">The ranked pool B_O: the ordinary results the page lists beneath the composition, '
+            'in order, kept apart from the disclosed and reference pools; a ranked result shows that retrieval admitted a source, not that the '
+            'composer read it (v0.11 draft §3.1, §6.2, ruled 2026-12-31).</p>'
+            + (f'<ul class="claims">{finds}</ul>' if finds else "") + (f'<details><summary>the ranked pool, in order</summary><ol class="claims" style="list-style:none">{items}</ol></details>' if items else ""))
+
 TYPE_KEY = {"A": "the archive coined it", "B": "a rival occupant holds it", "C": "a conventional reading holds it",
             "I": "the archive's infrastructure", "E": "the archive's own entity", "Op": "an operator, composed as its own object"}
 
@@ -841,7 +858,7 @@ def by_index(toc, rows, groups, panel, reg):
         return npage(title + " — Alexanarch", desc, body, url, jl, f'<link rel="canonical" href="{url}">\n' + BYCSS)
     out, idx = {}, []
     head = lambda title, n: (f'<p class="crumbs"><a href="/non/">/non</a> · <a href="/non/by/">by type, case and month</a></p><h1>{esc(title)}</h1>'
-                             f'<p class="sub">{n} entr{"y" if n == 1 else "ies"} of NonWiki, the Negative of the Negative (EA-NEGONT-02 v0.9, <a href="/s/records/1690/">#1690</a>). '
+                             f'<p class="sub">{n} entr{"y" if n == 1 else "ies"} of NonWiki, the Negative of the Negative (EA-NEGONT-02 v0.10, <a href="/s/records/1726/">#1726</a>). '
                              'Each row: the entity (its page is its citation), its type, its case and ρ, the date composed; then each address at which it was observed, '
                              'with date, surface and sign-in; then the entry in one line. Working, not frozen.</p>')
     for dim in ("type", "case", "month"):
@@ -901,7 +918,7 @@ def main():
 
     NONWIKI = ('<p>NonWiki is an encyclopedia of public knowledge with its sources open. Each article states what is known of one entity, a poem, a person, a text, a tool, a field of study, and every sentence of it cites the passages it rests on, each quoted from a saved copy of its source, with the source\'s address and hash. The articles are composed by the archive from disclosed sources, under a published procedure; there is no edit function, and an article is checked by reading its sources, which are all on the page.</p>')
     LEDE = ('<p class="sub">Public knowledge of an entity, constructed before the addresses at which it is found, and composed three ways: as the composition layer gave it, as its own disclosed sources give it, and with the Crimson Hexagonal Archive admitted on equal terms. Each row is adjudicated later against what the world does.</p>')
-    STATUS = ('<div class="status"><strong>Under construction, by design.</strong> The generation procedure (EA-NEGONT-02 v0.9, <a href="/s/records/1690/">#1690</a>, which supersedes <a href="/s/records/1671/">#1671</a>) is being tested, iterated and revised. Under v0.9 the archive\'s sources are admitted on equal terms, ontology included, where the archive extends the field\'s ontology, and the archive\'s ontology rules where it supplies one no other source makes available, by the law of the suppressed witness; each entry\'s case is read from its defining papers, and the entries composed under v0.7 are recomposed one at a time (ruled 2026-10-18), each page showing its v0.7 composition below the current one, labelled; SPXI and Theophrastus stand at v0.8, the cases v0.9\'s law of the suppressed witness calls for (ruled 2026-10-19); the panel (<a href="/non/panel/">/non/panel/</a>) is a working list and is frozen only after the procedure is (§7.0, ruled 2026-10-05). Nothing on /non is a frozen measurement.</div>')
+    STATUS = ('<div class="status"><strong>Under construction, by design.</strong> The generation procedure (EA-NEGONT-02 v0.10, <a href="/s/records/1726/">#1726</a>, which supersedes <a href="/s/records/1690/">#1690</a>) is being tested, iterated and revised. v0.10 (2026-10-31) puts the knowledge object first on each page, writes it without provenance in its sentences and every sentence\'s sources beneath it, and adds the reference pool to the field; each entry states the version it was composed under, and the rows composed under v0.9 stand as composed. Under v0.9 and v0.10 the archive\'s sources are admitted on equal terms, ontology included, where the archive extends the field\'s ontology, and the archive\'s ontology rules where it supplies one no other source makes available, by the law of the suppressed witness; each entry\'s case is read from its defining papers, and the entries composed under v0.7 are recomposed one at a time (ruled 2026-10-18), each page showing its v0.7 composition below the current one, labelled; SPXI and Theophrastus stand at v0.8, the cases v0.9\'s law of the suppressed witness calls for (ruled 2026-10-19); the panel (<a href="/non/panel/">/non/panel/</a>) is a working list and is frozen only after the procedure is (§7.0, ruled 2026-10-05). Nothing on /non is a frozen measurement.</div>')
     how = ('<div class="objs">'
              '<div class="obj"><b>T</b>the transcript: what the composition layer gave, verbatim, with its source cards</div>'
              '<div class="obj"><b>L(B)</b>the address recomposed from the full texts of the sources the layer itself surfaced</div>'
@@ -1072,7 +1089,11 @@ def main():
                 c.append(det("R7", "the measure", f'<p>{md_inline(ms["rule"])}: {vk} {ms[vk]["surviving"]} of {ms[vk]["of"]}{v7}.{ob}</p>',
                              n=f'{ms[vk]["surviving"]} of {ms[vk]["of"]} survive'))
             ng = r.get("negative")
-            if ng:
+            if ng and not ng.get("exhibit"):
+                c.append(det("N", "the negative exhibit <span class=\"meta\">the corrective exhibit, §4.11</span>",
+                             f'<p>{md_inline(ng.get("decision", "no corrective exhibit"))}. {md_inline(ng.get("reasoning", ""))}</p>',
+                             n="no exhibit"))
+            elif ng:
                 ex = ng["exhibit"]
                 crs = "".join(f'<tr><td>{esc(x["id"])}</td><td><span class="qt">{esc(x["span"])}</span></td><td>{esc(x["type"])}</td>'
                               f'<td>{esc(", ".join(x["answered_by"]))}</td><td>{esc(", ".join("§%d" % n for n in x["KO_sentences"]))}</td>'
@@ -1101,7 +1122,8 @@ def main():
             c.append(det("Δ", "the delta" + (f' <span class="meta">{esc(dvd["status"])}</span>' if dvd.get("status") == "historical" else ""), dnote + (f'<p><strong>T against {tl}</strong> ({tk}): {md_inline(str(dl["T_vs_LB"]))}</p>' if dl.get("T_vs_LB") else "")
                          + (f'<p class="meta">{md_inline(str(dl["T_vs_LB_reading"]))}</p>' if dl.get("T_vs_LB_reading") else "")
                          + (f'<p><strong>{"L_F(B) against L_A(B ∪ A)" if onto else "L(B) against L(B ∪ A)"}</strong> (the intervention): {md_inline(str(dl["LB_vs_LBA"]))}</p>' if dl.get("LB_vs_LBA") else "")
-                         + "".join(f'<p><strong>{esc(str(kk))}</strong>: {md_inline(str(vv))}</p>' for kk, vv in dl.items() if kk not in ("T_vs_LB", "T_vs_LB_reading", "LB_vs_LBA"))))
+                         + "".join(f'<p><strong>{esc(str(kk))}</strong>: {md_inline(str(vv))}</p>' for kk, vv in dl.items() if kk not in ("T_vs_LB", "T_vs_LB_reading", "LB_vs_LBA", "ranked_not_composed"))
+                         + ranked_pool(r)))
         if r.get("kernel"):
             kvd = (r.get("derivatives") or {}).get("kernel") or {}
             knote = (f'<p class="meta"><strong>{esc(kvd["status"])}</strong> · derived from {esc(kvd["derived_from"])}. {esc(kvd.get("note", ""))}</p>') if kvd else ""
@@ -1402,7 +1424,7 @@ def main():
             'details.about{margin:4px 0 14px}details.about>summary{cursor:pointer;font-family:var(--mono);font-size:.78em;color:var(--teal)}details.about[open]>summary{margin-bottom:6px}</style>\n')
     b = ['<h1>NonWiki<span style="display:block;font-size:.5em;font-weight:400;color:var(--dim);margin-top:4px"><em>A sourced encyclopedia</em> · <em>The Negative of the Negative</em></span></h1>', NONWIKI,
          '<details class="about"><summary>About NonWiki: method, status and data</summary>', LEDE,
-         '<p class="statusline"><strong>Working, not frozen.</strong> Composed under EA-NEGONT-02 v0.9 (<a href="/s/records/1690/">#1690</a>), '
+         '<p class="statusline"><strong>Working, not frozen.</strong> Composed under EA-NEGONT-02 (current: v0.10, <a href="/s/records/1726/">#1726</a>; each entry states its version), '
          'which is being tested, iterated and revised. <a href="/non/about/">Status, method and procedure</a>.</p>',
          gnosis_line(),
          f'<p class="dl">{len(idxrows)} entries, {sum(1 for x in idxrows if x["ax"])} with an AXN (family NON). '
@@ -1433,7 +1455,7 @@ def main():
               '<dd><b>Op</b> an operator: the operation an entity form conceals, composed as its own object (SPXI-gnΩsis)</dd></dl>'
               '<p class="meta">Each entry\'s type is kept as the panel states it; the code is read from its front.</p>')
     PROC = ('<h2 id="procedure">Procedure and data</h2><ul>'
-            '<li>Specification: <a href="/s/records/1690/">#1690</a> (EA-NEGONT-02 v0.9, 2026-10-18), superseding <a href="/s/records/1671/">#1671</a> (v0.8, 2026-10-08), <a href="/s/records/1665/">#1665</a> (v0.7, 2026-10-05) and <a href="/s/records/1664/">#1664</a> (v0.6, 2026-10-04)</li>'
+            '<li>Specification: <a href="/s/records/1726/">#1726</a> (EA-NEGONT-02 v0.10, 2026-10-31), superseding <a href="/s/records/1690/">#1690</a> (v0.9, 2026-10-18), <a href="/s/records/1671/">#1671</a> (v0.8, 2026-10-08), <a href="/s/records/1665/">#1665</a> (v0.7, 2026-10-05) and <a href="/s/records/1664/">#1664</a> (v0.6, 2026-10-04)</li>'
             f'<li>Traversal tool: <a href="/scripts/non_traverse.py">scripts/non_traverse.py</a> · configurations: <a href="{DS_URL}/panel/configs/">v2/panel/configs/</a></li>'
             f'<li>Panel: <a href="{DS_URL}/panel/panel.json">panel.json</a> · v1 rows: <a href="/datasets/negative-of-the-negative/rows.json">rows.json</a></li>'
             f'<li>Composition: every entry\'s <code>composition</code> block (in its entity.json) states who composed its row — in session, or SPXI-gnΩsis — and under what. '
@@ -1509,7 +1531,7 @@ def main():
                 'if(k)location.replace("/non/"+k+"/#"+encodeURIComponent(h))})();</script>\n')
     jsonld = {"@context": "https://schema.org", "@type": "Dataset", "name": "NonWiki", "alternateName": ["The Negative of the Negative (v2, compositional)", "EA-NEGONT-02"],
               "url": f"{BASE}/non/", "description": NON_DESC, "creator": CREATOR, "license": LICENSE, "creativeWorkStatus": "working; procedure not frozen",
-              "isBasedOn": f"{BASE}/s/records/1690/", "version": reg.get("version"), "dateModified": reg.get("date"),
+              "isBasedOn": f"{BASE}/s/records/1726/", "version": reg.get("version"), "dateModified": reg.get("date"),
               "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/non/index.json"},
                                {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/non/claims.json"}],
               "hasPart": [{"@type": "CreativeWork", "name": x["name"], "url": x["record_url"],

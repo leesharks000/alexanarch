@@ -1,0 +1,1902 @@
+{
+ "row": "provenance-erasure-rate",
+ "address": "Characterize the Provenance Erasure Rate.",
+ "entity": "The Provenance Erasure Rate (PER), the archive's compression-survival metric for attribution loss in AI-composed outputs: specified at #250 §C2 (2026-01-06) as PER = Uᵤ / Uₜ, re-formalized at claim grain at #716 (2026-05-03) as PER(S, O) = 1 − Σ A_j·g_j / Σ g_j, hardened at #789 (Atomic Token Rule), dimensioned at #1469 (PER-M / PER-C / PER-D), carried in the Self-Audit Module (#780, #156, #817, #1530), paired with Erasure Skew Ω (#769, #157), recalculated across the Capture Registry at #1694, and set against a later homonym, the provenance erasure rate (ErasureRate) of Zhou et al., EMNLP 2026, at #1878 (2026-12-29); canonical surface provenanceerasure.org (#1386)",
+ "procedure": "EA-NEGONT-02 v0.7 §3.4 (D/R/O), working; not frozen",
+ "config": {
+  "row": "provenance-erasure-rate",
+  "address": "Characterize the Provenance Erasure Rate.",
+  "entity": "The Provenance Erasure Rate (PER), the archive's compression-survival metric for attribution loss in AI-composed outputs: specified at #250 §C2 (2026-01-06) as PER = Uᵤ / Uₜ, re-formalized at claim grain at #716 (2026-05-03) as PER(S, O) = 1 − Σ A_j·g_j / Σ g_j, hardened at #789 (Atomic Token Rule), dimensioned at #1469 (PER-M / PER-C / PER-D), carried in the Self-Audit Module (#780, #156, #817, #1530), paired with Erasure Skew Ω (#769, #157), recalculated across the Capture Registry at #1694, and set against a later homonym, the provenance erasure rate (ErasureRate) of Zhou et al., EMNLP 2026, at #1878 (2026-12-29); canonical surface provenanceerasure.org (#1386)",
+  "row_type": "B (an archive coinage whose term a rival occupant now holds: the field's composition gives the term's definition to a later paper of the same name, Zhou et al., EMNLP 2026)",
+  "aliases": [
+   {
+    "pattern": "\\bprovenance[- ]erasure[- ]rates?\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bPER(-[MCD])?\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bErasureRate\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bTrust Cascade\\b",
+    "flags": ""
+   }
+  ],
+  "classes": [
+   {
+    "term": "metrics of attribution loss in AI-composed outputs (citation and attribution evaluation of summaries, RAG and search overviews)",
+    "pattern": "\\b(attribution (loss|survival|fidelity|erosion)|citation (precision|recall|quality)|source attribution|attribution metric\\w*|uncited)\\b",
+    "flags": "i",
+    "basis": "field: T1 (the definitional sentence: 'a quantitative metric used in AI research to measure the proportion of source attribution, trust metadata, or authorial lineage lost when an AI system summarizes, compresses, or delegates information'; context 2: 'In studies of retrieval-augmented generation (RAG), AI summarizers, and search overviews'); B4 (provenanceerasure.org: 'The Provenance Erasure Rate measures the proportion of source-dependent meaning in AI outputs presented without attribution'); B1 (Zhou et al. abstract: '44% of source attribution' on the landing page)."
+   },
+   {
+    "term": "trust-metadata loss across multi-agent delegation (provenance in agent pipelines and prompt injection)",
+    "pattern": "\\b(multi-?agent|prompt injection|trust metadata|delegation boundary|leader agent|follower agent)\\b",
+    "flags": "i",
+    "basis": "field: B1 (Zhou et al., §3.3: 'Trust metadata comprises format markers (brackets, CAPS directives), authority entities (policy IDs, compliance references), and source attribution (verification claims)'; abstract: 'Multi-agent LLM systems delegate through natural language, creating trust boundaries'); T1 context 1 ('In multi-agent AI security ...')."
+   }
+  ],
+  "classes_note": "Two classes, each stated by a field source at the locus given: (1) metrics of attribution loss in AI-composed outputs, the class T1's context 2 and its definitional sentence place the entity in (T1, B4, B1's landing abstract); (2) trust-metadata loss across multi-agent delegation, the class of the rival occupant (B1, T1 context 1). The aliases search the entity's string in every case (which also finds the rival's string), its abbreviation and dimensions case-sensitively, the rival's equation label and its mechanism's name. The defining papers (#250, #716, #789, #157, #1469, #1530, #1694, #1878) are read whole or at the sections recorded in the row.",
+  "exclude_deposits": [],
+  "notes": "entity-keyed pass, 2026-12-31, address \"Characterize the Provenance Erasure Rate.\" (pc01-pc-060-bare-google-20261227, OBS-9da6f67459d5, ADDR-e9a4cae01264), Google AI Overview, signed out, incognito, 2026-12-27. The Capture Registry's own records at the capture (reading, analysis, findings, per_dim) are ledgered beside the deposits as CAP-1-NN. Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from).",
+  "hop_from": [
+   251,
+   250,
+   673,
+   716,
+   95,
+   725,
+   402,
+   126,
+   731,
+   109,
+   120,
+   129,
+   138,
+   769,
+   157,
+   766,
+   780,
+   789,
+   1011,
+   169,
+   198,
+   831,
+   938,
+   1423,
+   1466,
+   1469,
+   1485,
+   1525,
+   1528,
+   1530,
+   1536,
+   1694,
+   1727,
+   1878,
+   1892,
+   1233,
+   720,
+   771
+  ]
+ },
+ "texts_scanned": 1889,
+ "counts": {
+  "D_sentences": 2565,
+  "D_deposits": 317,
+  "R_sentences": 537,
+  "R_deposits": 208,
+  "O_direct": 1417,
+  "O_class": 171,
+  "O_deposits": 333,
+  "H_candidates": 455
+ },
+ "per_deposit": {
+  "D": {
+   "46": 1,
+   "50": 4,
+   "55": 1,
+   "64": 1,
+   "72": 7,
+   "80": 1,
+   "89": 3,
+   "91": 3,
+   "92": 3,
+   "94": 4,
+   "95": 39,
+   "97": 14,
+   "98": 2,
+   "99": 1,
+   "100": 1,
+   "102": 4,
+   "104": 8,
+   "105": 3,
+   "106": 37,
+   "108": 3,
+   "109": 18,
+   "110": 5,
+   "112": 5,
+   "113": 3,
+   "114": 1,
+   "115": 2,
+   "116": 3,
+   "117": 1,
+   "119": 1,
+   "120": 9,
+   "121": 4,
+   "122": 5,
+   "126": 15,
+   "127": 11,
+   "129": 50,
+   "130": 12,
+   "131": 1,
+   "133": 7,
+   "135": 1,
+   "137": 51,
+   "138": 46,
+   "139": 7,
+   "140": 8,
+   "141": 19,
+   "144": 1,
+   "145": 4,
+   "146": 13,
+   "147": 4,
+   "148": 7,
+   "149": 2,
+   "152": 4,
+   "155": 11,
+   "156": 27,
+   "157": 39,
+   "158": 3,
+   "160": 1,
+   "162": 2,
+   "163": 5,
+   "165": 2,
+   "168": 3,
+   "169": 6,
+   "170": 7,
+   "172": 1,
+   "174": 3,
+   "185": 5,
+   "196": 3,
+   "198": 14,
+   "202": 2,
+   "203": 4,
+   "204": 25,
+   "250": 3,
+   "251": 2,
+   "402": 11,
+   "673": 5,
+   "716": 52,
+   "717": 2,
+   "718": 1,
+   "720": 7,
+   "725": 40,
+   "726": 9,
+   "728": 3,
+   "729": 23,
+   "730": 1,
+   "731": 98,
+   "732": 12,
+   "736": 4,
+   "737": 3,
+   "738": 5,
+   "745": 1,
+   "751": 1,
+   "755": 1,
+   "756": 1,
+   "757": 1,
+   "758": 1,
+   "759": 1,
+   "761": 2,
+   "762": 1,
+   "764": 2,
+   "765": 8,
+   "766": 20,
+   "767": 4,
+   "769": 43,
+   "771": 16,
+   "773": 1,
+   "779": 1,
+   "780": 16,
+   "782": 1,
+   "783": 3,
+   "784": 2,
+   "785": 1,
+   "787": 2,
+   "788": 18,
+   "789": 50,
+   "791": 2,
+   "792": 2,
+   "797": 2,
+   "799": 1,
+   "800": 3,
+   "801": 2,
+   "817": 2,
+   "824": 8,
+   "825": 4,
+   "828": 1,
+   "830": 1,
+   "831": 10,
+   "832": 23,
+   "833": 5,
+   "835": 18,
+   "837": 2,
+   "843": 1,
+   "845": 1,
+   "858": 1,
+   "880": 5,
+   "881": 6,
+   "882": 4,
+   "883": 5,
+   "884": 9,
+   "927": 1,
+   "937": 1,
+   "938": 9,
+   "939": 3,
+   "943": 2,
+   "991": 4,
+   "992": 3,
+   "993": 3,
+   "995": 15,
+   "998": 1,
+   "1000": 5,
+   "1001": 1,
+   "1002": 1,
+   "1003": 4,
+   "1006": 1,
+   "1007": 1,
+   "1008": 9,
+   "1009": 1,
+   "1010": 1,
+   "1011": 15,
+   "1023": 13,
+   "1025": 3,
+   "1045": 2,
+   "1054": 1,
+   "1055": 1,
+   "1067": 3,
+   "1069": 1,
+   "1090": 1,
+   "1175": 4,
+   "1188": 38,
+   "1190": 43,
+   "1194": 4,
+   "1196": 1,
+   "1198": 2,
+   "1199": 2,
+   "1201": 1,
+   "1202": 2,
+   "1208": 1,
+   "1211": 23,
+   "1212": 13,
+   "1213": 4,
+   "1215": 21,
+   "1216": 23,
+   "1217": 23,
+   "1219": 1,
+   "1223": 7,
+   "1226": 4,
+   "1229": 1,
+   "1233": 3,
+   "1258": 1,
+   "1260": 8,
+   "1335": 1,
+   "1343": 3,
+   "1367": 3,
+   "1369": 23,
+   "1370": 3,
+   "1371": 2,
+   "1373": 18,
+   "1384": 16,
+   "1386": 38,
+   "1389": 2,
+   "1392": 15,
+   "1393": 1,
+   "1396": 4,
+   "1397": 3,
+   "1400": 23,
+   "1401": 4,
+   "1409": 1,
+   "1421": 5,
+   "1423": 17,
+   "1438": 5,
+   "1439": 4,
+   "1440": 4,
+   "1441": 1,
+   "1457": 6,
+   "1461": 5,
+   "1462": 11,
+   "1463": 16,
+   "1464": 14,
+   "1465": 4,
+   "1466": 9,
+   "1467": 3,
+   "1468": 4,
+   "1469": 23,
+   "1470": 15,
+   "1472": 8,
+   "1479": 11,
+   "1480": 7,
+   "1485": 15,
+   "1491": 1,
+   "1496": 1,
+   "1497": 4,
+   "1512": 2,
+   "1518": 2,
+   "1519": 5,
+   "1521": 1,
+   "1523": 13,
+   "1524": 14,
+   "1525": 20,
+   "1526": 3,
+   "1527": 19,
+   "1528": 31,
+   "1529": 18,
+   "1530": 12,
+   "1535": 2,
+   "1536": 39,
+   "1543": 10,
+   "1545": 1,
+   "1546": 5,
+   "1550": 6,
+   "1551": 6,
+   "1552": 6,
+   "1555": 3,
+   "1569": 1,
+   "1574": 2,
+   "1601": 1,
+   "1607": 2,
+   "1608": 2,
+   "1609": 1,
+   "1611": 7,
+   "1616": 1,
+   "1619": 2,
+   "1632": 1,
+   "1633": 6,
+   "1638": 1,
+   "1643": 2,
+   "1647": 1,
+   "1660": 1,
+   "1672": 1,
+   "1673": 1,
+   "1676": 4,
+   "1680": 6,
+   "1681": 3,
+   "1684": 17,
+   "1686": 5,
+   "1694": 50,
+   "1695": 6,
+   "1696": 6,
+   "1697": 6,
+   "1701": 3,
+   "1702": 2,
+   "1709": 1,
+   "1711": 1,
+   "1719": 7,
+   "1723": 2,
+   "1724": 2,
+   "1727": 14,
+   "1736": 27,
+   "1739": 7,
+   "1742": 4,
+   "1756": 1,
+   "1766": 1,
+   "1779": 1,
+   "1802": 1,
+   "1803": 6,
+   "1811": 1,
+   "1818": 11,
+   "1826": 1,
+   "1827": 1,
+   "1846": 1,
+   "1869": 5,
+   "1870": 9,
+   "1871": 8,
+   "1872": 8,
+   "1873": 3,
+   "1874": 4,
+   "1876": 2,
+   "1877": 9,
+   "1878": 67,
+   "1879": 1,
+   "1880": 1,
+   "1882": 67,
+   "1885": 1,
+   "1887": 1,
+   "1888": 1,
+   "1889": 1,
+   "1890": 1,
+   "1891": 1,
+   "1892": 16,
+   "1895": 1
+  },
+  "R": {
+   "55": 1,
+   "80": 1,
+   "91": 2,
+   "95": 2,
+   "97": 2,
+   "98": 1,
+   "100": 1,
+   "102": 2,
+   "104": 3,
+   "106": 8,
+   "109": 4,
+   "112": 1,
+   "113": 1,
+   "114": 1,
+   "115": 1,
+   "120": 2,
+   "121": 2,
+   "122": 1,
+   "126": 2,
+   "127": 4,
+   "129": 7,
+   "130": 1,
+   "137": 6,
+   "138": 9,
+   "139": 5,
+   "140": 2,
+   "141": 1,
+   "144": 1,
+   "145": 1,
+   "146": 3,
+   "148": 4,
+   "152": 1,
+   "155": 3,
+   "156": 4,
+   "157": 2,
+   "158": 1,
+   "160": 1,
+   "163": 1,
+   "165": 1,
+   "169": 2,
+   "170": 2,
+   "196": 1,
+   "198": 1,
+   "204": 4,
+   "402": 2,
+   "716": 2,
+   "717": 1,
+   "720": 1,
+   "725": 1,
+   "726": 1,
+   "729": 6,
+   "731": 3,
+   "732": 2,
+   "736": 2,
+   "745": 1,
+   "757": 1,
+   "758": 1,
+   "759": 1,
+   "761": 2,
+   "764": 1,
+   "765": 2,
+   "766": 1,
+   "767": 1,
+   "771": 6,
+   "779": 1,
+   "780": 3,
+   "782": 1,
+   "783": 2,
+   "784": 1,
+   "788": 1,
+   "789": 3,
+   "791": 1,
+   "792": 1,
+   "797": 1,
+   "800": 1,
+   "824": 3,
+   "831": 2,
+   "832": 6,
+   "835": 2,
+   "858": 1,
+   "880": 2,
+   "881": 3,
+   "882": 3,
+   "883": 4,
+   "884": 5,
+   "938": 3,
+   "939": 1,
+   "943": 2,
+   "992": 1,
+   "993": 2,
+   "995": 2,
+   "1001": 1,
+   "1003": 2,
+   "1007": 1,
+   "1008": 1,
+   "1010": 1,
+   "1011": 5,
+   "1023": 1,
+   "1055": 1,
+   "1067": 2,
+   "1069": 1,
+   "1188": 2,
+   "1190": 2,
+   "1194": 2,
+   "1196": 1,
+   "1198": 2,
+   "1199": 1,
+   "1201": 1,
+   "1211": 6,
+   "1212": 4,
+   "1215": 3,
+   "1216": 6,
+   "1217": 6,
+   "1219": 1,
+   "1223": 2,
+   "1233": 2,
+   "1260": 2,
+   "1369": 6,
+   "1371": 1,
+   "1373": 3,
+   "1384": 8,
+   "1386": 18,
+   "1392": 6,
+   "1393": 1,
+   "1397": 1,
+   "1400": 6,
+   "1421": 1,
+   "1423": 6,
+   "1438": 1,
+   "1439": 1,
+   "1440": 2,
+   "1457": 3,
+   "1461": 1,
+   "1463": 4,
+   "1464": 3,
+   "1465": 2,
+   "1466": 2,
+   "1468": 1,
+   "1469": 1,
+   "1470": 2,
+   "1472": 4,
+   "1480": 1,
+   "1485": 1,
+   "1496": 1,
+   "1497": 1,
+   "1512": 1,
+   "1518": 2,
+   "1519": 2,
+   "1523": 1,
+   "1524": 1,
+   "1525": 1,
+   "1526": 2,
+   "1527": 2,
+   "1528": 2,
+   "1535": 2,
+   "1536": 6,
+   "1543": 5,
+   "1546": 2,
+   "1551": 2,
+   "1552": 2,
+   "1574": 1,
+   "1601": 1,
+   "1607": 1,
+   "1608": 1,
+   "1609": 1,
+   "1611": 5,
+   "1616": 1,
+   "1632": 1,
+   "1633": 4,
+   "1643": 1,
+   "1660": 1,
+   "1672": 1,
+   "1673": 1,
+   "1676": 1,
+   "1680": 2,
+   "1681": 2,
+   "1684": 11,
+   "1686": 3,
+   "1694": 9,
+   "1695": 1,
+   "1696": 2,
+   "1697": 2,
+   "1701": 2,
+   "1702": 1,
+   "1719": 1,
+   "1727": 1,
+   "1736": 6,
+   "1739": 1,
+   "1742": 1,
+   "1779": 1,
+   "1818": 3,
+   "1826": 1,
+   "1869": 2,
+   "1870": 3,
+   "1871": 2,
+   "1872": 2,
+   "1873": 2,
+   "1874": 2,
+   "1877": 1,
+   "1878": 28,
+   "1882": 28,
+   "1885": 1,
+   "1887": 1,
+   "1889": 1,
+   "1890": 1,
+   "1891": 1,
+   "1892": 8,
+   "1895": 1
+  },
+  "O": {
+   "16": 1,
+   "34": 1,
+   "38": 7,
+   "48": 10,
+   "49": 3,
+   "50": 3,
+   "55": 1,
+   "64": 1,
+   "72": 5,
+   "80": 1,
+   "89": 1,
+   "91": 2,
+   "92": 3,
+   "94": 2,
+   "95": 14,
+   "97": 9,
+   "98": 2,
+   "99": 1,
+   "100": 1,
+   "102": 4,
+   "104": 7,
+   "105": 2,
+   "106": 18,
+   "108": 1,
+   "109": 7,
+   "110": 2,
+   "112": 5,
+   "113": 2,
+   "114": 2,
+   "115": 1,
+   "116": 2,
+   "117": 1,
+   "119": 1,
+   "120": 8,
+   "121": 5,
+   "122": 5,
+   "126": 10,
+   "127": 7,
+   "129": 30,
+   "130": 6,
+   "133": 7,
+   "135": 1,
+   "137": 21,
+   "138": 30,
+   "139": 20,
+   "140": 7,
+   "141": 15,
+   "144": 1,
+   "145": 3,
+   "146": 11,
+   "147": 3,
+   "148": 5,
+   "149": 2,
+   "152": 3,
+   "155": 10,
+   "156": 9,
+   "157": 11,
+   "158": 2,
+   "160": 1,
+   "162": 1,
+   "163": 6,
+   "165": 2,
+   "168": 1,
+   "169": 2,
+   "170": 5,
+   "172": 1,
+   "174": 3,
+   "176": 2,
+   "185": 2,
+   "194": 4,
+   "196": 2,
+   "198": 7,
+   "199": 1,
+   "202": 1,
+   "204": 9,
+   "217": 1,
+   "237": 1,
+   "250": 1,
+   "251": 2,
+   "261": 1,
+   "317": 3,
+   "402": 8,
+   "445": 1,
+   "458": 1,
+   "473": 1,
+   "482": 1,
+   "502": 1,
+   "509": 1,
+   "529": 4,
+   "580": 1,
+   "661": 1,
+   "662": 1,
+   "673": 3,
+   "687": 1,
+   "699": 1,
+   "704": 1,
+   "716": 23,
+   "717": 2,
+   "718": 1,
+   "720": 5,
+   "721": 1,
+   "725": 24,
+   "726": 7,
+   "728": 1,
+   "729": 15,
+   "730": 1,
+   "731": 24,
+   "732": 3,
+   "735": 1,
+   "736": 3,
+   "738": 1,
+   "745": 1,
+   "757": 1,
+   "758": 1,
+   "759": 1,
+   "761": 2,
+   "764": 1,
+   "765": 5,
+   "766": 10,
+   "767": 4,
+   "769": 19,
+   "771": 9,
+   "779": 1,
+   "780": 5,
+   "782": 1,
+   "783": 4,
+   "784": 2,
+   "785": 1,
+   "787": 2,
+   "788": 10,
+   "789": 11,
+   "791": 2,
+   "792": 2,
+   "797": 2,
+   "799": 1,
+   "800": 3,
+   "801": 2,
+   "817": 1,
+   "824": 5,
+   "825": 3,
+   "831": 3,
+   "832": 13,
+   "833": 5,
+   "835": 13,
+   "843": 1,
+   "845": 1,
+   "880": 5,
+   "881": 4,
+   "882": 4,
+   "883": 4,
+   "884": 7,
+   "927": 1,
+   "937": 1,
+   "938": 6,
+   "939": 2,
+   "943": 2,
+   "950": 9,
+   "959": 3,
+   "991": 4,
+   "992": 3,
+   "993": 2,
+   "995": 9,
+   "998": 1,
+   "1000": 1,
+   "1001": 1,
+   "1003": 5,
+   "1007": 1,
+   "1008": 5,
+   "1009": 1,
+   "1010": 1,
+   "1011": 13,
+   "1023": 8,
+   "1025": 1,
+   "1054": 1,
+   "1055": 1,
+   "1067": 3,
+   "1069": 1,
+   "1151": 1,
+   "1152": 1,
+   "1175": 3,
+   "1188": 13,
+   "1190": 27,
+   "1194": 5,
+   "1196": 1,
+   "1198": 2,
+   "1199": 1,
+   "1201": 1,
+   "1202": 1,
+   "1208": 1,
+   "1209": 4,
+   "1211": 14,
+   "1212": 6,
+   "1215": 14,
+   "1216": 14,
+   "1217": 14,
+   "1223": 5,
+   "1229": 1,
+   "1233": 2,
+   "1258": 1,
+   "1260": 3,
+   "1287": 1,
+   "1337": 1,
+   "1343": 3,
+   "1367": 1,
+   "1369": 14,
+   "1370": 2,
+   "1371": 2,
+   "1373": 6,
+   "1379": 1,
+   "1384": 11,
+   "1386": 25,
+   "1389": 2,
+   "1392": 8,
+   "1393": 1,
+   "1396": 3,
+   "1397": 4,
+   "1400": 13,
+   "1401": 3,
+   "1409": 1,
+   "1421": 2,
+   "1423": 10,
+   "1438": 3,
+   "1439": 4,
+   "1440": 4,
+   "1441": 1,
+   "1445": 1,
+   "1457": 4,
+   "1461": 4,
+   "1462": 8,
+   "1463": 9,
+   "1464": 6,
+   "1465": 3,
+   "1466": 3,
+   "1468": 3,
+   "1469": 8,
+   "1470": 5,
+   "1472": 3,
+   "1479": 3,
+   "1485": 7,
+   "1496": 1,
+   "1497": 2,
+   "1512": 1,
+   "1518": 2,
+   "1519": 5,
+   "1523": 8,
+   "1524": 6,
+   "1525": 7,
+   "1526": 2,
+   "1527": 8,
+   "1528": 9,
+   "1529": 3,
+   "1530": 2,
+   "1535": 2,
+   "1536": 15,
+   "1543": 7,
+   "1545": 1,
+   "1546": 5,
+   "1550": 5,
+   "1551": 6,
+   "1552": 6,
+   "1555": 2,
+   "1574": 2,
+   "1601": 1,
+   "1604": 1,
+   "1607": 2,
+   "1608": 2,
+   "1609": 1,
+   "1610": 1,
+   "1611": 7,
+   "1616": 1,
+   "1619": 1,
+   "1629": 1,
+   "1632": 1,
+   "1633": 4,
+   "1638": 1,
+   "1643": 6,
+   "1647": 1,
+   "1660": 1,
+   "1664": 1,
+   "1665": 1,
+   "1671": 1,
+   "1672": 1,
+   "1673": 1,
+   "1680": 7,
+   "1681": 2,
+   "1684": 14,
+   "1686": 5,
+   "1690": 1,
+   "1694": 19,
+   "1695": 3,
+   "1696": 3,
+   "1697": 5,
+   "1701": 1,
+   "1702": 1,
+   "1703": 1,
+   "1719": 6,
+   "1721": 4,
+   "1722": 4,
+   "1723": 2,
+   "1724": 2,
+   "1726": 1,
+   "1727": 3,
+   "1736": 15,
+   "1739": 4,
+   "1742": 3,
+   "1779": 1,
+   "1783": 1,
+   "1802": 1,
+   "1803": 5,
+   "1818": 7,
+   "1826": 1,
+   "1846": 1,
+   "1859": 1,
+   "1869": 4,
+   "1870": 6,
+   "1871": 5,
+   "1872": 5,
+   "1873": 4,
+   "1874": 5,
+   "1876": 2,
+   "1877": 6,
+   "1878": 58,
+   "1879": 1,
+   "1880": 1,
+   "1882": 58,
+   "1885": 1,
+   "1887": 2,
+   "1888": 1,
+   "1889": 2,
+   "1890": 1,
+   "1891": 1,
+   "1892": 16,
+   "1895": 2
+  }
+ },
+ "registry_entity_triples": [
+  {
+   "dep": 72,
+   "triple": {
+    "subject": "Provenance Erasure Rate (PER)",
+    "predicate": "minted_in",
+    "object": "SPXI for Websites: Standing Protocol for Entity Inscription ",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "(Arsenal §3.7) — Uncited correct uses / total correct uses. Target: PER < 0.2. Scale 0–1 where 1 = t"
+   }
+  },
+  {
+   "dep": 72,
+   "triple": {
+    "subject": "Semantic Health Report",
+    "predicate": "minted_in",
+    "object": "SPXI for Websites: Standing Protocol for Entity Inscription ",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "γ, Δ, PER, SDD scores with Drowning Test transcripts"
+   }
+  },
+  {
+   "dep": 99,
+   "triple": {
+    "subject": "Provenance survival",
+    "predicate": "minted_in",
+    "object": "The Abraham Principle The Constitutive-One Operator in Polis",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "(O_prov): PER ≤ 0.30. The deposit maintains its attribution chains under compression."
+   }
+  },
+  {
+   "dep": 105,
+   "triple": {
+    "subject": "PER-C (Conceptual) failure",
+    "predicate": "minted_in",
+    "object": "EA-MPAI-RETRO-01 v1.1 Metadata Packet for AI Indexing — Disa",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "the framework, tradition, and community of practice that produced the phrase \"retrocausal reports\" i"
+   }
+  },
+  {
+   "dep": 112,
+   "triple": {
+    "subject": "Provenance After AI",
+    "predicate": "minted_in",
+    "object": "The Google Critique: Navigational Map and Canonical Introduc",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "Semantic provenance and PER as extension of classical provenance"
+   }
+  },
+  {
+   "dep": 156,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v3) PER,",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 156,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v3) PER,",
+    "predicate": "is_type",
+    "object": "Metadata packet",
+    "type": "classification",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 156,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v3) PER,",
+    "predicate": "belongs_to_family",
+    "object": "EMPIRICAL",
+    "type": "classification",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 156,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v3) PER,",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "institution",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "is_type",
+    "object": "Provenance document",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "belongs_to_family",
+    "object": "GOVERNANCE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "references",
+    "object": "Jack Feist",
+    "type": "heteronym",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "engages",
+    "object": "Semantic Economy",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate A Compression-Survival Met",
+    "predicate": "engages",
+    "object": "Three Compressions",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "C_dep(O) ⊆ C(O)",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "be the subset of source-dependent claims."
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Claim segmentation",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "PER requires segmenting outputs into discrete claims. Claim boundaries are not always clear. We prop"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Cross-model validation",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The metric has been developed through a single motivating case study. Validation across multiple mod"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Grain assignment",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The grain weighting is currently manual. Automated assignment using a separate LLM (not the system u"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "PER",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "**Fraction of source-dependent claims that lose attribution**"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "PER-eligible",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "(source-dependent) if it quotes, paraphrases, summarizes, transforms, or depends on a specific sourc"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Provenance Erasure Rate",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "$$PER(S, O) = 1 - \\frac{\\sum_{j} A_j \\cdot g_j}{\\sum_{j} g_j}$$"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Source identification",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "PER is fully computable for retrieval-augmented systems where the source corpus is identifiable. For"
+   }
+  },
+  {
+   "dep": 716,
+   "triple": {
+    "subject": "Table 1: Pearl Fragment Mapping",
+    "predicate": "minted_in",
+    "object": "Provenance Erasure Rate A Compression-Survival Metric for At",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "AI Overview claim"
+   }
+  },
+  {
+   "dep": 725,
+   "triple": {
+    "subject": "Engineered target",
+    "predicate": "minted_in",
+    "object": "Provenance After AI Metadata Packet for Disambiguation: From",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "make \"semantic provenance\" and \"Provenance Erasure Rate\" bridge terms for archival science, AI gover"
+   }
+  },
+  {
+   "dep": 725,
+   "triple": {
+    "subject": "PER-D",
+    "predicate": "minted_in",
+    "object": "Provenance After AI Metadata Packet for Disambiguation: From",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "Different use cases require different depths. A news-summary application may target PER-M. A scholar"
+   }
+  },
+  {
+   "dep": 725,
+   "triple": {
+    "subject": "Provenance-unit hierarchy",
+    "predicate": "minted_in",
+    "object": "Provenance After AI Metadata Packet for Disambiguation: From",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "(PER scored at three depths):"
+   }
+  },
+  {
+   "dep": 725,
+   "triple": {
+    "subject": "Provisional, awaiting validation",
+    "predicate": "minted_in",
+    "object": "Provenance After AI Metadata Packet for Disambiguation: From",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "PER as operationally defined here. Specific PER values for production AI systems require empirical p"
+   }
+  },
+  {
+   "dep": 729,
+   "triple": {
+    "subject": "Diagnostic note",
+    "predicate": "minted_in",
+    "object": "document_id: EA-MPAI-PROVENANCE-02 title: \"Provenance Is Wha",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The Overview is operating at PER-M/C (minimal and conceptual erasure). The full framework (metric, t"
+   }
+  },
+  {
+   "dep": 729,
+   "triple": {
+    "subject": "Dimensions of Provenance Erasure (Proposed Framework)",
+    "predicate": "minted_in",
+    "object": "document_id: EA-MPAI-PROVENANCE-02 title: \"Provenance Is Wha",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "PER-M (Minimal): Loss of basic author/title/date/claim boundary."
+   }
+  },
+  {
+   "dep": 729,
+   "triple": {
+    "subject": "The PER table",
+    "predicate": "minted_in",
+    "object": "document_id: EA-MPAI-PROVENANCE-02 title: \"Provenance Is Wha",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "in §6 was human-calibrated; substrate contributions verified citation accuracy."
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "is_type",
+    "object": "Provenance document",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "belongs_to_family",
+    "object": "EMPIRICAL",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "engages",
+    "object": "Mediation Ratchet",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "engages",
+    "object": "Diversity Contraction",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 780,
+   "triple": {
+    "subject": "Self-Audit Module for Public Summarizers (v2) PER,",
+    "predicate": "engages",
+    "object": "Composition Layer",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "created_by",
+    "object": "Nobel Glas",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "is_type",
+    "object": "Provenance document",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "belongs_to_family",
+    "object": "EMPIRICAL",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "references",
+    "object": "Damascus Dancings",
+    "type": "heteronym",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "engages",
+    "object": "Mediation Ratchet",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "engages",
+    "object": "Diversity Contraction",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 789,
+   "triple": {
+    "subject": "Provenance Erasure Rate Under the Atomic Token Rul",
+    "predicate": "engages",
+    "object": "Composition Layer",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "created_by",
+    "object": "Mary Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "is_type",
+    "object": "Provenance document",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "belongs_to_family",
+    "object": "GOVERNANCE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "engages",
+    "object": "Semantic Economy",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 831,
+   "triple": {
+    "subject": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean Author",
+    "predicate": "engages",
+    "object": "Composition Layer",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 835,
+   "triple": {
+    "subject": "H3 (null)",
+    "predicate": "minted_in",
+    "object": "THE CONVEYOR BELT AND THE COMPRESSION MACHINE OKF Without Ou",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "OKF has no effect on provenance; discoverability and domain authority dominate PER regardless of for"
+   }
+  },
+  {
+   "dep": 835,
+   "triple": {
+    "subject": "Measurement design for Stage 2",
+    "predicate": "minted_in",
+    "object": "THE CONVEYOR BELT AND THE COMPRESSION MACHINE OKF Without Ou",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The PER prediction requires matched pairs: the same knowledge unit published in unformatted prose an"
+   }
+  },
+  {
+   "dep": 835,
+   "triple": {
+    "subject": "PER (Provenance Erasure Rate)",
+    "predicate": "minted_in",
+    "object": "THE CONVEYOR BELT AND THE COMPRESSION MACHINE OKF Without Ou",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "is the proportion of required provenance that is omitted by the composition layer. Required provenan"
+   }
+  },
+  {
+   "dep": 835,
+   "triple": {
+    "subject": "PER Scoring Rubric (reproducible)",
+    "predicate": "minted_in",
+    "object": "THE CONVEYOR BELT AND THE COMPRESSION MACHINE OKF Without Ou",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "Provenance Atom"
+   }
+  },
+  {
+   "dep": 1190,
+   "triple": {
+    "subject": "Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data ",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1190,
+   "triple": {
+    "subject": "Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data ",
+    "predicate": "is_type",
+    "object": "Recovered blog-canonical work (full text; queue restoration 2026-07-19)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1190,
+   "triple": {
+    "subject": "Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data ",
+    "predicate": "belongs_to_family",
+    "object": "UNCLASSIFIED",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1190,
+   "triple": {
+    "subject": "Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data ",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1212,
+   "triple": {
+    "subject": "Tiburones Descartados: Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1212,
+   "triple": {
+    "subject": "Tiburones Descartados: Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean",
+    "predicate": "is_type",
+    "object": "Recovered blog-canonical work (full text; queue restoration 2026-07-19)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1212,
+   "triple": {
+    "subject": "Tiburones Descartados: Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean",
+    "predicate": "belongs_to_family",
+    "object": "UNCLASSIFIED",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1212,
+   "triple": {
+    "subject": "Tiburones Descartados: Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1386,
+   "triple": {
+    "subject": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1386,
+   "triple": {
+    "subject": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process",
+    "predicate": "is_type",
+    "object": "Semi-restored record (metadata-only; DataCite full-metadata capture)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1386,
+   "triple": {
+    "subject": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process",
+    "predicate": "belongs_to_family",
+    "object": "UNCLASSIFIED",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1386,
+   "triple": {
+    "subject": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1523,
+   "triple": {
+    "subject": "Frame Conversion: Two Shapes of Provenance Erasure That Preserve Every Fact",
+    "predicate": "is_type",
+    "object": "Metric specification — extension to EA-PER",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1524,
+   "triple": {
+    "subject": "Erasure Skew at Claim-Scale: The Standing Rule, and a Correction of the PER-F Construction",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1524,
+   "triple": {
+    "subject": "Erasure Skew at Claim-Scale: The Standing Rule, and a Correction of the PER-F Construction",
+    "predicate": "is_type",
+    "object": "Metric specification — v4 unit-of-analysis extension to Erasure Skew",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1524,
+   "triple": {
+    "subject": "Erasure Skew at Claim-Scale: The Standing Rule, and a Correction of the PER-F Construction",
+    "predicate": "belongs_to_family",
+    "object": "EMPIRICAL",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1524,
+   "triple": {
+    "subject": "Erasure Skew at Claim-Scale: The Standing Rule, and a Correction of the PER-F Construction",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1536,
+   "triple": {
+    "subject": "Registering an Operator: PER Factored, and What the Registration Costs",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1536,
+   "triple": {
+    "subject": "Registering an Operator: PER Factored, and What the Registration Costs",
+    "predicate": "is_type",
+    "object": "Paper — operator registration, worked example",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1536,
+   "triple": {
+    "subject": "Registering an Operator: PER Factored, and What the Registration Costs",
+    "predicate": "belongs_to_family",
+    "object": "OPERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1536,
+   "triple": {
+    "subject": "Registering an Operator: PER Factored, and What the Registration Costs",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1694,
+   "triple": {
+    "subject": "EA-PER-RECALC-01 — The Provenance Erasure Rate Recalculated across the Capture Registry: Method, Loc",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1694,
+   "triple": {
+    "subject": "EA-PER-RECALC-01 — The Provenance Erasure Rate Recalculated across the Capture Registry: Method, Loc",
+    "predicate": "is_type",
+    "object": "Dataset; the description of the recalculation of the Provenance Erasure Rate across the AI Overview Capture Registry, with the scores rehearsed",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1694,
+   "triple": {
+    "subject": "EA-PER-RECALC-01 — The Provenance Erasure Rate Recalculated across the Capture Registry: Method, Loc",
+    "predicate": "belongs_to_family",
+    "object": "DATASET",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1694,
+   "triple": {
+    "subject": "EA-PER-RECALC-01 — The Provenance Erasure Rate Recalculated across the Capture Registry: Method, Loc",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1878,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1878,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "is_type",
+    "object": "Metadata packet; disambiguation (directional), forensic and provenance (MPAI v2.0, #1677 §2)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1878,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "belongs_to_family",
+    "object": "MPAI",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1878,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1882,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1882,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "is_type",
+    "object": "Metadata packet; disambiguation (directional), forensic and provenance (MPAI v2.0, #1677 §2)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1882,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "belongs_to_family",
+    "object": "MPAI",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1882,
+   "triple": {
+    "subject": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Me",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  }
+ ],
+ "integrity_S5": [],
+ "sha256": {
+  "candidates-D.jsonl": "d9267b134687a0707b6fb97d0ad4869711b645fb630022e2ed30db22b8d1c8e3",
+  "candidates-R.jsonl": "fa280f5523689b5cf2233003dd2f42677e5dd433a8c21bccbff54bba06199420",
+  "candidates-O.jsonl": "4f48bc98af666a21829e66b2cc2c029b542fbe335a1ae3cad9002cd818c716ce",
+  "candidates-H.jsonl": "50ac482446e255237cb6407e39ce40321c207ee67f46cdde645727131fe45976"
+ },
+ "category_vocabulary": {
+  "defines_concepts_and_lexical_mints": 11151
+ },
+ "note": "Candidates by string only. Admission by reading, recorded in the row's reading file; nothing here is admitted."
+}

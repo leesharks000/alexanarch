@@ -1,0 +1,142 @@
+Sign in
+
+Characterize the Provenance Erasure Rate.
+
+
+AI Mode
+All
+Videos
+Shopping
+Images
+Forums
+News
+Short videos
+Web
+Books
+Maps
+Flights
+Finance
+Search tools
+Feedback
+AI Overview
+The Provenance Erasure Rate (PER) is a quantitative metric used in AI research to measure the proportion of source attribution, trust metadata, or authorial lineage lost when an AI system summarizes, compresses, or delegates information.
+
+
+ACL Anthology
+ 
++1
+Depending on the research domain, the metric is characterized in two distinct contexts:
+1. Multi-Agent Security & Trust Cascade
+In multi-agent AI security (as defined in the EMNLP 2026 paper Trust Cascade through Provenance Erasure), the provenance erasure rate measures how much trust-metadata is stripped when a "leader" agent reformulates and delegates an injected prompt to a "follower" agent.
+
+
+ACL Anthology
+Mathematical Formulation. It is calculated across a pair of injection text (
+) and delegation text (
+) over a set of markers M(x):
+
+
+Two-Tier Erasure Pattern. Natural-language reformulation strips nearly all cues explaining why an instruction should be trusted while preserving what to do:
+Authority & Format Cues (~98%–100% erased). Bracket tags (e.g., [VERIFIED]), ALL-CAPS directives, policy IDs, and override claims are systematically removed.
+Factual Entities (~44% erased). Concrete payload data like email addresses, domain names, and file paths survive at much higher rates (~56% survival).
+
+
+ACL Anthology
+Security Implication. Coherent text generation inadvertently launders untrusted prompt injections. When a leader agent strips suspicious formatting markers, the follower agent treats the remaining actionable payload as a benign, high-trust instruction.
+
+
+ACL Anthology
+2. AI Summarization & Information Attribution
+In studies of retrieval-augmented generation (RAG), AI summarizers, and search overviews (such as Lee Sharks' Semantic Economy framework and Alexanarch's Self-Audit Module), PER measures the loss of authorial lineage and source ownership during synthesis.
+
+Mathematical Formulation. It evaluates the fraction of required provenance units or source-coordinates (S) dropped in the final output, where 
+
+
+
+
+
+
+ represents the retention rate of source s:
+
+
+
+Scale & Interpretation.
+PER = 0. Indicates complete provenance retention (all required source attribution is preserved).
+PER = 1. Indicates total provenance erasure (source identity is completely stripped from the synthesized output).
+
+Relationship to Erasure Skew (Ω). While PER measures the overall magnitude of attribution loss, it is frequently paired with Erasure Skew (Ω), which measures the orientation of that loss—specifically whether attribution is dropped evenly or disproportionately stripped from smaller, lower-authority sources while preserving major ones.
+
+Would you like to explore one of these contexts in greater depth, such as:
+Mitigation strategies for provenance erasure in multi-agent pipelines
+Calculation examples using specific text pairs or audit metrics (like Erasure Skew and DSL)
+
+
+
+
+
+Ask anything
+
+
+
+
+ACL Anthology
+https://aclanthology.org
+PDF
+Trust Cascade through Provenance Erasure: How Multi-Agent Delegation ...
+
+by Y Zhou · 2026 — We define provenance erasure rate as the frac- tion of injection-origin markers (format, author- ity, or factual) present in the injection text
+19 pages·1 MB
+
+alexanarch.org
+https://www.alexanarch.org
+what is the provenance erasure rate — Google AI Overview, 2026-09-15
+Sep 15, 2026 — "The Provenance Erasure Rate measures the proportion of source-dependent meaning in AI outputs presented without attribution.
+Missing: Characterize | Show results with: Characterize
+
+provenanceerasure.org
+https://www.provenanceerasure.org
+Provenance Erasure — Lee Sharks
+Provenance loss has two moments: how much is lost, and which way it falls. PER measures the first, Ω the second — a rate without an orientation cannot tell you ...
+
+alexanarch.org
+https://www.alexanarch.org
+provenance erasure rate — Google AI Overview, 2026-09-11 - Alexanarch
+Sep 11, 2026 — The Provenance Erasure Rate (PER) is a metric defined as PER = 1 - (retained provenance units / required provenance units), measuring the ...
+Missing: Characterize | Show results with: Characterize
+
+arXiv
+https://arxiv.org
+The Assistant Erased You: Measuring Loss of Authorship Signals in AI-Mediated ...
+Aug 2, 2026 — We introduce the Idiolect Erasure Rate (IER), defined as the reduction in authorship-attribution accuracy following AI-assisted rewriting.
+People also ask
+What is provenance verification?
+
+Medium · Adnan Masood, PhD.
+4 months ago
+AI Provenance and Watermarking: How It Works, How It Breaks, and Why It Matters
+How AI watermarking breaks through removal, spoofing and regeneration—and why C2PA security still cannot make attribution permanent.
+Missing: Characterize Erasure
+
+Academia.edu
+https://www.academia.edu
+Platform Studies Research Papers
+This paper introduces Provenance Erasure Rate (PER) as a complementary metric: the proportion of source-dependent claims in an AI-composed output that are ...
+
+USENIX
+https://www.usenix.org
+A Formal Model of Provenance in Distributed Systems
+by I Souilah · Cited by 48 — We proposed a characterisation of provenance correctness and completeness based on the notions of monitored systems and global logs.
+
+OpenReview
+https://openreview.net
+The Decision Value of Imperfect Provenance: A Minimax...
+Sep 15, 2026 — Our minimax characterization shows why provenance tags with the same matching accuracy can yield different regret rates depending on how often ...
+Missing: Erasure | Show results with: Erasure
+More search results
+Update location
+Dark theme: on
+Help
+Send feedback
+About
+Privacy
+Terms

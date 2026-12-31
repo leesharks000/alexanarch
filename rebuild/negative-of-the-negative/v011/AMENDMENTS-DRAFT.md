@@ -1,0 +1,19 @@
+# EA-NEGONT-02 v0.11 — amendments to v0.10 (#1726), draft for the operator
+
+Draft of 2026-12-31, not deposited. Recorded at the operator's ruling of 2026-12-31 (17:30 EST, "yes. disambiguates.. adopted on all"), on the questions the composition of the provenance-erasure and provenance-erasure-rate rows left open. Folded into the full text of v0.10 section by section when the next version is deposited; every section not named here stands. The rows composed under v0.10 on 2026-12-31 apply these amendments and say so in their status.
+
+## §1.2a Two entities and their relation (a fourth value added)
+
+**ρ = disambiguates** (first read at the Provenance Erasure Rate, 2026-12-31): the archive reads E_F, or a sense the field holds under the entity's name, as a different object of the same name and form, and states the difference by locus (#1878 §1.4, §4, §8; #1892 §6a.4: "Same name, same form, different object"). Guard: ρ = disambiguates claims a difference of object and no more. It does not make either object wrong, and it assigns no priority beyond the dates each source carries (§4.4 T_lib). Both objects are composed, each in its own terms, and the distinction is stated where the field composes them as one. A row whose main relation is revises or extends may carry a homonym inside ρ = disambiguates, composed in the knowledge object, rather than leaving it on the rail.
+
+## §3.1 The pool (a third pool added to (a))
+
+**B_O, the ranked pool:** the ordinary search results the page lists beneath the composition, recorded by site, title and snippet as the page shows them, in order; those belonging to the archive or to the entity's own sites are fetched verbatim as B_D sources are. B_O is kept apart from B_D and B_R. It never stands as evidence of what the composition drew on: a ranked result shows that the page's retrieval admitted a source, not that the composer read it. A source in B_D is carried once, in B_D.
+
+## §6.2 Absence typology (a type added)
+
+**Ranked, not composed:** a source of B_O, held by the archive or the entity's own site, that the composition above it neither uses by name nor sources, while the claims it carries are absent from the composition or present without attribution. Recorded with the result's position and snippet. It is distinct from "available, not composed", which is a finding of B_D only, and from "not surfaced", which a ranked source by definition is not.
+
+## §11 Rulings log (entry added)
+
+2026-12-31, 17:30 EST, on the open questions of the provenance-erasure and provenance-erasure-rate rows: "yes. disambiguates.. adopted on all". Adopted: ρ = disambiguates (§1.2a); the ranked pool B_O and the absence type "ranked, not composed" (§3.1, §6.2), on the operator's question earlier the same day: "wouldnt archive resources appearing in organic but not in the bare composition be more significant?"

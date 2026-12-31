@@ -5,12 +5,12 @@
  "version": "1.38",
  "date": "2026-11-25",
  "counts": {
-  "panel_entities": 192,
-  "entity_pages": 154,
-  "composed": 152,
+  "panel_entities": 193,
+  "entity_pages": 156,
+  "composed": 154,
   "register_addresses": 36,
   "observations": 36,
-  "traversals": 153
+  "traversals": 155
  },
  "statement": "NonWiki, the Negative of the Negative (EA-NEGONT-02, #1690, v0.9), a sourced encyclopedia: per-entity knowledge objects composed with the archive's sources on equal terms, ontology included, or in the archive's ontology where it is the suppressed witness, the field carried whole and translated; entries composed under v0.7 (#1665) are recomposed one at a time. One row per entity with a page. Each record_url is the entity's own page and its citation; json_url is the entry as data: its AXN, its composition, and the entry itself (entry: the knowledge object, every sentence with its claims, each claim's quote, source and locus), with links to its row, ledgers and traversal. Working, not frozen (§7.0).",
  "spec": "https://www.alexanarch.org/s/records/1690/",
@@ -754,7 +754,7 @@
   {
    "entity": "the-first-revelation",
    "name": "The First Revelation (the beginning of the Qur'an's revelation, Q 96:1–5, at Hira)",
-   "axn": null,
+   "axn": "AXN:0FC9.NON.✊🔐🔴🏙️🕙⏹️",
    "type": "C (public entity: an event of a religious tradition and its texts: the beginning of the revelation of the Qur'an to Muhammad in the cave of Hira, Q 96:1–5, c. 610)",
    "type_code": "C",
    "case": "equal",
@@ -782,12 +782,12 @@
    "record_url": "https://www.alexanarch.org/non/the-first-revelation/",
    "json_url": "https://www.alexanarch.org/non/the-first-revelation/entity.json",
    "address_url": "https://www.alexanarch.org/addresses/revelation-first/",
-   "sha256": "34aef250d697714134f54f422fe44d8204dd67f47c65aedf597d91219ebfb662"
+   "sha256": "4ffacc8f5d35ffc84e31cd6e79f9eb36c6b8239ff3613da817cf8e5421095d50"
   },
   {
    "entity": "revelation-first",
    "name": "Revelation First (Lee Sharks's thesis: the Book of Revelation first in composition among the New Testament writings; #202, revelationfirst.com)",
-   "axn": null,
+   "axn": "AXN:0FC8.NON.🔭▶️📝🧪👉🍂",
    "type": "A (the archive's own work: a thesis and its site), its own string met by a substitute, the First Revelation",
    "type_code": "A",
    "case": "archive",
@@ -814,7 +814,72 @@
    "record_url": "https://www.alexanarch.org/non/revelation-first/",
    "json_url": "https://www.alexanarch.org/non/revelation-first/entity.json",
    "address_url": "https://www.alexanarch.org/addresses/revelation-first/",
-   "sha256": "7f375d673ae33b6cfc9e5676d357c2abbca0f6084bd14ca5abd529539a5fe87c"
+   "sha256": "9d747233bf564f9bc69b78d09999fcca6d324460eeb6c7bfc373d0f30686b7d3"
+  },
+  {
+   "entity": "provenance-erasure",
+   "name": "provenance erasure (Lee Sharks's framework: the loss of authorial lineage in machine composition; #1892, #729, provenanceerasure.org)",
+   "axn": "AXN:0FCB.NON.↙️🪄🌒⏪🔴🌃",
+   "type": "A (the archive's concept, on a received phrase whose custody sense the field holds)",
+   "type_code": "A",
+   "case": "equal",
+   "composer_class": "session",
+   "stage": "v2 composed 2026-12-31 under v0.10 with the v0.11 draft amendments",
+   "addresses": [
+    "Characterize the concept of Provenance erasure.",
+    "provenance erasure"
+   ],
+   "has_ko": true,
+   "ko_sentences": 50,
+   "p_words": 317,
+   "n_register": 0,
+   "traversal_counts": {
+    "D_sentences": 1745,
+    "D_deposits": 387,
+    "R_sentences": 560,
+    "R_deposits": 242,
+    "O_direct": 1532,
+    "O_class": 98,
+    "O_deposits": 384,
+    "H_candidates": 411
+   },
+   "date": "2026-12-28",
+   "record_url": "https://www.alexanarch.org/non/provenance-erasure/",
+   "json_url": "https://www.alexanarch.org/non/provenance-erasure/entity.json",
+   "address_url": "https://www.alexanarch.org/addresses/provenance-erasure/",
+   "sha256": "563b6da7c0b7e9d4acb2e094826c84ff14b0c8ce9ea91e4d943a838a77e72cba"
+  },
+  {
+   "entity": "provenance-erasure-rate",
+   "name": "the Provenance Erasure Rate (PER; Lee Sharks's measure, #251, #716, provenanceerasure.org), its name met by a later homonym (Zhou et al., EMNLP 2026)",
+   "axn": "AXN:0FCA.NON.🌕🏷️💚♦️↗️🏙️",
+   "type": "B (an archive coinage, the Provenance Erasure Rate, whose name a later paper's delegation rate also holds)",
+   "type_code": "B",
+   "case": "archive",
+   "composer_class": "session",
+   "stage": "v2 composed 2026-12-31 under v0.10 with the v0.11 draft amendments",
+   "addresses": [
+    "Characterize the Provenance Erasure Rate."
+   ],
+   "has_ko": true,
+   "ko_sentences": 58,
+   "p_words": 256,
+   "n_register": 0,
+   "traversal_counts": {
+    "D_sentences": 2565,
+    "D_deposits": 317,
+    "R_sentences": 537,
+    "R_deposits": 208,
+    "O_direct": 1417,
+    "O_class": 171,
+    "O_deposits": 333,
+    "H_candidates": 455
+   },
+   "date": "2026-12-27",
+   "record_url": "https://www.alexanarch.org/non/provenance-erasure-rate/",
+   "json_url": "https://www.alexanarch.org/non/provenance-erasure-rate/entity.json",
+   "address_url": "https://www.alexanarch.org/addresses/provenance-erasure-rate/",
+   "sha256": "ac3c6541ccce361df4bdb948a654b2d540aa848b9240f5889e607ff6a5eebc1a"
   },
   {
    "entity": "sophistical-refutations",
@@ -4793,7 +4858,7 @@
   {
    "entity": "classical-receptions-journal",
    "name": "Classical Receptions Journal",
-   "axn": "AXN:0C66.NON.🫵🎹↘️🎲🛡️🎬",
+   "axn": "AXN:0C66.NON.♆🕗🌆🕕📚🚀",
    "type": "C (public entity on which the archive bears: Classical Receptions Journal, Oxford University Press, ISSN 1759-5134 / 1759-5142, a peer-reviewed journal of classical reception studies; the archive submitted Closing the Fragment v6 to it, CLASSREC-2026-062, declined 7 November 2026; at the address the composition credits it with the archive's programme of machine-mediated reception studies)",
    "type_code": "C",
    "case": "equal",
@@ -4821,7 +4886,7 @@
    "record_url": "https://www.alexanarch.org/non/classical-receptions-journal/",
    "json_url": "https://www.alexanarch.org/non/classical-receptions-journal/entity.json",
    "address_url": "https://www.alexanarch.org/addresses/classical-receptions-journal/",
-   "sha256": "756eea0b8382cbdcf96b11bf2ee7a8d4822c59cde8ab8fe775ab5932325a430b"
+   "sha256": "2790a0c1f8010a339f75ebe2b0739c3ede41bd901af1347ef5ee9a1669fe8a5b"
   },
   {
    "entity": "classical-philology",

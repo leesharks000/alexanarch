@@ -78,16 +78,43 @@
       ]
     },
     {
-      "entity": "provenance-erasure-rate",
-      "name": "provenance erasure",
-      "type": "A",
-      "source": "v1 row",
-      "stage": "T/P from v1 fields; v2 stages not run",
+      "entity": "provenance-erasure",
+      "name": "provenance erasure (Lee Sharks's framework: the loss of authorial lineage in machine composition; #1892, #729, provenanceerasure.org)",
+      "type": "A (the archive's concept, on a received phrase whose custody sense the field holds)",
+      "source": "split from the v1 row 'provenance erasure' (held under provenance-erasure-rate), 2026-12-31, on the operator's ruling 'obviously provenance erasure needs a batch, since theyre still erasing me'",
+      "stage": "v2 composed 2026-12-31 under v0.10 with the v0.11 draft amendments",
       "addresses": [
+        {
+          "address": "Characterize the concept of Provenance erasure."
+        },
         {
           "address": "provenance erasure"
         }
       ]
+    },
+    {
+      "entity": "provenance-erasure-rate",
+      "name": "the Provenance Erasure Rate (PER; Lee Sharks's measure, #251, #716, provenanceerasure.org), its name met by a later homonym (Zhou et al., EMNLP 2026)",
+      "type": "B (an archive coinage, the Provenance Erasure Rate, whose name a later paper's delegation rate also holds)",
+      "source": "v1 row (as 'provenance erasure'); split and composed 2026-12-31 on the operator's ruling 'obviously provenance erasure needs a batch, since theyre still erasing me'",
+      "stage": "v2 composed 2026-12-31 under v0.10 with the v0.11 draft amendments",
+      "addresses": [
+        {
+          "address": "Characterize the Provenance Erasure Rate."
+        }
+      ],
+      "prior": {
+        "entity": "provenance-erasure-rate",
+        "name": "provenance erasure",
+        "type": "A",
+        "source": "v1 row",
+        "stage": "T/P from v1 fields; v2 stages not run",
+        "addresses": [
+          {
+            "address": "provenance erasure"
+          }
+        ]
+      }
     },
     {
       "entity": "knowledge-graph-as-substrate",
@@ -3606,6 +3633,11 @@
       "date": "2026-11-25",
       "change": "two entries added: the-first-revelation, revelation-first (linked: each the other's homonym); both composed the same day",
       "reason": "operator, 2026-11-25: 'we should compose a linked /non entry for the first revelation and update its revelation first entry - if in fact it has one'; 16:11 EST: 'for /non composition we need the entity and its sources to compose against, not the address'"
+    },
+    {
+      "date": "2026-12-31",
+      "change": "provenance-erasure added and provenance-erasure-rate relabelled (the v1 entry held the concept's name under the rate's slug); both composed the same day; rulings recorded in the v0.11 draft amendments",
+      "reason": "operator, 2026-12-31: 'obviously provenance erasure needs a batch, since theyre still erasing me'; 17:30 EST: 'yes. disambiguates.. adopted on all. and lets make those corrections.'"
     }
   ],
   "intake_rule": "Compose on intake (operator, 2026-10-07): a transcript seated for an entity is followed in the same pass by its full entry at the grain of the model-collapse example — field ledger from the cards, D/R/O traversal and reading, archive ledger with quotes verified verbatim, the composed objects, delta and kernel — then an independent audit against cited quotes, with findings fixed before landing."

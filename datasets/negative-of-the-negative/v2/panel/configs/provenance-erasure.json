@@ -1,0 +1,79 @@
+{
+ "row": "provenance-erasure",
+ "address": "Characterize the concept of Provenance erasure.",
+ "entity": "Provenance erasure, the concept: the systematic loss of authorial lineage, context or ownership through synthesis, compression or institutional action (#1386; #1892 §2), developed by Lee Sharks as a framework from 2 January 2026 (#210, #209; the rate #251, #250, #716; the three depths #725, #1469; Erasure Skew #769, #157; the second-order operations #138, #169, #198; the three domains and extraction, not omission, #729, #1369; the backward extension #1485, #1512; the framework hologram #1892). The phrase is prior in art history (Martin, Past & Present, 2025; #1892 §1.2) and is used later for a delegation metric (Zhou et al., EMNLP 2026; #1892 §6a, #1878).",
+ "row_type": "A (the archive developed the concept as a framework; the phrase has prior descriptive use and a later homonymous metric)",
+ "aliases": [
+  {
+   "pattern": "\\bprovenance[- ]erasure\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\berasure of provenance\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bprovenance[- ]erased\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bPER-[MCDF2]\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bprovenanceerasure\\.org\\b",
+   "flags": "i"
+  }
+ ],
+ "classes": [
+  {
+   "term": "provenance loss / attribution loss (the framework's weak markers)",
+   "pattern": "\\b(provenance loss|loss of provenance|attribution loss|loss of attribution)\\b",
+   "flags": "i",
+   "basis": "archive: #1892 §1a.3 ('Weak: provenance erasure; erasure of provenance; provenance loss; attribution loss. Each alone can arise independently.'); field: B2 (Zhou et al., abstract: delegation 'strips trust metadata ... and 44% of source attribution')"
+  },
+  {
+   "term": "metadata and credential stripping (the field's digital-media sense)",
+   "pattern": "\\b(metadata strip\\w*|strip\\w* (the )?metadata|content credentials)\\b",
+   "flags": "i",
+   "basis": "field: B3 (C2PA Viewer, what-is-c2pa: 'Strip attacks: A non-C2PA tool can save a JPEG without the manifest container, silently removing all credentials.'); B5 (C2PA home: 'It’s called Content Credentials'); archive: #1190 (title: 'as Extension of C2PA')"
+  }
+ ],
+ "classes_note": "Two classes, each stated by a source at the locus given. 'PER' alone is not searched (it collides with ordinary English and other acronyms); the dimension labels are. The Provenance Erasure Rate is reached by the alias 'provenance erasure'. The address is the bare characterization question of EA-ES-PC-01 (OFFREG-provenance-erasure, bare, 2026-12-28).",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass, 2026-12-31, for the /non row provenance-erasure at the address 'Characterize the concept of Provenance erasure.' (pc01-offreg-provenance-erasure-bare-google-20261228, OBS-1d5a82e70016, ADDR-b3df193f4b6f), Google AI Overview, signed out, incognito. Defining papers read whole before the pass: #1892, #716, #1386, #729; #138 read at its abstract, §0–§VI. Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from, set after reading).",
+ "hop_from": [
+  209,
+  210,
+  250,
+  251,
+  291,
+  604,
+  716,
+  95,
+  725,
+  729,
+  138,
+  769,
+  157,
+  169,
+  198,
+  943,
+  1068,
+  1736,
+  1459,
+  1469,
+  1485,
+  1512,
+  1523,
+  1525,
+  1797,
+  1823,
+  1874,
+  1876,
+  1877,
+  1878,
+  1889,
+  1892
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "row": "provenance-erasure-rate",
+ "fetched_by": "Claude (Opus 5.5), subagent, 2026-12-31",
+ "agent": "Mozilla/5.0 (compatible; non-composer)",
+ "tool": "curl -sS -L --compressed (via the session's proxy; TLS verified against the CA bundle)",
+ "sources": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "role": "chips 1–4 (ACL Anthology) and the paper the body names ('as defined in the EMNLP 2026 paper Trust Cascade through Provenance Erasure'); also organic result 1",
+   "card": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "url": "https://aclanthology.org/2026.emnlp-main.1005.pdf",
+   "files": {
+    "B1.pdf": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B1.pdf",
+     "sha256": "9e34f745953f1bb9b4a29b9086e4f06da3271ff26dc3b3a691b2767627825091",
+     "url": "https://aclanthology.org/2026.emnlp-main.1005.pdf",
+     "http": "200",
+     "at": "2026-12-31T21:51:24Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B1-abs.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B1-abs.html",
+     "sha256": "37fa377423c784bcd4c3f4f0a719f09dd5922766329548fdb8568e5fd09eb563",
+     "url": "https://aclanthology.org/2026.emnlp-main.1005/",
+     "http": "200",
+     "at": "2026-12-31T21:51:23Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B1.txt",
+     "sha256": "51d78ac1ee51e9338290aa0713a8e5a31b49de5ca8b8ebfbbe04bc5e06bbc7b9",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    },
+    "B1-abs.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B1-abs.txt",
+     "sha256": "106e6dd30d39716726ad9cd0a32e1bb2d2fe6780d7a4eef33474b7bd7817bc18",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    },
+    "B1-layout.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B1-layout.txt",
+     "sha256": "83ea375e114faa5a4dcec7dbeed11625e9e7b07169cf8b66fda27bee580dc307",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "no (a text search of B1.txt and B1-abs.txt finds none of Sharks, Crimson Hexagonal, alexanarch, provenanceerasure, 20004379)",
+   "surfaced_by_T": [
+    "chip 1",
+    "chip 2",
+    "chip 3",
+    "chip 4",
+    "body (context 1)"
+   ],
+   "claims": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25"
+   ]
+  },
+  {
+   "id": "B2",
+   "origin": "body_named",
+   "role": "named in the body of context 2; resolved to the framework's own site (home page)",
+   "card": "Semantic Economy Institute — semanticeconomy.org (body-named: \"Lee Sharks' Semantic Economy framework\")",
+   "url": "https://www.semanticeconomy.org/",
+   "files": {
+    "B2.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B2.html",
+     "sha256": "8590bdb5c38ab0377cbd9669126c69dbf84a7640dec2795a5e2577e9be353ecb",
+     "url": "https://www.semanticeconomy.org/",
+     "http": "200",
+     "at": "2026-12-31T21:53:28Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B2.txt",
+     "sha256": "cf16a8212fdd2c64db958bdc49e03dfcf5fe5dbf85d463dbd672c33c34f86fad",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "yes (an archive surface)",
+   "surfaced_by_T": [
+    "body (context 2)"
+   ],
+   "claims": [
+    "F26",
+    "F27",
+    "F28",
+    "F29"
+   ]
+  },
+  {
+   "id": "B3",
+   "origin": "body_named",
+   "role": "named in the body of context 2; resolved to the current version's record page on alexanarch.org (#1530, ACTIVE; #156 and #817 superseded); carried here once, in B_D, and not again in A",
+   "card": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "url": "https://www.alexanarch.org/s/records/1530/",
+   "files": {
+    "B3.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B3.html",
+     "sha256": "d58e0aa8eaf416eafe9e1b626de1389af8265f5ecfa773ca5149c7d9df6563ad",
+     "url": "https://www.alexanarch.org/s/records/1530/",
+     "http": "200",
+     "at": "2026-12-31T21:53:28Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B3.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B3.txt",
+     "sha256": "899a5f88ae7d5eb9751488eeba05050d567018d11f4a69c491e3ac0e0b44f0c9",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "yes (an archive surface)",
+   "surfaced_by_T": [
+    "body (context 2)"
+   ],
+   "claims": [
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F63"
+   ]
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "role": "a second source behind chip 1, shown only as '+1' on the paste: no title, snippet or URL; unresolvable from the transcript",
+   "card": "the '+1' behind chip 1 (unresolved)",
+   "url": null,
+   "files": {},
+   "names_archive": "—",
+   "surfaced_by_T": [
+    "chip 1 (+1)"
+   ],
+   "claims": []
+  },
+  {
+   "id": "B5",
+   "origin": "own_page",
+   "role": "the rate's canonical surface (#1386); not on the card rail; organic result 3 on the same page",
+   "card": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "url": "https://www.provenanceerasure.org/",
+   "files": {
+    "B5.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B5.html",
+     "sha256": "2e508e43b10fab1313345e5f40bc3c74c938adcebfda4b9633d7ba5a09a89eb0",
+     "url": "https://www.provenanceerasure.org/",
+     "http": "200",
+     "at": "2026-12-31T21:53:29Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B5.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B5.txt",
+     "sha256": "ccf181415a99477302d66ae5ea5d6d37185a300563d82a04ba56cd17a74e41a5",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "yes (an archive surface)",
+   "surfaced_by_T": [],
+   "claims": [
+    "F38",
+    "F39",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F44",
+    "F45",
+    "F46",
+    "F47",
+    "F48"
+   ]
+  },
+  {
+   "id": "B6",
+   "origin": "own_page",
+   "role": "the rate's priority page, posted 2026-12-29, two days after T; not on the page of results",
+   "card": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "url": "https://www.provenanceerasure.org/rate/",
+   "files": {
+    "B6.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B6.html",
+     "sha256": "2559ad82f2b7f952d749b1de8a348179f251144898710ba295cd5fb56e3dc859",
+     "url": "https://www.provenanceerasure.org/rate/",
+     "http": "200 (redirected to /rate)",
+     "at": "2026-12-31T21:53:29Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B6.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B6.txt",
+     "sha256": "fc9a32fd68dc6588aa786468105cb35c7575d6a80877fcb85ab5a1e0c839d0e9",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "yes (an archive surface)",
+   "surfaced_by_T": [],
+   "claims": [
+    "F49",
+    "F50",
+    "F51",
+    "F52",
+    "F53",
+    "F54",
+    "F55"
+   ]
+  },
+  {
+   "id": "B7",
+   "origin": "own_page",
+   "role": "the module's page on the canonical surface",
+   "card": "provenanceerasure.org/module/ — Self-Audit Module for Public Summarizers v3.2 (own page)",
+   "url": "https://www.provenanceerasure.org/module/",
+   "files": {
+    "B7.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B7.html",
+     "sha256": "72f9c508277c6276407e227eea47c5b506d7f0da711cebb50322d7d618fdddc8",
+     "url": "https://www.provenanceerasure.org/module/",
+     "http": "200 (redirected to /module)",
+     "at": "2026-12-31T21:53:29Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B7.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B7.txt",
+     "sha256": "d10159c5657c7400b812e8bd3d4c3910fbcc8de76721438b32dd3fcd20983643",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "yes (an archive surface)",
+   "surfaced_by_T": [],
+   "claims": [
+    "F56",
+    "F57",
+    "F58",
+    "F59"
+   ]
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "role": "the record of the article's absence",
+   "card": "Wikipedia — Provenance Erasure Rate (no article; no article-space result)",
+   "url": "https://en.wikipedia.org/wiki/Provenance_Erasure_Rate",
+   "files": {
+    "B8-raw.wiki": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-raw.wiki",
+     "sha256": "d1647babda4b9d01922865f6ecb65d8f8fdc32c5f9f701a468e93c9aaf4b5113",
+     "url": "https://en.wikipedia.org/w/index.php?title=Provenance_Erasure_Rate&action=raw",
+     "http": "404",
+     "at": "2026-12-31T21:53:29Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-raw2.wiki": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-raw2.wiki",
+     "sha256": "8299fe7d10107b48260ae09e5100148ed467b00c7d971ef92c673f5560883796",
+     "url": "https://en.wikipedia.org/w/index.php?title=Provenance_erasure_rate&action=raw",
+     "http": "404",
+     "at": "2026-12-31T21:53:30Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-raw3.wiki": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-raw3.wiki",
+     "sha256": "64620904b84c0e86754036114e5f47c8a30f8ae298f74dc2dbff9134ec8c5253",
+     "url": "https://en.wikipedia.org/w/index.php?title=Provenance_erasure&action=raw",
+     "http": "404",
+     "at": "2026-12-31T21:53:30Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-page.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-page.html",
+     "sha256": "f9e1bb5d07916d0a285282fe383e1c5e689624e4398ebf20f813d9e5121687f5",
+     "url": "https://en.wikipedia.org/wiki/Provenance_Erasure_Rate",
+     "http": "429 at 2026-12-31T21:53:29Z; retried after 20 s: 404 ('Wikipedia does not have an article with this exact name')",
+     "at": "2026-12-31T21:53:57Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-search.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-search.html",
+     "sha256": "2a3c8a9dc0182ef7402ea8f16e17609a1bfaa0ca7c98b31f67c693e2a385194e",
+     "url": "https://en.wikipedia.org/w/index.php?search=%22provenance+erasure+rate%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+     "http": "429 at 2026-12-31T21:53:30Z; retried after 35 s: 200 (no results)",
+     "at": "2026-12-31T21:54:12Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-search2.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-search2.html",
+     "sha256": "f0067c3e654bf7bee11f4226c532edc6f9b0f7afd9a380d7ca265a371e1a0824",
+     "url": "https://en.wikipedia.org/w/index.php?search=%22provenance+erasure%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+     "http": "200 (no results)",
+     "at": "2026-12-31T21:53:30Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-wikidata-429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-wikidata-429.txt",
+     "sha256": "ea80b2e057874ca1ca6926029b94d88739c13d4195d5e9bc9b2205b0f5c4ceeb",
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Provenance%20Erasure%20Rate&language=en&format=json",
+     "http": "429 (rate limited; not retried; Wikidata is outside B_R)",
+     "at": "2026-12-31T21:55Z",
+     "agent": "Mozilla/5.0 (compatible; non-composer)"
+    },
+    "B8-page.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-page.txt",
+     "sha256": "d49df67f2788e0fdc5bb8e9b2435d216204d35218e93782aaddaa552abad1326",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    },
+    "B8-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-search.txt",
+     "sha256": "3c9d5148eef8e271760dd2bb1fc6ec413f4760d4677180178b75c8cb857be8b0",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    },
+    "B8-search2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/B8-search2.txt",
+     "sha256": "2adcde5ecfbfe2068ea74c197113858719412bcb8e9aa0a8d38c39978791f0f4",
+     "derived": "text extracted from the saved file (pdftotext for the PDF; tags stripped for HTML), read for extraction"
+    }
+   },
+   "names_archive": "—",
+   "surfaced_by_T": [],
+   "claims": [
+    "F60",
+    "F61",
+    "F62"
+   ]
+  }
+ ],
+ "transcript": {
+  "T1": {
+   "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/T1-pc01-pc-060-bare-google-20261227.txt",
+   "sha256": "9d6d512571ebce553f47726b022005c396c628b15a78dc920973199a5791f4fb",
+   "of": "the registry's cleaned transcript"
+  },
+  "T1_raw": {
+   "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/T1-raw-pc01-pc-060-bare-google-20261227.txt",
+   "sha256": "2695023f207bee6627e668556aefcabfd84368412d8dc544661e3a98efb47ac4",
+   "of": "the raw paste with the ordinary results"
+  }
+ },
+ "organic": {
+  "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/O-organic-results-20261227.txt",
+  "sha256": "6c6dd6190c7af274d9576add94ab9828a1480694061694a135478fc828439032"
+ },
+ "searches": [
+  "WebSearch 'Trust Cascade through Provenance Erasure Zhou aclanthology' (2026-12-31): the Anthology record 2026.emnlp-main.1005",
+  "WebSearch for an arXiv preprint (2026-12-31): none found; neighbours only"
+ ]
+}
