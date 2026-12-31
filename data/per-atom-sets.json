@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 716,
- "with_atom_set": 712,
+ "count": 717,
+ "with_atom_set": 713,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -225310,6 +225310,294 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-31",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-31"
+  },
+  {
+   "id": "TGT-dep-1895-engineered-erasure",
+   "name": "Engineered Erasure",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Journal article (Machine-Mediated Reception Studies); empirical results report with supplementary document and data release': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1895,
+     "title_quote": "Engineered Erasure"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Dr. Orin Trace & Rex Fraction Nobel Glas",
+      "Nobel Glas, Dr. Orin Trace & Rex Fraction",
+      "editor-aperture Lee Sharks"
+     ],
+     "reference": "Dr. Orin Trace & Rex Fraction Nobel Glas and editor-aperture Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Nobel Glas, Dr. Orin Trace & Rex Fraction; editor-aperture Lee Sharks",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Engineered Erasure"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Engineered Erasure",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-31",
+      "31 December 2026",
+      "December 31, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-31",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Machine-Mediated Reception Studies (MMRS)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Machine-Mediated Reception Studies (MMRS)",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Journal article (Machine-Mediated Reception Studies); empirical results report with supplementary document and data release",
+     "evidence": [
+      {
+       "record_quote": "Journal article (Machine-Mediated Reception Studies); empirical results report with supplementary document and data release",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The paper reads the substitutions as transfers of standing and the denials as ontology laundering (#1634), shows that the family-level audit of attribution sharding (#185, #1736) rates these query families intact while recoverability belongs to the reader's repertoire, sets out the costs by party, and sets the evidence beside the epistemic toll placed on saying it.",
+     "evidence": [
+      {
+       "record_quote": "The paper reads the substitutions as transfers of standing and the denials as ontology laundering (#1634), shows that the family-level audit of attribution sharding (#185, #1736) rates these query families intact while recoverability belongs to the reader's repertoire, sets out the costs by party, and sets the evidence beside the epistemic toll placed on saying it.",
+       "locus": "data/registry.json #1895"
+      }
+     ],
+     "basis": "the work's own statement of what it does (SPXI packet lead, or the description's question or 'It/This ... <verb>' sentence)"
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1889",
+      "Engineered Erasure",
+      "#1887",
+      "#1885",
+      "#1766",
+      "Critique of Pure Inference",
+      "#438",
+      "PROTOCOLS AND ALGORITHMS",
+      "#106",
+      "Semantic Physics",
+      "#1873",
+      "Transactional Erasure Skew",
+      "#1884",
+      "Transactional Erasure Skew, Addendum 2",
+      "#1634",
+      "Ontological Economy",
+      "#185",
+      "The Steganographic Bracket",
+      "#1736",
+      "Attribution Sharding",
+      "#1666",
+      "The Margin of Flattening",
+      "#1527",
+      "Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral",
+      "#1849",
+      "The Country Club at the Retrieval Gate",
+      "#398",
+      "The Soteriological Operator Framework",
+      "#716",
+      "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "#157",
+      "Erasure Skew"
+     ],
+     "reference": "Engineered Erasure (#1889), Engineered Erasure (#1887), Engineered Erasure (#1885), Critique of Pure Inference (#1766), PROTOCOLS AND ALGORITHMS (#438), Semantic Physics (#106), Transactional Erasure Skew (#1873), Transactional Erasure Skew, Addendum 2 (#1884), Ontological Economy (#1634), The Steganographic Bracket (#185), Attribution Sharding (#1736), The Margin of Flattening (#1666), Absence-as-Nonexistence, the Elicited Counterfactual, and Candidate Appraisal Conferral (#1527), The Country Club at the Retrieval Gate (#1849), The Soteriological Operator Framework (#398), Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs (#716), Erasure Skew (#157)",
+     "evidence": [
+      {
+       "record_quote": "#1889",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "#1887",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "#1885",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "#1766",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "#438",
+       "locus": "data/registry.json #1895"
+      },
+      {
+       "record_quote": "#106",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1895",
+      "AXN:0FC7",
+      "deposit 1895",
+      "0FC7"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0FC7.EMPIRICAL.🌳⏰🤙🔻🌿🌳",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.3"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.3",
+       "locus": "data/registry.json #1895"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "framework",
+    "tradition",
+    "corpus",
+    "purpose",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1895 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: claim boundary.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-31",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-31"
   }
  ],
  "entity_pass": {
@@ -226402,6 +226690,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1894-the-counter-mediation-ratchet"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-31",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1895-engineered-erasure"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
