@@ -79,9 +79,11 @@
  "deposits": {
   "count": null,
   "assigned": [],
-  "method": null,
+  "method": "the registry's journal field, joined on venue_string; counted at build by scripts/build_venue_catalogues.py, never typed",
   "audited_through": null,
-  "locators": []
+  "locators": [],
+  "catalogue": "https://www.alexanarch.org/where/mmrs/",
+  "catalogue_data": "data/api/venues/mmrs.json"
  },
  "string_status": "Retroactively ratified 2026-08-15 (operator) — chartered five days after the Press Layer spec, so never ratified under its field discipline until now.",
  "rulings": [
@@ -89,6 +91,11 @@
    "date": "2026-08-15",
    "by": "operator",
    "what": "Assembly Chorus on the editorial board, as a collective mantle co-holding the office; TACHYON is its EiC."
+  },
+  {
+   "date": "2026-12-31",
+   "by": "operator",
+   "what": "Charters and their publications reconciled in the data: the charter stands, its divergence from practice is noted below it, the journal's catalogue lists what it has published, and a reading sets the declared scope against it (\"adopted - lets run it\", 12:50; \"extend. keep. lets run it.\", 13:20)."
   }
  ],
  "notes": null,
@@ -108,7 +115,11 @@
    "record_url": "https://alexanarch.org/s/records/1031/",
    "title": "machinemediation.org — Machine-Mediated Reception Studies: Journal Home, System Manifest, and Canonical Data Infrastructure Description (as recorded by DataCite)"
   },
-  "surface": "https://machinemediation.org/",
+  "surface": {
+   "url": "https://www.alexanarch.org/where/mmrs/",
+   "what": "the catalogue, generated from the registry by scripts/build_venue_catalogues.py",
+   "since": "2026-12-31"
+  },
   "doi": null,
   "doi_status": null,
   "resolver": {
@@ -192,5 +203,71 @@
   "method": "Grouped by title for now. Introductions, editing and standalone deposit to follow."
  },
  "registry_string": "Machine-Mediated Reception Studies (MMRS)",
- "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field."
+ "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field.",
+ "linked_from": {
+  "observed": "2026-12-31",
+  "method": "fleet site pages linking an alexanarch record of this venue, counted per site over each site's repository; sites linking five or more works",
+  "sites": [
+   {
+    "site": "operativesemiotics.org",
+    "works_linked": 132
+   },
+   {
+    "site": "crimsonhexagonal.org",
+    "works_linked": 122
+   },
+   {
+    "site": "semanticphysics.org",
+    "works_linked": 47
+   },
+   {
+    "site": "godkinggoogle.com",
+    "works_linked": 40
+   },
+   {
+    "site": "metadatapacket.dev",
+    "works_linked": 22
+   },
+   {
+    "site": "provenanceerasure.org",
+    "works_linked": 20
+   },
+   {
+    "site": "revelationfirst.com",
+    "works_linked": 14
+   },
+   {
+    "site": "leesharks.com",
+    "works_linked": 14
+   },
+   {
+    "site": "semanticeconomy.org",
+    "works_linked": 13
+   },
+   {
+    "site": "machinemediation.org",
+    "works_linked": 11
+   },
+   {
+    "site": "spxi.dev",
+    "works_linked": 10
+   },
+   {
+    "site": "lagrangeobservatory.org",
+    "works_linked": 10
+   },
+   {
+    "site": "traininglayerliterature.org",
+    "works_linked": 6
+   },
+   {
+    "site": "maryleelabor.org",
+    "works_linked": 6
+   },
+   {
+    "site": "holographickernel.org",
+    "works_linked": 6
+   }
+  ]
+ }
 }

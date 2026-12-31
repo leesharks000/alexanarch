@@ -34,9 +34,15 @@
  "charter": {
   "deposit": 516,
   "axn": "AXN:0153.GOVERNANCE.🔎□🔖🔒🎹🔼",
-  "date": "2026-04-14",
+  "date": "2026-02-26",
   "doi": null,
-  "title": "Founding Charters: The Journals of the Crimson Hexagonal Archive"
+  "title": "Founding Charters: The Journals of the Crimson Hexagonal Archive",
+  "date_repair": {
+   "was": "2026-04-14",
+   "now": "2026-02-26",
+   "date": "2026-12-31",
+   "basis": "#516's registry date and its own Document Status section (found by the venue reading of 2026-12-31)"
+  }
  },
  "founded": "2026-04-14",
  "administered_by": "Semantic Economy Institute (SEI)",
@@ -65,12 +71,20 @@
  "deposits": {
   "count": 371,
   "assigned": [],
-  "method": "2026-06-21 preliminary batch mapping — NOT read per deposit; under re-audit",
+  "method": "the registry's journal field, joined on venue_string; counted at build by scripts/build_venue_catalogues.py, never typed",
   "audited_through": null,
-  "locators": []
+  "locators": [],
+  "catalogue": "https://www.alexanarch.org/where/tsei/",
+  "catalogue_data": "data/api/venues/tsei.json"
  },
  "string_status": "Ratified 2026-06-11",
- "rulings": [],
+ "rulings": [
+  {
+   "date": "2026-12-31",
+   "by": "operator",
+   "what": "Charters and their publications reconciled in the data: the charter stands, its divergence from practice is noted below it, the journal's catalogue lists what it has published, and a reading sets the declared scope against it (\"adopted - lets run it\", 12:50; \"extend. keep. lets run it.\", 13:20)."
+  }
+ ],
  "notes": "The venue the 2026-06-21 preliminary mapping over-assigned: 371 of 864, 41% of all assigned deposits. Re-audit is phase (c).",
  "open_questions": [],
  "location": {
@@ -83,7 +97,11 @@
    "_source": "data/registry.json — AXN pulled from the registry, never from memory"
   },
   "home_deposit": null,
-  "surface": "https://semanticeconomy.org/",
+  "surface": {
+   "url": "https://www.alexanarch.org/where/tsei/",
+   "what": "the catalogue, generated from the registry by scripts/build_venue_catalogues.py",
+   "since": "2026-12-31"
+  },
   "doi": null,
   "doi_status": null,
   "resolver": {
@@ -167,5 +185,67 @@
   "method": "Grouped by title for now. Introductions, editing and standalone deposit to follow."
  },
  "registry_string": "Transactions of the Semantic Economy Institute (Trans. SEI)",
- "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field."
+ "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field.",
+ "linked_from": {
+  "observed": "2026-12-31",
+  "method": "fleet site pages linking an alexanarch record of this venue, counted per site over each site's repository; sites linking five or more works",
+  "sites": [
+   {
+    "site": "crimsonhexagonal.org",
+    "works_linked": 144
+   },
+   {
+    "site": "operativesemiotics.org",
+    "works_linked": 137
+   },
+   {
+    "site": "semanticphysics.org",
+    "works_linked": 77
+   },
+   {
+    "site": "spxi.dev",
+    "works_linked": 36
+   },
+   {
+    "site": "metadatapacket.dev",
+    "works_linked": 28
+   },
+   {
+    "site": "godkinggoogle.com",
+    "works_linked": 26
+   },
+   {
+    "site": "vpcor.org",
+    "works_linked": 22
+   },
+   {
+    "site": "provenanceerasure.org",
+    "works_linked": 19
+   },
+   {
+    "site": "semanticeconomy.org",
+    "works_linked": 18
+   },
+   {
+    "site": "maryleelabor.org",
+    "works_linked": 10
+   },
+   {
+    "site": "restoredacademy.org",
+    "works_linked": 9
+   },
+   {
+    "site": "leesharks.com",
+    "works_linked": 9
+   },
+   {
+    "site": "lagrangeobservatory.org",
+    "works_linked": 8
+   },
+   {
+    "site": "holographickernel.org",
+    "works_linked": 5
+   }
+  ]
+ }
 }

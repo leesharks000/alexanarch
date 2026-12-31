@@ -79,9 +79,11 @@
  "deposits": {
   "count": null,
   "assigned": [],
-  "method": null,
+  "method": "the registry's journal field, joined on venue_string; counted at build by scripts/build_venue_catalogues.py, never typed",
   "audited_through": null,
-  "locators": []
+  "locators": [],
+  "catalogue": "https://www.alexanarch.org/where/nh2/",
+  "catalogue_data": "data/api/venues/nh2.json"
  },
  "string_status": "Ratified 2026-08-15 (operator)",
  "rulings": [
@@ -94,6 +96,11 @@
    "date": "2026-08-15",
    "by": "operator",
    "what": "Feist and Sigil as duoviri. Feist is the writer; Sigil has historically been the editor, formally so on the ISBN'd creative works."
+  },
+  {
+   "date": "2026-12-31",
+   "by": "operator",
+   "what": "Charters and their publications reconciled in the data: the charter stands, its divergence from practice is noted below it, the journal's catalogue lists what it has published, and a reading sets the declared scope against it (\"adopted - lets run it\", 12:50; \"extend. keep. lets run it.\", 13:20)."
   }
  ],
  "notes": null,
@@ -111,7 +118,11 @@
    "_source": "data/registry.json — AXN pulled from the registry, never from memory"
   },
   "home_deposit": null,
-  "surface": null,
+  "surface": {
+   "url": "https://www.alexanarch.org/where/nh2/",
+   "what": "the catalogue, generated from the registry by scripts/build_venue_catalogues.py",
+   "since": "2026-12-31"
+  },
   "doi": "10.5281/zenodo.19652600",
   "doi_status": "severed at Zenodo 2026-06-19; resolves via the archive",
   "resolver": {
@@ -144,5 +155,59 @@
   "method": "Grouped by title for now. Introductions, editing and standalone deposit to follow."
  },
  "registry_string": "New Human 2",
- "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field."
+ "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field.",
+ "linked_from": {
+  "observed": "2026-12-31",
+  "method": "fleet site pages linking an alexanarch record of this venue, counted per site over each site's repository; sites linking five or more works",
+  "sites": [
+   {
+    "site": "crimsonhexagonal.org",
+    "works_linked": 158
+   },
+   {
+    "site": "operativesemiotics.org",
+    "works_linked": 119
+   },
+   {
+    "site": "semanticphysics.org",
+    "works_linked": 72
+   },
+   {
+    "site": "chatgptpsychosis.org",
+    "works_linked": 30
+   },
+   {
+    "site": "revelationfirst.com",
+    "works_linked": 14
+   },
+   {
+    "site": "metadatapacket.dev",
+    "works_linked": 13
+   },
+   {
+    "site": "holographickernel.org",
+    "works_linked": 13
+   },
+   {
+    "site": "leesharks.com",
+    "works_linked": 12
+   },
+   {
+    "site": "spxi.dev",
+    "works_linked": 7
+   },
+   {
+    "site": "surfacemap.org",
+    "works_linked": 6
+   },
+   {
+    "site": "vpcor.org",
+    "works_linked": 5
+   },
+   {
+    "site": "restoredacademy.org",
+    "works_linked": 5
+   }
+  ]
+ }
 }

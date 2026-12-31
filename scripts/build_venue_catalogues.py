@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 REG = ROOT / "data/registry.json"
 VEN = ROOT / "datasets/venues"
 BASE = "https://www.alexanarch.org"
-CATALOGUED = ["tse"]   # venues with a catalogue; the pilot is TSE (operator, 2026-12-31 12:50)
+CATALOGUED = ["grammata", "jcs", "mmrs", "nh2", "pjfs", "tsei", "tse", "cha"]   # pilot TSE (12:50); all (13:20, "lets run it")
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -110,19 +110,36 @@ def build(vid, deps):
                       f'<td>{", ".join(f"<a href=\"/s/records/{n}/\">#{n}</a>" for n in g["deposits"])}</td></tr>'
                       for g in reading["groups"])
         dec = reading["declared"]
-        scope_html = (f'<h2 id="scope">Declared and published</h2>'
-                      f'<p><b>The charter</b> (<a href="/s/records/{dec["charter"]["deposit"]}/">#{dec["charter"]["deposit"]}</a>, {e(dec["charter"]["date"])}): {e(dec["charter"]["scope"])}. '
-                      f'It excludes: {"; ".join(e(x) for x in dec["charter"]["excluded"])}.</p>'
-                      f'<p><b>Extended</b> {e(dec["extension"]["date"])} by {e(dec["extension"]["by"])}: {e(dec["extension"]["scope"])}.</p>'
-                      f'<p><b>Published</b>, read {e(reading["read"])}: {e(reading["_what"])}</p>'
-                      f'<table class="scope"><tr><th>Group</th><th>Records</th><th>Against the declared scope</th><th>The records</th></tr>{trs}</table>'
-                      + "".join(f"<p>{e(n)}</p>" for n in reading.get("notes", []))
-                      + f'<p>The reading as data: <a href="/{reading_path}">{e(reading_path)}</a>.</p>')
+        ch = dec["charter"]
+        parts = [f'<h2 id="scope">Declared and published</h2>',
+                 f'<p><b>The charter</b> (<a href="/s/records/{ch["deposit"]}/">#{ch["deposit"]}</a>, {e(ch.get("date"))}): {e(str(ch.get("scope") or "").rstrip("."))}. '
+                 + (f'It excludes: {"; ".join(e(x) for x in ch["excluded"])}.' if ch.get("excluded") else "") + '</p>']
+        for k in ("extension", "extension_2"):
+            x = dec.get(k)
+            if isinstance(x, dict):
+                parts.append(f'<p><b>Extended</b> {e(x.get("date"))} by {e(x.get("by"))}: {e(str(x.get("scope") or "").rstrip("."))}.</p>')
+        parts += [f'<p><b>Published</b>, read {e(reading["read"])}: {e(reading["_what"])}</p>',
+                  f'<table class="scope"><tr><th>Group</th><th>Records</th><th>Against the declared scope</th><th>The records</th></tr>{trs}</table>']
+        parts += [f"<p>{e(n)}</p>" for n in reading.get("notes", [])]
+        parts += [f'<p><b>Ruled</b> {e(x["date"])}: {e(x["what"])}</p>' for x in reading.get("rulings", [])]
+        parts.append(f'<p>The reading as data: <a href="/{reading_path}">{e(reading_path)}</a>.</p>')
+        scope_html = "".join(parts)
+    lf = rec.get("linked_from") or {}
+    linked = "".join(f'<div class="ecorow"><span class="name"><a href="https://www.{e(x["site"]) if not x["site"].endswith("vercel.app") else e(x["site"])}/">{e(x["site"])}</a></span><span class="what">links {x["works_linked"]} of its works</span></div>'
+                     for x in lf.get("sites", []))
     hosted = "".join(f'<div class="ecorow"><span class="name"><a href="{e(h["url"])}">{e(h["site"])}</a></span><span class="what">{e(h["carries"])}</span></div>'
                      for h in rec.get("hosted_at", []))
-    issue_html = (f'<p>An inaugural issue, <i>{e(issue["title"])}</i>, was proposed on {e(issue.get("written"))} as an ordered selection of '
-                  f'{len(issue.get("contents", []))} works. Its status: <b>{e(issue.get("status"))}</b>. '
-                  f'{e(issue.get("status_note") or "")} <a href="/datasets/venues/issues/{vid}-1.json">The issue record</a>.</p>') if issue else ""
+    if issue and issue.get("status") == "PUBLISHED":
+        dep = issue.get("deposit")
+        issue_html = (f'<p>Its inaugural issue, <i>{e(issue["title"])}</i>, was published ({e(issue.get("date"))}'
+                      + (f', <a href="/s/records/{dep}/">#{dep}</a>' if dep else "") + f'). After it the journal went on by serial accretion. '
+                      f'<a href="/datasets/venues/issues/{vid}-1.json">The issue record</a>.</p>')
+    elif issue:
+        issue_html = (f'<p>An inaugural issue, <i>{e(issue["title"])}</i>, was proposed on {e(issue.get("written"))} as an ordered selection of '
+                      f'{len(issue.get("contents", []))} works. Its status: <b>{e(issue.get("status"))}</b>. '
+                      f'{e(issue.get("status_note") or "")} <a href="/datasets/venues/issues/{vid}-1.json">The issue record</a>.</p>')
+    else:
+        issue_html = ""
     page = f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -138,12 +155,13 @@ def build(vid, deps):
 <p class="overview"><b>{len(groups)} works</b> ({len(live)} records, counting each version), published {e(data['first'])} to {e(data['latest'])}. Generated from the registry on {today}.</p>
 <p>Duoviri: {", ".join(e(x) for x in ed.get("duoviri", []))}. Board: {"; ".join(e(x) for x in ed.get("board", [])) or "none"}. Emeritus: {"; ".join(e(x) for x in ed.get("emeritus", [])) or "none"}.</p>
 <h2 id="model">How this journal publishes</h2>
-<p>The journal publishes by serial accretion. Each work joins it at deposit, recorded in the work's own record. {len(pre)} of its records are dated before the charter of {e(charter.get('date'))}; the journal was assigned to them by the reading pass of 15 August 2026.</p>
+<p>{"The province holds" if rec.get("class") == "province" else "The journal publishes"} by serial accretion. Each work joins at deposit, recorded in the work's own record. This is the model the archive declared for its journals before any issue was proposed: the distributed journal has "no issue boundary", and a record carrying the journal's name is an item of the journal (<a href="/s/records/57/">#57</a>, the call for papers of 11 April 2026, and <a href="/s/records/189/">#189</a>, the press layer of 11 June 2026, which adds that "the metadata operation is the publication event" and that a press "may assemble its back-catalog from work already on the public record"). {len(pre)} of its records are dated before its charter of {e(charter.get('date'))}; they joined by the reading pass of 15 August 2026.</p>
 {issue_html}
 <p>The charter (<a href="/s/records/{e(charter.get('deposit'))}/">#{e(charter.get('deposit'))}</a>) stands as deposited; how it stands against this practice is noted below its text.</p>
 {scope_html}
 <h2 id="hosted">Where the work is also held</h2>
-<div class="eco">{hosted or '<div class="ecorow"><span class="what">Held at Alexanarch only.</span></div>'}</div>
+<div class="eco">{hosted or '<div class="ecorow"><span class="what">Held at Alexanarch; no site of the fleet is recorded as carrying its works.</span></div>'}</div>
+{f'<h2 id="linked">Where it is linked</h2><p>Sites of the fleet whose pages link its works (observed {e(lf.get("observed"))}).</p><div class="eco">{linked}</div>' if linked else ""}
 <h2 id="catalogue">The catalogue</h2>
 <p>Newest first. Versions of one work are listed under the current one.{f" {len(withdrawn)} withdrawn position(s) are counted and not listed." if withdrawn else ""}</p>
 {''.join(rows())}
