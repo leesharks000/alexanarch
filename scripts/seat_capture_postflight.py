@@ -71,6 +71,10 @@ STEPS = [
     # surfaces and instruments (data/capture-joins.json, data/surface-joins/<domain>.json); RECS, the deposit pages and /non
     # render its confirmed relations within render_scope. Derived and deterministic; the seated records are not touched.
     ("JOIN", [sys.executable, "scripts/build_capture_joins.py"]),
+    # 2026-12-31: ROUTE after JOIN (it reads JOIN's appeared_in relations). The intake tag the operator asked for:
+    # every capture's candidate fleet surfaces, joined from recorded relations into data/api/capture-fleet-routes.json.
+    # A candidate is not a placement; nothing on any site changes.
+    ("ROUTE", [sys.executable, "scripts/build_capture_routes.py"]),
     ("RECS", [sys.executable, "scripts/build_capture_records.py"]),
     ("SYNC", [sys.executable, "scripts/sync_capture_dataset.py"]),
     # COUNTS (2026-11-10): data/api/counts.json, which every fleet page's data-count spans read through
