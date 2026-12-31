@@ -264,7 +264,32 @@ def main():
         outdir.mkdir(parents=True, exist_ok=True)
         (outdir / "index.html").write_text(card(name, seat, no, tpl))
         print(f"  wrote originals/{name}/index.html  ({len(seat_files(seat))} files listed)")
+    if targets:
+        sitemap_cards(pathlib.Path(a.tll), targets)
     return 0
+
+
+def sitemap_cards(root, names):
+    """2026-12-31: every card goes into the TLL sitemap when it is written. Before this the seatings wrote
+    cards and the sitemap stayed as it was, so 392 of 551 pages went unlisted (fleet sitemap pass,
+    2026-12-31). The card and the shelf index carry today's date (each is rewritten by the seating);
+    the grammar is the site's own (https://www.traininglayerliterature.org/<path>, no trailing slash)."""
+    import datetime
+    sm = root / "sitemap.xml"
+    if not sm.exists():
+        print("  no sitemap.xml in the TLL checkout; cards not listed", file=sys.stderr); return
+    xml = sm.read_text(); today = datetime.date.today().isoformat(); base = "https://www.traininglayerliterature.org"
+    def stamp(loc):
+        nonlocal xml
+        pat = re.compile(r"(<url><loc>" + re.escape(loc) + r"</loc><lastmod>)[^<]*(</lastmod>)")
+        if pat.search(xml):
+            xml = pat.sub(lambda m: m.group(1) + today + m.group(2), xml, count=1); return "dated"
+        xml = xml.replace("</urlset>", f"  <url><loc>{loc}</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>\n</urlset>", 1)
+        return "added"
+    done = [stamp(f"{base}/originals/{n}") for n in names]
+    stamp(f"{base}/originals")
+    sm.write_text(xml)
+    print(f"  sitemap.xml: {done.count('added')} card(s) added, {done.count('dated')} re-dated; /originals re-dated")
 
 
 if __name__ == "__main__":
