@@ -11570,7 +11570,7 @@
         "overall_conformance": "partial"
       },
       "external_metadata_path": "/data/external-metadata/AXN-04C5.json",
-      "version_series_id": "DUP-183",
+      "version_series_id": null,
       "title_repair": {
         "repaired_at": "2026-07-20",
         "old": "new human 2: a distributed journal of voice — Charter, Compiled Edition (2015), and Issue 1 of New Human 2 (2026)",
@@ -11716,8 +11716,16 @@
           "date": "2026-12-28",
           "status_before": "SUPERSEDED",
           "note": "Repair 2026-12-28 (operator 00:10: 'lets repair them all. mark as active if no successor found'): marked SUPERSEDED with no successor recorded; none found (its duplicate-series id DUP-183 names #183 (Zbigniew Mrozony — Provenance Anchor), a different work, and no record names a successor); status set to ACTIVE."
+        },
+        {
+          "date": "2026-12-31",
+          "field": "version_series_id",
+          "was": "DUP-183",
+          "now": null,
+          "note": "Repair (operator 2026-12-31 13:39, 'lets make those repairs'): the second store, data/deposits/AXN-04C5.md (the restoration of 2026-07-19), holds the body of the blog post that restoration fetched, the Zbigniew Mrozony provenance anchor, which is seated in its own right as #183 and #1029; it is not this record's work. The record's text is data/texts/AXN-04C5-text.md (the charter, the compiled 2015 edition and its artifacts), which the page renders and from which the AXN was re-derived on 2026-10-15. The second store is kept as the witness of that restoration, and the recovery source in related_identifiers_raw names the post it fetched, not the source of the record's text. The series id DUP-183, which paired this record with #183, a different work, is cleared."
         }
-      ]
+      ],
+      "remediation_note": "2026-12-31: how this charter stands against the journal's practice. The charter stands as deposited. On 4 August 2026 new human 2 became the journal of every creative work in the archive, with New Human Press as publisher of book- and collection-length works; since 15 August 2026 its duoviri are Jack Feist and Johannes Sigil. The journal publishes by serial accretion, a work joining it at deposit (#57; #189); the works are held at Alexanarch, not Zenodo, where the archive's DOIs were severed on 19 June 2026. 153 of its works are dated before this charter and joined it by the reading pass of 15 August 2026. Every work the journal has published (181 as of this note), and a reading of what it has published against what this charter declares: https://www.alexanarch.org/where/nh2/ On 31 December 2026 the operator ruled extensions for all: the charter informs the starting point, and the actual contributions retroactively shape the charter; every group of works read as outside the charter is within it by extension, as the catalogue's reading records."
     },
     {
       "deposit_number": 1205,
