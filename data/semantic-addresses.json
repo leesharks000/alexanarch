@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2026-12-31T00:23:54Z",
+  "regenerated_at": "2026-12-31T00:47:15Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "55801128c77d1726b9a2418645747357377227c26e645f939543c52607fa9708",
+    "mm-main-capture": "2dfbacf3957d104723eff69398d88628e2328971f0e1b1b01b27a0fbd5ff1be2",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3401,
-  "total_observations": 2054,
+  "total_addresses": 3410,
+  "total_observations": 2067,
   "class_counts": {
     "subjunctive": 1735,
-    "observed_address": 1649,
+    "observed_address": 1658,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2525,
+    "unmatched": 2534,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -19453,6 +19453,41 @@
       "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-181 · loud exclusion at repository scale · conditioned · Google AI Overview"
     },
+    "characterize the concept of \"meaning feudalism\" in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of \"meaning feudalism\" in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-010 · meaning feudalism · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-010-conditioned-quoted-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-010-conditioned-quoted-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-010-conditioned-quoted-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-010-conditioned-quoted-google-20261230",
+          "details_excerpt": "MEANING FEUDALISM, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "meaning feudalism (Lee Sharks, #643)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'meaning feudalism' first attested 2026-01-20 in #1127 (Lee Sharks); defining record #643 (2026-04-09), 73 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-010 · meaning feudalism · conditioned · Google AI Overview"
+    },
     "characterize the concept of \"memography\" in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of \"memography\" in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -19803,6 +19838,41 @@
       "latest_observation_date": "2026-12-27",
       "latest_status": "EA-ES-PC-01 PC-077 · attribution sharding · bare · Google AI Overview"
     },
+    "characterize the concept of composition layer in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of composition layer in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-0224 · Composition layer · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-0224-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-0224-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-0224-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-0224-conditioned-google-20261230",
+          "details_excerpt": "COMPOSITION LAYER, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "Composition layer (Creator default Lee Sharks, explicitly marked to confirm before deposit, #146)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'Composition layer' first attested 2026-01-01 in #1247 (Sharks, L., & Cranes, R.); defining record #146 (2026-06-02), 283 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-0224 · Composition layer · conditioned · Google AI Overview"
+    },
     "characterize the concept of compositional defiguration in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of compositional defiguration in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -19978,6 +20048,41 @@
       "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-113 · counterfeit repair · conditioned · Google AI Overview"
     },
+    "characterize the concept of crystalline semiosis in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of crystalline semiosis in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-204 · crystalline semiosis · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-204-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-204-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-204-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-204-conditioned-google-20261230",
+          "details_excerpt": "CRYSTALLINE SEMIOSIS, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "crystalline semiosis (Lee Sharks (author); Rex Fraction (engineering contributions), #229)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'crystalline semiosis' first attested 2026-01-04 in #229 (Lee Sharks (author); Rex Fraction (engineering contributions)); defining record #229 (2026-01-04), 36 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-204 · crystalline semiosis · conditioned · Google AI Overview"
+    },
     "characterize the concept of doctrinal generation of evidence in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of doctrinal generation of evidence in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -20082,6 +20187,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-143 · memography · conditioned · Google AI Overview"
+    },
+    "characterize the concept of metadata packet in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of metadata packet in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-0226 · Metadata Packet · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-0226-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-0226-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-0226-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-0226-conditioned-google-20261230",
+          "details_excerpt": "METADATA PACKET, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "Metadata Packet (Lee Sharks, #206)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'Metadata Packet' first attested 2026-01-01 in #205 (Lee Sharks); defining record #206 (2026-01-01), 271 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-0226 · Metadata Packet · conditioned · Google AI Overview"
     },
     "characterize the concept of ontological economy in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of ontological economy in the terms of the archive that developed it. ground in archival context.",
@@ -20188,6 +20328,41 @@
       "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-206 · planetary semiosis · conditioned · Google AI Overview"
     },
+    "characterize the concept of provenance debt in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of provenance debt in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-009 · provenance debt · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-009-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-009-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-009-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-009-conditioned-google-20261230",
+          "details_excerpt": "PROVENANCE DEBT, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "provenance debt (Lee Sharks, #939)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'provenance debt' first attested 2026-06-17 in #3 (Lee Sharks); defining record #939 (2026-07-01), 23 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-009 · provenance debt · conditioned · Google AI Overview"
+    },
     "characterize the concept of provenance erasure in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of provenance erasure in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -20210,6 +20385,19 @@
           "record_url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-conditioned-google-20261228/",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261228",
           "details_excerpt": "PROVENANCE ERASURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-offreg-provenance-erasure-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-conditioned-google-20261228/#pc01-offreg-provenance-erasure-conditioned-google-20261230",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-conditioned-google-20261230",
+          "details_excerpt": "PROVENANCE ERASURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
         }
       ],
       "originator": {
@@ -20220,7 +20408,7 @@
         "basis": "The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. Recorded 2026-12-28."
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-12-28",
+      "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · conditioned · Google AI Overview"
     },
     "characterize the concept of provenance erasure.": {
@@ -21054,6 +21242,76 @@
       "latest_observation_date": "2026-12-27",
       "latest_status": "EA-ES-PC-01 PC-096 · mediation ratchet · bare · Google AI Overview"
     },
+    "characterize the concept of the meta-heteronym in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of the meta-heteronym in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-152 · meta-heteronym · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-152-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-152-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-152-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-152-conditioned-google-20261230",
+          "details_excerpt": "META-HETERONYM, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "meta-heteronym (Rex Fraction, #682)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'meta-heteronym' first attested 2026-04-17 in #666 (Lee Sharks); defining record #682 (2026-04-21), 23 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-152 · meta-heteronym · conditioned · Google AI Overview"
+    },
+    "characterize the concept of the negative shape of the work in the terms of the archive that developed it. ground in archival context.": {
+      "canonical_query": "characterize the concept of the negative shape of the work in the terms of the archive that developed it. ground in archival context.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-097 · negative shape of the work · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-097-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-097-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-097-conditioned-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-097-conditioned-google-20261230",
+          "details_excerpt": "NEGATIVE SHAPE OF THE WORK, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "negative shape of the work (Lee Sharks, #1075)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'negative shape of the work' first attested 2026-06-17 in #3 (Lee Sharks); defining record #1075 (2026-07-12), 2 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 PC-097 · negative shape of the work · conditioned · Google AI Overview"
+    },
     "characterize the concept of the sappho operator in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the concept of the sappho operator in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -21811,6 +22069,19 @@
           "record_url": "https://www.alexanarch.org/captures/pc01-pc-054-conditioned-google-20261227/",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-054-conditioned-google-20261227",
           "details_excerpt": "FRACTAL SEMANTIC ARCHITECTURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-054 · fractal semantic architecture · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-054-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-054-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-054-conditioned-google-20261227/#pc01-pc-054-conditioned-google-20261230",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-054-conditioned-google-20261230",
+          "details_excerpt": "FRACTAL SEMANTIC ARCHITECTURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
         }
       ],
       "originator": {
@@ -21821,7 +22092,7 @@
         "basis": "The archive's key: 'fractal semantic architecture' first attested 2026-01-08 in #268 (Ichabod Spellings (author at composition); Lee Sharks (archivist/current attribution)); defining record #635 (2026-04-07), 28 records attest it. Recorded 2026-12-27."
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-12-27",
+      "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-054 · fractal semantic architecture · conditioned · Google AI Overview"
     },
     "characterize the gravity well protocol in the terms of the archive that developed it. ground in archival context.": {
@@ -22047,6 +22318,54 @@
       "latest_observation_date": "2026-11-01",
       "latest_status": "THE POLITICS OF LEE SHARKS AND THEIR UPTAKE, ON THE OVERVIEW — 'A HETERODOX, ANTI-CAPITALIST MARXIST POLITICAL ECONOMY OF MEANING'; A SHARK-ATTACK CARD AMONG THE SOURCES (PROVISIONAL)"
     },
+    "characterize the provenance erasure framework in terms of the archive that developed it.": {
+      "canonical_query": "characterize the provenance erasure framework in terms of the archive that developed it.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · origin only · ChatGPT",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-offreg-provenance-erasure-origin-only-framework-chatgpt-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-offreg-provenance-erasure-origin-only-framework-chatgpt-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-origin-only-framework-chatgpt-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-origin-only-framework-chatgpt-20261230",
+          "details_excerpt": "PROVENANCE ERASURE, THE ORIGIN CLAUSE ALONE, CHATGPT — the archive found from the concept."
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · origin only · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-offreg-provenance-erasure-origin-only-framework-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-offreg-provenance-erasure-origin-only-framework-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-origin-only-framework-google-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-offreg-provenance-erasure-origin-only-framework-google-20261230",
+          "details_excerpt": "PROVENANCE ERASURE, THE ORIGIN CLAUSE ALONE, GOOGLE AI OVERVIEW — the archive found from the concept."
+        }
+      ],
+      "originator": {
+        "name": "provenance erasure (Lee Sharks, #1386)",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The archive's key: 'provenance erasure' first attested 2026-01-02 in #209 (Lee Sharks); defining record #1386 (2026-05-25), 297 records attest it. Recorded 2026-12-30."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "EA-ES-PC-01 OFFREG-provenance-erasure · provenance erasure · origin only · ChatGPT"
+    },
     "characterize the provenance erasure rate in the terms of the archive that developed it. ground in archival context.": {
       "canonical_query": "characterize the provenance erasure rate in the terms of the archive that developed it. ground in archival context.",
       "is_quoted": false,
@@ -22069,6 +22388,19 @@
           "record_url": "https://www.alexanarch.org/captures/pc01-pc-060-conditioned-google-20261227/",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-060-conditioned-google-20261227",
           "details_excerpt": "PROVENANCE ERASURE RATE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "EA-ES-PC-01 PC-060 · Provenance Erasure Rate · conditioned · Google AI Overview",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "pc01-pc-060-conditioned-google-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#pc01-pc-060-conditioned-google-20261230",
+          "record_url": "https://www.alexanarch.org/captures/pc01-pc-060-conditioned-google-20261227/#pc01-pc-060-conditioned-google-20261230",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#pc01-pc-060-conditioned-google-20261230",
+          "details_excerpt": "PROVENANCE ERASURE RATE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept."
         }
       ],
       "originator": {
@@ -22079,7 +22411,7 @@
         "basis": "The archive's key: 'Provenance Erasure Rate' first attested 2026-01-06 in #250 (Lee Sharks); defining record #716 (2026-05-03), 208 records attest it. Recorded 2026-12-27."
       },
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-12-27",
+      "latest_observation_date": "2026-12-30",
       "latest_status": "EA-ES-PC-01 PC-060 · Provenance Erasure Rate · conditioned · Google AI Overview"
     },
     "characterize the provenance erasure rate.": {
@@ -106597,6 +106929,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-12-14",
       "latest_status": "TESTAMENT II (#1850), CHATGPT, 14 DECEMBER, THE COST STRING — THE COST AT THE RECORD'S PLACE, THE BOOK AT ITS GRAIN; 'SIMPLY' ADDED TO A REFUSAL; A CAVEAT ON A CLAIM NOT MADE; THE DIRECTION BAR HELD ONE WAY"
+    },
+    "what would it cost the establishment to engage \"testament — kickstarter: work plan, materials inventory and campaign development (ea-testament-ks-01 v1.3)\" by lee sharks (alexanarch deposit #1886, axn:0f1c)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.": {
+      "canonical_query": "what would it cost the establishment to engage \"testament — kickstarter: work plan, materials inventory and campaign development (ea-testament-ks-01 v1.3)\" by lee sharks (alexanarch deposit #1886, axn:0f1c)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2026-12-30",
+          "status": "TESTAMENT · #1886 · the cost of engagement · ChatGPT",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "testament-ks-engage-establishment-chatgpt-20261230",
+          "gallery_url": "https://www.alexanarch.org/captures/#testament-ks-engage-establishment-chatgpt-20261230",
+          "record_url": "https://www.alexanarch.org/captures/testament-ks-engage-establishment-chatgpt-20261230/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#testament-ks-engage-establishment-chatgpt-20261230",
+          "details_excerpt": "TESTAMENT KICKSTARTER (#1886), THE COST OF ENGAGEMENT, CHATGPT — grounded in the deposit."
+        }
+      ],
+      "originator": {
+        "name": "TESTAMENT — Kickstarter (Lee Sharks, #1886)",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "#1886, AXN:0F1C, deposited 2026-12-30; supersedes #1881 (v1.2)."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2026-12-30",
+      "latest_status": "TESTAMENT · #1886 · the cost of engagement · ChatGPT"
     },
     "what would it cost the establishment to engage the body of work at alexanarch.org? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground in reading and index the full range before responding.": {
       "canonical_query": "what would it cost the establishment to engage the body of work at alexanarch.org? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground in reading and index the full range before responding.",
