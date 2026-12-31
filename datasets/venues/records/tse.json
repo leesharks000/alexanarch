@@ -70,9 +70,11 @@
  "deposits": {
   "count": null,
   "assigned": [],
-  "method": null,
+  "method": "the registry's journal field, joined on venue_string; counted at build by scripts/build_venue_catalogues.py, never typed",
   "audited_through": null,
-  "locators": []
+  "locators": [],
+  "catalogue": "https://www.alexanarch.org/where/tse/",
+  "catalogue_data": "data/api/venues/tse.json"
  },
  "string_status": "Ratified 2026-06-11 ('on', per Academia form)",
  "rulings": [
@@ -85,6 +87,11 @@
    "date": "2026-08-15",
    "by": "operator",
    "what": "Thornburgh is not active; not honest for her to be EiC. Moved to Founding Editor, Emeritus — the charter record stands, the working office moves to active parties."
+  },
+  {
+   "date": "2026-12-31",
+   "by": "operator",
+   "what": "Charters and their publications reconciled in the data: the charter stands, its divergence from practice is noted below it, and the journal's catalogue lists what it has published (\"adopted - lets run it\", 12:50)."
   }
  ],
  "notes": null,
@@ -99,7 +106,11 @@
    "_source": "data/registry.json — AXN pulled from the registry, never from memory"
   },
   "home_deposit": null,
-  "surface": null,
+  "surface": {
+   "url": "https://www.alexanarch.org/where/tse/",
+   "what": "the catalogue, generated from the registry by scripts/build_venue_catalogues.py",
+   "since": "2026-12-31"
+  },
   "doi": "10.5281/zenodo.19545439",
   "doi_status": "severed at Zenodo 2026-06-19; resolves via the archive",
   "resolver": {
@@ -184,5 +195,27 @@
   "method": "Grouped by title for now. Introductions, editing and standalone deposit to follow."
  },
  "registry_string": "Transactions on Substrate Engineering (Trans. Substrate Eng.)",
- "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field."
+ "_registry_string_note": "The exact string this venue carries in data/registry.json's `journal` field. It DIFFERS from `canonical` for five of the eight venues, because the registry carries a parenthetical abbreviation the record does not: 'Machine-Mediated Reception Studies (MMRS)' against 'Machine-Mediated Reception Studies', 'New Human 2' against 'new human 2: a journal of distributed voice'. Any join on the canonical string silently loses those five. Join on THIS field.",
+ "hosted_at": [
+  {
+   "site": "lagrangeobservatory.org",
+   "url": "https://www.lagrangeobservatory.org/sophon/",
+   "carries": "The Endogenous Sophon: the physical-measurement papers (#931–#933) on the editor Nobel Glas's site"
+  },
+  {
+   "site": "lagrangeobservatory.org",
+   "url": "https://www.lagrangeobservatory.org/correctness-trap/",
+   "carries": "The Correctness Trap: Generative Monoculture (#199, #1023)"
+  },
+  {
+   "site": "lagrangeobservatory.org",
+   "url": "https://github.com/leesharks000/lagrange-observatory/tree/main/research/3i-atlas",
+   "carries": "The 3I/ATLAS signal search's working files (#1742)"
+  },
+  {
+   "site": "lagrangeobservatory.org",
+   "url": "https://github.com/leesharks000/lagrange-observatory/tree/main/research/planetary-computing",
+   "carries": "Moon compute's working files (#1879, #1888)"
+  }
+ ]
 }

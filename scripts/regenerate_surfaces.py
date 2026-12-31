@@ -609,6 +609,11 @@ STATIC_URLS = [
     ("https://www.alexanarch.org/addresses/", 0.7),
     ("https://www.alexanarch.org/resolve/", 0.7),
     ("https://www.alexanarch.org/datasets/", 0.7),
+    # The journals and presses, and each journal's catalogue (scripts/build_venue_catalogues.py, 2026-12-31).
+    # /where/ had been absent from the sitemap since it was built.
+    ("https://www.alexanarch.org/where/", 0.8),
+] + [(f"https://www.alexanarch.org/where/{_d.name}/", 0.7) for _d in sorted((REPO_ROOT / "where").iterdir())
+     if _d.is_dir() and (_d / "index.html").exists()] + [
     # Generated surfaces
     ("https://www.alexanarch.org/s/browse/", 0.5),
     ("https://www.alexanarch.org/s/wiki/", 0.5),
