@@ -321,6 +321,11 @@ machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
                 blocks.append(f"<section><h2><code>{html.escape(o['axn'])}</code></h2>\n<dl>{''.join(rows)}</dl></section>")
                 ids.append({"@type": "PropertyValue", "propertyID": "AXN", "value": o['axn'], "url": orl,
                             "description": f"observation of {o.get('surface') or ''}, {o.get('date') or ''}, sealed with its analysis and measures; SHA-256 {o['sha256']}"})
+            for k, m in sorted((a.get('moved') or {}).items()):
+                _to = m['moved_to_root'].split(':')[1].split('.')[0]
+                blocks.append(f"<section><h2><code>{html.escape(m['axn'])}</code></h2>\n<dl><dt>Moved</dt><dd>{html.escape(str(m.get('surface') or ''))}, {html.escape(str(m.get('date') or ''))}: "
+                              f"this observation was re-seated at its own address on {html.escape(m['moved_on'])}. It is now <a href=\"/s/axn/{_to}/\"><code>{html.escape(m['moved_to_axn'])}</code></a>. "
+                              f"This form stays resolvable here and is not the current identifier.</dd><dt>SHA-256 when minted here</dt><dd><code>{m['sha256']}</code></dd></dl></section>")
             q = str(a.get('q') or '')
             _desc = (f"{a['root']} is the position of the Capture Registry address for the query \u201c{q}\u201d. Each observation at the address "
                      f"(one surface, one date) is one AXN, its glyphs derived from the SHA-256 of the observation sealed with its analysis and measures.")

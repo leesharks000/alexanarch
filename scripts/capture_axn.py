@@ -150,8 +150,28 @@ def main():
                                            "surface": o.get("surface"), "file": f"/data/captures/sealed/{slug}.json", "date_derived": date}
                 minted += 1
             files[slug] = b
+    # MOVED (repair, 2026-12-31): an observation re-seated at another address (a different issued string) was left listed at its
+    # old position too, so the old resolver page rendered it a second time with a SHA-256 its sealed file no longer has (0E64, 080C).
+    # The mint only ever added. Now an observation listed at a position whose registry entry no longer holds it, and minted at
+    # another position, is moved out of that position's observations into its `moved` record: its AXN and SHA-256 kept (an identifier
+    # is never deleted), with the root and AXN it now has. Recorded, not dropped.
+    held = {}
+    for e in reg["entries"]:
+        for o in observations(e):
+            held[o.get("slug") or e["slug"]] = e["slug"]
+    moved_n = 0
+    for addr, a in led["addresses"].items():
+        for slug in list(a["observations"]):
+            home = held.get(slug)
+            if home and home != addr and slug in led["addresses"].get(home, {}).get("observations", {}):
+                o = a["observations"].pop(slug); to = led["addresses"][home]
+                a.setdefault("moved", {})[slug] = {**{k: o[k] for k in ("axn", "sha256", "date", "surface") if k in o},
+                                                   "moved_to_root": to["root"], "moved_to_axn": to["observations"][slug]["axn"],
+                                                   "moved_on": date, "basis": "re-seated at its own address (a different issued string); "
+                                                   "this form stays resolvable here and is not the current identifier"}
+                moved_n += 1
     print(f"addresses: {len(led['addresses'])} ({new_pos} new positions; next position {alloc['next_hex']} -> {nxt:04X}); "
-          f"observations minted {minted}, re-derived {rederived}")
+          f"observations minted {minted}, re-derived {rederived}, moved {moved_n}")
     if not apply:
         return
     SEALED.mkdir(parents=True, exist_ok=True)
