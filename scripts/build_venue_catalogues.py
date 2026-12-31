@@ -55,6 +55,7 @@ def build(vid, deps):
     issue_p = VEN / f"issues/{vid}-1.json"
     issue = json.loads(issue_p.read_text()) if issue_p.exists() else None
     works = [d for d in deps if d.get("journal") == rec["venue_string"]]
+    secondary = [d for d in deps if d.get("journal_secondary") == rec["venue_string"] and d.get("status") != "WITHDRAWN"]
     live = [d for d in works if d.get("status") != "WITHDRAWN"]
     withdrawn = [d for d in works if d.get("status") == "WITHDRAWN"]
     by = {d["deposit_number"]: d for d in live}
@@ -89,7 +90,9 @@ def build(vid, deps):
             "works": [{"deposit": h["deposit_number"], "axn": h.get("axn"), "title": h["title"], "date": h.get("date"),
                        "creator": h.get("creator"), "status": h.get("status"), "record": f"{BASE}/s/records/{h['deposit_number']}/",
                        "earlier_versions": [o["deposit_number"] for o in older]} for h, older in groups],
-            "withdrawn": [d["deposit_number"] for d in withdrawn]}
+            "withdrawn": [d["deposit_number"] for d in withdrawn],
+            "also_published_here": [{"deposit": d["deposit_number"], "title": d["title"], "journal_of_record": d.get("journal"),
+                                     "basis": (d.get("journal_secondary_basis") or {}).get("source")} for d in secondary]}
     out = ROOT / f"data/api/venues/{vid}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
@@ -162,6 +165,7 @@ def build(vid, deps):
 <h2 id="hosted">Where the work is also held</h2>
 <div class="eco">{hosted or '<div class="ecorow"><span class="what">Held at Alexanarch; no site of the fleet is recorded as carrying its works.</span></div>'}</div>
 {f'<h2 id="linked">Where it is linked</h2><p>Sites of the fleet whose pages link its works (observed {e(lf.get("observed"))}).</p><div class="eco">{linked}</div>' if linked else ""}
+{("<h2 id=\"secondary\">Also published here</h2><p>Works this journal published that now have another journal of record.</p>" + "".join(f'<div class="cat-row"><span class="d">{e(d.get("date"))}</span><span class="n">#{d["deposit_number"]}</span><span><a href="/s/records/{d["deposit_number"]}/">{e(d["title"])}</a><br><span class="n">journal of record: {e(d.get("journal"))} &middot; {e((d.get("journal_secondary_basis") or {}).get("source"))}</span></span></div>' for d in secondary)) if secondary else ""}
 <h2 id="catalogue">The catalogue</h2>
 <p>Newest first. Versions of one work are listed under the current one.{f" {len(withdrawn)} withdrawn position(s) are counted and not listed." if withdrawn else ""}</p>
 {''.join(rows())}

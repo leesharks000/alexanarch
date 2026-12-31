@@ -15,12 +15,19 @@
    "by": "MANUS",
    "scope": "New Human 2 is the journal for creative works; New Human Press the publisher for book- and collection-length works.",
    "_source": "datasets/venues/records/nh2.json, rulings[0]"
+  },
+  "extension_2": {
+   "date": "2026-12-31",
+   "by": "operator",
+   "ruling": "lets make those repairs. and extensions for all - the charter informs the starting point and the actual contributions retroactively shape the charter (13:39)",
+   "scope": "the works this reading found outside the charter as declared: Essays, theory, criticism and studies; Specifications, work plans and prospectuses"
   }
  },
  "relation_key": {
   "charter": "within the charter's declared scope: a creative work, in the range the 2015 issue declares",
   "extension": "within the 4 August ruling: book- and collection-length works belong to New Human Press, the journal recording where they appeared",
-  "neither": "outside both as read (not creative work in the charter's sense, and not covered by the ruling): the divergence to rule on — extend the declared scope with a rationale, or reassign"
+  "neither": "outside both as read (not creative work in the charter's sense, and not covered by the ruling): the divergence to rule on — extend the declared scope with a rationale, or reassign",
+  "extension_2": "within the operator's extension of 2026-12-31: the charter informs the starting point, and the journal's actual contributions retroactively shape the charter"
  },
  "groups": [
   {
@@ -236,7 +243,7 @@
   {
    "id": "theory",
    "name": "Essays, theory, criticism and studies",
-   "relation": "neither",
+   "relation": "extension_2",
    "count": 16,
    "deposits": [
     128,
@@ -260,7 +267,7 @@
   {
    "id": "plans",
    "name": "Specifications, work plans and prospectuses",
-   "relation": "neither",
+   "relation": "extension_2",
    "count": 4,
    "deposits": [
     162,
@@ -327,6 +334,13 @@
    "lines": "56",
    "text": "Zbigniew Mrozony (mrożony, \"frozen\") is the heteronym of an external author who contributed to _New Human 2: A Distributed Journal of Voice_ (2015).",
    "_why": "cited only to show what the deposit .md body actually holds"
+  }
+ ],
+ "rulings": [
+  {
+   "date": "2026-12-31 13:39",
+   "by": "operator",
+   "what": "Every group read as outside the charter is brought within it by extension: \"the charter informs the starting point and the actual contributions retroactively shape the charter\"."
   }
  ]
 }
