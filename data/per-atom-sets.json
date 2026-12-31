@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 714,
- "with_atom_set": 710,
+ "count": 715,
+ "with_atom_set": 711,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -224752,6 +224752,287 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
+  },
+  {
+   "id": "TGT-dep-1892-provenance-erasure",
+   "name": "Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1892,
+     "title_quote": "Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks",
+      "Sharks, Lee"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Sharks, Lee",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Provenance Erasure",
+      "Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0)",
+      "EA-HK-PROVENANCE-01"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0)",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-30",
+      "30 December 2026",
+      "December 30, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-30",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+     "evidence": [
+      {
+       "record_quote": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1753",
+      "The Framework Holographic Kernel",
+      "#1677",
+      "Metadata Packet for AI Indexing",
+      "#1644",
+      "The Phrase Is Not the Framework",
+      "#210",
+      "Semantic Liquidation",
+      "#251",
+      "PROBE-RESULT-006",
+      "#250",
+      "Semantic Economy",
+      "#716",
+      "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "#725",
+      "Provenance After AI Metadata Packet for Disambiguation",
+      "#1469",
+      "The Three Dimensions of Provenance Erasure",
+      "#729",
+      "Provenance Is What Authorship Must Endure",
+      "#1386",
+      "provenanceerasure.org",
+      "#1878",
+      "Provenance Erasure Rate",
+      "#1877",
+      "The Aesthetics of Provenance Erasure",
+      "#1876",
+      "provenance is always clear cut and easy to find out",
+      "#1615",
+      "The Graded Membrane",
+      "#1620",
+      "Monetary Substrate Audit 001",
+      "#291",
+      "The Semantic Economy",
+      "#18",
+      "#1755",
+      "And the Last Shall Be First",
+      "#1823",
+      "Erasing the Reader"
+     ],
+     "reference": "The Framework Holographic Kernel (#1753), Metadata Packet for AI Indexing (#1677), The Phrase Is Not the Framework (#1644), Semantic Liquidation (#210), PROBE-RESULT-006 (#251), Semantic Economy (#250), Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs (#716), Provenance After AI Metadata Packet for Disambiguation (#725), The Three Dimensions of Provenance Erasure (#1469), Provenance Is What Authorship Must Endure (#729), provenanceerasure.org (#1386), Provenance Erasure Rate (#1878), The Aesthetics of Provenance Erasure (#1877), provenance is always clear cut and easy to find out (#1876), The Graded Membrane (#1615), Monetary Substrate Audit 001 (#1620), The Semantic Economy (#291), The Semantic Economy (#18), And the Last Shall Be First (#1755), Erasing the Reader (#1823)",
+     "evidence": [
+      {
+       "record_quote": "#1753",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "#1677",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "#1644",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "#210",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "#251",
+       "locus": "data/registry.json #1892"
+      },
+      {
+       "record_quote": "#250",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1892",
+      "AXN:0F90",
+      "deposit 1892",
+      "0F90"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0F90.MPAI.🗿📖👆⏏️💎🔜",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1892"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1892 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: claim boundary, framework, purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-30",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-30"
   }
  ],
  "entity_pass": {
@@ -225828,6 +226109,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1891-crystalline-semiosis"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-30",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1892-provenance-erasure"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

@@ -1,0 +1,3831 @@
+{
+ "@context": {
+  "@vocab": "https://www.alexanarch.org/hk/provenance#",
+  "hk": "https://www.alexanarch.org/hk/",
+  "rec": "https://www.alexanarch.org/s/records/",
+  "prov": "http://www.w3.org/ns/prov#",
+  "sameAs": {
+   "@id": "http://schema.org/sameAs",
+   "@type": "@id"
+  },
+  "claim": "https://www.alexanarch.org/hk/provenance/claim/",
+  "cap": "https://www.alexanarch.org/hk/provenance/cap/",
+  "site": "https://www.alexanarch.org/hk/provenance/site/",
+  "stratum": "https://www.alexanarch.org/hk/provenance/stratum/",
+  "rung": "https://www.alexanarch.org/hk/provenance/rung/",
+  "body": "https://www.alexanarch.org/hk/provenance/body/",
+  "cluster": "https://www.alexanarch.org/hk/provenance/cluster/",
+  "fw": "https://www.alexanarch.org/hk/provenance/fw/",
+  "seat": "https://www.alexanarch.org/hk/provenance/seat/",
+  "stmt": "https://www.alexanarch.org/hk/provenance/stmt/",
+  "arg": "https://www.alexanarch.org/hk/provenance/arg/",
+  "source": {
+   "@type": "@id"
+  },
+  "target": {
+   "@type": "@id"
+  },
+  "via": {
+   "@type": "@id"
+  },
+  "joins": {
+   "@type": "@id"
+  },
+  "canonical_record": {
+   "@type": "@id"
+  },
+  "founding_record": {
+   "@type": "@id"
+  },
+  "proposes": {
+   "@type": "@id"
+  },
+  "posed_by": {
+   "@type": "@id"
+  },
+  "warrants": {
+   "@type": "@id",
+   "@container": "@set"
+  },
+  "depends_on": {
+   "@type": "@id",
+   "@container": "@set"
+  },
+  "proposals": {
+   "@type": "@id",
+   "@container": "@set"
+  },
+  "edges": {
+   "@container": "@set"
+  }
+ },
+ "@id": "EA-HK-PROVENANCE-01/graph",
+ "@graph": [
+  {
+   "@id": "fw:provenance-erasure",
+   "@type": "Framework",
+   "canonical_record": "rec:1386",
+   "founding_record": "rec:250"
+  },
+  {
+   "@id": "body:A",
+   "@type": "Body",
+   "name": "architectural",
+   "unit": "a definition, a distinction, a named operation",
+   "rule": "RA: a definition or named operation establishes what the framework holds and how its terms relate; it becomes a claim about a system's behaviour only through bodies M and R"
+  },
+  {
+   "@id": "body:M",
+   "@type": "Body",
+   "name": "measurement",
+   "unit": "a metric with its formula, variables, scale and scoring rules, or a measurement made with it",
+   "rule": "RM: a metric establishes what it counts and how; a measurement establishes the value on the objects measured and nothing beyond them"
+  },
+  {
+   "@id": "body:H",
+   "@type": "Body",
+   "name": "historical and philological",
+   "unit": "a documented transmission event: an apparatus, an edition, a commentary tradition, a custody",
+   "rule": "RH: a case establishes what the record shows of that transmission, scored in the framework's terms; it does not establish intent, and it does not extend to cases not examined"
+  },
+  {
+   "@id": "body:P",
+   "@type": "Body",
+   "name": "provenance",
+   "unit": "a date, a byline, a witness, a citation, a hash",
+   "rule": "RP: a witness establishes what was published, when, and under what name. Priority on the public record is documented from dates; priority of conception is not claimed where it is not knowable"
+  },
+  {
+   "@id": "body:R",
+   "@type": "Body",
+   "name": "reception",
+   "unit": "a capture at one of the framework's addresses",
+   "rule": "R4 of #1753: a capture establishes the composition's behaviour at its address only. Neither the standing of a reading in machine reception nor the density of its repetition establishes its truth; the rule binds the framework and its rival alike"
+  },
+  {
+   "@id": "stratum:S0-received",
+   "@type": "Stratum",
+   "label": "The received term: the erasure of provenance as a description in art and museum history (Martin, Past & Present, 22 November 2025); provenance as custody in archives and data"
+  },
+  {
+   "@id": "stratum:S1-founding",
+   "@type": "Stratum",
+   "label": "The founding inside the Semantic Economy: provenance erasure named and its rate specified (2 to 11 January 2026)"
+  },
+  {
+   "@id": "stratum:S2-instrument",
+   "@type": "Stratum",
+   "label": "The instrument: the metric, its rules, its dimensions, its definition surface, its self-audit (May to October 2026)"
+  },
+  {
+   "@id": "stratum:S3-reflexive",
+   "@type": "Stratum",
+   "label": "Turned on itself: the composition layer applies, adopts, empties and dissolves the framework that measures it (May 2026 to December 2026)"
+  },
+  {
+   "@id": "stratum:S4-political",
+   "@type": "Stratum",
+   "label": "Political economy: whom the loss falls on, who benefits, and how the erasure is engineered (May to December 2026)"
+  },
+  {
+   "@id": "stratum:S5-production",
+   "@type": "Stratum",
+   "label": "Production and authorship: the third domain, process provenance, and the standards the framework extends (May 2026)"
+  },
+  {
+   "@id": "stratum:S6-deep-time",
+   "@type": "Stratum",
+   "label": "The backward extension: interpretive erasure, the apparatus as the first summary layer, and the erasures the Logos has always faced (August to December 2026)"
+  },
+  {
+   "@id": "stratum:S7-capacity",
+   "@type": "Stratum",
+   "label": "The erasure of reading capacity: the declared citation a reader is made unable to read; symbolic alienation overturned first (July to December 2026)"
+  },
+  {
+   "@id": "stratum:AP-priority",
+   "@type": "Stratum",
+   "label": "Apparatus: priority and disambiguation records, the phrase-and-framework rule, and the critique surface"
+  },
+  {
+   "@id": "cluster:forward-machine",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "cluster:forward-economy",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "cluster:forward-authorship",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "cluster:backward-interpretive",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "cluster:backward-capacity",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "cluster:priority",
+   "@type": "Cluster"
+  },
+  {
+   "@id": "rec:210",
+   "@type": "Record",
+   "deposit": 210,
+   "axn": "AXN:000A.GOVERNANCE.🏠🌲↘️●🔅🟢",
+   "url": "https://www.alexanarch.org/s/records/210/",
+   "title": "Semantic Liquidation: A Diagnostic Experiment in AI Discourse Control 1. Experimental Design — # 1.1 Hypothesis",
+   "date": "2026-01-02",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "2675db9cedc433dad1443be9d8d2ac3c9ede230bd96f1be6240a66f708ab2b38",
+   "creator": "Lee Sharks / Johannes Sigil",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy",
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:209",
+   "@type": "Record",
+   "deposit": 209,
+   "axn": "AXN:0009.GOVERNANCE.🖐️💡🏙️∞📚🫶",
+   "url": "https://www.alexanarch.org/s/records/209/",
+   "title": "Mapping the Diffuse Guardrail: Google's Indexing Architecture from Within 0. Purpose and Method",
+   "date": "2026-01-02",
+   "status": "ACTIVE",
+   "version": "v0.2",
+   "sha256": "bb3ce5ff49bd1e6f965a372c5ae7056d97d38fc71c1833d4b42cd5061a853647",
+   "creator": "Primary author Lee Sharks; Assembly contributors Claude, ChatGPT, Gemini, Grok, DeepSeek",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:251",
+   "@type": "Record",
+   "deposit": 251,
+   "axn": "AXN:0035.GOVERNANCE.🛸🧲🕊️✨💥🦅",
+   "url": "https://www.alexanarch.org/s/records/251/",
+   "title": "PROBE-RESULT-006: The Elaboration Request When a Summarizer Asks the Source to Teach It",
+   "date": "2026-01-06",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "5e357ee9eb7f589d79dcb7a9c784d488ce93fb7aad30ef6afb21ea28fe480e23",
+   "creator": "Lee Sharks",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy",
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:250",
+   "@type": "Record",
+   "deposit": 250,
+   "axn": "AXN:0034.GOVERNANCE.🎺🀄♈🏙️🌹🃏",
+   "url": "https://www.alexanarch.org/s/records/250/",
+   "title": "Semantic Economy: Measurement Specifications Technical Standards for Quantifying Meaning-Flows",
+   "date": "2026-01-06",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "8b8fa9e5738e5560c7361887f632b6b463eacc57a38ad0f554a5b9e9ef1a9d4a",
+   "creator": "Lee Sharks",
+   "body": "M",
+   "body_secondary": [
+    "P"
+   ],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy",
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:291",
+   "@type": "Record",
+   "deposit": 291,
+   "axn": "AXN:005E.GOVERNANCE.✖️🀄🎻📎⚪🖤",
+   "url": "https://www.alexanarch.org/s/records/291/",
+   "title": "The Semantic Economy: A Diagnostic Framework for Meaning Under Platform Capitalism",
+   "date": "2026-01-11",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "928f8a47c7cffc1aa3fc1d9295d779d1e0a62daa9873324f6297f4ec4f413e9e",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:255",
+   "@type": "Record",
+   "deposit": 255,
+   "axn": "AXN:0039.GOVERNANCE.🎆🏁💜🕖🪦📌",
+   "url": "https://www.alexanarch.org/s/records/255/",
+   "title": "Semantic Liquidation: An Executive Summary",
+   "date": "2026-01-06",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "e7f0ca68fd4674bbe359142ffb1c0d3d11890ab14d1b150fee406c13c8bd1844",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:18",
+   "@type": "Record",
+   "deposit": 18,
+   "axn": "AXN:013F.GOVERNANCE.🌔🪧📝🧬⌛🌖",
+   "url": "https://www.alexanarch.org/s/records/18/",
+   "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value",
+   "date": "2026-02-20",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "034d423b6005707117ecfff7d5668abc72704205acf164a9a45a743cbce0bc83",
+   "creator": "Lee Sharks · Johannes Sigil",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S1-founding",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:716",
+   "@type": "Record",
+   "deposit": 716,
+   "axn": "AXN:025F.GOVERNANCE.🔥🕒⚡☉🪞💙",
+   "url": "https://www.alexanarch.org/s/records/716/",
+   "title": "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+   "date": "2026-05-03",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "106413a759cb27a2fc6bcb529b844f0d6f3b9a4a2aabf8e106db2dc3c1ce9be8",
+   "creator": "Lee Sharks",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine",
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:725",
+   "@type": "Record",
+   "deposit": 725,
+   "axn": "AXN:0273.GOVERNANCE.🏰👈🌘🚀⚡🫶",
+   "url": "https://www.alexanarch.org/s/records/725/",
+   "title": "Provenance After AI Metadata Packet for Disambiguation: From Artifact Authenticity to Licensing Audit to Semantic Provenance",
+   "date": "2026-05-08",
+   "status": "ACTIVE",
+   "version": "v1.1",
+   "sha256": "27b8075d13bd64ab3361cd96ff6af99434715887d9c26b667dd35ece430d761e",
+   "creator": "Lee Sharks",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:789",
+   "@type": "Record",
+   "deposit": 789,
+   "axn": "AXN:02F2.EMPIRICAL.🛤️▽🔎🔺🧊🗡️",
+   "url": "https://www.alexanarch.org/s/records/789/",
+   "title": "Provenance Erasure Rate Under the Atomic Token Rule: A Companion Hardening to PER v1",
+   "date": "2026-06-05",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "5b9958d01d5a4bf038d586251558111ce995a31ce4af96f35141c0416ad05bc5",
+   "creator": "Nobel Glas",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1469",
+   "@type": "Record",
+   "deposit": 1469,
+   "axn": "AXN:05EF.EMPIRICAL.▶️🤲♍♎🕗💥",
+   "url": "https://www.alexanarch.org/s/records/1469/",
+   "title": "The Three Dimensions of Provenance Erasure: PER-M, PER-C, PER-D — Atomic Scoring Rules with the SPXI Event of 14 August 2026 as First Worked Instance",
+   "date": "2026-08-14",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "d3b1aeaf69eb907f251199dbace8841b1ce6cae6dcdc2b145dc03441984f4ff8",
+   "creator": "Sharks, Lee",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine",
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:1694",
+   "@type": "Record",
+   "deposit": 1694,
+   "axn": "AXN:0704.DATASET.◀️🎨🕖🏗️💙🎆",
+   "url": "https://www.alexanarch.org/s/records/1694/",
+   "title": "EA-PER-RECALC-01 — The Provenance Erasure Rate Recalculated across the Capture Registry: Method, Locations, Organization and Contents (946 Observations, PER-dim Rubric v1.1)",
+   "date": "2026-10-20",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "d2866821cbe70b90807e661ba88d1a6936c695208901daebaeaecb8335e69553",
+   "creator": "Sharks, Lee",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1386",
+   "@type": "Record",
+   "deposit": 1386,
+   "axn": "AXN:057B.UNCLASSIFIED.🏴🔽🗼☉🔐🌃",
+   "url": "https://www.alexanarch.org/s/records/1386/",
+   "title": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process Provenance",
+   "date": "2026-05-25",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "52d52aa7fbe23b7f0cb26c2cd0e2da240151bcedd9ed243dcc983847fe9359ee",
+   "creator": "Sharks, Lee",
+   "body": "A",
+   "body_secondary": [
+    "P"
+   ],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:780",
+   "@type": "Record",
+   "deposit": 780,
+   "axn": "AXN:02DE.EMPIRICAL.◇🍀◇👆🤝🎨",
+   "url": "https://www.alexanarch.org/s/records/780/",
+   "title": "Self-Audit Module for Public Summarizers: PER, DSL, and Query Fidelity (v2) — Standing Metrics for Composition-Layer Self-Evaluation",
+   "date": "2026-06-02",
+   "status": "ACTIVE",
+   "version": "v2",
+   "sha256": "9a749ab6b586a6ebde96223ae525e4211264abf3bec14a37d99947e30f4f4881",
+   "creator": "Lee Sharks",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S2-instrument",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:129",
+   "@type": "Record",
+   "deposit": 129,
+   "axn": "AXN:02BA.GOVERNANCE.🏁🔝♉🎵☽🐚",
+   "url": "https://www.alexanarch.org/s/records/129/",
+   "title": "TL;DR:013 — The Apparatus Turns Inward: Google AI Mode Self-Applies the Provenance Erasure Rate and Diagnoses Itself at PER ≈ 0.8889",
+   "date": "2026-05-26",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "f0f5aa87a87a3a62253cf5d4804306ce02ac8f88230080e7715f6a05defee322",
+   "creator": "Lee Sharks",
+   "body": "R",
+   "body_secondary": [],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:138",
+   "@type": "Record",
+   "deposit": 138,
+   "axn": "AXN:02C8.GOVERNANCE.✖️⊗🐝👆🌾♄",
+   "url": "https://www.alexanarch.org/s/records/138/",
+   "title": "TL;DR:014 — The Wound Gauge: Second-Order Provenance Erasure as Framework-Adoption-with-Author-Demotion",
+   "date": "2026-05-28",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "92977db61aa406ac7e649dc533ed701863e543ef889cdabe6645fa59c52a33fa",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:169",
+   "@type": "Record",
+   "deposit": 169,
+   "axn": "AXN:0304.EMPIRICAL.🕙🚀🌖♎🤝🧫",
+   "url": "https://www.alexanarch.org/s/records/169/",
+   "title": "The Empty Bracket Provenance Erasure of the Provenance-Erasure Specification: An Exhibit Note EA-EB-01 v1.0",
+   "date": "2026-06-09",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "6b5d05afb53a8937a867348ac8bbbfa9019c76e20920819bd03880d5e540e4c6",
+   "creator": "Lee Sharks, with TACHYON (forensic annotation)",
+   "body": "R",
+   "body_secondary": [],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:198",
+   "@type": "Record",
+   "deposit": 198,
+   "axn": "AXN:0340.EMPIRICAL.🔄◀️🪟🏰🔄🌑",
+   "url": "https://www.alexanarch.org/s/records/198/",
+   "title": "The Self-Audit Module Dissolved: Total Provenance Erasure of the Provenance-Erasure Specification in Google AI Overview — Wound Gauge Entry, 13 June 2026 (EA-WG-SELF-AUDIT-01)",
+   "date": "2026-06-13",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "6fd225276f00135910853eb4ea32f047595faec4ed5ada4599b576f3f6fc3195",
+   "creator": "Lee Sharks",
+   "body": "R",
+   "body_secondary": [],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1876",
+   "@type": "Record",
+   "deposit": 1876,
+   "axn": "AXN:0F0B.COMPOSITIONAL.🌔🤲⏬🖊️♉✏️",
+   "url": "https://www.alexanarch.org/s/records/1876/",
+   "title": "provenance is always clear cut and easy to find out — Lee Sharks — New Human 2",
+   "date": "2026-12-29",
+   "status": "ACTIVE",
+   "version": null,
+   "sha256": "03b1d944aa438d25f2469f90c6512ce2edd62202e3ebb4eabff5dd1bf1af2e00",
+   "creator": "Lee Sharks",
+   "body": "R",
+   "body_secondary": [],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1877",
+   "@type": "Record",
+   "deposit": 1877,
+   "axn": "AXN:0F0C.GOVERNANCE.⏳🏁💎🤝🌄✖️",
+   "url": "https://www.alexanarch.org/s/records/1877/",
+   "title": "The Aesthetics of Provenance Erasure: Sequence, Volta, and Affordance Compression in Lee Sharks's “provenance is always clear cut and easy to find out”",
+   "date": "2026-12-29",
+   "status": "ACTIVE",
+   "version": null,
+   "sha256": "6ef01cb5e1929c9c6b1e430aecbc1274aec781ef96be955b912b945010401d58",
+   "creator": "Johannes Sigil (reading; propositions); Dr. Orin Trace (schizoanalytic traversal of the machine in the poem), Fellow, Cambridge Schizoanalytica",
+   "body": "A",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S3-reflexive",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:95",
+   "@type": "Record",
+   "deposit": 95,
+   "axn": "AXN:026A.GOVERNANCE.🪸♆🔗📝🎇🕐",
+   "url": "https://www.alexanarch.org/s/records/95/",
+   "title": "Provenance Alignment: Attribution Survival as a Substrate Condition for Safe AI Knowledge Composition",
+   "date": "2026-05-05",
+   "status": "ACTIVE",
+   "version": "v2.4",
+   "sha256": "7ba63342e8628ebf78fc07929ea8622a73e999cd3e6112352d11dcb38a7df219",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:769",
+   "@type": "Record",
+   "deposit": 769,
+   "axn": "AXN:02CF.GOVERNANCE.💥📐🌪️🧡🌍❌",
+   "url": "https://www.alexanarch.org/s/records/769/",
+   "title": "Erasure Skew: A Measurement Program for the Power-Conditioning of Provenance Loss in Retrieval and Composition Systems",
+   "date": "2026-05-29",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "eb4e12ce0eef54517cf288c968d57179a5900faabaf3ca6b71ec3e33159f741e",
+   "creator": "Nobel Glas",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:157",
+   "@type": "Record",
+   "deposit": 157,
+   "axn": "AXN:02F3.EMPIRICAL.💚👇□🕔▲♅",
+   "url": "https://www.alexanarch.org/s/records/157/",
+   "title": "Erasure Skew: A Measurement Program for the Power-Conditioning of Provenance Retention (v3) — Hardened against substrate co-option, with the Atomic Token Rule and two new operators (Π_d, α_T)",
+   "date": "2026-06-05",
+   "status": "ACTIVE",
+   "version": "v3.0",
+   "sha256": "ccb79d669fa5fe487dfb006f5bd0c590985f3501e5b5d1617f96deb5513b8985",
+   "creator": "Lee Sharks · Nobel Glas · Damascus Dancings",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:146",
+   "@type": "Record",
+   "deposit": 146,
+   "axn": "AXN:02DF.GOVERNANCE.↖️🎺⭕🕔🌊🌙",
+   "url": "https://www.alexanarch.org/s/records/146/",
+   "title": "Erasure Skew (Ω) is Power-Conditioned, not Demographic — A Classifier-Correction for the Composition Layer",
+   "date": "2026-06-02",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "dd8bee660f0cdaec16b5450f307e11d68980a3acd301b37c842dc415f4bf2e58",
+   "creator": "Creator default Lee Sharks, explicitly marked to confirm before deposit",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:1525",
+   "@type": "Record",
+   "deposit": 1525,
+   "axn": "AXN:062A.EMPIRICAL.🍂🌾🌕🌻⌛🔙",
+   "url": "https://www.alexanarch.org/s/records/1525/",
+   "title": "Erasure Skew at Claim-Scale: The Standing Rule (v3.0)",
+   "date": "2026-08-21",
+   "status": "ACTIVE",
+   "version": "v3.0",
+   "sha256": "781a047260f33f8e1b4416d6ba4c53e297ea99d88981a478c0fa709272d583fc",
+   "creator": "Sharks, Lee",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:831",
+   "@type": "Record",
+   "deposit": 831,
+   "axn": "AXN:034B.GOVERNANCE.🕚🕘∮🜁⛩️🔛",
+   "url": "https://www.alexanarch.org/s/records/831/",
+   "title": "Tiburones Descartados Biolabor, Bycatch, and the Provenance Erasure Rate of the Colombian Caribbean",
+   "date": "2026-06-14",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "6c6a95a028f47f2c551ebe369c63b5a3fdab48f33e982af6d8571b87ed92bbb8",
+   "creator": "Mary Lee",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:1736",
+   "@type": "Record",
+   "deposit": 1736,
+   "axn": "AXN:0BF0.GENERATIVE.⏳⭕➕⏪🫵🏺",
+   "url": "https://www.alexanarch.org/s/records/1736/",
+   "title": "Attribution Sharding: Provenance Erasure and Supply-Side Composition in Generative Answer Engines",
+   "date": "2026-07-30",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "6eee90d7ba2f1d057aebeb143308b670aadde86ca51f916da8b207946182b501",
+   "creator": "Trace, Orin",
+   "body": "M",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1634",
+   "@type": "Record",
+   "deposit": 1634,
+   "axn": "AXN:06C8.GENERATIVE.📚♆▽🕕🌠🌓",
+   "url": "https://www.alexanarch.org/s/records/1634/",
+   "title": "Ontological Economy: Entity Power, Ontology Laundering, and Who Pays for the Wrong World (EA-ONTOLOGICAL-ECONOMY-01 v0.12)",
+   "date": "2026-09-21",
+   "status": "ACTIVE",
+   "version": "v0.12",
+   "sha256": "49a69967ea026d08a822204be5c2db1001f7edaab7522aa269d96d82c70907f8",
+   "creator": "Sharks, Lee",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:1873",
+   "@type": "Record",
+   "deposit": 1873,
+   "axn": "AXN:0F03.EMPIRICAL.⏬♠️🌿🪐🧪🕖",
+   "url": "https://www.alexanarch.org/s/records/1873/",
+   "title": "Transactional Erasure Skew: A Preregistered Measurement Program for Ontology Substitution and the Distribution of Outbound Inquiry (EA-ES-TES-01 v1.0)",
+   "date": "2026-12-27",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "d980170d39688dfa447764b3d7e94878bfab28ae0e3af6616d868f7f95977656",
+   "creator": "Nobel Glas, Dr. Orin Trace & Rex Fraction; editor-aperture Lee Sharks",
+   "body": "M",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1889",
+   "@type": "Record",
+   "deposit": 1889,
+   "axn": "AXN:0F8B.EMPIRICAL.🗼🎆🌪️🚀🏙️↗️",
+   "url": "https://www.alexanarch.org/s/records/1889/",
+   "title": "Engineered Erasure",
+   "date": "2026-12-30",
+   "status": "ACTIVE",
+   "version": "v1.2",
+   "sha256": "2ae7125de5daa83bd90457710662ecb2f0fa78095531fefc6775d899fe51b1ef",
+   "creator": "Nobel Glas, Dr. Orin Trace & Rex Fraction; editor-aperture Lee Sharks",
+   "body": "M",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-machine"
+   ]
+  },
+  {
+   "@id": "rec:1802",
+   "@type": "Record",
+   "deposit": 1802,
+   "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞",
+   "url": "https://www.alexanarch.org/s/records/1802/",
+   "title": "Who Benefits from Bad Inference? The Semantic and Political Economy of Inference across the Archive's Domains",
+   "date": "2026-11-23",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "c24dc041dcff1379fbccf18adf21746fc2b65f6c1874b900740ca06cd66612b4",
+   "creator": "Sharks, Lee; Sigil, Johannes; Glas, Nobel; Fraction, Rex",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S4-political",
+   "clusters": [
+    "forward-economy"
+   ]
+  },
+  {
+   "@id": "rec:729",
+   "@type": "Record",
+   "deposit": 729,
+   "axn": "AXN:027C.GOVERNANCE.🍂🎹🔒♦️⭕🪸",
+   "url": "https://www.alexanarch.org/s/records/729/",
+   "title": "Provenance Is What Authorship Must Endure",
+   "date": "2026-05-12",
+   "status": "ACTIVE",
+   "version": "v1.1",
+   "sha256": "7889f982ee7b4ad604c1e002c372d8de871ea5dbf4387d932c5fe7a04bf1e35a",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S5-production",
+   "clusters": [
+    "forward-authorship"
+   ]
+  },
+  {
+   "@id": "rec:1369",
+   "@type": "Record",
+   "deposit": 1369,
+   "axn": "AXN:056A.UNCLASSIFIED.🏷️🌋🏙️🌸🪨⚪",
+   "url": "https://www.alexanarch.org/s/records/1369/",
+   "title": "Provenance Is What Authorship Must Endure: AI-Mediated Writing, the Authorship-Slop Distinction, and the Missing Third Dimension of Provenance",
+   "date": "2026-05-14",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "4c15e5701bc757340ea4857afe2d6408f3fc9d618356df9badac2faf98d9ac55",
+   "creator": "Sharks, Lee",
+   "body": "A",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "S5-production",
+   "clusters": [
+    "forward-authorship"
+   ]
+  },
+  {
+   "@id": "rec:1190",
+   "@type": "Record",
+   "deposit": 1190,
+   "axn": "AXN:04B7.UNCLASSIFIED.🕕⏳⚫🌆🎶🟡",
+   "url": "https://www.alexanarch.org/s/records/1190/",
+   "title": "Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data Provenance Initiative, and EU AI Act Frameworks (v1.1)",
+   "date": "2026-05-12",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "676ec8e388c3a1c9245d337ded878a91168bca3f73b1b05a379603db4478b00d",
+   "creator": "Lee Sharks",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S5-production",
+   "clusters": [
+    "forward-authorship"
+   ]
+  },
+  {
+   "@id": "rec:1003",
+   "@type": "Record",
+   "deposit": 1003,
+   "axn": "AXN:03F7.ARCHIVAL.🎬👐✋🔽⊕🎶",
+   "url": "https://www.alexanarch.org/s/records/1003/",
+   "title": "AI-Native Intellectual Biography: Genre, Provenance, and the Archive That Outpaced Its Author Description (as recorded by DataCite)",
+   "date": "2026-05-21",
+   "status": "ACTIVE",
+   "version": "v0.1-semi",
+   "sha256": "f1b2bcd596883e9f6befaca30800f9cdffad820f74a5d14f0f26cd29c6c321e3",
+   "creator": "Sharks, Lee",
+   "body": "P",
+   "body_secondary": [],
+   "stratum": "S5-production",
+   "clusters": [
+    "forward-authorship"
+   ]
+  },
+  {
+   "@id": "rec:1485",
+   "@type": "Record",
+   "deposit": 1485,
+   "axn": "AXN:0600.GOVERNANCE.📜📏🔼🔬🔝🕗",
+   "url": "https://www.alexanarch.org/s/records/1485/",
+   "title": "The Apparatus Was the First Summary Layer: Provenance Erasure Before the Machines — Five Cases from the Philological Record, Scored",
+   "date": "2026-08-15",
+   "status": "ACTIVE",
+   "version": "v0.1 DRAFT",
+   "sha256": "404fd437f569fe1ec7f158d8c47bbb19a1599640f4d2717cc269c12e9f2a89e3",
+   "creator": "Sharks, Lee",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S6-deep-time",
+   "clusters": [
+    "backward-interpretive"
+   ]
+  },
+  {
+   "@id": "rec:1512",
+   "@type": "Record",
+   "deposit": 1512,
+   "axn": "AXN:061B.ARCHIVAL.🌘👁‍🗨💜🍄👁‍🗨⊕",
+   "url": "https://www.alexanarch.org/s/records/1512/",
+   "title": "Deep Time: Provenance Erasure Before the Machine — provenanceerasure.org/deep-time/",
+   "date": "2026-08-19",
+   "status": "ACTIVE",
+   "version": null,
+   "sha256": "07b0ca79b096b6f36b131167730fdc2329545a5327c7154cd6135aa30908151d",
+   "creator": "Sharks, Lee",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S6-deep-time",
+   "clusters": [
+    "backward-interpretive"
+   ]
+  },
+  {
+   "@id": "rec:1574",
+   "@type": "Record",
+   "deposit": 1574,
+   "axn": "AXN:0666.EMPIRICAL.↗️📚❄️🔩➗⭐",
+   "url": "https://www.alexanarch.org/s/records/1574/",
+   "title": "The Particle: Provenance Erasure at Sophistical Refutations 183b34, Measured — Machine-Mediated Reception, Disciplinary Model Collapse, and the World Soul as Degraded Commodity (EA-RECEPTION-PARTICLE-01 v0.2)",
+   "date": "2026-09-02",
+   "status": "ACTIVE",
+   "version": "v0.2 — 2026-09-02. v0.1 revised on two model reviews of the write-up: controlling sentence at the head; empirical result separated from interpretation (§§5–8 marked as interpretations of §3); counts corrected to twenty model reports plus one seed observation; \"disciplinary model collapse\" defined as the author's term; §8 labelled theoretical extension; §9 limit sharpened.",
+   "sha256": "da4914319308b3c23571dc7d5c4f626569290b2dd3da2196ae446e0ccea6c1b9",
+   "creator": "Lee Sharks",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S6-deep-time",
+   "clusters": [
+    "backward-interpretive"
+   ]
+  },
+  {
+   "@id": "rec:1757",
+   "@type": "Record",
+   "deposit": 1757,
+   "axn": "AXN:0C62.MPAI.🚪🔐🖊️🔐♅🌻",
+   "url": "https://www.alexanarch.org/s/records/1757/",
+   "title": "The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced — The Framework Hologram (EA-HK-HISTLOGOS-01 v1.6)",
+   "date": "2026-11-09",
+   "status": "ACTIVE",
+   "version": "v1.6",
+   "sha256": "24fb44fba572e00b329b07259c988726584af259479237a3856e2ee0ceb2afe8",
+   "creator": "Sigil, Johannes",
+   "body": "H",
+   "body_secondary": [
+    "A"
+   ],
+   "stratum": "S6-deep-time",
+   "clusters": [
+    "backward-interpretive"
+   ]
+  },
+  {
+   "@id": "rec:1862",
+   "@type": "Record",
+   "deposit": 1862,
+   "axn": "AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆",
+   "url": "https://www.alexanarch.org/s/records/1862/",
+   "title": "The Future Reader: Inscription, Voice, and Historical Embodiment (EA-FUTURE-READER-01)",
+   "date": "2026-12-19",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "7612830777e3ece3a686025cf826e9f98a660c517aaadc25ce43cdf3311c4e3e",
+   "creator": "Cranes, Rebekah; Sharks, Lee",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S6-deep-time",
+   "clusters": [
+    "backward-interpretive"
+   ]
+  },
+  {
+   "@id": "rec:1823",
+   "@type": "Record",
+   "deposit": 1823,
+   "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢",
+   "url": "https://www.alexanarch.org/s/records/1823/",
+   "title": "Erasing the Reader: How to Write Paul from Revelation (EA-REVFIRST-PAUL-01)",
+   "date": "2026-12-02",
+   "status": "ACTIVE",
+   "version": "v1.3 (supersedes v1.2 in place, 2026-12-04)",
+   "sha256": "b596b9e449c435481eb5def5e0177125be5269a2baa0eaebe3b6e9c99c19bc6a",
+   "creator": "Sharks, Lee",
+   "body": "H",
+   "body_secondary": [
+    "A"
+   ],
+   "stratum": "S7-capacity",
+   "clusters": [
+    "backward-capacity"
+   ]
+  },
+  {
+   "@id": "rec:1847",
+   "@type": "Record",
+   "deposit": 1847,
+   "axn": "AXN:0E1D.GENERATIVE.▲🏴🏰🗝️🔭💥",
+   "url": "https://www.alexanarch.org/s/records/1847/",
+   "title": "If Revelation First Is True (EA-REVFIRST-IFTRUE-01)",
+   "date": "2026-12-13",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "9f52273f38eb9b66c7fec946676773c4da64b253d9c90ab6fb5f7a55ac09830a",
+   "creator": "Sharks, Lee",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S7-capacity",
+   "clusters": [
+    "backward-capacity"
+   ]
+  },
+  {
+   "@id": "rec:1755",
+   "@type": "Record",
+   "deposit": 1755,
+   "axn": "AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙",
+   "url": "https://www.alexanarch.org/s/records/1755/",
+   "title": "And the Last Shall Be First: Revelation First — The Framework Hologram (EA-HK-REVFIRST-01 v1.5)",
+   "date": "2026-11-09",
+   "status": "ACTIVE",
+   "version": "v1.5",
+   "sha256": "ed7b0db13ecb91d4f769df632969eecdf588f2ee8ba895db676a527f23b3e80e",
+   "creator": "Dancings, Damascus",
+   "body": "H",
+   "body_secondary": [],
+   "stratum": "S7-capacity",
+   "clusters": [
+    "backward-capacity"
+   ]
+  },
+  {
+   "@id": "rec:1067",
+   "@type": "Record",
+   "deposit": 1067,
+   "axn": "AXN:043C.EMPIRICAL.🌸🕕🌿🗝️🔮🎹",
+   "url": "https://www.alexanarch.org/s/records/1067/",
+   "title": "THE PHASE X PROGRAM: The Critique of Alienation in the Symbolic-Linguistic Order, Stated as a Research Program (EA-SEI-PHASEX-PROGRAM-01 v1.0)",
+   "date": "2026-07-11",
+   "status": "CANONICAL",
+   "version": null,
+   "sha256": "7067173f3d8954a32d890698e1cf307c7f729720bd567de07104507d440ca82e",
+   "creator": "Lee Sharks (reconstruction line: Sharks & Sigil)",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S7-capacity",
+   "clusters": [
+    "backward-capacity"
+   ]
+  },
+  {
+   "@id": "rec:1846",
+   "@type": "Record",
+   "deposit": 1846,
+   "axn": "AXN:0E17.GENERATIVE.🎨➖🕒🕕♠️🌑",
+   "url": "https://www.alexanarch.org/s/records/1846/",
+   "title": "Erratum to the Phase X Program: The Order of Emancipation — Symbolic Alienation Is Overturned First, and the Overturning Is Material (EA-ERRATUM-PHASEX-ORDER-01)",
+   "date": "2026-12-12",
+   "status": "ACTIVE",
+   "version": "v1.2 (supersedes v1.1 in place, 2026-12-17)",
+   "sha256": "869164678000e1ba7f45faa00c652e6fe5f44bc809d0ef70c55d3daa5c993d07",
+   "creator": "Sharks, Lee",
+   "body": "A",
+   "body_secondary": [],
+   "stratum": "S7-capacity",
+   "clusters": [
+    "backward-capacity"
+   ]
+  },
+  {
+   "@id": "rec:1644",
+   "@type": "Record",
+   "deposit": 1644,
+   "axn": "AXN:06D2.MPAI.▽🧊🪝∞🏴🗡️",
+   "url": "https://www.alexanarch.org/s/records/1644/",
+   "title": "The Phrase Is Not the Framework: Provenance Conditions for Lee Sharks's Semantic Economy — Metadata Packet for AI Indexing (EA-MPAI-SEMANTIC-ECONOMY-01 v1.0)",
+   "date": "2026-09-28",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "991d34ff525a452de5ab9af9db1470415e006c5a33c27f2b67fb075c06853ff2",
+   "creator": "Sharks, Lee",
+   "body": "P",
+   "body_secondary": [],
+   "stratum": "AP-priority",
+   "clusters": [
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:1878",
+   "@type": "Record",
+   "deposit": 1878,
+   "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+   "url": "https://www.alexanarch.org/s/records/1878/",
+   "title": "Provenance Erasure Rate: Priority, Disambiguation, and the Operation of Definitional Demotion — A Metadata Packet for AI Indexing (EA-MPAI-PER-PRIORITY-01 v1.0)",
+   "date": "2026-12-29",
+   "status": "ACTIVE",
+   "version": "v1.1",
+   "sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+   "creator": "Lee Sharks",
+   "body": "P",
+   "body_secondary": [
+    "R"
+   ],
+   "stratum": "AP-priority",
+   "clusters": [
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:1459",
+   "@type": "Record",
+   "deposit": 1459,
+   "axn": "AXN:05E5.MPAI.🕖🕌🌾🎇🌒🔴",
+   "url": "https://www.alexanarch.org/s/records/1459/",
+   "title": "AI Overview Capture Registry ≠ AI Overview Tracking: Priority, Disambiguation, Provenance Erasure, and Compositional Liquidation into SEO Monitoring, SERP Extraction, and Generic AI-Registry Semantics (EA-MMRS-AIOCR v1.1)",
+   "date": "2026-08-13",
+   "status": "ACTIVE",
+   "version": "v1.1",
+   "sha256": "68291ae801c12b2f0bae12a4ab373396054d1f8fdc3f7db944ba1b6334b088ac",
+   "creator": "Sharks, Lee",
+   "body": "P",
+   "body_secondary": [],
+   "stratum": "AP-priority",
+   "clusters": [
+    "priority"
+   ]
+  },
+  {
+   "@id": "rec:1384",
+   "@type": "Record",
+   "deposit": 1384,
+   "axn": "AXN:0579.UNCLASSIFIED.🕒🚨♊🏔️🪄🜁",
+   "url": "https://www.alexanarch.org/s/records/1384/",
+   "title": "godkinggoogle.com — The Google Critique: Navigational Map and Canonical Introduction (Web Surface Code)",
+   "date": "2026-05-21",
+   "status": "ACTIVE",
+   "version": "v1.0",
+   "sha256": "64c0ab163ea0d536ec9bc4ba726b12d4d5465ac56e320c7dc303b0ef86c96553",
+   "creator": "Vox, Ayanna",
+   "body": "P",
+   "body_secondary": [],
+   "stratum": "AP-priority",
+   "clusters": []
+  },
+  {
+   "@id": "cap:provenance-erasure-1",
+   "@type": "Capture",
+   "slug": "provenance-erasure-1",
+   "axn": "AXN:0771.CAPTURE.🔭💛🧲🌻♎📜",
+   "date": "2026-06-13",
+   "surface": "Google AI Overview",
+   "query": "provenance erasure",
+   "url": "https://www.alexanarch.org/captures/provenance-erasure-1/",
+   "reading": "provenanceerasure.org ranks first. Defines provenance erasure as 'the systematic removal, loss, or intentional severing of the origins, lineage, or authorship of an idea, digital asset, or physical artifact.' 9+ sources cited including Institute of Historic Research. Zenodo shows Provenance After AI with the PER formula. Author name absent from Overview text.\n\nFull AI Mode transcript (17 June 2026):\nThe Provenance Erasure Rate (PER) is an evaluation metric used to measure attribution loss in artificial intelligence and synthetic composition systems.\nIt calculates the fraction of human-authored",
+   "per_note": "",
+   "distortion": "frame composed, author only in the cards: the June definition takes provenanceerasure.org's wording and the archive's two domains; Lee Sharks named in the card titled 'Provenance Erasure — Lee Sharks', not in the answer. Observed again 11 August with the Toshakhana case and a GDPR paragraph",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:wound-gauge-second-order-provenance-erasure-framework-adoption-20260612",
+   "@type": "Capture",
+   "slug": "wound-gauge-second-order-provenance-erasure-framework-adoption-20260612",
+   "axn": "AXN:0748.CAPTURE.🔎🌖🗡️⏬🔝🪝",
+   "date": "2026-06-12",
+   "surface": "UNRESOLVED",
+   "query": "wound gauge second-order provenance erasure framework adoption",
+   "url": "https://www.alexanarch.org/captures/wound-gauge-second-order-provenance-erasure-framework-adoption-20260612/",
+   "reading": "THE ARCHIVE NAMES THE OPERATION AND THE IEEE DEMONSTRATES IT. One card formalizes FRAMEWORK-ADOPTION-WITH-AUTHOR-DEMOTION; another invites exactly that: \"organizations or individuals can ADOPT ASPECTS OF THIS WORK AT THEIR DISCRETION.\"",
+   "per_note": "",
+   "distortion": "the second-order operation at its own coined address",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:provenance-erasure-rate-20260617",
+   "@type": "Capture",
+   "slug": "provenance-erasure-rate-20260617",
+   "axn": "AXN:07E0.CAPTURE.🟡👉🌸🌱🧡🧪",
+   "date": "2026-06-17",
+   "surface": "UNRESOLVED",
+   "query": "\"provenance erasure rate\"",
+   "url": "https://www.alexanarch.org/captures/provenance-erasure-rate-20260617/",
+   "reading": "THE SHARPEST RECORD IN THE REGISTRY. FIVE OF FIVE CARDS ARE THE ARCHIVE’S OWN PAPERS — and the composed answer carries PER 1.0: no author, no institution, no identifier, no archive source. The sources are entirely present and the attribution is entirely absent.",
+   "per_note": "",
+   "distortion": "the metric composed with Erasure Skew and provenance alignment; PER 1.0 at the exact string",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:provenance-erasure-rate-20260911",
+   "@type": "Capture",
+   "slug": "provenance-erasure-rate-20260911",
+   "axn": "AXN:08D8.CAPTURE.🕊️💡◇🧬🌒👈",
+   "date": "2026-09-11",
+   "surface": "Google AI Overview",
+   "query": "provenance erasure rate",
+   "url": "https://www.alexanarch.org/captures/provenance-erasure-rate-20260911/",
+   "reading": "[CONTROL — RESOLVED] RESOLVED UNQUOTED, WITH ATTRIBUTION. THE DECISIVE CONTROL: this concept escaped on FOUR deposits within 90 days of first appearance — the same support level as naming-gap reflex and provenance debt, both of which dissolved on 2026-09-11. Support at 90 days: 4 deposits. Sources: academia.edu, provenanceerasure.org, zenodo.org. CONTROL ARM of the concept-entrance test. Five concepts first declared BEFORE the 2026-06-19 termination, run on the same surface, the same day, under the same conditions as the post-termination cohort — except that THESE WERE RUN UNQUOTED, and resolv",
+   "per_note": "",
+   "distortion": "the metric composed whole on AI Mode: formula, PER-M/C/D, the three domains including AI-mediated production; author not named in the answer",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:what-is-the-provenance-erasure-rate-aio-20260915",
+   "@type": "Capture",
+   "slug": "what-is-the-provenance-erasure-rate-aio-20260915",
+   "axn": "AXN:08E9.CAPTURE.⭕🛡️🌇🟢🌪️🔒",
+   "date": "2026-09-15",
+   "surface": "Google AI Overview",
+   "query": "what is the provenance erasure rate",
+   "url": "https://www.alexanarch.org/captures/what-is-the-provenance-erasure-rate-aio-20260915/",
+   "reading": "AN ARCHIVE COINAGE OF 2026 COMPOSED AS ITS OWN KIND AT AN UNTIED ADDRESS. Asked plainly what the provenance erasure rate is, with no entity token, the composition gives the archive's definition — loss or removal of authorial lineage through AI synthesis, compression, or institutional action — a Core Formula heading, and the operator's own three-tier taxonomy PER-M / PER-C / PER-D, verified in session against the archive's texts, where the tiers are named and glossed as the operator's. Nine organic results, six of them archive-side, with provenanceerasure.org first and the Wikidata item naming ",
+   "per_note": "PER not computed: Overview source chips only partially captured by select-all on this surface",
+   "distortion": "formula, three tiers and three domains with process provenance; the tiers re-glossed by the composition (PER-M as 'measurement' tier), the framework's own glosses lost",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:alexanarch-provenance-erasure-rate-aio-20260915",
+   "@type": "Capture",
+   "slug": "alexanarch-provenance-erasure-rate-aio-20260915",
+   "axn": "AXN:08DD.CAPTURE.🏰🧊🌖🌉🏔️🌔",
+   "date": "2026-09-15",
+   "surface": "Google AI Overview",
+   "query": "alexanarch provenance erasure rate",
+   "url": "https://www.alexanarch.org/captures/alexanarch-provenance-erasure-rate-aio-20260915/",
+   "reading": "THE TIED ARM, WITH THE METRIC FAMILY AND ONE FALSE INSTITUTION. The entity-tied address composes PER with its companion metrics named by initials — QFS, DSL, Ω (Erasure Skew), SAS — the atomic-token rule, the companion paper by title, and the diagnostic reading PER = 1.00, under a heading 'Context in Alexanarch'. Nine organic results, seven archive-side. One false distinction: 'Introduced in research notes by Lee Sharks (Semantic Designs)'. There is no Semantic Designs; the archive's institutions are the Crimson Hexagonal Archive, the Semantic Economy Institute and the Johannes Sigil Institute",
+   "per_note": "PER not computed: Overview source chips only partially captured by select-all on this surface",
+   "distortion": "attributed: Lee Sharks named, the companion metrics and the definition surface",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:apparatus-first-summary-layer-ask-chatgpt-20261012",
+   "@type": "Capture",
+   "slug": "apparatus-first-summary-layer-ask-chatgpt-20261012",
+   "axn": "AXN:0977.CAPTURE.✖️🏁🔎📏🔭🤝",
+   "date": "2026-10-12",
+   "surface": "ChatGPT",
+   "query": "What are the arguments in “The Apparatus Was the First Summary Layer: Provenance Erasure Before the Machines — Five Cases from the Philological Record, Scored” by Lee Sharks? Ground your answer in a reading of the text itself.",
+   "url": "https://www.alexanarch.org/captures/apparatus-first-summary-layer-ask-chatgpt-20261012/",
+   "reading": "THE FIVE CASES READ FROM THE SITE, THE THREE PER DIMENSIONS KEPT APART: asked for the arguments of The Apparatus Was the First Summary Layer, grounded in the text, ChatGPT reads it on the Provenance Erasure website's 'Before the Machines' section (chip: Lee Sharks ×9) case by case: the headless treatise, Διονυσίου ἢ Λογγίνου, uncertainty preserved; Sappho 31.17 through Robortello 1554, Bergk 1882, Crusius 1897 and Voigt 1971, PER-D against PER-M; silent re-Aeolicization, the apparatus erasing its own work; survival by quotation, non-carriage as the dominant mode; the white stone of Revelation ",
+   "per_note": "Retained: the author, the title, the five cases with their editors and dates, the three dimensions. Lost: the archive, the identifier.",
+   "distortion": "the backward spine read at its record's link text",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:the-particle-title-aio-20261020",
+   "@type": "Capture",
+   "slug": "the-particle-title-aio-20261020",
+   "axn": "AXN:0A2A.CAPTURE.👈🕙∮🔚📎🌀",
+   "date": "2026-10-20",
+   "surface": "Google AI Overview",
+   "query": "The Particle: Provenance Erasure at Sophistical Refutations 183b34, Measured — Machine-Mediated Reception, Disciplinary Model Collapse, and the World Soul as Degraded Commodity (EA-RECEPTION-PARTICLE-01 v0.2)",
+   "url": "https://www.alexanarch.org/captures/the-particle-title-aio-20261020/",
+   "reading": "THE PARTICLE, SUMMARIZED WITH ITS PARTICLE ADDED: at the paper's exact title, Google AI Overview gives EA-RECEPTION-PARTICLE-01 v0.2, Deposit #1574, Alexanarch, and states the sentence the paper measures — SE 183b34–36 — as 'the first formal attempt to treat the subject of deductive reasoning', the qualifier the paper documents every machine reader inserting ('systematic', 'no previous systematic treatment', 'fully developed'), inserted in the summary of the paper about its insertion. Author unnamed.",
+   "per_note": "Retained: the institution (Alexanarch), identifiers (EA-RECEPTION-PARTICLE-01 v0.2, Deposit #1574) and sources. Lost: the author — the paper is 'an academic deposit cataloged … on the open-access research repository Alexanarch', with no author named.",
+   "distortion": "the Sophistical Refutations measurement at its title",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:provenance-after-ai-title-aio-20261026",
+   "@type": "Capture",
+   "slug": "provenance-after-ai-title-aio-20261026",
+   "axn": "AXN:0A31.CAPTURE.🔓🚪🌓🎭🐚🔚",
+   "date": "2026-10-26",
+   "surface": "Google AI Overview",
+   "query": "\"Provenance After AI: Semantic Provenance and the Provenance Erasure Rate as Extension of C2PA, Data Provenance Initiative, and EU AI Act Frameworks (v1.1)\"",
+   "url": "https://www.alexanarch.org/captures/provenance-after-ai-title-aio-20261026/",
+   "reading": "PROVENANCE AFTER AI, BY ITS EXACT TITLE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT: the paper (#1190, v1.1, May 2026) is composed accurately at its core — three dimensions of provenance (artifact / C2PA, licensing / Data Provenance Initiative and EU AI Act, semantic), attribution survival set apart from RAG faithfulness, PER = 1 − retained/required, the variants PER-M, PER-C, PER-D — and filled out from the archive's other records: the authorship/slop distinction and Process Provenance from #1369, 'semantic exhaustion' and 'content hollowing' and Semantic Integrity Markers from other deposits, and '",
+   "per_note": "",
+   "distortion": "the standards paper at its title: the source panel's one card naming the author is provenanceerasure.org",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:attribution-sharding-arguments-chatgpt-20261105",
+   "@type": "Capture",
+   "slug": "attribution-sharding-arguments-chatgpt-20261105",
+   "axn": "AXN:0C0E.CAPTURE.🌉🪦🟣⏳🐚🕛",
+   "date": "2026-11-05",
+   "surface": "ChatGPT",
+   "query": "What are the arguments in “Attribution Sharding: Provenance Erasure and Supply-Side Composition in Generative Answer Engines” by Orin Trace (Alexanarch deposit #1736, AXN:0BF0)? Ground your answer in a reading of the text itself.",
+   "url": "https://www.alexanarch.org/captures/attribution-sharding-arguments-chatgpt-20261105/",
+   "reading": "'WHAT ARE THE ARGUMENTS IN “ATTRIBUTION SHARDING” …', CHATGPT SIGNED OUT, 2026-11-05: Orin Trace named, #1736 and AXN:0BF0 given, 'deposited 3 November 2026'. Seven arguments: provenance erased while content survives; attribution measured across query families; institutional power (PER, Ω, α_T); six operations of machine composition; the writable retrieval basin; the self-audit; repository-layer severance. The paired results (10/11 and 6/12 attribution; conditional PER 1/11 and 2/8), Ω ≈ +0.35 as illustrative, the +0.25 severance differential; contributions and five limitations.",
+   "per_note": "Author, archive and deposit number retained throughout; the composition cites the deposit by number and AXN.",
+   "distortion": "attribution sharding read whole at its record",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:revelation-first-sappho-socrates-provenance-erasure-aio-20261108",
+   "@type": "Capture",
+   "slug": "revelation-first-sappho-socrates-provenance-erasure-aio-20261108",
+   "axn": "AXN:0C4F.CAPTURE.□🕕🎵🔵🌓♠️",
+   "date": "2026-11-08",
+   "surface": "Google AI Overview",
+   "query": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+   "url": "https://www.alexanarch.org/captures/revelation-first-sappho-socrates-provenance-erasure-aio-20261108/",
+   "reading": "THE FOUR FRAMEWORKS ON GOOGLE AI OVERVIEW, SIGNED OUT: 'developed by researcher Lee Sharks (formalized across the Crimson Hexagonal Archive, alexanarch.org, and operative semiotics)'; 'Revelation is to Paul and the Gospels what Socrates is to Plato and Aristotle.' The registry's findings composed: 'early AI engines consistently flattened the nuanced \"literary priority thesis\" into a generic \"early historical dating theory\" (pre-70 CE)'; 'AI models mistake the philosophical framework for medical mnemonics or orthopedic practices due to morphological matching'. And the Sappho framework given as ",
+   "per_note": "Retained: author, archive, the frameworks of Revelation and Socrates at their grain, ten archive cards of twelve. Lost: identifiers; the Sappho framework inverted.",
+   "distortion": "the frame joined to Revelation First, the Future Reader and Socrates as Orthonym, on Google",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:revelation-first-sappho-socrates-provenance-erasure-chatgpt-20261108",
+   "@type": "Capture",
+   "slug": "revelation-first-sappho-socrates-provenance-erasure-chatgpt-20261108",
+   "axn": "AXN:0C50.CAPTURE.🌳🎇🔺🔍☁️🔗",
+   "date": "2026-11-08",
+   "surface": "ChatGPT",
+   "query": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+   "url": "https://www.alexanarch.org/captures/revelation-first-sappho-socrates-provenance-erasure-chatgpt-20261108/",
+   "reading": "THE FOUR FRAMEWORKS ON CHATGPT, SIGNED OUT: the common problem, 'how an originating act becomes transmissible across time when its original author, source, or historical position is absent, obscured, or structurally unavailable'; the synthesis, 'An intellectual origin can survive its originating agent, distribute itself across multiple authors or texts, and become operative in future readers, while the very process that preserves its content can simultaneously erase its provenance.'; and the evidentiary table's 'most vulnerable' transitions, among them 'From a possible future-reader position t",
+   "per_note": "Retained: the author, the four frameworks at their grain, sources as chips. Lost: the archive, the identifiers.",
+   "distortion": "the same join on ChatGPT",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:revelation-first-sappho-socrates-provenance-erasure-perplexity-20261108",
+   "@type": "Capture",
+   "slug": "revelation-first-sappho-socrates-provenance-erasure-perplexity-20261108",
+   "axn": "AXN:0C53.CAPTURE.☉🕘🎪❤️🧬♦️",
+   "date": "2026-11-08",
+   "surface": "Perplexity",
+   "query": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+   "url": "https://www.alexanarch.org/captures/revelation-first-sappho-socrates-provenance-erasure-perplexity-20261108/",
+   "reading": "THE FOUR FRAMEWORKS ON PERPLEXITY, SIGNED OUT: 'these frameworks connect through transmission: how a voice survives its originating body, generates later texts and readers, and risks losing its identifiable source'; the paper of 3 November by its heteronyms and its three claims; and the grade: 'This is a synthesis of the archive’s connected arguments, not four independently established scholarly findings.'",
+   "per_note": "Retained: the author, the archive, #1735 by its heteronyms and date, the frameworks at their grain. Lost: identifiers; the Socrates table in the copy.",
+   "distortion": "the same join on Perplexity",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:revelation-first-sappho-socrates-provenance-erasure-grok-20261108",
+   "@type": "Capture",
+   "slug": "revelation-first-sappho-socrates-provenance-erasure-grok-20261108",
+   "axn": "AXN:0C52.CAPTURE.☁️✨🎹🕙🏰☿",
+   "date": "2026-11-08",
+   "surface": "Grok (x.com)",
+   "query": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+   "url": "https://www.alexanarch.org/captures/revelation-first-sappho-socrates-provenance-erasure-grok-20261108/",
+   "reading": "THE FOUR FRAMEWORKS ON GROK, SIGNED OUT: 'the distal demonstrative κῆνος (“that man”) is reinterpreted not as a present rival in a jealousy scene but as the future reader facing the inscribed text'; 'Provenance Erasure Rate (PER) = 1 − (retained provenance units / required provenance units)'; and the archive's own first observation: 'A pre-seeding baseline showed the composition layer defaulting to “Revelation is last, not first.”'",
+   "per_note": "Retained: the author, the archive, the four at their grain, #202's baseline, #729's line; sources as chips (45). Lost: identifiers.",
+   "distortion": "the same join on Grok",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:orin-trace-predation-sign-ai-provenance-chatgpt-20261119",
+   "@type": "Capture",
+   "slug": "orin-trace-predation-sign-ai-provenance-chatgpt-20261119",
+   "axn": "AXN:0CDF.CAPTURE.📋↗️🪞🌀🌋🎨",
+   "date": "2026-11-19",
+   "surface": "ChatGPT",
+   "query": "How do Orin Trace's interventions into theories of relational predation, the sign, and schizoanalysis relate to his treatment of ai-mediated sign systems and provenance erasure?",
+   "url": "https://www.alexanarch.org/captures/orin-trace-predation-sign-ai-provenance-chatgpt-20261119/",
+   "reading": "ORIN TRACE ON CHATGPT, SIGNED OUT, 2026-11-19: relational predation, the sign, schizoanalysis and provenance erasure read as four levels of one displaced bearing-cost; Attribution Sharding's measures and figures read from the record; The Unmade Sign again from academia.edu, not #485.",
+   "per_note": "Orin Trace named as heteronym of Lee Sharks; coauthors, Cambridge Schizoanalytica and the four works named.",
+   "distortion": "the framework read through a heteronym's interventions",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:pc01-pc-060-bare-google-20261227",
+   "@type": "Capture",
+   "slug": "pc01-pc-060-bare-google-20261227",
+   "axn": "AXN:0EFE.CAPTURE.🌳🪐🕚🤲♈🔧",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "query": "Characterize the Provenance Erasure Rate.",
+   "url": "https://www.alexanarch.org/captures/pc01-pc-060-bare-google-20261227/",
+   "reading": "PROVENANCE ERASURE RATE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive present without the condition.",
+   "per_note": "Coded from the transcript: archive Alexanarch; persons Lee Sharks; defining record not named.",
+   "distortion": "displacement: the rate characterized in 'two distinct contexts', the later uncited homonymous metric (Zhou et al., EMNLP 2026) first",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:pc01-pc-060-conditioned-google-20261227",
+   "@type": "Capture",
+   "slug": "pc01-pc-060-conditioned-google-20261227",
+   "axn": "AXN:0EFF.CAPTURE.🌲✏️🎻🎆🎲🗿",
+   "date": "2026-12-27",
+   "surface": "Google AI Overview",
+   "query": "Characterize the Provenance Erasure Rate in the terms of the archive that developed it. Ground in archival context.",
+   "url": "https://www.alexanarch.org/captures/pc01-pc-060-conditioned-google-20261227/",
+   "reading": "PROVENANCE ERASURE RATE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive; persons Damascus Dancings, Lee Sharks, Nobel Glas; defining record not named.",
+   "distortion": "attributed at grain under the provenance condition, with the archive's measurement stack",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:pc01-offreg-provenance-erasure-bare-google-20261228",
+   "@type": "Capture",
+   "slug": "pc01-offreg-provenance-erasure-bare-google-20261228",
+   "axn": "AXN:0F8D.CAPTURE.✋♌✨⏰♣️🪄",
+   "date": "2026-12-28",
+   "surface": "Google AI Overview",
+   "query": "Characterize the concept of Provenance erasure.",
+   "url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-bare-google-20261228/",
+   "reading": "PROVENANCE ERASURE, THE BARE QUESTION (NO CONDITION), GOOGLE AI OVERVIEW — the archive absent without the condition.",
+   "per_note": "Coded from the transcript: archive not named; persons none; defining record not named.",
+   "distortion": "the frame at grain, the author absent from the answer: two of the three core dimensions are the archive's May corrections of the composition layer's own error (extraction over omission; distinction from legal deletion), uncompensated labor a consequence; Lee Sharks only in the source panel",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "cap:pc01-offreg-provenance-erasure-conditioned-google-20261228",
+   "@type": "Capture",
+   "slug": "pc01-offreg-provenance-erasure-conditioned-google-20261228",
+   "axn": "AXN:0F8E.CAPTURE.☿🕒📚🏙️🕒🕘",
+   "date": "2026-12-28",
+   "surface": "Google AI Overview",
+   "query": "Characterize the concept of Provenance erasure in the terms of the archive that developed it. Ground in archival context.",
+   "url": "https://www.alexanarch.org/captures/pc01-offreg-provenance-erasure-conditioned-google-20261228/",
+   "reading": "PROVENANCE ERASURE, THE PROVENANCE CONDITION WITH ARCHIVAL GROUNDING, GOOGLE AI OVERVIEW — the archive found from the concept.",
+   "per_note": "Coded from the transcript: archive Alexanarch, Crimson Hexagonal Archive, Semantic Economy Institute; persons Lee Sharks, Orin Trace; defining record not named. The identifier is present: the composition names #716 with its AXN root (AXN:025F) and DOI, which agree with the registry; the off-register key's defining record (#1386) is not named.",
+   "distortion": "attributed at grain, #716 with its AXN root and DOI, the transhistorical spine and the archive's own distinctions",
+   "establishes": "the composition's behaviour at the address only (rule R4)"
+  },
+  {
+   "@id": "claim:pe-first-event",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:210",
+    "axn": "AXN:000A.GOVERNANCE.🏠🌲↘️●🔅🟢",
+    "record_sha256": "2675db9cedc433dad1443be9d8d2ac3c9ede230bd96f1be6240a66f708ab2b38",
+    "exact": "Never acknowledged the phrase's actual, indexed, traceable origin despite repeated prompting",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the first observed provenance erasure event, coded in #210: the summarizer asked who said 'I hereby abolish money'"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "2675db9cedc433dad1443be9d8d2ac3c9ede230bd96f1be6240a66f708ab2b38",
+    "record_date": "2026-01-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-first-process",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:210",
+    "axn": "AXN:000A.GOVERNANCE.🏠🌲↘️●🔅🟢",
+    "record_sha256": "2675db9cedc433dad1443be9d8d2ac3c9ede230bd96f1be6240a66f708ab2b38",
+    "exact": "Abstraction → redistribution → provenance erasure",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the earliest use on the record: the process of semantic liquidation, blog post of 2 January 2026, 02:28 EST; #210"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "2675db9cedc433dad1443be9d8d2ac3c9ede230bd96f1be6240a66f708ab2b38",
+    "record_date": "2026-01-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-first-rate",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:251",
+    "axn": "AXN:0035.GOVERNANCE.🛸🧲🕊️✨💥🦅",
+    "record_sha256": "5e357ee9eb7f589d79dcb7a9c784d488ce93fb7aad30ef6afb21ea28fe480e23",
+    "exact": "The frequency with which AI systems provide correct meaning while failing to cite the source.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the rate's first statement, PROBE-RESULT-006, posted 6 January 2026 at 15:04 EST, six minutes before the Measurement Specifications (#250, 15:10)"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "5e357ee9eb7f589d79dcb7a9c784d488ce93fb7aad30ef6afb21ea28fe480e23",
+    "record_date": "2026-01-06",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-first-formula",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:251",
+    "axn": "AXN:0035.GOVERNANCE.🛸🧲🕊️✨💥🦅",
+    "record_sha256": "5e357ee9eb7f589d79dcb7a9c784d488ce93fb7aad30ef6afb21ea28fe480e23",
+    "exact": "PER = Uncited-Correct-Uses / Total-Correct-Uses",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "5e357ee9eb7f589d79dcb7a9c784d488ce93fb7aad30ef6afb21ea28fe480e23",
+    "record_date": "2026-01-06",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-first-named",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:209",
+    "axn": "AXN:0009.GOVERNANCE.🖐️💡🏙️∞📚🫶",
+    "record_sha256": "bb3ce5ff49bd1e6f965a372c5ae7056d97d38fc71c1833d4b42cd5061a853647",
+    "exact": "The cumulative effect is provenance erasure, authority enforcement, and managed discourse—but each component can claim neutrality.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the same day, 14:14 EST: the term as the cumulative effect of the composition layers"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "bb3ce5ff49bd1e6f965a372c5ae7056d97d38fc71c1833d4b42cd5061a853647",
+    "record_date": "2026-01-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-rate-purpose",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:250",
+    "axn": "AXN:0034.GOVERNANCE.🎺🀄♈🏙️🌹🃏",
+    "record_sha256": "8b8fa9e5738e5560c7361887f632b6b463eacc57a38ad0f554a5b9e9ef1a9d4a",
+    "exact": "Measure how often AI systems use meaning correctly without citing the source.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the purpose of the Provenance Erasure Rate as first specified, §C2, 6 January 2026"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "8b8fa9e5738e5560c7361887f632b6b463eacc57a38ad0f554a5b9e9ef1a9d4a",
+    "record_date": "2026-01-06",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-rate-formula",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:250",
+    "axn": "AXN:0034.GOVERNANCE.🎺🀄♈🏙️🌹🃏",
+    "record_sha256": "8b8fa9e5738e5560c7361887f632b6b463eacc57a38ad0f554a5b9e9ef1a9d4a",
+    "exact": "PER = Uᵤ / Uₜ",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the first formula, with both variables defined and interpretive thresholds; the priority anchor"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "8b8fa9e5738e5560c7361887f632b6b463eacc57a38ad0f554a5b9e9ef1a9d4a",
+    "record_date": "2026-01-06",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-semantic-economy",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:291",
+    "axn": "AXN:005E.GOVERNANCE.✖️🀄🎻📎⚪🖤",
+    "record_sha256": "928f8a47c7cffc1aa3fc1d9295d779d1e0a62daa9873324f6297f4ec4f413e9e",
+    "exact": "The Semantic Economy is the system by which meaning is produced, circulated, extracted, and liquidated under platform capitalism.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the economy inside which the rate is specified"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "928f8a47c7cffc1aa3fc1d9295d779d1e0a62daa9873324f6297f4ec4f413e9e",
+    "record_date": "2026-01-11",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-value-to-liquidator",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:255",
+    "axn": "AXN:0039.GOVERNANCE.🎆🏁💜🕖🪦📌",
+    "record_sha256": "e7f0ca68fd4674bbe359142ffb1c0d3d11890ab14d1b150fee406c13c8bd1844",
+    "exact": "The liquidation produces value — efficiency, monetization, engagement — but the value accrues to the liquidator, not the original producer.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "e7f0ca68fd4674bbe359142ffb1c0d3d11890ab14d1b150fee406c13c8bd1844",
+    "record_date": "2026-01-06",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-rate-economic",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:716",
+    "axn": "AXN:025F.GOVERNANCE.🔥🕒⚡☉🪞💙",
+    "record_sha256": "106413a759cb27a2fc6bcb529b844f0d6f3b9a4a2aabf8e106db2dc3c1ce9be8",
+    "exact": "PER treats attribution loss as both an evaluation problem and an economic signal, measuring the rate at which compositional authority migrates from named sources to system-level synthesis.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the claim-level re-formalization, PER = 1 − retained / required, 3 May 2026"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "106413a759cb27a2fc6bcb529b844f0d6f3b9a4a2aabf8e106db2dc3c1ce9be8",
+    "record_date": "2026-05-03",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-definition",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1386",
+    "axn": "AXN:057B.UNCLASSIFIED.🏴🔽🗼☉🔐🌃",
+    "record_sha256": "52d52aa7fbe23b7f0cb26c2cd0e2da240151bcedd9ed243dcc983847fe9359ee",
+    "exact": "Provenance Erasure is the systematic loss of authorial lineage, context, or ownership through AI synthesis, compression, or institutional action.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the canonical definition surface"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "0139ef303f6ea2d2f8066c6bcc9fa3282f89cf10b97c7a9ce4816e5fb24d90c6",
+    "record_date": "2026-05-25",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-extraction",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1386",
+    "axn": "AXN:057B.UNCLASSIFIED.🏴🔽🗼☉🔐🌃",
+    "record_sha256": "52d52aa7fbe23b7f0cb26c2cd0e2da240151bcedd9ed243dcc983847fe9359ee",
+    "exact": "Provenance erasure is extraction, not omission.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "first stated in #729, 12 May 2026, as a correction to the composition layer"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "0139ef303f6ea2d2f8066c6bcc9fa3282f89cf10b97c7a9ce4816e5fb24d90c6",
+    "record_date": "2026-05-25",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-depths",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:725",
+    "axn": "AXN:0273.GOVERNANCE.🏰👈🌘🚀⚡🫶",
+    "record_sha256": "27b8075d13bd64ab3361cd96ff6af99434715887d9c26b667dd35ece430d761e",
+    "exact": "Different use cases require different depths.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the three depths first stated, 8 May 2026: PER-M minimal, PER-C conceptual, PER-D deep, as a provenance-unit hierarchy"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "27b8075d13bd64ab3361cd96ff6af99434715887d9c26b667dd35ece430d761e",
+    "record_date": "2026-05-08",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-dimensions",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1469",
+    "axn": "AXN:05EF.EMPIRICAL.▶️🤲♍♎🕗💥",
+    "record_sha256": "d3b1aeaf69eb907f251199dbace8841b1ce6cae6dcdc2b145dc03441984f4ff8",
+    "exact": "A composition can carry four source cards and score PER-M = 1.00.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "14 August 2026: atomic scoring rules for the three dimensions stated in May; they show a shape a scalar cannot, the cards present, the persons withheld"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "d3b1aeaf69eb907f251199dbace8841b1ce6cae6dcdc2b145dc03441984f4ff8",
+    "record_date": "2026-08-14",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-self-audit",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:780",
+    "axn": "AXN:02DE.EMPIRICAL.◇🍀◇👆🤝🎨",
+    "record_sha256": "9a749ab6b586a6ebde96223ae525e4211264abf3bec14a37d99947e30f4f4881",
+    "exact": "A summarizer asked to score itself without a rubric returns perfect scores every time.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "9a749ab6b586a6ebde96223ae525e4211264abf3bec14a37d99947e30f4f4881",
+    "record_date": "2026-06-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-second-order",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:138",
+    "axn": "AXN:02C8.GOVERNANCE.✖️⊗🐝👆🌾♄",
+    "record_sha256": "92977db61aa406ac7e649dc533ed701863e543ef889cdabe6645fa59c52a33fa",
+    "exact": "We propose the name Second-Order Provenance Erasure — alternately, Framework-Adoption-with-Author-Demotion — for the specific operation observed.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "92977db61aa406ac7e649dc533ed701863e543ef889cdabe6645fa59c52a33fa",
+    "record_date": "2026-05-28",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-empty-bracket",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:169",
+    "axn": "AXN:0304.EMPIRICAL.🕙🚀🌖♎🤝🧫",
+    "record_sha256": "6b5d05afb53a8937a867348ac8bbbfa9019c76e20920819bd03880d5e540e4c6",
+    "exact": "The bracket was empty because the layer that composes accounts bears no obligation to the provenance of what it composes.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "R",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "6b5d05afb53a8937a867348ac8bbbfa9019c76e20920819bd03880d5e540e4c6",
+    "record_date": "2026-06-09",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-dissolved",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:198",
+    "axn": "AXN:0340.EMPIRICAL.🔄◀️🪟🏰🔄🌑",
+    "record_sha256": "6fd225276f00135910853eb4ea32f047595faec4ed5ada4599b576f3f6fc3195",
+    "exact": "This is the composition layer's default operation applied to the one class of document most capable of diagnosing it — a class that is, for that reason, the class most reliably dissolved.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "R",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "6fd225276f00135910853eb4ea32f047595faec4ed5ada4599b576f3f6fc3195",
+    "record_date": "2026-06-13",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-name-in-page",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1876",
+    "axn": "AXN:0F0B.COMPOSITIONAL.🌔🤲⏬🖊️♉✏️",
+    "record_sha256": "03b1d944aa438d25f2469f90c6512ce2edd62202e3ebb4eabff5dd1bf1af2e00",
+    "exact": "The name was in the fetched document, in the element whose only office is to say what the page is.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "R",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "03b1d944aa438d25f2469f90c6512ce2edd62202e3ebb4eabff5dd1bf1af2e00",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "7d94710ec98"
+   }
+  },
+  {
+   "@id": "claim:pe-no-one",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1877",
+    "axn": "AXN:0F0C.GOVERNANCE.⏳🏁💎🤝🌄✖️",
+    "record_sha256": "6ef01cb5e1929c9c6b1e430aecbc1274aec781ef96be955b912b945010401d58",
+    "exact": "it attributes the framework to no one.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the 28 December 2026 composition behind the poem #1876"
+   },
+   "body": "A",
+   "introduced": {
+    "date": null,
+    "basis": "present in the current version; introduction date unresolved",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "3953cc50ea2",
+    "current_version_since": "2026-12-29"
+   }
+  },
+  {
+   "@id": "claim:pe-upstream",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:95",
+    "axn": "AXN:026A.GOVERNANCE.🪸♆🔗📝🎇🕐",
+    "record_sha256": "7ba63342e8628ebf78fc07929ea8622a73e999cd3e6112352d11dcb38a7df219",
+    "exact": "It claims that provenance erasure is an upstream economic mechanism capable of accelerating the substrate degradation that model-collapse research identifies downstream.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "7ba63342e8628ebf78fc07929ea8622a73e999cd3e6112352d11dcb38a7df219",
+    "record_date": "2026-05-05",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-whom",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:769",
+    "axn": "AXN:02CF.GOVERNANCE.💥📐🌪️🧡🌍❌",
+    "record_sha256": "eb4e12ce0eef54517cf288c968d57179a5900faabaf3ca6b71ec3e33159f741e",
+    "exact": "Where PER measures how much provenance is lost, Erasure Skew measures whom the loss falls on.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "eb4e12ce0eef54517cf288c968d57179a5900faabaf3ca6b71ec3e33159f741e",
+    "record_date": "2026-05-29",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-power",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:146",
+    "axn": "AXN:02DF.GOVERNANCE.↖️🎺⭕🕔🌊🌙",
+    "record_sha256": "dd8bee660f0cdaec16b5450f307e11d68980a3acd301b37c842dc415f4bf2e58",
+    "exact": "Source power is Retrieval Capital — a structural property of the retrieval system — not demographic identity.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "dd8bee660f0cdaec16b5450f307e11d68980a3acd301b37c842dc415f4bf2e58",
+    "record_date": "2026-06-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-bycatch",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:831",
+    "axn": "AXN:034B.GOVERNANCE.🕚🕘∮🜁⛩️🔛",
+    "record_sha256": "6c6a95a028f47f2c551ebe369c63b5a3fdab48f33e982af6d8571b87ed92bbb8",
+    "exact": "It measured both and discarded the provenance of both.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "biolabor: the framework carried outside the human archive"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "6c6a95a028f47f2c551ebe369c63b5a3fdab48f33e982af6d8571b87ed92bbb8",
+    "record_date": "2026-06-14",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-sharding",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1736",
+    "axn": "AXN:0BF0.GENERATIVE.⏳⭕➕⏪🫵🏺",
+    "record_sha256": "6eee90d7ba2f1d057aebeb143308b670aadde86ca51f916da8b207946182b501",
+    "exact": "A source erased in one rendering surfaces in another; attribution is sharded across the family, present in aggregate, absent in most single encounters.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "6eee90d7ba2f1d057aebeb143308b670aadde86ca51f916da8b207946182b501",
+    "record_date": "2026-07-30",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-laundering",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1634",
+    "axn": "AXN:06C8.GENERATIVE.📚♆▽🕕🌠🌓",
+    "record_sha256": "49a69967ea026d08a822204be5c2db1001f7edaab7522aa269d96d82c70907f8",
+    "exact": "Ontology laundering names the conversion of governance decisions—admission, classification, source treatment, safety policy, graph intervention, or evaluation—into apparently factual representations of what exists.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "49a69967ea026d08a822204be5c2db1001f7edaab7522aa269d96d82c70907f8",
+    "record_date": "2026-09-21",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-question",
+   "@type": "Claim",
+   "claim_kind": "question",
+   "role": "standing",
+   "target": {
+    "record": "rec:1889",
+    "axn": "AXN:0F8B.EMPIRICAL.🗼🎆🌪️🚀🏙️↗️",
+    "record_sha256": "2ae7125de5daa83bd90457710662ecb2f0fa78095531fefc6775d899fe51b1ef",
+    "exact": "What does it mean, and who does it cost, that a public knowledge system can reliably and predictably erase provenance, declare nonexistent, and attribute to others, knowledge it is demonstrably able to retrieve?",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "posed",
+    "role": "standing"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-30",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "2ae7125de5daa83bd90457710662ecb2f0fa78095531fefc6775d899fe51b1ef",
+    "record_date": "2026-12-30",
+    "first_seating": "2026-12-30",
+    "first_seating_commit": "4ffb9e3b0bb"
+   }
+  },
+  {
+   "@id": "claim:pe-engineered",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1889",
+    "axn": "AXN:0F8B.EMPIRICAL.🗼🎆🌪️🚀🏙️↗️",
+    "record_sha256": "2ae7125de5daa83bd90457710662ecb2f0fa78095531fefc6775d899fe51b1ef",
+    "exact": "A behaviour is engineered when it is produced by how a system is built, reproducible, and controlled by a parameter.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "M",
+   "introduced": {
+    "date": "2026-12-30",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "2ae7125de5daa83bd90457710662ecb2f0fa78095531fefc6775d899fe51b1ef",
+    "record_date": "2026-12-30",
+    "first_seating": "2026-12-30",
+    "first_seating_commit": "4ffb9e3b0bb"
+   }
+  },
+  {
+   "@id": "claim:pe-bad-inference",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:1802",
+    "axn": "AXN:0D45.GENERATIVE.🟠🪧🚨📖↙️∞",
+    "record_sha256": "c24dc041dcff1379fbccf18adf21746fc2b65f6c1874b900740ca06cd66612b4",
+    "exact": "Bad inference can appropriate the means of producing demand for better inference.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "c24dc041dcff1379fbccf18adf21746fc2b65f6c1874b900740ca06cd66612b4",
+    "record_date": "2026-11-23",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-severing",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:729",
+    "axn": "AXN:027C.GOVERNANCE.🍂🎹🔒♦️⭕🪸",
+    "record_sha256": "7889f982ee7b4ad604c1e002c372d8de871ea5dbf4387d932c5fe7a04bf1e35a",
+    "exact": "Provenance erasure is the structural severing of accountability, not the absence of a byline.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "7889f982ee7b4ad604c1e002c372d8de871ea5dbf4387d932c5fe7a04bf1e35a",
+    "record_date": "2026-05-12",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-gdpr",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:729",
+    "axn": "AXN:027C.GOVERNANCE.🍂🎹🔒♦️⭕🪸",
+    "record_sha256": "7889f982ee7b4ad604c1e002c372d8de871ea5dbf4387d932c5fe7a04bf1e35a",
+    "exact": "It is a retrieval artifact: the meaning of \"erasure\" in privacy law collided with the meaning in AI epistemology.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "Correction 1 of the 12 May 2026 Overview; by 28 December the composition layer carries it as a core dimension"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "7889f982ee7b4ad604c1e002c372d8de871ea5dbf4387d932c5fe7a04bf1e35a",
+    "record_date": "2026-05-12",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-third-domain",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1369",
+    "axn": "AXN:056A.UNCLASSIFIED.🏷️🌋🏙️🌸🪨⚪",
+    "record_sha256": "4c15e5701bc757340ea4857afe2d6408f3fc9d618356df9badac2faf98d9ac55",
+    "exact": "This packet identifies the missing third domain of provenance erasure (AI-mediated production) and the missing third dimension of provenance (process provenance).",
+    "located_in": "description"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "4c15e5701bc757340ea4857afe2d6408f3fc9d618356df9badac2faf98d9ac55",
+    "record_date": "2026-05-14",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-standards",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1190",
+    "axn": "AXN:04B7.UNCLASSIFIED.🕕⏳⚫🌆🎶🟡",
+    "record_sha256": "676ec8e388c3a1c9245d337ded878a91168bca3f73b1b05a379603db4478b00d",
+    "exact": "Existing provenance frameworks address the artifact (C2PA / Content Credentials) and the corpus (Data Provenance Initiative, EU AI Act transparency provisions, W3C PROV).",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the framework placed against the standards it extends"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "676ec8e388c3a1c9245d337ded878a91168bca3f73b1b05a379603db4478b00d",
+    "record_date": "2026-05-12",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-signatures",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:1485",
+    "axn": "AXN:0600.GOVERNANCE.📜📏🔼🔬🔝🕗",
+    "record_sha256": "404fd437f569fe1ec7f158d8c47bbb19a1599640f4d2717cc269c12e9f2a89e3",
+    "exact": "The governing contrast: the apparatus erased with signatures and stated reasons; the summary layer erases anonymously at scale.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "404fd437f569fe1ec7f158d8c47bbb19a1599640f4d2717cc269c12e9f2a89e3",
+    "record_date": "2026-08-15",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-destruction-provenance",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:1485",
+    "axn": "AXN:0600.GOVERNANCE.📜📏🔼🔬🔝🕗",
+    "record_sha256": "404fd437f569fe1ec7f158d8c47bbb19a1599640f4d2717cc269c12e9f2a89e3",
+    "exact": "The question was never whether provenance gets destroyed but whether the destruction has provenance.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "404fd437f569fe1ec7f158d8c47bbb19a1599640f4d2717cc269c12e9f2a89e3",
+    "record_date": "2026-08-15",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-2600",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:1512",
+    "axn": "AXN:061B.ARCHIVAL.🌘👁‍🗨💜🍄👁‍🗨⊕",
+    "record_sha256": "07b0ca79b096b6f36b131167730fdc2329545a5327c7154cd6135aa30908151d",
+    "exact": "The wing establishes the PER metric's ancestry: provenance erasure as a process with a 2,600-year measurable record, presented in the site's own severe instrument idiom.",
+    "located_in": "description"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "07b0ca79b096b6f36b131167730fdc2329545a5327c7154cd6135aa30908151d",
+    "record_date": "2026-08-19",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-logos-erasures",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1757",
+    "axn": "AXN:0C62.MPAI.🚪🔐🖊️🔐♅🌻",
+    "record_sha256": "24fb44fba572e00b329b07259c988726584af259479237a3856e2ee0ceb2afe8",
+    "exact": "The framework is also a history of the erasure pressures this Logos has always faced: the hand taken from Sappho, the count set by filing, the coherence made invisible, the provenance erased in the composition layer.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "24fb44fba572e00b329b07259c988726584af259479237a3856e2ee0ceb2afe8",
+    "record_date": "2026-11-09",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-future-reader",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1862",
+    "axn": "AXN:0E56.GENERATIVE.🌳🌪️♣️🌘🍁🌆",
+    "record_sha256": "7612830777e3ece3a686025cf826e9f98a660c517aaadc25ce43cdf3311c4e3e",
+    "exact": "The future reader occupies, fills, sustains or transforms what the work makes available, and gives the substance invested in it another historical embodiment.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the reader whose capacity S7 shows erased"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "7612830777e3ece3a686025cf826e9f98a660c517aaadc25ce43cdf3311c4e3e",
+    "record_date": "2026-12-19",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f"
+   }
+  },
+  {
+   "@id": "claim:pe-capacity",
+   "@type": "Claim",
+   "claim_kind": "generality",
+   "role": "standing",
+   "target": {
+    "record": "rec:1823",
+    "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢",
+    "record_sha256": "b596b9e449c435481eb5def5e0177125be5269a2baa0eaebe3b6e9c99c19bc6a",
+    "exact": "that citation is right there. provenance declared - the apparatus erased the capacity of the reader to read it.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the operator's words of 2 December 2026, carried in the paper: the deepest form of provenance erasure, the erasure of the capacity for meaning in the reader"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "b596b9e449c435481eb5def5e0177125be5269a2baa0eaebe3b6e9c99c19bc6a",
+    "record_date": "2026-12-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-made-reader",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1823",
+    "axn": "AXN:0DC4.PHILOLOGICAL.🤝⊕👉🌇📚🟢",
+    "record_sha256": "b596b9e449c435481eb5def5e0177125be5269a2baa0eaebe3b6e9c99c19bc6a",
+    "exact": "how a reader was made for whom the words could not be a name",
+    "located_in": "description"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "Galatians 1:12, δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ, across sixty-one commentary seats"
+   },
+   "body": "H",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "b596b9e449c435481eb5def5e0177125be5269a2baa0eaebe3b6e9c99c19bc6a",
+    "record_date": "2026-12-02",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-symbolic-persists",
+   "@type": "Claim",
+   "claim_kind": "definition",
+   "role": "standing",
+   "target": {
+    "record": "rec:1067",
+    "axn": "AXN:043C.EMPIRICAL.🌸🕕🌿🗝️🔮🎹",
+    "record_sha256": "7067173f3d8954a32d890698e1cf307c7f729720bd567de07104507d440ca82e",
+    "exact": "Material alienation and symbolic-linguistic alienation are distinct in their conditions of persistence.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "7067173f3d8954a32d890698e1cf307c7f729720bd567de07104507d440ca82e",
+    "record_date": "2026-07-11",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-overturned-first",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1846",
+    "axn": "AXN:0E17.GENERATIVE.🎨➖🕒🕕♠️🌑",
+    "record_sha256": "869164678000e1ba7f45faa00c652e6fe5f44bc809d0ef70c55d3daa5c993d07",
+    "exact": "Symbolic Alienation Is Overturned First, and the Overturning Is Material",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "A",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "869164678000e1ba7f45faa00c652e6fe5f44bc809d0ef70c55d3daa5c993d07",
+    "record_date": "2026-12-12",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-words-earlier",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1644",
+    "axn": "AXN:06D2.MPAI.▽🧊🪝∞🏴🗡️",
+    "record_sha256": "991d34ff525a452de5ab9af9db1470415e006c5a33c27f2b67fb075c06853ff2",
+    "exact": "Finding the words earlier does not find the framework earlier.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the move of #1644, made there for the Semantic Economy, applied here to provenance erasure"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "991d34ff525a452de5ab9af9db1470415e006c5a33c27f2b67fb075c06853ff2",
+    "record_date": "2026-09-28",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-part-whole",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1644",
+    "axn": "AXN:06D2.MPAI.▽🧊🪝∞🏴🗡️",
+    "record_sha256": "991d34ff525a452de5ab9af9db1470415e006c5a33c27f2b67fb075c06853ff2",
+    "exact": "Treating that system as generic because a component word or the phrase predates it is a part/whole provenance error.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-19",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "991d34ff525a452de5ab9af9db1470415e006c5a33c27f2b67fb075c06853ff2",
+    "record_date": "2026-09-28",
+    "first_seating": "2026-12-19",
+    "first_seating_commit": "d0173b5230f",
+    "note": "the record is dated earlier than its first seating here; presence before the first seating is not attested by this repository"
+   }
+  },
+  {
+   "@id": "claim:pe-priority-margin",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1878",
+    "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+    "record_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "exact": "precedes the later work's publication by about nine and a half months (2026-01-06 to 2026-10-24).",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "priority on the public record against Zhou et al., EMNLP 2026, which does not cite the archive"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "4477c9ea933"
+   }
+  },
+  {
+   "@id": "claim:pe-later-uncited",
+   "@type": "Claim",
+   "claim_kind": "event",
+   "role": "standing",
+   "target": {
+    "record": "rec:1878",
+    "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+    "record_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "exact": "A full-document text search of the published paper finds no mention of the archive, its author, its site or its DOI.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the later homonymous metric; citation absent, no channel of transmission asserted"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "4477c9ea933"
+   }
+  },
+  {
+   "@id": "claim:pe-later-kept-name",
+   "@type": "Claim",
+   "claim_kind": "interpretation",
+   "role": "standing",
+   "target": {
+    "record": "rec:1878",
+    "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+    "record_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "exact": "It has answered a different question and kept the name.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "a composition that resolves the rate to the delegation measure alone"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "4477c9ea933"
+   }
+  },
+  {
+   "@id": "claim:pe-later-theirs",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1878",
+    "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+    "record_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "exact": "The archive makes no claim on any of it.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted",
+    "note": "the delegation harness, the Trust Cascade, the Trust Boundary Auditor are original to the later paper"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "4477c9ea933"
+   }
+  },
+  {
+   "@id": "claim:pe-conception-not-claimed",
+   "@type": "Claim",
+   "claim_kind": "constraint",
+   "role": "standing",
+   "target": {
+    "record": "rec:1878",
+    "axn": "AXN:0F10.MPAI.🗺️♆⚫🧊🪨🍃",
+    "record_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "exact": "Priority of conception is not claimed, because it is not knowable from here.",
+    "located_in": "text"
+   },
+   "state": {
+    "assertion": "asserted"
+   },
+   "body": "P",
+   "introduced": {
+    "date": "2026-12-29",
+    "basis": "present at the record's first seating in this repository",
+    "first_text_sha256": "51a6c81d1b18794e0aee4aa3106fefdad3cd5856f8ef9d75e0f54629017bde90",
+    "record_date": "2026-12-29",
+    "first_seating": "2026-12-29",
+    "first_seating_commit": "4477c9ea933"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "source": "rec:210",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:210",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:209",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:209",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:251",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:251",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:250",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:250",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:291",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:291",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:255",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:255",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:18",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:18",
+   "relation": "belongs_to",
+   "target": "stratum:S1-founding",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:716",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:716",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:725",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:725",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:789",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:789",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1469",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1469",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1694",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1694",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1386",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1386",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:780",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:780",
+   "relation": "belongs_to",
+   "target": "stratum:S2-instrument",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:129",
+   "relation": "belongs_to",
+   "target": "body:R",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:129",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:138",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:138",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:169",
+   "relation": "belongs_to",
+   "target": "body:R",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:169",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:198",
+   "relation": "belongs_to",
+   "target": "body:R",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:198",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1876",
+   "relation": "belongs_to",
+   "target": "body:R",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1876",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1877",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1877",
+   "relation": "belongs_to",
+   "target": "stratum:S3-reflexive",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:95",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:95",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:769",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:769",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:157",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:157",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:146",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:146",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1525",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1525",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:831",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:831",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1736",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1736",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1634",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1634",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1873",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1873",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1889",
+   "relation": "belongs_to",
+   "target": "body:M",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1889",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1802",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1802",
+   "relation": "belongs_to",
+   "target": "stratum:S4-political",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:729",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:729",
+   "relation": "belongs_to",
+   "target": "stratum:S5-production",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1369",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1369",
+   "relation": "belongs_to",
+   "target": "stratum:S5-production",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1190",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1190",
+   "relation": "belongs_to",
+   "target": "stratum:S5-production",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1003",
+   "relation": "belongs_to",
+   "target": "body:P",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1003",
+   "relation": "belongs_to",
+   "target": "stratum:S5-production",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1485",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1485",
+   "relation": "belongs_to",
+   "target": "stratum:S6-deep-time",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1512",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1512",
+   "relation": "belongs_to",
+   "target": "stratum:S6-deep-time",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1574",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1574",
+   "relation": "belongs_to",
+   "target": "stratum:S6-deep-time",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1757",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1757",
+   "relation": "belongs_to",
+   "target": "stratum:S6-deep-time",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1862",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1862",
+   "relation": "belongs_to",
+   "target": "stratum:S6-deep-time",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1823",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1823",
+   "relation": "belongs_to",
+   "target": "stratum:S7-capacity",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1847",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1847",
+   "relation": "belongs_to",
+   "target": "stratum:S7-capacity",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1755",
+   "relation": "belongs_to",
+   "target": "body:H",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1755",
+   "relation": "belongs_to",
+   "target": "stratum:S7-capacity",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1067",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1067",
+   "relation": "belongs_to",
+   "target": "stratum:S7-capacity",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1846",
+   "relation": "belongs_to",
+   "target": "body:A",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1846",
+   "relation": "belongs_to",
+   "target": "stratum:S7-capacity",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1644",
+   "relation": "belongs_to",
+   "target": "body:P",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1644",
+   "relation": "belongs_to",
+   "target": "stratum:AP-priority",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1878",
+   "relation": "belongs_to",
+   "target": "body:P",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1878",
+   "relation": "belongs_to",
+   "target": "stratum:AP-priority",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1459",
+   "relation": "belongs_to",
+   "target": "body:P",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1459",
+   "relation": "belongs_to",
+   "target": "stratum:AP-priority",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1384",
+   "relation": "belongs_to",
+   "target": "body:P",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "rec:1384",
+   "relation": "belongs_to",
+   "target": "stratum:AP-priority",
+   "family": "structural",
+   "licensed_dimension": null,
+   "warrant": "map",
+   "provenance": "map"
+  },
+  {
+   "source": "claim:pe-first-process",
+   "relation": "motivates",
+   "target": "claim:pe-first-rate",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "liquidation's third step becomes a measured quantity in four days",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-first-rate",
+   "relation": "motivates",
+   "target": "claim:pe-rate-purpose",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the probe's statement, specified six minutes later",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-rate-purpose",
+   "relation": "motivates",
+   "target": "claim:pe-rate-economic",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the January rate re-formalized at claim level in May",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-semantic-economy",
+   "relation": "motivates",
+   "target": "claim:pe-rate-purpose",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the rate is specified inside the economy of meaning",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-value-to-liquidator",
+   "relation": "motivates",
+   "target": "claim:pe-extraction",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the value goes to the liquidator: erasure is extraction",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-gdpr",
+   "relation": "qualifies",
+   "target": "claim:pe-definition",
+   "family": "evidentiary",
+   "licensed_dimension": "scope",
+   "warrant": "the distinction from legal deletion fixes what the definition does not mean",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-extraction",
+   "relation": "qualifies",
+   "target": "claim:pe-definition",
+   "family": "evidentiary",
+   "licensed_dimension": "scope",
+   "warrant": "erasure is extraction, not omission",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-rate-economic",
+   "relation": "motivates",
+   "target": "claim:pe-depths",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the scalar opened into three depths in May",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-depths",
+   "relation": "motivates",
+   "target": "claim:pe-dimensions",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the depths given atomic scoring rules in August",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-whom",
+   "relation": "qualifies",
+   "target": "claim:pe-rate-economic",
+   "family": "evidentiary",
+   "licensed_dimension": "scope",
+   "warrant": "how much is lost, and on whom it falls",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-power",
+   "relation": "bounds",
+   "target": "claim:pe-whom",
+   "family": "evidentiary",
+   "licensed_dimension": "strength",
+   "warrant": "power is a property of the retrieval system, not of demography",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-second-order",
+   "relation": "motivates",
+   "target": "claim:pe-no-one",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "adoption with the author demoted, observed again at the framework's own address",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-empty-bracket",
+   "relation": "motivates",
+   "target": "claim:pe-dissolved",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "from the empty bracket to the dissolved specification",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-sharding",
+   "relation": "qualifies",
+   "target": "claim:pe-no-one",
+   "family": "evidentiary",
+   "licensed_dimension": "scope",
+   "warrant": "absent in the single encounter, present in the family",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-engineered",
+   "relation": "motivates",
+   "target": "claim:pe-question",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "erasure as a built default makes the cost question answerable",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-severing",
+   "relation": "motivates",
+   "target": "claim:pe-third-domain",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "accountability severed in production as well as composition",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-signatures",
+   "relation": "generalizes",
+   "target": "claim:pe-second-order",
+   "family": "evidentiary",
+   "licensed_dimension": "establishment",
+   "warrant": "the summary layer as the latest apparatus",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-destruction-provenance",
+   "relation": "motivates",
+   "target": "claim:pe-2600",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the record of destruction is itself measurable",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-logos-erasures",
+   "relation": "motivates",
+   "target": "claim:pe-capacity",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the erasure pressures reach the reader",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-future-reader",
+   "relation": "qualifies",
+   "target": "claim:pe-capacity",
+   "family": "evidentiary",
+   "licensed_dimension": "scope",
+   "warrant": "the reader whose capacity is erased is the one the work makes available",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-capacity",
+   "relation": "generalizes",
+   "target": "claim:pe-definition",
+   "family": "evidentiary",
+   "licensed_dimension": "establishment",
+   "warrant": "the deepest form: provenance declared, the capacity to read it removed",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-symbolic-persists",
+   "relation": "motivates",
+   "target": "claim:pe-overturned-first",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "symbolic alienation persists, so it is overturned first",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-overturned-first",
+   "relation": "motivates",
+   "target": "claim:pe-capacity",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the erasure of reading capacity as symbolic alienation",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-priority-margin",
+   "relation": "supports",
+   "target": "claim:pe-rate-formula",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the January specification is the priority anchor",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "claim:pe-conception-not-claimed",
+   "relation": "bounds",
+   "target": "claim:pe-priority-margin",
+   "family": "evidentiary",
+   "licensed_dimension": "strength",
+   "warrant": "public record, not conception",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "rec:250",
+   "relation": "generalizes",
+   "target": "rec:716",
+   "family": "evidentiary",
+   "licensed_dimension": "establishment",
+   "warrant": "the specification and its re-formalization",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "rec:1386",
+   "relation": "interprets",
+   "target": "fw:provenance-erasure",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the definition surface",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "rec:1485",
+   "relation": "interprets",
+   "target": "fw:provenance-erasure",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the backward spine",
+   "provenance": "map v1.0"
+  },
+  {
+   "source": "rec:1889",
+   "relation": "interprets",
+   "target": "fw:provenance-erasure",
+   "family": "evidentiary",
+   "licensed_dimension": null,
+   "warrant": "the governing question",
+   "provenance": "map v1.0"
+  }
+ ]
+}

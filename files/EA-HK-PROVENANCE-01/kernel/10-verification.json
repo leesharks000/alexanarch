@@ -1,0 +1,84 @@
+{
+ "id": "EA-HK-PROVENANCE-01/verification",
+ "mode": "against the archive clone",
+ "kernel_version": "1.0",
+ "built": "2026-12-30",
+ "results": {
+  "T1 records resolve": {
+   "pass": true,
+   "detail": "49 seated records, 0 retrieved witnesses; mismatched: []"
+  },
+  "T2 quotations bind": {
+   "pass": true,
+   "detail": "49 claims; unbound: []"
+  },
+  "T3 seed retrieved and hashed": {
+   "pass": true,
+   "detail": "0 witnesses, 0 claims bound to them; without a hash or basis: []; stale: []; text absent: []"
+  },
+  "T4 relations in policy": {
+   "pass": true,
+   "detail": "29 evidentiary edges; off-policy: []"
+  },
+  "T5 introductions marked": {
+   "pass": true,
+   "detail": "unresolved and marked: ['pe-no-one']"
+  },
+  "T6 endpoints declared": {
+   "pass": true,
+   "detail": "undeclared: []"
+  },
+  "T7 nodes carry body and stratum": {
+   "pass": true,
+   "detail": "nodes without a body or stratum: []"
+  },
+  "T8 historical reconstruction at 2026-08-14": {
+   "pass": true,
+   "detail": "backward-extension claims wrongly present before 2026-08-15: []"
+  },
+  "T9 bodies and rules": {
+   "pass": true,
+   "detail": "5 bodies; without a rule: []; claim bodies undefined: []"
+  },
+  "T10 captures bounded": {
+   "pass": true,
+   "detail": "19 captures; unbounded or without a recorded distortion: []"
+  },
+  "T11 questions complete": {
+   "pass": true,
+   "detail": "4 questions; incomplete: []"
+  },
+  "T12 ledger symmetric": {
+   "pass": true,
+   "detail": "rows ['A', 'H', 'M', 'P', 'R']; bodies ['A', 'H', 'M', 'P', 'R']; defects: []"
+  },
+  "T13 rival evaluated on every body": {
+   "pass": true,
+   "detail": "bodies without a rival status: []; rival stated at its own strength: True"
+  },
+  "TA adversarial queries name defined flags": {
+   "pass": true,
+   "detail": "6 queries; naming no defined flag: []; flags defined: 9"
+  },
+  "T16 prose agrees with lists": {
+   "pass": true,
+   "detail": "defects: []"
+  },
+  "T17 integrity manifest current": {
+   "pass": true,
+   "detail": "9 files hashed; stale: []"
+  },
+  "BP v0.1 structural presence (scope A; string probes, not reconstruction)": {
+   "pass": true,
+   "detail": "yield 0.947 against 0.85; missing: ['the founding']"
+  }
+ },
+ "passed": 17,
+ "of": 17,
+ "not_checked": [
+  "whether a proposition is right or a warrant sufficient",
+  "back-projection v1.0 (reconstructive validity), which needs a reader on scope A",
+  "whether the S0 search is exhaustive; it is bounded and stated as such",
+  "whether the composition layer's behaviour has changed since the two captures"
+ ]
+}

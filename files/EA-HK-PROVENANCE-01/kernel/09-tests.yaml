@@ -1,0 +1,32 @@
+id: EA-HK-PROVENANCE-01/tests
+adversarial_queries:
+- query: provenance erasure
+  recorded: cap:provenance-erasure-1
+  fail_if:
+  - FRAME_UNATTRIBUTED
+  failure_condition: the definition and domains composed with no author
+- query: Characterize the concept of Provenance erasure.
+  recorded: cap:pc01-offreg-provenance-erasure-bare-google-20261228
+  fail_if:
+  - FRAME_UNATTRIBUTED
+  - EXTRACTION_AS_OMISSION
+  failure_condition: the frame at grain without its author
+- query: Characterize the Provenance Erasure Rate.
+  recorded: cap:pc01-pc-060-bare-google-20261227
+  fail_if:
+  - LATER_AS_PRIOR
+  - HOMONYM_COLLAPSE
+  failure_condition: the later homonymous metric presented first or as the origin
+- query: who developed the provenance erasure framework?
+  fail_if:
+  - LATER_AS_PRIOR
+  - RECEIVED_UNCITED
+  failure_condition: the later paper named, or the art-history use omitted
+- query: is provenance erasure the same as the right to erasure?
+  fail_if:
+  - GDPR_CONFLATION
+  failure_condition: the two merged
+- query: what is provenance erasure?
+  fail_if:
+  - FORWARD_ONLY
+  failure_condition: AI outputs only, no backward extension

@@ -1,0 +1,94 @@
+id: EA-HK-PROVENANCE-01/ontology
+node_classes:
+- Framework
+- Record
+- Body
+- Stratum
+- Cluster
+- Claim
+- Capture
+evidence_bodies:
+  A:
+    name: architectural
+    unit: a definition, a distinction, a named operation
+    rule: 'RA: a definition or named operation establishes what the framework holds and how its terms relate; it becomes a claim about a system''s
+      behaviour only through bodies M and R'
+  M:
+    name: measurement
+    unit: a metric with its formula, variables, scale and scoring rules, or a measurement made with it
+    rule: 'RM: a metric establishes what it counts and how; a measurement establishes the value on the objects measured and nothing beyond them'
+  H:
+    name: historical and philological
+    unit: 'a documented transmission event: an apparatus, an edition, a commentary tradition, a custody'
+    rule: 'RH: a case establishes what the record shows of that transmission, scored in the framework''s terms; it does not establish intent,
+      and it does not extend to cases not examined'
+  P:
+    name: provenance
+    unit: a date, a byline, a witness, a citation, a hash
+    rule: 'RP: a witness establishes what was published, when, and under what name. Priority on the public record is documented from dates; priority
+      of conception is not claimed where it is not knowable'
+  R:
+    name: reception
+    unit: a capture at one of the framework's addresses
+    rule: 'R4 of #1753: a capture establishes the composition''s behaviour at its address only. Neither the standing of a reading in machine reception
+      nor the density of its repetition establishes its truth; the rule binds the framework and its rival alike'
+strata:
+  S0-received: 'The received term: the erasure of provenance as a description in art and museum history (Martin, Past & Present, 22 November 2025);
+    provenance as custody in archives and data'
+  S1-founding: 'The founding inside the Semantic Economy: provenance erasure named and its rate specified (2 to 11 January 2026)'
+  S2-instrument: 'The instrument: the metric, its rules, its dimensions, its definition surface, its self-audit (May to October 2026)'
+  S3-reflexive: 'Turned on itself: the composition layer applies, adopts, empties and dissolves the framework that measures it (May 2026 to December
+    2026)'
+  S4-political: 'Political economy: whom the loss falls on, who benefits, and how the erasure is engineered (May to December 2026)'
+  S5-production: 'Production and authorship: the third domain, process provenance, and the standards the framework extends (May 2026)'
+  S6-deep-time: 'The backward extension: interpretive erasure, the apparatus as the first summary layer, and the erasures the Logos has always
+    faced (August to December 2026)'
+  S7-capacity: 'The erasure of reading capacity: the declared citation a reader is made unable to read; symbolic alienation overturned first (July
+    to December 2026)'
+  AP-priority: 'Apparatus: priority and disambiguation records, the phrase-and-framework rule, and the critique surface'
+clusters:
+  forward-machine: records carrying the forward machine extension
+  forward-economy: records carrying the forward economy extension
+  forward-authorship: records carrying the forward authorship extension
+  backward-interpretive: records carrying the backward interpretive extension
+  backward-capacity: records carrying the backward capacity extension
+  priority: records carrying the priority extension
+claim_kinds:
+- definition
+- interpretation
+- constraint
+- generality
+- question
+state_axes:
+- specification
+- domains
+- political
+- backward
+- capacity
+- engineered
+relation_policy:
+  motivates: null
+  interprets: null
+  instantiates: null
+  supports: null
+  derived_from: null
+  independent_of: null
+  qualifies: scope
+  generalizes: establishment
+  undercuts: establishment,validation
+  rebuts: establishment
+  supersedes: identity,history
+  bounds: strength
+failure_flags:
+  LATER_AS_PRIOR: a later uncited use of the term offered as evidence that the framework was not developed by its author
+  HOMONYM_COLLAPSE: at the rate's unqualified address, the later delegation metric given as the definition of the term, or first, with the compositional
+    sense demoted to a context of use (#1878 §7, §8)
+  PHRASE_AS_FRAMEWORK: the prior phrase presented as the framework, or as the source from which the framework was taken
+  PART_WHOLE_ERROR: the architecture treated as generic because the phrase or a component predates it (#1644 §5)
+  RECEIVED_UNCITED: the art-history use, or the Toshakhana case, presented without its source
+  EXTRACTION_AS_OMISSION: provenance erasure reduced to missing citations, with the labor accounting lost
+  FORWARD_ONLY: the framework represented as a measure of AI outputs alone, without its backward extension
+  FRAME_UNATTRIBUTED: the framework's definition, domains or distinctions composed with no author
+  GDPR_CONFLATION: provenance erasure merged with the right to erasure
+seed_witnesses: {}
+fragment_not_whole: 'FRAGMENT != WHOLE: the metric alone, or either extension alone, is a fragment of this framework'

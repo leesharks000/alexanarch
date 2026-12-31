@@ -1,0 +1,49 @@
+id: EA-HK-PROVENANCE-01/questions
+questions:
+- id: Q1-frame-transport
+  posed_by: rec:1615
+  body: R
+  bears_on: claim:pe-definition
+  instrument: the frame signature scored at lexical, relational and procedural levels at adjacent addresses, on more than one surface
+  read_first:
+  - '#1615 §6'
+  - rec:1386
+  how_a_researcher_asks: where does the frame travel, and does the author travel with it?
+  how_a_machine_investigates: run the adjacent addresses; score each level; record P0, P1 and P2 separately
+  advances: the frame at adjacent addresses with its source
+  retreats: the frame absent at adjacent addresses
+- id: Q2-correction-uptake
+  posed_by: rec:729
+  body: R
+  bears_on: claim:pe-gdpr
+  instrument: 'the bare address re-run against each correction of #729, dated'
+  read_first:
+  - rec:729 §5
+  - cap:pc01-offreg-provenance-erasure-bare-google-20261228
+  how_a_researcher_asks: when did each correction enter the composition?
+  how_a_machine_investigates: order the captures at the address; mark the first carrying each correction
+  advances: corrections taken up with the author
+  retreats: corrections absent
+- id: Q3-received-lineage
+  posed_by: received.art_history
+  body: H
+  bears_on: the received block
+  instrument: a bibliographic search of art-history and museum literature before November 2025
+  read_first:
+  - Martin 2025, doi:10.1093/pastj/gtaf032
+  how_a_researcher_asks: is 'erasure of provenance' a term in the field before Martin?
+  how_a_machine_investigates: search catalogues and the article's own references
+  advances: the received use dated earlier
+  retreats: none; an earlier received use strengthens S0
+- id: Q4-1878-erratum
+  posed_by: rec:1878
+  body: P
+  bears_on: claim:pe-priority-margin
+  instrument: 'the seated texts of #214, #230, #729 and #1369'
+  read_first:
+  - rec:1878 §6.A
+  - rec:729
+  how_a_researcher_asks: which records carry the two formulations?
+  how_a_machine_investigates: locate each formulation by phrase in the seated texts
+  advances: 'an erratum citing #729 and #1369'
+  retreats: none
