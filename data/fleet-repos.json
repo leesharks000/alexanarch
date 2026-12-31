@@ -1,0 +1,10 @@
+{
+ "_what": "Repository-to-site overrides for scripts/scan_fleet_links.py, where a repository's own index does not name the site that serves it. Each entry gives the Vercel project that serves the site and the domains it serves, as observed. A repository mapped to null is served by no fleet project and is not scanned as a site.",
+ "observed": "2026-12-31",
+ "repos": {
+  "restoredacademy": {"site": "restoredacademy.org", "basis": "Vercel project restoredacademy serves restoredacademy.org and restoredacademy.com (both www); the repository's index names restoredacademy.com as canonical, the fleet lists restoredacademy.org"},
+  "living-architecture-lab": {"site": "livingarchitecturelab.org", "basis": "Vercel project living-architecture-lab serves livingarchitecturelab.org; the repository's index declares no canonical"},
+  "lee-sharks-corporate": {"site": "semanticeconomy.org", "basis": "Vercel project lee-sharks-corporate; the index names www.semanticeconomy.org, past the scanner's earlier 20,000-character read"},
+  "semantic-economy": {"site": null, "basis": "no Vercel project serves this repository; its index names restoredacademy.org, which the restoredacademy project serves"}
+ }
+}

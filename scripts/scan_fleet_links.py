@@ -23,10 +23,15 @@ CANON = re.compile(r'<link[^>]+rel="canonical"[^>]+href="https?://(?:www\.)?([^/
 CANON2 = re.compile(r'<link[^>]+href="https?://(?:www\.)?([^/"]+)[^"]*"[^>]+rel="canonical"', re.I)
 
 
+OVERRIDES = json.loads((ROOT / "data/fleet-repos.json").read_text())["repos"] if (ROOT / "data/fleet-repos.json").exists() else {}
+
+
 def host_of(repo, domains):
+    if repo.name in OVERRIDES:      # observed project-to-domain facts, data/fleet-repos.json
+        return OVERRIDES[repo.name]["site"]
     idx = repo / "index.html"
     if idx.exists():
-        t = idx.read_text(errors="replace")[:20000]
+        t = idx.read_text(errors="replace")
         m = CANON.search(t) or CANON2.search(t)
         if m and m.group(1) in domains:
             return m.group(1)
@@ -52,7 +57,9 @@ def main(paths):
         repo = pathlib.Path(p).resolve()
         host = host_of(repo, domains)
         if not host:
-            unknown.append(str(repo.name)); continue
+            if not (repo.name in OVERRIDES and OVERRIDES[repo.name]["site"] is None):
+                unknown.append(str(repo.name))
+            continue
         rec, cap = {}, {}
         for f in repo.rglob("*.html"):
             if any(x in SKIP for x in f.relative_to(repo).parts):
