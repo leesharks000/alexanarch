@@ -2,6 +2,8 @@
 
 Released 30 December 2026 with the deposit of *Engineered Erasure*, at the editor-aperture's ruling (12:20 EST): "yes release all with the deposit."
 
+*Brought current on 31 December 2026: see UPDATE-20261231.md.*
+
 Until this date the batch was held privately (see README.md, written while it was held; its paths refer to the held copy). It is released whole and unaltered, including the material sealed by *Transactional Erasure Skew* (#1873):
 
 - `preregistrations/EA-ES-TES-01-SEALED-APPENDIX-A.md` — Appendix A, the sealed capture strings, referential-boundary rule and frozen register. SHA-256 `1883d33d6aa179f0cb0f407ddb5ee89e98842baefbe76f2b569d73c93488dce0`, the value committed in #1873.

@@ -44,6 +44,21 @@ def chips(raw):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip(), cites
 def aio(raw):
     """The AI Overview panel from its label to the follow-up box; the organic results under it on the archive's own hosts are kept as cites."""
+    if "AI Overview\n" not in raw and "AI Mode Conversation" in raw:
+        # The Overview expanded into its follow-up panel: the answer follows the "You said:" line; its source cards
+        # (site line, then title, then snippet) follow the answer's closing offer and are kept as cites.
+        lines = raw.split("\n"); i0 = next(i for i, l in enumerate(lines) if l.startswith("You said:")) + 1
+        HOST = re.compile(r"^(?:www\.)?(alexanarch\.org|revelationfirst\.com|crimsonhexagonal\.org|machinemediation\.org|semanticeconomy\.org|github\.com)$")
+        cites, cut = [], None
+        for i in range(i0, len(lines)):
+            st = lines[i].strip()
+            if cut is None and st and i + 1 < len(lines) and (HOST.match(st) or st in {"PhilArchive", "Wikipedia", "Academia.edu", "LinkedIn", "Notion"}) and lines[i - 1].strip() and not lines[i - 1].startswith("•"):
+                if any(x in lines[i - 1] for x in ("Let me know", "next.", "?")): cut = i
+            if cut is not None and st and i + 1 < len(lines):
+                cites.append({"n": len(cites) + 1, "site": st, "rel": "archive_controlled" if HOST.match(st) else "unresolved", "url": None,
+                              "title": lines[i + 1].strip(), "snip": None, "note": "source card under the expanded Overview"}) if (HOST.match(st) or st in {"PhilArchive", "Wikipedia", "Academia.edu"}) else None
+        body = "\n".join(lines[i0:cut]).strip()
+        return re.sub(r"\n{3,}", "\n\n", body), cites
     a = raw.index("AI Overview\n") + len("AI Overview\n"); b = raw.find("Ask anything"); b = b if b > 0 else len(raw)
     body, cites = chips(raw[a:b]); tail = raw[b:].split("\n")
     for i, l in enumerate(tail):
