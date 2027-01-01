@@ -125,6 +125,11 @@
    "description": "Founding principles of Alexanarch"
   },
   {
+   "path": "/who/",
+   "label": "Who",
+   "cluster": "Governance"
+  },
+  {
    "path": "/how/",
    "label": "How",
    "cluster": "Governance",
@@ -151,7 +156,7 @@
  ],
  "render_specification": {
   "html_structure": "Single <nav class=\"nav\">...</nav> element. Items grouped by cluster; a <span class=\"nav-cluster\"> label precedes each cluster in the order given by clusters_order. Items without a cluster are rendered first, ungrouped. The renderer may mark the active item via style='font-weight:600'.",
-  "cluster_semantics": "Library = surfaces onto the corpus itself (browse, wiki, graph, lexical, citations). Reception = instruments for measuring machine reception of the corpus (addresses, captures, observatory). Continuity = infrastructure for identifier and object persistence (resolve, identifiers, datasets). Generative = surfaces that generate new corpus material from live encounter (book). Governance = how the archive is constituted, contributed to, and read (principles, deposit, guide, manifest).",
+  "cluster_semantics": "Library = surfaces onto the corpus itself (browse, wiki, graph, lexical, citations). Reception = instruments for measuring machine reception of the corpus (addresses, captures, observatory). Continuity = infrastructure for identifier and object persistence (resolve, identifiers, datasets). Generative = surfaces that generate new corpus material from live encounter (book). Governance = how the archive is constituted, contributed to, and read (principles, who — the declared heteronyms, deposit, guide, manifest).",
   "fallback": "If this file cannot be read, renderers should emit the minimal core nav: Alexanarch · Browse · Deposit · Guide · Manifest"
  },
  "consumed_by": [
@@ -161,5 +166,6 @@
   "scripts/generate_observatory.py — observatory page",
   "scripts/sync_navbars.py — one-shot pass over authored static pages"
  ],
- "_removed_2026_08_17": "/journals/, /presses/ and /where/ were added to this nav and REMOVED the same day. They should never have been here. datasets/journals/ and datasets/venues/ already carried the journals and presses on this site, correctly styled; the new pages duplicated them, were written in a foreign palette (Georgia serif on #faf9f4 with a crimson accent, against alexanarch's --sans on #fafafa with --accent #1a3a5c), and occupied nav slots the operator had not asked for. The WHERE tab belongs on the HETERONYM SITES, in each site's own aesthetic, beside that heteronym's WHO card."
+ "_removed_2026_08_17": "/journals/, /presses/ and /where/ were added to this nav and REMOVED the same day. They should never have been here. datasets/journals/ and datasets/venues/ already carried the journals and presses on this site, correctly styled; the new pages duplicated them, were written in a foreign palette (Georgia serif on #faf9f4 with a crimson accent, against alexanarch's --sans on #fafafa with --accent #1a3a5c), and occupied nav slots the operator had not asked for. The WHERE tab belongs on the HETERONYM SITES, in each site's own aesthetic, beside that heteronym's WHO card.",
+ "_added_2027_01_01": "/who/ added to Governance (operator, 2027-01-01 16:00: \"we also need to add the photorealistic /who page to alexanarch under the governance tab\"). Unlike the 2026-08-17 removals it was asked for, and it is built in alexanarch's own palette."
 }
