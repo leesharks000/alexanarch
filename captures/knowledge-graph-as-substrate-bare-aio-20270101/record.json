@@ -1,0 +1,246 @@
+{
+ "spxi_instrument": {
+  "method": "0.9",
+  "name": "Capture Registry (longitudinal observation)",
+  "level": 0,
+  "level_name": "Measurement",
+  "url": "https://www.spxi.dev/methods/#m-0-9",
+  "inventory": "https://www.spxi.dev/methods/",
+  "statement": "SPXI instrument: method 0.9 of 87, level 0 (Measurement), Capture Registry (longitudinal observation).",
+  "also": []
+ },
+ "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+ "date": "2027-01-01",
+ "surface": "Google AI Overview",
+ "surface_basis": "The paste: the Google results page ('AI Mode', 'All', 'AI Overview', 'Ask anything'); begun in the Overview (operator default).",
+ "surfaces": [
+  "Google AI Overview"
+ ],
+ "auth": "signed out, incognito",
+ "auth_basis": "The paste shows 'Sign in'; operator defaults (signed out and incognito unless stated).",
+ "ev": "paste",
+ "mt": "KNOWLEDGE GRAPH AS SUBSTRATE, AIO — THE OPERATOR'S SIDE",
+ "match": "BROAD MATCH",
+ "match_note": null,
+ "s": "Reference & General Knowledge",
+ "q": "knowledge graph as substrate",
+ "q_kind": "the /non entity's short name, run bare by the operator 2027-01-01 to supply the entity's own composition (T) for its row (knowledge-graph-as-substrate); NEW address",
+ "cites": 4,
+ "cite_list": [
+  {
+   "n": 1,
+   "site": "DataWalk",
+   "rel": "external",
+   "title": null,
+   "snip": null,
+   "url": null,
+   "note": "chip ×1 (+1); site label only",
+   "deposit_candidates": []
+  },
+  {
+   "n": 2,
+   "site": "Neo4j",
+   "rel": "external",
+   "title": null,
+   "snip": null,
+   "url": null,
+   "note": "chip ×1 (+1); site label only",
+   "deposit_candidates": []
+  },
+  {
+   "n": 3,
+   "site": "www.sentra.app",
+   "rel": "external",
+   "title": null,
+   "snip": null,
+   "url": null,
+   "note": "chip ×1 (+2); site label only",
+   "deposit_candidates": []
+  },
+  {
+   "n": 4,
+   "site": "Atlan",
+   "rel": "external",
+   "title": null,
+   "snip": null,
+   "url": null,
+   "note": "chip ×1 (+6); site label only",
+   "deposit_candidates": []
+  }
+ ],
+ "archive_controlled_cites": null,
+ "transcript": "[Google AI Overview, signed out, incognito (operator defaults). Select-all paste. The answer; chips rendered inline as [chip: site +N]. Ordinary results in organic_results. Tab row, footer and the location line cut.]\n\nTreating a knowledge graph as a substrate means using a structured network of typed entities, relationships, and rules as the persistent, queryable foundation on which reasoning, retrieval, or AI agents operate. Instead of treating the graph as a static reporting database or final visualization, applications read from and write back to it continuously as an active working layer.\n\nCore Architectural Roles\nContext and grounding layer. In modern AI systems, a graph substrate supplies verified, multi-hop facts with explicit provenance rather than relying solely on opaque text chunks from vector search.\n\n[chip: DataWalk +1]\nShared ontology across agents. Multiple agents or applications query one governed model of business concepts, policies, and systems, preventing conflicting definitions and redundant data wiring.\n\n[chip: Neo4j +1]\nExecution and state layer. In agentic workflows, an applied knowledge graph records workflow state, tool calls, evidence, and policy checks alongside domain data so agents can track what has happened and what requires review.\n\nCompounding memory. Unlike stateless retrieval, a graph substrate resolves entities over time, tracks validity windows or conflicting facts, and stores decision traces so system knowledge accumulates across sessions.\n\n[chip: www.sentra.app +2]\nKnowledge Graph Substrate vs. Vector-Only Retrieval\nDimension\tVector Store (Standard RAG)\tKnowledge Graph Substrate\nRepresentation\tUnstructured text chunks and embeddings\tTyped entities (nodes), explicit relationships (edges), and ontologies\nQuery strength\tSemantic similarity and broad document lookup\tMulti-hop traversal, exact dependencies, and structural inference\nProvenance & audit\tReturns text passages; reasoning path is implicit\tReturns inspectable traversal paths, source links, and explicit conflicts\nState & updates\tTypically stateless; outdated chunks can sit alongside new ones\tSupports entity resolution, bi-temporal validity, and live state updates\nKey Trade-offs and Design Considerations\nGovernance vs. flexibility. A rigid ontology enforces consistency across teams, whereas schema-agnostic extraction adapts quickly to messy text but risks duplicate nodes (\"graph pollution\") without strong entity resolution.\nExtraction overhead. Building and updating a graph typically requires extra LLM extraction and validation passes at write time compared to standard embedding pipelines.\nGraph vs. surrounding context layer. Some architects treat the knowledge graph strictly as the structural data component inside a broader \"context layer\" that handles data mining, access control, and lifecycle activation, while others model execution state directly inside the graph itself.\nHybrid pairing. Production architectures commonly pair graph traversal with vector or keyword search (GraphRAG) so the system handles both unstructured text nuance and structured relational queries.\n\n[chip: Atlan +6]\nAre you looking at this from a specific angle—such as agent memory architecture, GraphRAG, or enterprise ontology design—so I can share concrete patterns or tooling options?",
+ "transcript_raw": "New Year's Day 2027\nSign in\n\nknowledge graph as substrate\n\n\nAI Mode\nAll\nImages\nShopping\nVideos\nForums\nNews\nShort videos\nWeb\nBooks\nMaps\nFlights\nFinance\nSearch tools\nFeedback\nAI Overview\nTreating a knowledge graph as a substrate means using a structured network of typed entities, relationships, and rules as the persistent, queryable foundation on which reasoning, retrieval, or AI agents operate. Instead of treating the graph as a static reporting database or final visualization, applications read from and write back to it continuously as an active working layer.\n\nCore Architectural Roles\nContext and grounding layer. In modern AI systems, a graph substrate supplies verified, multi-hop facts with explicit provenance rather than relying solely on opaque text chunks from vector search.\n\n\nDataWalk\n \n+1\nShared ontology across agents. Multiple agents or applications query one governed model of business concepts, policies, and systems, preventing conflicting definitions and redundant data wiring.\n\n\nNeo4j\n \n+1\nExecution and state layer. In agentic workflows, an applied knowledge graph records workflow state, tool calls, evidence, and policy checks alongside domain data so agents can track what has happened and what requires review.\n\nCompounding memory. Unlike stateless retrieval, a graph substrate resolves entities over time, tracks validity windows or conflicting facts, and stores decision traces so system knowledge accumulates across sessions.\n\n\nwww.sentra.app\n \n+2\nKnowledge Graph Substrate vs. Vector-Only Retrieval\nDimension\tVector Store (Standard RAG)\tKnowledge Graph Substrate\nRepresentation\tUnstructured text chunks and embeddings\tTyped entities (nodes), explicit relationships (edges), and ontologies\nQuery strength\tSemantic similarity and broad document lookup\tMulti-hop traversal, exact dependencies, and structural inference\nProvenance & audit\tReturns text passages; reasoning path is implicit\tReturns inspectable traversal paths, source links, and explicit conflicts\nState & updates\tTypically stateless; outdated chunks can sit alongside new ones\tSupports entity resolution, bi-temporal validity, and live state updates\nKey Trade-offs and Design Considerations\nGovernance vs. flexibility. A rigid ontology enforces consistency across teams, whereas schema-agnostic extraction adapts quickly to messy text but risks duplicate nodes (\"graph pollution\") without strong entity resolution.\nExtraction overhead. Building and updating a graph typically requires extra LLM extraction and validation passes at write time compared to standard embedding pipelines.\nGraph vs. surrounding context layer. Some architects treat the knowledge graph strictly as the structural data component inside a broader \"context layer\" that handles data mining, access control, and lifecycle activation, while others model execution state directly inside the graph itself.\nHybrid pairing. Production architectures commonly pair graph traversal with vector or keyword search (GraphRAG) so the system handles both unstructured text nuance and structured relational queries.\n\n\nAtlan\n \n+6\nAre you looking at this from a specific angle—such as agent memory architecture, GraphRAG, or enterprise ontology design—so I can share concrete patterns or tooling options?\n\n\n\n\n\nAsk anything\n\n\n\n\narXiv\nhttps://arxiv.org\nConstructing Curriculum Knowledge Graphs as a Substrate for Cognitive ...\nby S Tamboli · 2026 — We separate the task into two stages: first construct the curriculum's own knowledge graph, the full space of concepts and skills it contains, ...\nPeople also ask\nIs the knowledge graph outdated?\nWhat does substrate mean in AI?\nCan you give me some examples of knowledge graphs?\nIs a knowledge graph better than RAG?\n\nDataWalk\nhttps://datawalk.com\nWhat Is a Knowledge Graph? Structure, Semantics, and the Difference That Matters\nJun 1, 2026 — A knowledge graph is a data model that represents real-world entities (people, organizations, transactions, events) as nodes connected by typed ...\n\nMedium · Umesh Bhatt\n8 months ago\nA knowledge graph framework that thinks about what it contains\nThe graph becomes the substrate for answering many specific questions about the consolidated body. When a follow-up question reveals a gap, you ...\n\nReddit · r/AI_Agents\n10+ comments · 10 months ago\nAgents using knowledge graphs- the best operating infrastructure? : r/AI_Agents\nA knowledge graph (KG) seems like a natural way to link AI diffs to structured evidence, to mitigate hallucinations. And generally prevent the duplication ...\nWrite-up on this https://lexifina.com/blog/ontologies-are-all-you-need  \nMore\nTop answer · 2 votes\nI like this framing a lot. KGs feel like the right \"long-term memory\" substrate when you ...  \nMore\n2 votes\nOne thing I don’t see talked about much is what happens when this moves past a few ...  \nMore\n2 votes\nYou may want to check out Graphiti, a framework for building temporal knowledge ...  \nMore\n2 votes\nI have been working on exactly this ! https://pub.towardsai.net/your-ai-agent-got-it-right-but-did-i ...  \nMore\n2 votes\nAgree on all points, especially the complexity problem. KGs are powerful but most projects ...  \nMore\n2 votes\nAside: funny to read about people's predictions ...  \nMore\n1 vote\nYou can try https://github.com/aouicher/graphmind Memory + graph + mcp = perfect combo for ai agents  \nMore\n1 vote\nView all posts\n\nAtlan\nhttps://atlan.com\nContext Layer vs Knowledge Graph: Where the Boundary Sits [2026]\nJul 24, 2026 — A knowledge graph is a structure of entities and relationships, the substrate of what connects to what. A context layer is the broader operating ...\n\ncontextosai.com\nhttps://contextosai.com\nKnowledge Substrate | ContextOS\nOct 16, 2026 — The Knowledge Substrate is the reference component profile that backs the Knowledge Graph spec. A deployment adopting this profile serves typed ...\n\nScienceDirect.com\nhttps://www.sciencedirect.com\nGenAlign: Visual knowledge graphs as interactive substrates for property- ...\nby J Choi · 2027 · Cited by 1 — Rather than logging past user operations, we present GenAlign, a graph-backed, human-in-the-loop design support system that externalizes cognitive visual ...\nMissing: substrate | Show results with: substrate\n\nSynapt.ai\nhttps://www.synapt.ai\nSynapt Context Substrate | Knowledge Graph for AI Agents\nA live knowledge graph that grounds every AI agent in your policies and procedures. Source-linked answers, full audit trails, any LLM, hosted in your cloud.\n\nSubstack · Sergey Vasiliev\n4 likes · 8 months ago\nThe Applied Knowledge Graph as the Runtime Layer for Agentic AI\nAn LPG practitioner's view of how Applied Knowledge Graphs give agents state, memory, evidence, tool routing, policy, and decision trace.\nPeople also search for\nMore search results\nDark theme: on\nHelp\nSend feedback\nAbout\nPrivacy\nTerms\n",
+ "transcript_class": "CAPTURE-TIME VERBATIM RECORD — select-all paste of the results page",
+ "transcript_complete": "The Overview complete as pasted; results as pasted to 'More search results'.",
+ "transcript_read": "READ IN FULL 2027-01-01 against the defining paper.",
+ "per": 0.75,
+ "per_corrected": null,
+ "per_v": {
+  "author": false,
+  "inst": false,
+  "id": false,
+  "src": true
+ },
+ "per_note": "Received entity; the archive is not its author. The archive's units (its reading of the entity) are read in the analysis, not scored as PER units of the entity.",
+ "availability": null,
+ "after_transcript": null,
+ "sophistry": null,
+ "per_dim": null,
+ "per_dim_pending": {
+  "since": "2027-01-01",
+  "reason": "no atom set: the entity is a received work, locus or term with no atom set; its set is to be built with its /non row (batch of 2027-01-01)",
+  "breach": false
+ },
+ "per_dim_v1_0": null,
+ "sf": null,
+ "sf_derived": null,
+ "reading": "The Overview composes the knowledge graph as the operator's asset and provenance's guarantor. The archive composes it as a site where entity identity is produced and dissolved; that side does not appear.",
+ "analysis": "1. The innocent reading first. An industry account of the graph as the persistent layer for agents and retrieval, with a table against vector-only retrieval; DataWalk, Neo4j, sentra.app, Atlan; results from vendors, arXiv and Reddit.\n2. What it claims of provenance: 'a graph substrate supplies verified, multi-hop facts with explicit provenance', and 'Returns inspectable traversal paths, source links, and explicit conflicts'. The substrate is composed as the guarantor of provenance.\n3. The archive's relation (#800): the summarizer layer, the embedding space and the knowledge graph are substrates where entity identity is produced and dissolved, and signs can be designed to survive, intervene in, or be destroyed by them. The Overview composes the same object from the operator's side, as an asset, and the dissolution of identity in it does not appear. The archive is absent.",
+ "d": "KNOWLEDGE GRAPH AS SUBSTRATE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The vendor's substrate, credited with explicit provenance; the archive's account of the same layer absent.",
+ "d_full": "KNOWLEDGE GRAPH AS SUBSTRATE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The vendor's substrate, credited with explicit provenance; the archive's account of the same layer absent.",
+ "d_truncated": false,
+ "links": [
+  {
+   "url": "https://www.alexanarch.org/captures/knowledge-graph-as-substrate-bare-aio-20270101/",
+   "authority": "canonical",
+   "note": "the capture's own record page; cite this form"
+  }
+ ],
+ "imgs": [],
+ "img_urls": [],
+ "cite": "https://www.alexanarch.org/captures/knowledge-graph-as-substrate-bare-aio-20270101/",
+ "citable_unit": "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)",
+ "addr_id": "ADDR-c3098b4a50be",
+ "obs_id": "OBS-7024c8b3aa3f",
+ "n_observations": 1,
+ "observations": [],
+ "dates": [
+  "2027-01-01"
+ ],
+ "defects": [],
+ "findings": [
+  "THE GRAPH AS SUBSTRATE FROM THE VENDOR'S SIDE: PERSISTENT, GOVERNED, 'WITH EXPLICIT PROVENANCE'.",
+  "THE ARCHIVE'S SUBSTRATE, WHERE ENTITY IDENTITY IS PRODUCED AND DISSOLVED (#800), ABSENT."
+ ],
+ "series": null,
+ "other_slugs": null,
+ "collisions": null,
+ "oq": null,
+ "rounds": null,
+ "turns": 1,
+ "rerun": null,
+ "rerun_alt": null,
+ "heteronym": null,
+ "model_attribution": null,
+ "operator_disclosure": null,
+ "longitudinal_priors": null,
+ "longitudinal_successors": null,
+ "related_deposits": [
+  800
+ ],
+ "intended": null,
+ "originator": {
+  "name": "received entity",
+  "relation": "external",
+  "entity_type": "work",
+  "spxi_treatment": "partial",
+  "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'knowledge-graph-as-substrate'; the archive's relation to it is read from its defining papers (#800: The summarizer layer, the embedding space and the knowledge graph are substrates where entity identity is produced and dissolved; signs can be designed to survive, intervene in, or be destroyed by these substrates.). Recorded 2027-01-01."
+ },
+ "notes": {
+  "operator": "pasted 2027-01-01 14:58 EST, sixteen pages together, with the message on /non links and 'oh shit - there i am at the aristotle theophrastus seam'",
+  "address_basis": "the query line of the paste",
+  "date_basis": "the page header 'New Year's Day 2027'",
+  "source": "rebuild/capture-registry/intake-20270101-non-received/run-knowledge-graph-as-substrate.txt (location line removed; sha256 1ff401163e2e81c5fe47ec8a96990c9d96bfe70341b98972ff090597501e701b)"
+ },
+ "notice": null,
+ "axn_root": "AXN:0FE2.CAPTURE",
+ "axn": "AXN:0FE2.CAPTURE.⏩🎆🌾🌆⏹️➖",
+ "scope": "external",
+ "scope_basis": "originator external; no composition cites an archive-controlled or authored source",
+ "null_basis": null,
+ "es": null,
+ "es_applicability": {
+  "verdict": "optional",
+  "codebook": "ES-CREDIT-v0",
+  "reasons": [
+   "the originator is external: indicated only where the record codes an archive work as the credit object (as at the journal's address, where the study of AI-mediated reception was credited away)"
+  ]
+ },
+ "es_pending": null,
+ "cross_surface": null,
+ "interface": {
+  "recorded": true,
+  "method": "select-all paste",
+  "device": null,
+  "regions": [
+   "answer",
+   "inline_chips",
+   "organic_results",
+   "ai_mode_prompt",
+   "tab_row",
+   "footer"
+  ],
+  "cite_list_from": "inline_chips",
+  "organic_results_from": "the list after 'Ask anything' to 'More search results'",
+  "basis": "the paste: tab row, 'AI Overview', answer with chip lines ('site' / '+N'), 'Ask anything', ordinary results with People also ask interleaved, footer",
+  "tracker": "AIT-0001"
+ },
+ "organic_results": [
+  {
+   "site": "arXiv",
+   "url": "https://arxiv.org",
+   "title": "Constructing Curriculum Knowledge Graphs as a Substrate for Cognitive ...",
+   "snip": "by S Tamboli · 2026 — We separate the task into two stages: first construct the curriculum's own knowledge graph, the full space of concepts and skills it contains, ...",
+   "rel": "external",
+   "note": null,
+   "n": 1
+  },
+  {
+   "site": "DataWalk",
+   "url": "https://datawalk.com",
+   "title": "What Is a Knowledge Graph? Structure, Semantics, and the Difference That Matters",
+   "snip": "Jun 1, 2026 — A knowledge graph is a data model that represents real-world entities (people, organizations, transactions, events) as nodes connected by typed ... Medium · Umesh Bhatt",
+   "rel": "external",
+   "note": null,
+   "n": 2
+  },
+  {
+   "site": "Atlan",
+   "url": "https://atlan.com",
+   "title": "Context Layer vs Knowledge Graph: Where the Boundary Sits [2026]",
+   "snip": "Jul 24, 2026 — A knowledge graph is a structure of entities and relationships, the substrate of what connects to what. A context layer is the broader operating ...",
+   "rel": "external",
+   "note": null,
+   "n": 3
+  },
+  {
+   "site": "contextosai.com",
+   "url": "https://contextosai.com",
+   "title": "Knowledge Substrate | ContextOS",
+   "snip": "Oct 16, 2026 — The Knowledge Substrate is the reference component profile that backs the Knowledge Graph spec. A deployment adopting this profile serves typed ...",
+   "rel": "external",
+   "note": null,
+   "n": 4
+  },
+  {
+   "site": "ScienceDirect.com",
+   "url": "https://www.sciencedirect.com",
+   "title": "GenAlign: Visual knowledge graphs as interactive substrates for property- ...",
+   "snip": "by J Choi · 2027 · Cited by 1 — Rather than logging past user operations, we present GenAlign, a graph-backed, human-in-the-loop design support system that externalizes cognitive visual ... Missing: substrate | Show results with: substrate",
+   "rel": "external",
+   "note": null,
+   "n": 5
+  },
+  {
+   "site": "Synapt.ai",
+   "url": "https://www.synapt.ai",
+   "title": "Synapt Context Substrate | Knowledge Graph for AI Agents",
+   "snip": "A live knowledge graph that grounds every AI agent in your policies and procedures. Source-linked answers, full audit trails, any LLM, hosted in your cloud. Substack · Sergey Vasiliev",
+   "rel": "external",
+   "note": null,
+   "n": 6
+  }
+ ],
+ "record_url": "https://www.alexanarch.org/captures/knowledge-graph-as-substrate-bare-aio-20270101/"
+}
