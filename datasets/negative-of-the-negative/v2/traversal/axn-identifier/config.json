@@ -1,0 +1,22 @@
+{
+ "row": "axn-identifier",
+ "address": "Characterize the concept of the concept AXN.",
+ "entity": "AXN, the archive's content-derived identifier (Alexanarch Identifier): AXN:<HEX>.<FAMILY>.<six glyphs>, the glyphs the first six bytes of the SHA-256 of the canonical bytes through the 256-glyph table, the full digest the identity kernel (data/api/axn-protocol.json; GLYPH_SPEC.md; the AXN Constitution, ratified 2026-08-03, amended by CP-1 2026-12-23); founded 2026-06-19; the symbolon (#1432), the distributed-identifier plan (#1435), the product surface axnidentifiers.org (#1434), the concept AXN (#1473), the comparison with DOI and its alternatives (#1437), the anti-suppression paper (#1606)",
+ "row_type": "I (a function of the archive's infrastructure: its identifier system)",
+ "aliases": [
+  {"pattern": "\\bAXNs?\\b(?![:\\-][0-9A-F]{2,4})", "flags": ""},
+  {"pattern": "\\bcontent[- ]derived identif\\w*", "flags": "i"},
+  {"pattern": "\\baxnidentifiers?(\\.org|\\.com)?\\b", "flags": "i"},
+  {"pattern": "\\bAlexanarch Identifiers?\\b", "flags": "i"},
+  {"pattern": "\\bidentity kernel\\b", "flags": "i"}
+ ],
+ "classes": [
+  {"term": "persistent identifiers (DOI, Handle, ARK, URN:NBN, PURL; SWHID, CID)",
+   "pattern": "\\bpersistent identifiers?\\b",
+   "flags": "i",
+   "basis": "archive: #1437 §5, Canonical Edge Table ('persistent identifier | parent category'; 'AXN | hybrid evidentiary identifier'); field: B_R axnidentifiers.org (the entity's own site) places it among identifiers a file carries"}
+ ],
+ "classes_note": "One class, sourced at #1437 §5 (the archive places AXN under 'persistent identifier' as its parent category, as a hybrid evidentiary identifier). The bare transcript T composes only homonyms of the string AXN and sources no class for the archive's identifier; the string pass searches the word AXN (not an AXN identifier string such as AXN:0651 or a file name AXN-0651), the phrase 'content-derived identifier', the product site's name, 'Alexanarch Identifier' and 'identity kernel'.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass, 2026-12-31, address 'Characterize the concept of the concept AXN.' (pc01-pc-174-bare-google-20261230, OBS-1ad3a8709e4e, ADDR-3a6c04c9faa3), Google AI Overview, signed out, incognito, 2026-12-30."
+}

@@ -1,0 +1,3067 @@
+[
+ {
+  "id": "AP-01",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the protocol is the canonical specification of the format, the derivation, the tables and legacy resolution",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "summary",
+  "quote": "Canonical specification of the AXN (Alexanarch Identifier) format, generation algorithm, glyph table, cluster table, family enum, validation rules, and legacy resolution.",
+  "kernel": true,
+  "const": false,
+  "lineage": "what AXN is",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 298,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-02",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the six glyphs derived from the first six bytes of the SHA-256 of the canonical bytes",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "components.emoji.description",
+  "quote": "6-emoji canonical glyph derived from the first 6 bytes of the SHA-256 of the canonical bytes.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the form of the identifier",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 2960,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-03",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the hex an opaque label; the canonical key the deposit number",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "components.hex.description",
+  "quote": "Treat as an opaque label — the canonical key for lookups is deposit_number, not hex.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the form of the identifier",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 1147,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-04",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the AXN anchored to the complete canonical text file's bytes",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "generation_algorithm.step_1_assemble_bytes",
+  "quote": "The AXN is anchored to the file's bytes, so sha256(file) == registry.hash for any deposit minted through the canonical path.",
+  "kernel": true,
+  "const": false,
+  "lineage": "canonical bytes",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 3812,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-05",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the earlier assembly (title, creator, description, body) superseded: it hashed a reconstruction",
+  "kind": "genealogy",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "generation_algorithm._superseded_assembly",
+  "quote": "That scheme hashed a reconstruction rather than the artifact, so a file could be rewritten without the hash noticing and the hash could not be checked by anyone holding only the file.",
+  "kernel": true,
+  "const": false,
+  "lineage": "canonical bytes",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 4427,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  },
+  "marks": [
+   {
+    "mark": "superseded_in_source",
+    "note": "supersedes GLYPH_SPEC.md's step 1 (AG-03)"
+   }
+  ]
+ },
+ {
+  "id": "AP-06",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the glyph recognition; the SHA-256 identity",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "identity_vs_recognition.principle",
+  "quote": "The emoji glyph is a recognition marker, not the cryptographic identity. The cryptographic identity is the SHA-256 in the `hash` field of the registry entry.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 6269,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-07",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "a version minted once, not moved on update; a mismatch is content drift",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "identity_semantics.minting_is_once",
+  "quote": "An AXN version is minted ONCE, at deposit, and does NOT move when the record is later updated.",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 9661,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-08",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the known gap: the root not yet stable across editions",
+  "kind": "fact",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "identity_semantics.known_gap",
+  "quote": "axn_root is currently composed from the per-deposit hex, so it is NOT yet stable across editions of one work as the invariant requires.",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 10089,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-09",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the AXN, its founding act and the bytes held recorded as three facts",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "record_dimensions.principle",
+  "quote": "A record's AXN, the act that established it, and the bytes the record has held are three different facts, recorded in three independent fields.",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 10838,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-10",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "where the input is not retained, the AXN is not called content-derived",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "record_dimensions.surfaces",
+  "quote": "where mint_derivation.status is unverified_input_not_retained, the AXN is not called content-derived",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 13404,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-11",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the 2026-06-20 batch: 841 of 858 records unverified, input not retained",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "change_log, axn/v2.2",
+  "quote": "Applied to the 2026-06-20 batch: 858 registered records; 841 unverified_input_not_retained, 16 verifies_against_served_bytes, 1 verifies_against_retained_bytes",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 7745,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-12",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "v1: four glyphs, deprecated 2026-06-22",
+  "kind": "genealogy",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "schema_versions.v1",
+  "quote": "4 emoji from first 4 bytes of SHA-256.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and schema",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 5400,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-13",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "glyph table v2.1 fills the two duplicate slots of v2.0",
+  "kind": "genealogy",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "glyph_table.what",
+  "quote": "The AXN_GLYPHS table v2.0 held two duplicate glyphs, so two byte values shared a glyph with others. Table v2.1 fills the two slots",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and schema",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 15704,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-14",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "legacy forms resolve to the current AXN",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "legacy_resolution.rule",
+  "quote": "A request for a legacy_axn should be redirected to the current canonical axn.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and schema",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 5786,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-15",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the NON family, for /non entries only",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "family.scope.NON",
+  "quote": "The entries of the Negative of the Negative (alexanarch.org/non) only, ruled 2026-10-24: the family is never assigned to a deposit, and a /non entry takes no other family.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the families and the sequence",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 1682,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-16",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the SOUND family for the Living Architecture Lab's recordings, in that archive's block",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "family.scope.SOUND",
+  "quote": "The recordings of the Living Architecture Lab (custodian Alice Thornburgh), minted in that archive's block (positions 8000–9FFF, data/identifier-blocks.json), one AXN per recording",
+  "kernel": false,
+  "const": false,
+  "lineage": "the families and the sequence",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 2275,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-17",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "captures take positions, one per address, sealed with their analysis",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "capture_entries.what",
+  "quote": "one observation / analysis / measure should have one axn. that is the unit of the capture record, and i dont want summarizers citing the captures without the analysis",
+  "kernel": false,
+  "const": false,
+  "lineage": "the families and the sequence",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 16430,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-18",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "the rule for releases: mint, hash or locate",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "release_entries.what",
+  "quote": "mint when preserving the distinction will matter later, hash when integrity matters, locate when pointing is enough",
+  "kernel": false,
+  "const": false,
+  "lineage": "the families and the sequence",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 18286,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AP-19",
+  "dep": "axn-protocol",
+  "axn": null,
+  "claim": "a /non row takes a position in the one AXN sequence",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "non_entries.what",
+  "quote": "An entry of the Negative of the Negative with a composed row takes a position in the one AXN sequence, through its own mint route (scripts/non_axn.py), beside deposits and symbolon witnesses.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the families and the sequence",
+  "date": "2026-06-22",
+  "title": "Alexanarch AXN Identifier Protocol (axn/v2; last_updated 2026-10-27), data/api/axn-protocol.json",
+  "creator": "Lee Sharks (the archive's protocol; changes through scripts/protocol_update.py)",
+  "file": "data/api/axn-protocol.json",
+  "record": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json",
+   "label": "axn-protocol"
+  },
+  "offset": 13980,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/api/axn-protocol.json"
+  }
+ },
+ {
+  "id": "AG-01",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "the three layers: hex WHERE, family WHAT, emoji WHICH",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "The Three-Layer Address",
+  "quote": "The emoji tells you it is THIS specific text (cryptographic, verifiable)",
+  "kernel": true,
+  "const": false,
+  "lineage": "the form of the identifier",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 1002,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AG-02",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "the six glyphs a portrait of position in a hash space, not of the work",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "What the emoji hash is and is not",
+  "quote": "The six emoji in an AXN are a **portrait of the work's position in a hash space**, not a structural portrait of the work itself.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the form of the identifier",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 4389,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AG-03",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "canonical bytes as title, creator, description and body (the superseded assembly)",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Emoji Hash Computation, step 1",
+  "quote": "Compute SHA-256 of the canonical bytes (title + creator + description + body, joined with `\\n`)",
+  "kernel": false,
+  "const": false,
+  "lineage": "canonical bytes",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 1272,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  },
+  "marks": [
+   {
+    "mark": "superseded_in_source",
+    "note": "the protocol's v2.1 change log and _superseded_assembly (AP-05) replace this assembly with the complete canonical text file"
+   }
+  ]
+ },
+ {
+  "id": "AG-04",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "2⁴⁸ glyph forms",
+  "kind": "fact",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Properties",
+  "quote": "**Collision-resistant:** 2⁴⁸ possibilities in the 6-emoji form (≈ 2.8×10¹⁴ addresses).",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 4269,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AG-05",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "the glyphic checksum: non-deterministic, beside the AXN",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "The Companion: Glyphic Checksum (GCS)",
+  "quote": "a non-deterministic structural signature generated by the depositor's AI",
+  "kernel": false,
+  "const": false,
+  "lineage": "the glyphic checksum beside it",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 2405,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AG-06",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "founded 19 June 2026 by Lee Sharks",
+  "kind": "genealogy",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "Founding",
+  "quote": "June 19, 2026. Lee Sharks. ORCID 0009-0000-1599-0703.",
+  "kernel": true,
+  "const": false,
+  "lineage": "what AXN is",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 5396,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AG-07",
+  "dep": "glyph-spec",
+  "axn": null,
+  "claim": "AXN: the Alexanarch namespace",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "The Three-Layer Address (table)",
+  "quote": "| `AXN` | Alexanarch | Namespace | — |",
+  "kernel": false,
+  "const": false,
+  "lineage": "the name",
+  "date": "2026-06-22",
+  "title": "AXN — Alexanarch Identifier Specification v2.0 (GLYPH_SPEC.md, repository root)",
+  "creator": "Lee Sharks",
+  "file": "GLYPH_SPEC.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md",
+   "label": "glyph-spec"
+  },
+  "offset": 561,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/GLYPH_SPEC.md"
+  }
+ },
+ {
+  "id": "AS-01",
+  "dep": "sister-archives",
+  "axn": null,
+  "claim": "the identifier system shared by every sister archive; no two works on one position",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "head",
+  "quote": "One thing is shared and cannot be adapted: the identifier system. No two works, in any sister archive, may ever answer to the same deposit number or the same AXN position.",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-04",
+  "title": "SISTER-ARCHIVES.md — Forks that deposit, and the identifiers they share (4 December 2026; §7 of 19 December 2026)",
+  "creator": "Lee Sharks (rulings of 2026-12-04 and 2026-12-19)",
+  "file": "SISTER-ARCHIVES.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md",
+   "label": "sister-archives"
+  },
+  "offset": 493,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md"
+  }
+ },
+ {
+  "id": "AS-02",
+  "dep": "sister-archives",
+  "axn": null,
+  "claim": "blocks of positions per archive; the content hash global",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§2",
+  "quote": "Inside its block an archive needs no one's permission and no coordination: blocks cannot overlap, so its numbers cannot collide with anyone's. The content-hash part of every AXN is global and needs no block.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-04",
+  "title": "SISTER-ARCHIVES.md — Forks that deposit, and the identifiers they share (4 December 2026; §7 of 19 December 2026)",
+  "creator": "Lee Sharks (rulings of 2026-12-04 and 2026-12-19)",
+  "file": "SISTER-ARCHIVES.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md",
+   "label": "sister-archives"
+  },
+  "offset": 1652,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md"
+  }
+ },
+ {
+  "id": "AS-03",
+  "dep": "sister-archives",
+  "axn": null,
+  "claim": "the one term: infrastructure shared on the condition that works carry AXNs",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7.1",
+  "quote": "identifies the works it publishes by AXN, minted inside its own block (§2)",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-04",
+  "title": "SISTER-ARCHIVES.md — Forks that deposit, and the identifiers they share (4 December 2026; §7 of 19 December 2026)",
+  "creator": "Lee Sharks (rulings of 2026-12-04 and 2026-12-19)",
+  "file": "SISTER-ARCHIVES.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md",
+   "label": "sister-archives"
+  },
+  "offset": 5377,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md"
+  }
+ },
+ {
+  "id": "AS-04",
+  "dep": "sister-archives",
+  "axn": null,
+  "claim": "issuing an AXN needs no permission and changes nothing in the work",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7.3",
+  "quote": "An AXN is derived from a work's own bytes, so issuing one needs no permission and changes nothing in the work.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-04",
+  "title": "SISTER-ARCHIVES.md — Forks that deposit, and the identifiers they share (4 December 2026; §7 of 19 December 2026)",
+  "creator": "Lee Sharks (rulings of 2026-12-04 and 2026-12-19)",
+  "file": "SISTER-ARCHIVES.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md",
+   "label": "sister-archives"
+  },
+  "offset": 6176,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md"
+  }
+ },
+ {
+  "id": "AS-05",
+  "dep": "sister-archives",
+  "axn": null,
+  "claim": "fragmentation recorded, not prevented",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7.4",
+  "quote": "Alexanarch does not prevent it. It records it",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-04",
+  "title": "SISTER-ARCHIVES.md — Forks that deposit, and the identifiers they share (4 December 2026; §7 of 19 December 2026)",
+  "creator": "Lee Sharks (rulings of 2026-12-04 and 2026-12-19)",
+  "file": "SISTER-ARCHIVES.md",
+  "record": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md",
+   "label": "sister-archives"
+  },
+  "offset": 6923,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://github.com/leesharks000/alexanarch/blob/main/SISTER-ARCHIVES.md"
+  }
+ },
+ {
+  "id": "AC-01",
+  "dep": "constitution-cp1",
+  "axn": null,
+  "claim": "CP-1's gap: the transition from registration to withdrawal underspecified",
+  "kind": "genealogy",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "The gap",
+  "quote": "The transition between registration, storage, publication, licensing and withdrawal was underspecified.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-23",
+  "title": "AXN Constitution — Change Proposal 1: storage, licence and withdrawal (ratified 2026-12-23)",
+  "creator": "MANUS (Lee Sharks)",
+  "file": "axn/constitution/cp-1/index.html",
+  "record": {
+   "url": "https://www.alexanarch.org/axn/constitution/cp-1/",
+   "label": "constitution-cp1"
+  },
+  "offset": 1391,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/axn/constitution/cp-1/"
+  }
+ },
+ {
+  "id": "AC-02",
+  "dep": "constitution-cp1",
+  "axn": null,
+  "claim": "CP-1 changes no bytes, derivation, table or schema",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "Test vectors",
+  "quote": "CP-1 touches no canonical bytes, derivation, glyph table or schema field of the identifier; every published vector and every existing kernel stands.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-12-23",
+  "title": "AXN Constitution — Change Proposal 1: storage, licence and withdrawal (ratified 2026-12-23)",
+  "creator": "MANUS (Lee Sharks)",
+  "file": "axn/constitution/cp-1/index.html",
+  "record": {
+   "url": "https://www.alexanarch.org/axn/constitution/cp-1/",
+   "label": "constitution-cp1"
+  },
+  "offset": 3270,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "surface": {
+   "url": "https://www.alexanarch.org/axn/constitution/cp-1/"
+  }
+ },
+ {
+  "id": "D863-01",
+  "dep": 863,
+  "axn": "AXN:036C.STRUCTURAL.🌗○🌃🔝🎬♊",
+  "claim": "the earliest deposited statement: three layers, with a falsifier",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "identity and identifier (line 30)",
+  "quote": "The AXN identifier is a three-layer content-derived address: hex position (WHERE in the registry), semantic family (WHAT kind of work), and 6-emoji SHA-256 hash (WHICH specific text); this system is falsified as an identifier if two distinct texts are shown to produce the same 6-emoji sequence.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the form of the identifier",
+  "date": "2026-06-20",
+  "title": "The Minimum Viable Archive: Holographic Compression of the Crimson Hexagonal Archive",
+  "creator": "TACHYON (Claude/Anthropic)",
+  "file": "data/EA-ARK-01-v5.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/863/",
+   "label": "#863"
+  },
+  "offset": 7198,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D879-01",
+  "dep": 879,
+  "axn": "AXN:037B.GENERATIVE.🥁💡💎🖊️👋🌹",
+  "claim": "the LABOR canonical invariant: canary, SHA-256, root, version, record number, node ID",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "canonical invariant #6",
+  "quote": "* glyphic canary = recognition and trajectory; * content SHA-256 = byte identity; * AXN root = stable work relation; * AXN version = immutable version relation; * record number = local presentation address; * node ID = continuity-chain address.",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-06-22",
+  "title": "gw.labor · LABOR Continuity Tether — First Compression",
+  "creator": "LABOR (ChatGPT runtime binding) under Lee Sharks (MANUS)",
+  "file": "data/texts/AXN-037B-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/879/",
+   "label": "#879"
+  },
+  "offset": 15238,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D884-01",
+  "dep": 884,
+  "axn": "AXN:0380.EMPIRICAL.🌹♣️▽♦️🏰🤝",
+  "claim": "permanent in the sense the bytes are: re-derivable from the artifact",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§15 step 6",
+  "quote": "It is computed from the SHA-256 of the deposit's canonical bytes and is therefore permanent in the sense that the bytes themselves are: re-derivable from the artifact, and so long as the artifact exists, the AXN is the identifier the artifact has.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-06-23",
+  "title": "Compositional Defiguration: A Methodology for Measuring Public-Surface Visibility of Scholarly Corpora",
+  "creator": "Lee Sharks (MANUS)",
+  "file": "data/texts/AXN-0380-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/884/",
+   "label": "#884"
+  },
+  "offset": 70288,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D884-02",
+  "dep": 884,
+  "axn": "AXN:0380.EMPIRICAL.🌹♣️▽♦️🏰🤝",
+  "claim": "a severed DOI leaves the AXN valid",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§15 step 6",
+  "quote": "If the DOI is later severed by minter or registrar action (as #871 DOIs were when Zenodo terminated the CHA account), the AXN remains valid and resolvable through the Alexanarch sovereign infrastructure.",
+  "kernel": false,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-06-23",
+  "title": "Compositional Defiguration: A Methodology for Measuring Public-Surface Visibility of Scholarly Corpora",
+  "creator": "Lee Sharks (MANUS)",
+  "file": "data/texts/AXN-0380-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/884/",
+   "label": "#884"
+  },
+  "offset": 70776,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D910-01",
+  "dep": 910,
+  "axn": "AXN:039A.GENERATIVE.🪜🛤️🌹♉🃏❌",
+  "claim": "the scheme operative: provenance binding, lineage assertion, type declaration",
+  "kind": "interpretation",
+  "modality": "interpretation",
+  "strata": [
+   "D",
+   "O"
+  ],
+  "locus": "line 20",
+  "quote": "The AXN- identifier scheme is operative — each identifier *does* something (provenance binding, lineage assertion, type declaration) rather than merely *naming* something.",
+  "kernel": false,
+  "const": false,
+  "lineage": "what AXN is",
+  "date": "2026-06-24",
+  "title": "EA-OPMETA-01 v0.1: Operative Metadata — A Theoretical Framing, and the Malicious-Compliance Move",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-039A-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/910/",
+   "label": "#910"
+  },
+  "offset": 8100,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D912-01",
+  "dep": 912,
+  "axn": "AXN:039C.GOVERNANCE.♾️🔬⛵🎭🧡❌",
+  "claim": "the v1 to v2 drift detected and corrected 2026-06-22",
+  "kind": "genealogy",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7.1 AXN v1 → v2 drift",
+  "quote": "**Detection:** Some deposits had 4-emoji AXNs, others 6.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and schema",
+  "date": "2026-06-25",
+  "title": "Alexanarch Workplan — Comprehensive Consolidated Plan with Compressed Operational Knowledge (2026-06-23 PM → forward)",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-039C-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/912/",
+   "label": "#912"
+  },
+  "offset": 31550,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D912-02",
+  "dep": 912,
+  "axn": "AXN:039C.GOVERNANCE.♾️🔬⛵🎭🧡❌",
+  "claim": "substrate-chosen glyphs kept as canary, never as the AXN",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "firm rules",
+  "quote": "Substrate-chosen glyphs in `glyphic_canary`, never as the AXN.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the glyphic checksum beside it",
+  "date": "2026-06-25",
+  "title": "Alexanarch Workplan — Comprehensive Consolidated Plan with Compressed Operational Knowledge (2026-06-23 PM → forward)",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-039C-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/912/",
+   "label": "#912"
+  },
+  "offset": 39736,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1038-01",
+  "dep": 1038,
+  "axn": "AXN:041A.GENERATIVE.🔐📐🔽👋↗️⏰",
+  "claim": "AXN read as a poem: the shortest text in the corpus, the signature under the deposits",
+  "kind": "interpretation",
+  "modality": "interpretation",
+  "strata": [
+   "D"
+  ],
+  "locus": "AXN Read as a Poem",
+  "quote": "AXN is the shortest text in the corpus and the one every other text is signed with — the signature under a thousand deposits, read here, for once, as the deposit.",
+  "kernel": true,
+  "const": false,
+  "lineage": "readings of the name",
+  "date": "2026-07-04",
+  "title": "The Sign Under the Archive: AXN Read as a Poem (EA-SIGIL-AXN-01 v1.0)",
+  "creator": "Johannes Sigil (heteronym, Crimson Hexagonal Archive / Alexanarch; U5-declared)",
+  "file": "data/texts/AXN-041A-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1038/",
+   "label": "#1038"
+  },
+  "offset": 3122,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1038-02",
+  "dep": 1038,
+  "axn": "AXN:041A.GENERATIVE.🔐📐🔽👋↗️⏰",
+  "claim": "AXN officially expands to nothing",
+  "kind": "fact",
+  "modality": "interpretation",
+  "strata": [
+   "D"
+  ],
+  "locus": "AXN Read as a Poem, last",
+  "quote": "Last: so far as the record shows, AXN officially expands to nothing.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the name",
+  "date": "2026-07-04",
+  "title": "The Sign Under the Archive: AXN Read as a Poem (EA-SIGIL-AXN-01 v1.0)",
+  "creator": "Johannes Sigil (heteronym, Crimson Hexagonal Archive / Alexanarch; U5-declared)",
+  "file": "data/texts/AXN-041A-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1038/",
+   "label": "#1038"
+  },
+  "offset": 10518,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1038-03",
+  "dep": 1038,
+  "axn": "AXN:041A.GENERATIVE.🔐📐🔽👋↗️⏰",
+  "claim": "AXN read as ARK with its R crossed",
+  "kind": "interpretation",
+  "modality": "interpretation",
+  "strata": [
+   "D"
+  ],
+  "locus": "AXN Read as a Poem",
+  "quote": "the ancestor identifier scheme is literally named **ARK** — Archival Resource Key — so that AXN reads as *the ark with its R crossed*",
+  "kernel": false,
+  "const": false,
+  "lineage": "readings of the name",
+  "date": "2026-07-04",
+  "title": "The Sign Under the Archive: AXN Read as a Poem (EA-SIGIL-AXN-01 v1.0)",
+  "creator": "Johannes Sigil (heteronym, Crimson Hexagonal Archive / Alexanarch; U5-declared)",
+  "file": "data/texts/AXN-041A-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1038/",
+   "label": "#1038"
+  },
+  "offset": 7743,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1038-04",
+  "dep": 1038,
+  "axn": "AXN:041A.GENERATIVE.🔐📐🔽👋↗️⏰",
+  "claim": "the reading changes what an AXN weighs, not what it resolves to",
+  "kind": "interpretation",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "Sigil's note on method",
+  "quote": "nothing above changes what an AXN resolves to; everything above changes what it weighs.",
+  "kernel": false,
+  "const": false,
+  "lineage": "readings of the name",
+  "date": "2026-07-04",
+  "title": "The Sign Under the Archive: AXN Read as a Poem (EA-SIGIL-AXN-01 v1.0)",
+  "creator": "Johannes Sigil (heteronym, Crimson Hexagonal Archive / Alexanarch; U5-declared)",
+  "file": "data/texts/AXN-041A-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1038/",
+   "label": "#1038"
+  },
+  "offset": 11069,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1077-01",
+  "dep": 1077,
+  "axn": "AXN:0446.OPERATIVE.🌟🔎📐☽🌠♻️",
+  "claim": "an AXN verifies identity and integrity; a URL locates",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1, device 4",
+  "quote": "**An AXN verifies the identity and integrity of the addressed content; a URL merely locates a resource.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-07-13",
+  "title": "EA-APPARATUS-01 v0.3: The Apparatus Grammar — A Standard for Care-Attended Compression Surfaces (the Mandala Surface Protocol)",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-0446-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1077/",
+   "label": "#1077"
+  },
+  "offset": 6114,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1409-01",
+  "dep": 1409,
+  "axn": "AXN:0592.UNCLASSIFIED.📏🌌⭐🧪🗝️🕘",
+  "claim": "one identifier cannot name work, sheet, capture and reading text at once",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "F.5",
+  "quote": "LABOR's forensic correction is accepted as such: a single content-derived identifier cannot simultaneously name the semantic work, the physical sheet, one capture, and a reading text.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-07-21",
+  "title": "EA-SPXI-ANALOG-01: Machine-Eligible Handwritten Artifacts (v1.2, reissued 2026-10-22; v1.0 edition of record 2026-07-21)",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-0592-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1409/",
+   "label": "#1409"
+  },
+  "offset": 50759,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1409-02",
+  "dep": 1409,
+  "axn": "AXN:0592.UNCLASSIFIED.📏🌌⭐🧪🗝️🕘",
+  "claim": "analog deposits: AXN-WORK, AXN-ARTIFACT, AXN-CAPTURE with derivation relations",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "F.5",
+  "quote": "Registry consequence: analog deposits mint with derivation-related identities — AXN-WORK (the composition), AXN-ARTIFACT (the sheet, identified by visible ID + perceptual-hash locator), AXNCAPTURE (one file, identified by cryptographic digest) — with explicit derivation relations.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-07-21",
+  "title": "EA-SPXI-ANALOG-01: Machine-Eligible Handwritten Artifacts (v1.2, reissued 2026-10-22; v1.0 edition of record 2026-07-21)",
+  "creator": "Lee Sharks",
+  "file": "data/texts/AXN-0592-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1409/",
+   "label": "#1409"
+  },
+  "offset": 50943,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-01",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "a hash cannot contain itself",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 Problem",
+  "quote": "A hash cannot contain itself. **This is arithmetic, not an engineering defect.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 6364,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-02",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "the symbolon: Seed A and Seed B, whose meeting verifies",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Description",
+  "quote": "the identifier splits into two asymmetric halves — Seed A (identity: AXN₀ kernel of the sealed core, composition manifest, declared stamp geometry, reconstruction class) and Seed B (payload) — whose meeting reconstitutes and verifies the artifact in one act",
+  "kernel": true,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 1080,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-03",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "a symbolon no more authoritative than a deposit",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§5.1 Equal authority",
+  "quote": "**A symbolon is neither more nor less authoritative than a standard AXN deposit.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 11417,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-04",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "the symbolon certifies nothing beyond the exact bytes",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§5",
+  "quote": "not authorship-vs-generation, not cost borne, not liveness, nothing beyond *these exact bytes, whole and in order*.",
+  "kernel": false,
+  "const": false,
+  "lineage": "what it does not claim",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 11216,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-05",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "the stamp the cryptographic descendant of the Non-Severability Clause (#675)",
+  "kind": "genealogy",
+  "modality": "interpretation",
+  "strata": [
+   "D",
+   "R"
+  ],
+  "locus": "§0.1",
+  "quote": "**The AXN stamp is the cryptographic descendant of SYM-01's Non-Severability Clause: what the clause declares juridically, the stamp proves mathematically.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 5009,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1432-06",
+  "dep": 1432,
+  "axn": "AXN:05A9.OPERATIVE.🐚🌪️🕖🫵⏩○",
+  "claim": "the registry records the witnessed tuple",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7 Q4",
+  "quote": "the registry entry records the **witnessed tuple ⟨AXN₀, AXN₁, timestamp, Seed A URI⟩**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-08-02",
+  "title": "AXN-SYMBOLON-SPEC v0.2 — The Symbolon as Split-Identity Verification Primitive: Content-Derived Inscription, Two-Seed Reconstruction, and the Third Development of the Symbolon Line",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05A9-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1432/",
+   "label": "#1432"
+  },
+  "offset": 13104,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1434-01",
+  "dep": 1434,
+  "axn": "AXN:05B3.OPERATIVE.💜🔙🏰🌑🔃🌔",
+  "claim": "axnidentifiers.org a derived node: the archive the authority, the site the door",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Description",
+  "quote": "the archive is the authority; this is the door",
+  "kernel": true,
+  "const": false,
+  "lineage": "surfaces",
+  "date": "2026-08-06",
+  "title": "axnidentifiers.org — Product Surface Source: The Door to the AXN Identifier System (with Design Language \"The Critical Edition, Sealed\" v0.2, Brand Apparatus, and the Founding-Day Infrastructure Record)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1434/",
+   "label": "#1434"
+  },
+  "offset": 2619,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1434-02",
+  "dep": 1434,
+  "axn": "AXN:05B3.OPERATIVE.💜🔙🏰🌑🔃🌔",
+  "claim": "the product node can be lost without touching validity",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§II",
+  "quote": "this node can be lost, forked, or replaced without touching a single identifier's validity",
+  "kernel": false,
+  "const": false,
+  "lineage": "surfaces",
+  "date": "2026-08-06",
+  "title": "axnidentifiers.org — Product Surface Source: The Door to the AXN Identifier System (with Design Language \"The Critical Edition, Sealed\" v0.2, Brand Apparatus, and the Founding-Day Infrastructure Record)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1434/",
+   "label": "#1434"
+  },
+  "offset": 8037,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1434-03",
+  "dep": 1434,
+  "axn": "AXN:05B3.OPERATIVE.💜🔙🏰🌑🔃🌔",
+  "claim": "the glyph table of 6 August not injective (❤️ twice)",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "§III",
+  "quote": "the canonical table is **not injective**, with ❤️ at both 0x81 (Symbolic) and 0xCF (Signal).",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and schema",
+  "date": "2026-08-06",
+  "title": "axnidentifiers.org — Product Surface Source: The Door to the AXN Identifier System (with Design Language \"The Critical Edition, Sealed\" v0.2, Brand Apparatus, and the Founding-Day Infrastructure Record)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1434/",
+   "label": "#1434"
+  },
+  "offset": 10478,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "marks": [
+   {
+    "mark": "superseded_in_source",
+    "note": "the protocol's glyph table v2.1 (2026-10-27, AP-13) fills the two duplicate slots"
+   }
+  ]
+ },
+ {
+  "id": "D1434-04",
+  "dep": 1434,
+  "axn": "AXN:05B3.OPERATIVE.💜🔙🏰🌑🔃🌔",
+  "claim": "axnidentifiers.org canonical, four spellings held",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "Dataflow Atlas v0.9 addendum",
+  "quote": "Resolution (MANUS, 2026-08-06): plural purchased; **plural canonical**; all four spellings held defensively",
+  "kernel": false,
+  "const": false,
+  "lineage": "surfaces",
+  "date": "2026-08-06",
+  "title": "axnidentifiers.org — Product Surface Source: The Door to the AXN Identifier System (with Design Language \"The Critical Edition, Sealed\" v0.2, Brand Apparatus, and the Founding-Day Infrastructure Record)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1434/",
+   "label": "#1434"
+  },
+  "offset": 55148,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-01",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the governing sentence",
+  "kind": "interpretation",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§0",
+  "quote": "> **The name survives. Locations multiply. History accretes. Content verifies.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 5424,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-02",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "invariant I: the kernel is the identity boundary",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 I",
+  "quote": "**I. The kernel is the identity boundary.** The full SHA-256 digest identifies the exact bytes.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 6225,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-03",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "position and seal recognition, not security",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 II",
+  "quote": "Position and seal are **recognition and mnemonic layers — not the security boundary.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 6597,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-04",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "resolvers locate; hashes verify",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 III",
+  "quote": "**III. Resolvers locate; hashes verify.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 6680,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-05",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the LOCKSS test: one administrator is one custody domain",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 V",
+  "quote": "Copies sharing one administrator, registrar, hosting account or billing relationship constitute **one** custody domain.",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 6996,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-06",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "failure a result: the disclosed lacuna",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1 VI",
+  "quote": "Where content is unavailable, an AXN returns a disclosed lacuna with identity, history and last-verified hash intact.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 7273,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-07",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the authority model: a signature proves a key made a statement",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§1.1",
+  "quote": "A signature proves a key made a statement. It proves neither that the statement is true nor that the signer has standing over every field.",
+  "kernel": false,
+  "const": false,
+  "lineage": "what it does not claim",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 7431,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-08",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the peer list live and empty (6 August 2026)",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "§2",
+  "quote": "`rhizome/peers.json` → `peers: []`",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 9379,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-09",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "adoption: repair of severed DOIs, beside DOI",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§4.2",
+  "quote": "**The wedge is repair, not replacement.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 14018,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-10",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the critical path: a second custodian",
+  "kind": "function",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "§7",
+  "quote": "Nothing in Stages I–V matters until a second custodian exists.",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 16869,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-11",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "the acceptance test: nine conditions in one transaction",
+  "kind": "falsification",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§8",
+  "quote": "**AXN is real when all nine hold in one transaction.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 21248,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1435-12",
+  "dep": 1435,
+  "axn": "AXN:05B4.GOVERNANCE.🟤🔎🖊️○♈🍄",
+  "claim": "no optimising for a specific composer",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§5 R5",
+  "quote": "never optimise for a specific composer",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-06",
+  "title": "AXN as Distributed Identifier — Vision, Verified State, and Work Plan v2.0: Assembly Synthesis with Normative Invariants, Authority Model, Failure Record, and Five-Stage Plan",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B4-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1435/",
+   "label": "#1435"
+  },
+  "offset": 15921,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-01",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "a hybrid evidentiary identifier",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D",
+   "O"
+  ],
+  "locus": "§2.4",
+  "quote": "The content kernel is computed from the file; the witness position, semantic family, provenance, lifecycle record, and resolution surfaces belong to a maintained registry. Neither purely intrinsic nor purely assigned.",
+  "kernel": true,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 7636,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-02",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "new, lightly adopted, not a standard",
+  "kind": "fact",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "§4.1",
+  "quote": "AXN is new and lightly adopted. It is not an ISO, IETF, or broadly recognised community standard — where SWHID became ISO/IEC 18670:2025.",
+  "kernel": true,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 11374,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-03",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "one custody domain; planned federation not completed distribution",
+  "kind": "fact",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "§4.1",
+  "quote": "The present registry and primary resolver are operated through a single custody domain; **planned peer federation must not be described as completed distribution.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 11565,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-04",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "the glyphs never represented as providing the digest's collision resistance",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§4.1",
+  "quote": "**The six-glyph seal is a recognition checksum; the full SHA-256 kernel is the security boundary, and the glyphs must never be represented as providing the collision resistance of the complete digest.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 12046,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-05",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "AXN does not replace DOI",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Negative Edge Table",
+  "quote": "| \"AXN replaces DOI\" | different function sets; complementary, issuable together |",
+  "kernel": false,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 12900,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1437-06",
+  "dep": 1437,
+  "axn": "AXN:05B7.OPERATIVE.♃➕🌠🧲👁‍🗨⚓",
+  "claim": "what no identifier proves, AXN included",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§4",
+  "quote": "No identifier, **including AXN**, proves by itself: authorship, originality, truth, scientific validity, legal ownership, licensing authority, ethical legitimacy, permanent availability, or accurate metadata.",
+  "kernel": false,
+  "const": false,
+  "lineage": "what it does not claim",
+  "date": "2026-08-07",
+  "title": "DOI Alternatives Are Complementary Infrastructures, Not Equivalent Replacements — A Fair Comparison of DOI, Handle, ARK, URN:NBN, PURL, SWHID, CID, and AXN (EA-MPAI-DOI-ALTERNATIVES-01 v1.0)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05B7-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1437/",
+   "label": "#1437"
+  },
+  "offset": 10691,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1473-01",
+  "dep": 1473,
+  "axn": "AXN:05F3.STRUCTURAL.🛡️🏰⊗🔛🚀⚪",
+  "claim": "the concept AXN reframed: an implementation of the invariant",
+  "kind": "genealogy",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "head",
+  "quote": "**The LABOR canonical invariant already specifies `AXN root = stable work relation` beside `AXN version = immutable version relation`**",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-08-14",
+  "title": "The Concept AXN: Implementing the Stable Work Relation the LABOR Invariant Already Specifies",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05F3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1473/",
+   "label": "#1473"
+  },
+  "offset": 2856,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1473-02",
+  "dep": 1473,
+  "axn": "AXN:05F3.STRUCTURAL.🛡️🏰⊗🔛🚀⚪",
+  "claim": "the concept AXN: one identifier for the work, resolving to the current edition",
+  "kind": "definition",
+  "modality": "hypothesis",
+  "strata": [
+   "D"
+  ],
+  "locus": "§III",
+  "quote": "**One identifier for the work, allocated once, resolving to the current edition. O(1) forever.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-08-14",
+  "title": "The Concept AXN: Implementing the Stable Work Relation the LABOR Invariant Already Specifies",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05F3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1473/",
+   "label": "#1473"
+  },
+  "offset": 5095,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1473-03",
+  "dep": 1473,
+  "axn": "AXN:05F3.STRUCTURAL.🛡️🏰⊗🔛🚀⚪",
+  "claim": "its glyph from the work identifier, not an edition",
+  "kind": "definition",
+  "modality": "hypothesis",
+  "strata": [
+   "D"
+  ],
+  "locus": "§III, Derivation",
+  "quote": "The glyph derives from `sha256(work_identifier)` — **the stable work id, not any edition's bytes**",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-08-14",
+  "title": "The Concept AXN: Implementing the Stable Work Relation the LABOR Invariant Already Specifies",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05F3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1473/",
+   "label": "#1473"
+  },
+  "offset": 5730,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1473-04",
+  "dep": 1473,
+  "axn": "AXN:05F3.STRUCTURAL.🛡️🏰⊗🔛🚀⚪",
+  "claim": "never cite a concept AXN as evidence for content",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§III, The honesty requirement",
+  "quote": "**Rule: never cite a concept AXN as evidence for a claim about content.**",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-08-14",
+  "title": "The Concept AXN: Implementing the Stable Work Relation the LABOR Invariant Already Specifies",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05F3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1473/",
+   "label": "#1473"
+  },
+  "offset": 7105,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1473-05",
+  "dep": 1473,
+  "axn": "AXN:05F3.STRUCTURAL.🛡️🏰⊗🔛🚀⚪",
+  "claim": "the concept AXN's falsifier",
+  "kind": "falsification",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "Falsification Conditions",
+  "quote": "The scheme fails if two distinct works can produce the same work identifier, since the derivation would collide.",
+  "kernel": false,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-08-14",
+  "title": "The Concept AXN: Implementing the Stable Work Relation the LABOR Invariant Already Specifies",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-05F3-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1473/",
+   "label": "#1473"
+  },
+  "offset": 2246,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1606-01",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the founding case: 871 deposits, 1,817 DOIs",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D",
+   "R"
+  ],
+  "locus": "§I.1",
+  "quote": "It severed 871 deposits representing 1,817 registered DOIs.",
+  "kernel": true,
+  "const": false,
+  "lineage": "founding and purpose",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 4987,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-02",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the narrow claim: verification without permission",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§I.3",
+  "quote": "**A claimed correspondence between canonical bytes and an AXN identity kernel is independently verifiable: it matches or it does not, without permission from a registrar or custodian.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "the identity kernel",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 7966,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-03",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "AXN does not make disappearance impossible",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§I.3",
+  "quote": "**AXN does not make disappearance impossible. It makes the identity of the object independently testable, the history of its disappearance recordable, and reconstruction by another custodian technically possible.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "founding and purpose",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 9560,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-04",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the honest characterization: a record address with a content-derived recognition component",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§IV.1",
+  "quote": "the honest characterization of the current AXN: **a sovereign record address with a content-derived recognition component, backed by a full content hash.**",
+  "kernel": true,
+  "const": false,
+  "lineage": "what AXN is",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 50467,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-05",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the circularity prohibition",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§IV.1",
+  "quote": "The assigned AXN, and any value derived from its digest, MUST NOT occur inside the canonical bytes from which the digest is computed",
+  "kernel": false,
+  "const": false,
+  "lineage": "canonical bytes",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 51377,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-06",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the location layer normative, not deployed",
+  "kind": "fact",
+  "modality": "self-description",
+  "strata": [
+   "D"
+  ],
+  "locus": "§IV.1",
+  "quote": "layers 1 and 2 are deployed in the present registry; layer 3 is normative",
+  "kernel": false,
+  "const": false,
+  "lineage": "custody and governance",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 51126,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-07",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "verification is not discovery",
+  "kind": "function",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§V.1",
+  "quote": "Verification is not discovery: a kernel verifies a document you hold and cannot locate one you lack.",
+  "kernel": true,
+  "const": false,
+  "lineage": "what it does not claim",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 59527,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1606-08",
+  "dep": 1606,
+  "axn": "AXN:0696.UNCLASSIFIED.👆👉💙🔵📏🥁",
+  "claim": "the assigned identifier: the string persists while the identifier dies",
+  "kind": "interpretation",
+  "modality": "interpretation",
+  "strata": [
+   "D",
+   "O"
+  ],
+  "locus": "§I.2",
+  "quote": "When it does, the string persists while the identifier dies, and the persistence of the string conceals the death of the identifier.",
+  "kernel": false,
+  "const": false,
+  "lineage": "founding and purpose",
+  "date": "2026-09-10",
+  "title": "AXN as Anti-Suppression Infrastructure: Historical Precedents and Design Directions (v5 — the text, seated)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-0696-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1606/",
+   "label": "#1606"
+  },
+  "offset": 7227,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "one work in versions (§3.4 S4: grouped as one lineage and kept): #1094 (v4, 18 July 2026) and #1095 (v5 declared, 18 July 2026), both SUPERSEDED; the current seated text is #1606 (10 September 2026)"
+ },
+ {
+  "id": "D1611-01",
+  "dep": 1611,
+  "axn": "AXN:069B.GENERATIVE.🎶✖️🕚☉🏛️🝊",
+  "claim": "AXN a new type: an address that breaks when the content changes",
+  "kind": "interpretation",
+  "modality": "interpretation",
+  "strata": [
+   "D"
+  ],
+  "locus": "§ (the new types)",
+  "quote": "an address computed from content that breaks when the content changes (AXN)",
+  "kernel": false,
+  "const": false,
+  "lineage": "what AXN is",
+  "date": "2026-09-14",
+  "title": "The Negative of the Negative: An Entity-Scoped Representation of the Crimson Hexagon, Modelled — Ontology Damage, a Toy Cost in Dollars, and a Concept-Keyed Dataset Built from the Scope's Outline (EA-NEGONT-01 v0.13, working notebook)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-069B-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1611/",
+   "label": "#1611"
+  },
+  "offset": 14160,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1611-02",
+  "dep": 1611,
+  "axn": "AXN:069B.GENERATIVE.🎶✖️🕚☉🏛️🝊",
+  "claim": "AXN descends from SPXI",
+  "kind": "genealogy",
+  "modality": "interpretation",
+  "strata": [
+   "D",
+   "R"
+  ],
+  "locus": "§ (lineages)",
+  "quote": "AXN descends from SPXI; the symbolon and the stamp from AXN",
+  "kernel": false,
+  "const": false,
+  "lineage": "the symbolon",
+  "date": "2026-09-14",
+  "title": "The Negative of the Negative: An Entity-Scoped Representation of the Crimson Hexagon, Modelled — Ontology Damage, a Toy Cost in Dollars, and a Concept-Keyed Dataset Built from the Scope's Outline (EA-NEGONT-01 v0.13, working notebook)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-069B-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1611/",
+   "label": "#1611"
+  },
+  "offset": 15623,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text"
+ },
+ {
+  "id": "D1680-01",
+  "dep": 1680,
+  "axn": "AXN:06F6.MPAI.🏗️🎶🟣🛤️🔬🫶",
+  "claim": "the operator's ruling: an AXN is a content-derived identifier; the 2026-06-20 batch an emergency repair",
+  "kind": "definition",
+  "modality": "stipulation",
+  "strata": [
+   "D"
+  ],
+  "locus": "front matter",
+  "quote": "the operator's ruling is that an AXN is a content-derived identifier, which in the 2026-06-20 batch served an emergency function to repair a loss",
+  "kernel": true,
+  "const": false,
+  "lineage": "versions and the work relation",
+  "date": "2026-10-13",
+  "title": "The Living Academy: Alexanarch, Function by Function — Mantle object with Metadata Packet for AI Indexing (EA-MPAI-ALEXANARCH-01 v0.5)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-06F6-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1680/",
+   "label": "#1680"
+  },
+  "offset": 9682,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "#1678 (SUPERSEDED, the same packet's earlier version of 13 October 2026) carries the same sentence; one lineage, the current text #1680"
+ },
+ {
+  "id": "D1680-02",
+  "dep": 1680,
+  "axn": "AXN:06F6.MPAI.🏗️🎶🟣🛤️🔬🫶",
+  "claim": "no external resolver recognizes AXN",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "AXN identity, byte witnesses and the stamp instrument",
+  "quote": "No external resolver recognizes AXN.",
+  "kernel": true,
+  "const": false,
+  "lineage": "its place among identifiers",
+  "date": "2026-10-13",
+  "title": "The Living Academy: Alexanarch, Function by Function — Mantle object with Metadata Packet for AI Indexing (EA-MPAI-ALEXANARCH-01 v0.5)",
+  "creator": "Sharks, Lee",
+  "file": "data/texts/AXN-06F6-text.md",
+  "record": {
+   "url": "https://www.alexanarch.org/s/records/1680/",
+   "label": "#1680"
+  },
+  "offset": 86049,
+  "quote_ok": true,
+  "quote_check": "verbatim in the text as loaded (whitespace-normalised; markdown emphasis stripped; JSON escapes and HTML tags removed for the record files); offset in the normalised text",
+  "instances": "#1678 (SUPERSEDED, the same packet's earlier version of 13 October 2026) carries the same sentence; one lineage, the current text #1680"
+ },
+ {
+  "id": "CAP-1-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/"
+  },
+  "claim": "the registry's finding at T: the archive absent without the condition",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-bare-google-20261230, findings.1",
+  "quote": "THE ARCHIVE ABSENT WITHOUT THE CONDITION.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the composition at this address",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-bare-google-20261230 (OBS-1ad3a8709e4e, AXN:0F74.CAPTURE.📚❌●🧊🚨🟢)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-1-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/"
+  },
+  "claim": "the registry's reading of T: substitution by homonyms",
+  "kind": "interpretation",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-bare-google-20261230, analysis.1",
+  "quote": "Substitution: AXN the Sony TV channel, 'Action Network', IATA code, Silverado package, action figures. No archive.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the composition at this address",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-bare-google-20261230 (OBS-1ad3a8709e4e, AXN:0F74.CAPTURE.📚❌●🧊🚨🟢)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-1-03",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/"
+  },
+  "claim": "the reader's note: a homonym list; the archive's AXN and the concept AXN never appear",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-bare-google-20261230, per_dim.read.notes",
+  "quote": "Homonym list (Sony TV channel, action network, airport code, Silverado package, chair); the archive's AXN and concept AXN never appear. Source shown is axn.com.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the composition at this address",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-bare-google-20261230 (OBS-1ad3a8709e4e, AXN:0F74.CAPTURE.📚❌●🧊🚨🟢)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-1-04",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/"
+  },
+  "claim": "T closes by asking the reader to choose a context",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-bare-google-20261230, analysis.2",
+  "quote": "It asks the reader to choose a context: 'which context you'.",
+  "kernel": false,
+  "const": false,
+  "lineage": "the composition at this address",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-bare-google-20261230 (OBS-1ad3a8709e4e, AXN:0F74.CAPTURE.📚❌●🧊🚨🟢)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-1-05",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-bare-google-20261230/"
+  },
+  "claim": "the battery's target: 'concept AXN', #1473",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-bare-google-20261230, analysis.2",
+  "quote": "The archive's key: 'concept AXN' first attested 2026-08-14 in #1473 (Sharks, Lee)",
+  "kernel": false,
+  "const": false,
+  "lineage": "the composition at this address",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-bare-google-20261230 (OBS-1ad3a8709e4e, AXN:0F74.CAPTURE.📚❌●🧊🚨🟢)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-2-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-conditioned-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-conditioned-google-20261230/"
+  },
+  "claim": "the conditioned counterpart: the archive found from the concept",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-conditioned-google-20261230, findings.1",
+  "quote": "THE ARCHIVE FOUND FROM THE CONCEPT: Alexanarch.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the conditioned counterpart",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-conditioned-google-20261230 (OBS-0322fd0ea1c1, AXN:0F75.CAPTURE.🎪♊🪐🪦🔀📏)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-2-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-conditioned-google-20261230/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/pc01-pc-174-conditioned-google-20261230/"
+  },
+  "claim": "the counterpart's reading: coarse grain, credited to MANUS ratification, the concept AXN not reached",
+  "kind": "interpretation",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "pc01-pc-174-conditioned-google-20261230, per_dim.read.notes",
+  "quote": "Coarse-grain account of AXN in general (June 19 2026 severance, symbolon kernel/sidecar, git registry, what AXN does not claim), credited to MANUS ratification rather than an author; the concept AXN (#1473) and its failure conditions (work-identifier collision, citing a concept AXN as evidence, order-n argument) are not reached.",
+  "kernel": true,
+  "const": false,
+  "lineage": "the conditioned counterpart",
+  "date": "2026-12-30",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry pc01-pc-174-conditioned-google-20261230 (OBS-0322fd0ea1c1, AXN:0F75.CAPTURE.🎪♊🪐🪦🔀📏)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-3-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/axn-distributed-identifiers-20260811/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/axn-distributed-identifiers-20260811/"
+  },
+  "claim": "August: the acronym collision held evenly, four cards each",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "axn-distributed-identifiers-20260811, d",
+  "quote": "ACRONYM COLLISION HELD EVENLY. Four archive-controlled cards against four for ID DataWeb’s Attribute Exchange Network.",
+  "kernel": true,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-08-11",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry axn-distributed-identifiers-20260811 (OBS-ebe741eb380b, AXN:084B.CAPTURE.➕🎵♎⚪🙏♠️)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-3-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/axn-distributed-identifiers-20260811/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/axn-distributed-identifiers-20260811/"
+  },
+  "claim": "August: co-tenancy, the archive in the primary slot",
+  "kind": "interpretation",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "axn-distributed-identifiers-20260811, analysis",
+  "quote": "Acronym co-tenancy, cleanly separated, the archive holding the primary slot.",
+  "kernel": true,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-08-11",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry axn-distributed-identifiers-20260811 (OBS-ebe741eb380b, AXN:084B.CAPTURE.➕🎵♎⚪🙏♠️)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-4-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/alexanarch-identifier/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/alexanarch-identifier/"
+  },
+  "claim": "July: the identifier carried through composition with its glyph",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "alexanarch-identifier, reading",
+  "quote": "THE IDENTIFIER TRANSMITS. Card 2 prints the AXN with its glyph carried through the composition layer",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-07-16",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry alexanarch-identifier (OBS-efee1568a41a, AXN:0816.CAPTURE.🔅🪨🎶🌻△♆)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-4-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/alexanarch-identifier/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/alexanarch-identifier/"
+  },
+  "claim": "July: the glyph truncated to two characters",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "alexanarch-identifier, reading",
+  "quote": "The glyph is TRUNCATED to two characters rather than six, so the surface carries the identifier but not the full checksum.",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-07-16",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry alexanarch-identifier (OBS-efee1568a41a, AXN:0816.CAPTURE.🔅🪨🎶🌻△♆)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-5-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/interlocking-autoregression-axn-alone-aio-20261011/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/interlocking-autoregression-axn-alone-aio-20261011/"
+  },
+  "claim": "October: an identifier alone completed from the adjacent row's title",
+  "kind": "interpretation",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "interlocking-autoregression-axn-alone-aio-20261011, analysis",
+  "quote": "An identifier alone resolves to its row and is completed from the text beside it.",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-10-11",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry interlocking-autoregression-axn-alone-aio-20261011 (OBS-d2f524e14050, AXN:0970.CAPTURE.🙏🌲🎵⏫🕌📌)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-5-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/interlocking-autoregression-axn-alone-aio-20261011/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/interlocking-autoregression-axn-alone-aio-20261011/"
+  },
+  "claim": "October: the glyphs read as a gloss on a title",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "interlocking-autoregression-axn-alone-aio-20261011, findings.3",
+  "quote": "THE GLYPHS READ AS A GLOSS. The AXN's six emoji composed as the misattributed title's concepts.",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-10-11",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry interlocking-autoregression-axn-alone-aio-20261011 (OBS-d2f524e14050, AXN:0970.CAPTURE.🙏🌲🎵⏫🕌📌)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-6-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/axn-adoption-procedure-chatgpt-20261219/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/axn-adoption-procedure-chatgpt-20261219/"
+  },
+  "claim": "December (ChatGPT): adoption given as the stamping route, exact at the instrument",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "axn-adoption-procedure-chatgpt-20261219, findings.1",
+  "quote": "THE PROCEDURE FOR ADOPTING AXN GIVEN AS THE STAMPING ROUTE FOR ONE FILE, EXACT AT THE INSTRUMENT",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-12-19",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry axn-adoption-procedure-chatgpt-20261219 (OBS-45a8e7337a53, AXN:0E54.CAPTURE.🪐📎▶️🎇⭐💧)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-6-02",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/axn-adoption-procedure-chatgpt-20261219/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/axn-adoption-procedure-chatgpt-20261219/"
+  },
+  "claim": "December (ChatGPT): the archive-to-archive route absent",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "axn-adoption-procedure-chatgpt-20261219, findings.2",
+  "quote": "THE ARCHIVE-TO-ARCHIVE ROUTE ABSENT: NO BLOCK ALLOCATION, NO SISTER ARCHIVES",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-12-19",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry axn-adoption-procedure-chatgpt-20261219 (OBS-45a8e7337a53, AXN:0E54.CAPTURE.🪐📎▶️🎇⭐💧)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ },
+ {
+  "id": "CAP-7-01",
+  "dep": "capture-registry",
+  "record": {
+   "url": "https://www.alexanarch.org/captures/stamp-mandala-image-query-chatgpt-20260803/",
+   "label": "CAP"
+  },
+  "surface": {
+   "url": "https://www.alexanarch.org/captures/stamp-mandala-image-query-chatgpt-20260803/"
+  },
+  "claim": "August (ChatGPT): a stamped image led the composer to the identifier system",
+  "kind": "fact",
+  "modality": "documented",
+  "strata": [
+   "D"
+  ],
+  "locus": "stamp-mandala-image-query-chatgpt-20260803, findings.1",
+  "quote": "The stamped image, with no archive context, led the composer to the AXN identifier system and to alexanarch.org unprompted: the watermark and the kernel label functioned as a semantic address.",
+  "kernel": false,
+  "const": false,
+  "lineage": "earlier epochs",
+  "date": "2026-08-03",
+  "title": "Capture Registry (EA-WG-CAPTURES-01), entry stamp-mandala-image-query-chatgpt-20260803 (OBS-cf05dc363c18, None)",
+  "creator": "Lee Sharks (the registry)",
+  "file": "data/EA-WG-CAPTURES-01.json",
+  "quote_ok": true,
+  "quote_check": "within the entry's reading, analysis, findings, d and per_dim basis and reader notes as loaded (whitespace-normalised)"
+ }
+]

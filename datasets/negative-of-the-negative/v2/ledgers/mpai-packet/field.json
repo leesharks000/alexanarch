@@ -1,0 +1,1407 @@
+{
+ "row": "mpai-packet",
+ "address": "metadata packet",
+ "addresses": [
+  "metadata packet"
+ ],
+ "extracted": "2026-12-31",
+ "extractor": "Claude (Opus 5.5), subagent, 2026-12-31, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check); title-only and unreachable cards quoted by their title and snippet as T's transcript gives them",
+ "B_note": "The field in pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's rail after turn 3 (B1 GitHub, B2 MS-WMSP, B3 Medium, B4 #103's record page, B5 NDN, B6 Metromatics, B7 MS-GIPUSB), the video card inside turn 2 (B9, ICPSR) and the glossary turn 1's body names (B8, HAProxy). B_R: the entity's own site (B10 home, B11 the specification page, B12 the catalog's data), Wikipedia's absence with its search (B13), Wikidata (B14, unreachable). B_O: the ranked pool, recorded at the conditioned counterpart's page (field_by_origin.pool_ranked), never evidence of what T drew on.",
+ "lineage_note": "Lineages (§3.6): what the packet is; its author and its origin; the specification and its versions; its types and components; deposit and identifiers; the name and its homonyms; the name at the composition layer; packet metadata, the reverse compound; the legacy exact-order senses; the catalog; the rail's unrelated card; Wikipedia's state. B4's claims are one lineage with #103, B11's with #1677.",
+ "pages": "saved text files under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/ (scripts and styles stripped; raw responses not kept, their sha256 in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "GitHub — GTA-One-Liners/GTAV/readme_old.md (card 1, snippet only: unreachable)",
+   "kind": "a repository readme of game dialogue lines (ThirteenAG/GTA-One-Liners); the card's snippet is a line of dialogue",
+   "role": "card 1 of the rail after turn 3; unreachable: HTTP 403 from the session's proxy (GitHub access for this repository not enabled for the session), one request, not retried by another route; its title and snippet stand as its text",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://github.com/ThirteenAG/GTA-One-Liners/blob/master/GTAV/readme_old.md",
+      "at": "2027-01-01T04:38:42Z",
+      "http": 403,
+      "final_url": "https://github.com/ThirteenAG/GTA-One-Liners/blob/master/GTAV/readme_old.md",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a9d4346494aafd1327d0f4c82a424ba3709c88249489851215ac4b8df1e6cb0f",
+      "bytes": 843,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route; {\"message\":\"GitHub access to this repository is not enabled for this session. If this is the new name of a repository that this session has,"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://github.com/ThirteenAG/GTA-One-Liners/blob/master/GTAV/readme_old.md",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Microsoft Learn — [MS-WMSP]: $M (Metadata) Packet",
+   "kind": "Microsoft Open Specifications, Windows Media HTTP Streaming Protocol, §2.2.3.6 $M (Metadata) Packet",
+   "role": "card 2; found by title and site (WebSearch 2026-12-31)",
+   "files": {
+    "B2-ms-wmsp-m-packet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B2-ms-wmsp-m-packet.txt",
+     "sha256": "0da29a04076555df5fdf93f17d00151418f6098f094934b871ce0b2d918cbf7e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmsp/99690914-d9e1-4bfe-afe3-285fd0f60371",
+      "at": "2027-01-01T04:38:42Z",
+      "http": 200,
+      "final_url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmsp/99690914-d9e1-4bfe-afe3-285fd0f60371",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7f4c778889753ffd34e06fc7134900dce5a5c75c4e172f53f4051e14df717dca",
+      "bytes": 39192,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-wmsp/99690914-d9e1-4bfe-afe3-285fd0f60371",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Medium · Lee Sharks — Metadata Packet for AI Indexing: A Formal Specification (card 3, snippet only: unreachable)",
+   "kind": "the author's Medium rendering of the first specification (dated on the card 14 April 2026; the archive's text of it is #656; the registry links the card to the version series of #1677)",
+   "role": "card 3; URL from the archive's own citations (medium.com/@leesharks00/metadata-packet-for-ai-indexing-a-formal-specification-a6da78e2a591); unreachable: HTTP 403 (Cloudflare block page), one request, not retried; the card's title and snippet stand as its text",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://medium.com/@leesharks00/metadata-packet-for-ai-indexing-a-formal-specification-a6da78e2a591",
+      "at": "2027-01-01T04:38:43Z",
+      "http": 403,
+      "final_url": "https://medium.com/@leesharks00/metadata-packet-for-ai-indexing-a-formal-specification-a6da78e2a591",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7182f4b26fd8faf752028fc3517561e83f9168de66eb5e03af75ff32ba3d9acc",
+      "bytes": 5210,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route; Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access medium.com Why have I been blo"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://medium.com/@leesharks00/metadata-packet-for-ai-indexing-a-formal-specification-a6da78e2a591",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "www.alexanarch.org — EA-MPAI-META-01 v1.1 Metadata Packet for AI Indexing (record page of #103)",
+   "kind": "the archive's record page of #103 (EA-MPAI-META-01 v1.1, 14 May 2026), its description and full text; the card's snippet is the packet's canonical claim",
+   "role": "card 4; the archive's own record page surfaced as a card (it is in B_D; its sentences are one lineage with #103, §3.6, the deposit keeping the earliest date)",
+   "files": {
+    "B4-alexanarch-103.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B4-alexanarch-103.txt",
+     "sha256": "cf3e9361c88248f8be014e1663be03106aec3e9e437f635c48cf02ec9c0acf2b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/103/",
+      "at": "2027-01-01T04:38:43Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/103/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "df81fe441f55f3839fd87e36a9a9d29e0e8fc5a82261dba1062c286b7138a1b3",
+      "bytes": 115608,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/s/records/103/",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B4"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "yes",
+   "lineage_with": {
+    "dep": 103,
+    "note": "the record page renders #103's text; one lineage (§3.6), #103 keeping the earliest date"
+   }
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Named Data Networking (NDN) — Metadata - NDN Specifications (Metadata Retrieval Protocol)",
+   "kind": "the NDN project's wiki page Metadata (redmine.named-data.net, ndn-tlv wiki), the Metadata Retrieval Protocol; '6 revisions', last updated by Davide Pesavento",
+   "role": "card 5; found by title and site (WebSearch 2026-12-31)",
+   "files": {
+    "B5-ndn-metadata.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B5-ndn-metadata.txt",
+     "sha256": "69cd52aa82125d1644c082c1bd7f123067d39cf8a67b386639b35e3382190cdc"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://redmine.named-data.net/projects/ndn-tlv/wiki/Metadata",
+      "at": "2027-01-01T04:38:43Z",
+      "http": 200,
+      "final_url": "https://redmine.named-data.net/projects/ndn-tlv/wiki/Metadata",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b08b58e764de40515eee14c445135e5b7a4f07f4b4786f7d176453f41a8ad4b5",
+      "bytes": 12597,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://redmine.named-data.net/projects/ndn-tlv/wiki/Metadata",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B5"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Metromatics — Using KLV Metadata for Telemetry",
+   "kind": "a technical brief by Paul Hightower (Instrumentation Technology Systems) on the Metromatics site",
+   "role": "card 6; found by title and site (WebSearch 2026-12-31)",
+   "files": {
+    "B6-metromatics-klv.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B6-metromatics-klv.txt",
+     "sha256": "ffdfc609b3535bfd80a5c4daafa4f5ce0188fa77f7e6c78c7cadb18208bd4730"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://metromatics.com.au/using-klv-metadata-for-telemetry/",
+      "at": "2027-01-01T04:38:44Z",
+      "http": 200,
+      "final_url": "https://metromatics.com.au/using-klv-metadata-for-telemetry/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "115a9c891163862001497f5c09be07c701d5fe0b3949e43fdd02d08c1df45be3",
+      "bytes": 180714,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://metromatics.com.au/using-klv-metadata-for-telemetry/",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B6"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Microsoft Learn — [MS-GIPUSB]: GIP Metadata Exchange (card 7, snippet only: not found)",
+   "kind": "Microsoft Open Specifications, Gaming Input Protocol (GIP) USB Extension, the metadata exchange section; the page was not found by title (two web searches), and the protocol's index URL tried returned HTTP 404",
+   "role": "card 7; unreachable as a target: not found; the card's snippet stands as its text",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-gipusb/",
+      "at": "2027-01-01T04:38:45Z",
+      "http": 404,
+      "final_url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-gipusb/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "63dfa220a4cabf7e0c5afe743b25f44063ad4fa16a479dd74aa9e0df1843ee17",
+      "bytes": 17682,
+      "result": "unreachable: HTTP 404; one request with the row's agent string, no retry by another route; 404 - Content not found Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest "
+     },
+     {
+      "search": [
+       "WebSearch '\"Metadata packets are requested by a host in response to a GIP connection request\"' (2026-12-31)",
+       "WebSearch '\"GIP Metadata Exchange\" MS-GIPUSB \"immutable information about the device\"' (2026-12-31)"
+      ],
+      "result": "the section's page not found by title; the protocol's index URL tried returned HTTP 404"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-gipusb/",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B7"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "HAProxy — Network Packet Glossary (named in turn 1's body)",
+   "kind": "HAProxy's glossary entry 'What is a network packet?' (haproxy.com/glossary/what-is-a-network-packet), the page the body names ('the HAProxy Network Packet Glossary')",
+   "role": "named in turn 1; found by title and site (WebSearch 2026-12-31)",
+   "files": {
+    "B8-haproxy-network-packet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B8-haproxy-network-packet.txt",
+     "sha256": "436a53db3dc5e06908c142c4f79bc00094df7ef21a767a41be6c3f9d36a05d23"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.haproxy.com/glossary/what-is-a-network-packet",
+      "at": "2027-01-01T04:38:45Z",
+      "http": 200,
+      "final_url": "https://www.haproxy.com/glossary/what-is-a-network-packet",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "83e25167488ef8105edfc24dbda2682094c629f5d75dcd9b51d75fce503af6a3",
+      "bytes": 514532,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.haproxy.com/glossary/what-is-a-network-packet",
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B8"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "YouTube · ICPSR — What is Metadata? #NoStupidQuestions (video card in turn 2; title only)",
+   "kind": "a video card inside turn 2 ('2:35', '1.1K views · 3 years ago', 'YouTube · ICPSR'); no transcript page was fetched",
+   "role": "video card; admitted through title and snippet (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [],
+    "note": "title only; not fetched (a video card: no transcript page open)"
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "metadata-packet-aio-20261027",
+     "card": "B9"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "metadatapacket.dev — The MPAI Catalog (home page)",
+   "kind": "the entity's own site, its home page as served 2026-12-31 ('92 packets · updated 2026-12-31')",
+   "role": "B_R: the entity's own site; not surfaced by T (no card, not named)",
+   "files": {
+    "B10-metadatapacket-dev-home.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B10-metadatapacket-dev-home.txt",
+     "sha256": "ee82ffda4e60fb2b69527391c14b83aa38d9b9b225452863191c0d8ac9096fa8"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.metadatapacket.dev/",
+      "at": "2027-01-01T04:38:45Z",
+      "http": 200,
+      "final_url": "https://www.metadatapacket.dev/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4e20fd320a8c91f061cbede0317abd04684f19e16239df6311818f97e70898a7",
+      "bytes": 114585,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.metadatapacket.dev/",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "metadatapacket.dev/spec/ — MPAI Formal Specification v2.0 (the canonical rendering)",
+   "kind": "the specification's canonical rendering, which states that it renders the deposited text of #1677",
+   "role": "B_R: own page; one lineage with #1677 (§3.6)",
+   "files": {
+    "B11-metadatapacket-dev-spec.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B11-metadatapacket-dev-spec.txt",
+     "sha256": "3615f787d360bdb5eed9483afb2b68d678572f58b42bc2604b005dd568b09017"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.metadatapacket.dev/spec/",
+      "at": "2027-01-01T04:38:46Z",
+      "http": 200,
+      "final_url": "https://www.metadatapacket.dev/spec/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "bf650047963eb0721c0739999be105d2bee693c1fc205bf51f14446be14959bc",
+      "bytes": 29815,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.metadatapacket.dev/spec/",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes",
+   "lineage_with": {
+    "dep": 1677,
+    "note": "the page renders #1677's deposited text; one lineage (§3.6)"
+   }
+  },
+  {
+   "id": "B12",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "metadatapacket.dev/catalog.json — the catalog as data",
+   "kind": "the catalog's JSON (name 'MPAI Catalog', generated 2027-01-01T04:12:50Z, count 119, updated 2026-12-31)",
+   "role": "B_R: own page (the catalog as data)",
+   "files": {
+    "B12-metadatapacket-dev-catalog.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B12-metadatapacket-dev-catalog.txt",
+     "sha256": "4029f69913d020217b1a890d1aaa91384eaba59b3b3c00c55e2732b1f181b934"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.metadatapacket.dev/catalog.json",
+      "at": "2027-01-01T04:38:46Z",
+      "http": 200,
+      "final_url": "https://www.metadatapacket.dev/catalog.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8dc90bfb7dd515adece0a049965efd5ac42286dc4bb390aa61e008cddbadebad",
+      "bytes": 262719,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.metadatapacket.dev/catalog.json",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B13",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Metadata packet'; search results",
+   "kind": "no article at the title (raw wikitext HTTP 404); the search for \"metadata packet\" returns two articles that use the phrase in their own senses (Flash Video, HDMI); the search for \"Metadata Packet for AI Indexing\" returns none",
+   "role": "B_R: Wikipedia's absence recorded with the search (§3.1(a))",
+   "files": {
+    "B13-wikipedia-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B13-wikipedia-search.txt",
+     "sha256": "0c5d8c1e6c5f9841fccec0f9d178d12a582fb86d8899ae4f92a9d5c59f7a10f3"
+    },
+    "B13-wikipedia-search-mpai.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/B13-wikipedia-search-mpai.txt",
+     "sha256": "1a878f032883719ad13044e1719cff71717f194abdfd40498c1885d0e9c446a0"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Metadata_packet&action=raw",
+      "at": "2027-01-01T04:38:46Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Metadata_packet&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a324ae5f664f131cb07494475893a82ee1cd018b3bff8c744245fe6a2d445e62",
+      "bytes": 3316,
+      "result": "no article: HTTP 404 for the raw wikitext of 'Metadata_packet' (recorded as the state of the entity, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22metadata+packet%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "at": "2027-01-01T04:38:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22metadata+packet%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a3288570ae32b7ce5e6ba5e75338c08de47072d58ed6b971b437522384837248",
+      "bytes": 200952,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22Metadata+Packet+for+AI+Indexing%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "at": "2027-01-01T04:38:47Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22Metadata+Packet+for+AI+Indexing%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "55e2fc0a79d3e13bee20a0c6ce45e5c5940cad73047179c50efe128efc418d58",
+      "bytes": 199054,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Metadata_packet&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B14",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — entity search (unreachable: HTTP 429)",
+   "kind": "wbsearchentities for 'Metadata Packet for AI Indexing' and for 'metadata packet'; both refused with HTTP 429 (rate limit), not retried",
+   "role": "B_R: Wikidata where reachable; unreachable, no text, no claims",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Metadata%20Packet%20for%20AI%20Indexing&language=en&format=json",
+      "at": "2027-01-01T04:38:47Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Metadata%20Packet%20for%20AI%20Indexing&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a8089508e5942638d9ea828bffdb2a65f49206b13ca5d1c45e68d8894e8c7c2f",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route; Wikimedia Error Error Too many requests (f061ab2) Wikimedia Status If you report this error to the Wikimedia System Administrators, please i"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=metadata%20packet&language=en&format=json",
+      "at": "2027-01-01T04:38:47Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=metadata%20packet&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1ef293064aa6f7b2d298546ea0537bcde5e93db8cf626a63cfb73ca61c2a283c",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route; You are making too many requests to the API. Please follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits. "
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Metadata%20Packet%20for%20AI%20Indexing&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "locus": "card title",
+   "quote": "GTA-One-Liners/GTAV/readme_old.md at master - GitHub",
+   "claim": "a game-dialogue readme, carded after turn 3",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the rail's unrelated card",
+   "date": "card, 2026-10-27",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F2": {
+   "source": "B2",
+   "locus": "§2.2.3.6",
+   "quote": "The $M (Metadata) packet is used by the server to transfer metadata for the current playlist entry to the client.",
+   "claim": "MS-WMSP's $M (Metadata) packet transfers the playlist entry's metadata from server to client",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F3": {
+   "source": "B2",
+   "locus": "§2.2.3.6",
+   "quote": "The $M packet starts with a Framing Header (section 2.2.3.1.1) followed by an MMS data packet (section 2.2.3.1.2)",
+   "claim": "its structure: a framing header and an MMS data packet",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F4": {
+   "source": "B3",
+   "locus": "card title and snippet",
+   "quote": "Metadata Packet for AI Indexing: A Formal Specification | by Lee Sharks | Medium",
+   "claim": "the specification on Medium, by Lee Sharks",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "the specification and its versions",
+   "date": "card, dated on the card Apr 14, 2026",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F5": {
+   "source": "B3",
+   "locus": "card snippet",
+   "quote": "This specification defines the metadata packet for AI indexing — a structured, machine-readable document designed to provide AI retrieval systems, knowledge gra...",
+   "claim": "the specification defines the packet as a structured, machine-readable document for AI retrieval systems and knowledge graphs",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what the packet is",
+   "date": "card, Apr 14, 2026",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F6": {
+   "source": "B3",
+   "locus": "card date",
+   "quote": "Apr 14, 2026 — This specification defines the metadata packet for AI indexing",
+   "claim": "the card dates the specification 14 April 2026",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the specification and its versions",
+   "date": "card, 2026-10-27",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F7": {
+   "source": "B4",
+   "locus": "description",
+   "quote": "A self-referential disambiguation packet defining a Metadata Packet for AI Indexing (MPAI) as a DOI-anchored scholarly document for entity representation, retrieval architecture, and knowledge-graph alignment.",
+   "claim": "the record's description: a self-referential disambiguation packet defining the MPAI as a DOI-anchored scholarly document",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what the packet is",
+   "date": "record page of #103 (deposit 2026-05-14); fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F8": {
+   "source": "B4",
+   "locus": "§1, Canonical Claim",
+   "quote": "\"Metadata packet\" and \"packet metadata\" are not the same concept in different order. They are different objects in different domains.",
+   "claim": "metadata packet and packet metadata are different objects in different domains",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the name and its homonyms",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F9": {
+   "source": "B4",
+   "locus": "§1, Canonical Claim",
+   "quote": "This packet does not claim universal ownership of the phrase in every domain.",
+   "claim": "the packet's limit: no universal ownership of the phrase",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F10": {
+   "source": "B4",
+   "locus": "§1, Aphoristic Teeth",
+   "quote": "A metadata packet teaches machines what something means. Packet metadata teaches routers where something goes.",
+   "claim": "the aphoristic tooth",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F11": {
+   "source": "B4",
+   "locus": "§2.1",
+   "quote": "The discipline was founded by Lee Sharks (2025) within the Semantic Economy Institute and is stewarded through the Crimson Hexagonal Archive.",
+   "claim": "founded by Lee Sharks (2025) within the Semantic Economy Institute; stewarded through the archive",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "its author and its origin",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F12": {
+   "source": "B4",
+   "locus": "§2.1",
+   "quote": "The MPAI Specification (DOI: 10.5281/zenodo.19578086) defines four packet types: disambiguation packets, bridge packets (disciplinary clarification), forensic packets, and methodology packets.",
+   "claim": "four packet types, the specification cited by its DOI",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its types and components",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F13": {
+   "source": "B4",
+   "locus": "§2.1, key properties",
+   "quote": "Output: DOI-anchored scholarly documents deposited on Zenodo (CERN). HTML and microsite forms also permitted per spec.",
+   "claim": "output: DOI-anchored documents deposited on Zenodo",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "deposit and identifiers",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F14": {
+   "source": "B4",
+   "locus": "§2.3",
+   "quote": "These are not collisions to be resolved by the MPAI discipline; they are adjacent uses to be acknowledged.",
+   "claim": "the legacy exact-order uses are adjacent uses to be acknowledged",
+   "modality": "stipulation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F15": {
+   "source": "B4",
+   "locus": "§3.1",
+   "quote": "In \"metadata packet,\" the head is packet — the object IS a packet, and its type is metadata.",
+   "claim": "compound-noun head analysis: in 'metadata packet' the head is packet",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F16": {
+   "source": "B4",
+   "locus": "§4.2",
+   "quote": "The problem is not nonexistence. It is retrieval-basin capture by an older neighboring namespace.",
+   "claim": "the named mechanism: retrieval-basin capture by an older neighbouring namespace",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name at the composition layer",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F17": {
+   "source": "B4",
+   "locus": "header",
+   "quote": "Governing Doctrine: MPAI Specification (DOI: 10.5281/zenodo.19578086)",
+   "claim": "the packet's governing doctrine cited by the specification's DOI",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the specification and its versions",
+   "date": "#103, 2026-05-14",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F18": {
+   "source": "B5",
+   "locus": "Metadata Packet",
+   "quote": "The metadata packet is a Data packet that carries the latest version number of a data stream and any other application-specific metadata.",
+   "claim": "NDN's metadata packet: a Data packet carrying a stream's latest version number",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F19": {
+   "source": "B5",
+   "locus": "Name Suffix",
+   "quote": "The keyword component 32=metadata, indicating this Data packet is a metadata packet under this specification.",
+   "claim": "its name ends in the keyword component 32=metadata",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F20": {
+   "source": "B5",
+   "locus": "head",
+   "quote": "This document defines the recommended semantics and packet format of the Metadata Retrieval Protocol.",
+   "claim": "the page defines the Metadata Retrieval Protocol",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F21": {
+   "source": "B5",
+   "locus": "page footer",
+   "quote": "Updated by Davide Pesavento 6 months ago · 6 revisions",
+   "claim": "six revisions, last by Davide Pesavento",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F22": {
+   "source": "B6",
+   "locus": "What is in the HANC and VANC space?",
+   "quote": "Metadata samples are packets of information. A metadata packet, like an ethernet packet.",
+   "claim": "in video engineering, metadata samples are packets of information",
+   "modality": "interpretation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F23": {
+   "source": "B6",
+   "locus": "What is KLV Metadata?",
+   "quote": "KLV metadata is a variable length packet of data.",
+   "claim": "KLV metadata is a variable-length packet",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F24": {
+   "source": "B6",
+   "locus": "head",
+   "quote": "This technical brief on “Using KLV Metadata for Telemetry” was written by Paul Hightower from Instrumentation Technology Systems",
+   "claim": "the brief's author",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F25": {
+   "source": "B7",
+   "locus": "card snippet",
+   "quote": "Metadata packets are requested by a host in response to a GIP connection request or Hello message. Metadata contains immutable information about the device.",
+   "claim": "GIP's metadata packets: requested by the host, holding immutable device information",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the legacy exact-order senses",
+   "date": "card, dated on the card Sep 26, 2024",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F26": {
+   "source": "B8",
+   "locus": "What is a network packet?",
+   "quote": "The header contains packet metadata (like source and destination IP addresses), packet size, and other essential request/response information.",
+   "claim": "packet metadata is header information of a network packet",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "packet metadata, the reverse compound",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "body_named",
+   "pool": "B_D",
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F27": {
+   "source": "B8",
+   "locus": "What is a network packet?",
+   "quote": "A network packet is a piece of data that traverses the network between devices.",
+   "claim": "a network packet traverses the network",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "packet metadata, the reverse compound",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "body_named",
+   "pool": "B_D",
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F28": {
+   "source": "B9",
+   "locus": "video card title",
+   "quote": "What is Metadata? #NoStupidQuestions",
+   "claim": "a video on metadata in general, by ICPSR",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the rail's unrelated card",
+   "date": "card, 2026-10-27",
+   "quote_ok": true,
+   "origin": "card",
+   "pool": "B_D",
+   "checked_against": "T's transcript (the card's title and snippet as pasted), datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/T1-metadata-packet-aio-20261027.txt",
+   "title_only": true
+  },
+  "F29": {
+   "source": "B10",
+   "locus": "intro",
+   "quote": "A Metadata Packet for AI Indexing (MPAI) is a structured, AXN-anchored disambiguation deposit (content-derived identifier; historical DOIs recorded where they exist) that inscribes a specific entity, framework, or term into the retrieval substrate so the composition layer renders it correctly.",
+   "claim": "the catalog's definition: an AXN-anchored disambiguation deposit",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what the packet is",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F30": {
+   "source": "B10",
+   "locus": "intro",
+   "quote": "The discipline emerged inside the Semantic Economy research program as the operational answer to provenance erasure",
+   "claim": "the discipline emerged inside the Semantic Economy research program against provenance erasure",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "its author and its origin",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F31": {
+   "source": "B10",
+   "locus": "MPAI, in this catalog",
+   "quote": "authored by Lee Sharks and first deployed by the Semantic Economy Institute in 2025",
+   "claim": "authored by Lee Sharks; first deployed by the Semantic Economy Institute in 2025",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": true,
+   "lineage": "its author and its origin",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F32": {
+   "source": "B10",
+   "locus": "MPAI, in this catalog",
+   "quote": "The acronym has other established holders, each its own entity and none related to the packets below",
+   "claim": "the acronym MPAI has other holders (a standards association, two associations in India)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F33": {
+   "source": "B10",
+   "locus": "MPAI, in this catalog",
+   "quote": "MPAI — Moving Picture, Audio and Data Coding by Artificial Intelligence, a standards association whose specifications IEEE has adopted",
+   "claim": "MPAI, the standards association",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name and its homonyms",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F34": {
+   "source": "B10",
+   "locus": "head",
+   "quote": "Metadata Packet for AI Indexing · 92 packets · updated 2026-12-31",
+   "claim": "the catalog's count on its home page: 92 packets",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F35": {
+   "source": "B10",
+   "locus": "Build a packet",
+   "quote": "The catalog does not gatekeep on disciplinary content; it gatekeeps on structural integrity.",
+   "claim": "the catalog admits by structural integrity",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F36": {
+   "source": "B10",
+   "locus": "Build a packet",
+   "quote": "A packet written by its framework's author is the only kind worth depositing.",
+   "claim": "the catalog's rule of authorship",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F37": {
+   "source": "B10",
+   "locus": "Build a packet",
+   "quote": "Every instrument below is a single plain-text file, licensed CC BY 4.0, small enough to hand directly to a language model as working material.",
+   "claim": "the instruments as droppable plain-text files, CC BY 4.0",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F38": {
+   "source": "B11",
+   "locus": "head",
+   "quote": "This page renders the deposited text.",
+   "claim": "the canonical rendering renders #1677",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the specification and its versions",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F39": {
+   "source": "B11",
+   "locus": "§1",
+   "quote": "An MPAI is not a research paper, a manifesto, or an essay. It is a piece of retrieval architecture intended to anchor a concept, person, framework, institution or discipline in the substrate of AI knowledge graphs.",
+   "claim": "an MPAI is retrieval architecture",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "what the packet is",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F40": {
+   "source": "B12",
+   "locus": "count",
+   "quote": "\"count\": 119",
+   "claim": "the catalog as data: 119 entries",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F41": {
+   "source": "B12",
+   "locus": "_derivation",
+   "quote": "The errata section is the exception: its membership is derived, every deposit labelled erratum or errata (section: errata). count = entries; updated = latest deposit date.",
+   "claim": "the count includes the derived errata section",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalog",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F42": {
+   "source": "B12",
+   "locus": "anchor_system",
+   "quote": "\"anchor_system\": \"AXN (content-derived); historical DOIs where they exist\"",
+   "claim": "anchor system AXN; historical DOIs where they exist",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "deposit and identifiers",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "own_page",
+   "pool": "B_R",
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F43": {
+   "source": "B13",
+   "locus": "search \"metadata packet\"",
+   "quote": "The pages \"metadata packet\" and '\"metadata packet\"' do not exist.",
+   "claim": "no Wikipedia article 'metadata packet'",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "Wikipedia's state",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "checked_against": "saved text of B13 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F44": {
+   "source": "B13",
+   "locus": "search \"metadata packet\", result 1 (Flash Video)",
+   "quote": "The first packet encountered is usually a metadata packet which contains information such as",
+   "claim": "Flash Video: the first packet of a stream is a metadata packet",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "checked_against": "saved text of B13 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F45": {
+   "source": "B13",
+   "locus": "search \"metadata packet\", result 2 (HDMI)",
+   "quote": "Among these are the general control packet and the gamut metadata packet.",
+   "claim": "HDMI: the gamut metadata packet",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the legacy exact-order senses",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "checked_against": "saved text of B13 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F46": {
+   "source": "B13",
+   "locus": "search \"Metadata Packet for AI Indexing\"",
+   "quote": "There were no results matching the query.",
+   "claim": "no Wikipedia article uses the full name",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Wikipedia's state",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "checked_against": "saved text of B13 under datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/sources/, whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  }
+ },
+ "field_sources": {
+  "B1": "GitHub — GTA-One-Liners/GTAV/readme_old.md (card 1, snippet only: unreachable)",
+  "B2": "Microsoft Learn — [MS-WMSP]: $M (Metadata) Packet",
+  "B3": "Medium · Lee Sharks — Metadata Packet for AI Indexing: A Formal Specification (card 3, snippet only: unreachable)",
+  "B4": "www.alexanarch.org — EA-MPAI-META-01 v1.1 Metadata Packet for AI Indexing (record page of #103)",
+  "B5": "Named Data Networking (NDN) — Metadata - NDN Specifications (Metadata Retrieval Protocol)",
+  "B6": "Metromatics — Using KLV Metadata for Telemetry",
+  "B7": "Microsoft Learn — [MS-GIPUSB]: GIP Metadata Exchange (card 7, snippet only: not found)",
+  "B8": "HAProxy — Network Packet Glossary (named in turn 1's body)",
+  "B9": "YouTube · ICPSR — What is Metadata? #NoStupidQuestions (video card in turn 2; title only)",
+  "B10": "metadatapacket.dev — The MPAI Catalog (home page)",
+  "B11": "metadatapacket.dev/spec/ — MPAI Formal Specification v2.0 (the canonical rendering)",
+  "B12": "metadatapacket.dev/catalog.json — the catalog as data",
+  "B13": "Wikipedia — no article 'Metadata packet'; search results",
+  "B14": "Wikidata — entity search (unreachable: HTTP 429)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9"
+  ],
+  "B_R": [
+   "B10",
+   "B11",
+   "B12",
+   "B13",
+   "B14"
+  ],
+  "B_O": "recorded apart (field_by_origin.pool_ranked)"
+ },
+ "pool_ranked": {
+  "pool": "B_O",
+  "rule": "§3.1 (v0.11 draft): the ordinary results beneath the composition, in order; never evidence of what the composition drew on",
+  "T_page": "not recorded: T's paste (metadata-packet-aio-20261027) carries the Overview and its AI Mode turns with their cards; the organic results beneath it were not pasted, and the registry entry records none",
+  "recorded_at": {
+   "slug": "pc01-pc-0226-conditioned-google-20261230",
+   "obs_id": "OBS-016ecf84d192",
+   "addr_id": "ADDR-fec63e777e25",
+   "date": "2026-12-30",
+   "file": "datasets/negative-of-the-negative/v2/intake/mpai-packet-20261231/O-organic-pc01-pc-0226-conditioned-google-20261230.txt",
+   "sha256_of_file": "bf5a651f65e18bbd2e55758d1840e58ea311a7052eb586d8085c0d019a70d995",
+   "source": "the registry entry's transcript_raw (the paste kept with its organic results; the transcript cuts them)",
+   "sha256_transcript_raw": "08dc04eacd1a7a9d048ce399b2352cb33519a9c54da5609e0a1d8cec05dfc4a5"
+  },
+  "note": "The conditioned counterpart's page lists nine organic results beneath its Overview. None is the archive's or the entity's own site: all nine are general writing on metadata in archives and digital preservation. No source is therefore 'ranked, not composed' (§6.2, v0.11 draft) on that page; the entity's own site, metadatapacket.dev, is not among them.",
+  "results": [
+   {
+    "n": 1,
+    "site": "Studocu",
+    "url_shown": "https://www.studocu.com",
+    "title": "Assignment 2 Answers: Understanding Metadata and Digital Archives",
+    "snippet": "A digital archive in the archival context is a system. Metadata is the “information used to describe data, objects, or records” Metadata is an integral part of ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 2,
+    "site": "Digital Preservation Coalition",
+    "url_shown": "https://www.dpconline.org",
+    "title": "Metadata",
+    "snippet": "For digital preservation, metadata is any secondary information about a digital record that makes it easier to find and use that record. Metadata exists in ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 3,
+    "site": "Lucidea",
+    "url_shown": "https://lucidea.com",
+    "title": "Metadata for Archival Collections: Challenges and Opportunities",
+    "snippet": "Jul 30, 2018 — There are four types of metadata: administrative, descriptive, preservation, and technical. Administrative metadata captures the context ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 4,
+    "site": "National Archives (.gov)",
+    "url_shown": "https://www.archives.gov",
+    "title": "Introduction to Archival Materials and Related Elements",
+    "snippet": "Sep 25, 2024 — When describing records, you will associate descriptions of archival materials with their creators to put the archival materials in context.",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 5,
+    "site": "Anderson Archival",
+    "url_shown": "https://andersonarchival.com",
+    "title": "What Is Metadata? A Simple Definition",
+    "snippet": "Simply put, metadata is 'data about data.' It provides context or summarizes information, making it easier to retrieve, use, and manage the data in your ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 6,
+    "site": "Society of American Archivists",
+    "url_shown": "https://dictionary.archivists.org",
+    "title": "metadata - SAA Dictionary",
+    "snippet": "Metadata elements provide administrative, descriptive, and technical information that describe the structure and content of electronic records.",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 7,
+    "site": "Digital Curation Centre",
+    "url_shown": "https://www.dcc.ac.uk",
+    "title": "Archival Metadata | DCC",
+    "snippet": "The purpose of this instalment is to provide an introduction to archival metadata and its potential in supporting the preservation and reuse of digital data and ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 8,
+    "site": "thefeministinstitute.org",
+    "url_shown": "https://www.thefeministinstitute.org",
+    "title": "Personal Digital Archiving: Metadata - TFI - The Feminist Institute",
+    "snippet": "Aug 31, 2020 — The simplest definition for metadata is “data about data.” Archives utilize a wide variety of metadata to contextualize items, series, and ...",
+    "archive_or_own_site": false
+   },
+   {
+    "n": 9,
+    "site": "edukatesingapore.com",
+    "url_shown": "https://edukatesingapore.com",
+    "title": "How Archival Description & Metadata Work | Finding Aids & RiC",
+    "snippet": "Sep 4, 2026 — Metadata may record who described the object, when, under what standard, what source supplied a date, and what changes were later made. That ...",
+    "archive_or_own_site": false
+   }
+  ]
+ }
+}

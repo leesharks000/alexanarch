@@ -1,0 +1,322 @@
+{
+ "B1": {
+  "url": "https://www.alexanarch.org/papers/AXN-013F.pdf",
+  "at": "2027-01-01T04:37:16Z",
+  "http": 200,
+  "final_url": "https://www.alexanarch.org/papers/AXN-013F.pdf",
+  "content_type": "application/pdf",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B1.raw.pdf": "68fc442b5086f0d5c62606febe946f67fe15404aec51fd76c6d6be552135ccca",
+   "B1.txt": "04da0fce32212104d74d64a99420f676b391e6aca9d677c4d376d236e9a77b51"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 120525,
+  "raw_sha256": "68fc442b5086f0d5c62606febe946f67fe15404aec51fd76c6d6be552135ccca",
+  "text_bytes": 61645
+ },
+ "B5": {
+  "url": "https://digitaltonto.com/2012/the-semantic-economy/",
+  "at": "2027-01-01T04:37:17Z",
+  "http": 200,
+  "final_url": "https://www.digitaltonto.com/2012/the-semantic-economy/",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B5.raw.html": "b2af84e13236b49e60d57722853dba499977739174faa6dc1bc43513bcac1d7f",
+   "B5.txt": "c73d1f8a793bcbf002f850817346dd5e846401a6e487967d626635e7fcc6b513"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 124894,
+  "raw_sha256": "b2af84e13236b49e60d57722853dba499977739174faa6dc1bc43513bcac1d7f",
+  "text_bytes": 14194
+ },
+ "B7-archive": {
+  "url": "https://unvarnishedgrady.substack.com/api/v1/archive?sort=new&limit=50",
+  "at": "2027-01-01T04:37:19Z",
+  "http": 400,
+  "final_url": "https://unvarnishedgrady.substack.com/api/v1/archive?sort=new&limit=50",
+  "content_type": "application/json; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B7-archive.raw.json": "5401cf9a74625afcc1a4c081f820d69ca60309e7e7304aac457cec124b48ed91"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 82,
+  "raw_sha256": "5401cf9a74625afcc1a4c081f820d69ca60309e7e7304aac457cec124b48ed91",
+  "body_head": "{\"errors\":[{\"location\":\"query\",\"param\":\"limit\",\"value\":50,\"msg\":\"Invalid value\"}]}"
+ },
+ "W-raw": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Semantic_economy&action=raw",
+  "at": "2027-01-01T04:37:19Z",
+  "http": 404,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Semantic_economy&action=raw",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "W-raw.raw.html": "04a23f1dda3d89399cdc1817b4d7b5576a098273aa23846ce09e115371914f66"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 3316,
+  "raw_sha256": "04a23f1dda3d89399cdc1817b4d7b5576a098273aa23846ce09e115371914f66",
+  "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2053 cp2053, Varnish XID 1030328696\nUpstream caches: cp2053 int\nError: 404, Not Found at Fri, 01 Jan 2027 04:37:19 GMT\nSensitive cl"
+ },
+ "W-search": {
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22semantic%20economy%22&format=json&srlimit=20",
+  "at": "2027-01-01T04:37:19Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22semantic%20economy%22&format=json&srlimit=20",
+  "content_type": "application/json; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "W-search.raw.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+   "W-search.txt": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 71,
+  "raw_sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "text_bytes": 71
+ },
+ "WD-search": {
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=semantic%20economy&language=en&format=json&limit=20",
+  "at": "2027-01-01T04:37:20Z",
+  "http": 429,
+  "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=semantic%20economy&language=en&format=json&limit=20",
+  "content_type": "text/plain",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "WD-search.raw.html": "0d40026dd542d9b52773eb97c6210125b06947d91653bbffa19440769a55b542"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 274,
+  "raw_sha256": "0d40026dd542d9b52773eb97c6210125b06947d91653bbffa19440769a55b542",
+  "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: d96f2091-3d1f-4a71-9d85-dd4baa74dc77"
+ },
+ "R1-home": {
+  "url": "https://www.semanticeconomy.org/",
+  "at": "2027-01-01T04:37:17Z",
+  "http": 200,
+  "final_url": "https://www.semanticeconomy.org/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R1-home.raw.html": "8590bdb5c38ab0377cbd9669126c69dbf84a7640dec2795a5e2577e9be353ecb",
+   "R1-home.txt": "bcec902ce0f7e670e2d2aa9ef251cf48a3b5b738c118cf712b7bcb17e8773293"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 61638,
+  "raw_sha256": "8590bdb5c38ab0377cbd9669126c69dbf84a7640dec2795a5e2577e9be353ecb",
+  "text_bytes": 7023
+ },
+ "B2": {
+  "url": "https://www.semanticeconomy.org/disambiguation",
+  "at": "2027-01-01T04:37:44Z",
+  "http": 200,
+  "final_url": "https://www.semanticeconomy.org/disambiguation",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B2.raw.html": "90b5dbcff1d196e7aa849ec08f8c13e91d5c95a309a7ec75cc4a592c442e8827",
+   "B2.txt": "76c74174eccf14a92714d4ffe905ce07ae4f9b190912ceca280b40a9f2beeb92"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 14465,
+  "raw_sha256": "90b5dbcff1d196e7aa849ec08f8c13e91d5c95a309a7ec75cc4a592c442e8827",
+  "text_bytes": 4135
+ },
+ "R2-framework": {
+  "url": "https://www.semanticeconomy.org/semantic-economy-framework",
+  "at": "2027-01-01T04:37:44Z",
+  "http": 200,
+  "final_url": "https://www.semanticeconomy.org/semantic-economy-framework",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R2-framework.raw.html": "77eec0818e075221d1bade4ffca26fa2ba324edf7e5ae40a1443ece16b939c62",
+   "R2-framework.txt": "b8792e79e940310e0dc9111379f282cacc0b936ec16c983c253ae3b2469e7aa7"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 19765,
+  "raw_sha256": "77eec0818e075221d1bade4ffca26fa2ba324edf7e5ae40a1443ece16b939c62",
+  "text_bytes": 6775
+ },
+ "R3-library": {
+  "url": "https://www.semanticeconomy.org/library",
+  "at": "2027-01-01T04:37:45Z",
+  "http": 200,
+  "final_url": "https://www.semanticeconomy.org/library",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R3-library.raw.html": "adb0fe08ef641e4acbc0c90e2f529ec001460dacdef5527a30aa869aa0a85dbc",
+   "R3-library.txt": "c5f88006149c97a0e7a3c82cd40af02914b6795a3e99301ab273f9ed6885b390"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 41316,
+  "raw_sha256": "adb0fe08ef641e4acbc0c90e2f529ec001460dacdef5527a30aa869aa0a85dbc",
+  "text_bytes": 7876
+ },
+ "R4-position": {
+  "url": "https://www.semanticeconomy.org/position",
+  "at": "2027-01-01T04:37:45Z",
+  "http": 200,
+  "final_url": "https://www.semanticeconomy.org/position",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R4-position.raw.html": "da06c1035f47c01c008d133b06da7a3d01c080a55faaf4bac482aac9f68fb193",
+   "R4-position.txt": "fe2585cb49cb99d7bef580903f3a31817679527260f21031e8656146f80a88b5"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 28479,
+  "raw_sha256": "da06c1035f47c01c008d133b06da7a3d01c080a55faaf4bac482aac9f68fb193",
+  "text_bytes": 1562
+ },
+ "B7-archivepage": {
+  "url": "https://unvarnishedgrady.substack.com/archive",
+  "at": "2027-01-01T04:37:46Z",
+  "http": 200,
+  "final_url": "https://unvarnishedgrady.substack.com/archive",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B7-archivepage.raw.html": "32e8fef9ebfe2eda8520c0648d37a9d166a4fe3bdc16bcd88d1a480d617a4553",
+   "B7-archivepage.txt": "6a0917760c44edd086fabc0f210639ee2979318e586834b7fccda9b1c83dc2b1"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 249198,
+  "raw_sha256": "32e8fef9ebfe2eda8520c0648d37a9d166a4fe3bdc16bcd88d1a480d617a4553",
+  "text_bytes": 3068
+ },
+ "R5-blog-sigil-faq": {
+  "url": "https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html",
+  "at": "2027-01-01T04:37:46Z",
+  "http": 200,
+  "final_url": "https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R5-blog-sigil-faq.raw.html": "a4bd6d89ecdac6cc06af434e56972b7aedb934a911743724ec4ffa27f1dd6545",
+   "R5-blog-sigil-faq.txt": "c38b653996ccff58bd9dcb423c3790349058884589198f0aaf9295398f8262b5"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 226295,
+  "raw_sha256": "a4bd6d89ecdac6cc06af434e56972b7aedb934a911743724ec4ffa27f1dd6545",
+  "text_bytes": 16767
+ },
+ "B7": {
+  "url": "https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of",
+  "at": "2027-01-01T04:37:59Z",
+  "http": 200,
+  "final_url": "https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B7.raw.html": "4a92cb32a5b586ecee0460dcb0985b2e7fae4f857a57b5ef10c5da20d2430491",
+   "B7.txt": "234b7b25ca92afb11c5f96987d8471d7e6d84b69d5017908bac3c16d71d55194"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 202089,
+  "raw_sha256": "4a92cb32a5b586ecee0460dcb0985b2e7fae4f857a57b5ef10c5da20d2430491",
+  "text_bytes": 13415
+ },
+ "R6-room": {
+  "url": "https://www.crimsonhexagonal.org/rooms/semantic-economy",
+  "at": "2027-01-01T04:37:45Z",
+  "http": 200,
+  "final_url": "https://www.crimsonhexagonal.org/rooms/semantic-economy",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R6-room.raw.html": "3b03e8dbabe6904f9cfaa9728f8b3d45bd9216f59cbd5bda0e9fded0183d1744",
+   "R6-room.txt": "692391472a6b648bbc71cc6b9893ce1e104666d5ff199ae08acd20ad19b979af"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 440944,
+  "raw_sha256": "3b03e8dbabe6904f9cfaa9728f8b3d45bd9216f59cbd5bda0e9fded0183d1744",
+  "text_bytes": 319513
+ },
+ "B8": {
+  "url": "https://www.crimsonhexagonal.org/works/005e",
+  "at": "2027-01-01T04:38:12Z",
+  "http": 200,
+  "final_url": "https://www.crimsonhexagonal.org/works/005e",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B8.raw.html": "ce5a476512f67758648bdc9b11cdbe49c7f971825c48d872e8be967219382b78",
+   "B8.txt": "b8c6d133056a0a6c8b2819b01dfe705ab88f623c45ca8dc10623df020735f5c9"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 25865,
+  "raw_sha256": "ce5a476512f67758648bdc9b11cdbe49c7f971825c48d872e8be967219382b78",
+  "text_bytes": 15583
+ },
+ "B6-sitemap": {
+  "url": "https://itstysonchen.me/sitemap.xml",
+  "at": "2027-01-01T04:38:21Z",
+  "http": 200,
+  "final_url": "https://itstysonchen.me/sitemap.xml",
+  "content_type": "application/xml",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B6-sitemap.raw.html": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3",
+   "B6-sitemap.txt": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 36516,
+  "raw_sha256": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3",
+  "text_bytes": 36516
+ },
+ "B6-home": {
+  "url": "https://itstysonchen.me/",
+  "at": "2027-01-01T04:37:18Z",
+  "http": 200,
+  "final_url": "https://itstysonchen.me/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B6-home.raw.html": "efe86efa4d1182cb0d25008c9079476f94647ac3960ebbdf33879fafbb220143",
+   "B6-home.txt": "a6de163985935cb1966ce50dccf037b9d844d84aa45b9f8944fad1a06a1e8d96"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 12238,
+  "raw_sha256": "efe86efa4d1182cb0d25008c9079476f94647ac3960ebbdf33879fafbb220143",
+  "text_bytes": 1477
+ },
+ "B6": {
+  "url": "https://itstysonchen.me/research/fields/domains/semantic-economy/",
+  "at": "2027-01-01T04:38:31Z",
+  "http": 200,
+  "final_url": "https://itstysonchen.me/research/fields/domains/semantic-economy/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B6.raw.html": "4afea5588282a4479e1332b4ee3f7766b7f805e40d3fb795ba792cc9531e11a0",
+   "B6.txt": "10f11f16f0b482fae35a9d4c6dca2ae0aa80d28186aead5e542229ecf4467d11"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 12825,
+  "raw_sha256": "4afea5588282a4479e1332b4ee3f7766b7f805e40d3fb795ba792cc9531e11a0",
+  "text_bytes": 2729
+ }
+}

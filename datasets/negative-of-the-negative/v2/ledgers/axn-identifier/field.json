@@ -1,0 +1,1285 @@
+{
+ "row": "axn-identifier",
+ "address": "Characterize the concept of the concept AXN.",
+ "addresses": [
+  "Characterize the concept of the concept AXN."
+ ],
+ "extracted": "2026-12-31",
+ "extractor": "Claude (Opus 5.5), subagent, 2026-12-31, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check)",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "B_R": [
+   "B5",
+   "B6",
+   "B7",
+   "B8"
+  ],
+  "B_O": "field_by_origin.pool_ranked (nine organic results and a People-also-ask card; no source of the archive or the entity's own sites among them)"
+ },
+ "B_note": "The field in two pools and a ranked pool (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's four chips, two on the registry's cite_list (Wikipedia '+1', Wikipedia '+2', both unresolved) and two shown in the cleaned transcript and absent from the cite_list (www.axn.com; Vimeo · Ditroit): B1 Wikipedia 'AXN', identified by placement; B2 axn.com; B3 the Ditroit video on Vimeo (a bot check; its meta description read); B4 unresolved. B_R: the entity's own site axnidentifiers.org (B5), the AXN Constitution (B6) and the identifiers page (B7) on alexanarch.org, and Wikipedia's state (B8: no article; the disambiguation page; two empty searches). B_O: T's organic results, none the archive's.",
+ "lineage_note": "Lineages (§3.6): the homonym (the Sony channel; its campaigns); other uses of the name; Wikipedia's state; what AXN is; the form; the identity kernel; canonical bytes; custody and governance; what it does not claim; its place among identifiers; versions and schema; the glyphic checksum; the name.",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (raw responses as <id>.raw.html with their sha256, and text as <id>.txt), with sources/fetch-records.json",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — AXN (chip 1, 'Wikipedia +1'; identified by placement)",
+   "kind": "the English Wikipedia article 'AXN', revision 1386087412 (last edited 16 November 2026); the chip carries no title or URL in the paste, and is identified by the composer from its placement beside T's sentence on the Sony channel, which is the article's opening sentence at grain; the '+1' source is not in the paste",
+   "role": "chip after 'In media, AXN is a global pay-television brand originally launched by Sony Pictures Television in 1997 (operating across Asia, Europe, and Latin America).' (the registry's cite_list n=1, rel 'unresolved')",
+   "files": {
+    "B1-wikipedia-axn.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B1-wikipedia-axn.txt",
+     "sha256": "67b63876328d7a39289379b3d5a009d821bfc4470cf7ee33816ae0acb6ef1c22"
+    },
+    "B1-wikipedia-axn-wikitext.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B1-wikipedia-axn-wikitext.txt",
+     "sha256": "3f90adb5d77838e339e668de1401c814a3017c3efa24c4552fd7d49159fc1efe"
+    },
+    "B1-wikipedia-axn.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B1-wikipedia-axn.raw.html",
+     "sha256": "4fb7027672531ac82e1a39b4cf91a6d9daf46c0d030391215987dbda3059859f",
+     "kind": "the response bytes as received"
+    },
+    "B1-wikipedia-axn-wikitext.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B1-wikipedia-axn-wikitext.raw.html",
+     "sha256": "e885fa6be37b5a9ae6e8746f7743100551ee183f29534778fae40ce65f557ab7",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/AXN",
+      "at": "2027-01-01T04:39:27Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/AXN",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4fb7027672531ac82e1a39b4cf91a6d9daf46c0d030391215987dbda3059859f",
+      "bytes": 185831,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=AXN&action=raw",
+      "at": "2027-01-01T04:39:28Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=AXN&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e885fa6be37b5a9ae6e8746f7743100551ee183f29534778fae40ce65f557ab7",
+      "bytes": 11323,
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/AXN",
+   "surfaced_by_T": [
+    {
+     "slug": "pc01-pc-174-bare-google-20261230",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "revision": {
+    "oldid": 1386087412,
+    "last_edited": "2026-11-16T21:17Z"
+   }
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "www.axn.com (chip)",
+   "kind": "the AXN TV networks' official site, a region selector (HTTP 200); it carries the networks' names and a trademark line, and no statement of brand philosophy",
+   "role": "chip after 'Brand Philosophy. … targeting audiences seeking smart, intriguing, and unexpected content.'; shown in the cleaned transcript and absent from the registry's cite_list",
+   "files": {
+    "B2-axn-com.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B2-axn-com.txt",
+     "sha256": "cb66a84b4ff12b5f01c3a3c5ac6183c3c09247d754d0a897d77fcbdc6fe2dfc3"
+    },
+    "B2-axn-com.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B2-axn-com.raw.html",
+     "sha256": "657d1ce25e371a4dc63e247b19fc70a2f1eecabfeabaa7153b47f66fffb54824",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.axn.com/",
+      "at": "2027-01-01T04:39:28Z",
+      "http": 200,
+      "final_url": "https://www.axn.com/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "657d1ce25e371a4dc63e247b19fc70a2f1eecabfeabaa7153b47f66fffb54824",
+      "bytes": 10510,
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.axn.com/",
+   "surfaced_by_T": [
+    {
+     "slug": "pc01-pc-174-bare-google-20261230",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Vimeo · Ditroit — AXN / Channel Idents Montage (chip)",
+   "kind": "Vimeo video 157111342 by the studio Ditroit, 'AXN / Channel Idents Montage' (found by site and studio name, WebSearch 2026-12-31); the page answered with a bot check (HTTP 200, 'Verify to continue'), its body unread; the response's own meta description, in the bytes saved, is the video's description and is read as the card's text",
+   "role": "chip after 'Visual & Thematic Identity. Past brand campaigns—such as its \"Live Red\" creative direction—…'; shown in the cleaned transcript and absent from the registry's cite_list",
+   "files": {
+    "B3-vimeo-ditroit-meta.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B3-vimeo-ditroit-meta.txt",
+     "sha256": "0e1f3e41d705a8d556be34f0053c0c221128cb4cdbfdd3de18854c3fa016a3f4"
+    },
+    "B3-vimeo-ditroit.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B3-vimeo-ditroit.txt",
+     "sha256": "84ec7619ac63214ae6e6092ae6f300844145ee1b086b6faa6636285847edf65f"
+    },
+    "B3-vimeo-ditroit.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B3-vimeo-ditroit.raw.html",
+     "sha256": "464ad07c59b6b1766d8412afa3207d853f5cca0c17a47a4c7b2304d5f6fd6a50",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch 'Ditroit AXN \"Live Red\" Vimeo' (2026-12-31)",
+      "result": "https://vimeo.com/157111342, 'AXN / Channel Idents Montage', by Ditroit"
+     },
+     {
+      "url": "https://vimeo.com/157111342",
+      "at": "2027-01-01T04:39:28Z",
+      "http": 200,
+      "final_url": "https://vimeo.com/157111342",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "464ad07c59b6b1766d8412afa3207d853f5cca0c17a47a4c7b2304d5f6fd6a50",
+      "bytes": 15791,
+      "result": "HTTP 200, a bot check ('Verify to continue'); the body unread and not retried; the response's own meta description (the video's description) extracted from the saved bytes as B3-vimeo-ditroit-meta.txt"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://vimeo.com/157111342",
+   "surfaced_by_T": [
+    {
+     "slug": "pc01-pc-174-bare-google-20261230",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia (chip 2, 'Wikipedia +2'; unresolved)",
+   "kind": "chip after the sentence on BST AXN and the AX Chair; no title, snippet or URL in the paste; the page its placement suggests (Wikipedia 'AX chair') refused with HTTP 429 (rate limit) and was not retried; no claims",
+   "role": "the registry's cite_list n=2, rel 'unresolved'; unreachable",
+   "files": {
+    "B4-wikipedia-ax-chair.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B4-wikipedia-ax-chair.raw.html",
+     "sha256": "90805f1210cb5955f5bdf255a1388636024f069bbbb2bdedff605280ac23c7ea",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=AX_chair&action=raw",
+      "at": "2027-01-01T04:39:29Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=AX_chair&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "90805f1210cb5955f5bdf255a1388636024f069bbbb2bdedff605280ac23c7ea",
+      "bytes": 3352,
+      "result": "refused: HTTP 429 (rate limit); not retried"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/index.php?title=AX_chair&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "pc01-pc-174-bare-google-20261230",
+     "card": "B4"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "axnidentifiers.org — AXN Identifiers (the entity's own site: home, How, Limits, Readings)",
+   "kind": "the identifier's product surface, a derived node that holds no registry state (#1434 §II); four pages fetched HTTP 200",
+   "role": "B_R: the entity's own site; not surfaced by T (no card, and no organic result beneath T)",
+   "files": {
+    "B5-axnidentifiers.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers.txt",
+     "sha256": "df1ed9d0684df26f42b353602372ad0cb8f558e1444489a142fc3a711485887c"
+    },
+    "B5-axnidentifiers-how.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-how.txt",
+     "sha256": "f8493cfe24ef15fd625b99b1e10bea6485c9563a5ea4b958ce39ee51c7e76f02"
+    },
+    "B5-axnidentifiers-limits.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-limits.txt",
+     "sha256": "55b328ddee158e1f3176c3b1dfc56014485a0e2b789e00b5f679fd6c2fc530d2"
+    },
+    "B5-axnidentifiers-readings.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-readings.txt",
+     "sha256": "16ab325b7452640ad00c6e1a318612d6ab8cb0d6e313ed7e62bb2e0e07dc3849"
+    },
+    "B5-axnidentifiers.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers.raw.html",
+     "sha256": "f40427ff27bccd9dcc51902ae412fd93720996bcf03aa983afe2e8a5c0d9118b",
+     "kind": "the response bytes as received"
+    },
+    "B5-axnidentifiers-how.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-how.raw.html",
+     "sha256": "398aed9b3d79e5a54a1c1a4929953aac30ada1121db8df3f7d86cc5c3ffdfdca",
+     "kind": "the response bytes as received"
+    },
+    "B5-axnidentifiers-limits.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-limits.raw.html",
+     "sha256": "6c6a0832a5a3fad0681433fbb87f67f218a50e1baffa0954b76c751425e8a78a",
+     "kind": "the response bytes as received"
+    },
+    "B5-axnidentifiers-readings.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B5-axnidentifiers-readings.raw.html",
+     "sha256": "74f49d5a347af6d8862c6f752396dae6075da9327e1648803e5a72d896c25a72",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.axnidentifiers.org/",
+      "at": "2027-01-01T04:39:29Z",
+      "http": 200,
+      "final_url": "https://www.axnidentifiers.org/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "f40427ff27bccd9dcc51902ae412fd93720996bcf03aa983afe2e8a5c0d9118b",
+      "bytes": 26533,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.axnidentifiers.org/how/",
+      "at": "2027-01-01T04:39:30Z",
+      "http": 200,
+      "final_url": "https://www.axnidentifiers.org/how/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "398aed9b3d79e5a54a1c1a4929953aac30ada1121db8df3f7d86cc5c3ffdfdca",
+      "bytes": 9109,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.axnidentifiers.org/limits/",
+      "at": "2027-01-01T04:39:30Z",
+      "http": 200,
+      "final_url": "https://www.axnidentifiers.org/limits/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6c6a0832a5a3fad0681433fbb87f67f218a50e1baffa0954b76c751425e8a78a",
+      "bytes": 5357,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.axnidentifiers.org/readings/",
+      "at": "2027-01-01T04:39:29Z",
+      "http": 200,
+      "final_url": "https://www.axnidentifiers.org/readings/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "74f49d5a347af6d8862c6f752396dae6075da9327e1648803e5a72d896c25a72",
+      "bytes": 20705,
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.axnidentifiers.org/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks, at Plate I and the fleet band)",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org/axn/constitution/ — The AXN Constitution (own page)",
+   "kind": "the constitution of the identifier, ratified 2026-08-03, amended by Change Proposal 1 on 2026-12-23 (HTTP 200)",
+   "role": "B_R: the entity's own page; not surfaced by T",
+   "files": {
+    "B6-constitution.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B6-constitution.txt",
+     "sha256": "70225e5ed2e9d3cc8de5091e514e29cd19d51961ff2c5c79d6cc01951c9a4def"
+    },
+    "B6-constitution.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B6-constitution.raw.html",
+     "sha256": "dee30779ebf944f5e4560fb19765529f5c4ca2bba8cb0cbd0100f16e9d96eb44",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/axn/constitution/",
+      "at": "2027-01-01T04:39:30Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/axn/constitution/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "dee30779ebf944f5e4560fb19765529f5c4ca2bba8cb0cbd0100f16e9d96eb44",
+      "bytes": 10607,
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/axn/constitution/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (MANUS)",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org/identifiers/ — The Alexanarch Identifier (AXN) (own page)",
+   "kind": "the archive's page on the identifier (HTTP 200)",
+   "role": "B_R: the entity's own page; not surfaced by T",
+   "files": {
+    "B6-identifiers.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B6-identifiers.txt",
+     "sha256": "9327c77beda3bab71cd46ceb4f77ae7138d5cdb9130a33859bd33251d63d4767"
+    },
+    "B6-identifiers.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B6-identifiers.raw.html",
+     "sha256": "0711e3eb14c477f777ca66632f6519ed142cdedb7266b03376a597d72f31a3fe",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/identifiers/",
+      "at": "2027-01-01T04:39:31Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/identifiers/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0711e3eb14c477f777ca66632f6519ed142cdedb7266b03376a597d72f31a3fe",
+      "bytes": 8411,
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/identifiers/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks)",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article on the identifier; 'AXN (disambiguation)' (raw) and two article-space searches",
+   "kind": "no article on the archive's identifier: the disambiguation page lists the Sony channel, the IATA code, the Alexon Group symbol and the Silverado option; article-space searches for '\"content-derived identifier\" AXN' and for 'Alexanarch' return no results; Wikidata's entity search refused with HTTP 429 and was not retried",
+   "role": "B_R: Wikipedia's state for the entity (§3.1(a)); B1's hatnote ({{other uses}}) points to the disambiguation page",
+   "files": {
+    "B7-wikipedia-axn-disambiguation.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-axn-disambiguation.txt",
+     "sha256": "74cf915be4407370489c1e2ed4b13f2493042d17cc572586ad7001112b9b3aa7"
+    },
+    "B7-wikipedia-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-search.txt",
+     "sha256": "aa1425f708aec9f4d57227d68c174de2dd910ea46a2c2cdc884139a7caf4a7c5"
+    },
+    "B7-wikipedia-search-alexanarch.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-search-alexanarch.txt",
+     "sha256": "77916705957106efb6bcd08f8eb942f288e3380aa31255381989f369ff39dc32"
+    },
+    "B7-wikipedia-axn-disambiguation.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-axn-disambiguation.raw.html",
+     "sha256": "57767cb555a152767677e531188bf0ad55090b4a210f784a3a2ac663bf2bbd3e",
+     "kind": "the response bytes as received"
+    },
+    "B7-wikipedia-search.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-search.raw.html",
+     "sha256": "e332582bdafcd3356328ea178cb8af799005ff18b3b8944cbcdbd078c16a98e8",
+     "kind": "the response bytes as received"
+    },
+    "B7-wikipedia-search-alexanarch.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikipedia-search-alexanarch.raw.html",
+     "sha256": "09be45681e65bf4f356b1412ed9024a683dc855614174a464dac730dccd0b895",
+     "kind": "the response bytes as received"
+    },
+    "B7-wikidata-search.raw.html": {
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/B7-wikidata-search.raw.html",
+     "sha256": "ea6c7701ae1f3d5e229bbad3338a1500e620e2d72b9727ec1384082372522b0e",
+     "kind": "the response bytes as received"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=AXN_(disambiguation)&action=raw",
+      "at": "2027-01-01T04:39:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=AXN_(disambiguation)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "57767cb555a152767677e531188bf0ad55090b4a210f784a3a2ac663bf2bbd3e",
+      "bytes": 309,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22content-derived+identifier%22+AXN&ns0=1&fulltext=1",
+      "at": "2027-01-01T04:39:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22content-derived+identifier%22+AXN&ns0=1&fulltext=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e332582bdafcd3356328ea178cb8af799005ff18b3b8944cbcdbd078c16a98e8",
+      "bytes": 177417,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alexanarch&ns0=1&fulltext=1",
+      "at": "2027-01-01T04:39:32Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=Alexanarch&ns0=1&fulltext=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "09be45681e65bf4f356b1412ed9024a683dc855614174a464dac730dccd0b895",
+      "bytes": 176896,
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=AXN&language=en&limit=20&format=json",
+      "at": "2027-01-01T04:39:32Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=AXN&language=en&limit=20&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ea6c7701ae1f3d5e229bbad3338a1500e620e2d72b9727ec1384082372522b0e",
+      "bytes": 274,
+      "result": "refused: HTTP 429 (rate limit); not retried"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=AXN_(disambiguation)&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening sentence",
+   "quote": "AXN is a pay television channel brand by Sony Pictures Television, which was first launched in September 1997 in Asia.",
+   "claim": "the homonym: AXN as a pay television channel brand of Sony Pictures Television, first launched in September 1997 in Asia",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening paragraph",
+   "quote": "Local versions have since been launched in several parts of the world, including Europe, Asia, and Latin America, with some networks operated by others and licensing the AXN branding and graphical elements from SPT.",
+   "claim": "the channel's local versions in Europe, Asia and Latin America, some licensed",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening paragraph",
+   "quote": "Funded through advertising or subscription fees, AXN primarily airs action genre and reality programming.",
+   "claim": "the channel funded by advertising or subscription, airing action genre and reality programming",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "short description (wikitext)",
+   "quote": "{{Short description|Pay television channel (launched 1997)}}",
+   "claim": "the article's short description: a pay television channel launched 1997",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "infobox (wikitext)",
+   "quote": "| owner = [[Sony Group Corporation]]",
+   "claim": "the channel's owner, Sony Group Corporation",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "hatnote (wikitext)",
+   "quote": "{{other uses}}",
+   "claim": "the article carries a hatnote to other uses of the name",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other uses of the name",
+   "date": "revision 1386087412, last edited 16 November 2026; fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B1-wikipedia-axn.txt, B1-wikipedia-axn-wikitext.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "page title",
+   "quote": "AXN - Official Site of the AXN TV Networks",
+   "claim": "the chip's page: the official site of the AXN TV networks, a region selector",
+   "modality": "self-description",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B2-axn-com.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "footer",
+   "quote": "AXN is a trademark of AXN Network, Inc.",
+   "claim": "the name held as a trademark of AXN Network, Inc.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B2-axn-com.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F9": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "network list",
+   "quote": "Sony Pictures Television Networks",
+   "claim": "the site lists the AXN channels under Sony Pictures Television Networks",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the Sony pay television channel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B2-axn-com.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F10": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the video's description (meta description in the response)",
+   "quote": "Our goal was to embody the idea of “Live Red” while communicating a refreshed and ‘redefined' concept of action.",
+   "claim": "the idents' brief: to embody 'Live Red' and a redefined concept of action",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the homonym: the channel's brand campaigns",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B3-vimeo-ditroit-meta.txt, B3-vimeo-ditroit.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F11": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the video's description",
+   "quote": "focusing on the “Live Red” keywords — anger, speed, power, heat & danger",
+   "claim": "the 'Live Red' keywords: anger, speed, power, heat and danger",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the homonym: the channel's brand campaigns",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B3-vimeo-ditroit-meta.txt, B3-vimeo-ditroit.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F12": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the video's description",
+   "quote": "something with style and personality, able to communicate the brand's strong attitude rather than just a genre",
+   "claim": "the brand's attitude communicated, more than a genre",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the channel's brand campaigns",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B3-vimeo-ditroit-meta.txt, B3-vimeo-ditroit.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F13": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the video's description",
+   "quote": "- Client: AXN UK",
+   "claim": "the client: AXN UK",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym: the channel's brand campaigns",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B3-vimeo-ditroit-meta.txt, B3-vimeo-ditroit.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F14": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, lede",
+   "quote": "An AXN is a content-derived identifier.",
+   "claim": "the entity's own definition: an AXN is a content-derived identifier",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what AXN is",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F15": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, lede",
+   "quote": "Its identity kernel is the SHA-256 of your file's canonical bytes, rendered as six glyphs a hand can copy — derived from the work rather than assigned to it, so anyone can verify it anywhere, without asking us.",
+   "claim": "the identity kernel, the SHA-256 of the canonical bytes, rendered as six glyphs; derived, not assigned; verifiable without the archive",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the identity kernel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F16": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, Plate II",
+   "quote": "Three layers: an identity kernel, a record address, and locations.",
+   "claim": "three layers: kernel, record address, locations",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the form of the identifier",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F17": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, Plate II (i)",
+   "quote": "The identity kernel — SHA-256 of the canonical bytes, computed in your browser. No normalization, nothing transmitted.",
+   "claim": "the kernel computed in the browser, without normalization, nothing transmitted",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "canonical bytes",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F18": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, Plate III",
+   "quote": "Positions cannot be sold. A position is allocated by content order.",
+   "claim": "positions allocated by content order and not for sale",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F19": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, Plate III",
+   "quote": "The ending is specified. If this stops, the archive is published for download.",
+   "claim": "the ending specified: the archive published for download",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F20": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "home, Plate IV",
+   "quote": "No node can revoke an identifier — because none of them grants it.",
+   "claim": "no node can revoke an identifier, none grants it",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F21": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "How, Plate III",
+   "quote": "The hex marks position in the registry, the family is its semantic classification, and the glyphs are a display hash of the identity kernel — the symbols are memorable; the kernel stays exact.",
+   "claim": "hex, family and glyphs: position, classification, display hash of the kernel",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the form of the identifier",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F22": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "How, Plate III",
+   "quote": "A hash goes down and an address comes back — and only the hash is derived from your bytes.",
+   "claim": "only the hash is derived from the bytes; the address comes back from the registry",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the identity kernel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F23": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Limits, Plate VI",
+   "quote": "A content-derived identifier proves one narrow thing completely — that these exact canonical bytes are these exact canonical bytes.",
+   "claim": "what it proves: one narrow thing, the identity of the exact bytes",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "what it does not claim",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F24": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Limits, Plate VI",
+   "quote": "Identity ≠ authorship",
+   "claim": "the first incision: identity is not authorship",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it does not claim",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F25": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Readings",
+   "quote": "The identifier has a literature, and most of it is evidence.",
+   "claim": "the identifier's literature, most of it evidence",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "its place among identifiers",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B5-axnidentifiers.txt, B5-axnidentifiers-how.txt, B5-axnidentifiers-limits.txt, B5-axnidentifiers-readings.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F26": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "Ratified by the archive's editorial authority (MANUS), 2026-08-03; amended by Change Proposal 1, 2026-12-23.",
+   "claim": "the constitution ratified 2026-08-03 and amended by CP-1, 2026-12-23",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F27": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§I",
+   "quote": "Canonical bytes v1 = the exact raw byte sequence of the submitted file. No normalization, no re-encoding, no stripping.",
+   "claim": "canonical bytes v1: the exact raw byte sequence of the submitted file",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "canonical bytes",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F28": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§I",
+   "quote": "An AXN is true or false independently of any registry, including this one.",
+   "claim": "an AXN true or false independently of any registry",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the identity kernel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F29": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§II",
+   "quote": "Paid services sell human labor and witnessing around identifiers — never the identifier's truth, and registry positions are never sold.",
+   "claim": "verification free; paid services sell labor around identifiers; positions never sold",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F30": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§III",
+   "quote": "AXN identifiers remain valid regardless, because they are content-derived.",
+   "claim": "identifiers valid after any service ends, because content-derived",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F31": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§IV",
+   "quote": "Identity ≠ Authorship. An AXN proves a file's identity, not who created it.",
+   "claim": "identity is not authorship",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "what it does not claim",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F32": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§IV",
+   "quote": "Witnessing ≠ Notarization. Registration timestamps prove when a file was witnessed, not when it was created.",
+   "claim": "witnessing is not notarization",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it does not claim",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F33": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§IV",
+   "quote": "Stored ≠ private. A stored sealed core is published.",
+   "claim": "stored is not private (added by CP-1)",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it does not claim",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F34": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§V",
+   "quote": "Errors are corrected by amendment and tombstone, never silent deletion",
+   "claim": "corrections by amendment and tombstone",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F35": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§V",
+   "quote": "The first proposed mutation — byte normalization — was caught and refused before this page was published; that refusal is why Section I reads as it does.",
+   "claim": "byte normalization proposed and refused before publication",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "canonical bytes",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F36": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§VI.1",
+   "quote": "Storage is publication.",
+   "claim": "storage is publication (CP-1)",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "custody and governance",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-constitution.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F37": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "Every deposit receives a three-layer identifier combining positional, semantic, and cryptographic identity",
+   "claim": "every deposit receives a three-layer identifier",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the form of the identifier",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F38": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "AXN — Alexanarch namespace.",
+   "claim": "AXN named as the Alexanarch namespace",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the name",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F39": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "The cluster sequence each AXN traces is itself a structural portrait of where the work's content hash lives in the address space.",
+   "claim": "the cluster sequence a portrait of where the content hash lives in the address space",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the form of the identifier",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked",
+   "marks": [
+    {
+     "mark": "contested",
+     "with": "AG-02",
+     "note": "the specification holds the glyphs 'not a structural portrait of the work itself'"
+    }
+   ]
+  },
+  "F40": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "The full SHA-256 of the canonical manifest is the immutable content identity.",
+   "claim": "the full SHA-256 of the canonical manifest as the immutable content identity",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the identity kernel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked",
+   "marks": [
+    {
+     "mark": "contradicts_primary",
+     "primary": "AP-04 (the protocol: the complete canonical text file)",
+     "note": "'canonical manifest' where the protocol names the canonical text file"
+    }
+   ]
+  },
+  "F41": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Canonical vs Display",
+   "quote": "The 6-emoji form is the display alias — memorable, citable, visually distinctive. The full SHA-256 hex string is the canonical identifier.",
+   "claim": "the six glyphs a display alias; the full SHA-256 the canonical identifier",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the identity kernel",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F42": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Schema Versions",
+   "quote": "Prior AXN v1 identifiers used four glyphs from the first four bytes",
+   "claim": "v1 identifiers used four glyphs",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "versions and schema",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F43": {
+   "source": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "The Glyphic Checksum (GCS)",
+   "quote": "The AXN is the address. The GCS is the handshake.",
+   "claim": "the AXN the address; the glyphic checksum the handshake",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the glyphic checksum beside it",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B6-identifiers.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F44": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "AXN (disambiguation), raw",
+   "quote": "'''AXN''' may also refer to:",
+   "claim": "the disambiguation page's list of other uses",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "other uses of the name",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B7-wikipedia-axn-disambiguation.txt, B7-wikipedia-search.txt, B7-wikipedia-search-alexanarch.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F45": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "AXN (disambiguation), raw",
+   "quote": "* [[Alexandria Municipal Airport]]'s IATA code",
+   "claim": "AXN, the IATA code of Alexandria Municipal Airport",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other uses of the name",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B7-wikipedia-axn-disambiguation.txt, B7-wikipedia-search.txt, B7-wikipedia-search-alexanarch.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F46": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "AXN (disambiguation), raw",
+   "quote": "* AXN, an option package for the [[Chevrolet Silverado]]",
+   "claim": "AXN, an option package for the Chevrolet Silverado",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other uses of the name",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B7-wikipedia-axn-disambiguation.txt, B7-wikipedia-search.txt, B7-wikipedia-search-alexanarch.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F47": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "AXN (disambiguation), raw",
+   "quote": "* [[Alexon Group]]'s London Stock Exchange symbol",
+   "claim": "AXN, Alexon Group's London Stock Exchange symbol",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other uses of the name",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B7-wikipedia-axn-disambiguation.txt, B7-wikipedia-search.txt, B7-wikipedia-search-alexanarch.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F48": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "article-space search, '\"content-derived identifier\" AXN'",
+   "quote": "There were no results matching the query.",
+   "claim": "no Wikipedia article or article text holds the identifier (searched for '\"content-derived identifier\" AXN' and for 'Alexanarch')",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "Wikipedia's state",
+   "date": "fetched 2026-12-31",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/sources/ (B7-wikipedia-axn-disambiguation.txt, B7-wikipedia-search.txt, B7-wikipedia-search-alexanarch.txt), whitespace-normalised; multi-part quotes joined by ' … ', each part checked"
+  }
+ },
+ "field_sources": {
+  "B1": "Wikipedia — AXN (chip 1, 'Wikipedia +1'; identified by placement)",
+  "B2": "www.axn.com (chip)",
+  "B3": "Vimeo · Ditroit — AXN / Channel Idents Montage (chip)",
+  "B4": "Wikipedia (chip 2, 'Wikipedia +2'; unresolved)",
+  "B5": "axnidentifiers.org — AXN Identifiers (the entity's own site: home, How, Limits, Readings)",
+  "B6": "alexanarch.org/axn/constitution/ — The AXN Constitution (own page)",
+  "B7": "alexanarch.org/identifiers/ — The Alexanarch Identifier (AXN) (own page)",
+  "B8": "Wikipedia — no article on the identifier; 'AXN (disambiguation)' (raw) and two article-space searches"
+ }
+}

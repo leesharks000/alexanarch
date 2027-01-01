@@ -1,0 +1,59 @@
+{
+ "row": "mpai-packet",
+ "address": "metadata packet",
+ "entity": "The Metadata Packet for AI Indexing (MPAI), the archive's genre of retrieval-architecture document and its specification: first attested 2026-01-01 (#205, #206), specified as seven components at EA-META-01 v1.0 (#656, 2026-04-14), disambiguated from packet metadata and the legacy exact-order uses at EA-MPAI-META-01 (#103, 2026-05-14), carried on the page form at metadatapacket.dev/spec/ (2026-07-14) and deposited as the MPAI Formal Specification v2.0 (#1677, 2026-10-13); catalog metadatapacket.dev",
+ "row_type": "I (a function of the archive's infrastructure: the packet genre, its specification and its catalog)",
+ "aliases": [
+  {
+   "pattern": "\\bmetadata[- ]packets?\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bMPAIs?\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bEA-META-01\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bmetadatapacket\\.(dev|org|com)\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bpacket metadata\\b",
+   "flags": "i"
+  }
+ ],
+ "classes": [
+  {
+   "term": "general-purpose metadata standards (Dublin Core, schema.org, METS/MODS)",
+   "pattern": "\\b(Dublin Core|METS/MODS|METS|MODS)\\b",
+   "flags": "",
+   "basis": "field: B3 (Medium card, the specification: its snippet 'a structured, machine-readable document designed to provide AI retrieval systems, knowledge gra...', the text of #656 it carries setting the packet against 'general-purpose metadata standards (Dublin Core, schema.org, METS/MODS)'); B11 (metadatapacket.dev/spec/, §1); counterpart pc01-pc-0226 ('traditional archival metadata (like Dublin Core or EAD)')"
+  }
+ ],
+ "classes_note": "One class, stated by field sources at the loci given: general-purpose metadata standards, against which the specification defines the packet (B11 §1; the Medium card's specification). The aliases search the entity's name and its plural, its acronym case-sensitively, the first specification's classification, the catalog's three domains, and the reverse compound packet metadata, which finds the archive's disambiguation statements as well as bare mentions. The defining papers (#205, #206, #656, #103, #1677, #703, #726, #1644, #1541, #1545) are read whole or at the sections recorded in the row.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass, 2026-12-31 (keying rule, 2026-10-07 and 2026-11-25): T = metadata-packet-aio-20261027 (OBS-9705c4a16b38, ADDR-bf512a5fa068), Google AI Overview expanded into AI Mode, signed out, incognito, 2026-10-27. The Capture Registry's own records at T and at the entity's other addresses are ledgered beside the deposits as CAP-k-NN.",
+ "hop_from": [
+  205,
+  206,
+  60,
+  656,
+  103,
+  1677,
+  703,
+  726,
+  711,
+  670,
+  1686,
+  1878,
+  1680,
+  1719,
+  824,
+  1604,
+  106,
+  652
+ ]
+}

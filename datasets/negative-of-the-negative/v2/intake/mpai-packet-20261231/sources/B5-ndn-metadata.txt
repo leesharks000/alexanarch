@@ -1,0 +1,65 @@
+Metadata - NDN Specifications - NDN project issue tracking system
+⚲
+Project
+General
+Profile
+Sign in
+Register
+Home
+Projects
+Search:
+NDN Specifications
+All Projects
+NFD » NDN Specifications
+Overview
+Activity
+Issues
+Wiki
+Wiki
+Start page
+Index by title
+Index by date
+Actions
+History
+Metadata Retrieval Protocol¶
+This document defines the recommended semantics and packet format of the Metadata Retrieval Protocol. This protocol, inspired by Real-Time Data Retrieval in Named Data Networking, can be used to discover the latest version number of a data stream and any other application-specific metadata.
+This is an application-level protocol, and its usage could be application specific. Therefore, an application MAY define its own instance of the protocol based on this document, rather than directly referencing this specification.
+Metadata Packet¶
+The metadata packet is a Data packet that carries the latest version number of a data stream and any other application-specific metadata.
+Name Suffix¶
+The name of a metadata packet MUST end with these three name components:
+The keyword component 32=metadata, indicating this Data packet is a metadata packet under this specification.
+A version number component, whose format is defined in Naming Conventions.
+A segment number component, whose format is defined in Naming Conventions. Normally the metadata is not segmented and thus the segment number is zero, but this component is still included for consistency and future proofing.
+Name Prefix¶
+The name prefix of a metadata packet before the above three name components SHOULD be the same as the name of the versioned data up to (and not including) its version number component.
+For example, an application can have the following namespace:
+# Data stream
+/net/example/www/frontpage/%FD%97%47%1E%6C/%00%00
+/net/example/www/frontpage/%FD%97%47%1E%6C/%00%01
+/net/example/www/frontpage/%FD%97%47%1E%6D/%00%00
+/net/example/www/frontpage/%FD%97%47%1E%6D/%00%01
+# Metadata packet
+/net/example/www/frontpage/32=metadata/%FD%7E%5F%45%08/%00%00
+FreshnessPeriod¶
+The FreshnessPeriod of a metadata packet MUST NOT be zero.
+See the RDR paper for guidelines on an appropriate value for this field.
+Content Payload¶
+The Content of a metadata packet MUST be a sequence of TLV elements. At least one of the TLV elements MUST be a Name element. The first Name element indicates the versioned name of the latest version of the data; additional Name elements, if any, are ignored.
+For example:
+<Content>
+<ArbitraryElement>this is ignored</ArbitraryElement>
+<Name>/net/example/www/frontpage/%FD%97%47%1E%6D</Name>
+<Name>this is ignored</Name>
+</Content>
+Metadata Discovery Interest¶
+Consumers express metadata discovery Interests to retrieve metadata packets, in order to discover the latest version number of the data stream and any other application-specific metadata.
+A metadata discovery Interest MUST:
+have a name that ends with a 32=metadata keyword component
+contain CanBePrefix
+contain MustBeFresh
+Files (0)
+Updated by Davide Pesavento 6 months ago
+· 6 revisions
+Powered by Redmine © 2006-2025 Jean-Philippe Lang
+Loading...

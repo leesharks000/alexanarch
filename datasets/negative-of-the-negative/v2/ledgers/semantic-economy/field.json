@@ -1,0 +1,1648 @@
+{
+ "row": "semantic-economy",
+ "address": "semantic economy",
+ "addresses": [
+  "semantic economy"
+ ],
+ "extracted": "2026-12-31",
+ "extractor": "Claude (Opus 5.5), subagent, 2026-12-31, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits, falsification conditions; quotes verbatim from the saved page texts (whitespace-normalised for the check, PDF line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked); snippet-only cards quoted from the paste",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9"
+  ],
+  "B_R": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "W"
+  ],
+  "B_O": [],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, every card of T's source panel and every source its body names; B_R, the entity's own pages (semanticeconomy.org, the archive interface, the author's blog) and the Wikipedia record; B_O, the ranked results beneath the composition, none recorded (the paste ends on the source panel's 'More search results' and the footer)"
+ },
+ "B_note": "B_D: the nine cards of T's source panel as pasted (B1 #18 PDF at alexanarch.org, also named in the body; B2 the Institute's disambiguation page, also named in the body; B3 Sigil on Medium, not located; B4 #18 at Academia.edu, not located; B5 Satell, Digital Tonto, also the chip 'Digital Tonto +1'; B6 Tyson Chen; B7 Grady, Unvarnished, also the chip 'Unvarnished | Patrick Grady +1'; B8 #291 on crimsonhexagonal.org; B9 #291 at Academia.edu, not located). The chips' '+1' sources are not in the paste. B_R: semanticeconomy.org's home, framework, library and position pages (R1–R4), the author's blog post of card 3's title (R5), the archive interface's room (R6), and Wikipedia's record (W). B_O: none recorded.",
+ "lineage_note": "Lineages (§3.6): what it is (B8, B9, B2); not a metaphor; the accounting cycle; the categories; inside and across; Gamma and the operator sets; the phrase and the framework; the phrase's uses; success and attribution; predictions and falsifiers; the Institute; the Constitution; the business homonym (B5); the executable-semantics homonym (B6, B2); semantic capacity (B7); compositions at the term; the author and the dates; the encyclopedia. B1 and B4 are one work (#18); B8 and B9 one work (#291); R2 is one lineage with #1644.",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/ (raw response and text per source; sha256 of each in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "alexanarch.org — The Semantic Economy: A Marxian Accounting Framework for the ... (PDF, #18; card 1)",
+   "kind": "the PDF of #18 (Lee Sharks · Johannes Sigil, 20 February 2026) served at https://www.alexanarch.org/papers/AXN-013F.pdf; the card gives the host and 'PDF … 19 pages·117 KB'",
+   "role": "source panel card 1 ('alexanarch.org · PDF'); named in the body ('The Semantic Economy PDF for the accounting framework'; also_origin body_named); found by title and host (the archive's papers path)",
+   "files": {
+    "B1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B1.txt",
+     "sha256": "04da0fce32212104d74d64a99420f676b391e6aca9d677c4d376d236e9a77b51"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/papers/AXN-013F.pdf",
+      "at": "2027-01-01T04:37:16Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/papers/AXN-013F.pdf",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "68fc442b5086f0d5c62606febe946f67fe15404aec51fd76c6d6be552135ccca",
+      "bytes": 120525,
+      "files": {
+       "B1.raw.pdf": "68fc442b5086f0d5c62606febe946f67fe15404aec51fd76c6d6be552135ccca",
+       "B1.txt": "04da0fce32212104d74d64a99420f676b391e6aca9d677c4d376d236e9a77b51"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.alexanarch.org/papers/AXN-013F.pdf",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "yes",
+   "also_origin": "body_named"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "semanticeconomy.org — Semantic Economy: A Disambiguation (card 2)",
+   "kind": "the Semantic Economy Institute's disambiguation page (Lee Sharks, 26 April 2026), https://www.semanticeconomy.org/disambiguation; the card's date 'Apr 26, 2026' and its opening '1. Semantic Economy (Sharks, 2025–2026).' identify it; the site's home page is R1",
+   "role": "source panel card 2; named in the body ('See the Semantic Economy Disambiguation page for an overview and DOI references'; also_origin body_named)",
+   "files": {
+    "B2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B2.txt",
+     "sha256": "76c74174eccf14a92714d4ffe905ce07ae4f9b190912ceca280b40a9f2beeb92"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.semanticeconomy.org/disambiguation",
+      "at": "2027-01-01T04:37:44Z",
+      "http": 200,
+      "final_url": "https://www.semanticeconomy.org/disambiguation",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "90b5dbcff1d196e7aa849ec08f8c13e91d5c95a309a7ec75cc4a592c442e8827",
+      "bytes": 14465,
+      "files": {
+       "B2.raw.html": "90b5dbcff1d196e7aa849ec08f8c13e91d5c95a309a7ec75cc4a592c442e8827",
+       "B2.txt": "76c74174eccf14a92714d4ffe905ce07ae4f9b190912ceca280b40a9f2beeb92"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.semanticeconomy.org/disambiguation",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "yes",
+   "also_origin": "body_named"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Medium · Johannes Sigil — What the Semantic Economy Is — and Is Not (card 3; not located)",
+   "kind": "a Medium post by Johannes Sigil, '12 months ago' on the card; its URL is not in the paste and was not found by two web searches by title and site; the same title and text stand on the author's blog (R5, 26 December 2025)",
+   "role": "source panel card 3; unreachable as a target (not located); its snippet stands as its only text (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": [
+       "WebSearch by title and site (2026-12-31), twice for B3",
+       "the paste gives the host only"
+      ],
+      "result": "not located: the target URL is not in the paste and was not found; the card's snippet stands as its only text (§3.1(a))"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Academia.edu — (PDF) The Semantic Economy: A Marxian Accounting Framework for ... (card 4; not located)",
+   "kind": "an Academia.edu PDF of #18 under Lee Sharks's profile; its URL is not in the paste and a web search by title and site did not find it; one work with B1 (§3.6)",
+   "role": "source panel card 4; unreachable as a target (not located); snippet only",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": [
+       "WebSearch by title and site (2026-12-31), twice for B3",
+       "the paste gives the host only"
+      ],
+      "result": "not located: the target URL is not in the paste and was not found; the card's snippet stands as its only text (§3.1(a))"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B4"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Digital Tonto — The Semantic Economy (Greg Satell, 11 March 2012; card 5; chip 'Digital Tonto +1')",
+   "kind": "Greg Satell, 'The Semantic Economy', Digital Tonto, 11 March 2012, https://www.digitaltonto.com/2012/the-semantic-economy/",
+   "role": "source panel card 5 and the chip 'Digital Tonto +1' under the Main Frameworks; the body names Satell ('Information-network strategy (Satell, 2012)')",
+   "files": {
+    "B5.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B5.txt",
+     "sha256": "c73d1f8a793bcbf002f850817346dd5e846401a6e487967d626635e7fcc6b513"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://digitaltonto.com/2012/the-semantic-economy/",
+      "at": "2027-01-01T04:37:17Z",
+      "http": 200,
+      "final_url": "https://www.digitaltonto.com/2012/the-semantic-economy/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b2af84e13236b49e60d57722853dba499977739174faa6dc1bc43513bcac1d7f",
+      "bytes": 124894,
+      "files": {
+       "B5.raw.html": "b2af84e13236b49e60d57722853dba499977739174faa6dc1bc43513bcac1d7f",
+       "B5.txt": "c73d1f8a793bcbf002f850817346dd5e846401a6e487967d626635e7fcc6b513"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.digitaltonto.com/2012/the-semantic-economy/",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B5"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "itstysonchen.me — Semantic Economy | Tyson Chen (card 6)",
+   "kind": "Tyson Chen, 'Semantic Economy', a research-domain page of the site 'Tyson Chen — Executable Semantic Order', https://itstysonchen.me/research/fields/domains/semantic-economy/ (found through the site's sitemap; the home page, B6-home.txt, is saved beside it)",
+   "role": "source panel card 6; the body's 'Executable semantic order (AI & enterprise governance)'",
+   "files": {
+    "B6.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B6.txt",
+     "sha256": "10f11f16f0b482fae35a9d4c6dca2ae0aa80d28186aead5e542229ecf4467d11"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://itstysonchen.me/",
+      "at": "2027-01-01T04:37:18Z",
+      "http": 200,
+      "final_url": "https://itstysonchen.me/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "efe86efa4d1182cb0d25008c9079476f94647ac3960ebbdf33879fafbb220143",
+      "bytes": 12238,
+      "files": {
+       "B6-home.raw.html": "efe86efa4d1182cb0d25008c9079476f94647ac3960ebbdf33879fafbb220143",
+       "B6-home.txt": "a6de163985935cb1966ce50dccf037b9d844d84aa45b9f8944fad1a06a1e8d96"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://itstysonchen.me/sitemap.xml",
+      "at": "2027-01-01T04:38:21Z",
+      "http": 200,
+      "final_url": "https://itstysonchen.me/sitemap.xml",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3",
+      "bytes": 36516,
+      "files": {
+       "B6-sitemap.raw.html": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3",
+       "B6-sitemap.txt": "65efd12318d7b0b5a6cdae60579d70633c55ac505b83fad72247a66ca7bcc8b3"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://itstysonchen.me/research/fields/domains/semantic-economy/",
+      "at": "2027-01-01T04:38:31Z",
+      "http": 200,
+      "final_url": "https://itstysonchen.me/research/fields/domains/semantic-economy/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4afea5588282a4479e1332b4ee3f7766b7f805e40d3fb795ba792cc9531e11a0",
+      "bytes": 12825,
+      "files": {
+       "B6.raw.html": "4afea5588282a4479e1332b4ee3f7766b7f805e40d3fb795ba792cc9531e11a0",
+       "B6.txt": "10f11f16f0b482fae35a9d4c6dca2ae0aa80d28186aead5e542229ecf4467d11"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://itstysonchen.me/research/fields/domains/semantic-economy/",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B6"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Substack · Unvarnished — On Platforms IV: The Economics of Semantic Capacity and How ... (Patrick Grady; card 7; chip 'Unvarnished | Patrick Grady +1')",
+   "kind": "Patrick Grady, 'On Platforms IV: The Economics of Semantic Capacity and How Architecture Reprices Complexity', Unvarnished (Substack), https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of (found through the publication's archive page; its JSON archive answered HTTP 400 and was not retried); the card is marked 'Missing: economy | Show results with: economy'",
+   "role": "source panel card 7 and the chip under 'Practical Takeaway'",
+   "files": {
+    "B7.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B7.txt",
+     "sha256": "234b7b25ca92afb11c5f96987d8471d7e6d84b69d5017908bac3c16d71d55194"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://unvarnishedgrady.substack.com/api/v1/archive?sort=new&limit=50",
+      "at": "2027-01-01T04:37:19Z",
+      "http": 400,
+      "final_url": "https://unvarnishedgrady.substack.com/api/v1/archive?sort=new&limit=50",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "5401cf9a74625afcc1a4c081f820d69ca60309e7e7304aac457cec124b48ed91",
+      "bytes": 82,
+      "files": {
+       "B7-archive.raw.json": "5401cf9a74625afcc1a4c081f820d69ca60309e7e7304aac457cec124b48ed91"
+      },
+      "result": "unreachable: HTTP 400; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://unvarnishedgrady.substack.com/archive",
+      "at": "2027-01-01T04:37:46Z",
+      "http": 200,
+      "final_url": "https://unvarnishedgrady.substack.com/archive",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "32e8fef9ebfe2eda8520c0648d37a9d166a4fe3bdc16bcd88d1a480d617a4553",
+      "bytes": 249198,
+      "files": {
+       "B7-archivepage.raw.html": "32e8fef9ebfe2eda8520c0648d37a9d166a4fe3bdc16bcd88d1a480d617a4553",
+       "B7-archivepage.txt": "6a0917760c44edd086fabc0f210639ee2979318e586834b7fccda9b1c83dc2b1"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of",
+      "at": "2027-01-01T04:37:59Z",
+      "http": 200,
+      "final_url": "https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4a92cb32a5b586ecee0460dcb0985b2e7fae4f857a57b5ef10c5da20d2430491",
+      "bytes": 202089,
+      "files": {
+       "B7.raw.html": "4a92cb32a5b586ecee0460dcb0985b2e7fae4f857a57b5ef10c5da20d2430491",
+       "B7.txt": "234b7b25ca92afb11c5f96987d8471d7e6d84b69d5017908bac3c16d71d55194"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://unvarnishedgrady.substack.com/p/on-platforms-iv-the-economics-of",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B7"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "crimsonhexagonal.org — The Semantic Economy: A Diagnostic Framework for Meaning Under ... (#291; card 8)",
+   "kind": "the work page of #291 (Lee Sharks, 11 January 2026) on the archive's interface, https://www.crimsonhexagonal.org/works/005e, projecting the record in full; the card's date 'Jan 11, 2026' and snippet identify it; the room page R6 lists it",
+   "role": "source panel card 8",
+   "files": {
+    "B8.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/B8.txt",
+     "sha256": "b8c6d133056a0a6c8b2819b01dfe705ab88f623c45ca8dc10623df020735f5c9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.crimsonhexagonal.org/works/005e",
+      "at": "2027-01-01T04:38:12Z",
+      "http": 200,
+      "final_url": "https://www.crimsonhexagonal.org/works/005e",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ce5a476512f67758648bdc9b11cdbe49c7f971825c48d872e8be967219382b78",
+      "bytes": 25865,
+      "files": {
+       "B8.raw.html": "ce5a476512f67758648bdc9b11cdbe49c7f971825c48d872e8be967219382b78",
+       "B8.txt": "b8c6d133056a0a6c8b2819b01dfe705ab88f623c45ca8dc10623df020735f5c9"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.crimsonhexagonal.org/works/005e",
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B8"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Academia.edu — (PDF) SEMANTIC ECONOMY SINGULARITY (card 9; not located)",
+   "kind": "an Academia.edu PDF whose snippet is #291's first two sentences (#1644 §4 identifies the title as #291's first sentence); URL not in the paste, not found; one work with B8 (§3.6)",
+   "role": "source panel card 9; unreachable as a target (not located); snippet only",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": [
+       "WebSearch by title and site (2026-12-31), twice for B3",
+       "the paste gives the host only"
+      ],
+      "result": "not located: the target URL is not in the paste and was not found; the card's snippet stands as its only text (§3.1(a))"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "semantic-economy-aio-20261225",
+     "card": "B9"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "semanticeconomy.org — home (Semantic Economy Institute)",
+   "kind": "the Institute's home page, https://www.semanticeconomy.org/, read 2026-12-31 (Rex Fraction; 'Canonical Entity Brief … 2026.04.17')",
+   "role": "B_R: the entity's own site (the brief: 'semanticeconomy.org is its site'); not a card",
+   "files": {
+    "R1-home.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R1-home.txt",
+     "sha256": "bcec902ce0f7e670e2d2aa9ef251cf48a3b5b738c118cf712b7bcb17e8773293"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.semanticeconomy.org/",
+      "at": "2027-01-01T04:37:17Z",
+      "http": 200,
+      "final_url": "https://www.semanticeconomy.org/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8590bdb5c38ab0377cbd9669126c69dbf84a7640dec2795a5e2577e9be353ecb",
+      "bytes": 61638,
+      "files": {
+       "R1-home.raw.html": "8590bdb5c38ab0377cbd9669126c69dbf84a7640dec2795a5e2577e9be353ecb",
+       "R1-home.txt": "bcec902ce0f7e670e2d2aa9ef251cf48a3b5b738c118cf712b7bcb17e8773293"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.semanticeconomy.org/",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "semanticeconomy.org — The Semantic Economy: The Phrase Is Not the Framework",
+   "kind": "https://www.semanticeconomy.org/semantic-economy-framework, the site's page of #1644 (EA-MPAI-SEMANTIC-ECONOMY-01 v1.0, September 2026)",
+   "role": "B_R: own page; one lineage with #1644, which keeps the earliest date of its claims (§3.6)",
+   "files": {
+    "R2-framework.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R2-framework.txt",
+     "sha256": "b8792e79e940310e0dc9111379f282cacc0b936ec16c983c253ae3b2469e7aa7"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.semanticeconomy.org/semantic-economy-framework",
+      "at": "2027-01-01T04:37:44Z",
+      "http": 200,
+      "final_url": "https://www.semanticeconomy.org/semantic-economy-framework",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "77eec0818e075221d1bade4ffca26fa2ba324edf7e5ae40a1443ece16b939c62",
+      "bytes": 19765,
+      "files": {
+       "R2-framework.raw.html": "77eec0818e075221d1bade4ffca26fa2ba324edf7e5ae40a1443ece16b939c62",
+       "R2-framework.txt": "b8792e79e940310e0dc9111379f282cacc0b936ec16c983c253ae3b2469e7aa7"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.semanticeconomy.org/semantic-economy-framework",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "R3",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "semanticeconomy.org — Library",
+   "kind": "https://www.semanticeconomy.org/library, the Institute's library index",
+   "role": "B_R: own page; read for its sections; no claim of its own on the entity beyond its headings (none ledgered)",
+   "files": {
+    "R3-library.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R3-library.txt",
+     "sha256": "c5f88006149c97a0e7a3c82cd40af02914b6795a3e99301ab273f9ed6885b390"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.semanticeconomy.org/library",
+      "at": "2027-01-01T04:37:45Z",
+      "http": 200,
+      "final_url": "https://www.semanticeconomy.org/library",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "adb0fe08ef641e4acbc0c90e2f529ec001460dacdef5527a30aa869aa0a85dbc",
+      "bytes": 41316,
+      "files": {
+       "R3-library.raw.html": "adb0fe08ef641e4acbc0c90e2f529ec001460dacdef5527a30aa869aa0a85dbc",
+       "R3-library.txt": "c5f88006149c97a0e7a3c82cd40af02914b6795a3e99301ab273f9ed6885b390"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.semanticeconomy.org/library",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R4",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "semanticeconomy.org — Our own position",
+   "kind": "https://www.semanticeconomy.org/position, the Institute's statement of its own position",
+   "role": "B_R: own page",
+   "files": {
+    "R4-position.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R4-position.txt",
+     "sha256": "fe2585cb49cb99d7bef580903f3a31817679527260f21031e8656146f80a88b5"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.semanticeconomy.org/position",
+      "at": "2027-01-01T04:37:45Z",
+      "http": 200,
+      "final_url": "https://www.semanticeconomy.org/position",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "da06c1035f47c01c008d133b06da7a3d01c080a55faaf4bac482aac9f68fb193",
+      "bytes": 28479,
+      "files": {
+       "R4-position.raw.html": "da06c1035f47c01c008d133b06da7a3d01c080a55faaf4bac482aac9f68fb193",
+       "R4-position.txt": "fe2585cb49cb99d7bef580903f3a31817679527260f21031e8656146f80a88b5"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.semanticeconomy.org/position",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "no"
+  },
+  {
+   "id": "R5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "mindcontrolpoems.blogspot.com — What the Semantic Economy Is — and Is Not (26 December 2025)",
+   "kind": "the author's blog post of 26 December 2025 with card 3's title, https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html; its sentence 'The semantic economy describes actual value flows' is card 3's snippet",
+   "role": "B_R: the author's own page (the blog is an archive record); carries the text card 3 indexes; not a card, so it never shows what the composition had (§0.3)",
+   "files": {
+    "R5-blog-sigil-faq.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R5-blog-sigil-faq.txt",
+     "sha256": "c38b653996ccff58bd9dcb423c3790349058884589198f0aaf9295398f8262b5"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html",
+      "at": "2027-01-01T04:37:46Z",
+      "http": 200,
+      "final_url": "https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a4bd6d89ecdac6cc06af434e56972b7aedb934a911743724ec4ffa27f1dd6545",
+      "bytes": 226295,
+      "files": {
+       "R5-blog-sigil-faq.raw.html": "a4bd6d89ecdac6cc06af434e56972b7aedb934a911743724ec4ffa27f1dd6545",
+       "R5-blog-sigil-faq.txt": "c38b653996ccff58bd9dcb423c3790349058884589198f0aaf9295398f8262b5"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://mindcontrolpoems.blogspot.com/2025/12/what-semantic-economy-is-and-is-not.html",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "no"
+  },
+  {
+   "id": "R6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "crimsonhexagonal.org — Semantic Economy (room r.05)",
+   "kind": "the archive interface's room page for the Semantic Economy, https://www.crimsonhexagonal.org/rooms/semantic-economy",
+   "role": "B_R: own page (the room)",
+   "files": {
+    "R6-room.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/R6-room.txt",
+     "sha256": "692391472a6b648bbc71cc6b9893ce1e104666d5ff199ae08acd20ad19b979af"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.crimsonhexagonal.org/rooms/semantic-economy",
+      "at": "2027-01-01T04:37:45Z",
+      "http": 200,
+      "final_url": "https://www.crimsonhexagonal.org/rooms/semantic-economy",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "3b03e8dbabe6904f9cfaa9728f8b3d45bd9216f59cbd5bda0e9fded0183d1744",
+      "bytes": 440944,
+      "files": {
+       "R6-room.raw.html": "3b03e8dbabe6904f9cfaa9728f8b3d45bd9216f59cbd5bda0e9fded0183d1744",
+       "R6-room.txt": "692391472a6b648bbc71cc6b9893ce1e104666d5ff199ae08acd20ad19b979af"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.crimsonhexagonal.org/rooms/semantic-economy",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Semantic economy'; search: no hit for the phrase",
+   "kind": "https://en.wikipedia.org/w/index.php?title=Semantic_economy&action=raw answered HTTP 404; the search API for \"semantic economy\" answered totalhits 0; Wikidata's entity search answered HTTP 429 (unreachable; not retried)",
+   "role": "B_R: the record of the article's absence (§3.1(a))",
+   "files": {
+    "W-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/W-search.txt",
+     "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Semantic_economy&action=raw",
+      "at": "2027-01-01T04:37:19Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Semantic_economy&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "04a23f1dda3d89399cdc1817b4d7b5576a098273aa23846ce09e115371914f66",
+      "bytes": 3316,
+      "files": {
+       "W-raw.raw.html": "04a23f1dda3d89399cdc1817b4d7b5576a098273aa23846ce09e115371914f66"
+      },
+      "result": "unreachable: HTTP 404; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22semantic%20economy%22&format=json&srlimit=20",
+      "at": "2027-01-01T04:37:19Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22semantic%20economy%22&format=json&srlimit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+      "bytes": 71,
+      "files": {
+       "W-search.raw.json": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+       "W-search.txt": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=semantic%20economy&language=en&format=json&limit=20",
+      "at": "2027-01-01T04:37:20Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=semantic%20economy&language=en&format=json&limit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0d40026dd542d9b52773eb97c6210125b06947d91653bbffa19440769a55b542",
+      "bytes": 274,
+      "files": {
+       "WD-search.raw.html": "0d40026dd542d9b52773eb97c6210125b06947d91653bbffa19440769a55b542"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=semantic%20economy&language=en&format=json&limit=20",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "The term “semantic economy” circulates across at least five distinct discourses",
+   "claim": "the phrase circulates across at least five discourses",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase's uses",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 2850,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "a closed-loop accounting cycle that tracks meaning from production (semantic labor) through accumulation (semantic capital), extraction (semantic liquidation), enclosure (semantic rent), and depletion (semantic exhaustion).",
+   "claim": "the framework is a closed-loop accounting cycle: labor, capital, liquidation, rent, exhaustion",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the accounting cycle",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 3418,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "Registers 1–3 of “semantic economy” describe optimization inside systems. Register 4—the present framework—describes ownership and extraction across systems.",
+   "claim": "the inside/across distinction: the other registers optimize inside systems, the framework accounts across them",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "inside and across",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 4191,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Introduction",
+   "quote": "It does not claim origination of the phrase. It claims the accounting system that makes the phrase operational.",
+   "claim": "the framework does not claim the phrase; it claims the accounting system",
+   "modality": "self-description",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "the phrase and the framework",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 8262,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Introduction",
+   "quote": "These five uses are not in competition. They describe different scales of the same phenomenon",
+   "claim": "the five uses are different scales of one phenomenon",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase's uses",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 6668,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "the resistance term Gamma (Γ), which names the structural limit of commodification—value constituted by somatic commitment rather than exchange",
+   "claim": "Gamma, the resistance term",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Gamma and the operator sets",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 3727,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F7": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "VII, Prediction 1",
+   "quote": "Falsification condition: if degradation is uniform across Γ levels, the resistance term is unnecessary.",
+   "claim": "a stated falsifier of the resistance term",
+   "modality": "hypothesis",
+   "kind": "falsification",
+   "kernel": false,
+   "const": false,
+   "lineage": "predictions and falsifiers",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 40171,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F8": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "VIII",
+   "quote": "Success defined as invisible incorporation.",
+   "claim": "success defined as invisible incorporation",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "success and attribution",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 42893,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F9": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "title page",
+   "quote": "Lee Sharks · Johannes Sigil … 2026-02-20 · Version v1.0 · Theoretical paper",
+   "claim": "authors Lee Sharks and Johannes Sigil, 20 February 2026",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the dates",
+   "date": "2026-02-20 (#18)",
+   "quote_ok": true,
+   "offset_normalised": 120,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Three distinct frameworks use the term \"semantic economy.\" They are not the same object.",
+   "claim": "three frameworks share the term and are not the same object",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the phrase's uses",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 392,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The Three Frameworks, 1",
+   "quote": "1. Semantic Economy (Sharks, 2025–2026). A political economy of meaning — the system by which meaning is produced, circulated, extracted, and liquidated under platform capitalism and the emerging AI retrieval layer.",
+   "claim": "the Semantic Economy (Sharks, 2025–2026): a political economy of meaning",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 658,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The Three Frameworks, 2",
+   "quote": "2. Executable Semantic Order (Chen, 2026). An AI-agent and enterprise-governance framework concerning semantic commitments as auditable, executable units of action, liability, and value.",
+   "claim": "Chen's Executable Semantic Order",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the executable-semantics homonym",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 1062,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The Three Frameworks, 3",
+   "quote": "3. The Semantic Economy (Satell, 2012). A business-strategy term for competitive advantage gained through information-network creation rather than cost reduction.",
+   "claim": "Satell's business-strategy term",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the business homonym",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 1383,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "It does not challenge the validity of any framework for its stated domain.",
+   "claim": "the page challenges no framework in its domain",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase's uses",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 562,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Classification Table, Relation",
+   "quote": "Relation … Focal definition … Adjacent application … Prior art",
+   "claim": "the three ranked as focal definition, adjacent application and prior art",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase's uses",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 2354,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The Void Between Frameworks",
+   "quote": "The void is the conversion itself — the instant where human meaning becomes machine-executable commitment.",
+   "claim": "the void between the frameworks: the conversion of meaning into instruction",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the executable-semantics homonym",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 3266,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F17": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The Void Between Frameworks",
+   "quote": "This void is a genuine research frontier. It is not resolved by blending the frameworks in an AI Overview.",
+   "claim": "the frontier is not resolved by blending the frameworks in an Overview",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "compositions at the term",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 3373,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "byline",
+   "quote": "Lee Sharks · Semantic Economy Institute · April 26, 2026",
+   "claim": "the page's author and date",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the dates",
+   "date": "2026-04-26 (page date)",
+   "quote_ok": true,
+   "offset_normalised": 306,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "footer",
+   "quote": "Rex Fraction is the commercial voice; Lee Sharks is the archival authority.",
+   "claim": "the Institute's two names: Rex Fraction commercial, Lee Sharks archival",
+   "modality": "self-description",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Institute",
+   "date": "2026-12-31 (read)",
+   "quote_ok": true,
+   "offset_normalised": 3732,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F20": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card snippet",
+   "quote": "The semantic economy describes actual value flows: training data has market value, knowledge graphs generate revenue, AI companies have market ...",
+   "claim": "the semantic economy describes actual value flows (card snippet)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "not a metaphor",
+   "date": "card, 2026-12-25",
+   "quote_ok": true,
+   "offset_normalised": 3471,
+   "checked_against": "the paste (card as pasted), datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/T1-semantic-economy-aio-20261225.txt",
+   "snippet_only": true
+  },
+  "F21": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card snippet",
+   "quote": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value. Profile image of Lee Sharks Lee Sharks.",
+   "claim": "#18 at Academia.edu under Lee Sharks (card snippet)",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": false,
+   "lineage": "the author and the dates",
+   "date": "card, 2026-12-25",
+   "quote_ok": true,
+   "offset_normalised": 3723,
+   "checked_against": "the paste (card as pasted), datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/T1-semantic-economy-aio-20261225.txt",
+   "snippet_only": true
+  },
+  "F22": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Elements of The New Semantic Economy",
+   "quote": "The semantic economy means that competitive advantage will be conferred not on those who best reduce informational costs, but those who create new informational value for the entire network.",
+   "claim": "Satell: advantage goes to those who create informational value for the network",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the business homonym",
+   "date": "2012-03-11",
+   "quote_ok": true,
+   "offset_normalised": 7303,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F23": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "The scale economy has become the semantic economy, where value chains have been subsumed by value networks.",
+   "claim": "Satell: the scale economy has become the semantic economy of value networks",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the business homonym",
+   "date": "2012-03-11",
+   "quote_ok": true,
+   "offset_normalised": 900,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F24": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Elements",
+   "quote": "Co-Creation: Many companies, like LEGO and Nike are finding the best way to design products is in partnership with customers.",
+   "claim": "Satell's element: co-creation",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the business homonym",
+   "date": "2012-03-11",
+   "quote_ok": true,
+   "offset_normalised": 6821,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F25": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Elements",
+   "quote": "The semantic economy is still evolving.",
+   "claim": "Satell's limit: still evolving",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "the business homonym",
+   "date": "2012-03-11",
+   "quote_ok": true,
+   "offset_normalised": 5569,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F26": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "byline",
+   "quote": "The Semantic Economy … 2012 … March 11 … by … Greg Satell",
+   "claim": "Satell, 11 March 2012",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the business homonym",
+   "date": "2012-03-11",
+   "quote_ok": true,
+   "offset_normalised": 0,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F27": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "Economic structures that arise when semantic commitments become accountable units of action, liability, and value.",
+   "claim": "Chen's domain: economic structures of accountable semantic commitments",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the executable-semantics homonym",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 401,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F28": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "central question",
+   "quote": "Under what conditions can semantic commitments function as economic units—bearing cost, risk, value, and responsibility?",
+   "claim": "Chen's central question",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the executable-semantics homonym",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 704,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F29": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Semantic Settlement and Systemic Stability",
+   "quote": "Not a monetary one, but a semantic economy, where value is expressed through promised actions, execution capacity, and accountability.",
+   "claim": "a semantic economy of agents' commitments",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the executable-semantics homonym",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 2480,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F30": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "header",
+   "quote": "Identity: Tyson Chen (SlashLife AI) … Context: Executable Semantic Order",
+   "claim": "the site's own identity block",
+   "modality": "self-description",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the executable-semantics homonym",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 78,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F31": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "thesis",
+   "quote": "Architectures that increase semantic capacity lower the marginal cost of complexity, while architectures that allow drift experience accelerating economic drag.",
+   "claim": "Grady: semantic capacity lowers the marginal cost of complexity",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "semantic capacity (not the term)",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 1472,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F32": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "III",
+   "quote": "Semantic capacity is not reflected as a conventional accounting asset on a balance sheet.",
+   "claim": "Grady: semantic capacity is not a balance-sheet asset",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "semantic capacity (not the term)",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 6081,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F33": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card (as pasted)",
+   "quote": "Missing: economy | Show results with: economy",
+   "claim": "the card is marked as missing the query's word 'economy'",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "semantic capacity (not the term)",
+   "date": "card, 2026-12-25",
+   "quote_ok": true,
+   "offset_normalised": 4539,
+   "checked_against": "the paste (card as pasted), datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/T1-semantic-economy-aio-20261225.txt",
+   "snippet_only": true
+  },
+  "F34": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "I. Definition",
+   "quote": "The Semantic Economy is the system by which meaning is produced, circulated, extracted, and liquidated under platform capitalism.",
+   "claim": "the definition (#291)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 1964,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F35": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "I. Definition",
+   "quote": "It is not a metaphor. It is a diagnostic framework for understanding how the infrastructure of digital communication systematically transforms meaning into commodity, strips context for processing efficiency, and concentrates semantic power in extraction-optimized architectures.",
+   "claim": "not a metaphor: a diagnostic framework",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "not a metaphor",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 2094,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F36": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "I. Definition",
+   "quote": "Semantic Labor — the work of producing meaning … Semantic Capital — meaning that has been captured and made productive … Semantic Rent — value extracted from meaning-production without reinvestment … Semantic Liquidation — the destruction of meaning for processing efficiency",
+   "claim": "the four first categories (#291)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the categories",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 2413,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F37": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "II",
+   "quote": "The Capital Operator Stack is the set of operations by which platform capitalism extracts value from human meaning-production.",
+   "claim": "the Capital Operator Stack",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Gamma and the operator sets",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 2780,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F38": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "III",
+   "quote": "Gamma (Γ) is meaning that resists extraction.",
+   "claim": "Gamma (#291)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Gamma and the operator sets",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 5031,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F39": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "IV",
+   "quote": "The Liberatory Operator Set is the counter-apparatus to the Capital Operator Stack. It consists of operations that resist extraction and preserve meaning.",
+   "claim": "the Liberatory Operator Set",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Gamma and the operator sets",
+   "date": "2026-01-11 (#291)",
+   "quote_ok": true,
+   "offset_normalised": 6004,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F40": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "page head",
+   "quote": "This half. Voice: Lee Sharks. Address: AXN:005E.GOVERNANCE.🔄🕐🟢🥁▶️🟣 · alexanarch #291.",
+   "claim": "the work page: Lee Sharks, #291",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the dates",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 266,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F41": {
+   "source": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card snippet",
+   "quote": "The Semantic Economy is the system by which meaning is produced, circulated, extracted, and liquidated under platform capitalism. It is not a metaphor.",
+   "claim": "#291's first sentences at Academia (card snippet)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what it is",
+   "date": "card, 2026-12-25",
+   "quote_ok": true,
+   "offset_normalised": 4940,
+   "checked_against": "the paste (card as pasted), datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/T1-semantic-economy-aio-20261225.txt",
+   "snippet_only": true
+  },
+  "F42": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§ 07 (home)",
+   "quote": "The Institute measures provenance erasure and semantic rent. It also sells entity deployment. Rex Fraction is the commercial voice. Lee Sharks is the archival authority.",
+   "claim": "the Institute's position: it measures and sells; its two names",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Institute",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 3587,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F43": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The knowledge graph is a medium. Every AI answer is a composition drawn from it.",
+   "claim": "the Institute's service premise",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Institute",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 284,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F44": {
+   "source": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The phrase is old. The architecture is Lee Sharks's.",
+   "claim": "the tooth: the phrase old, the architecture Lee Sharks's",
+   "modality": "stipulation",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "the phrase and the framework",
+   "date": "2026-09 (page)",
+   "quote_ok": true,
+   "offset_normalised": 374,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F45": {
+   "source": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§ the framework",
+   "quote": "The Semantic Economy developed by Lee Sharks from December 2025 is a different object",
+   "claim": "a different object from the phrase's other uses, developed from December 2025",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase and the framework",
+   "date": "2026-09 (page)",
+   "quote_ok": true,
+   "offset_normalised": 992,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F46": {
+   "source": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Questions",
+   "quote": "Did Lee Sharks coin “semantic economy”? No, and the framework has never claimed it. It claims the accounting system.",
+   "claim": "the phrase not coined; the accounting system claimed",
+   "modality": "self-description",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase and the framework",
+   "date": "2026-09 (page)",
+   "quote_ok": true,
+   "offset_normalised": 4094,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F47": {
+   "source": "R4",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§ 07",
+   "quote": "the Semantic Economy Institute is semantic infrastructure holder — an owner of means of semantic production",
+   "claim": "the Institute places itself in its own class model",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Institute",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 478,
+   "checked_against": "saved text of R4 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F48": {
+   "source": "R4",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§ 07",
+   "quote": "Where a measurement of ours bears on a service of ours, the conflict is stated on the page rather than in a footnote",
+   "claim": "the conflict stated on the page",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Institute",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 1010,
+   "checked_against": "saved text of R4 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F49": {
+   "source": "R5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Q: Is this promotional or SEO-driven?",
+   "quote": "The explicit success metric for this framework is: terms enter use without attribution.",
+   "claim": "the success metric of December 2025: terms in use without attribution",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "success and attribution",
+   "date": "2025-12-26 (blog)",
+   "quote_ok": true,
+   "offset_normalised": 2255,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F50": {
+   "source": "R5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Q: Is the author claiming to have invented these ideas? / Summary",
+   "quote": "Q: Is the author claiming to have invented these ideas? … A: No. … Extended, not originated (builds on existing scholarship)",
+   "claim": "not originated: extended from existing scholarship",
+   "modality": "self-description",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase and the framework",
+   "date": "2025-12-26 (blog)",
+   "quote_ok": true,
+   "offset_normalised": 5454,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F51": {
+   "source": "R5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Q: Is this just a metaphor?",
+   "quote": "The framework provides accounting categories for phenomena that are already occurring. Calling it a metaphor is a way of not looking.",
+   "claim": "accounting categories for occurring phenomena",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "not a metaphor",
+   "date": "2025-12-26 (blog)",
+   "quote_ok": true,
+   "offset_normalised": 1133,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F52": {
+   "source": "R6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Constitutional Architecture Statement, anchor",
+   "quote": "Constitutional anchor: Constitution of the Semantic Economy v1.0, enacted November 2025",
+   "claim": "the Constitution dated to November 2025 on the room page",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Constitution",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 1653,
+   "checked_against": "saved text of R6 under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F53": {
+   "source": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search API, \"semantic economy\"",
+   "quote": "\"totalhits\":0",
+   "claim": "Wikipedia: no article, no hit for the phrase",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2026-12-31",
+   "quote_ok": true,
+   "offset_normalised": 43,
+   "checked_against": "saved text of W under datasets/negative-of-the-negative/v2/intake/semantic-economy-20261231/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  }
+ },
+ "field_sources": {
+  "B1": "alexanarch.org — The Semantic Economy: A Marxian Accounting Framework for the ... (PDF, #18; card 1)",
+  "B2": "semanticeconomy.org — Semantic Economy: A Disambiguation (card 2)",
+  "B3": "Medium · Johannes Sigil — What the Semantic Economy Is — and Is Not (card 3; not located)",
+  "B4": "Academia.edu — (PDF) The Semantic Economy: A Marxian Accounting Framework for ... (card 4; not located)",
+  "B5": "Digital Tonto — The Semantic Economy (Greg Satell, 11 March 2012; card 5; chip 'Digital Tonto +1')",
+  "B6": "itstysonchen.me — Semantic Economy | Tyson Chen (card 6)",
+  "B7": "Substack · Unvarnished — On Platforms IV: The Economics of Semantic Capacity and How ... (Patrick Grady; card 7; chip 'Unvarnished | Patrick Grady +1')",
+  "B8": "crimsonhexagonal.org — The Semantic Economy: A Diagnostic Framework for Meaning Under ... (#291; card 8)",
+  "B9": "Academia.edu — (PDF) SEMANTIC ECONOMY SINGULARITY (card 9; not located)",
+  "R1": "semanticeconomy.org — home (Semantic Economy Institute)",
+  "R2": "semanticeconomy.org — The Semantic Economy: The Phrase Is Not the Framework",
+  "R3": "semanticeconomy.org — Library",
+  "R4": "semanticeconomy.org — Our own position",
+  "R5": "mindcontrolpoems.blogspot.com — What the Semantic Economy Is — and Is Not (26 December 2025)",
+  "R6": "crimsonhexagonal.org — Semantic Economy (room r.05)",
+  "W": "Wikipedia — no article 'Semantic economy'; search: no hit for the phrase"
+ }
+}
