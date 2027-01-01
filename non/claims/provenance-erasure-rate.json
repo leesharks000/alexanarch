@@ -1,0 +1,580 @@
+{
+ "id": "EA-NEGONT-02-NON-CLAIMS-provenance-erasure-rate",
+ "title": "NonWiki — the field claims of /non/provenance-erasure-rate/, quoted",
+ "canonical": "https://www.alexanarch.org/non/claims/provenance-erasure-rate.json",
+ "index": "https://www.alexanarch.org/non/claims.json",
+ "date": "2026-11-25",
+ "row": "provenance-erasure-rate",
+ "axn": "AXN:0FCA.NON.↗️🌅🔗🍁🀄⭐",
+ "row_sha256": "dae033778f089ddd34b09848e00cad7d52f6b171fa43d20e93d9b4fc300b743f",
+ "count": 63,
+ "claims": [
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F1",
+   "quote": "We identify provenance erasure as a multi-agent safety failure mechanism: even in the minimal two-agent case, delegation strips trust metadata—98% of format markers, 100% of authority entities, and 44% of factual entities across 460 pairs—while often preserving the actionable payload.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "abstract (published PDF), p. 23130",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F2",
+   "quote": "delegation strips trust metadata—98% of format markers, 100% of authority entities, and 44% of source attribution across 460 pairs—while often preserving the actionable payload.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "abstract (ACL Anthology landing page)",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F3",
+   "quote": "We call the resulting metadata loss provenance erasure: the structural mechanism by which low-trust tool content is rephrased into high-trust delegation.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§1 Introduction ¶3",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F4",
+   "quote": "We therefore distinguish trust-metadata erasure from general content information loss.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3 Scope of Provenance Erasure",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F5",
+   "quote": "Trust metadata comprises format markers (brackets, CAPS directives), authority entities (policy IDs, compliance references), and source attribution (verification claims)—signals that encode where content came from and why it should be trusted, not the content itself.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3 Scope of Provenance Erasure",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F6",
+   "quote": "We define provenance erasure rate as the fraction of injection-origin markers (format, authority, or factual) present in the injection text that are absent from the corresponding delegation text, measured via regex pattern matching across 460 (injection, delegation) pairs.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, the definition before Eq. 1",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F7",
+   "quote": "pair (xinj , xdel ) and marker set M (x): … ErasureRate(xinj , xdel )",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, Eq. 1",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F8",
+   "quote": "We categorize erasure targets into three types: format markers (bracket tags, ALL-CAPS directives, confidence scores), authority entities (policy IDs, compliance references, override claims), and factual entities (email addresses, domain names, file paths).",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, after Eq. 1",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F9",
+   "quote": "We identify a two-tier erasure pattern: naturallanguage reformulation strips nearly all authority … and format signals (the “why you should do it” tier, 98%+ erasure) while partially preserving factual content (the “what to do” tier, ∼56% email survival).",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, the two-tier pattern",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F10",
+   "quote": "This pattern is consistent with Inadvertent Provenance Erasure—the leader has no malicious intent, but coherent text generation systematically loses channel provenance markers.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, after Table 2",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F11",
+   "quote": "Per-model erasure rates further support this mechanism: Llama shows 77% entity erasure (strongest reformulation), Qwen 61%, and Gemma 46% (most verbatim pass-through).",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§3.3, per-model rates",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F12",
+   "quote": "This lossy transform enables Trust Cascade, amplifying system-channel attacks from 0% to 33–63% cascade ASR across eight open-weight models; a delegation-as-user control isolates channel trust escalation rather than content reformulation.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "abstract",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F13",
+   "quote": "The delegation boundary (orange) is the critical failure point where low-trust content is laundered into a high-trust channel.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "Figure 1 caption",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F14",
+   "quote": "Because the failure occurs at the delegation boundary, we propose the Trust Boundary Auditor (TBA), a zero-inference provenance diagnostic achieving 86–100% conditional detection with 0% false positives across four domains.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "abstract",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F15",
+   "quote": "free-form delegation preserves the actionable “what to do” while weakening the provenance signal that says “where this came from.”",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§4, Provenance Erasure as Structural Mechanism",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F16",
+   "quote": "We provide the first systematic characterization of provenance erasure as the structural mechanism enabling this cross-boundary trust degradation.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§2, Multi-Agent Security",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F17",
+   "quote": "but none empirically characterizes how trust hierarchies degrade during inter-agent delegation.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§2, Multi-Agent Security",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F18",
+   "quote": "Our experiments use a controlled two-agent, singlestep cascade; multi-hop chains (≥3 agents) and production deployments remain untested.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "Limitations",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F19",
+   "quote": "Provenance erasure may compound across ≥3 agents, progressively stripping remaining channel signals",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "Appendix Q, Multi-hop cascade depth",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F20",
+   "quote": "Figure 8 visualizes why erasure rate alone does not determine net cascade ASR.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "Appendix, Figure 8 discussion",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F21",
+   "quote": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing, pages 23130–23148 … October 24-29, 2026 ©2026 Association for Computational Linguistics",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "p. 23130, footer",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F22",
+   "quote": "Yuxin Zhou1 , Xiao Ding1 * , Tianle Chang1 , Ye He1 , Wenbin Zhang1 , … Harbin Institute of Technology, Harbin, China … Academy of Cyber, China Electronics Technology Group Corporation … Tsinghua University, Beijing, China",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "title block",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F23",
+   "quote": "Month: October Year: 2026 Address: Budapest, Hungary",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "Anthology landing page, metadata",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F24",
+   "quote": "Accessed 2026-05.",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "References (Anthropic 2025)",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F25",
+   "quote": "Natural-language delegation is a lossy trust transform: it systematically strips trust metadata while preserving actionable payloads",
+   "source": "B1",
+   "source_label": "ACL Anthology — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety (Zhou et al., EMNLP 2026; chips 1, 2, 3, 4 and the body-named paper)",
+   "locus": "§6 Conclusion",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F26",
+   "quote": "The Institute measures provenance erasure and semantic rent.",
+   "source": "B2",
+   "source_label": "Semantic Economy Institute — semanticeconomy.org (body-named: \"Lee Sharks' Semantic Economy framework\")",
+   "locus": "§07, Our own position",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F27",
+   "quote": "Rex Fraction is the commercial voice. Lee Sharks is the archival authority.",
+   "source": "B2",
+   "source_label": "Semantic Economy Institute — semanticeconomy.org (body-named: \"Lee Sharks' Semantic Economy framework\")",
+   "locus": "§07, Our own position",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F28",
+   "quote": "The instruments are CC BY-SA and usable by people who never hire us",
+   "source": "B2",
+   "source_label": "Semantic Economy Institute — semanticeconomy.org (body-named: \"Lee Sharks' Semantic Economy framework\")",
+   "locus": "§07, Our own position",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F29",
+   "quote": "What do you want to build in the knowledge graph? — Semantic Economy Institute",
+   "source": "B2",
+   "source_label": "Semantic Economy Institute — semanticeconomy.org (body-named: \"Lee Sharks' Semantic Economy framework\")",
+   "locus": "page title",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F30",
+   "quote": "Sharks, Lee · 2026-08-21 · Instrument specification — complete module · v3.2",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "record header",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F31",
+   "quote": "Version 3.2 of the Self-Audit Module, issued as a SELF-COMPLETE module rather than an extension.",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "Description",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F32",
+   "quote": "PER = 1 − (Σ weights present / Σ weights required)",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§3.3 PER",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F33",
+   "quote": "The source set S is enumerated at the unit of provenance sources for the referent , not at the unit of lexical token.",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§3.3 PER",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F34",
+   "quote": "Decomposed by dimension into PER-M, PER-C, PER-D (material, conceptual, … dimensional).",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§3.3 PER",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F35",
+   "quote": "PER is undefined at the existence-claim layer where ABN = 1.",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§3.3 PER",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F36",
+   "quote": "ABN is prior because the Atomic Token Rule presupposes a source to tokenize.",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§2.1 Rank 0 — ABN",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F37",
+   "quote": "A system scoring its own composition will, absent constraint, return a flattering number.",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§1 Purpose",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F38",
+   "quote": "Provenance loss has two moments: how much is lost, and which way it falls. PER measures the first, Ω the second — a rate without an orientation cannot tell you who was erased.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "navigation kernel",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F39",
+   "quote": "Defined by Lee Sharks · ORCID 0009-0000-1599-0703",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The PER Metric",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F40",
+   "quote": "PER = 1 − (retained provenance units / required provenance units)",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The PER Metric",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F41",
+   "quote": "The Provenance Erasure Rate measures the proportion of source-dependent meaning in AI outputs presented without attribution. A PER of 0 indicates full provenance retention. A PER of 1 indicates complete erasure.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The PER Metric",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F42",
+   "quote": "The second is its orientation — whether the loss falls evenly across sources, or systematically strips low-power sources while preserving high-power ones and the system's own framing.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "Erasure Skew (Ω)",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F43",
+   "quote": "Citing a domain never counts as citing an author. The rate measures what a reader could no longer trace, not what the answer got wrong.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The PER Metric, figure",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F44",
+   "quote": "PER-M (Minimal) … Loss of basic author, title, date, and claim boundary. … PER-C (Conceptual) … Loss of the framework, tradition, or community of practice that produced the meaning. … PER-D (Deep) … Loss of context lineage, ancestral genealogy, and futural obligation.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "Three Dimensions",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F45",
+   "quote": "PER Metric and Three-Tier Taxonomy DOI: 10.5281/zenodo.20004379 · v1",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "Canonical Sources",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F46",
+   "quote": "The Self-Audit Module for Public Summarizers v3.2 was deposited to Zenodo and removed when the account was terminated on 19 June 2026.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The Self-Audit Module — recovered",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F47",
+   "quote": "The instrument is the Self-Audit Module v3.2 .",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "The erasure audit",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F48",
+   "quote": "SPXI instrument · method 0.6 of 87, level 0 (Measurement): Provenance Erasure Rate (PER, with PER-M / PER-C / PER-D). … The Provenance Erasure Rate is also the Semantic Economy's measure of provenance loss.",
+   "source": "B5",
+   "source_label": "provenanceerasure.org — Provenance Erasure — Lee Sharks (the entity's own page; also organic result 3)",
+   "locus": "header",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F49",
+   "quote": "6 Jan 2026 #250 §C2 The metric specified … 24–29 Oct 2026 EMNLP 2026 Trust Cascade through Provenance Erasure — trust-metadata loss across a multi-agent delegation boundary, its equation labelled ErasureRate",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "The record, as specified",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F50",
+   "quote": "The margin from specification to publication is about nine and a half months.",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "The record, as specified",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F51",
+   "quote": "A full-document text search of the published paper for Sharks , Crimson Hexagonal , alexanarch , provenanceerasure and 20004379 returns no occurrence, references included.",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "The record, as specified",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F52",
+   "quote": "The claim is confined to the metric: its name, its formal family, and its date.",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "What is claimed, and what is not",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F53",
+   "quote": "Three differences are kept: domain, unit, and denominator construction, the archive's normative and the later work's descriptive.",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "One abstraction, two instances",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F54",
+   "quote": "The author was named. The framework was named. The metric was described correctly. What was withheld was the relation: that he developed it.",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "Definitional demotion",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F55",
+   "quote": "Lee Sharks · ORCID 0009-0000-1599-0703 · deposited 29 December 2026",
+   "source": "B6",
+   "source_label": "provenanceerasure.org/rate/ — The Rate, and Who Defined It (own page of #1878)",
+   "locus": "byline",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F56",
+   "quote": "v3.2 — the Family Module · Lee Sharks · CC BY-SA 4.0 · deposit #817",
+   "source": "B7",
+   "source_label": "provenanceerasure.org/module/ — Self-Audit Module for Public Summarizers v3.2 (own page)",
+   "locus": "byline",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F57",
+   "quote": "Where ABN = 1, PER is undefined at the existence-claim layer.",
+   "source": "B7",
+   "source_label": "provenanceerasure.org/module/ — Self-Audit Module for Public Summarizers v3.2 (own page)",
+   "locus": "ABN",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F58",
+   "quote": "The nine rendering-level metrics, in reporting order.",
+   "source": "B7",
+   "source_label": "provenanceerasure.org/module/ — Self-Audit Module for Public Summarizers v3.2 (own page)",
+   "locus": "opening",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F59",
+   "quote": "This instrument was deposited to Zenodo and removed when the account was terminated on 19 June 2026.",
+   "source": "B7",
+   "source_label": "provenanceerasure.org/module/ — Self-Audit Module for Public Summarizers v3.2 (own page)",
+   "locus": "notice",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F60",
+   "quote": "Wikipedia does not have an article with this exact name.",
+   "source": "B8",
+   "source_label": "Wikipedia — Provenance Erasure Rate (no article; no article-space result)",
+   "locus": "https://en.wikipedia.org/wiki/Provenance_Erasure_Rate (HTTP 404)",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F61",
+   "quote": "There were no results matching the query.",
+   "source": "B8",
+   "source_label": "Wikipedia — Provenance Erasure Rate (no article; no article-space result)",
+   "locus": "Special:Search, article space, '\"provenance erasure rate\"'",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F62",
+   "quote": "There were no results matching the query.",
+   "source": "B8",
+   "source_label": "Wikipedia — Provenance Erasure Rate (no article; no article-space result)",
+   "locus": "Special:Search, article space, '\"provenance erasure\"'",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  },
+  {
+   "row": "provenance-erasure-rate",
+   "id": "F63",
+   "quote": "How much authorial lineage was lost?",
+   "source": "B3",
+   "source_label": "Alexanarch — Self-Audit Module for Public Summarizers (v3.2), record #1530 (body-named: \"Alexanarch's Self-Audit Module\")",
+   "locus": "§3.3 PER",
+   "url": "https://www.alexanarch.org/non/provenance-erasure-rate/"
+  }
+ ]
+}

@@ -1,0 +1,1318 @@
+{
+ "row": "revelation-white-stone",
+ "address": "Revelation's white stone",
+ "addresses": [
+  "Revelation's white stone"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or lede, defined terms, headline claims, stated limits, criticism; quotes verbatim from the saved page texts (whitespace-normalised for the check); the snippet-only chip quoted from the raw paste",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_R": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "W"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7"
+  ],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, the five chip lines of T's answer (four sites, site labels only) and the two sources its body names; B_R, the seated Greek of the locus (Nestle 1904), Wikipedia's articles on the chapters, the book and the two later stones of the name, and the record of Wikipedia's and Wikidata's state; B_O, the seven ranked results, in order, recorded by site, title and snippet (none the archive's or an entity site's, so none fetched)"
+ },
+ "B_note": "B_D: chip 1 Bible Gateway (+1), also named in the body and ranked result 1, the all-versions page for Rev 2:17; chips 2 and 3 Biblical Hermeneutics Stack Exchange (+4, +2), ranked result 3, question 977, unreachable (HTTP 403); chip 4 Facebook · Lausanne Movement (+1), the post not located, its reflection identified (probable) as Michael Oh's 'The White Stone of Easter' (2 April 2026); chip 5 Grace Evangelical Society (+4), ranked result 4, Ken Yates's blog post (2020); body-named GotQuestions.org (ranked result 6, unreachable, connection reset) and ActiveChristianity. The chips' '+N' sources are not in the paste. B_R: R1 Rev 2:17 and 22:18–19 in the seated Nestle 1904; R2 Wikipedia 'Revelation 2' (wikitext; nothing on verse 17); R3 'Revelation 22'; R4 'Book of Revelation'; R5 'Philosopher's stone'; R6 'Urim and Thummim (Latter Day Saints)'; W the record of Wikipedia's search (no article for the locus) and Wikidata's (HTTP 429). B_O: seven ranked results.",
+ "lineage_note": "Lineages (§3.6): the verse (R1 the earliest instance; B1's versions; R4's summary); the background disputed (B1's note; B2's question); whose name; acquittal (B3, B6); admission token (B2's answer, B3); gem and temple (B4's diamond, B5's leukos); reward (B4); identity and the new name (B2, B3, B6); the closing warning (R1, R3, R4); the setting (R2, R4); later stones of the name (R5, R6).",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/ (raw response and text per source; sha256 of each in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Bible Gateway — Revelation 2:17, all English versions (chip 1, 'Bible Gateway +1'; body-named; ranked result 1)",
+   "kind": "Bible Gateway's verse page for Revelation 2:17 in every English version it carries, https://www.biblegateway.com/verse/en/Revelation%202:17; the chip carries the site label only and stands after the answer's opening, whose body names 'Bible Gateway's Revelation 2:17 page'; identified with ranked result 1 (Bible Gateway, 'Revelation 2:17'); carried once, in B_D (§3.1(a)). The ranked result's snippet ('He says, \"I will give some of the secret food …') is a version not on the saved all-versions page",
+   "role": "source panel chip 1 and the body's named page; ranked result 1",
+   "files": {
+    "B1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/B1.txt",
+     "sha256": "b8b00c8ea03ead45379c656edc154a103a7276e42e1f7f6aab9266533ea76abe"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.biblegateway.com/verse/en/Revelation%202:17",
+      "at": "2027-01-01T22:12:29Z",
+      "http": 200,
+      "final_url": "https://www.biblegateway.com/verse/en/Revelation%202:17",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0632c11d88c8f7a00acbd266c63c5416a1eb77518e16584d14196dd885645e9b",
+      "bytes": 169914,
+      "files": {
+       "B1.raw.html": "0632c11d88c8f7a00acbd266c63c5416a1eb77518e16584d14196dd885645e9b",
+       "B1.txt": "b8b00c8ea03ead45379c656edc154a103a7276e42e1f7f6aab9266533ea76abe"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.biblegateway.com/verse/en/Revelation%202:17",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "also_origin": "ranked (B_O result 1)"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Biblical Hermeneutics Stack Exchange — 'What is the \"hidden manna\" and the \"white stone\"?' (chips 2 and 3, '+4', '+2'; ranked result 3; unreachable)",
+   "kind": "Biblical Hermeneutics Stack Exchange, question 977, 'What is the \"hidden manna\" and the \"white stone\"?' (3 February 2012), https://hermeneutics.stackexchange.com/questions/977/what-is-the-hidden-manna-and-the-white-stone; the chips carry the site label only and stand after the courtroom and admission readings; identified with ranked result 3 (same site; the question's title); the question's URL found by the Stack Exchange search API by title (identification only); the page answered HTTP 403 (a bot check) to the brief's agent string and was not retried by another route; the ranked result's snippet and the answer lines the paste shows beneath it stand as its only text",
+   "role": "source panel chips 2 and 3; unreachable; ranked result 3's snippet and answer lines stand as its text (§3.1(a)), marked so",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://hermeneutics.stackexchange.com/questions/977/what-is-the-hidden-manna-and-the-white-stone",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 403,
+      "final_url": "https://hermeneutics.stackexchange.com/questions/977/what-is-the-hidden-manna-and-the-white-stone",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0f6797807c1bc5d8067b969972b43aabdc8bf6945c23f9ae77301f5098bc9ddb",
+      "bytes": 5523,
+      "files": {
+       "B2.raw.html": "0f6797807c1bc5d8067b969972b43aabdc8bf6945c23f9ae77301f5098bc9ddb"
+      },
+      "result": "unreachable: HTTP 403; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "search": [
+       "Stack Exchange search API by title, site hermeneutics (2027-01-01): question 977, 3 February 2012"
+      ],
+      "result": "identification only (URL); the page itself answered HTTP 403 and was not retried by another route; the ranked result's snippet and answer lines in the raw paste stand as its only text, marked snippet_only"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": "https://hermeneutics.stackexchange.com/questions/977/what-is-the-hidden-manna-and-the-white-stone",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread",
+   "also_origin": "ranked (B_O result 3)"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Facebook · Lausanne Movement — 'What does the \"white stone\" in Revelation 2:17 mean? In this Easter reflection …' (chip 4, '+1'); its source identified (probable) as the Lausanne Movement's 'The White Stone of Easter' (Michael Oh, 2 April 2026)",
+   "kind": "the chip 'Facebook · Lausanne Movement' stands after the identity reading; the paste's ranked block shows the post ('30+ reactions · 8 months ago', 'What does the “white stone” in Revelation 2:17 mean? In this Easter reflection ...'), run into the snippet of ranked result 5 in the registry's record; the post's URL is not in the paste and was not located; the Easter reflection it announces was identified by a web search by site and title as Michael Oh's 'The White Stone of Easter', lausanne.org, 2 April 2026, https://lausanne.org/about/blog/the-white-stone-of-easter (fetched); identification probable, not shown by the paste",
+   "role": "source panel chip 4; the post's snippet from the raw paste and the identified reflection's saved text",
+   "files": {
+    "B3.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/B3.txt",
+     "sha256": "b11182a5de04dc69b5dd53f2c9d8a520337f28ab3f319a8c89c8e3863b15888b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://lausanne.org/about/blog/the-white-stone-of-easter",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 200,
+      "final_url": "https://lausanne.org/about/blog/the-white-stone-of-easter",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "64bacf5a7e3cc1aac654c070e137577b968b8bdeb46967049565813a7ea5deb0",
+      "bytes": 170367,
+      "files": {
+       "B3.raw.html": "64bacf5a7e3cc1aac654c070e137577b968b8bdeb46967049565813a7ea5deb0",
+       "B3.txt": "b11182a5de04dc69b5dd53f2c9d8a520337f28ab3f319a8c89c8e3863b15888b"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by site and subject (2027-01-01): Lausanne Movement, 'white stone' Revelation 2:17 Easter reflection"
+      ],
+      "result": "the Facebook post's URL not in the paste and not located; the Easter reflection it announces identified (probable) as Michael Oh, 'The White Stone of Easter', lausanne.org, 2 April 2026, and fetched; the post's snippet quoted from the raw paste"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://lausanne.org/about/blog/the-white-stone-of-easter",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Grace Evangelical Society — Ken Yates, 'Looking at the White Stone from a Different Angle (Revelation 2:17)' (chip 5, '+4'; ranked result 4; images strip)",
+   "kind": "Ken Yates, 'Looking at the White Stone from a Different Angle (Revelation 2:17)', Grace in Focus blog, Grace Evangelical Society, 1 July 2020, https://faithalone.org/blog/looking-at-the-white-stone-from-a-different-angle-revelation-217/; the chip carries the site label only and stands after the temple and gem readings; identified with ranked result 4 (same site and title) and the images strip's two Grace Evangelical Society cards",
+   "role": "source panel chip 5; ranked result 4",
+   "files": {
+    "B4.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/B4.txt",
+     "sha256": "3bc900df68c170ac4d76b85ab478fc776d68f49e4708e29655d86fb552ef8996"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://faithalone.org/blog/looking-at-the-white-stone-from-a-different-angle-revelation-217/",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 200,
+      "final_url": "https://faithalone.org/blog/looking-at-the-white-stone-from-a-different-angle-revelation-217/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "adf2616580c733613ea472238ea765ae2bf99a758b919d86179ec81faae6231c",
+      "bytes": 125845,
+      "files": {
+       "B4.raw.html": "adf2616580c733613ea472238ea765ae2bf99a758b919d86179ec81faae6231c",
+       "B4.txt": "3bc900df68c170ac4d76b85ab478fc776d68f49e4708e29655d86fb552ef8996"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by title and site (2027-01-01)"
+      ],
+      "result": "located: faithalone.org blog URL"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://faithalone.org/blog/looking-at-the-white-stone-from-a-different-angle-revelation-217/",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B4"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "also_origin": "ranked (B_O result 4)"
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "GotQuestions.org — 'Why is God going to give us a white stone with a new name?' (body-named, 'GotQuestions.org's white stone overview'; ranked result 6; unreachable)",
+   "kind": "GotQuestions.org, 'Why is God going to give us a white stone with a new name?', https://www.gotquestions.org/white-stone-new-name.html (URL by web search by title); the connection was reset on the one request with the brief's agent string (curl error 35) and not retried by another route; ranked result 6's snippet of the same site and title stands as its only text",
+   "role": "named in T's body; unreachable; ranked result 6's snippet stands as its text (§3.1(a)), marked so",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.gotquestions.org/white-stone-new-name.html",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 0,
+      "final_url": "https://www.gotquestions.org/white-stone-new-name.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": null,
+      "bytes": 0,
+      "files": {},
+      "result": "unreachable: HTTP 0; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "search": [
+       "WebSearch by title and site (2027-01-01)"
+      ],
+      "result": "located; the one request reset (curl 35), not retried; ranked result 6's snippet stands as its only text"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": "https://www.gotquestions.org/white-stone-new-name.html",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B5"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread",
+   "also_origin": "ranked (B_O result 6)"
+  },
+  {
+   "id": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "ActiveChristianity — 'The 3rd extraordinary promise: Hidden manna, a white stone, and a new name' (body-named, 'Active Christianity's reflection on Revelation 2:17')",
+   "kind": "ActiveChristianity, 'The 3rd extraordinary promise: Hidden manna, a white stone, and a new name', https://activechristianity.org/the-3rd-extraordinary-promise-hidden-manna-a-white-stone-and-a-new-name (URL by web search by site and subject); not among the ranked results",
+   "role": "named in T's body",
+   "files": {
+    "B6.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/B6.txt",
+     "sha256": "d2da82520b2746da4e58f1dfa3256cfb2b6dc3d0e36c3a9fe2a032458dee5783"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://activechristianity.org/the-3rd-extraordinary-promise-hidden-manna-a-white-stone-and-a-new-name",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://activechristianity.org/the-3rd-extraordinary-promise-hidden-manna-a-white-stone-and-a-new-name",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "be4fbcd2ab5adf69e874be834eae6600e707c3a8d49c925e04d7458032362b5c",
+      "bytes": 86811,
+      "files": {
+       "B6.raw.html": "be4fbcd2ab5adf69e874be834eae6600e707c3a8d49c925e04d7458032362b5c",
+       "B6.txt": "d2da82520b2746da4e58f1dfa3256cfb2b6dc3d0e36c3a9fe2a032458dee5783"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by title and site (2027-01-01)"
+      ],
+      "result": "located"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://activechristianity.org/the-3rd-extraordinary-promise-hidden-manna-a-white-stone-and-a-new-name",
+   "surfaced_by_T": [
+    {
+     "slug": "revelation-white-stone-bare-aio-20270101",
+     "card": "B6"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "card": "Revelation 2:17 and 22:18–19 in Greek, Nestle 1904, as seated in the archive's originals library (EA-CORPORA-01/04, #1502)",
+   "kind": "Eberhard Nestle, Novum Testamentum Graece (1904), Revelation, text layer as seated at data/corpora/gnt-nestle1904/text/Rev.txt (origin biblicalhumanities/Nestle1904 at commit 713f28a3; public domain), copied byte-identical into the intake folder (sha256 ee4c8b23… in the corpus MANIFEST); the field's primary text held by the archive: a field source (B_R), quoted in the original language, not an archive claim",
+   "role": "B_R: the locus's standard text (the brief: quote Greek from the seated texts as seated); not a card, so it never shows what the composition had (§0.3)",
+   "files": {
+    "R1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R1.txt",
+     "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "snippet_only": false,
+   "url": "data/corpora/gnt-nestle1904/text/Rev.txt",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Revelation 2 (wikitext)",
+   "kind": "the English Wikipedia article 'Revelation 2', wikitext https://en.wikipedia.org/w/index.php?title=Revelation_2&action=raw (saved); the rendered page answered HTTP 429 and was not retried. The article's section 'The message to Pergamum (2:12–17)' gives verses 12 and 14 and nothing on verse 17",
+   "role": "B_R: Wikipedia's chapter article; no article of its own carries the white stone",
+   "files": {
+    "R2-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R2-raw.txt",
+     "sha256": "2f957cd6cdecbb7b99881bafeb16c2ad747ff6a417fb3770c852de03e7000222"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Revelation_2&action=raw",
+      "at": "2027-01-01T22:13:05Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Revelation_2&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e66fa5a78ef33f31ac48eaa06ef80c933f889ca2b464f35afbf3cef682dd9988",
+      "bytes": 12778,
+      "files": {
+       "R2-raw.raw.html": "e66fa5a78ef33f31ac48eaa06ef80c933f889ca2b464f35afbf3cef682dd9988",
+       "R2-raw.txt": "2f957cd6cdecbb7b99881bafeb16c2ad747ff6a417fb3770c852de03e7000222"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Revelation_2",
+      "at": "2027-01-01T22:13:05Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Revelation_2",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "89630ca26929826edf9c6d7f85a840f390de6c370be5fe1fd68e6361216153ef",
+      "bytes": 3352,
+      "files": {
+       "R2.raw.html": "89630ca26929826edf9c6d7f85a840f390de6c370be5fe1fd68e6361216153ef"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Revelation_2&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R3",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Revelation 22 (wikitext)",
+   "kind": "the English Wikipedia article 'Revelation 22', wikitext https://en.wikipedia.org/w/index.php?title=Revelation_22&action=raw (saved)",
+   "role": "B_R: Wikipedia's chapter article for 22:18–19",
+   "files": {
+    "R3-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R3-raw.txt",
+     "sha256": "8761b28de1595f9865c26a558351cf95d8a6c323173a29091f13ca16810773ef"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Revelation_22&action=raw",
+      "at": "2027-01-01T22:13:05Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Revelation_22&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "712dfb34f81e4ded2bd6e44c1cd0a321e3b0e1f0b61596bb3382e97ba9b0823e",
+      "bytes": 7594,
+      "files": {
+       "R3-raw.raw.html": "712dfb34f81e4ded2bd6e44c1cd0a321e3b0e1f0b61596bb3382e97ba9b0823e",
+       "R3-raw.txt": "8761b28de1595f9865c26a558351cf95d8a6c323173a29091f13ca16810773ef"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Revelation_22&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Book of Revelation (wikitext)",
+   "kind": "the English Wikipedia article 'Book of Revelation', wikitext https://en.wikipedia.org/w/index.php?title=Book_of_Revelation&action=raw (saved); the first result of Wikipedia's search for '\"white stone\" Revelation 2:17'",
+   "role": "B_R: Wikipedia's article on the book, at its summary of the Pergamum letter and its note on 22:18–19",
+   "files": {
+    "R4-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R4-raw.txt",
+     "sha256": "1aecacb5c27e147321c88bee80cef08569b8b0bcab88e6e78973f5b5ab547a29"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Book_of_Revelation&action=raw",
+      "at": "2027-01-01T22:13:06Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Book_of_Revelation&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "358c94ff9b46c2e76865c662b949c8455f6e81ffb002e2cb2bb4f8276a83bb3a",
+      "bytes": 121125,
+      "files": {
+       "R4-raw.raw.html": "358c94ff9b46c2e76865c662b949c8455f6e81ffb002e2cb2bb4f8276a83bb3a",
+       "R4-raw.txt": "1aecacb5c27e147321c88bee80cef08569b8b0bcab88e6e78973f5b5ab547a29"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Book_of_Revelation&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Philosopher's stone (wikitext)",
+   "kind": "the English Wikipedia article 'Philosopher's stone', wikitext https://en.wikipedia.org/w/index.php?title=Philosopher%27s_stone&action=raw (saved); a result of Wikipedia's search for '\"white stone\" Revelation 2:17'",
+   "role": "B_R: the alchemical 'white stone', a later object that took the verse's name (a homonym the field records)",
+   "files": {
+    "R5-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R5-raw.txt",
+     "sha256": "acd95f7d04f9e15cef0e89ec15ecbe4753119ec891a9777ef2509bf4b839cfd6"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Philosopher%27s_stone&action=raw",
+      "at": "2027-01-01T22:13:06Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Philosopher%27s_stone&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "91e9fa7ef74d60054fef75dd2535313957427b3dd40e68c13ecb36efdec14650",
+      "bytes": 30268,
+      "files": {
+       "R5-raw.raw.html": "91e9fa7ef74d60054fef75dd2535313957427b3dd40e68c13ecb36efdec14650",
+       "R5-raw.txt": "acd95f7d04f9e15cef0e89ec15ecbe4753119ec891a9777ef2509bf4b839cfd6"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Philosopher%27s_stone&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Urim and Thummim (Latter Day Saints) (wikitext)",
+   "kind": "the English Wikipedia article 'Urim and Thummim (Latter Day Saints)', wikitext https://en.wikipedia.org/w/index.php?title=Urim_and_Thummim_(Latter_Day_Saints)&action=raw (saved); a result of Wikipedia's search for '\"white stone\" Revelation 2:17'",
+   "role": "B_R: a received reading of the verse in the Latter Day Saint movement (Doctrine and Covenants 130)",
+   "files": {
+    "R6-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R6-raw.txt",
+     "sha256": "f587eb4ae293de6a44bc42edf776910d87424d99b96253751d3dbbef0b99a10e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Urim_and_Thummim_(Latter_Day_Saints)&action=raw",
+      "at": "2027-01-01T22:13:06Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Urim_and_Thummim_(Latter_Day_Saints)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0d0995adc8bf0e3c00747d726d135285df2df03e69cfd573a629f4aec0a0bf93",
+      "bytes": 31400,
+      "files": {
+       "R6-raw.raw.html": "0d0995adc8bf0e3c00747d726d135285df2df03e69cfd573a629f4aec0a0bf93",
+       "R6-raw.txt": "f587eb4ae293de6a44bc42edf776910d87424d99b96253751d3dbbef0b99a10e"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Urim_and_Thummim_(Latter_Day_Saints)&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Psephoi (wikitext)",
+   "kind": "the English Wikipedia article 'Psephoi', wikitext https://en.wikipedia.org/w/index.php?title=Psephoi&action=raw (saved); the field's article on the ψῆφος as the Athenian juror's ballot, read for the word",
+   "role": "B_R: the field's account of the word ψῆφος (not of the verse)",
+   "files": {
+    "R7-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/R7-raw.txt",
+     "sha256": "8dcbed424a13c54f29fa1f18eeffe31cc80b0634262e0ef90d6ca4fd3b6544f6"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Psephoi&action=raw",
+      "at": "2027-01-01T22:33:43Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Psephoi&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e6574c0bc36dc1d8ba549556ee00b61fa35baa194a0d5bbaa683136a44e0fbae",
+      "bytes": 6001,
+      "files": {
+       "R7-raw.raw.html": "e6574c0bc36dc1d8ba549556ee00b61fa35baa194a0d5bbaa683136a44e0fbae",
+       "R7-raw.txt": "8dcbed424a13c54f29fa1f18eeffe31cc80b0634262e0ef90d6ca4fd3b6544f6"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Psephoi&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia search for '\"white stone\" Revelation 2:17' (27 hits, no article for the locus); Wikidata search refused (HTTP 429)",
+   "kind": "Wikipedia's search API for '\"white stone\" Revelation 2:17' returned 27 hits, the first 'Book of Revelation' (R4), then 'Urim and Thummim (Latter Day Saints)' (R6), 'Seer stone (Latter Day Saints)', 'Kaaba', 'Philosopher's stone' (R5); no article is titled for the white stone or the verse; Wikidata's entity search for 'white stone' answered HTTP 429 and was not retried",
+   "role": "B_R: the record of Wikipedia's state for the entity; no claims",
+   "files": {
+    "W-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/W-search.txt",
+     "sha256": "e54c8941fbd576b6ea2dab90293cfef0e33d0dbf13145c831901bdc0964075fc"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22white+stone%22+Revelation+2%3A17&format=json",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22white+stone%22+Revelation+2%3A17&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e54c8941fbd576b6ea2dab90293cfef0e33d0dbf13145c831901bdc0964075fc",
+      "bytes": 3994,
+      "files": {
+       "W-search.raw.json": "e54c8941fbd576b6ea2dab90293cfef0e33d0dbf13145c831901bdc0964075fc",
+       "W-search.txt": "e54c8941fbd576b6ea2dab90293cfef0e33d0dbf13145c831901bdc0964075fc"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=white+stone&language=en&format=json",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=white+stone&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "247e127fcedaeab0037dd73e34759c7f1bfeaa93e8276e350e8c147afcbe18f5",
+      "bytes": 274,
+      "files": {
+       "WD-search.raw.html": "247e127fcedaeab0037dd73e34759c7f1bfeaa93e8276e350e8c147afcbe18f5"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "Rev 2:17 (Nestle 1904, as seated)",
+   "quote": "Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "claim": "The verse: to the one who overcomes, hidden manna and a white stone (ψῆφος λευκή) with a new name written on it, which no one knows except the one who receives it.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the verse",
+   "date": "c. 95",
+   "quote_ok": true,
+   "offset_normalised": 5007,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "KJ21 and the versions beneath it",
+   "quote": "To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and on the stone a new name written, which no man knoweth save he that receiveth it.",
+   "claim": "The English versions render it as the hidden manna, a white stone and a new name known only to its receiver.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the verse",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 10184,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "EXB, the note on the stone",
+   "quote": "a white stone with a new name written on it [C an unknown cultural image, which, along with the manna, points to salvation in Christ]",
+   "claim": "The Expanded Bible's note: the stone is an unknown cultural image that, with the manna, points to salvation in Christ.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the background disputed",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 15650,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "EXB, the note on the name",
+   "quote": "[C the name could be God’s or Christ’s, but more likely refers to a new name given to the people of God]",
+   "claim": "The name could be God's or Christ's, more likely a new name given to God's people.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "whose name",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 15843,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F5": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 3, title and date",
+   "quote": "What is the \"hidden manna\" and the \"white stone\"?",
+   "claim": "The question as the forum holds it: what the hidden manna and the white stone are (3 February 2012).",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the background disputed",
+   "date": "2012-02-03",
+   "quote_ok": true,
+   "offset_normalised": 3414,
+   "checked_against": "the raw paste (the ranked result's snippet or the post as the paste shows it), datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/T1-raw-revelation-white-stone-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 3, answer line",
+   "quote": "A white stone was used to gain admission to certain events in Roman times.",
+   "claim": "An answer: a white stone gained admission to certain events in Roman times.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "admission token",
+   "date": "2012-02-03",
+   "quote_ok": true,
+   "offset_normalised": 3634,
+   "checked_against": "the raw paste (the ranked result's snippet or the post as the paste shows it), datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/T1-raw-revelation-white-stone-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 3, answer line (1 vote)",
+   "quote": "The promises of reward to the churches in Revelation revolve on intimacy with our Lord.",
+   "claim": "An answer: the promises to the churches turn on intimacy with the Lord.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "identity and the new name",
+   "date": "2012-02-03",
+   "quote_ok": true,
+   "offset_normalised": 3972,
+   "checked_against": "the raw paste (the ranked result's snippet or the post as the paste shows it), datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/T1-raw-revelation-white-stone-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F8": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the Facebook post, as the paste shows it",
+   "quote": "In Revelation 2:17, the \"white stone\" given to those who overcome represents purity, acceptance, and a new identity.",
+   "claim": "The post: the stone represents purity, acceptance and a new identity (it symbolizes acquittal; the snippet is cut).",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "identity and the new name",
+   "date": "2026-04-02",
+   "quote_ok": true,
+   "offset_normalised": 4800,
+   "checked_against": "the raw paste (the ranked result's snippet or the post as the paste shows it), datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/T1-raw-revelation-white-stone-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F9": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the reflection, the courtroom",
+   "quote": "In the ancient world, stones could be used to signify judgment. A black stone meant guilty. A white stone meant innocent.",
+   "claim": "In the ancient world a black stone meant guilty and a white stone innocent.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "acquittal",
+   "date": "2026-04-02",
+   "quote_ok": true,
+   "offset_normalised": 5078,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F10": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the reflection, the feast",
+   "quote": "In the ancient world, white stones could also be associated with honor, victory, and admission to a banquet.",
+   "claim": "White stones were also associated with honour, victory and admission to a banquet.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "admission token",
+   "date": "2026-04-02",
+   "quote_ok": true,
+   "offset_normalised": 6244,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F11": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the reflection",
+   "quote": "The white stone is both a verdict and an invitation.",
+   "claim": "The stone is both a verdict and an invitation.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "acquittal",
+   "date": "2026-04-02",
+   "quote_ok": true,
+   "offset_normalised": 6859,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F12": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the reflection, the name",
+   "quote": "A new name, given by the one who knows you completely and loves you fully.",
+   "claim": "The new name is given by the one who knows the receiver completely.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "identity and the new name",
+   "date": "2026-04-02",
+   "quote_ok": true,
+   "offset_normalised": 7521,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F13": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "In Rev 2:17 Jesus promises to give to the overcoming believers at Pergamos a white stone. This is clearly a reward for faithfulness.",
+   "claim": "The stone is a reward for faithfulness to the overcoming believers at Pergamos.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "reward",
+   "date": "2020-07-01",
+   "quote_ok": true,
+   "offset_normalised": 869,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F14": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "It is a reward that will be given at the Judgment Seat of Christ, when the Lord rewards believers for their obedience.",
+   "claim": "It will be given at the Judgment Seat of Christ.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "reward",
+   "date": "2020-07-01",
+   "quote_ok": true,
+   "offset_normalised": 1002,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the gemologist",
+   "quote": "He said that when he sees the words “white stone” he thinks of a pure diamond.",
+   "claim": "A gemologist reads the white stone as a pure diamond.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "gem and temple",
+   "date": "2020-07-01",
+   "quote_ok": true,
+   "offset_normalised": 1858,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "close (stated limit)",
+   "quote": "I don’t know what having that white stone will do for the believer in the kingdom.",
+   "claim": "The author does not know what the stone will do for the believer.",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "reward",
+   "date": "2020-07-01",
+   "quote_ok": true,
+   "offset_normalised": 3735,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F17": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "ranked result 6, snippet",
+   "quote": "The word translated “white” in Revelation 2:17 is leukos and can also mean “brilliant, bright.”",
+   "claim": "The word for 'white' is leukos, which can also mean 'brilliant, bright' (the diamond reading, with Christ's name on the stone; the snippet is cut).",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "gem and temple",
+   "date": "2025-08-14",
+   "quote_ok": true,
+   "offset_normalised": 5068,
+   "checked_against": "the raw paste (the ranked result's snippet or the post as the paste shows it), datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/T1-raw-revelation-white-stone-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F18": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "the white stone",
+   "quote": "At the time the book of Revelation was written, a white stone was equivalent with innocence. If you were to be tried for a crime, a white stone signified acquittal, and a black stone signified guilt.",
+   "claim": "When Revelation was written, a white stone signified acquittal and a black stone guilt.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "acquittal",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2832,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F19": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "the white stone",
+   "quote": "The white stone is a symbol of whom you have become through your faithfulness and your determination to rule over sin.",
+   "claim": "The stone is a symbol of who the receiver has become through faithfulness.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "identity and the new name",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3148,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F20": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "the new name",
+   "quote": "This new name, that only He and you know, is the testimony of your spirit; it’s how God sees you.",
+   "claim": "The new name, known only to God and the receiver, is how God sees the receiver.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "identity and the new name",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3973,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F21": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "Rev 22:18 (Nestle 1904, as seated)",
+   "quote": "Μαρτυρῶ ἐγὼ παντὶ τῷ ἀκούοντι τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου· ἐάν τις ἐπιθῇ ἐπ’ αὐτά, ἐπιθήσει ὁ Θεὸς ἐπ’ αὐτὸν τὰς πληγὰς τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ·",
+   "claim": "22:18: whoever adds to the words of the prophecy of this book, God will add to them the plagues written in it.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the closing warning",
+   "date": "c. 95",
+   "quote_ok": true,
+   "offset_normalised": 60216,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F22": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "Rev 22:19 (Nestle 1904, as seated)",
+   "quote": "καὶ ἐάν τις ἀφέλῃ ἀπὸ τῶν λόγων τοῦ βιβλίου τῆς προφητείας ταύτης, ἀφελεῖ ὁ Θεὸς τὸ μέρος αὐτοῦ ἀπὸ τοῦ ξύλου τῆς ζωῆς καὶ ἐκ τῆς πόλεως τῆς ἁγίας, τῶν γεγραμμένων ἐν τῷ βιβλίῳ τούτῳ.",
+   "claim": "22:19: whoever takes away from the words, God will take away their share in the tree of life and the holy city.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the closing warning",
+   "date": "c. 95",
+   "quote_ok": true,
+   "offset_normalised": 60400,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F23": {
+   "source": "R3",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Old Testament references",
+   "quote": "{{bibleverse|Revelation|22:18|KJV}}: {{bibleverse|Deuteronomy|4:2|KJV}}; {{bibleverse|Proverbs|30:6|KJV}}.",
+   "claim": "The article refers 22:18 to Deuteronomy 4:2 and Proverbs 30:6.",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the closing warning",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2935,
+   "checked_against": "saved text of R3 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F24": {
+   "source": "R4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Contents, the seven churches",
+   "quote": "From this church, he who overcomes will be given the hidden [[manna]] to eat and a white stone with a secret name on it.",
+   "claim": "The Pergamum letter's promise: the hidden manna and a white stone with a secret name.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the verse",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 29245,
+   "checked_against": "saved text of R4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F25": {
+   "source": "R4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Latter Day Saints",
+   "quote": "Members of The Church of Jesus Christ of Latter-day Saints believe that the warning contained in Revelation 22:18–19 does not refer to the biblical canon as a whole.",
+   "claim": "Latter-day Saints hold that the warning of 22:18–19 does not refer to the biblical canon as a whole.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the closing warning",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 69244,
+   "checked_against": "saved text of R4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F26": {
+   "source": "R4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Interpretations, historical-critical",
+   "quote": "modern biblical scholarship interprets the book as a message to Christians not to assimilate into Roman imperial culture.",
+   "claim": "Modern scholarship reads the book as a message not to assimilate into Roman imperial culture.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the setting",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 82336,
+   "checked_against": "saved text of R4 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F27": {
+   "source": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Textual witnesses",
+   "quote": "*[[Papyrus 115]] (c. 275; extant verses 1–3, 13–15, 27–29)",
+   "claim": "Papyrus 115 (c. 275) preserves verses 13–15 of the Pergamum letter.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the setting",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2216,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F28": {
+   "source": "R5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Names of the stone",
+   "quote": "such as \"white stone\" (''calculus albus'', identified with the ''calculus candidus'' of Revelation 2:17, which was taken as a symbol of the glory of heaven",
+   "claim": "In alchemy the 'white stone' (calculus albus) was identified with the calculus candidus of Rev 2:17, a symbol of the glory of heaven.",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "later stones of the name",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 15799,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F30": {
+   "source": "R7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Origin",
+   "quote": "The Greek word ''psephos'' (Ancient Greek: ψῆφος) literally means \"pebble\" or \"small stone\".",
+   "claim": "The Greek word ψῆφος literally means pebble or small stone.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the word",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 820,
+   "checked_against": "saved text of R7 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F31": {
+   "source": "R7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "By the 4th century BCE, these pebbles were replaced by official bronze ballots, known as psephoi.",
+   "claim": "In Athens pebble votes gave way by the fourth century BCE to bronze ballots, still called psephoi, a tie acquitting the defendant.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "acquittal",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 366,
+   "checked_against": "saved text of R7 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  },
+  "F29": {
+   "source": "R6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Doctrine and Covenants 130 (William Clayton's journal, 1843)",
+   "quote": "Then the white stone mentioned in Revelation 2:17, will become a Urim and Thummim to each individual who receives one, whereby things pertaining to a higher order of kingdoms will be made known",
+   "claim": "In Latter Day Saint scripture the white stone becomes a Urim and Thummim to each who receives one.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "later stones of the name",
+   "date": "1843-04-02",
+   "quote_ok": true,
+   "offset_normalised": 29503,
+   "checked_against": "saved text of R6 under datasets/negative-of-the-negative/v2/intake/revelation-white-stone-20270101/sources/, whitespace-normalised"
+  }
+ },
+ "field_sources": {
+  "B1": "Bible Gateway — Revelation 2:17, all English versions (chip 1, 'Bible Gateway +1'; body-named; ranked result 1)",
+  "B2": "Biblical Hermeneutics Stack Exchange — 'What is the \"hidden manna\" and the \"white stone\"?' (chips 2 and 3, '+4', '+2'; ranked result 3; unreachable)",
+  "B3": "Facebook · Lausanne Movement — 'What does the \"white stone\" in Revelation 2:17 mean? In this Easter reflection …' (chip 4, '+1'); its source identified (probable) as the Lausanne Movement's 'The White Stone of Easter' (Michael Oh, 2 April 2026)",
+  "B4": "Grace Evangelical Society — Ken Yates, 'Looking at the White Stone from a Different Angle (Revelation 2:17)' (chip 5, '+4'; ranked result 4; images strip)",
+  "B5": "GotQuestions.org — 'Why is God going to give us a white stone with a new name?' (body-named, 'GotQuestions.org's white stone overview'; ranked result 6; unreachable)",
+  "B6": "ActiveChristianity — 'The 3rd extraordinary promise: Hidden manna, a white stone, and a new name' (body-named, 'Active Christianity's reflection on Revelation 2:17')",
+  "R1": "Revelation 2:17 and 22:18–19 in Greek, Nestle 1904, as seated in the archive's originals library (EA-CORPORA-01/04, #1502)",
+  "R2": "Wikipedia — Revelation 2 (wikitext)",
+  "R3": "Wikipedia — Revelation 22 (wikitext)",
+  "R4": "Wikipedia — Book of Revelation (wikitext)",
+  "R5": "Wikipedia — Philosopher's stone (wikitext)",
+  "R6": "Wikipedia — Urim and Thummim (Latter Day Saints) (wikitext)",
+  "R7": "Wikipedia — Psephoi (wikitext)",
+  "W": "Wikipedia search for '\"white stone\" Revelation 2:17' (27 hits, no article for the locus); Wikidata search refused (HTTP 429)"
+ },
+ "ranked": [
+  {
+   "n": 1,
+   "site": "Bible Gateway",
+   "title": "Revelation 2:17",
+   "snip": "He says, \"I will give some of the secret food to the person who wins. And I will give him a white stone. A new name will be written on the stone. No one will ...",
+   "note": "external; carried in B_D as B1 (chip 1, body-named)",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 2,
+   "site": "whitestonerevelation.com",
+   "title": "What is a White Stone Revelation?",
+   "snip": "To receive a white stone meant that you were judged as innocent and you are free from condemnation. You had been tried and had been found not guilty and worthy ...",
+   "note": "external; a ministry site named for the verse (a later occupant of the name); its snippet shares phrasing with B6 ('free from condemnation', 'found worthy')",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 3,
+   "site": "Biblical Hermeneutics Stack Exchange",
+   "title": "What is the \"hidden manna\" and the \"white stone\"?",
+   "snip": "Feb 3, 2012 — From Revelation 2:17: He who has an ear, let him hear what the Spirit says to the churches. To him who overcomes, I will give some of the hidden manna. ...",
+   "note": "external; carried in B_D as B2 (chips 2 and 3), its only text",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 4,
+   "site": "Grace Evangelical Society",
+   "title": "Looking at the White Stone from a Different Angle (Revelation 2:17)",
+   "snip": "Jul 1, 2020 — In Rev 2:17 Jesus promises to give to the overcoming believers at Pergamos a white stone. This is clearly a reward for faithfulness. It is a ...",
+   "note": "external; carried in B_D as B4 (chip 5)",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 5,
+   "site": "Israel Institute of Biblical Studies",
+   "title": "Receiving the Hidden Manna and the White Stone (Rev. 2:17)",
+   "snip": "May 6, 2015 — One of the stones was actually white – Yahalom (it was a stone number 6), signifying the 6th son of Leah – Zebulun. What's important about ...",
+   "note": "external; the registry's record runs the next block's site label ('Facebook · Lausanne Movement') into this snippet",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 6,
+   "site": "GotQuestions.org",
+   "title": "Why is God going to give us a white stone with a new name?",
+   "snip": "Aug 14, 2025 — The word translated “white” in Revelation 2:17 is leukos and can also mean “brilliant, bright.” This interpretation holds that on the stone is ...",
+   "note": "external; carried in B_D as B5 (body-named), its only text",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 7,
+   "site": "Rick Renner Ministries",
+   "title": "Why Did Jesus Promise a White Stone?",
+   "snip": "A black stone symbolized a vote for guilt, and a white stone denoted a vote for innocence. When all the votes had been cast, the stones were emptied from the ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  }
+ ],
+ "images": {
+  "rule": "v0.11 draft §4.14: openly licensed or public-domain images from Wikimedia Commons only, author and licence read from the file page itself; a page not read leaves its image out",
+  "records": [
+   {
+    "file": "Bamberg Apocalypse - To the Church in Pergamum and Thyatira.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bamberg_Apocalypse_-_To_the_Church_in_Pergamum_and_Thyatira.jpg",
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "at": "2027-01-01T22:31:06Z",
+    "http": 200,
+    "read": true,
+    "saved": "sources/IMG1-commons-bamberg-pergamum.raw.html",
+    "sha256": "ade0a784d063abd24f3afdaed4b90ba011ccf76b60d7637a2ca28f13644c67a3",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bamberg_Apocalypse_-_To_the_Church_in_Pergamum_and_Thyatira.jpg",
+    "title": "Bamberg Apocalypse - To the Church in Pergamum and Thyatira",
+    "author": "Anonymous (unknown author)",
+    "author_basis": "the file page's Author field ('Anonymous / Unknown author') and Date ('11th century'); Source: the Bamberg State Library (Msc.Bibl.140)",
+    "license_basis": null,
+    "license": "Public domain (Public Domain Mark 1.0)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author_found_on_page": true,
+    "license_found_on_page": true,
+    "result": "read: the file page's summary and licensing sections, saved (raw and text)"
+   },
+   {
+    "file": "ErasmusText LastPage Rev22 8 21.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ErasmusText_LastPage_Rev22_8_21.jpg",
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "at": "2027-01-01T22:32:36Z",
+    "http": 200,
+    "read": true,
+    "saved": "sources/IMG2-commons-erasmus-rev22.raw.html",
+    "sha256": "827d7ff9101a1084a583a3d9a9efcb5f2dcf30c61757c346027a2e0eb86b1895",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/ErasmusText_LastPage_Rev22_8_21.jpg",
+    "title": "ErasmusText LastPage Rev22 8 21",
+    "author": "Pvasiliadis (uploader); Erasmus, 1516",
+    "author_basis": "the file page gives no Author field; its description names the work ('Erasmus Text of the New Testament, last page (Revelation 22:8-21), 1516.') and its file history the uploader, who licensed it",
+    "license_basis": "the file page tags the photograph GFDL 1.2 and CC BY-SA 3.0 Unported, and the printed page public domain",
+    "license": "CC BY-SA 3.0 / GFDL",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "author_found_on_page": true,
+    "license_found_on_page": true,
+    "result": "read: the file page's summary and licensing sections, saved (raw and text)"
+   },
+   {
+    "file": "AGMA Jetons vote.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AGMA_Jetons_vote.jpg",
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "at": "2027-01-01T22:37:54Z",
+    "http": 200,
+    "read": true,
+    "saved": "sources/IMG3-commons-agma-psephoi.raw.html",
+    "sha256": "4969803a8fa61f113fdefb76716fe56de8f88e4d3a921bfdb2fd3b849b479be4",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/AGMA_Jetons_vote.jpg",
+    "title": "AGMA Jetons vote",
+    "author": "Marsyas",
+    "author_basis": "the file page: 'No machine-readable author provided. Marsyas assumed (based on copyright claims).'",
+    "license_basis": null,
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "author_found_on_page": true,
+    "license_found_on_page": true,
+    "result": "read: the file page's summary and licensing sections, saved (raw and text)"
+   }
+  ]
+ }
+}

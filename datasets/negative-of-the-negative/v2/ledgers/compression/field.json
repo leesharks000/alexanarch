@@ -1,0 +1,1150 @@
+{
+ "row": "compression",
+ "address": "compression",
+ "addresses": [
+  "compression"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's four chips (Merriam-Webster +1, Vocabulary.com +1, YouTube ·Sweetwater +1, PRO Compression +3; the sources behind the '+N' counts are not in the paste), fetched at the chips' pages by site (the Sweetwater card by its title, a video), and the one further source the body names (Wikipedia 'Compression (physics)', its rendered page refused, HTTP 429, its raw wikitext read). B_R: Wikipedia 'Data compression' (raw wikitext); Wikipedia 'Compression', 'Semantic compression' and 'Dynamic range compression' (refused, HTTP 429, not retried); Wikidata's search for the name. B_O: the ordinary results beneath the composition, in order (field_by_origin.pool_ranked; never evidence of what the composition drew on); Merriam-Webster, Wikipedia and PRO Compression are ranked first, second and seventh and are carried once, in B_D; no result is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): the word and its senses; mechanics and engineering; data and signals; the audio sense; compression garments and therapy; other things called compression.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Merriam-Webster — COMPRESSION Definition & Meaning (T's first chip, 'Merriam-Webster +1'; named in T's body as 'the Merriam-Webster compression entry'; ranked first beneath T)",
+   "kind": "the chip's page, found by site and word (https://www.merriam-webster.com/dictionary/compression), fetched 2027-01-01, text extracted",
+   "role": "the first chip (after the physics paragraph) and the body's second pointer; carried once, in B_D (§3.1(a)); the source behind '+1' is not in the paste",
+   "files": {
+    "B1-merriam-webster-compression.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B1-merriam-webster-compression.txt",
+     "sha256": "a564fb4837a2a30e223249f800e08d5956898cbd9d71a6426e36b0834e73ca8f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.merriam-webster.com/dictionary/compression",
+      "at": "2027-01-01T22:13:47Z",
+      "http": 200,
+      "final_url": "https://www.merriam-webster.com/dictionary/compression",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "998eee9069b5c81fc9da74a428e4a37d0f474ff1a5be67eb6bbcdf6c694b22d4",
+      "bytes": 757907,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.merriam-webster.com/dictionary/compression",
+   "surfaced_by_T": [
+    {
+     "slug": "compression-bare-aio-20270101",
+     "as": "chip 'Merriam-Webster +1' after the physics paragraph, and named in the body (T1-14)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Vocabulary.com — Compression: Definition, Meaning & Synonyms (T's second chip, 'Vocabulary.com +1')",
+   "kind": "the chip's page, found by site and word (https://www.vocabulary.com/dictionary/compression), fetched 2027-01-01, text extracted",
+   "role": "the second chip (after the data sentence); the source behind '+1' is not in the paste",
+   "files": {
+    "B2-vocabulary-com-compression.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B2-vocabulary-com-compression.txt",
+     "sha256": "a43e7047ed637347be7bc22c72ff33c7aef569767941febaf3fc61bd3b6387c0"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.vocabulary.com/dictionary/compression",
+      "at": "2027-01-01T22:13:48Z",
+      "http": 200,
+      "final_url": "https://www.vocabulary.com/dictionary/compression",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d5e5cb168b92747fbf259cf5aeba6e1c3a78bf9de505250e22d553c6a2a83b20",
+      "bytes": 101411,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.vocabulary.com/dictionary/compression",
+   "surfaced_by_T": [
+    {
+     "slug": "compression-bare-aio-20270101",
+     "as": "chip 'Vocabulary.com +1' after the data sentence (T1-7)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "YouTube · Sweetwater — What is Compression? – The Basics of Compression Explained (T's third chip, 'YouTube ·Sweetwater +1')",
+   "kind": "a video card: admitted through its title (§3.1(a)); the title, channel and date as the paste's video strip shows them beneath T, copied from the raw paste; no transcript page opened",
+   "role": "the third chip (after the audio sentence); title only",
+   "files": {
+    "B3-youtube-sweetwater-title.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B3-youtube-sweetwater-title.txt",
+     "sha256": "f8ed01156c61a89ffa4a27872dcb78d1868bb30dea261b3c3d0ba8c70d62863a"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "compression-bare-aio-20270101",
+     "as": "chip 'YouTube ·Sweetwater +1' after the audio sentence (T1-9)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "text_note": "a video card admitted through its title (§3.1(a)): the title, channel and date copied from the raw paste's video strip (lines 124–128)"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "PRO Compression — Compression Socks | Run, Travel, Recovery (T's fourth chip, 'PRO Compression +3'; ranked seventh beneath T)",
+   "kind": "the chip's site, found by name (https://procompression.com/), fetched 2027-01-01, text extracted; a retailer's home page",
+   "role": "the fourth chip (after the sports paragraph); the three sources behind '+3' are not in the paste",
+   "files": {
+    "B4-procompression-home.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B4-procompression-home.txt",
+     "sha256": "9b6fafc2d0d9c4b66f6effef371833f266f60c3f67a7564bec514415c82cce8b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://procompression.com/",
+      "at": "2027-01-01T22:13:48Z",
+      "http": 200,
+      "final_url": "https://procompression.com/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b4c81ad5c6a0811f551fe63c7a2d77ec405220808c0f4f754149fc267b89f843",
+      "bytes": 1075562,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://procompression.com/",
+   "surfaced_by_T": [
+    {
+     "slug": "compression-bare-aio-20270101",
+     "as": "chip 'PRO Compression +3' after the sports paragraph (T1-13)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Wikipedia — Compression (physics) (named in T's body as 'the Wikipedia compression (physics) article'; ranked second beneath T)",
+   "kind": "the article: the rendered page refused (HTTP 429, one request, not retried by another route); the raw wikitext fetched 2027-01-01 and a plain-text reading derived by scripts/derive_wikitext.py",
+   "role": "named in T's pointer sentence on mechanics and stress types",
+   "files": {
+    "B5-wikipedia-compression-physics-raw.plain.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B5-wikipedia-compression-physics-raw.plain.txt",
+     "sha256": "7aa9ecf3440406a80bc14e326b8e4a3f4dbbead821d7c6bf057dc2d6d42cbba4"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Compression_(physics)",
+      "at": "2027-01-01T22:13:48Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Compression_(physics)",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4b72af732d7437fe595e7614efc16be9a273794d1b54cad7b6c356327f739353",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Compression_(physics)&action=raw",
+      "at": "2027-01-01T22:13:49Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Compression_(physics)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a79b6aaa4afbd7eded9af48ac107ec96b8a07e1c7ad25e3d596c182fc70dee53",
+      "bytes": 7816,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Compression_(physics)",
+   "surfaced_by_T": [
+    {
+     "slug": "compression-bare-aio-20270101",
+     "as": "named in the body (T1-6)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "derived": {
+    "from": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/B5-wikipedia-compression-physics-raw.txt",
+    "by": "datasets/negative-of-the-negative/v2/intake/compression-20270101/scripts/derive_wikitext.py",
+    "raw_sha256": "1b1f8784d9458a1b3dc7e1e28d648b229beca25243062c8080ab74a954bf31c0"
+   }
+  },
+  {
+   "id": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Data compression (the reference article for the information-theoretic sense, the sense T's data paragraph composes)",
+   "kind": "raw wikitext fetched 2027-01-01 and a plain-text reading derived by scripts/derive_wikitext.py (the rendered page not requested)",
+   "role": "B_R: the field's account of data compression (lossless and lossy, Shannon's source coding theorem)",
+   "files": {
+    "BR-wikipedia-data-compression-raw.plain.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/BR-wikipedia-data-compression-raw.plain.txt",
+     "sha256": "763c18cb1f706b0e56ea225974821869308da89fa80cdfcbc9390ae6d5eb5367"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Data_compression&action=raw",
+      "at": "2027-01-01T22:14:03Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Data_compression&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "16def73b1ba4030f3433ad0b96f8224d62f2005fd3b810cc6b6a8dce583f2911",
+      "bytes": 76639,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Data_compression&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "derived": {
+    "from": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/BR-wikipedia-data-compression-raw.txt",
+    "by": "datasets/negative-of-the-negative/v2/intake/compression-20270101/scripts/derive_wikitext.py",
+    "raw_sha256": "79646d80a0f1b157ef40d98ba0becd27cfa4682db35f792c1e358c95317ba5b8"
+   }
+  },
+  {
+   "id": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Compression (the reference work's page of the word's senses) (refused, HTTP 429)",
+   "kind": "raw wikitext requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+   "role": "B_R: unreachable; no text, so no claim",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Compression&action=raw",
+      "at": "2027-01-01T22:14:02Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Compression&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "2e3160d4e9ef9acb4fd5a873a7afb5d255d75779902f32728af873227f74c0f0",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/index.php?title=Compression&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Semantic compression (refused, HTTP 429)",
+   "kind": "raw wikitext requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+   "role": "B_R: the field's article of the nearest name to the archive's sense; unreachable; no text, so no claim (recorded as an open question)",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Semantic_compression&action=raw",
+      "at": "2027-01-01T22:14:03Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Semantic_compression&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7e80f4fb2731ed1703f36906f18180a855f95b2086a2a6581671f43819c2d91b",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/index.php?title=Semantic_compression&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Dynamic range compression (refused, HTTP 429)",
+   "kind": "raw wikitext requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+   "role": "B_R: the reference article for the audio sense T composes; unreachable; no text, so no claim",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dynamic_range_compression&action=raw",
+      "at": "2027-01-01T22:14:03Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Dynamic_range_compression&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "bf60db7430b3bd491c4898c3cfbe3aed170f878d00fa5e1b56d39f52ebe6f2a2",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/index.php?title=Dynamic_range_compression&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'compression' (wbsearchentities, the first ten items)",
+   "kind": "the search requested once with the row's agent string, fetched 2027-01-01 (JSON saved as text)",
+   "role": "B_R: the items the name names in Wikidata, each with its description",
+   "files": {
+    "BR-wikidata-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/BR-wikidata-search.txt",
+     "sha256": "aa12e1996dff134ee6f108c8bbc650f9c1d6cb934dcbb15a192dfd52e8db027b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=compression&language=en&format=json&limit=10",
+      "at": "2027-01-01T22:14:03Z",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=compression&language=en&format=json&limit=10",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "aa12e1996dff134ee6f108c8bbc650f9c1d6cb934dcbb15a192dfd52e8db027b",
+      "bytes": 5070,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=compression&language=en&format=json&limit=10",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, sense 1a",
+   "quote": "the act, process, or result of compressing",
+   "claim": "compression: the act, process or result of compressing",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, sense 1b",
+   "quote": "the state of being compressed",
+   "claim": "the state of being compressed",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, sense 2",
+   "quote": "the process of compressing the fuel mixture in a cylinder of an internal combustion engine (as in an automobile)",
+   "claim": "the engine sense: compressing the fuel mixture in a cylinder",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, sense 3",
+   "quote": "the compressed remains of a fossil plant",
+   "claim": "the palaeobotanical sense: the compressed remains of a fossil plant",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, sense 4",
+   "quote": "conversion (as of data, a data file, or a communications signal) in order to reduce the space occupied or bandwidth required",
+   "claim": "the data sense: conversion to reduce space or bandwidth",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Word History",
+   "quote": "The first known use of compression was in the 15th century",
+   "claim": "first known use in the 15th century",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01 (first known use: 15th century)",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "usage note",
+   "quote": "Compression comes from the Latin word compressare, meaning “to press together.”",
+   "claim": "from Latin, 'to press together'",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, first definition",
+   "quote": "the act of applying pressure",
+   "claim": "the act of applying pressure",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, second definition",
+   "quote": "the process or result of becoming smaller or pressed together",
+   "claim": "the process or result of becoming smaller or pressed together",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, third definition",
+   "quote": "an increase in the density of something",
+   "claim": "an increase in density",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word and its senses",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "noun, fourth definition",
+   "quote": "encoding information while reducing the bandwidth or bits required",
+   "claim": "the data sense: encoding information with fewer bits or less bandwidth",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "usage note",
+   "quote": "Compression is an important part of how car engines function: fuel and air are compressed then ignited and that makes the power that turns the wheels.",
+   "claim": "compression in car engines",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "dictionary entry as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "title (video strip)",
+   "quote": "What is Compression? – The Basics of Compression Explained",
+   "claim": "a video explaining the basics of compression (the audio sense, by the channel; title only)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the audio sense",
+   "date": "video of Aug 26, 2020 (title only)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "title only: a video card (§3.1(a))"
+   ]
+  },
+  "F14": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page, benefits",
+   "quote": "Alleviate pain, swelling and soreness",
+   "claim": "compression socks said to alleviate pain, swelling and soreness",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "compression garments and therapy",
+   "date": "retailer's home page as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "self-description: a retailer's statement of its own products' effects"
+   ]
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page, benefits",
+   "quote": "Better blood flow, boost your energy",
+   "claim": "compression socks said to improve blood flow",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "compression garments and therapy",
+   "date": "retailer's home page as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "self-description: a retailer's statement of its own products' effects"
+   ]
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page, products",
+   "quote": "Marathon Compression (20-30mmhg)",
+   "claim": "garments graded by pressure in mmHg",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "compression garments and therapy",
+   "date": "retailer's home page as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "In mechanics, compression is the application of balanced inward (\"pushing\") forces to different points on a material or structure, that is, forces with no net sum or torque directed so as to reduce its size in one or more directions.",
+   "claim": "in mechanics, balanced inward forces that reduce a material's size in one or more directions",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "It is contrasted with tension or traction, the application of balanced outward (\"pulling\") forces, and with shearing forces",
+   "claim": "contrasted with tension and shear",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "In uniaxial compression, the forces are directed along one direction only, so that they act towards decreasing the object's length along that direction.",
+   "claim": "uniaxial compression reduces length",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "so as to reduce its area (biaxial compression), or inwards over the entire surface of a body, so as to reduce its volume.",
+   "claim": "biaxial compression reduces area; compression over the whole surface reduces volume",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F21": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "If the stress vector is purely compressive and has the same magnitude for all directions, the material is said to be under isotropic compression, hydrostatic compression, or bulk compression. This is the only type of static compression that liquids and gases can bear.",
+   "claim": "isotropic, hydrostatic or bulk compression, the only static compression liquids and gases bear",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F22": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "The inverse process of compression is called decompression, dilation, or expansion, in which the object enlarges or increases in volume.",
+   "claim": "the inverse: decompression, dilation or expansion",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Effects",
+   "quote": "When put under compression (or any other type of stress), every material will suffer some deformation, even if imperceptible",
+   "claim": "every material deforms under compression",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Uses",
+   "quote": "By inducing compression, mechanical properties such as compressive strength or modulus of elasticity, can be measured.",
+   "claim": "compressive strength measured by inducing compression",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F25": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Uses",
+   "quote": "Gases are often stored and shipped in highly compressed form, to save space.",
+   "claim": "gases stored compressed",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "In engines, internal combustion engines",
+   "quote": "In internal combustion engines the explosive mixture gets compressed before it is ignited; the compression improves the efficiency of the engine.",
+   "claim": "compression improves the efficiency of the internal combustion engine",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F27": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "In engines, steam engines",
+   "quote": "a cushion is formed against which the piston does work while its velocity is being rapidly reduced",
+   "claim": "in steam engines compression forms a cushion for the piston",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mechanics and engineering",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "In information theory, data compression, source coding, or bit-rate reduction is the process of encoding information using fewer bits than the original representation.",
+   "claim": "data compression: encoding information using fewer bits than the original representation",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Any particular compression is either lossy or lossless. Lossless compression reduces bits by identifying and eliminating statistical redundancy. No information is lost in lossless compression. Lossy compression reduces bits by removing unnecessary or less important information.",
+   "claim": "lossless compression removes statistical redundancy and loses nothing; lossy compression removes less important information",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F30": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The design of data compression schemes involves balancing the degree of compression, the amount of distortion introduced (when using lossy data compression), and the computational resources or time required to compress and decompress the data.",
+   "claim": "the design trade-off: degree of compression, distortion, computation",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Lossy",
+   "quote": "There is a corresponding trade-off between preserving information and reducing size. Lossy data compression schemes are designed based on research on how people perceive the data in question.",
+   "claim": "lossy schemes trade preservation against size, by how people perceive the data",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Theory",
+   "quote": "The theoretical basis for compression is provided by information theory and, more specifically, Shannon's source coding theorem",
+   "claim": "the theoretical basis: information theory and Shannon's source coding theorem",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Theory",
+   "quote": "These areas of study were essentially created by Claude Shannon, who published fundamental papers on the topic in the late 1940s",
+   "claim": "the theory created by Claude Shannon in the late 1940s",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Machine learning",
+   "quote": "There is a close connection between machine learning and compression.",
+   "claim": "a close connection between machine learning and compression",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "data and signals",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search results",
+   "quote": "nerve compression syndrome",
+   "claim": "a medical item of the name: nerve compression syndrome, a human disease",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called compression",
+   "date": "Wikidata search as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F36": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search results",
+   "quote": "2001 album by Billy Sheehan",
+   "claim": "Compression, a 2001 album by Billy Sheehan",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called compression",
+   "date": "Wikidata search as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F37": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search results",
+   "quote": "Node.js compression middleware",
+   "claim": "compression, a Node.js middleware",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called compression",
+   "date": "Wikidata search as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F38": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search results",
+   "quote": "astronomy concept",
+   "claim": "compression as an astronomy concept",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called compression",
+   "date": "Wikidata search as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/compression-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Merriam-Webster — COMPRESSION Definition & Meaning (T's first chip, 'Merriam-Webster +1'; named in T's body as 'the Merriam-Webster compression entry'; ranked first beneath T)",
+  "B2": "Vocabulary.com — Compression: Definition, Meaning & Synonyms (T's second chip, 'Vocabulary.com +1')",
+  "B3": "YouTube · Sweetwater — What is Compression? – The Basics of Compression Explained (T's third chip, 'YouTube ·Sweetwater +1')",
+  "B4": "PRO Compression — Compression Socks | Run, Travel, Recovery (T's fourth chip, 'PRO Compression +3'; ranked seventh beneath T)",
+  "B5": "Wikipedia — Compression (physics) (named in T's body as 'the Wikipedia compression (physics) article'; ranked second beneath T)",
+  "B6": "Wikipedia — Data compression (the reference article for the information-theoretic sense, the sense T's data paragraph composes)",
+  "B7": "Wikipedia — Compression (the reference work's page of the word's senses) (refused, HTTP 429)",
+  "B8": "Wikipedia — Semantic compression (refused, HTTP 429)",
+  "B9": "Wikipedia — Dynamic range compression (refused, HTTP 429)",
+  "B10": "Wikidata — search for 'compression' (wbsearchentities, the first ten items)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5"
+  ],
+  "B_R": [
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": "paa",
+   "site": "People also ask",
+   "title": "What is the meaning of compression? · What does compression mean in medical terms? · What are three types of compression? · When should you not use compression?",
+   "snippet": null,
+   "is": "the question strip",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 1,
+   "site": "Merriam-Webster",
+   "title": "COMPRESSION Definition & Meaning",
+   "snippet": "The meaning of COMPRESSION is the act, process, or result of compressing. How to use compression in a sentence.",
+   "is": "B1",
+   "archive_or_own_site": false,
+   "fetched": "B1"
+  },
+  {
+   "n": 2,
+   "site": "Wikipedia",
+   "title": "Compression (physics)",
+   "snippet": "In mechanics, compression is the application of balanced inward (\"pushing\") forces to different points on a material or structure, that is, forces with no ...",
+   "is": "B5",
+   "archive_or_own_site": false,
+   "fetched": "B5 (raw wikitext; the rendered page HTTP 429)"
+  },
+  {
+   "n": 3,
+   "site": "Britannica",
+   "title": "Compression | Pressure, Force & Volume",
+   "snippet": "Compression, decrease in volume of any object or substance resulting from applied stress. Compression may be undergone by solids, liquids, and ...",
+   "is": "a reference article (the physical sense)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 4,
+   "site": "National Cancer Institute (.gov)",
+   "title": "Definition of compression - NCI Dictionary of Cancer Terms",
+   "snippet": "A pressing or squeezing together. In medicine, it can describe a structure, such as a tumor, that presses on another part of the body, such as a nerve.",
+   "is": "a medical dictionary (the medical sense)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": "images",
+   "site": "Images",
+   "title": "What is Compression Force? | Tekscan (Tekscan, twice); How Does Compression Therapy Work? - Mimi Lee M.D. PA (Dr. Mimi Lee); Short Form Storytelling, Part 3: The Three Types of ... (Story Science)",
+   "snippet": null,
+   "is": "the image strip; 'The Three Types of ...' a storytelling blog, a title of the same shape as the archive's theorem",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 5,
+   "site": "Cambridge Dictionary",
+   "title": "COMPRESSION | definition in the Cambridge English Dictionary",
+   "snippet": "the act of pressing something into a smaller space or putting pressure on it from different sides until it gets smaller: Tectonic forces caused compression in ...",
+   "is": "a dictionary",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 6,
+   "site": "Splice",
+   "title": "What is Compression? A Music Production Guide - Blog",
+   "snippet": "Compression is a processing technique that reduces the overall dynamic range of a piece of audio by detecting when it exceeds a specified level, and then ...",
+   "is": "a music-production guide (the audio sense)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": "videos",
+   "site": "Videos",
+   "title": "What is Compression? – The Basics of Compression Explained (YouTube · Sweetwater, Aug 26, 2020); Understand Compression in 5 Minutes - Compression made Easy (YouTube · Danny Lightning Audio and Reviews, Jan 14, 2025); Compression Explained So You Can Actually Hear It (YouTube · Joey Sturgis Tones, Oct 12, 2026)",
+   "snippet": null,
+   "is": "the video strip; its first item is B3",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 7,
+   "site": "PRO Compression",
+   "title": "PRO Compression: Compression Socks | Run, Travel, Recovery",
+   "snippet": "Premium compression socks for running, training, travel, or work. Graduated compression helps increase blood flow to promote recovery & reduce soreness.",
+   "is": "B4",
+   "archive_or_own_site": false,
+   "fetched": "B4"
+  }
+ ],
+ "images_attempted": [
+  {
+   "file": "File:Compression applied.svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Compression_applied.svg",
+   "use": "Wikipedia 'Compression (physics)' (B5), its lead image, 'Uniaxial compression'",
+   "tried": "Commons API (imageinfo, extmetadata) by curl with the row's agent string: HTTP 429; the file page by WebFetch: url_not_found (twice, the second refused as too soon)",
+   "result": "not read: left out (brief: 'if it cannot be read, leave the image out')",
+   "note": "a search-result snippet of the page shows the licence tag 'Creative Commons Attribution-ShareAlike 3.0 Unported' and the uploader Ironpole, with no author field; a snippet is not the file page, and it was not used"
+  },
+  {
+   "file": "File:Comparison of JPEG and PNG.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Comparison_of_JPEG_and_PNG.png",
+   "use": "Wikipedia 'Data compression' (B6), its section on lossy compression",
+   "tried": "Commons API by curl: HTTP 429; the file page by WebFetch: url_not_found",
+   "result": "not read: left out"
+  },
+  {
+   "file": "File:Compression test.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Compression_test.jpg",
+   "use": "Wikipedia 'Compression (physics)' (B5), section Uses",
+   "tried": "Commons API by curl: HTTP 429; the file page by WebFetch: url_not_found",
+   "result": "not read: left out"
+  },
+  {
+   "file": "File:Compression artifacts.svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Compression_artifacts.svg",
+   "use": "found by search (Commons), the lossy sense",
+   "tried": "the file page by WebFetch: url_not_found",
+   "result": "not read: left out"
+  },
+  {
+   "file": "File:Deformation due to compression.svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deformation_due_to_compression.svg",
+   "use": "found by search (Commons), the mechanical sense",
+   "tried": "the file page by WebFetch: url_not_found",
+   "result": "not read: left out"
+  }
+ ]
+}

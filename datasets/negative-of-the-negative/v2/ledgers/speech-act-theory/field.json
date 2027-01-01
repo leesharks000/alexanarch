@@ -1,0 +1,1421 @@
+{
+ "row": "speech-act-theory",
+ "address": "speech-act theory",
+ "addresses": [
+  "speech-act theory"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or lead, defined terms, headline claims, stated limits and the history each source gives; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked); an unreachable card's snippet stands as its only text.",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: the six chip sites and the two sources the body names: B1 the Stanford Encyclopedia of Philosophy, B2 Wikipedia's 'Speech act', B3 Indiana University's pragmatics page, B4 Britannica (HTTP 403; snippet), B5 West Texas A&M's course page, B6 Study.com (HTTP 403; snippet), B7 ThoughtCo (body-named; HTTP 403; snippet), B8 the unresolved '+N' sources. B_R: Wikipedia's 'How to Do Things with Words' (B9) and 'J. L. Austin' (B10), read for the book's history and the lectures' date; Wikidata unreachable (B11). B_O: the nine ordinary results on the page, recorded, never evidence; seven are B_D sources carried once there; none is the archive's.",
+ "lineage_note": "Lineages (§3.6): what speech-act theory is; Austin's acts and performatives; felicity conditions; Searle's taxonomy and indirect speech acts; the theory's genealogy; critiques and the state of the theory; applications; publication history; reference works.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stanford Encyclopedia of Philosophy — Speech Acts (Mitchell Green; first published 2007, substantive revision 2020)",
+   "kind": "the encyclopedia entry, fetched 2027-01-01 at plato.stanford.edu/entries/speech-acts/; also ordinary result 3 (B_O n=3) and named in T's lede ('see the Speech Acts entry in the Stanford Encyclopedia of Philosophy')",
+   "role": "the chip 'Stanford Encyclopedia of Philosophy +5' (after the lede) and body-named; carried once, in B_D",
+   "files": {
+    "B1-sep.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B1-sep.txt",
+     "sha256": "7ed9b8c72403d77c9387f4f0ce9ccbbd1f9d70a69870161c091b58affc23722f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B1-sep",
+      "url": "https://plato.stanford.edu/entries/speech-acts/",
+      "at": "2027-01-01T22:12:29Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/speech-acts/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "f19783fb6bce9af9f360ef1ec74c32ad0c74625ec68bc60683871082b3668815",
+      "bytes": 136460,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/speech-acts/",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'Stanford Encyclopedia of Philosophy +5' (after T1-2) and body-named (T1-3); ordinary result 3"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — Speech act",
+   "kind": "the article, fetched 2027-01-01 at en.wikipedia.org/wiki/Speech_act; also ordinary result 1 (B_O n=1) and named in T's body ('skim Speech act on Wikipedia')",
+   "role": "the chip 'Wikipedia' three times (+1, no count, +1) and body-named; carried once, in B_D",
+   "files": {
+    "B2-wikipedia.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B2-wikipedia.txt",
+     "sha256": "61a83f492556a3451c9957957dfc0665f4983d5678242a01a2018616a11b8181"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B2-wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Speech_act",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Speech_act",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d609d35a50f1576b65321383306f1bc2c8034d44fe09ac717c6695238eb72c94",
+      "bytes": 327501,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Speech_act",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'Wikipedia' three times (+1 after 'Three Levels of an Utterance'; no count and +1 at the close) and body-named ('skim Speech act on Wikipedia', T1-12); ordinary result 1"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Indiana University Bloomington — Speech Acts (Pragmatics & Discourse at IU, César Félix-Brasdefer)",
+   "kind": "the page, fetched 2027-01-01 at pragmatics.indiana.edu/speechacts/index.html (found by the ordinary result's title and site, B_O n=8)",
+   "role": "the chip 'Indiana University Bloomington +3' (before 'Types of Speech Acts')",
+   "files": {
+    "B3-indiana.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B3-indiana.txt",
+     "sha256": "160b9c084c9f3c89ccf046b623510ff8fc9e659261378f216ee131b898bac64f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B3-indiana",
+      "url": "https://pragmatics.indiana.edu/speechacts/index.html",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 200,
+      "final_url": "https://pragmatics.indiana.edu/speechacts/index.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "28726032b497ebf95864809081936e707521ffdbd96b6f0c344c1eb2e8d7326c",
+      "bytes": 39184,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://pragmatics.indiana.edu/speechacts/index.html",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'Indiana University Bloomington +3' (before 'Types of Speech Acts'); ordinary result 8"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Britannica — Speech act theory | Speech Acts, Pragmatics, Utterances (snippet only; HTTP 403)",
+   "kind": "the page at britannica.com/topic/speech-act-theory returned HTTP 403 to the row's agent string; not retried by another route; the ordinary result's snippet (B_O n=5) stands as its only text",
+   "role": "the chip 'Britannica +6' (before 'Key Ideas That Keep It Working')",
+   "files": {
+    "B4-britannica-snippet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B4-britannica-snippet.txt",
+     "sha256": "b8fdca4f9a6635d6ad375886513deae6df1fcb2d3a3dae7a3b7bbf02aabb52cd"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B4-britannica",
+      "url": "https://www.britannica.com/topic/speech-act-theory",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 403,
+      "final_url": "https://www.britannica.com/topic/speech-act-theory",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0c5b1515bc10d45fe9a39020e370fc959da8507dd84febb5e79a40717d02b413",
+      "bytes": 5257,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.britannica.com/topic/speech-act-theory",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'Britannica +6' (before 'Key Ideas That Keep It Working'); ordinary result 5"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (snippet)"
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "West Texas A&M University — Speech Act Theory (Dr. Jacobsen's course page)",
+   "kind": "the page, fetched 2027-01-01 at wtamu.edu/~mjacobsen/SpActCats.htm (found by the ordinary result's title, site and snippet, B_O n=7)",
+   "role": "the chip 'West Texas A&M University | WTAMU +1' (before 'Indirect speech acts')",
+   "files": {
+    "B5-wtamu.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B5-wtamu.txt",
+     "sha256": "cb031a129bceb9b86207df1550399e3c153cbb57fae38e18883b9295bcd726f9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B5-wtamu",
+      "url": "https://www.wtamu.edu/~mjacobsen/SpActCats.htm",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 200,
+      "final_url": "https://www.wtamu.edu/~mjacobsen/SpActCats.htm",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7b95b5def2144adf102c570a9838eea2c88d37c69427a5f65bce15401cc48da6",
+      "bytes": 14953,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.wtamu.edu/~mjacobsen/SpActCats.htm",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'West Texas A&M University | WTAMU +1' (before 'Indirect speech acts'); ordinary result 7"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Study.com — Speech Act Theory | Overview, Types & Pragmatics - Lesson (snippet only; HTTP 403)",
+   "kind": "the lesson's URL is not in the paste; one web search did not find it; one request to the lesson URL found by title (study.com/academy/lesson/speech-act-theory-definition-examples.html) returned HTTP 403; not retried; the ordinary result's snippet (B_O n=4) stands as its only text",
+   "role": "the chip 'Study.com +1' (before 'Where it shows up')",
+   "files": {
+    "B6-studycom-snippet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B6-studycom-snippet.txt",
+     "sha256": "cb795d15103635b9254317e1d700fefbcc120b3e792ab0ff159b207ab19883d9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B6-search",
+      "result": "the lesson's URL is not in the paste (the result shows 'https://study.com'); one web search on 2027-01-01 for the snippet's sentence did not find the lesson page; the URL requested was the lesson URL found by title, not confirmed by a listing"
+     },
+     {
+      "id": "B6-studycom",
+      "url": "https://study.com/academy/lesson/speech-act-theory-definition-examples.html",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 403,
+      "final_url": "https://study.com/academy/lesson/speech-act-theory-definition-examples.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b20ee2df20c276617f5b7e5940841307e9e991717cf6573798522357f9d1b469",
+      "bytes": 769,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://study.com/academy/lesson/speech-act-theory-definition-examples.html",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "chip 'Study.com +1' (before 'Where it shows up'); ordinary result 4"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (snippet)"
+  },
+  {
+   "id": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "ThoughtCo — What Is The Speech Act Theory: Definition and Examples (snippet only; HTTP 403)",
+   "kind": "named in T's body ('What Is Speech Act Theory on ThoughtCo'); the page at thoughtco.com/speech-act-theory-1691986 returned HTTP 403 to the row's agent string; not retried; the ordinary result's snippet (B_O n=2) stands as its only text",
+   "role": "body-named; unreachable; the snippet stands as its text",
+   "files": {
+    "B7-thoughtco-snippet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/B7-thoughtco-snippet.txt",
+     "sha256": "866872829cc800832dcb6b14bd6bf24f936a9a8310fa8cee0d38df233c77b352"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "B7-thoughtco",
+      "url": "https://www.thoughtco.com/speech-act-theory-1691986",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 403,
+      "final_url": "https://www.thoughtco.com/speech-act-theory-1691986",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b5578f4422d306823fc830eb395382b389d7391748d284e656259e1b0da1220f",
+      "bytes": 679985,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.thoughtco.com/speech-act-theory-1691986",
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "body-named ('What Is Speech Act Theory on ThoughtCo', T1-12); ordinary result 2"
+    }
+   ],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (snippet)"
+  },
+  {
+   "id": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "the '+N' sources behind the chips (+5, +1, +3, +6, +1, +1, +1: eighteen sources not shown)",
+   "kind": "the chips show one site label each and a count; the further sources are not in the paste; unresolved, no text, no claims",
+   "role": "unresolved: no text, no kernel (§5.2 records the gap)",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "id": "B8",
+      "result": "the chips show one site label each with a count; the further sources are not named in the paste and cannot be fetched"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "speech-act-theory-bare-aio-20270101",
+     "as": "the '+N' of the chips (+5, +1, +3, +6, +1, +1, +1), not shown"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — How to Do Things with Words",
+   "kind": "the article on Austin's book, fetched 2027-01-01 (linked from B2's see-also line, 'How to Do Things with Words – 1955 lecture series on speech acts by J. L. Austin'); read for the book's history",
+   "role": "B_R: Wikipedia's article on the founding text",
+   "files": {
+    "BR-wikipedia-htdtww.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/BR-wikipedia-htdtww.txt",
+     "sha256": "fbed3f06ab9099e44524ee47aec8ad12d3d2a04ac1e6bedc179370909e4d70d4"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "BR-wikipedia-htdtww",
+      "url": "https://en.wikipedia.org/wiki/How_to_Do_Things_with_Words",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/How_to_Do_Things_with_Words",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7e463660de250164ec81192bcf028cba17124c853fc451a191cdce821a43673c",
+      "bytes": 225055,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/How_to_Do_Things_with_Words",
+   "surfaced_by_T": [],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — J. L. Austin",
+   "kind": "the article on Austin, fetched 2027-01-01; read for his dates and the lectures",
+   "role": "B_R: Wikipedia's article on the theory's founder",
+   "files": {
+    "BR-wikipedia-austin.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/BR-wikipedia-austin.txt",
+     "sha256": "5756c7259fb1374c32dd788e852970c29edb277fd704b185d5bcadf9d2078b47"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "id": "BR-wikipedia-austin",
+      "url": "https://en.wikipedia.org/wiki/J._L._Austin",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/J._L._Austin",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4098aa5ec5526e21723dbc79e49c9dd48c45322337004ff83cdb6a0752eafb96",
+      "bytes": 435068,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/J._L._Austin",
+   "surfaced_by_T": [],
+   "names_operator": "not applicable (a received theory with no operator; the sources name its authors, Austin and Searle)",
+   "names_archive": "no (a text search of the saved text finds none of Sharks, Crimson Hexagonal, alexanarch, operative semiotics)"
+  },
+  {
+   "id": "B11",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — wbsearchentities for 'speech act theory' (HTTP 429, unreachable)",
+   "kind": "one request to the Wikidata API's entity search with the row's agent string returned HTTP 429 (rate limit); recorded unreachable and not retried by another route; no text, no claims",
+   "role": "B_R: Wikidata, unreachable (HTTP 429)",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "id": "BR-wikidata-search",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=speech%20act%20theory&language=en&format=json",
+      "at": "2027-01-01T22:12:32Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=speech%20act%20theory&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6b44950960eb86fe55d2d2bf0931779d714d365f8e063f38b2e35491216400b3",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=speech%20act%20theory&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "We are attuned in everyday conversation not primarily to the sentences we utter to one another, but to the speech acts that those utterances are used to perform: requests, warnings, invitations, promises, apologies, predictions, and the like.",
+   "claim": "speech acts: what utterances are used to perform (requests, warnings, promises …)",
+   "modality": "interpretation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what speech-act theory is",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Such acts are staples of communicative life, but only became a topic of sustained investigation, at least in the English-speaking world, in the middle of the twentieth century.",
+   "claim": "sustained investigation from the middle of the twentieth century",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Since that time “speech act theory” has become influential not only within philosophy, but also in linguistics, psychology, legal theory, artificial intelligence, literary theory, and feminist thought among other scholarly disciplines.",
+   "claim": "the theory's reach across disciplines, artificial intelligence among them",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "applications",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Recognition of the significance of speech acts has illuminated the ability of language to do other things than describe reality.",
+   "claim": "language does other things than describe reality",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": true,
+   "lineage": "what speech-act theory is",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2",
+   "quote": "Accordingly, a speech act is a type of act that can be performed by speaker meaning that one is doing so.",
+   "claim": "the entry's definition of a speech act (through Grice's speaker meaning)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what speech-act theory is",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2",
+   "quote": "A performative sentence is in the first person, present tense, indicative mood, active voice, that describes its speaker as performing a speech act.",
+   "claim": "the performative sentence defined; speech acts distinguished from performatives",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2",
+   "quote": "‘Speech act’ and ‘illocution’ will here be used synonymously. The latter term is due to Austin, who used ‘illocutionary force’ to refer to a dimension of communicative acts.",
+   "claim": "speech act and illocution synonymous; illocutionary force Austin's term",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "The Ordinary Language movement, with its broad claim that the meaning of an expression should be equated with its use, and its desire to transcend traditional philosophical perplexities, did not achieve the revolution of which Austin speaks. Nonetheless one of its enduring legacies is the notion of a speech act.",
+   "claim": "the speech act a legacy of the Ordinary Language movement",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.2",
+   "quote": "Austin, in How To Do Things With Words, details the conditions that must be met for a given speech act to be performed felicitously. Failures of felicity fall into two classes: misfires and abuses. The former are cases in which the putative speech act fails to be performed at all. … although it is a speech act, it fails to live up to a standard appropriate for speech acts of its kind.",
+   "claim": "felicity conditions; misfires and abuses",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "felicity conditions",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.2",
+   "quote": "Only an appropriate authority, speaking at the appropriate time and place, can: christen a ship, pronounce a couple married, appoint someone to an administrative post, declare the proceedings open, or rescind an offer.",
+   "claim": "some speech acts require an appropriate authority",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "felicity conditions",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§4.1",
+   "quote": "There must exist an accepted conventional procedure having a certain conventional effect, that procedure to include the uttering of certain words by certain persons in certain circumstances… (1962, p. 14).",
+   "claim": "Austin's first felicity condition, quoted (the conventional procedure)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "felicity conditions",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "Austin distinguishes illocutionary acts into five categories: verdictives (in which a speaker gives a verdict, e.g. acquitting and diagnosing), exercitives … behabitives (concerning attitudes and social behavior, e.g. apologizing and toasting), and expositives",
+   "claim": "Austin's five classes: verdictives, exercitives, commissives, behabitives, expositives",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "Searle (1975) criticizes Austin’s taxonomy on two central grounds. … Searle offers a new categorization of speech acts based on relatively clear principles of distinction.",
+   "claim": "Searle's critique of Austin's taxonomy and his new categorization",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3.4",
+   "quote": "my remark that you are standing on my foot is normally taken as, in addition, a demand that you move; my question whether you can pass the salt is normally taken as a request that you do so. These are examples of so-called indirect speech acts (Searle 1979).",
+   "claim": "indirect speech acts (Searle 1979)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F15": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "Austin called these characteristic aims of speech acts perlocutions (1962, p. 101). I can both urge and persuade you to shut the door, yet the former is an illocution while the latter is a perlocution.",
+   "claim": "perlocutions; urging against persuading",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F16": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.1",
+   "quote": "In an early challenge to Austin, Cohen (1964) argues that the notion of illocutionary force is otiose provided we already have in place the notion of a sentence’s meaning",
+   "claim": "Cohen's challenge: illocutionary force otiose",
+   "modality": "contested",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "critiques and the state of the theory",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.3",
+   "quote": "Searle 1969, p. 62–4, had argued that a performative formula such as “I promise to…” is an “illocutionary force indicator”",
+   "claim": "Searle 1969: the performative formula as a force indicator",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§6.2",
+   "quote": "Much literature concerned with speech acts is curiously disconnected from research in the semantics of natural language emphasizing pragmatic factors.",
+   "claim": "the scorekeeping model; speech-act literature disconnected from formal pragmatics",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "critiques and the state of the theory",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§9",
+   "quote": "it has been argued that patterns of social inequality can prevent members of certain groups from performing the speech acts they would choose to.",
+   "claim": "speech acts and social issues: inequality preventing speech acts (silencing)",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "critiques and the state of the theory",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "header; copyright",
+   "quote": "First published Tue Jul 3, 2007; substantive revision Thu Sep 24, 2020 … Copyright © 2020 by Mitchell Green",
+   "claim": "the entry's dates and author",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "reference works",
+   "date": "the entry as revised 24 September 2020 (first published 3 July 2007); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B1-sep.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F21": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "In the philosophy of language and linguistics, a speech act is something expressed by an individual that not only presents information but performs an action as well.",
+   "claim": "a speech act presents information and performs an action",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what speech-act theory is",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F22": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "The contemporary use of the term speech act goes back to J. L. Austin's development of performative utterances and his theory of locutionary, illocutionary, and perlocutionary acts.",
+   "claim": "the term's contemporary use goes back to Austin: performatives and the three acts",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "History",
+   "quote": "Speech act theory hails from Wittgenstein's philosophical theories. Wittgenstein believed meaning derives from pragmatic tradition, demonstrating the importance of how language is used to accomplish objectives within specific situations.",
+   "claim": "the theory traced to Wittgenstein's account of use",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "History",
+   "quote": "The term social act and some of the theory of this type of linguistic action are to be found in the fifth of Thomas Reid's Essays on the Active Powers of the Human Mind (1788, chapter VI, Of the Nature of a Contract).",
+   "claim": "Thomas Reid's social acts (1788)",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F25": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "History",
+   "quote": "Adolf Reinach (1883–1917)[8] and Stanislav Škrabec (1844–1918)[9] have been both independently credited with a fairly comprehensive account of social acts as performative utterances dating to 1913, long before Austin and Searle.",
+   "claim": "Reinach and Škrabec: social acts as performative utterances, 1913",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "History",
+   "quote": "The term speech act had also been already used by Karl Bühler.",
+   "claim": "Bühler's earlier use of the term",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F27": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Illocutionary acts",
+   "quote": "The first of these opinions is the one held by John L. Austin who coined the term speech act in his book How to Do Things with Words published posthumously in 1962.",
+   "claim": "Austin's book, published posthumously in 1962",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Illocutionary acts",
+   "quote": "whereas Austin emphasized the conventional interpretation of speech acts, Searle emphasized a psychological interpretation (based on beliefs, intentions, etc.)",
+   "claim": "Austin's conventional against Searle's psychological interpretation",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Formalization",
+   "quote": "There is no agreed formalization of Speech Act theory.",
+   "claim": "no agreed formalization",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "critiques and the state of the theory",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F30": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "In computer science",
+   "quote": "Multi-agent systems sometimes use speech act labels to express the intent of an agent when it sends a message to another agent. … There are at least two standardisations of speech act labelled messaging: KQML and FIPA.",
+   "claim": "speech-act labels in multi-agent messaging: KQML and FIPA",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "applications",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "In computer science",
+   "quote": "Another highly influential view of speech acts has been in the conversation for action developed by Terry Winograd and Fernando Flores in their 1986 text",
+   "claim": "Winograd and Flores's conversation for action (1986)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "applications",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Other uses",
+   "quote": "The study of speech acts is prevalent in legal theory since laws themselves can be interpreted as speech acts.",
+   "claim": "laws as speech acts",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "applications",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Other uses",
+   "quote": "Brisset argues that models perform actions in different fields (scientific, academic, practical, and political). … in 2016 the notion of \"financial Logos\" was defined as the speech act of mathematical modelling of financial risks.",
+   "claim": "economic and financial models read as speech acts",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "applications",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "See also",
+   "quote": "How to Do Things with Words – 1955 lecture series on speech acts by J. L. Austin",
+   "claim": "the book described as the 1955 lecture series",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B2-wikipedia.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "internally_inconsistent within the field on the work's date (§4.3): B2's see-also line gives 'How to Do Things with Words – 1955 lecture series', B2's body 'published posthumously in 1962' (F27), B9 'First issued in 1962 … based on the William James Lectures … in 1955' (F49); B10 titles the work 'How to Do Things with Words (1955)' in its lead (not ledgered). Both dates carried: 1955 the lectures, 1962 the book"
+   ]
+  },
+  "F35": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "Speech acts represent a key concept in the field of pragmatics which can be broadly defined as language use in context taking into account the speaker’s and the addressee’s verbal and non-verbal contributions to the negotiation of meaning in interaction.",
+   "claim": "speech acts a key concept of pragmatics",
+   "modality": "interpretation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what speech-act theory is",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F36": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "This view of language rejected the ideas of logical positivism of the 1930s that believed that the main function of language was to describe true or false statements.",
+   "claim": "the view rejected logical positivism's true-or-false function of language",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F37": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "it was in the mid-1950’s that philosophical thinking brought speech act theory to life with the seminal work on speech acts by J. L. Austin and John Searle",
+   "claim": "the mid-1950s, Austin and Searle (the page's coarse dating)",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "coarse dating: the page puts Austin's and Searle's seminal work together in the mid-1950s; Searle's Speech Acts is 1969 (F17, D432-01); carried as the source states it"
+   ]
+  },
+  "F38": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "Austin proposed a three-way taxonomy of speech acts: (i) a locutionary act refers to the act of saying something meaningful … (ii) an illocutionary act is performed by saying something that has a conventional force … (iii) a perlocutionary act refers to what we achieve",
+   "claim": "Austin's locutionary, illocutionary and perlocutionary acts",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "Austin's acts and performatives",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F39": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "For these actions to be accomplished, they must be executed under the appropriate conditions: (i) a conventional procedure and effect; (ii) the appropriate circumstances; (iii) the correct and complete execution of the procedure by all persons; and (iv) certain thoughts and feelings",
+   "claim": "Austin's four conditions (1962: 14-15)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "felicity conditions",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F40": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "Searle’s (1976) classification of speech acts classified according to the illocutionary point, psychological state, and the direction of fit (word to world or world to word) Representatives: conclude, confess Directives: requests, suggestions, invitations Commissives: promises, requests, offers Expressives: complaints, apologies Declarations: to baptize, to declare war",
+   "claim": "Searle's five classes (1976) with examples",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F41": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Speech Acts",
+   "quote": "Although the idea that language is used to express social action was initially conceptualized in Plato’s Cratylus (1875)",
+   "claim": "the idea traced to Plato's Cratylus",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory's genealogy",
+   "date": "the page as fetched 2027-01-01 (copyright 2026)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B3-indiana.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the page's date '(1875)' is that of an edition of the Cratylus (the dialogue is Plato's); carried as the source states it"
+   ]
+  },
+  "F42": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "snippet (ordinary result 5)",
+   "quote": "Speech act theory, Theory of meaning that holds that the meaning of linguistic expressions can be explained in terms of the rules governing",
+   "claim": "a theory of meaning in terms of the rules governing expressions (snippet, truncated)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what speech-act theory is",
+   "date": "the snippet of ordinary result 5, dated 4 November 2026 on the page",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B4-britannica-snippet.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F43": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Constatives--“Statements, assertions, and utterances” characterized by truth or falseness. … Performatives--Statements, assertions, and utterances that do things.",
+   "claim": "constatives and performatives",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the course page as fetched 2027-01-01 (undated)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B5-wtamu.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F44": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "felicity conditions",
+   "quote": "These assumptions are called felicity conditions and are often divided into three categories: essential conditions, sincerity conditions, and preparatory conditions.",
+   "claim": "felicity conditions in three categories",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "felicity conditions",
+   "date": "the course page as fetched 2027-01-01 (undated)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B5-wtamu.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F45": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Types of Force",
+   "quote": "There are three types of force typically cited in Speech Act Theory: … Illocutionary force—performative function (implication of speaker)",
+   "claim": "three forces: locutionary, illocutionary, perlocutionary",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Austin's acts and performatives",
+   "date": "the course page as fetched 2027-01-01 (undated)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B5-wtamu.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F46": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "category table",
+   "quote": "Representatives Tell how things are Concluding Directives Encourage action Requesting Commissives Commit speaker to action Promising Expressives Express psychological state Thanking Declarations Change the state of affairs Christening",
+   "claim": "the five performative categories with their actions and examples",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Searle's taxonomy and indirect speech acts",
+   "date": "the course page as fetched 2027-01-01 (undated)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B5-wtamu.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F47": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "snippet (ordinary result 4)",
+   "quote": "Speech act theory can be defined as the idea that language contains meaning beyond just the definition of the words that are used.",
+   "claim": "meaning beyond the words' definitions (snippet)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what speech-act theory is",
+   "date": "the snippet of ordinary result 4, 2027-01-01 (undated)",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B6-studycom-snippet.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F48": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "snippet (ordinary result 2)",
+   "quote": "Speech act theory explains how words can not only inform but also perform actions through speech. John Searle identified five speech act",
+   "claim": "words inform and perform; Searle's five (snippet, truncated)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "what speech-act theory is",
+   "date": "the snippet of ordinary result 2, dated 29 April 2025 on the page",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (B7-thoughtco-snippet.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F49": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "How to Do Things with Words is a posthumously published book of lectures by the English philosopher J. L. Austin. First issued in 1962 by Clarendon Press and Harvard University Press, it is based on the William James Lectures that Austin delivered at Harvard University in 1955.",
+   "claim": "the book: posthumous, 1962; the lectures: Harvard, 1955",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-htdtww.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F50": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The work is widely regarded as the founding text of speech act theory and a classic of ordinary language philosophy and linguistic pragmatics.",
+   "claim": "the founding text of the theory",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-htdtww.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F51": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Background",
+   "quote": "Austin died in 1960, before preparing the lectures for publication. The 1962 volume was edited from his notes by the Oxford philosopher J. O. Urmson",
+   "claim": "Austin died in 1960; Urmson edited the 1962 volume",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-htdtww.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F52": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Background",
+   "quote": "A corrected and expanded second edition, edited by Urmson and Marina Sbisà, was published in 1975",
+   "claim": "the second edition, 1975 (Urmson and Sbisà)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-htdtww.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F53": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Background",
+   "quote": "He reports that the views underlying the lectures were already in place by 1939 and were first used in his 1946 paper \"Other Minds\".",
+   "claim": "the views in place by 1939; first used in 'Other Minds' (1946)",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-htdtww.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F54": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "John Langshaw Austin (26 March 1911 – 8 February 1960) was an English philosopher of language and leading proponent of ordinary language philosophy, best known for developing the theory of speech acts.",
+   "claim": "Austin's dates and standing",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-austin.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F55": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Life",
+   "quote": "in 1955 delivering the William James Lectures at Harvard that would become How to Do Things with Words",
+   "claim": "the 1955 William James Lectures",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "publication history",
+   "date": "the article as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/speech-act-theory-20270101/sources/ (BR-wikipedia-austin.txt; whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Stanford Encyclopedia of Philosophy — Speech Acts (Mitchell Green; first published 2007, substantive revision 2020)",
+  "B2": "Wikipedia — Speech act",
+  "B3": "Indiana University Bloomington — Speech Acts (Pragmatics & Discourse at IU, César Félix-Brasdefer)",
+  "B4": "Britannica — Speech act theory | Speech Acts, Pragmatics, Utterances (snippet only; HTTP 403)",
+  "B5": "West Texas A&M University — Speech Act Theory (Dr. Jacobsen's course page)",
+  "B6": "Study.com — Speech Act Theory | Overview, Types & Pragmatics - Lesson (snippet only; HTTP 403)",
+  "B7": "ThoughtCo — What Is The Speech Act Theory: Definition and Examples (snippet only; HTTP 403)",
+  "B8": "the '+N' sources behind the chips (+5, +1, +3, +6, +1, +1, +1: eighteen sources not shown)",
+  "B9": "Wikipedia — How to Do Things with Words",
+  "B10": "Wikipedia — J. L. Austin",
+  "B11": "Wikidata — wbsearchentities for 'speech act theory' (HTTP 429, unreachable)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8"
+  ],
+  "B_R": [
+   "B9",
+   "B10",
+   "B11"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": 1,
+   "site": "Wikipedia",
+   "title": "Speech act",
+   "snippet": "Speech act theory hails from Wittgenstein's philosophical theories. Wittgenstein believed meaning derives from pragmatic tradition, demonstrating the ...",
+   "is": "B2 (carried in B_D)",
+   "archive": false
+  },
+  {
+   "n": 2,
+   "site": "ThoughtCo",
+   "title": "What Is The Speech Act Theory: Definition and Examples",
+   "snippet": "Apr 29, 2025 — Speech act theory explains how words can not only inform but also perform actions through speech. John Searle identified five speech act ...",
+   "is": "B7 (carried in B_D; its snippet its text)",
+   "archive": false
+  },
+  {
+   "n": 3,
+   "site": "Stanford Encyclopedia of Philosophy",
+   "title": "Speech Acts - Stanford Encyclopedia of Philosophy",
+   "snippet": "On this conception, resigning, promising, asserting and asking are all speech acts, while convincing, insulting and growing six inches are not.",
+   "is": "B1 (carried in B_D)",
+   "archive": false
+  },
+  {
+   "n": 4,
+   "site": "Study.com",
+   "title": "Speech Act Theory | Overview, Types & Pragmatics - Lesson",
+   "snippet": "Speech act theory can be defined as the idea that language contains meaning beyond just the definition of the words that are used.",
+   "is": "B6 (carried in B_D; its snippet its text)",
+   "archive": false
+  },
+  {
+   "n": 5,
+   "site": "Britannica",
+   "title": "Speech act theory | Speech Acts, Pragmatics, Utterances",
+   "snippet": "Nov 4, 2026 — Speech act theory, Theory of meaning that holds that the meaning of linguistic expressions can be explained in terms of the rules governing ...",
+   "is": "B4 (carried in B_D; its snippet its text)",
+   "archive": false
+  },
+  {
+   "n": 6,
+   "site": "ResearchGate",
+   "title": "(PDF) Speech Act Theory: From Austin to Searle",
+   "snippet": "Sep 4, 2026 — The speech act theory is one of the rigorous attempts to systematically explain the workings of language. It is not only widely influential ...",
+   "is": "third party; recorded, not fetched",
+   "archive": false
+  },
+  {
+   "n": 7,
+   "site": "West Texas A&M University | WTAMU",
+   "title": "Speech Act Theory",
+   "snippet": "For performatives to actually \"perform,\" both speaker and audience must accept certain assumptions about the speech act. These assumptions are called ...",
+   "is": "B5 (carried in B_D)",
+   "archive": false
+  },
+  {
+   "n": 8,
+   "site": "Indiana University Bloomington",
+   "title": "Speech Acts - Pragmatics & Discourse at IU - Indiana University Bloomington",
+   "snippet": "Speech acts represent a key concept in the field of pragmatics which can be broadly defined as language use in context taking into account the speaker's and the ...",
+   "is": "B3 (carried in B_D)",
+   "archive": false
+  },
+  {
+   "n": 9,
+   "site": "Christ Over All",
+   "title": "Speech Act Theory, Scripture, and The Holy Spirit",
+   "snippet": "Speech act theory is an aspect of philosophy, particularly the philosophy of language. ... It has been adapted for use by theologians and applied judiciously to ...",
+   "is": "third party; recorded, not fetched",
+   "archive": false
+  }
+ ]
+}

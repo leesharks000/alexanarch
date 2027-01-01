@@ -1,0 +1,418 @@
+{
+ "id": "EA-NEGONT-02-NON-CLAIMS-ml-classifiers-particle-accelerators",
+ "title": "NonWiki — the field claims of /non/ml-classifiers-particle-accelerators/, quoted",
+ "canonical": "https://www.alexanarch.org/non/claims/ml-classifiers-particle-accelerators.json",
+ "index": "https://www.alexanarch.org/non/claims.json",
+ "date": "2026-11-25",
+ "row": "ml-classifiers-particle-accelerators",
+ "axn": "AXN:0715.NON.❤️◇♆⏩✋🏠",
+ "row_sha256": "819aa6d6bc26b6f7fb7a078714e5b2838e134a3b64d52f298638ac29ac69006e",
+ "count": 45,
+ "claims": [
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F1",
+   "quote": "We explore the possibility of using a Machine Learning (ML) algorithm to identify the source of occasional poor performance of the Particle Accumulator Ring (PAR) and the Linac-To-PAR (LTP) transport line, which are parts of the injector complex of the Advanced Photon Source (APS) at Argonne National Lab.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F2",
+   "quote": "The cause of reduced injection or extraction efficiencies may be as simple as one parameter being out of range. Still, it may take an expert considerable time to notice it, whereas a well-trained ML model can point at it instantly.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F3",
+   "quote": "This contribution investigates the possibility to use unsupervised and supervised Machine Learning (ML) methods for anomaly detection and classification in the Particle Accumulator Ring (PAR) and in the Linac-To-PAR (LTP) transport line in the injector complex of the Advanced Photon Source (APS) at Argonne National Lab.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Introduction",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F4",
+   "quote": "We create intentional perturbations in PAR and LTP, which result in poor injection and extraction efficiencies. Then, these data are used for training and testing of various ML models.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Introduction",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F5",
+   "quote": "Overall, we logged about 9000 PVs related to PAR, LTP, and the linac.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Data",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F6",
+   "quote": "An autoencoder is used for anomaly detection in the following way. First, it is trained on the baseline data, so that it can learn various patterns, typical for the baseline data only. Then, when it encounters an anomalous data sample, it is unlikely to reconstruct it well. Hence, the reconstruction error constitutes an anomaly score.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Unsupervised anomaly detection",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F7",
+   "quote": "One can train the neural network classifier on the data from the beginning of one study, and test it on the data from the end of the same study (a few hours apart). In this case, the prediction accuracy on the test data was above 99 % for each of our study shifts.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Supervised classification",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F8",
+   "quote": "One drawback of supervised ML models is that they require labeled data for training.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Supervised classification",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F9",
+   "quote": "The neural network classifier for the considered anomalies in PAR and LTP is rather accurate and its performance does not degrade significantly with time on a scale of a couple months, see Fig. 1.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Conclusion",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F10",
+   "quote": "Even though this was a proof-of-principle experiment, the obtained classifier may be useful in real life, if the current meter for one of the considered magnets (see Fig. 1) becomes faulty and stops reflecting the real magnetic field.",
+   "source": "B1",
+   "source_label": "jacow.org — Machine Learning for Anomaly Detection and Classification in Particle Accelerators",
+   "locus": "Conclusion",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F11",
+   "quote": "Particle accelerator failures lead to unscheduled downtime and lower reliability. Although simple to mitigate while they are actually happening such failures are difficult to predict or identify beforehand.",
+   "source": "B2",
+   "source_label": "ScienceDirect.com — Predicting particle accelerator failures using binary classifiers",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F12",
+   "quote": "In this work we propose using machine learning approaches to predict machine failures via beam current measurements before they actual occur. To demonstrate this technique in this paper we examine beam pulses from the Oakridge Spallation Neutron Source (SNS).",
+   "source": "B2",
+   "source_label": "ScienceDirect.com — Predicting particle accelerator failures using binary classifiers",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F13",
+   "quote": "By evaluating a pulse against a set of common classification techniques we show that accelerator failure can be identified prior to actually failing with almost 80% accuracy.",
+   "source": "B2",
+   "source_label": "ScienceDirect.com — Predicting particle accelerator failures using binary classifiers",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F14",
+   "quote": "We also show that tuning classifier parameters and using pulse properties for refining datasets can further lead to almost 92% accuracy in classification of bad pulses.",
+   "source": "B2",
+   "source_label": "ScienceDirect.com — Predicting particle accelerator failures using binary classifiers",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F15",
+   "quote": "Most importantly, in the paper we establish there is information about the failure encoded in the pulses prior to it, so we also present a list of feasible next steps for increasing pulse classification accuracy.",
+   "source": "B2",
+   "source_label": "ScienceDirect.com — Predicting particle accelerator failures using binary classifiers",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F16",
+   "quote": "Complex dynamical systems, such as particle accelerators, often require complicated and time-consuming tuning procedures for optimal performance.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F17",
+   "quote": "To address this, we propose a Classifier-pruned Bayesian Optimization-based Latent space Tuner (CBOL-Tuner), a framework for efficient exploration within a temporally-structured latent space.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F18",
+   "quote": "Classifier-pruned Bayesian optimizer (C-BO): A Bayesian optimizer that sequentially explores the latent space to maximize the negative of the total beam loss (or minimize the total beam loss). The exploration history is filtered through a pretrained ResNet50 classifier to eliminate non-physical signals.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Introduction (contributions)",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F19",
+   "quote": "The classifier is trained with high accuracy ( $\\sim 0.99989$ ) to map phase space projections (X) across different modules into 48 classes (m).",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Theoretical background",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F20",
+   "quote": "Classifier-pruned BO is designed to discard explored points ( $z_{1:48}$ ) if their decoding ( $X_{1:48}$ ) does not belong to the true classes.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Theoretical background",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F21",
+   "quote": "High-Performance Simulator (HPSim) is an open-source, GPU-accelerated code developed at Los Alamos National Laboratory (LANL) for simulations of multi-particle beam dynamics (Pang and Rybarcyk (2014)). The software is designed to replicate the accelerator and, therefore, provides a realistic representation of the true beam used at the Los Alamos Neutron Science Center (LANSCE).",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Results",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F22",
+   "quote": "CBOL-Tuner demonstrates superior performance in identifying multiple optimal settings and outperforms alternative global optimization methods.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F23",
+   "quote": "While a minor offset is observed between the predicted and true optimal values, CBOL-Tuner demonstrates consistent performance, producing significantly lower values of total beam loss.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Discussions",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F24",
+   "quote": "Currently, the method is implemented as a post-processing step, meaning it does not directly influence the exploration process of BO.",
+   "source": "B3",
+   "source_label": "arXiv.org — Classifier-pruned Bayesian optimization for particle accelerator tuning - arXiv",
+   "locus": "Discussions",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F25",
+   "quote": "Scientists and engineers have designed and built a novel machine learning system to use with the Continuous Electron Beam Accelerator Facility (CEBAF). The system monitors structures called accelerator cavities inside the particle accelerator.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "The Science",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F26",
+   "quote": "Problems in these cavities can cause the CEBAF to trip off like a fuse.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "The Science",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F27",
+   "quote": "In its first field test, the machine learning system correctly identified which of these cavities were tripping off about 85 percent of the time. About 78 percent of the time, the system also correctly identified what kind of fault caused each cavity to trip.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "The Science",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F28",
+   "quote": "Previously, when an accelerator cavity or series of cavities faulted in CEBAF, accelerator experts needed to take time to diagnose the issue.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "Summary",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F29",
+   "quote": "The system was connected to the control system for about 20 percent of the accelerator cavities in the machine. In a two-week test of the system in March 2020, CEBAF experienced a few hundred faults that the system analyzed.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "Summary",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F30",
+   "quote": "It provided almost real-time feedback to operators, allowing them to use the information to recover faulted cavities quickly, reducing the time CEBAF's electron beam was not available for research.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "Summary",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F31",
+   "quote": "Additional results are under analysis after further system tests with the machine learning system. If results are favorable, the team hopes to expand the system to more accelerator cavities.",
+   "source": "B4",
+   "source_label": "Jefferson Lab — Machine Learning System Improves Accelerator Diagnostics - Jefferson Lab",
+   "locus": "Summary",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F32",
+   "quote": "A Los Alamos National Laboratory-led project presents a machine learning algorithm that harnesses artificial intelligence capabilities to help tune accelerators, making continuous adjustments that keep the beam precise and useful for scientific discovery.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶1",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F33",
+   "quote": "said Alexander Scheinker, research and development engineer at Los Alamos and the project's lead. \"Factors like vibrations and temperature changes can cause problems for accelerators, which have thousands of components, and even the best accelerator technicians can struggle to identify and address issues or return them to optimum parameters quickly. It is a high-dimensional optimization problem that must be repeated again and again as the systems drift with time. Turning these machines on after an outage or retuning between different experiments can take weeks.\"",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶2 (Scheinker)",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F34",
+   "quote": "In a collaboration with Lawrence Berkeley National Laboratory, the approach developed by Scheinker couples adaptive feedback control algorithms, deep convolutional neural networks and physics-based models in one large feedback loop to make better, noninvasive predictions that enable autonomous control of compact accelerators.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶3",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F35",
+   "quote": "But because they are based on local accelerator feedback, such algorithms can get stuck with a local solution that is not the overall best solution. Machine learning algorithms, however, can use training data to identify relationships between data and results with a higher-level, global view.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "Teaching machine learning applications",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F36",
+   "quote": "The team has developed an adaptive version of the advanced generative AI process known as diffusion, which includes the capability to virtually diagnose the accelerator beam. The non-invasive approach, described in Scientific Reports, means that diagnostics can occur in real time during beam operations.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "Teaching machine learning applications",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F37",
+   "quote": "Demonstrating the diffusion-based model at the European X-Ray Free-Electron Laser Facility, an X-ray pulse accelerator in Germany, the team was able to capture images of the particle beam in respect to time versus energy.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶ European XFEL",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F38",
+   "quote": "The cDVAE was able to extrapolate beyond the training data and between various beam setups, suggesting its potential as a general method that can be applied for accelerator diagnostics.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶ cDVAE",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F39",
+   "quote": "\"The results we've seen from our diffusion model studies show a great deal of promise,\" Scheinker said.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶ Scheinker quote",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F40",
+   "quote": "Scheinker's team at Los Alamos is also developing such adaptive diffusion models for the Laboratory's LANSCE accelerator.",
+   "source": "B5",
+   "source_label": "Los Alamos National Laboratory (.gov) — AI algorithms used to tune particle accelerators | LANL",
+   "locus": "¶ LANSCE",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F41",
+   "quote": "Particle accelerators are extremely complex systems that are expected to operate on high availability. Predicting impending failures only by utilizing data collected from diagnostic equipment already on board can help operators to avoid installing expensive sensors, unscheduled downtime and associated costs.",
+   "source": "B6",
+   "source_label": "Oak Ridge National Laboratory (ORNL) (.gov) — A machine learning approach for particle accelerator errant beam prediction ...",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F42",
+   "quote": "For this purpose we explore the predictive power of Machine Learning algorithms to detect faulty beams prior to the failure. In this study, we propose a Machine Learning approach to model mapping from a pair of sensors located across the accelerator.",
+   "source": "B6",
+   "source_label": "Oak Ridge National Laboratory (ORNL) (.gov) — A machine learning approach for particle accelerator errant beam prediction ...",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F43",
+   "quote": "While the model is trained to represent normal operation, we evaluate the predictive performance on known faulty beam pulses.",
+   "source": "B6",
+   "source_label": "Oak Ridge National Laboratory (ORNL) (.gov) — A machine learning approach for particle accelerator errant beam prediction ...",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F44",
+   "quote": "We also investigate the model performance on unseen data through k-fold cross-validation. Then we recap the analysis with a neural architecture search and hyperparameter optimization study to fine tune our initial model.",
+   "source": "B6",
+   "source_label": "Oak Ridge National Laboratory (ORNL) (.gov) — A machine learning approach for particle accelerator errant beam prediction ...",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  },
+  {
+   "row": "ml-classifiers-particle-accelerators",
+   "id": "F45",
+   "quote": "This paper will also introduce a sustainable framework that can standardize Machine Learning workflow applied to particle accelerators.",
+   "source": "B6",
+   "source_label": "Oak Ridge National Laboratory (ORNL) (.gov) — A machine learning approach for particle accelerator errant beam prediction ...",
+   "locus": "Abstract",
+   "url": "https://www.alexanarch.org/non/ml-classifiers-particle-accelerators/"
+  }
+ ]
+}

@@ -1,0 +1,927 @@
+{
+ "row": "lhc-trigger-foreclosure",
+ "address": "LHC trigger foreclosure",
+ "addresses": [
+  "LHC trigger foreclosure"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or lede, defined terms, headline claims, stated limits, criticism; quotes verbatim from the saved page texts (whitespace-normalised for the check); the snippet-only chip quoted from the raw paste",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2"
+  ],
+  "B_R": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5",
+   "W"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, the two chips of T's answer (site labels only, both the homonym's); B_R, Wikipedia's trigger article, Finke et al.'s abstract, the CDS records of AXOL1TL and CICADA (unreachable), Wikipedia's Foreclosure article and the record of Wikipedia's state for the address; B_O, the nine ranked results of the raw paste, in order, recorded by site, title and snippet (none the archive's or an entity site's, so none fetched)"
+ },
+ "B_note": "B_D: chip 1 Louisiana Housing Corporation (LHC) (.gov) (+4), identified by search as the agency's 'Guide to Foreclosure Prevention Steps'; chip 2 California Courts Self-Help (.gov) (+1), identified by search as the Self-Help Guide's 'Guide to foreclosures'; both the homonym's. The chips' '+N' sources are not in the paste. B_R: R1 Wikipedia 'Trigger (particle physics)'; R2 Finke et al. (2021), arXiv abstract; R3, R4 the CDS records of AXOL1TL and CICADA (bot check, unreachable); R5 Wikipedia 'Foreclosure' (the homonym); W the record of Wikipedia's search and the agency's title (HTTP 429). B_O: nine ranked results, all the collider's.",
+ "lineage_note": "Lineages (§3.6): the trigger (R1); rates at the LHC (R1); autoencoders and model independence (R2); the inversion asymmetry (R2, with the archive's #932, #931, #1449 beside it); the housing agency (B1); mortgage foreclosure (B2, R5: one lineage, the earliest saved instance the agency's page of 2 September 2026); the word (R5).",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/ (raw response and text per source; sha256 of each in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Louisiana Housing Corporation (LHC) (.gov) — Guide to Foreclosure Prevention Steps (chip 1, '+4')",
+   "kind": "the Louisiana Housing Corporation's blog page 'Guide to Foreclosure Prevention Steps' (Office of Public Affairs), https://www.lhc.la.gov/blog/foreclosureprevention; the chip carries the site label only and stands after the lede, which names 'the Louisiana Housing Corporation Foreclosure Prevention Guide'; identified by a web search by site and that title (the only page of the site so titled); identification probable, not shown by the paste. The homonym's card: it concerns mortgage foreclosure at a state housing agency, not the entity",
+   "role": "source panel chip 1 (site label only), the homonym's; identified by search (probable)",
+   "files": {
+    "B1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/B1.txt",
+     "sha256": "fc2ba59658de3aab7d7ae55ecb26e778389d7fe7e4bb88a8424c88a0b5fe6f55"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.lhc.la.gov/blog/foreclosureprevention",
+      "at": "2027-01-01T22:12:41Z",
+      "http": 200,
+      "final_url": "https://www.lhc.la.gov/blog/foreclosureprevention",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "32696880fa4c9bb935ad6cadc147ca3e3e1bd1e25d3e0bef06a3fc7a927ea7c4",
+      "bytes": 141344,
+      "files": {
+       "B1.raw.html": "32696880fa4c9bb935ad6cadc147ca3e3e1bd1e25d3e0bef06a3fc7a927ea7c4",
+       "B1.txt": "fc2ba59658de3aab7d7ae55ecb26e778389d7fe7e4bb88a8424c88a0b5fe6f55"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by site and the title or sentences the chip stands beside (2027-01-01)"
+      ],
+      "result": "identified (probable): the chip gives the site label only; the site's page titled 'Guide to Foreclosure Prevention Steps' (the lede names 'the Louisiana Housing Corporation Foreclosure Prevention Guide')"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.lhc.la.gov/blog/foreclosureprevention",
+   "surfaced_by_T": [
+    {
+     "slug": "lhc-trigger-foreclosure-bare-aio-20270101",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "California Courts Self-Help (.gov) — Guide to foreclosures (chip 2, '+1')",
+   "kind": "the Judicial Branch of California's Self-Help Guide page 'Guide to foreclosures', https://selfhelp.courts.ca.gov/foreclosures; the chip carries the site label only and stands after the paragraph on 'Other default triggers' (property taxes, insurance, HOA dues); identified by a web search by site and the sentences it stands beside (the guide's overview page, which names HOA dues and court judgments as debts that can lead to foreclosure); identification probable. The homonym's card",
+   "role": "source panel chip 2 (site label only), the homonym's; identified by search (probable)",
+   "files": {
+    "B2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/B2.txt",
+     "sha256": "3ae49cfe267c9b930ad24f735addf1eaf4fb4f7f9147c5af943fb5a8631034df"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://selfhelp.courts.ca.gov/foreclosures",
+      "at": "2027-01-01T22:12:42Z",
+      "http": 200,
+      "final_url": "https://selfhelp.courts.ca.gov/foreclosures",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "74535f0a19dc3ceca99079af309a42becdc57e95dce50f206d1cf0b09d070bb3",
+      "bytes": 177762,
+      "files": {
+       "B2.raw.html": "74535f0a19dc3ceca99079af309a42becdc57e95dce50f206d1cf0b09d070bb3",
+       "B2.txt": "3ae49cfe267c9b930ad24f735addf1eaf4fb4f7f9147c5af943fb5a8631034df"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by site and the title or sentences the chip stands beside (2027-01-01)"
+      ],
+      "result": "identified (probable): the chip gives the site label only; the Self-Help Guide's overview 'Guide to foreclosures' (HOA dues and other debts, beside which the chip stands)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://selfhelp.courts.ca.gov/foreclosures",
+   "surfaced_by_T": [
+    {
+     "slug": "lhc-trigger-foreclosure-bare-aio-20270101",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Trigger (particle physics)",
+   "kind": "the English Wikipedia article 'Trigger (particle physics)', https://en.wikipedia.org/wiki/Trigger_(particle_physics) (rendered page and wikitext saved; oldid 1188410834, last edited 5 December 2023; a stub); the article for the sense the entity's name carries; not a card",
+   "role": "B_R: Wikipedia's article on the trigger; T's second sense shares its grain (the 40 MHz event rate of the LHC), recorded, never evidence of what T drew on (§0.3)",
+   "files": {
+    "R1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/R1.txt",
+     "sha256": "d98425c963fb04d3dfb78402b13412c4aff617e1b6dbf3b7a6172cd0978aae87"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Trigger_(particle_physics)",
+      "at": "2027-01-01T22:12:42Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Trigger_(particle_physics)",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6b81c3d53ac9be0c859cda1139e33ff3b2f9e859361d4d815bf5ca5acb169548",
+      "bytes": 67083,
+      "files": {
+       "R1.raw.html": "6b81c3d53ac9be0c859cda1139e33ff3b2f9e859361d4d815bf5ca5acb169548",
+       "R1.txt": "d98425c963fb04d3dfb78402b13412c4aff617e1b6dbf3b7a6172cd0978aae87"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Trigger_(particle_physics)&action=raw",
+      "at": "2027-01-01T22:12:42Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Trigger_(particle_physics)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "72438ff522b04e7ae07e7bfca6306bd70676b609756a157c11516a5692920c3a",
+      "bytes": 1578,
+      "files": {
+       "R1-raw.raw.html": "72438ff522b04e7ae07e7bfca6306bd70676b609756a157c11516a5692920c3a",
+       "R1-raw.txt": "b00b6df3b95596631966522615f6671751adce5c31297aa5dcf8f29191ace90e"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/wiki/Trigger_(particle_physics)",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "card": "arXiv:2104.09051 — Finke, Krämer, Morandini, Mück and Oleksiyuk, 'Autoencoders for unsupervised anomaly detection in high energy physics' (abstract)",
+   "kind": "the arXiv abstract page of Finke et al. (2021), JHEP 06 (2021) 161, https://arxiv.org/abs/2104.09051; the field's own result on which the archive's reading turns (the inversion asymmetry); open; abstract only",
+   "role": "B_R: the field's primary result on the direction-dependence of reconstruction-loss autoencoders; not a card",
+   "files": {
+    "R2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/R2.txt",
+     "sha256": "716916698051f475cfa78826cb021d41f69590a81f2c7f5be3349b175d1b70e6"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://arxiv.org/abs/2104.09051",
+      "at": "2027-01-01T22:12:42Z",
+      "http": 200,
+      "final_url": "https://arxiv.org/abs/2104.09051",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e08562e2e4b1bd9a89ac2ae766fd56a08af4402138b60a4e5e19dc854d47f116",
+      "bytes": 44642,
+      "files": {
+       "R2.raw.html": "e08562e2e4b1bd9a89ac2ae766fd56a08af4402138b60a4e5e19dc854d47f116",
+       "R2.txt": "716916698051f475cfa78826cb021d41f69590a81f2c7f5be3349b175d1b70e6"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://arxiv.org/abs/2104.09051",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R3",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "card": "CERN Document Server 2942560 — CMS-DP-2025-061, AXOL1TL (unreachable)",
+   "kind": "the CDS record of the CMS detector performance note on AXOL1TL, https://cds.cern.ch/record/2942560; the request with the brief's agent string returned a proof-of-work bot check (Anubis, HTTP 200 with no record text); recorded as unreachable and not retried by another route",
+   "role": "B_R: the deployed system's own record; unreadable; no claims",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://cds.cern.ch/record/2942560",
+      "at": "2027-01-01T22:12:42Z",
+      "http": 200,
+      "final_url": "https://cds.cern.ch/record/2942560",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "76a6c207d9da7d8c0a1f4899f1daa09c948b37b3fce83807b0729f309953243b",
+      "bytes": 7146,
+      "files": {
+       "R3.raw.html": "76a6c207d9da7d8c0a1f4899f1daa09c948b37b3fce83807b0729f309953243b",
+       "R3.txt": "aae36d62c7f0de8691e2a85516d3647c73a6454829b05ff181efe3ecaaa95a97"
+      },
+      "result": "unreachable: HTTP 200 with a proof-of-work bot check (Anubis) in place of the record; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": "https://cds.cern.ch/record/2942560",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "R4",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "card": "CERN Document Server 2917884 — CMS-DP-2024-121, CICADA (unreachable)",
+   "kind": "the CDS record of the CMS detector performance note on CICADA, https://cds.cern.ch/record/2917884; the same bot check; recorded as unreachable and not retried",
+   "role": "B_R: the deployed system's own record; unreadable; no claims",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://cds.cern.ch/record/2917884",
+      "at": "2027-01-01T22:12:44Z",
+      "http": 200,
+      "final_url": "https://cds.cern.ch/record/2917884",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "878e9b07d9ac8b954cd9098ee8ce7cc1c2005f430457a37946e6074318abc2a0",
+      "bytes": 7146,
+      "files": {
+       "R4.raw.html": "878e9b07d9ac8b954cd9098ee8ce7cc1c2005f430457a37946e6074318abc2a0",
+       "R4.txt": "aae36d62c7f0de8691e2a85516d3647c73a6454829b05ff181efe3ecaaa95a97"
+      },
+      "result": "unreachable: HTTP 200 with a proof-of-work bot check (Anubis) in place of the record; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": "https://cds.cern.ch/record/2917884",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "R5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Foreclosure",
+   "kind": "the English Wikipedia article 'Foreclosure', https://en.wikipedia.org/wiki/Foreclosure; the article for the homonym T composes first (the legal process); not a card",
+   "role": "B_R: the homonym's article, recorded for the names section; never evidence of what T drew on",
+   "files": {
+    "R5.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/R5.txt",
+     "sha256": "0920a7391e32b90e71093e1281dc3db0da6328a8a79d8b78521413805c771c32"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Foreclosure",
+      "at": "2027-01-01T22:12:45Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Foreclosure",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "804a6fd9f45acb9a18047f30acbb543561703bb65f3d540ff0a9a089a6b81f4a",
+      "bytes": 380241,
+      "files": {
+       "R5.raw.html": "804a6fd9f45acb9a18047f30acbb543561703bb65f3d540ff0a9a089a6b81f4a",
+       "R5.txt": "0920a7391e32b90e71093e1281dc3db0da6328a8a79d8b78521413805c771c32"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/wiki/Foreclosure",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no record for the address phrase; search and the Louisiana Housing Corporation title refused (HTTP 429)",
+   "kind": "Wikipedia's search API for 'LHC trigger foreclosure' answered HTTP 429, and the title 'Louisiana_Housing_Corporation' answered HTTP 429; neither retried by another route. The entity's field article is R1 (the trigger); no article carries the address phrase by title, so far as the record shows",
+   "role": "B_R: the record of Wikipedia's state for the address phrase; no claims",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LHC%20trigger%20foreclosure&format=json",
+      "at": "2027-01-01T22:12:45Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LHC%20trigger%20foreclosure&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "78e1fe9b60090bb8705bb3e483689f70ce080da00e936e9d539dbc4ac839dd29",
+      "bytes": 274,
+      "files": {
+       "W-search.raw.html": "78e1fe9b60090bb8705bb3e483689f70ce080da00e936e9d539dbc4ac839dd29"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Louisiana_Housing_Corporation",
+      "at": "2027-01-01T22:12:45Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Louisiana_Housing_Corporation",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "2299c790969314c93b2d5804aa37bb162e5c60dfacf96bee10e99213d3e0518c",
+      "bytes": 3352,
+      "files": {
+       "W-lhc.raw.html": "2299c790969314c93b2d5804aa37bb162e5c60dfacf96bee10e99213d3e0518c"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "In particle physics, a trigger is a system that uses criteria to rapidly decide which events in a particle detector to keep when only a small fraction of the total can be recorded.",
+   "claim": "A trigger decides rapidly which detector events to keep when only a small fraction can be recorded.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the trigger",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 921,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F2": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Trigger systems are necessary due to real-world limitations in computing power, data storage capacity and rates.",
+   "claim": "Triggers are necessary because of limits of computing power, storage and rates.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "the trigger",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 1102,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F3": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Since experiments are typically searching for \"interesting\" events (such as decays of rare particles) that occur at a relatively low rate, trigger systems are used to identify the events that should be recorded for later analysis.",
+   "claim": "Triggers identify the 'interesting' events to record for later analysis.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the trigger",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 1215,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F4": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "The ratio of the trigger rate to the event rate is referred to as the selectivity of the trigger.",
+   "claim": "Selectivity is the ratio of trigger rate to event rate.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "rates at the LHC",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 1546,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F5": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "the Large Hadron Collider (LHC) has an event rate of 40 MHz",
+   "claim": "The LHC has an event rate of 40 MHz.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "rates at the LHC",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 1657,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F6": {
+   "source": "R1",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "The LHC detectors can manage to permanently store about one thousand events per second.",
+   "claim": "The LHC detectors store about a thousand events a second.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "rates at the LHC",
+   "date": "2023-12-05",
+   "quote_ok": true,
+   "offset_normalised": 1809,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F7": {
+   "source": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "abstract",
+   "quote": "Hence, they have been introduced in high energy physics as a promising tool for model-independent new physics searches.",
+   "claim": "Autoencoders were introduced in HEP as a promising tool for model-independent new-physics searches.",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "autoencoders and model independence",
+   "date": "2021-04-19",
+   "quote_ok": true,
+   "offset_normalised": 722,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F8": {
+   "source": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "abstract",
+   "quote": "we show that the standard autoencoder setup cannot be considered as a model-independent anomaly tagger by inverting the task: due to the sparsity and the specific structure of the jet images, the autoencoder fails to tag QCD jets if it is trained on top jets even in a semi-supervised setup.",
+   "claim": "Inverting the task shows the standard autoencoder is no model-independent tagger: trained on top jets it fails to tag QCD jets.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the inversion asymmetry",
+   "date": "2021-04-19",
+   "quote_ok": true,
+   "offset_normalised": 1182,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F9": {
+   "source": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "abstract",
+   "quote": "Since the same autoencoder architecture can be a good tagger for a specific example of an anomaly and a bad tagger for a different example, we suggest improved performance measures for the task of model-independent anomaly detection.",
+   "claim": "One architecture can tag one anomaly well and another badly; improved measures are proposed.",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the inversion asymmetry",
+   "date": "2021-04-19",
+   "quote_ok": true,
+   "offset_normalised": 1474,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F10": {
+   "source": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "abstract",
+   "quote": "We also improve the capability of the autoencoder to learn non-trivial features of the jet images, such that it is able to achieve both top jet tagging and the inverse task of QCD jet tagging with the same setup.",
+   "claim": "An improved autoencoder achieves both directions with one setup.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the inversion asymmetry",
+   "date": "2021-04-19",
+   "quote_ok": true,
+   "offset_normalised": 1708,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F11": {
+   "source": "R2",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "abstract",
+   "quote": "However, we want to stress that a truly model-independent and powerful autoencoder-based unsupervised jet tagger still needs to be developed.",
+   "claim": "A truly model-independent, powerful autoencoder tagger still needs to be developed.",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "autoencoders and model independence",
+   "date": "2021-04-19",
+   "quote_ok": true,
+   "offset_normalised": 1921,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F12": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Tips to Avoid Foreclosure Status",
+   "quote": "The Louisiana Housing Corporation (LHC) follows the federal guidelines of the U.S. Department of Housing and Urban Development (HUD) regarding foreclosure regulations.",
+   "claim": "The Louisiana Housing Corporation follows HUD's federal guidelines on foreclosure.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the housing agency",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 6592,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F13": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Unexpected expenses, changes in income, or other financial hardships can create a barrier that keeps a homeowner from paying their monthly mortgage and can potentially lead to foreclosure.",
+   "claim": "Hardship can keep a homeowner from paying the mortgage and lead to foreclosure.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "mortgage foreclosure",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 6270,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F14": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1. Contact your Mortgage Servicer",
+   "quote": "If you are unable to contact your mortgage servicer, then contact a HUD-approved housing counselor near you.",
+   "claim": "The guide refers homeowners to HUD-approved housing counselors.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the housing agency",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 7173,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F15": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3. Document & Understand Your Alternatives",
+   "quote": "Loan Modification: a permanent change to the terms of a homeowner’s existing mortgage to make payments more affordable.",
+   "claim": "Loan modification is among the loss-mitigation alternatives.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the housing agency",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 8395,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F16": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Next Steps",
+   "quote": "Overall, it’s best to take early action instead of waiting for foreclosure proceedings to begin.",
+   "claim": "Early action is advised before proceedings begin.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the housing agency",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 11032,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F17": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "organizations for assistance",
+   "quote": "If you are facing issues with your home mortgage and are facing foreclosure, look into these organizations for assistance.",
+   "claim": "The guide lists legal-aid organizations for homeowners facing foreclosure.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the housing agency",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 11491,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is foreclosure?",
+   "quote": "Foreclosure is a legal process to force the sale of a property (like your home) to pay a debt.",
+   "claim": "Foreclosure is a legal process forcing the sale of a property to pay a debt.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "mortgage foreclosure",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 1449,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is foreclosure?",
+   "quote": "A home can be foreclosed on for many kinds of debts, not just a mortgage, like:",
+   "claim": "A home can be foreclosed on for debts other than a mortgage.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mortgage foreclosure",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 1773,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F20": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is foreclosure?",
+   "quote": "a home owner's association (HOA) can foreclose on your home in some cases if you owe HOA dues or other debts.",
+   "claim": "An HOA can foreclose for unpaid dues in some cases.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mortgage foreclosure",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 1853,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F21": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "judicial and nonjudicial foreclosure",
+   "quote": "Nonjudicial foreclosures are the most common type of foreclosures in California.",
+   "claim": "Nonjudicial foreclosure is the most common type in that state.",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "mortgage foreclosure",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2532,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F22": {
+   "source": "R5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Foreclosure is a legal process in which a lender attempts to recover the balance of a loan from a borrower who has stopped making payments to the lender by forcing the sale of the asset used as the collateral for the loan.",
+   "claim": "Foreclosure is the lender's recovery of a loan's balance by forcing sale of the collateral.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "mortgage foreclosure",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3265,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  },
+  "F23": {
+   "source": "R5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Therefore, through the process of foreclosure, the lender seeks to immediately terminate (that is, literally foreclose any future use of) the equitable right of redemption and take both legal and equitable title to the property in fee simple.",
+   "claim": "Foreclosure literally forecloses any future use of the equitable right of redemption.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 4182,
+   "checked_against": "saved text of R5 under datasets/negative-of-the-negative/v2/intake/lhc-trigger-foreclosure-20270101/sources/, whitespace-normalised"
+  }
+ },
+ "field_sources": {
+  "B1": "Louisiana Housing Corporation (LHC) (.gov) — Guide to Foreclosure Prevention Steps (chip 1, '+4')",
+  "B2": "California Courts Self-Help (.gov) — Guide to foreclosures (chip 2, '+1')",
+  "R1": "Wikipedia — Trigger (particle physics)",
+  "R2": "arXiv:2104.09051 — Finke, Krämer, Morandini, Mück and Oleksiyuk, 'Autoencoders for unsupervised anomaly detection in high energy physics' (abstract)",
+  "R3": "CERN Document Server 2942560 — CMS-DP-2025-061, AXOL1TL (unreachable)",
+  "R4": "CERN Document Server 2917884 — CMS-DP-2024-121, CICADA (unreachable)",
+  "R5": "Wikipedia — Foreclosure",
+  "W": "Wikipedia — no record for the address phrase; search and the Louisiana Housing Corporation title refused (HTTP 429)"
+ },
+ "ranked": [
+  {
+   "n": 1,
+   "site": "CERN Courier",
+   "title": "Next-generation triggers for HL-LHC and beyond",
+   "snip": "May 3, 2024 — The Next Generation Triggers project is broken down into four work packages: infrastructure, algorithms and theory (to improve machine learning- ...",
+   "note": "external; the collider's trigger",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 2,
+   "site": "arXiv",
+   "title": "Summary of the trigger systems of the Large Hadron Collider experiments ALICE, ...",
+   "snip": "Aug 24, 2026 — The general trigger principles applied at modern HEP experiments are highlighted, with specific reference to the current trigger state-of-the- ...",
+   "note": "external; People also ask block after it",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 3,
+   "site": "ATLAS Experiment at CERN",
+   "title": "ATLAS High-Level Trigger farm settles into new home at LHC Point 8",
+   "snip": "Dec 2, 2026 — In mid-November, the farm completed its move from LHC Point 1 in Meyrin, Switzerland, to LHC Point 8 in Ferney-Voltaire, France, also home to ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 4,
+   "site": "CERN Document Server",
+   "title": "Summary of the trigger systems of the Large Hadron Collider experiments ALICE, ...",
+   "snip": "by J Albrecht · 2024 · Cited by 18 — In modern high energy physics (HEP) experiments, triggers perform the important task of selecting, in real time, the data to be recorded and saved for.",
+   "note": "external; the PDF of result 2's paper (the registry's organic_results gives its title as 'PDF')",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 5,
+   "site": "Of Particular Significance",
+   "title": "The Trigger: Discarding All But the Gold – Of Particular Significance",
+   "snip": "Nov 4, 2011 — I mean 99.999% to 99.9999% of all the data at the Large Hadron Collider is erased within a second of its being collected. It sounds crazy; how ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 6,
+   "site": "Home | CERN",
+   "title": "LHCb begins using unique approach to process collision data in real time",
+   "snip": "Mar 1, 2023 — Physicists call this selection process the “trigger”. Thus, data taking and analysis at the LHC has traditionally been performed in two steps.",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 7,
+   "site": "Taking a closer look at LHC",
+   "title": "Taking a closer look at LHC - LHC trigger",
+   "snip": "For example, the Large Hadron Collider has an event rate of 1 GHz (109 Hz), and the Higgs boson is expected to be produced there at a rate of at least 0.01 Hz.",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 8,
+   "site": "BBC Science Focus Magazine",
+   "title": "CERN's trigger system - how the LHC copes with a constant flood of data",
+   "snip": "Jun 26, 2017 — We speak to Dr Ben Wynne about how the Large Hadron Collider at CERN deals with data generated from 40 million collisions a second.",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 9,
+   "site": "CERN Alumni",
+   "title": "The next-generation triggers for CERN detectors",
+   "snip": "Nov 4, 2024 — The experiments at the Large Hadron Collider (LHC) require high-performance event-selection systems – known as “triggers” in particle ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  }
+ ],
+ "images": [
+  {
+   "id": "IMG1",
+   "page": "https://commons.wikimedia.org/wiki/File:Candidate_Higgs_Events_in_ATLAS_and_CMS.png",
+   "at": "2027-01-01T22:17:09Z",
+   "http": 429,
+   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+   "raw_sha256": "24b89ff7492293ca5eb3c813ac1240f4c1739e4ef4958face370a64283c58f97",
+   "files": {
+    "IMG1.raw.html": "24b89ff7492293ca5eb3c813ac1240f4c1739e4ef4958face370a64283c58f97"
+   },
+   "used": false,
+   "read": "unreachable (HTTP 429); the image is left out (§4.14)"
+  },
+  {
+   "id": "IMG2",
+   "page": "https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg",
+   "at": "2027-01-01T22:17:10Z",
+   "http": 200,
+   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+   "raw_sha256": "70c9a7fe1613287f46488834aacd0745cd3bcef9c9977140935a9025505f2783",
+   "files": {
+    "IMG2.raw.html": "70c9a7fe1613287f46488834aacd0745cd3bcef9c9977140935a9025505f2783",
+    "IMG2.txt": "a9d08680b310db78f1b135b12006aca67d8941a6c6c024510840077a46a04a7f"
+   },
+   "used": true,
+   "read": "author and licence read from the saved file page",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/CMS_Higgs-event.jpg",
+   "title": "CMS Higgs-event.jpg",
+   "author": "Lucas Taylor / CERN",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+   "id": "IMG3",
+   "page": "https://commons.wikimedia.org/wiki/File:CERN_LHC_Tunnel1.jpg",
+   "at": "2027-01-01T22:17:10Z",
+   "http": 200,
+   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+   "raw_sha256": "45dc62744686cd075470879754fac8e31e64f70c6d095b7c18254170f6fbb021",
+   "files": {
+    "IMG3.raw.html": "45dc62744686cd075470879754fac8e31e64f70c6d095b7c18254170f6fbb021",
+    "IMG3.txt": "3f0fad1caa6d75e0a59a591b11c1e1cac73bad6d29a39549b764b91b68dd0b36"
+   },
+   "used": true,
+   "read": "author and licence read from the saved file page",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/CERN_LHC_Tunnel1.jpg",
+   "title": "CERN LHC Tunnel1.jpg",
+   "author": "Julian Herzog",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ ]
+}

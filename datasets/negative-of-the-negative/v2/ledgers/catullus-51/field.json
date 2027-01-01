@@ -1,0 +1,1045 @@
+{
+ "row": "catullus-51",
+ "address": "Catullus 51",
+ "addresses": [
+  "Catullus 51"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's three chip sources, each also named in its body: Literary Matters (Chris Childers's translation and note, 2016; chip '+2'), Wikisource's Translation:Catullus 51 (chip '+2', twice) and poets.org (Charles Martin's translation; chip '+1'); the sources behind the '+N' counts are not in the paste. B_R: Wikipedia 'Catullus 51' (the rendered page; its raw wikitext refused, HTTP 429), Wikipedia 'Catullus' (refused, HTTP 429, not retried), Wikidata's search, and the field's primary texts and reference article as the archive seats them (Catullus 51 in Merrill 1893; Sappho fr. 31 in the diplomatic layer over [Longinus] 10.2; Wikipedia 'Sappho 31', revision 1375954224). B_O: the ordinary results on T's page, in order (field_by_origin.pool_ranked; never evidence of what the composition drew on); B2, B1 and B3 are ranked first (above the Overview), third and fifth and are carried once, in B_D; no result is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): the poem; the adaptation of Sappho 31; metre and form; the text and line 8; the otium stanza; Sappho's text and its ending; Lesbia; reception.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Literary Matters — Catullus 51, translated by Chris Childers, with a translator's note (Issue 9.1, 9 September 2016; T's chip 'Literary Matters +2'; named in T's body as 'the Literary Matters Adaptation Note')",
+   "kind": "the chip's page found by title and site (https://www.literarymatters.org/1-1-catullus-51/), fetched 2027-01-01; ranked third beneath T (B_O n=3)",
+   "role": "the chip after T's sentence on stanzas 1–3; the two sources behind '+2' are not in the paste; carried once, in B_D (§3.1(a))",
+   "files": {
+    "B1-literarymatters-childers-catullus-51.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/B1-literarymatters-childers-catullus-51.txt",
+     "sha256": "fa233b0b17431bfe2f19564feeef809867bc82566131b727a58df0f4cd1213d2"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.literarymatters.org/1-1-catullus-51/",
+      "at": "2027-01-01T22:12:22Z",
+      "http": 200,
+      "final_url": "https://www.literarymatters.org/1-1-catullus-51/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "52798ba1fe70a21cde7ae006bb155a209d8588fb64411d88ef666f821d897814",
+      "bytes": 88144,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.literarymatters.org/1-1-catullus-51/",
+   "surfaced_by_T": [
+    {
+     "slug": "catullus-51-bare-aio-20270101",
+     "as": "chip 'Literary Matters +2' after T1-3 and named in the body (T1-6)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikisource — Translation:Catullus 51 (T's chip 'Wikisource.org +2', twice; named in T's body as 'the Catullus 51 Translation on Wikisource')",
+   "kind": "the page at https://en.wikisource.org/wiki/Translation:Catullus_51, fetched 2027-01-01; ranked first, above the Overview (B_O n=1)",
+   "role": "two chips (after the stanza-4 and the metre sentences) and the body's pointer; the sources behind '+2' are not in the paste",
+   "files": {
+    "B2-wikisource-translation-catullus-51.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/B2-wikisource-translation-catullus-51.txt",
+     "sha256": "6d846dbd4f790671129ded41f71223bd183cf212920348249ff7df7a5f0e7e09"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikisource.org/wiki/Translation:Catullus_51",
+      "at": "2027-01-01T22:12:23Z",
+      "http": 200,
+      "final_url": "https://en.wikisource.org/wiki/Translation:Catullus_51",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8129dfb2db342d1ff44e56025e2591a180b11997ea8fd0d4f925c3f35497b8af",
+      "bytes": 91318,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikisource.org/wiki/Translation:Catullus_51",
+   "surfaced_by_T": [
+    {
+     "slug": "catullus-51-bare-aio-20270101",
+     "as": "chips 'Wikisource.org +2' after T1-4 and T1-5 and named in the body (T1-2)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "poets.org (Academy of American Poets) — To me that man seems like a god in heaven (51), Charles Martin's translation (T's chip 'poets.org | Academy of American Poets +1'; named in T's body as 'the Poets.org Poem Page (Charles Martin’s rendering)')",
+   "kind": "the page at https://poets.org/poem/me-man-seems-god-heaven-51, fetched 2027-01-01; ranked fifth beneath T (B_O n=5)",
+   "role": "the chip after T's pointer sentence; the one source behind '+1' is not in the paste",
+   "files": {
+    "B3-poets-org-martin-51.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/B3-poets-org-martin-51.txt",
+     "sha256": "84358b437d0a25ebbad9251d382a48507ea471e4413eacc0c5307101a4eea6f1"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://poets.org/poem/me-man-seems-god-heaven-51",
+      "at": "2027-01-01T22:12:23Z",
+      "http": 200,
+      "final_url": "https://poets.org/poem/me-man-seems-god-heaven-51",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6b38f08efe1c32991e55ca0f68db9ac567a7502b797c0b542a517ad75bd54dfc",
+      "bytes": 49886,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://poets.org/poem/me-man-seems-god-heaven-51",
+   "surfaced_by_T": [
+    {
+     "slug": "catullus-51-bare-aio-20270101",
+     "as": "chip 'poets.org | Academy of American Poets +1' after T1-6 and named in the body (T1-6)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Catullus 51",
+   "kind": "the rendered article fetched 2027-01-01 (text extracted; revision 1244501507 as the page states); the raw wikitext request refused, HTTP 429, not retried",
+   "role": "B_R: the reference article on the entity; not surfaced by T and not ranked beneath it",
+   "files": {
+    "BR-wikipedia-catullus-51-page.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/BR-wikipedia-catullus-51-page.txt",
+     "sha256": "8d40c0d3b56144552f16ef44c7be3cc08d8749c9cd7980d8a8fb656ae35d6409"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Catullus_51",
+      "at": "2027-01-01T22:12:23Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Catullus_51",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "51e66ecca05753a1d04e873da47abf49890e04c3c3a48d328e68eb6be143650b",
+      "bytes": 99044,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Catullus_51&action=raw",
+      "at": "2027-01-01T22:12:23Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Catullus_51&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "c217b2d547a23a714cbf669f4b4d88199280a77a9c0c7963af43f340c2306835",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Catullus_51",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'Catullus 51' (Q5054187, 'poem by Catullus')",
+   "kind": "wbsearchentities for 'Catullus 51' requested once with the row's agent string, 2027-01-01, HTTP 200",
+   "role": "B_R: the entity's item and two articles of the name",
+   "files": {
+    "BR-wikidata-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/BR-wikidata-search.txt",
+     "sha256": "74a52bdd670b52e14e067c530f10cd72154aaf781a52f8792721f20a66bbe9a4"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Catullus%2051&language=en&format=json",
+      "at": "2027-01-01T22:12:24Z",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Catullus%2051&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "74a52bdd670b52e14e067c530f10cd72154aaf781a52f8792721f20a66bbe9a4",
+      "bytes": 1459,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Catullus%2051&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Catullus (the poet's article; refused, HTTP 429)",
+   "kind": "raw wikitext requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+   "role": "B_R: unreachable; no text, so no claim",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Catullus&action=raw",
+      "at": "2027-01-01T22:12:24Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Catullus&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a01f80246cf6afa948bdf683b75da757f4a4054b1baa5d9c62d1f8475c670bfa",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/index.php?title=Catullus&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "card": "Catullus, Carmina 51, seated (EA-CORPORA-01/02, #1500; Merrill 1893 via Perseus lat2)",
+   "kind": "the seated file data/corpora/catullus/text/Catullus.txt, lines 755–769 copied verbatim (sources/seated-records.json holds its sha256)",
+   "role": "B_R: the field's primary text held by the archive, quoted in the original (brief: seated originals are field sources)",
+   "files": {
+    "BR-seated-catullus-51-merrill.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/BR-seated-catullus-51-merrill.txt",
+     "sha256": "863681f2611082aae158bfe6790d594d9dc99fc0fc210a7f895b95dd00b4d2f4"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "seated": {
+    "seat": "EA-CORPORA-01/02 (#1500)",
+    "file": "data/corpora/catullus/text/Catullus.txt",
+    "lines": "755–769 (Cat 51.1–51.16; Merrill 1893 via Perseus lat2, commit 422896dde7f07509f151d18bb5fe351b77458748; no line 51.8)",
+    "file_sha256": "aa9c7cfd78e38fb0f0483f31e874cd1a077748b19dd16ea52fbcc15f5e321b18",
+    "source_json": "data/corpora/catullus/source.json"
+   }
+  },
+  {
+   "id": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "card": "Sappho fr. 31, seated (EA-CORPORA-01/10; the diplomatic layer over [Longinus] 10.2, the sole direct carrier)",
+   "kind": "the seated file data/corpora/sappho/text/fr31-diplomatic.txt, lines 1–22 copied verbatim",
+   "role": "B_R: the poem Catullus 51 adapts, in the original",
+   "files": {
+    "BR-seated-sappho-fr31-diplomatic.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/BR-seated-sappho-fr31-diplomatic.txt",
+     "sha256": "af69888ae3b6a857634107899253c624124dcc8f33744a8b3da827b12a92aa84"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "seated": {
+    "seat": "EA-CORPORA-01/10",
+    "file": "data/corpora/sappho/text/fr31-diplomatic.txt",
+    "lines": "1–22 (header and 31.1–31.17)",
+    "file_sha256": "af69888ae3b6a857634107899253c624124dcc8f33744a8b3da827b12a92aa84",
+    "source_json": "data/corpora/sappho/source.json"
+   }
+  },
+  {
+   "id": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "card": "Wikipedia — Sappho 31, revision 1375954224 of 2026-09-21, seated (EA-CORPORA-36/40, #1748)",
+   "kind": "the seated wikitext data/corpora/wikipedia-sappho-31/text/wikipedia-sappho-31.txt, lines 10, 81 and 89 copied verbatim",
+   "role": "B_R: the reference article on the source poem, at its sentences on Catullus 51 (held by the archive as seated; not refetched)",
+   "files": {
+    "BR-seated-wikipedia-sappho-31-rev1375954224.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/BR-seated-wikipedia-sappho-31-rev1375954224.txt",
+     "sha256": "df1009ee27b64ed9b005a4c4379af8ac45a2dbedfae889bb40ef96475029d8fc"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "seated": {
+    "seat": "EA-CORPORA-36/40 (#1748)",
+    "file": "data/corpora/wikipedia-sappho-31/text/wikipedia-sappho-31.txt",
+    "lines": "10, 81, 89 (wikitext as served, revision 1375954224 of 2026-09-21)",
+    "file_sha256": "1d342628e50e313173cba1533ca94ad0054ebbddee70bf7d76d6cf01446c0640",
+    "source_json": "data/corpora/wikipedia-sappho-31/source.json"
+   }
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Catullus 51 is a poem by Roman love poet Gaius Valerius Catullus (c. 84 – c. 54 BC).",
+   "claim": "a poem by the Roman love poet Catullus (c. 84 – c. 54 BCE)",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the poem",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "It is an adaptation of one of Sappho's fragmentary lyric poems, Sappho 31. Catullus replaces Sappho's beloved with his own beloved Lesbia.",
+   "claim": "an adaptation of Sappho 31, Sappho's beloved replaced by Lesbia",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the adaptation of Sappho 31",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F3": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Q5054187",
+   "quote": "\"id\":\"Q5054187\" … \"description\":\"poem by Catullus\"",
+   "claim": "Wikidata's item: 'poem by Catullus'",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poem",
+   "date": "Wikidata, read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Unlike the majority of Catullus' poems, the meter of this poem is the sapphic meter.",
+   "claim": "the metre sapphic, unlike most of Catullus's poems",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "metre and form",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "head note",
+   "quote": "Sapphic stanzas.",
+   "claim": "Wikisource's note on the form: Sapphic stanzas",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "metre and form",
+   "date": "page last edited 23 April 2025 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Cat 51.1–2 (seated Merrill)",
+   "quote": "Ille mi par esse deo videtur, … ille, si fas est, superare divos",
+   "claim": "the opening in the Latin: equal to a god, and, if it is permitted, surpassing the gods",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the poem",
+   "date": "Catullus (1st c. BCE), seated Merrill 1893",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "literal translation, 51.1–2",
+   "quote": "That man seems to me to be equal to a god. … That man, if it's not sacrilege, [seems] to surpass the gods",
+   "claim": "the opening in literal English",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poem",
+   "date": "page last edited 23 April 2025 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "31.1 (seated)",
+   "quote": "φαίνεταί μοι κῆνος ἴσος θεοῖσιν",
+   "claim": "Sappho's opening: that man appears to me equal to the gods",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the adaptation of Sappho 31",
+   "date": "Sappho (c. 600 BCE), seated diplomatic layer",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F9": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "in the first stanza, for example, to Catullus “that man” seems “better than gods,” while to Sappho he is only “the gods’ equal.”",
+   "claim": "Catullus outbids Sappho in the first stanza: better than gods against the gods' equal",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the adaptation of Sappho 31",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "The Romans thought of translation as conquest and competition; they sought to enrich Latin with the spoils of Greek.",
+   "claim": "Roman translation as conquest and competition",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the adaptation of Sappho 31",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "And, of course, Catullus, unlike Sappho, says the girl’s name: Lesbia.",
+   "claim": "Catullus names the beloved, Lesbia, where Sappho names no one",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Lesbia",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "Readers of Catullus will recognize the married noblewoman (probably Clodia Metelli) with whom the poet had a brief and stormy affair",
+   "claim": "Lesbia: probably Clodia Metelli",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Lesbia",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "Readers of Sappho of Lesbos will hear the allusion and compliment in the nickname, and may further wonder whether, in this poem at least, “Lesbia” suggests Sappho as much as Clodia.",
+   "claim": "the nickname an allusion to Sappho of Lesbos; whether it suggests Sappho as much as Clodia",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Lesbia",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Reception (line 89)",
+   "quote": "In ancient Rome, the poet [[Catullus]] adapted it into his [[Catullus 51|51st poem]], putting his muse [[Lesbia]] into the role of Sappho's beloved.",
+   "claim": "Sappho 31's article: Catullus put Lesbia into the role of Sappho's beloved",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the adaptation of Sappho 31",
+   "date": "Wikipedia, revision of 2026-09-21, seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F15": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Cat 51.7, 51.9 (seated Merrill)",
+   "quote": "Cat 51.7 Lesbia, adspexi, nihil est super mi Cat 51.9 lingua sed torpet, tenuis sub artus",
+   "claim": "in the seated edition no line 51.8 stands between 51.7 and 51.9",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the text and line 8",
+   "date": "Catullus (1st c. BCE), seated Merrill 1893",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "The poem, note",
+   "quote": "Line 8 is missing from the original manuscript. Oxford Classical Texts (ed. R.A.B. Mynors) provides no substitution. It is possible in fact that it was deliberately left unfinished.",
+   "claim": "line 8 missing from the manuscript; the OCT supplies none; possibly left unfinished on purpose",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the text and line 8",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the field's own statement of the gap at line 8 (B_R); the disclosed pool prints the line unmarked (F18, F20)"
+   ]
+  },
+  "F17": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "The poem (Thomson's text, line 8)",
+   "quote": "<vocis in ore;> … <of my voice in my mouth;>",
+   "claim": "Thomson's text prints line 8 as a supplement, in angle brackets",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the text and line 8",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Original Latin, 51.7–8",
+   "quote": "Lesbia, aspexī, nihil est super mī … vōcis in ōre.",
+   "claim": "Wikisource prints line 8, vocis in ore, unmarked",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the text and line 8",
+   "date": "page last edited 23 April 2025 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "hidden category",
+   "quote": "Wikisource translations with no original source",
+   "claim": "Wikisource's own category: a translation with no original source named",
+   "modality": "documented",
+   "kind": "limit",
+   "kernel": false,
+   "const": true,
+   "lineage": "the text and line 8",
+   "date": "page last edited 23 April 2025 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "a limit the disclosed source states of itself, in its category line"
+   ]
+  },
+  "F20": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Latin text, 51.7–8",
+   "quote": "Lesbia, aspexi, nihil est super mi … vocis in ore;",
+   "claim": "Literary Matters prints line 8 unmarked",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the text and line 8",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F21": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Cat 51.13 (seated Merrill, the Perseus note)",
+   "quote": "Lines 13-16 are labeled as poem 51a or 51b in some editions. Merrill does not make that distinction.",
+   "claim": "lines 13–16 labelled 51a or 51b in some editions; Merrill keeps them in 51",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the otium stanza",
+   "date": "Catullus (1st c. BCE), seated Merrill 1893",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F22": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Cat 51.13–16 (seated Merrill)",
+   "quote": "otio exsultas nimiumque gestis. … otium et reges prius et beatas … perdidit urbes.",
+   "claim": "the otium stanza in the Latin: leisure has destroyed kings and blessed cities before",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the otium stanza",
+   "date": "Catullus (1st c. BCE), seated Merrill 1893",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F23": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "literal translation, 51.13–16",
+   "quote": "Leisure, Catullus, is trouble for you: … Leisure has destroyed kings before … And blessed cities.",
+   "claim": "the otium stanza in literal English",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the otium stanza",
+   "date": "page last edited 23 April 2025 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "the anxiety of the fourth, which is original to Catullus, is rooted in the internalized voice of conventional Roman morality.",
+   "claim": "the fourth stanza original to Catullus, the internalized voice of Roman morality",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the otium stanza",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F25": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "translator's note",
+   "quote": "The cunning, then, of the poem is this: by means of a partial free translation–which you wouldn’t even notice if you didn’t know to look for it!–it dramatizes the conflict between two voices, two languages, two literatures, two ways of life.",
+   "claim": "a partial free translation that dramatizes the conflict of two voices, languages, literatures and ways of life",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the otium stanza",
+   "date": "translation and note, 9 September 2016 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "lead (line 10)",
+   "quote": "Four stanzas are well-preserved, followed by part of one more line; this, as well as [[Catullus 51|Catullus' adaptation of the poem]], suggests that there was originally one more stanza of the poem,",
+   "claim": "Sappho 31's article: the part-line after four stanzas, with Catullus's adaptation, suggests one more stanza",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "Sappho's text and its ending",
+   "date": "Wikipedia, revision of 2026-09-21, seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F27": {
+   "source": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "lead (line 10)",
+   "quote": "Fragment 31 was one of the few substantial fragments of Sappho to survive from ancient times, preserved in the first-century AD treatise on aesthetics ''[[On the Sublime]]''.",
+   "claim": "Sappho 31 preserved in On the Sublime",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Sappho's text and its ending",
+   "date": "Wikipedia, revision of 2026-09-21, seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F28": {
+   "source": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "31.17 (seated)",
+   "quote": "31.17 ἀλλὰ πᾶν τολματόν, ἐπεὶ καὶ πένητα",
+   "claim": "the transmitted Greek breaks off in a line after the fourth stanza",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Sappho's text and its ending",
+   "date": "Sappho (c. 600 BCE), seated diplomatic layer",
+   "quote_ok": true,
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F29": {
+   "source": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Interpretation (line 81)",
+   "quote": "The first translations of the poem into modern languages derived from [[Catullus]]' re-visitation of the poem, [[Catullus 51]], painting Sappho with a green taint of jealousy.",
+   "claim": "the first modern translations of Sappho 31 derived from Catullus 51, with a taint of jealousy",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "Wikipedia, revision of 2026-09-21, seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F30": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Catullus is not the only poet who translated Sappho’s poem to use for himself: Pierre de Ronsard and Salvatore Quasimodo are also known to have translated a version of it.",
+   "claim": "Ronsard and Quasimodo also translated Sappho's poem",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B4",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Modern musical setting",
+   "quote": "This poem was set to music by Carl Orff as part of his Catulli Carmina (1943).",
+   "claim": "set by Carl Orff in Catulli Carmina (1943)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "article, revision of 7 September 2024 (as the page states); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the page's credit line",
+   "quote": "From The Poems of Catullus, translated by Charles Martin and published by Johns Hopkins University Press. © 1989 by Charles Martin.",
+   "claim": "Charles Martin's translation (Johns Hopkins, 1989)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "Charles Martin, The Poems of Catullus (1989); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Martin's translation, last stanza",
+   "quote": "Fabulous cities & their sometime kings have … died of such leisure.",
+   "claim": "Martin's English of the last stanza",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "Charles Martin, The Poems of Catullus (1989); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "About the poet",
+   "quote": "Very little is objectively known of the life of Gaius Valerius Catullus.",
+   "claim": "very little objectively known of the poet's life",
+   "modality": "documented",
+   "kind": "limit",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poem",
+   "date": "Charles Martin, The Poems of Catullus (1989); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search results",
+   "quote": "\"label\":\"Catullus 51 and 68. 51-56: An Observation\" … \"label\":\"Catullus 51: A suitable case for treatment?\"",
+   "claim": "two articles of the name on Wikidata",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception",
+   "date": "Wikidata, read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/catullus-51-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Literary Matters — Catullus 51, translated by Chris Childers, with a translator's note (Issue 9.1, 9 September 2016; T's chip 'Literary Matters +2'; named in T's body as 'the Literary Matters Adaptation Note')",
+  "B2": "Wikisource — Translation:Catullus 51 (T's chip 'Wikisource.org +2', twice; named in T's body as 'the Catullus 51 Translation on Wikisource')",
+  "B3": "poets.org (Academy of American Poets) — To me that man seems like a god in heaven (51), Charles Martin's translation (T's chip 'poets.org | Academy of American Poets +1'; named in T's body as 'the Poets.org Poem Page (Charles Martin’s rendering)')",
+  "B4": "Wikipedia — Catullus 51",
+  "B5": "Wikidata — search for 'Catullus 51' (Q5054187, 'poem by Catullus')",
+  "B6": "Wikipedia — Catullus (the poet's article; refused, HTTP 429)",
+  "B7": "Catullus, Carmina 51, seated (EA-CORPORA-01/02, #1500; Merrill 1893 via Perseus lat2)",
+  "B8": "Sappho fr. 31, seated (EA-CORPORA-01/10; the diplomatic layer over [Longinus] 10.2, the sole direct carrier)",
+  "B9": "Wikipedia — Sappho 31, revision 1375954224 of 2026-09-21, seated (EA-CORPORA-36/40, #1748)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3"
+  ],
+  "B_R": [
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": 1,
+   "site": "Wikisource.org",
+   "title": "Catullus 51 - Wikisource, the free online library",
+   "snippet": "Apr 23, 2025 — Translation:Catullus 51 ; That man seems to me to be equal to a god. That man, if it's not sacrilege, [seems] to surpass the gods. Who, sitting ...",
+   "is": "B2 (above the Overview on the page as copied)",
+   "archive_or_own_site": false,
+   "fetched": "B2"
+  },
+  {
+   "n": 2,
+   "site": "Hamilton College",
+   "title": "Catullus, Poem 51",
+   "snippet": "Jul 25, 2006 — Catullus, Poem 51**. He seems to me the equal of a god, he seems, if that may be, the gods' superior who sits face to face with you and again ...",
+   "is": "a teaching page (Latin and translation)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": "paa",
+   "site": "People also ask",
+   "title": "What is Catullus poem 51 about? · What is the most famous poem by Catullus? · What was Catullus known for? · Who was Catullus in love with?",
+   "snippet": null,
+   "is": "the question strip",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 3,
+   "site": "Literary Matters",
+   "title": "Catullus 51 - Chris Childers",
+   "snippet": "Sep 9, 2016 — Free time, Catullus, that's what's killing you! Free time fuels your fidgeting and your flings. Free time has leveled prosperous cities, too,",
+   "is": "B1",
+   "archive_or_own_site": false,
+   "fetched": "B1"
+  },
+  {
+   "n": 4,
+   "site": "aeternapoesis.com",
+   "title": "Catullus 51: A Poetic Analysis - Aeterna Poesis",
+   "snippet": "Aug 17, 2025 — Catullus 51, in just four stanzas, transitions from rapture to ruin. It is an epic dramatization of what happens when desire, unchecked by ...",
+   "is": "a blog analysis",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 5,
+   "site": "poets.org | Academy of American Poets",
+   "title": "To me that man seems like a god in heaven (51) by Gaius Valerius Catullus - Poems",
+   "snippet": "My sweetest Lesbia, let us live and love; And though the sager sort our deeds reprove, Let us not weigh them. Gaius Valerius Catullus. 1601. By ...",
+   "is": "B3",
+   "archive_or_own_site": false,
+   "fetched": "B3"
+  },
+  {
+   "n": "images",
+   "site": "Images",
+   "title": "CATULLUS 51: A SUITABLE CASE FOR TREATMENT? | The Classical ... (Cambridge University Press & Assessment); a language only the dead speak — 17/11/18: catullus 51 made ... (@plasmapop on Tumblr); CONQUERING LOVE: SAPPHO 31 AND CATULLUS 51 | The Classical ... (Cambridge University Press & Assessment); DOC) Catullus 51: More Than Just a Translation (Academia.edu)",
+   "snippet": null,
+   "is": "the image strip: two Classical Quarterly articles (Cambridge), a Tumblr post and an Academia.edu paper",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 6,
+   "site": "Don Yorty",
+   "title": "Catullus 51",
+   "snippet": "Jul 12, 2015 — Catullus's famous Lesbia poem, 51, imitates Sappho, the Greek poet whose work was almost completely destroyed by the early Christians who ...",
+   "is": "a personal blog",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 7,
+   "site": "Quizlet",
+   "title": "Catullus 51 Translation Flashcards",
+   "snippet": "Ille mi par esse deo videtur,. That man seems to me to be equal to a god, ; ille, si fas est, superare divos,. that man, if it is legal, seems to me to surpass ...",
+   "is": "study flashcards",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 8,
+   "site": "Loeb Classical Library",
+   "title": "the poems of catullus",
+   "snippet": "I greet you, lady, you who neither have a tiny nose, nor a pretty foot, nor black eyes, nor long fingers, nor dry mouth, nor indeed a very refined tongue, you ...",
+   "is": "the Loeb edition (subscription; its snippet is from poem 43)",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ]
+}

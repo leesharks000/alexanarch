@@ -1,0 +1,472 @@
+{
+ "id": "EA-NEGONT-02-NON-CLAIMS-olmotrace",
+ "title": "NonWiki — the field claims of /non/olmotrace/, quoted",
+ "canonical": "https://www.alexanarch.org/non/claims/olmotrace.json",
+ "index": "https://www.alexanarch.org/non/claims.json",
+ "date": "2026-11-25",
+ "row": "olmotrace",
+ "axn": "AXN:0AE1.NON.🕙⚖️↘️🏠🎹🔀",
+ "row_sha256": "6b36db2689dfd4c25d42f9e5696d418aa70e6630c2c496cfc1ef48a9308e085b",
+ "count": 51,
+ "claims": [
+  {
+   "row": "olmotrace",
+   "id": "F1",
+   "quote": "We present OLMoTrace, the first system that traces the outputs of language models back to their full, multi-trillion-token training data in real time.",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "Abstract s1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F2",
+   "quote": "Today we introduce OLMoTrace, a one-of-a-kind feature in the Ai2 Playground that lets you trace the outputs of language models back to their full, multi-trillion-token training data in real time.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "¶1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F3",
+   "quote": "OLMoTrace finds and shows verbatim matches between segments of language model output and documents in the training text corpora.",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "Abstract s2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F4",
+   "quote": "The highlights indicate long and unique spans that appear verbatim at least once in the training data of this model.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interact with OLMoTrace' ¶1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F5",
+   "quote": "we directly retrieve similar training examples by lexical overlap, with the heuristic that such training examples are likely to be influential for the given output.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§6 Related Work, 'Tracing LM generation into training data'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F6",
+   "quote": "The purpose of OLMoTrace is to give users a tool to explore where LMs may have learned to generate certain word sequences, focusing on verbatim matching as the most direct connection between LM outputs and the training data.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§1 ¶4",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F7",
+   "quote": "We developed OLMoTrace to enable researchers, developers, and the general public to inspect where and how language models may have learned to generate certain word sequences.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "¶2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F8",
+   "quote": "We are still in an early stage in exploring the full potential of this tool",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interpreting results' ¶5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F9",
+   "quote": "reducing the time complexity of span finding from the naive O(L^2 * N) to O(L * log N)",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'OLMoTrace behind the scenes' ¶3",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F10",
+   "quote": "For each kept span, we retrieve up to 10 document snippets from the training data that enclose this span. … we rank all documents by a BM25 score in descending order.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§3 Steps 3 and 5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F11",
+   "quote": "We find that this BM25 score conveys some notion of “relevance”, and thus we surface documents with higher scores on top.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'OLMoTrace behind the scenes' ¶7",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F12",
+   "quote": "After generating an answer from OLMo in the Ai2 Playground, users can activate the tool by clicking the “Show OLMoTrace” button below the output.",
+   "source": "B5",
+   "source_label": "Techzine Global — Ai2 introduces OLMoTrace: a peek inside LLM's - Techzine Global",
+   "locus": "card snippet (Techzine unreachable: HTTP 403)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F13",
+   "quote": "the OLMoTrace inference latency per query is 4.46 seconds",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§3.2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F14",
+   "quote": "The first document displayed in each conversation received an average relevance score of 1.90 (roughly meaning “being on the same topic as the LM output)",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§4 'Validating the relevance rankings'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F15",
+   "quote": "which totals 3.2 billion documents and 4.6 trillion (Llama-2) tokens",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§2 'The training data.'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F16",
+   "quote": "In total, these five datasets contain about 3.2 billion documents and 4.6 trillion tokens, and OLMoTrace matches against all of them.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'OLMoTrace behind the scenes' ¶8",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F17",
+   "quote": "OLMoTrace is available today with our three flagship models: OLMo 2 32B Instruct, OLMo 2 13B Instruct, and OLMoE 1B 7B Instruct, and it can be applied to any language model for which you have access to the training data.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "¶2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F18",
+   "quote": "Olmo 3 is wired into OlmoTrace in the Ai2 Playground, so you don't just see its behavior—you can trace it. For example, you can ask Olmo 3-Think (32B",
+   "source": "B4",
+   "source_label": "X — Olmo 3 is wired into OlmoTrace in the Ai2 Playground, so you don't just ... - X",
+   "locus": "card title and snippet (X unreachable)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F19",
+   "quote": "OLMoTrace can be applied to any LM as long as the service provider has access to its full training data.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§1 ¶5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F20",
+   "quote": "However, Liu reasons that closed model providers may hesitate to use OLMoTrace because it would expose the training data to sunlight.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'OLMoTrace isn't limited to Ai2's model'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F21",
+   "quote": "We showcase how it can be used to explore fact checking, hallucination, and the creativity of language models.",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "Abstract s5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F22",
+   "quote": "We present three case studies for ways to use OLMoTrace (§ 5 ): (1) fact checking, (2) tracing the LM-generated “creative” expressions, and (3) tracing math capabilities.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§1 ¶4",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F23",
+   "quote": "If the LM states a fact, users may be able to fact-check the statement against its training data.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§5 'Fact checking.'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F24",
+   "quote": "If the LM states a fact, users may be able to fact-check the statement against its training data.",
+   "source": "B3",
+   "source_label": "ACL Anthology — Tracing Language Model Outputs Back to Trillions of Training Tokens",
+   "locus": "PDF §5 'Fact checking.'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F25",
+   "quote": "We note that inspecting the document context and source can help users make a more informed judgment on the factuality of the statement, as words can be misleading out of context, and some web sources may be unreliable.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§5 'Fact checking.' ¶2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F26",
+   "quote": "The interpretation of text matches with training data is quite nuanced. For some highlighted spans in the model response, we can use their corresponding documents to fact check claims made in the spans.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interpreting results' ¶1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F27",
+   "quote": "If you personally verify that these documents come from trusted sources, you can gain confidence that this piece of information generated by the model is factually correct.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interpreting results' ¶2",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F28",
+   "quote": "Called OLMoTrace, it's an open-source application offering fact-checking of information provided in prompt replies.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F29",
+   "quote": "anyone using our models can ensure that the data supporting their outputs is trustworthy and verifiable.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶2 (Liu, in a statement)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F30",
+   "quote": "And the minute you start linking the generation to an input—assuming that the inputs were factual—then you can start also cooking up scores for hallucination",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'OLMoTrace connects the output to the input' (Farhadi)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F31",
+   "quote": "OLMoTrace reveals that this entire expression appears multiple times in the training data, so the model could have easily learned it through memorization.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interpreting results' ¶4",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F32",
+   "quote": "now we can see that the model may have learned to say August 2023 from the post-training examples listed on the right. This finding led us to remove contents containing knowledge cutoff dates from the 32B model’s post-training data.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "'Interpreting results' ¶5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F33",
+   "quote": "As we start to look towards regulation, governance, and auditability, there are certain key sectors right now that are limited in what they can deploy at scale with black-box models,",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'As we start to look towards regulation' (Lebrecht)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F34",
+   "quote": "OLMoTrace finds lexical, verbatim matches between an LM’s output and its training data. The retrieved documents should not be interpreted as having a causal effect on the LM output, or as supporting evidence or citations for the LM output.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "Limitations",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F35",
+   "quote": "The retrieved documents should not be interpreted as having a causal effect on the LM output, or as supporting evidence or citations for the LM output.",
+   "source": "B3",
+   "source_label": "ACL Anthology — Tracing Language Model Outputs Back to Trillions of Training Tokens",
+   "locus": "PDF, Limitations",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F36",
+   "quote": "Ai2 doesn't intend for the documents retrieved to be viewed as the definitive source of the model's learning. \"We're just showing you some associations, connections between them. Some of them may warrant a further inspection,\" Liu clarified.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'Ai2 doesn't intend' (Liu)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F37",
+   "quote": "Ai2 asserts that OLMOTrace’s results should not be mistaken as indicators of authority.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'In an example where OLMo was asked about the Space Needle'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F38",
+   "quote": "OLMoTrace doesn't provide analytics or insights to help developers determine what to do next to improve the training data. Simply put, it's generating awareness.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'While Ai2 touts OLMoTrace'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F39",
+   "quote": "Examples of them include Bing Chat, Google AI Overview, and Perplexity AI. Despite looking similar, OLMoTrace is fundamentally different from RAG: OLMoTrace retrieves documents post-hoc and does not intervene with the LM generation.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§6 'Comparison with RAG.'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F40",
+   "quote": "We are not intervening with the model response. Our response is purely generated by the neural language model.",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'Liu interjects' (Liu)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F41",
+   "quote": "the Gemini App has a “double-check response” feature that highlights parts of the LM response and shows similar results from Google Search, which is updated in real time and thus not identical to Gemini’s training data, making it less useful for scientific exploration.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§6 'Other types of tracing.'",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F42",
+   "quote": "α Allen Institute for AI ω University of Washington β UC Berkeley σ Stanford University",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "affiliations",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F43",
+   "quote": "View a PDF of the paper titled OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens, by Jiacheng Liu and 30 other authors",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "title and authors",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F44",
+   "quote": "OLMoTrace is a manifestation of Ai2’s commitment to an open ecosystem – open models, open data, and beyond.",
+   "source": "B1",
+   "source_label": "Allen Institute for Artificial Intelligence — Going beyond open data – increasing transparency and trust in language models with OLMoTrace | Ai2",
+   "locus": "¶1",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F45",
+   "quote": "OLMoTrace is publicly available and fully open-source.",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "Abstract s6",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F46",
+   "quote": "The core part of the system is open-sourced under the Apache 2.0 license.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "§1 ¶5",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F47",
+   "quote": "OLMoTrace connects the output to the input, as simple as that. Because our inputs are open, we could actually connect them,",
+   "source": "B6",
+   "source_label": "The AI Economy | Ken Yeung — Meet OLMoTrace: The Tool That Shows Where AI Gets Its Info",
+   "locus": "¶ 'OLMoTrace connects the output to the input' (Farhadi)",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F48",
+   "quote": "[Submitted on 9 Apr 2025 (v1), last revised 8 Jul 2025 (this version, v2)] … Comments: ACL 2025 demo track",
+   "source": "B2",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training ...",
+   "locus": "submission history; Comments",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F49",
+   "quote": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations) … Award: Best Demo",
+   "source": "B3",
+   "source_label": "ACL Anthology — Tracing Language Model Outputs Back to Trillions of Training Tokens",
+   "locus": "Anthology metadata",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F50",
+   "quote": "OLMoTrace can make potentially problematic contents in the LM training data more easily exposed.",
+   "source": "B7",
+   "source_label": "arXiv — OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens (HTML, v2)",
+   "locus": "Mitigating social and legal risks",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  },
+  {
+   "row": "olmotrace",
+   "id": "F51",
+   "quote": "raw wikitext (action=raw, redirect=no), 2026-10-29T17:09:54Z: HTTP 404 … Wikipedia does not have an article with this exact name. … There were no results matching the query.",
+   "source": "B8",
+   "source_label": "Wikipedia — OLMoTrace (no article)",
+   "locus": "Wikipedia: titles OLMoTrace and OlmoTrace; article-space search",
+   "url": "https://www.alexanarch.org/non/olmotrace/"
+  }
+ ]
+}

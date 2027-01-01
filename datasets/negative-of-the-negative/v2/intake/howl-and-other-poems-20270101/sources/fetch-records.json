@@ -1,0 +1,258 @@
+{
+ "B3": {
+  "url": "https://en.wikipedia.org/wiki/Howl_and_Other_Poems",
+  "at": "2027-01-01T22:11:35Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/wiki/Howl_and_Other_Poems",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B3.raw.html": "bb741188e9e86a36b9ed0ce09d14ee8d64e7920c006a9caf8c63f975616132f5",
+   "B3.txt": "623b9170eac3093530d2ba08f5bbe06787ff84bd74cf845c31f6fe96fdad0529"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 125940,
+  "raw_sha256": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
+  "text_bytes": 14922,
+  "place_names_removed": {
+   "B3.raw.html": {
+    "replacements": 5,
+    "sha256_as_fetched": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   },
+   "B3.txt": {
+    "replacements": 1,
+    "sha256_as_fetched": "c74639f616694b684887fefe48df58c1e5da460fb167aa8b25d6b5999b80ba1e",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   }
+  }
+ },
+ "B3-raw": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Howl_and_Other_Poems&action=raw",
+  "at": "2027-01-01T22:11:35Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Howl_and_Other_Poems&action=raw",
+  "content_type": "text/x-wiki; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B3-raw.raw.html": "b1cfc47b28e34621114683a240c116e656e910ce274f008b1f5d7b228562b6c4",
+   "B3-raw.txt": "3d6a75b7a6186def10d5b6c2beadae175e5d42d4e44b285bc43095d6e657f78e"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 12958,
+  "raw_sha256": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
+  "text_bytes": 12903,
+  "place_names_removed": {
+   "B3-raw.raw.html": {
+    "replacements": 1,
+    "sha256_as_fetched": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   },
+   "B3-raw.txt": {
+    "replacements": 1,
+    "sha256_as_fetched": "81fc63edfb9f25cb34fd9d745f7fe1bba3055bd1070e4889b44bab094f8f250e",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   }
+  }
+ },
+ "B1": {
+  "url": "https://www.amazon.com/Howl-Other-Poems-City-Lights/dp/0872860175",
+  "at": "2027-01-01T22:11:37Z",
+  "http": 200,
+  "final_url": "https://www.amazon.com/Howl-Other-Poems-City-Lights/dp/0872860175",
+  "content_type": "text/html;charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": "curl: (63) Exceeded the maximum allowed file size (2000000) with 2000000 bytes",
+  "files": {
+   "B1.txt": "95d74f9ff643b75ded0533bb8e0475223c9b13bd33754bd86faea45aa80c12ef"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 2000000,
+  "raw_sha256": "dd1895946a3c1e50b530109d7b12d3ee1f9c495c691a4d0c5970d862bb8f7d91",
+  "text_bytes": 28371,
+  "location_personalization": {
+   "replacements": 2,
+   "kind": "the delivery location Amazon's page assigned to the fetching machine's network address (the session's, not the reader's)",
+   "marker": "[location removed]",
+   "raw": "the raw response (2,000,000 bytes, cut at the 2 MB limit) was not kept, because it carries the same string; its sha256 stays in raw_sha256",
+   "ruling": "carried from the operator's ruling of 2027-01-01 16:47 EST on T ('i guess cut them but its relevant that location personalization is leaking so strongly, that contaminates the capture')"
+  },
+  "truncated": "the response reached the 2 MB limit (--max-filesize); the text kept is what the first 2,000,000 bytes hold"
+ },
+ "R1": {
+  "url": "https://en.wikipedia.org/wiki/Howl_(poem)",
+  "at": "2027-01-01T22:11:40Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/wiki/Howl_(poem)",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R1.raw.html": "7a4055c34b5926dbdb0b838a72bdb8f9397a3abfaf76b794f874aa7db97286cc",
+   "R1.txt": "1b155cac9148b1d2a9eb2f075d2482bc90ec2725157e34e139362936b95c136a"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 421735,
+  "raw_sha256": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
+  "text_bytes": 51918,
+  "place_names_removed": {
+   "R1.raw.html": {
+    "replacements": 5,
+    "sha256_as_fetched": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   },
+   "R1.txt": {
+    "replacements": 3,
+    "sha256_as_fetched": "a80809d7c6c758c4b77c029b42a3dbf574173e962851cf6c9dd0e89ac7a482be",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   }
+  }
+ },
+ "R1-raw": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Howl_(poem)&action=raw",
+  "at": "2027-01-01T22:11:41Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Howl_(poem)&action=raw",
+  "content_type": "text/x-wiki; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R1-raw.raw.html": "647ab5ae134b87646834bfc7c500519d14436a5eaf56f8b422f6442d9a1c77cd",
+   "R1-raw.txt": "8f2104ed65fa10109e31ce5c8b9e86441c3f593118b3d4b879bb828235feeefb"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 61375,
+  "raw_sha256": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
+  "text_bytes": 61006,
+  "place_names_removed": {
+   "R1-raw.raw.html": {
+    "replacements": 3,
+    "sha256_as_fetched": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   },
+   "R1-raw.txt": {
+    "replacements": 3,
+    "sha256_as_fetched": "11c56d29ef5db50b134b1d4f76b41054663187293bbdee7e3077964ba2542b08",
+    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+   }
+  }
+ },
+ "WD": {
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Howl%20and%20Other%20Poems&language=en&format=json",
+  "at": "2027-01-01T22:11:41Z",
+  "http": 429,
+  "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Howl%20and%20Other%20Poems&language=en&format=json",
+  "content_type": "text/plain",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "WD.raw.html": "7e37a555bc474d9b99ea73f8abc0c9fec5b93cf5dda2f330dddd2c8e0fac0376"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 274,
+  "raw_sha256": "7e37a555bc474d9b99ea73f8abc0c9fec5b93cf5dda2f330dddd2c8e0fac0376",
+  "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: 9f00fca2-eb2b-45bc-81b3-78c684cf2c5e"
+ },
+ "B2-guess": {
+  "url": "https://citylights.com/city-lights-pocket-poets/howl-other-poems/",
+  "at": "2027-01-01T22:11:35Z",
+  "http": 404,
+  "final_url": "https://citylights.com/city-lights-pocket-poets/howl-other-poems/",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B2-guess.raw.html": "f005365f73b90ccb769ba3a25e507a5aea0afa40235751c8370504a2aac7fbda"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 126527,
+  "raw_sha256": "f005365f73b90ccb769ba3a25e507a5aea0afa40235751c8370504a2aac7fbda",
+  "body_head": "404 Not Found | City Lights Booksellers & Publishers\nBookstore\nPublishing\nEvents\nOur Story\nFoundation\nBlog\n0 items\nSign In\nSelect Page\nby Title\nby Author\nOops! That page can’t be found.\nBack to Home Page\nJoin our community\nGet the latest City Lights news and information sent to your inbox\nJoin here\n",
+  "note": "a URL constructed by the composer before the page was located by search; HTTP 404; not the card"
+ },
+ "B2": {
+  "url": "https://citylights.com/city-lights-published/howl-anniversary-clothbound-ed",
+  "at": "2027-01-01T22:11:57Z",
+  "http": 200,
+  "final_url": "https://citylights.com/city-lights-published/howl-anniversary-clothbound-ed/",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B2.raw.html": "ac0ecb315425aa41f73833f9c55f26b169736e661ba47c5a201eddad0802e907",
+   "B2.txt": "9891f0a90943fa89b00c4420523980b76a9909d41b2ae9029b41267f181f9cb9"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 339588,
+  "raw_sha256": "ac0ecb315425aa41f73833f9c55f26b169736e661ba47c5a201eddad0802e907",
+  "text_bytes": 6852
+ },
+ "IMG1": {
+  "url": "https://commons.wikimedia.org/wiki/File:City_Lights_Bookstore.jpg",
+  "at": "2027-01-01T22:18:01Z",
+  "http": 200,
+  "final_url": "https://commons.wikimedia.org/wiki/File:City_Lights_Bookstore.jpg",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "IMG1.raw.html": "481e856ac4ea13f840c575d3c87189b9ab1074c13d32f76ea483773591243a71",
+   "IMG1.txt": "2684df3e0f2b57baf9d00cdf083399505bdf2d7ecd9fdec75c51c7ee5545e439"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 102185,
+  "raw_sha256": "481e856ac4ea13f840c575d3c87189b9ab1074c13d32f76ea483773591243a71",
+  "text_bytes": 6458
+ },
+ "IMG2": {
+  "url": "https://commons.wikimedia.org/wiki/File:Beardless_Lawrence_Ferlinghetti,_Early_1960s_(6875366560).jpg",
+  "at": "2027-01-01T22:18:06Z",
+  "http": 200,
+  "final_url": "https://commons.wikimedia.org/wiki/File:Beardless_Lawrence_Ferlinghetti,_Early_1960s_(6875366560).jpg",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "IMG2.raw.html": "0e63ea63c4ada9d5ee3073669210e4c9a884deee15744650cb08ba124087bd0b",
+   "IMG2.txt": "31c72220db1cdadb085661b6c70d30395574720a10f904d476a2a649acb5b07f"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 111526,
+  "raw_sha256": "0e63ea63c4ada9d5ee3073669210e4c9a884deee15744650cb08ba124087bd0b",
+  "text_bytes": 5124
+ },
+ "IMG3": {
+  "url": "https://commons.wikimedia.org/wiki/File:Yleisradio-hallintoneuvosto-1969.jpg",
+  "at": "2027-01-01T22:18:10Z",
+  "http": 429,
+  "final_url": "https://commons.wikimedia.org/wiki/File:Yleisradio-hallintoneuvosto-1969.jpg",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "IMG3.raw.html": "0b84365510665127fbeb8e49d5afd5ebf1071a1c5829ba70238568e8f752e6cc"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 3352,
+  "raw_sha256": "0b84365510665127fbeb8e49d5afd5ebf1071a1c5829ba70238568e8f752e6cc",
+  "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 153100467\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01"
+ },
+ "IMG4": {
+  "url": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+  "at": "2027-01-01T22:18:15Z",
+  "http": 429,
+  "final_url": "https://commons.wikimedia.org/wiki/File:City_Lights_Booksellers.jpg",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "IMG4.raw.html": "472a90afe16aba7d20cde184d0b40e6d2534b16036148e7d9f7206ca8cca693b"
+  },
+  "kind": "one request with the brief's agent string, no retry by another route",
+  "bytes": 3352,
+  "raw_sha256": "472a90afe16aba7d20cde184d0b40e6d2534b16036148e7d9f7206ca8cca693b",
+  "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 151237363\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01"
+ }
+}

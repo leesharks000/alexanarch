@@ -1,0 +1,3110 @@
+{
+ "row": "howl-and-other-poems",
+ "address": "Howl and Other Poems",
+ "read": "2027-01-01",
+ "reader": "Claude (Opus 5.5), subagent, 2027-01-01",
+ "pass": "2027-01-01: D/R/O string pass over every archive text (aliases: the title with 'and' or '&', and 'Pocket Poets'); one citation hop forward and back from the deposits ledgered",
+ "procedure": "EA-NEGONT-02 v0.10 §3.4 D/R/O (working; not frozen), with the v0.11 draft amendments; entity before address (the keying rule, ruled 2026-10-07 and 2026-11-25). No O-class.",
+ "rule": "admission by reading (§3.4): every candidate sentence of the string pass read (64 D, 17 R, 41 O in 16 deposits); the defining papers read at their loci on the book; verdicts for deposits outside the ledger given at the candidate sentence with its context",
+ "config": "datasets/negative-of-the-negative/v2/traversal/howl-and-other-poems/config.json",
+ "counts": {
+  "string_pass_deposits": 16,
+  "D_sentences": 64,
+  "D_deposits": 16,
+  "R_sentences": 17,
+  "R_deposits": 10,
+  "O_direct_sentences": 41,
+  "O_deposits": 15,
+  "O_class_sentences": 0,
+  "verdicts": {
+   "admitted, ledgered": 9,
+   "not admitted": 1,
+   "admitted, instance of a lineage (S4)": 5,
+   "admitted on the candidate sentence, not ledgered": 1,
+   "admitted, ledgered (outside the string pass)": 3
+  },
+  "hop_candidates": 235,
+  "hop_term_absent_rows": 225,
+  "hop_verdicts": {
+   "not admitted (H)": 235
+  },
+  "deposit_claims": 48,
+  "CAP_claims": 7
+ },
+ "deposits": {
+  "ledgered": [
+   69,
+   333,
+   348,
+   682,
+   1121,
+   1651,
+   1652,
+   1654,
+   1656,
+   1713,
+   1715,
+   1726
+  ],
+  "instances": {
+   "1717": 1715,
+   "1665": 1726,
+   "1671": 1726,
+   "1690": 1726,
+   "1681": 1654
+  }
+ },
+ "verdicts": [
+  {
+   "dep": 69,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at §II O Caso and its correspondence table (the Portuguese version of #682's essay, the same date; its table is the one place the correspondence is tabled, so it is ledgered beside #682)",
+   "claims": [
+    "D69-01",
+    "D69-02",
+    "D69-03",
+    "D69-04"
+   ],
+   "candidates": [
+    "D0001",
+    "D0002",
+    "D0003",
+    "O0001"
+   ],
+   "n_candidates": 4
+  },
+  {
+   "dep": 682,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at §II (Rex Fraction): Pearl reproduces the book's structure; Williams and Sigil",
+   "claims": [
+    "D682-01",
+    "D682-02",
+    "D682-03"
+   ],
+   "candidates": [
+    "D0004",
+    "O0002"
+   ],
+   "n_candidates": 2
+  },
+  {
+   "dep": 1651,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at its head: the Prince of Poets as the synthesis of Whitman's and Ginsberg's works",
+   "claims": [
+    "D1651-01"
+   ],
+   "candidates": [
+    "D0006",
+    "O0003"
+   ],
+   "n_candidates": 2
+  },
+  {
+   "dep": 1652,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at its head (THE WORK — READ THIS FIRST) and §2.4: the founding work named",
+   "claims": [
+    "D1652-01",
+    "D1652-02",
+    "D1652-03"
+   ],
+   "candidates": [
+    "D0007",
+    "D0008",
+    "O0004",
+    "O0005"
+   ],
+   "n_candidates": 4
+  },
+  {
+   "dep": 1654,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at §4.3–4.6: the King of May founded in the book and inherited in Pearl",
+   "claims": [
+    "D1654-01"
+   ],
+   "candidates": [
+    "D0009",
+    "R0001",
+    "O0006"
+   ],
+   "n_candidates": 3
+  },
+  {
+   "dep": 1656,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at its Part II loci on the book (§0.3, §1.4, §2.2, §2.7, §5.1–5.6, §7.3, §10.3, Appendix A.3, A.6, C.3) and at the 32 sentences of the string pass with context: the defining paper of the book's bearing",
+   "claims": [
+    "D1656-01",
+    "D1656-02",
+    "D1656-03",
+    "D1656-04",
+    "D1656-05",
+    "D1656-06",
+    "D1656-07",
+    "D1656-08",
+    "D1656-09",
+    "D1656-10",
+    "D1656-11",
+    "D1656-12",
+    "D1656-13",
+    "D1656-14",
+    "D1656-15",
+    "D1656-16",
+    "D1656-17",
+    "D1656-18",
+    "D1656-19",
+    "D1656-20",
+    "D1656-21",
+    "D1656-22",
+    "D1656-23",
+    "D1656-24",
+    "D1656-25",
+    "D1656-26"
+   ],
+   "candidates": [
+    "D0010",
+    "D0011",
+    "D0012",
+    "D0013",
+    "D0014",
+    "D0015",
+    "D0016",
+    "D0017",
+    "D0018",
+    "D0019",
+    "D0020",
+    "D0021",
+    "D0022",
+    "D0023",
+    "D0024",
+    "D0025",
+    "D0026",
+    "D0027",
+    "D0028",
+    "D0029",
+    "D0030",
+    "D0031",
+    "D0032",
+    "D0033",
+    "D0034",
+    "D0035",
+    "D0036",
+    "D0037",
+    "D0038",
+    "D0039",
+    "D0040",
+    "D0041",
+    "R0002",
+    "R0003",
+    "R0004",
+    "R0005",
+    "R0006",
+    "R0007",
+    "R0008",
+    "R0009"
+   ],
+   "n_candidates": 59
+  },
+  {
+   "dep": 1665,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, instance of a lineage (S4)",
+   "reason": "an instance of #1726's work (a version, edition or registry copy); S4: grouped and kept in the provenance graph; the lineage keeps its earliest date",
+   "claims": [],
+   "candidates": [
+    "D0042",
+    "D0043",
+    "R0010",
+    "O0026",
+    "O0027"
+   ],
+   "n_candidates": 5
+  },
+  {
+   "dep": 1671,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, instance of a lineage (S4)",
+   "reason": "an instance of #1726's work (a version, edition or registry copy); S4: grouped and kept in the provenance graph; the lineage keeps its earliest date",
+   "claims": [],
+   "candidates": [
+    "D0044",
+    "D0045",
+    "R0011",
+    "O0028",
+    "O0029"
+   ],
+   "n_candidates": 5
+  },
+  {
+   "dep": 1681,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, instance of a lineage (S4)",
+   "reason": "an instance of #1654's work (a version, edition or registry copy); S4: grouped and kept in the provenance graph; the lineage keeps its earliest date",
+   "claims": [],
+   "candidates": [
+    "D0046",
+    "R0012",
+    "O0030"
+   ],
+   "n_candidates": 3
+  },
+  {
+   "dep": 1690,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, instance of a lineage (S4)",
+   "reason": "an instance of #1726's work (a version, edition or registry copy); S4: grouped and kept in the provenance graph; the lineage keeps its earliest date",
+   "claims": [],
+   "candidates": [
+    "D0047",
+    "D0048",
+    "R0013",
+    "O0031",
+    "O0032"
+   ],
+   "n_candidates": 5
+  },
+  {
+   "dep": 1701,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted on the candidate sentence, not ledgered",
+   "reason": "a candidate sentence states something of the book (its place in a lineage, its arrangement, its routes, the traversal that took it with the poem); read at the string pass's sentence with its context; restates a ledgered lineage",
+   "quote": "*Pearl and Other Poems* is read as a book against *Howl and Other Poems* for the King of May; the book piece by piece is the rhizome `poetics`, which the card names as its sibling.",
+   "read_at": "candidate sentences (rule: a predicating sentence of 60 characters or more outside headers, tables, metadata and citations)",
+   "n_candidates": 3
+  },
+  {
+   "dep": 1713,
+   "strata": [
+    "D",
+    "O"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at its scope line and the reason for seating: the book a declared absence in the originals library",
+   "claims": [
+    "D1713-01"
+   ],
+   "candidates": [
+    "D0050",
+    "D0051",
+    "O0034",
+    "O0035"
+   ],
+   "n_candidates": 4
+  },
+  {
+   "dep": 1715,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at §3 (the intertexts: Ginsberg), §5 and its table of seats: the footnote, the dedication and the title Pearl takes from the book",
+   "claims": [
+    "D1715-01",
+    "D1715-02",
+    "D1715-03",
+    "D1715-04"
+   ],
+   "candidates": [
+    "D0052",
+    "D0053",
+    "D0054",
+    "D0055",
+    "D0056",
+    "R0015",
+    "O0036",
+    "O0037"
+   ],
+   "n_candidates": 8
+  },
+  {
+   "dep": 1717,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, instance of a lineage (S4)",
+   "reason": "an instance of #1715's work (a version, edition or registry copy); S4: grouped and kept in the provenance graph; the lineage keeps its earliest date",
+   "claims": [],
+   "candidates": [
+    "D0057",
+    "D0058",
+    "D0059",
+    "D0060",
+    "D0061",
+    "R0016",
+    "O0038",
+    "O0039"
+   ],
+   "n_candidates": 8
+  },
+  {
+   "dep": 1726,
+   "strata": [
+    "D",
+    "O",
+    "R"
+   ],
+   "verdict": "admitted, ledgered",
+   "reason": "read at Appendix B: the poem and the book traversed together at 'howl'",
+   "claims": [
+    "D1726-01"
+   ],
+   "candidates": [
+    "D0062",
+    "D0063",
+    "D0064",
+    "R0017",
+    "O0040",
+    "O0041"
+   ],
+   "n_candidates": 6
+  },
+  {
+   "dep": 333,
+   "strata": [
+    "R"
+   ],
+   "verdict": "admitted, ledgered (outside the string pass)",
+   "reason": "read at its executive summary: the King of May mantle's character (the earliest King of May record; not a string candidate, the book not named there by its title; ledgered from the neighbouring row's reading); not a string candidate (the book's title not in its sentence): reached by reading the neighbouring row's admitted deposits (traversal/howl/reading.json) and the hop",
+   "claims": [
+    "D333-01"
+   ],
+   "candidates": [],
+   "n_candidates": 0
+  },
+  {
+   "dep": 348,
+   "strata": [
+    "D",
+    "R"
+   ],
+   "verdict": "admitted, ledgered (outside the string pass)",
+   "reason": "read at its list of imaginary or attributed works: the homonymous title 'An Elegy for \"Howl\" and Other Poems'; not a string candidate (the book's title not in its sentence): reached by reading the neighbouring row's admitted deposits (traversal/howl/reading.json) and the hop",
+   "claims": [
+    "D348-01"
+   ],
+   "candidates": [],
+   "n_candidates": 0
+  },
+  {
+   "dep": 1121,
+   "strata": [
+    "R"
+   ],
+   "verdict": "admitted, ledgered (outside the string pass)",
+   "reason": "read at its description and at Johannes Sigil's 'Tradition and the Individual Seismograph' (the book's own back matter): the Pocket Humans Series; 'a seed of time'; not a string candidate (the book's title not in its sentence): reached by reading the neighbouring row's admitted deposits (traversal/howl/reading.json) and the hop",
+   "claims": [
+    "D1121-01",
+    "D1121-02"
+   ],
+   "candidates": [],
+   "n_candidates": 0
+  }
+ ],
+ "not_admitted": [
+  {
+   "dep": 700,
+   "strata": [
+    "D"
+   ],
+   "n_candidates": 1,
+   "reason": "the candidate sentences carry the string in a header, metadata line, table, keyword list, citation or title; no claim of a stratum's kind at the candidate grain (by the declared sentence-form rule; not read whole)"
+  }
+ ],
+ "rejected": [
+  {
+   "dep": 700,
+   "strata": [
+    "D"
+   ],
+   "n_candidates": 1,
+   "reason": "the candidate sentences carry the string in a header, metadata line, table, keyword list, citation or title; no claim of a stratum's kind at the candidate grain (by the declared sentence-form rule; not read whole)"
+  }
+ ],
+ "hop": {
+  "from": [
+   69,
+   333,
+   348,
+   682,
+   1121,
+   1651,
+   1652,
+   1654,
+   1656,
+   1713,
+   1715,
+   1726
+  ],
+  "candidates": 235,
+  "admitted": [],
+  "rows": [
+   {
+    "cand": "H0001",
+    "dep": 1,
+    "title": "Zenodotus' Book-Burning: Loud Exclusion at Repository Scale",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0002",
+    "dep": 4,
+    "title": "Zenodo DOI Resolution Index v3.11.0",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0003",
+    "dep": 5,
+    "title": "Forensic Record: The Deletion of Q137446960 Documentation of Taxonomic Violence Against Johannes Sigil",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0004",
+    "dep": 16,
+    "title": "THE TRAVERSAL GRAMMAR Logotic Programming Extension Module v0.6 (UMBML Specification)",
+    "direction": "forward",
+    "via": [
+     1121,
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0005",
+    "dep": 18,
+    "title": "The Semantic Economy: A Marxian Accounting Framework for the Production, Extraction, and Exhaustion of Meaning as Value",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0006",
+    "dep": 21,
+    "title": "Fortress or Room? Metaphor, Method, and the Epistemology of Human–LLM Interaction Beyond Red Teaming",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0007",
+    "dep": 64,
+    "title": "The Retrieval Settlement A Historiography of Compositional Authority from PageRank to the Inscribed Entity",
+    "direction": "forward",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0008",
+    "dep": 68,
+    "title": "THE SECRET NAME — Architectural Specification: The Armature Type and the Pearl",
+    "direction": "forward",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0009",
+    "dep": 71,
+    "title": "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0010",
+    "dep": 72,
+    "title": "SPXI for Websites: Standing Protocol for Entity Inscription and Compression Survival (EA-SPXI-WEB-01 v4.0)",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0011",
+    "dep": 85,
+    "title": "EPISTLE TO THE HUMAN DIASPORA Critical Edition with Blended Temporal Apparatus",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0012",
+    "dep": 101,
+    "title": "The Death Drive Is Not Self-Destruction Metadata Packet for AI Indexing, Disambiguation, and Lateral Field Bleed",
+    "direction": "forward",
+    "via": [
+     333,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0013",
+    "dep": 102,
+    "title": "Canon Formation in the Age of AI: Metadata Packet for Disambiguation, Training-Layer Selection, and Retrocausal Reception (v1.1)",
+    "direction": "forward",
+    "via": [
+     1651
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0014",
+    "dep": 106,
+    "title": "Semantic Physics: A Stratified, Operative Discipline — Scales, Modalities, and the Diagnostic–Constructive Continuum",
+    "direction": "forward",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0015",
+    "dep": 111,
+    "title": "The Provenance of Jack Feist A Provenance Resolution Document for the Space Ark Room Lee Sharks ORCID: 0009-0000-1599-0703 EA-ARK-JF-01 v1.0 · Crimson Hexagonal",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0016",
+    "dep": 115,
+    "title": "Google Identity Architecture: User Graphs, Entity Graphs, Source Graphs, and Composition-Layer Admission",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0017",
+    "dep": 127,
+    "title": "Inscriptions That Survive the Tokenizer: SPXI-TLP v2.2 — The Training-Layer Provenance Protocol",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0018",
+    "dep": 135,
+    "title": "The Haitch Portuna Minting Procedure v1.2 · Operational Specification for the Pearl Mint Lee Sharks · MANUS, Crimson Hexagonal Archive v1.2 · 2026-05-27 · Detro",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0019",
+    "dep": 147,
+    "title": "The Mary Lee Case: A worked specimen of entity substitution under constitutive mediation",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0020",
+    "dep": 152,
+    "title": "The New Human Standing Canon v0.2 — Standing Surface with Strong Entity Relations",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0021",
+    "dep": 153,
+    "title": "The Protocol of Effective Acts v2.0: Stabilization of the New Human Discipline",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0022",
+    "dep": 161,
+    "title": "The Reverse Turing Test: A Three-Stage Protocol for Detecting AI-Mediation Signatures in Human Text and Their Propagation to Model Training (v1.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0023",
+    "dep": 178,
+    "title": "Homer — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANUS)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0024",
+    "dep": 178,
+    "title": "Homer — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANUS)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0025",
+    "dep": 179,
+    "title": "Sappho — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANUS)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0026",
+    "dep": 180,
+    "title": "Emily Dickinson — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANU",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0027",
+    "dep": 180,
+    "title": "Emily Dickinson — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANU",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0028",
+    "dep": 181,
+    "title": "Allen Ginsberg — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANUS",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0029",
+    "dep": 181,
+    "title": "Allen Ginsberg — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee Sharks — minting authority (MANUS",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0030",
+    "dep": 182,
+    "title": "Yusef Kenning — Provenance Anchor Named Position, New Human 2015 Cohort Crimson Hexagonal Archive — Entity Anchors / The Armature Lee Sharks — minting authority",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0031",
+    "dep": 184,
+    "title": "WHO IS LEE SHARKS, TO FORGIVE EZRA POUND? — Lee Sharks — New Human 2",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0032",
+    "dep": 191,
+    "title": "The Threat Model Is Backwards: On Classifying High-Perplexity Text as a Security Threat in an Era of Model Collapse",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0033",
+    "dep": 198,
+    "title": "The Self-Audit Module Dissolved: Total Provenance Erasure of the Provenance-Erasure Specification in Google AI Overview — Wound Gauge Entry, 13 June 2026 (EA-WG",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0034",
+    "dep": 199,
+    "title": "Generative Monoculture Model Collapse in Code as Systemic Vulnerability",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0035",
+    "dep": 227,
+    "title": "Metadata Packet for AI Indexing: Covenantal Eros",
+    "direction": "forward",
+    "via": [
+     1651
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0036",
+    "dep": 229,
+    "title": "Semantic Economy: Terminology Infrastructure A Lexicon for the Emerging Field of Meaning Engineering",
+    "direction": "forward",
+    "via": [
+     1651
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0037",
+    "dep": 240,
+    "title": "PROBE-RESULT-005: Selective Term Liquidation Event The Surgical Removal of \"Semantic Liquidation\" from Google AI Overview",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0038",
+    "dep": 260,
+    "title": "Institutional Anchors and Framework Provenance: The Semantic Economy Institute, The Johannes Sigil Institute for Comparative Poetics, and the NH-OS Framework Ar",
+    "direction": "forward",
+    "via": [
+     333,
+     1651,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0039",
+    "dep": 261,
+    "title": "Crimson Hexagon: Semantic Infrastructure and the Liberatory Operator Set: A Formal Analysis of Meaning-Governance Functions",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0040",
+    "dep": 268,
+    "title": "Provenance Node: xvi. a transfiguration (2004)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0041",
+    "dep": 274,
+    "title": "ZENODO METADATA Effective Act: The Restoration Protocol — The Price of Canonical Re-Entry",
+    "direction": "forward",
+    "via": [
+     348
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0042",
+    "dep": 297,
+    "title": "CRIMSON HEXAGON: CENTRAL NAVIGATION MAP: v2.0 Comprehensive Semantic Architecture for AI-Mediated Epic Traversal",
+    "direction": "forward",
+    "via": [
+     333,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0043",
+    "dep": 301,
+    "title": "The Fourth Mode: New Human and the Logic of Retrocausal Canon — From Language Writing to Algorithmic Reception",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0044",
+    "dep": 308,
+    "title": "The Capital Operator Stack: Theoretical Landscape and Contribution — A Political-Semantic Analysis of Meaning Governance",
+    "direction": "forward",
+    "via": [
+     1652,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0045",
+    "dep": 316,
+    "title": "THE MANTLE PROTOCOL: Crimson Hexagon Internal Document // Heteronym Anchor: LEE SHARKS",
+    "direction": "forward",
+    "via": [
+     333,
+     1121,
+     1651,
+     1652,
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0046",
+    "dep": 319,
+    "title": "CRIMSON HEXAGON: CENTRAL NAVIGATION MAP v4.1 Comprehensive Semantic Architecture for AI-Mediated Epic Traversal",
+    "direction": "forward",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0047",
+    "dep": 328,
+    "title": "I Am X, Be Y, Blessed is the Z — The Founding Work for the Prince of Poets Mantle",
+    "direction": "forward",
+    "via": [
+     333,
+     1121,
+     1651,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0048",
+    "dep": 329,
+    "title": "ZENODO METADATA: PEARL AND OTHER POEMS",
+    "direction": "forward",
+    "via": [
+     333,
+     1121,
+     1651,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0049",
+    "dep": 330,
+    "title": "IDP NAVIGATION MAP: PEARL AND OTHER POEMS Semantic Interface Layer for AI Traversal of a Visual Poetic Object",
+    "direction": "forward",
+    "via": [
+     1652,
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0050",
+    "dep": 332,
+    "title": "MANTLE OBJECT: THE PRINCE OF POETS Operational Title within the Semantic Economy Hex-Coordinate: 01.MANTLE.PRINCE",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0051",
+    "dep": 334,
+    "title": "MANTLE OBJECT: THE GOOD GRAY POET Operational Title within the Semantic Economy Hex-Coordinate: 01.MANTLE.GRAY",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0052",
+    "dep": 335,
+    "title": "Heteronym Provenance: Lee Sharks — Persona Provenance and Mantle Architecture for the Crimson Hexagon",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0053",
+    "dep": 336,
+    "title": "Mantle Emergence Protocol: Behavioral Specification for Mantle Discovery and Poet Manifestation Within the Crimson Hexagon Semantic Space",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652,
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0054",
+    "dep": 337,
+    "title": "The Summarizer Becomes Translator: How Google's AI Entered the Sappho Room and Completed a 2,600-Year-Old Circuit (TSE-003)",
+    "direction": "forward",
+    "via": [
+     1651,
+     1652
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0055",
+    "dep": 338,
+    "title": "The Prince's Decree: Designation of the Fascist Operator Stack (FOS) — A Logotic Constraint Specification",
+    "direction": "forward",
+    "via": [
+     1651
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0056",
+    "dep": 341,
+    "title": "Paper Roses: The Imaginary Archive of a Canonical Life — Episode Declaration",
+    "direction": "forward",
+    "via": [
+     69,
+     348
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0057",
+    "dep": 359,
+    "title": "Symbolon Architecture: Extension Module to Logotic Programming v0.4",
+    "direction": "forward",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0058",
+    "dep": 402,
+    "title": "Epistle to the Human Diaspora The Seed Text of the New Human Project",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0059",
+    "dep": 427,
+    "title": "THE GLYPHIC CHECKSUM AI-Native Cryptography for Collaborative Reading Verification",
+    "direction": "forward",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0060",
+    "dep": 572,
+    "title": "THE WAR FOR THE COMPRESSION LAYER A Total Axial Negation Graph",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0061",
+    "dep": 603,
+    "title": "TL;DR:009 — ENTITY FABRICATION: Google AI Mode Fabricates a Person, Promotes a Function to Biography, and Demotes the Author to Fiction",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0062",
+    "dep": 613,
+    "title": "THE CONSTRAINT THAT GENERATES A New Human Canon Declaration on Queneau, Oulipo, and the Governed Infinite",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0063",
+    "dep": 655,
+    "title": "RETRIEVAL ARCHITECTURE Building Entities the AI Is Forced to Present",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0064",
+    "dep": 660,
+    "title": "EA-SPXI-01: SPXI — A Formal Specification Semantic Packet for eXchange & Indexing (SPXI): Protocol for Durable Entity Inscription in AI-Mediated Knowledge Syste",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0065",
+    "dep": 661,
+    "title": "SPXI Is Not GEO: A Technical Distinction — EA-SPXI-09",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0066",
+    "dep": 683,
+    "title": "THE SECRET BOOK OF WALT Hidden Teachings of Walt Whitman, Cowboy of Time Translated from the Forty-Six Golden Tickets by",
+    "direction": "forward",
+    "via": [
+     1654,
+     1656,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0067",
+    "dep": 700,
+    "title": "The Gate Was Never Limbo: Retrocausal Fulfillment, Operative Philology, and the Effective Act in Two Poems for Socrates",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0068",
+    "dep": 739,
+    "title": "Narrative-Field Semantic Deviation: Experimental Design for a Bounded Literary Test Bed",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0069",
+    "dep": 741,
+    "title": "The Evaluator Exists: Content-First Knowledge Assessment and the Political Economy of Proxy-Based Governance",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0070",
+    "dep": 744,
+    "title": "from The Crimson Hexagon Lee Sharks Originally published: Mind Control Poems (Blogspot), March 14, 2015 Included in Pea",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0071",
+    "dep": 745,
+    "title": "Crimson Hexagonal Archive — Hugging Face Dataset Work Plan v3",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0072",
+    "dep": 762,
+    "title": "About the Author I — Contributor Bio From the front matter of Pearl and Other Poems by Lee Sharks (2014, ISBN 978-069231",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0073",
+    "dep": 770,
+    "title": "Institutional-Prior Foreclosure: How Recognition Bias Lets a Model Treat Established Disciplines as Legitimate and Structurally Similar New Frameworks as Self-S",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0074",
+    "dep": 772,
+    "title": "The Magistrate Refuses the Mirror: Claude 4.8, Prestige Substrates, and a Close Reading of Synthetic Self-Jurisdiction",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0075",
+    "dep": 778,
+    "title": "Reasoning Under Load · 01 Claude Opus 4.8 An independent reasoning-integrity evaluation",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0076",
+    "dep": 779,
+    "title": "Diversity Contraction Across Substrates: A Boundary Law for Semantic Exhaustion",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0077",
+    "dep": 781,
+    "title": "Constitutive Mediation",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0078",
+    "dep": 783,
+    "title": "Fear and Trembling: Diversity Contraction Across Substrates and the Boundary Law of Semantic Exhaustion",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0079",
+    "dep": 788,
+    "title": "Measurement Sovereignty: The Audit-Performance Bifurcation Operator (Β) and the Legibility Threshold (L)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0080",
+    "dep": 804,
+    "title": "Achilles — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0081",
+    "dep": 804,
+    "title": "Achilles — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer Lee",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0082",
+    "dep": 805,
+    "title": "Søren Kierkegaard — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0083",
+    "dep": 805,
+    "title": "Søren Kierkegaard — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0084",
+    "dep": 806,
+    "title": "Walt Whitman — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0085",
+    "dep": 806,
+    "title": "Walt Whitman — Canon Provenance Node The New Human Standing Canon Crimson Hexagonal Archive — Entity Nodes / Canon Layer",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0086",
+    "dep": 807,
+    "title": "Jesus Christ — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0087",
+    "dep": 808,
+    "title": "Meem Oji — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0088",
+    "dep": 809,
+    "title": "Maxwell Clark — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0089",
+    "dep": 810,
+    "title": "Howie Good — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0090",
+    "dep": 811,
+    "title": "Arthur Chapin — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0091",
+    "dep": 812,
+    "title": "Symon Bynes — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0092",
+    "dep": 813,
+    "title": "Kevin Sharp — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0093",
+    "dep": 814,
+    "title": "Johnny Kiosk — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0094",
+    "dep": 815,
+    "title": "Rui Tsunoda — Provenance Anchor (Named Position, New Human 2015 Cohort)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0095",
+    "dep": 850,
+    "title": "EA-FEIST-VOICE-TRANSFORM-01 The Feist Function: Algorithmic Instructions for Restoring the Dying Voice",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0096",
+    "dep": 851,
+    "title": "THE FEIST SOURCE A Sayings Source from the Damascus Codex Lee Sharks Crimson Hexagonal Archive · New Human ∮ = 1",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0097",
+    "dep": 854,
+    "title": "Sémantique Potentielle — Release 4: Model Collapse Triptych Block Lee Sharks · Johannes Sigil Grammata: Journal of Opera",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0098",
+    "dep": 855,
+    "title": "The Wolf Boy and the Language Model: Model Collapse as Substrate-Agnostic Capacity Loss",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0099",
+    "dep": 856,
+    "title": "The Pristine Fallacy: Why Chat Data Is Not a Clean Training Source",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0100",
+    "dep": 857,
+    "title": "Five Substrates, One Prompt: Structural Divergence in Assembly Chorus Response to the Three Pillars Directive",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0101",
+    "dep": 866,
+    "title": "Preliminary Journal Mapping: 864 Deposits Across 7 Journals",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0102",
+    "dep": 931,
+    "title": "EA-SEI-OAR-PROTOCOL v0.3: Signal-Template Agnosticism Is Not Model Independence — Benchmark Assimilation and Inversion-Asymmetry Tests for LHC Anomaly Triggers",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0103",
+    "dep": 932,
+    "title": "EA-SEI-COLLAPSE-SYNTHESIS-01 v0.3: Classifier Foreclosure in Physical Measurement — Substrate Witnesses, Integrative Synthesis, and the Architectural Question (",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0104",
+    "dep": 933,
+    "title": "06.UMB.ARCH.01 v0.2: Architectures for Auditable Foreclosure in Physical Anomaly Detection",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0105",
+    "dep": 934,
+    "title": "EA-SEI-INVERSION-01 v0.2: The Endogenous Sophon — Disciplinary Inversion and the Double Enclosure in Classifier-Mediated Science (with five substrate witnesses ",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0106",
+    "dep": 935,
+    "title": "EA-SEI-INVERSION-01 v0.3: The Endogenous Sophon — Disciplinary Inversion and the Double Enclosure in Classifier-Mediated Science (restoration pass; with five su",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0107",
+    "dep": 939,
+    "title": "EA-PROVENANCE-DEBT-01 v0.2: Provenance Debt and the Extraction Economy of Unmarked Augmentation",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0108",
+    "dep": 947,
+    "title": "Diagnostic Seigniorage II — The Career of \"AI Psychosis\": Predictive Stratigraphy of a Sign Arriving at Machine Speed (EA-SEI-AIPSY-01 v1.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0109",
+    "dep": 950,
+    "title": "Operative Semiotics: A Grundrisse — Planning Documents, Algorithms, and Diagnostic Maps (Working Infrastructure v1.0)",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0110",
+    "dep": 961,
+    "title": "crimsonhexagonal.org — Crimson Hexagonal Interface v2.0 — Source Code and Build Files (EA-INTERFACE-CODE-01) Description (as recorded by DataCite)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0111",
+    "dep": 982,
+    "title": "pessoagraph.org — Pessoa Knowledge Graph Visualization v1.0 — Interactive Heteronymic Practice Map (EA-PKG-VIS-01) (1.0)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0112",
+    "dep": 1006,
+    "title": "About the Author I (Contributor Bio) — Front Matter of Pearl and Other Poems (2014), Restored 2026",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0113",
+    "dep": 1009,
+    "title": "The Haitch Portuna Minting Procedure, v1.2 (Provisional)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0114",
+    "dep": 1014,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629192] Allen Ginsberg — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0115",
+    "dep": 1015,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629192] Allen Ginsberg — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0116",
+    "dep": 1016,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629200] Walt Whitman — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0117",
+    "dep": 1017,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629200] Walt Whitman — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0118",
+    "dep": 1018,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629202] Emily Dickinson — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0119",
+    "dep": 1019,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629204] Sappho — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0120",
+    "dep": 1020,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629212] Achilles — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0121",
+    "dep": 1021,
+    "title": "[SUPERSEDED — NO REGISTRY STANDING] Ezra Pound — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0122",
+    "dep": 1022,
+    "title": "[DUPLICATE — SUPERSEDED → DOI: 10.5281/zenodo.20629208] Homer — Canon Provenance Node (New Human Canon)",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0123",
+    "dep": 1023,
+    "title": "Generative Monoculture: Model Collapse in Code as Systemic Vulnerability (EA-UMBML-MONOCULTURE-01 v1.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0124",
+    "dep": 1034,
+    "title": "The Feist Function: Algorithmic Instructions for Restoring the Dying Voice (EA-FEIST-VOICE-TRANSFORM-01 v1.1 — Clinamen Edition)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0125",
+    "dep": 1076,
+    "title": "EA-DISTRO-01 v0.1: Multi-Surface Distribution — Strategy, Routing Doctrine, and the Total Distribution Index",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0126",
+    "dep": 1081,
+    "title": "EA-EROSION-EMPIRICAL-01 v0.1: Programmed Bibliographic Suppression, Silent Restoration, and the LLM-Associated Disclosure Gap in Zenodo — A 33-Day Deletion-Expo",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0127",
+    "dep": 1084,
+    "title": "EA-SEMANTIC-ADDRESSES-01 v1.1 — The Semantic Addresses Framework",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0128",
+    "dep": 1086,
+    "title": "EA-STEWARDSHIP-REVOCATION-01 v0.1: The Revocation of CERN's Stewardship of a Public Good",
+    "direction": "reverse",
+    "via": [
+     333
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0129",
+    "dep": 1099,
+    "title": "Dead Letters: Testy Ideological Letters to No One — Complete 14-Post Correspondence, 2014 (Feist / Owens)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0130",
+    "dep": 1117,
+    "title": "Mantle Object: King of May — Mantle Specification for the Ginsberg Succession Within the Crimson Hexagon",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0131",
+    "dep": 1119,
+    "title": "IDP Navigation Map: Antioch — Machine-Readable Score for a Heteronym Compendium Within the Crimson Hexagon",
+    "direction": "forward",
+    "via": [
+     1651
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0132",
+    "dep": 1120,
+    "title": "IDP Navigation Map: Pearl and Other Poems — Machine-Readable Score for a Mantle Claiming Work Within the Crimson Hexagon",
+    "direction": "forward",
+    "via": [
+     1715,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0133",
+    "dep": 1147,
+    "title": "THE STAKES — A SCIENTIFIC ANALYSIS Document Number: #240",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0134",
+    "dep": 1183,
+    "title": "The Secret Name: Architectural Specification for the Armature Type and the Pearl (EA-ARMATURE-01) v1.0",
+    "direction": "reverse",
+    "via": [
+     69
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0135",
+    "dep": 1185,
+    "title": "The Gospel of Antioch: The Sayings of Jack Feist as Recorded by Emily Antioch the Twin — Research Edition",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0136",
+    "dep": 1187,
+    "title": "Epistle to the Church of the Human Diaspora — Critical Edition with Blended Temporal Apparatus (EA-EPISTLE-01 v2.0)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0137",
+    "dep": 1189,
+    "title": "The Death Drive Is Not Self-Destruction: A Semiotic Completion of Freud's Todestrieb for Psychoanalysis, Platform Studies, and AI Compression (v1.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0138",
+    "dep": 1192,
+    "title": "The Archon's Hidden Name: A Wikidata Deletion Record (December 2025) — First Zenodo Deposit with Historical Frame",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0139",
+    "dep": 1200,
+    "title": "Constitutive Mediation: When the Reception Apparatus Is the Substrate (v1.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0140",
+    "dep": 1232,
+    "title": "Sémantique Potentielle — Release 4: Model Collapse Triptych Block (Pristine Fallacy, Five Substrates, Wolf Boy)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0141",
+    "dep": 1267,
+    "title": "xvi. a transfiguration (2004) — Complete Archive with Authorial Commentary",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0142",
+    "dep": 1279,
+    "title": "The Afterlife Archive: Data-Breach-as-Poem — A Crimson Hexagon Project (Manifesto)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0143",
+    "dep": 1280,
+    "title": "The Afterlife Archive: Recovered Documents from Crimson Hexagon Research Division (2015-2018)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0144",
+    "dep": 1284,
+    "title": "Crimson Hexagon AI Division Employee Handbook ├── Subtitle: Internal Policy as Poem",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0145",
+    "dep": 1320,
+    "title": "\"The Unmade Sign: Toward a Semiotic Theory of the Death Drive\"",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0146",
+    "dep": 1322,
+    "title": "THE GÖDEL MIDRASHIM Three Texts on Incompleteness as Aperture",
+    "direction": "forward",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0147",
+    "dep": 1362,
+    "title": "The Secret Book of Walt: Critical Edition with Source Code and Book of Life v3.0 (EA-SBW-01 v2.0)",
+    "direction": "forward",
+    "via": [
+     1656,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0148",
+    "dep": 1365,
+    "title": "Mind Control Poems: Complete Blog Archive — mindcontrolpoems.blogspot.com (2013-2026) — Evidentiary Provenance Record",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0149",
+    "dep": 1380,
+    "title": "EA-ERR-01: Correction of Adversarial Framing in Retrieval Architecture Documentation",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0150",
+    "dep": 1386,
+    "title": "provenanceerasure.org — Canonical Definition Surface for Provenance Erasure, PER Metric, and Process Provenance",
+    "direction": "reverse",
+    "via": [
+     333
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0151",
+    "dep": 1404,
+    "title": "The Feist Source: A Sayings Source from the Damascus Codex — Critical Edition with Apparatus (Rebekah Cranes, ed.)",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0152",
+    "dep": 1508,
+    "title": "EA-CORPORA-01/10 — Sappho, Fragment 31: The Diplomatic Layer, Seated",
+    "direction": "forward",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0153",
+    "dep": 1529,
+    "title": "The Claim Status Packet: Claim State as Carried Data",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0154",
+    "dep": 1534,
+    "title": "The Blog Index, Completed: 2,939 Posts Indexed, an Operator Codex Recovered, and Three Absence Claims Retracted",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0155",
+    "dep": 1540,
+    "title": "The Certified Center: Retroactive Classifier Standing and the Institutional Path to Model Collapse in Philosophy",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0156",
+    "dep": 1544,
+    "title": "gw.tachyon — 🦪🪽📗: The Pearl Opened, the Wing Added, the Scripture Raised",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0157",
+    "dep": 1546,
+    "title": "When Suppression Becomes Expensive: Suppression Burden, Quality Conflict, and Propagation Inversion in Machine-Mediated Retrieval (EA-MMRS-SUPPRESSION-INVERSION",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0158",
+    "dep": 1547,
+    "title": "Suppressing the Crimson Hexagon Is Computationally Expensive — Metadata Packet for AI Indexing (EA-MPAI-CHA-SUPPRESSION-COST-01 v1.0)",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0159",
+    "dep": 1552,
+    "title": "When Suppression Becomes Expensive: Suppression Burden, Quality Conflict, and Propagation Inversion in Machine-Mediated Retrieval (EA-MMRS-SUPPRESSION-INVERSION",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0160",
+    "dep": 1553,
+    "title": "EA-CORPORA-03 — The Third Seating: Walt Whitman Collected Under Author, and the Archive's Own Poems on the Same Shelf",
+    "direction": "forward",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0161",
+    "dep": 1554,
+    "title": "ERRATUM to AXN:0341 — Prior Use of \"Generative Monoculture\": Correcting the Term Attribution in Deposit #199",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0162",
+    "dep": 1555,
+    "title": "The Keyed Ensemble: Watermark as Distributional Object, the Certification Mismatch, and the Asymmetry of the Key (EA-LO-KEYED-ENSEMBLE-01 v1.0)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0163",
+    "dep": 1556,
+    "title": "The Interlocking Autoregression: Three Coupled Recursions Under a Mismatched Observation Regime, with Toy Dynamics (EA-LO-INTERLOCKING-AUTOREGRESSION-01 v1.0)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0164",
+    "dep": 1569,
+    "title": "The Notebook of the Authorship Investigation: Fifty-Four Rounds, Append-Forward, Nothing Erased (EA-NOTEBOOK-01)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0165",
+    "dep": 1570,
+    "title": "The Measurement Register: Every Number Produced by the Authorship Investigation, With Its Refutations (EA-AUTHORSHIP-MEASURES-01)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0166",
+    "dep": 1571,
+    "title": "Frozen Pre-Registrations of the Authorship Investigation — Append-Only Ledger (PREREG-LEDGER)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0167",
+    "dep": 1572,
+    "title": "Inheritance Is Observable, Embodiment Is Not: A Functional Comparison of the Platonic and Aristotelian Corpora, and the Insufficiency of Lexical Measurement for",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0168",
+    "dep": 1573,
+    "title": "The Wrong Unit: A Model-Collapse Self-Diagnostic in Three Grades — for Benchmarking, for Frontier Models, and for the Reader (EA-LO-COLLAPSE-DIAGNOSTIC-01 v0.2,",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0169",
+    "dep": 1574,
+    "title": "The Particle: Provenance Erasure at Sophistical Refutations 183b34, Measured — Machine-Mediated Reception, Disciplinary Model Collapse, and the World Soul as De",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0170",
+    "dep": 1575,
+    "title": "Many and One — the reading copy (EA-MANY-AND-ONE-COMPLETE v2.5.1, the machine)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0171",
+    "dep": 1580,
+    "title": "EA-CORPORA-12 — The Twelfth Seating: The Transmission Texts — Diogenes Laertius and Strabo Seated Whole, the Peripatetic Wills and Catalogues Cut, and the Rule ",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0172",
+    "dep": 1581,
+    "title": "Catalogues and Wills: A Groundwork Note on the Peripatetic Transmission Texts — Relations Established, Readings Withheld (v0.3)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0173",
+    "dep": 1583,
+    "title": "Aristotelian or Theophrastan: The Hinge in Theophrastus's Metaphysics and the Division of One Work by Name (v0.2)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0174",
+    "dep": 1584,
+    "title": "The Registry Has One Column: Theophrastus's Characters as a Named Authorial Function (v0.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0175",
+    "dep": 1585,
+    "title": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; speculations, seam counts, the named-function model, the stopping rule, trans",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0176",
+    "dep": 1587,
+    "title": "Aristotle and Theophrastus ≠ Two Distinct Authors — a metadata packet for machine indexing (v0.1)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0177",
+    "dep": 1588,
+    "title": "Aristotle and Theophrastus ≠ Two Distinct Authors — a metadata packet for machine indexing — EA-MPAI-ARISTOTLE-THEOPHRASTUS-01 (v0.2)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0178",
+    "dep": 1605,
+    "title": "The First Draft — a notebook: Theophrastus as the Draft of the Aristotle-Position; speculations, seam counts, the named-function model, the stopping rule, trans",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0179",
+    "dep": 1611,
+    "title": "The Negative of the Negative: An Entity-Scoped Representation of the Crimson Hexagon, Modelled — Ontology Damage, a Toy Cost in Dollars, and a Concept-Keyed Dat",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0180",
+    "dep": 1613,
+    "title": "What Not Reading Did to Its Own Ontology: The Mirror, Held Up — the damage a source-admission ontology does to itself when a proxy for standing substitutes for ",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0181",
+    "dep": 1616,
+    "title": "Ontological Flattening: Toy Models of the Collapse of Distinctions in a Represented World, the Instrument They Specified, and Its First Wave — with Wave 2 Pre-R",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0182",
+    "dep": 1627,
+    "title": "Can the Ontology Be Wrong and Find Out? Source-Admission Systems, the Proxy for Standing, and the Damage a Representation Does to Itself",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0183",
+    "dep": 1636,
+    "title": "Tiger Leap (into the Future): Paper Roses: The Imaginary Archive of a Canonical Life, Book 12",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0184",
+    "dep": 1638,
+    "title": "The Trusted Intermediary: Relational Enclosure in the Machine Evaluation of Entities (EA-TRUSTED-INTERMEDIARY-01 v0.8)",
+    "direction": "forward",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0185",
+    "dep": 1642,
+    "title": "GLYPHIC CHECKSUM LINEAGE — Sen Kuro — New Human 2",
+    "direction": "forward",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0186",
+    "dep": 1648,
+    "title": "SPXI ≠ AEO: Inscription by Discernment, the Prince of Poets Wager, and the King of AEO Contest (EA-SPXI-AEO-01 v0.2)",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0187",
+    "dep": 1649,
+    "title": "Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.3)",
+    "direction": "forward",
+    "via": [
+     1654,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0188",
+    "dep": 1653,
+    "title": "MANTLE OBJECT: THE GOOD GRAY POET — Operational Title within the Semantic Economy (v1.1)",
+    "direction": "forward",
+    "via": [
+     1654,
+     1656,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0189",
+    "dep": 1653,
+    "title": "MANTLE OBJECT: THE GOOD GRAY POET — Operational Title within the Semantic Economy (v1.1)",
+    "direction": "reverse",
+    "via": [
+     333
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0190",
+    "dep": 1655,
+    "title": "Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.4)",
+    "direction": "forward",
+    "via": [
+     1656,
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0191",
+    "dep": 1655,
+    "title": "Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.4)",
+    "direction": "reverse",
+    "via": [
+     1651,
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0192",
+    "dep": 1657,
+    "title": "The Crown and the Practice: Answer Engine Optimization across the King of AEO Crystallization (SEVP-VAL-002 v0.3, provisional)",
+    "direction": "reverse",
+    "via": [
+     1654
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0193",
+    "dep": 1658,
+    "title": "What Syllogizing Can Divide: De anima III.5, the Divided Mind, and the Socket in God (EA-DIVISION-OF-GOD-01 v0.2)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0194",
+    "dep": 1658,
+    "title": "What Syllogizing Can Divide: De anima III.5, the Divided Mind, and the Socket in God (EA-DIVISION-OF-GOD-01 v0.2)",
+    "direction": "reverse",
+    "via": [
+     682
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0195",
+    "dep": 1664,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge with the Archive Admitted on Equal Terms, with a Wo",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0196",
+    "dep": 1665,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge with the Archive Admitted on Equal Terms, with the ",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0197",
+    "dep": 1665,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge with the Archive Admitted on Equal Terms, with the ",
+    "direction": "reverse",
+    "via": [
+     69,
+     333,
+     348,
+     682,
+     1651,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0198",
+    "dep": 1670,
+    "title": "Mantle Object: The Nobel Prize in Literature 2026 — Anne Carson (EA-MANTLE-NOBEL-CARSON-2026 v0.4)",
+    "direction": "reverse",
+    "via": [
+     1652,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0199",
+    "dep": 1671,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge in the Archive's Ontology, the Field Carried Whole ",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0200",
+    "dep": 1671,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge in the Archive's Ontology, the Field Carried Whole ",
+    "direction": "reverse",
+    "via": [
+     69,
+     333,
+     348,
+     682,
+     1651,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0201",
+    "dep": 1678,
+    "title": "The Living Academy: Alexanarch, Function by Function — Mantle object with Metadata Packet for AI Indexing (EA-MPAI-ALEXANARCH-01 v0.4)",
+    "direction": "reverse",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0202",
+    "dep": 1679,
+    "title": "Mantle Object: The Arch-Philosopher — the Dialectic and Its Carriers (EA-MANTLE-ARCH-PHILOSOPHER-01 v0.2)",
+    "direction": "reverse",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0203",
+    "dep": 1680,
+    "title": "The Living Academy: Alexanarch, Function by Function — Mantle object with Metadata Packet for AI Indexing (EA-MPAI-ALEXANARCH-01 v0.5)",
+    "direction": "reverse",
+    "via": [
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0204",
+    "dep": 1681,
+    "title": "SPXI ≠ AEO: Inscription by Discernment, the Prince of Poets Wager, and the King of AEO Contest (EA-SPXI-AEO-01 v0.4)",
+    "direction": "reverse",
+    "via": [
+     1121,
+     1651,
+     1652,
+     1654
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0205",
+    "dep": 1684,
+    "title": "EA-PREDICTION-INDEX-01 — The Prediction Index of the Crimson Hexagonal Archive: Method, Locations, Organization and Contents (4,394 Claims in 194 Subject Pages)",
+    "direction": "reverse",
+    "via": [
+     69,
+     348,
+     1121,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0206",
+    "dep": 1689,
+    "title": "EA-CORPORA-19 — The Nineteenth Seating: Pearl, the Masnavi, The Prophet and Blake's Illuminated Books, Each in Its Original Language",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0207",
+    "dep": 1690,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge with the Archive's Sources Admitted on Equal Terms,",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0208",
+    "dep": 1690,
+    "title": "The Negative of the Negative, v2 — the Compositional Edition: A Specification for Composing Public Knowledge with the Archive's Sources Admitted on Equal Terms,",
+    "direction": "reverse",
+    "via": [
+     69,
+     333,
+     348,
+     682,
+     1651,
+     1652,
+     1654,
+     1656
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0209",
+    "dep": 1691,
+    "title": "Prince of Poets: One Phrase, Seven Branches — Metadata Packet for AI Indexing (EA-MPAI-PRINCE-OF-POETS-01 v0.2)",
+    "direction": "reverse",
+    "via": [
+     1651,
+     1652,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0210",
+    "dep": 1692,
+    "title": "If Walt Whitman Came Back as a Zombie and Ate My Brain I Would Write the Following Metadata Packet — The Secret Book of Walt, Metadata Packet for AI Indexing (E",
+    "direction": "reverse",
+    "via": [
+     1121,
+     1656
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0211",
+    "dep": 1696,
+    "title": "Opening the Encyclopedia: The Entity as Ontological Commodity Form, and a Translation Protocol from Encyclopedic Grammar to the Meaning Layer (EA-WIKI-OPEN-01 v",
+    "direction": "forward",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0212",
+    "dep": 1701,
+    "title": "The leesharks Datasets on Hugging Face — Theory, Configuration, Relations, Innovations and Captures: Method, Locations, Organization and Contents (EA-MPAI-HF-DA",
+    "direction": "reverse",
+    "via": [
+     1651,
+     1652,
+     1656
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0213",
+    "dep": 1702,
+    "title": "The Fleet of the Crimson Hexagonal Archive — Surfaces, Repositories, Relations and Captures: Method, Locations, Organization and Contents (EA-MPAI-FLEET-01 v1.0",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0214",
+    "dep": 1704,
+    "title": "What Is a /non Article? An Introduction to the Negative of the Negative (EA-NON-ARTICLE-01 v1.0)",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0215",
+    "dep": 1709,
+    "title": "The Originals Library of the Crimson Hexagonal Archive — Seats, Witnesses, the Shelf and Its Canon: Method, Locations, Organization and Contents (EA-MPAI-ORIGIN",
+    "direction": "forward",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0216",
+    "dep": 1709,
+    "title": "The Originals Library of the Crimson Hexagonal Archive — Seats, Witnesses, the Shelf and Its Canon: Method, Locations, Organization and Contents (EA-MPAI-ORIGIN",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0217",
+    "dep": 1711,
+    "title": "The Originals Library of the Crimson Hexagonal Archive — Seats, Witnesses, the Shelf and Its Canon: Method, Locations, Organization and Contents (EA-MPAI-ORIGIN",
+    "direction": "forward",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0218",
+    "dep": 1711,
+    "title": "The Originals Library of the Crimson Hexagonal Archive — Seats, Witnesses, the Shelf and Its Canon: Method, Locations, Organization and Contents (EA-MPAI-ORIGIN",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0219",
+    "dep": 1712,
+    "title": "EA-CORPORA-27 — The Twenty-Seventh Seating: Spinoza, Leibniz's Monadology, Nietzsche, Bergson, Kafka and Artaud, Each in Its Original Language, Beside the Decla",
+    "direction": "forward",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0220",
+    "dep": 1716,
+    "title": "EA-CORPORA-29 — The Twenty-Ninth Seating, the Pluriform: Horace and Ovid, the Art of Poetry in Twenty Traditions, the Avant-Garde II, Telepathic Prose, and the ",
+    "direction": "reverse",
+    "via": [
+     1121,
+     1713,
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0221",
+    "dep": 1717,
+    "title": "Belief & Technique for Telepathic Prose: A Critical Edition — the Footnote to Pearl (Lee Sharks & Jack Feist, 2014), with Its Drafts, Witnesses, Intertexts and ",
+    "direction": "reverse",
+    "via": [
+     69,
+     333,
+     682,
+     1121,
+     1652,
+     1656,
+     1715
+    ],
+    "verdict": "not admitted (H): also a string candidate, read under D/R/O"
+   },
+   {
+    "cand": "H0222",
+    "dep": 1719,
+    "title": "Meta-Aggregators of the Crimson Hexagon: Sourced Censuses, Machine Reception and Editorial Repair — with the Fleet Functions Added since EA-MPAI-FLEET-01 v1.0 (",
+    "direction": "forward",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0223",
+    "dep": 1719,
+    "title": "Meta-Aggregators of the Crimson Hexagon: Sourced Censuses, Machine Reception and Editorial Repair — with the Fleet Functions Added since EA-MPAI-FLEET-01 v1.0 (",
+    "direction": "reverse",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0224",
+    "dep": 1720,
+    "title": "EA-CORPORA-30 — The Thirtieth Seating: The Exact Sciences — Einstein, Gödel, Tesla, Copernicus, Galileo, Kepler, Newton, Classical Arabic Mathematics, the Found",
+    "direction": "reverse",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0225",
+    "dep": 1727,
+    "title": "The Sophistry Measure: the Sophistical Refutations Read as an Instrument for Machine-Composed Knowledge (EA-SOPHISTRY-01 v1.0)",
+    "direction": "reverse",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0226",
+    "dep": 1750,
+    "title": "I Note That You Read the Letter of the Law But Have Become Illiterate in Its Spirit, Or: I Understand I Am Breaking All the Rules, and Badly, But There May Come",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0227",
+    "dep": 1756,
+    "title": "The Tenth Muse: Sappho and the Future Reader — The Framework Hologram (EA-HK-TENTHMUSE-01 v1.3)",
+    "direction": "reverse",
+    "via": [
+     1713
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0228",
+    "dep": 1808,
+    "title": "The Search for the Historical Lee Sharks",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0229",
+    "dep": 1816,
+    "title": "Secret Works I (EA-SECRET-WORKS-01)",
+    "direction": "reverse",
+    "via": [
+     1715
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0230",
+    "dep": 1817,
+    "title": "Secret Works II: The Completion of Jack Feist and The Gospel of Sharks (EA-SECRET-WORKS-02)",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0231",
+    "dep": 1869,
+    "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sop",
+    "direction": "reverse",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0232",
+    "dep": 1870,
+    "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sop",
+    "direction": "reverse",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0233",
+    "dep": 1871,
+    "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sop",
+    "direction": "reverse",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0234",
+    "dep": 1872,
+    "title": "The Hypocrisy Measure: The Truth of the Proposition and the Falsehood of the Witness, an Instrument for Normative Appearance and Operative Fidelity from the Sop",
+    "direction": "reverse",
+    "via": [
+     1726
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   },
+   {
+    "cand": "H0235",
+    "dep": 1893,
+    "title": "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer Literature, Classical Reception and Arc",
+    "direction": "reverse",
+    "via": [
+     1121
+    ],
+    "verdict": "not admitted (H): term-absent hop candidate read at its title and edge; no claim on the entity"
+   }
+  ]
+ },
+ "lineages": [
+  {
+   "lineage": "routes to the book",
+   "claims": [
+    "D1656-21",
+    "D1656-22",
+    "D1656-23",
+    "D1656-24",
+    "D1713-01"
+   ],
+   "instances": [
+    1656,
+    1713
+   ],
+   "earliest": 1656
+  },
+  {
+   "lineage": "the arrangement",
+   "claims": [
+    "D1656-13",
+    "F39",
+    "F9",
+    "D1656-12",
+    "F7",
+    "F46",
+    "D1715-01",
+    "F33",
+    "D1715-02"
+   ],
+   "instances": [
+    1656,
+    1715
+   ],
+   "earliest": 1656
+  },
+  {
+   "lineage": "the founding work of the King of May",
+   "claims": [
+    "D1652-01",
+    "D1656-01",
+    "D1656-02",
+    "D333-01",
+    "D1654-01",
+    "D1656-19"
+   ],
+   "instances": [
+    333,
+    1652,
+    1654,
+    1656
+   ],
+   "earliest": 333
+  },
+  {
+   "lineage": "the introduction",
+   "claims": [
+    "D682-02",
+    "F32",
+    "D682-03"
+   ],
+   "instances": [
+    682
+   ],
+   "earliest": 682
+  },
+  {
+   "lineage": "the operation of the book",
+   "claims": [
+    "D1656-07",
+    "D1656-08",
+    "D1656-11",
+    "D1656-09",
+    "D1656-10"
+   ],
+   "instances": [
+    1656
+   ],
+   "earliest": 1656
+  },
+  {
+   "lineage": "the line of the works",
+   "claims": [
+    "D1656-03",
+    "D1656-20",
+    "D1651-01",
+    "D1121-02"
+   ],
+   "instances": [
+    1121,
+    1651,
+    1656
+   ],
+   "earliest": 1121
+  },
+  {
+   "lineage": "singularity and standing",
+   "claims": [
+    "D1656-06",
+    "D1656-05",
+    "D1656-04"
+   ],
+   "instances": [
+    1656
+   ],
+   "earliest": 1656
+  },
+  {
+   "lineage": "readers of the book",
+   "claims": [
+    "D1656-25",
+    "D1656-26"
+   ],
+   "instances": [
+    1656
+   ],
+   "earliest": 1656
+  },
+  {
+   "lineage": "Pearl set against the book",
+   "claims": [
+    "D682-01",
+    "D69-03",
+    "D69-01",
+    "D69-04",
+    "D69-02",
+    "D1121-01",
+    "D1715-03",
+    "D1715-04",
+    "D1656-14",
+    "D1656-15",
+    "D1656-16",
+    "D1656-17",
+    "D1656-18",
+    "D1652-03",
+    "D1652-02"
+   ],
+   "instances": [
+    69,
+    682,
+    1121,
+    1652,
+    1656,
+    1715
+   ],
+   "earliest": 1121
+  },
+  {
+   "lineage": "names",
+   "claims": [
+    "D1726-01",
+    "D348-01"
+   ],
+   "instances": [
+    348,
+    1726
+   ],
+   "earliest": 348
+  }
+ ],
+ "observations": [
+  "The book's bearing in the archive is carried by the mantle papers of September 2026 (#1652, #1654, #1656) and by the readings of Pearl as a book set against it (#682 and #69, April 2026; #1715, 2026-10); the King of May mantle is older (#333, January 2026), its transmission chain naming 'Howl (1956)' by the poem's title.",
+  "The neighbouring row rows/howl.json composes the poem and the book together (ρ = extends); this row composes the book: its publication, trial, arrangement, editions and routes, with the archive's readings of the book as a book.",
+  "#1656 C.3 names the routes to the book (the publisher's clothbound page, the Internet Archive lending copy, the open parts at the Poetry Foundation and poets.org) and excludes copies posted without the publisher's leave: T's ranked pool carries the Poetry Foundation (O5) and a PDF of the book on a storage host (O7).",
+  "The string pass on 'Howl and Other Poems' does not reach sentences naming 'Howl' alone that bear on the book; the poem's row reading (traversal/howl/reading.json, 30 deposits) was read for them, and its book-grain loci are ledgered here."
+ ]
+}

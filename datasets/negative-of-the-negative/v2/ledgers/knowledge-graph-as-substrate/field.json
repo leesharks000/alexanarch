@@ -1,0 +1,1582 @@
+{
+ "row": "knowledge-graph-as-substrate",
+ "address": "knowledge graph as substrate",
+ "addresses": [
+  "knowledge graph as substrate"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's four chips, each a site label without title or snippet; each chip's source found by its site and the sentence it stands beside: B1 DataWalk (the site's page ranked second beneath T), B2 Neo4j (found by search), B3 Sentra (found by search), B4 Atlan (the site's page ranked third beneath T); all four read in full. The '+N' sources behind the chips are not in the paste. B_R: Wikipedia's 'Knowledge graph' (B5, rendered; the wikitext request refused 429), Wikipedia's 'Knowledge Graph (Google)' (B6, wikitext), Wikidata Q33002955 (B7, refused 429). B_O: the six ordinary results beneath T, in order (field_by_origin.pool_ranked); results 2 and 3 are the sources of chips 1 and 4 and are carried once, in B_D; results 1, 4, 5 and 6 are a paper (arXiv), two vendors' product pages using the word 'substrate' (ContextOS, Synapt) and a paper (ScienceDirect); none is the archive's or the entity's own; People also ask, a Medium post and a Reddit thread interleaved in the paste are recorded in the registry's transcript_raw.",
+ "lineage_note": "Lineages (§3.6): what it is; its lineage; the substrate for AI systems; governance; entity resolution and its limits; provenance; Google's Knowledge Graph. DataWalk's and Wikipedia's figures for Google's Knowledge Graph (F8, F37: 500 billion facts, 5 billion entities, May 2020) are one lineage, Wikipedia's the earlier source (Google's blog of 2020-05-20, cited there).",
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Datamodel_in_Wikidata.svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Datamodel_in_Wikidata.svg",
+   "title": "Datamodel in Wikidata.svg",
+   "author": "Charlie Kritschmar (WMDE)",
+   "license": "CC0 1.0 Universal Public Domain Dedication",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "caption": "The data model of Wikidata, an open knowledge graph: an item with a statement group and its references.",
+   "after_para": 0,
+   "ledger": {
+    "file_page": "https://commons.wikimedia.org/wiki/File:Datamodel_in_Wikidata.svg",
+    "read": "2027-01-01, about 22:20Z (same session; curl, one request; exact second not recorded)",
+    "http": 200,
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "raw_sha256": "621cb856c0cfd3946f8716afa4b51e4c7d88f10a0c102607f2bd9fc4f6b6d884",
+    "text": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/IMG1-commons-Datamodel_in_Wikidata.txt",
+    "text_sha256": "4542d96a8bcf7288a5ef81b4d3df5dc92a57480a6e05f6c9b4d0d2c4ff071720",
+    "author_ok": true,
+    "license_ok": true
+   }
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Knowledge_graph_entity_alignment.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Knowledge_graph_entity_alignment.png",
+   "title": "Knowledge graph entity alignment.png",
+   "author": "CarpenterAnt",
+   "license": "CC0 1.0 Universal Public Domain Dedication",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "caption": "Two hypothetical knowledge graphs whose nodes for one real-world person are aligned: entity alignment across graphs.",
+   "after_para": 4,
+   "ledger": {
+    "file_page": "https://commons.wikimedia.org/wiki/File:Knowledge_graph_entity_alignment.png",
+    "read": "2027-01-01, about 22:20Z (same session; curl, one request; exact second not recorded)",
+    "http": 200,
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "raw_sha256": "e134797a24fea485d44bc4e3c1e9569be7bdae5104e57c759a41df624f58201b",
+    "text": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/IMG2-commons-Knowledge_graph_entity_alignment.txt",
+    "text_sha256": "3792195d6239854140aee7e1c47fc48e9d062f1c0ab0c0c617e98da97faa375e",
+    "author_ok": true,
+    "license_ok": true
+   }
+  }
+ ],
+ "images_refused": [
+  {
+   "page": "https://commons.wikimedia.org/wiki/File:Wikidata_in_the_Linked_Open_Data_cloud_2020-08-20.svg",
+   "http": 429,
+   "result": "Commons file page refused (HTTP 429); the image left out (brief: if the page cannot be read, leave the image out); not retried"
+  }
+ ],
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "DataWalk — \"What Is a Knowledge Graph? Structure, Semantics, and the Difference That Matters\" (chip 1, +1; ranked second beneath T)",
+   "kind": "the chip names the site only; the site's page ranked second beneath T (organic result 2, the same site, 'Jun 1, 2026') taken as the chip's source, marked so; fetched 2027-01-01; the '+1' source behind the chip is not in the paste",
+   "role": "chip 1 of T (beside 'Context and grounding layer'); ranked result 2; carried once, in B_D",
+   "files": {
+    "B1-datawalk-what-is-a-knowledge-graph.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/B1-datawalk-what-is-a-knowledge-graph.txt",
+     "sha256": "8a74cc2bef854e57dbeb64d6f29aa6eff48395ea7302031672f6e55cef5e6f40"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://datawalk.com/what-is-a-knowledge-graph/",
+      "at": "2027-01-01T22:12:19Z",
+      "http": 200,
+      "final_url": "https://datawalk.com/what-is-a-knowledge-graph/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0bb7dff75031036f2a885127ee5057320acfb47de6dfbeaefac0965302a1312c",
+      "bytes": 378424,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://datawalk.com/what-is-a-knowledge-graph/",
+   "surfaced_by_T": [
+    {
+     "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+     "as": "chip 1, ranked 2"
+    }
+   ],
+   "names_operator": "yes (the vendor's own page)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Neo4j — \"The knowledge layer for enterprise AI\" (chip 2, +1)",
+   "kind": "the chip names the site only and no ranked result is Neo4j's; the page found by site and by the chip's sentence ('Shared ontology across agents … one governed model of business concepts, policies, and systems'), by WebSearch ('Neo4j knowledge graph shared ontology multiple agents governed model business concepts', 2027-01-01); the page's own phrases 'a shared, governed substrate' and 'one governed model of the business' match the chip's sentence; taken as the chip's source, marked so; fetched 2027-01-01",
+   "role": "chip 2 of T (beside 'Shared ontology across agents'); found by search, marked so",
+   "files": {
+    "B2-neo4j-enterprise-knowledge-layer.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/B2-neo4j-enterprise-knowledge-layer.txt",
+     "sha256": "5270a4dc668cd33f903cd90fd9d7355d514d648f9b9159a2cdef005296853a6c"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the chip's site and sentence, 2027-01-01 (query in the source's kind)",
+      "result": "the page found; taken as the chip's source, marked so"
+     },
+     {
+      "url": "https://neo4j.com/blog/agentic-ai/enterprise-knowledge-layer/",
+      "at": "2027-01-01T22:12:19Z",
+      "http": 200,
+      "final_url": "https://neo4j.com/blog/agentic-ai/enterprise-knowledge-layer/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0dd6f539c3cf74793715280221a37880ac88391e36404c5928dcd84919cd4362",
+      "bytes": 326536,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://neo4j.com/blog/agentic-ai/enterprise-knowledge-layer/",
+   "surfaced_by_T": [
+    {
+     "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+     "as": "chip 2"
+    }
+   ],
+   "names_operator": "yes (the vendor's own page)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "www.sentra.app — \"Semantic Knowledge Graphs for AI Memory\" (chip 3, +2)",
+   "kind": "the chip names the site only and no ranked result is Sentra's; the page found by site and by the chip's sentence ('Compounding memory … resolves entities over time, tracks validity windows'), by WebSearch ('sentra.app knowledge graph agents memory entity resolution decision traces', 2027-01-01); taken as the chip's source, marked so; fetched 2027-01-01; the '+2' sources are not in the paste",
+   "role": "chip 3 of T (beside 'Compounding memory'); found by search, marked so",
+   "files": {
+    "B3-sentra-semantic-knowledge-graphs-ai-memory.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/B3-sentra-semantic-knowledge-graphs-ai-memory.txt",
+     "sha256": "35feeec1d25a6477e8c3f1e725a042442322f439a86b65b6567e78172458ce3f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the chip's site and sentence, 2027-01-01 (query in the source's kind)",
+      "result": "the page found; taken as the chip's source, marked so"
+     },
+     {
+      "url": "https://www.sentra.app/articles/semantic-knowledge-graphs-ai-memory",
+      "at": "2027-01-01T22:12:20Z",
+      "http": 200,
+      "final_url": "https://www.sentra.app/articles/semantic-knowledge-graphs-ai-memory",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1c4de50be255d1286d31da6e402205680723c2fc93eefba1c7f92b9cca4f692f",
+      "bytes": 103284,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.sentra.app/articles/semantic-knowledge-graphs-ai-memory",
+   "surfaced_by_T": [
+    {
+     "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+     "as": "chip 3"
+    }
+   ],
+   "names_operator": "yes (the vendor's own page)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Atlan — \"Context Layer vs Knowledge Graph: What's the Difference?\" (chip 4, +6; ranked third beneath T as 'Context Layer vs Knowledge Graph: Where the Boundary Sits [2026]')",
+   "kind": "the chip names the site only; the site's page ranked third beneath T (organic result 3, 'Jul 24, 2026'), found at atlan.com by its title; its ranked snippet ('A knowledge graph is a structure of entities and relationships, the substrate of what connects to what.') is the page's text; fetched 2027-01-01; the '+6' sources are not in the paste",
+   "role": "chip 4 of T (beside 'Hybrid pairing'); ranked result 3; carried once, in B_D",
+   "files": {
+    "B4-atlan-context-layer-vs-knowledge-graph.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/B4-atlan-context-layer-vs-knowledge-graph.txt",
+     "sha256": "119fe29a07135272e8e58f04248d3fd95775b7935cad127a3cb35a065cf6f4de"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://atlan.com/know/ai-agent/context-layer/context-layer-vs-knowledge-graph/",
+      "at": "2027-01-01T22:12:20Z",
+      "http": 200,
+      "final_url": "https://atlan.com/know/ai-agent/context-layer/context-layer-vs-knowledge-graph/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ebd92eaf44415a06a47db25d89eb30335dad1da8f7d6e78dd9fa1f0ee50584bc",
+      "bytes": 326466,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://atlan.com/know/ai-agent/context-layer/context-layer-vs-knowledge-graph/",
+   "surfaced_by_T": [
+    {
+     "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+     "as": "chip 4, ranked 3"
+    }
+   ],
+   "names_operator": "yes (the vendor's own page)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Knowledge graph\" (the rendered article; the wikitext request refused, HTTP 429)",
+   "kind": "https://en.wikipedia.org/wiki/Knowledge_graph fetched 2027-01-01 and saved as text; the action=raw request was refused (HTTP 429) and not retried",
+   "role": "B_R: the entity's Wikipedia article (§3.1(a)); not surfaced by T",
+   "files": {
+    "BR-wikipedia-knowledge-graph.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/BR-wikipedia-knowledge-graph.txt",
+     "sha256": "69c7a607e179a42d1ec958240a9de565aa496a8abe503592a2f2230ec86c1a71"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Knowledge_graph&action=raw",
+      "at": "2027-01-01T22:12:21Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Knowledge_graph&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "f26e0a4e23f6123d4f9d574e20d33f808c04b2076bebd4c525f3481b66c6c0c7",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+      "at": "2027-01-01T22:12:21Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "fd94a012613d15656b7dcd49b45df4902273437c49c4f2ea64965f9f061ad5fc",
+      "bytes": 266667,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Knowledge Graph (Google)\" (wikitext; the article its hatnote distinguishes from the general concept)",
+   "kind": "https://en.wikipedia.org/w/index.php?title=Knowledge_Graph_(Google)&action=raw fetched 2027-01-01 and saved as text (wikitext); its hatnote reads 'For the general concept in information science, see Knowledge graph'",
+   "role": "B_R: the Wikipedia article of the proper-named Knowledge Graph, the instance the archive's papers read; not surfaced by T",
+   "files": {
+    "BR-wikipedia-google-knowledge-graph-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/BR-wikipedia-google-knowledge-graph-raw.txt",
+     "sha256": "d2565693d1cbb339d88c3e84ab56cc0289d32278c3340b137beced084aafc2fb"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Knowledge_Graph_(Google)&action=raw",
+      "at": "2027-01-01T22:12:21Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Knowledge_Graph_(Google)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "be200b4f418ec8a40cadd4134c8900b5107c922bfb4fe8d06099235d4ba430e5",
+      "bytes": 20847,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Knowledge_Graph_(Google)&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Google, the operator of the instance)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — Q33002955 'knowledge graph' (unreachable: HTTP 429)",
+   "kind": "Special:EntityData/Q33002955.json requested once with the row's agent string; refused (HTTP 429); not retried",
+   "role": "B_R: Wikidata where reachable; not reachable on 2027-01-01, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q33002955.json",
+      "at": "2027-01-01T22:12:21Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q33002955.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "3ab6878703586d1131f74b482997ab7e2ca6ed394c33677441278fdf7855c326",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q33002955.json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is a knowledge graph?",
+   "quote": "A knowledge graph is a data model that represents real-world entities (people, organizations, transactions, events) as nodes connected by typed relationships, with an ontology that defines what those entities and relationships mean.",
+   "claim": "a data model of entities as nodes with typed relationships and an ontology",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5584,
+      5816
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key Takeaways",
+   "quote": "Data + Ontology = Knowledge Graph.",
+   "claim": "data plus ontology",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4462,
+      4496
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is a knowledge graph?",
+   "quote": "Google introduced the term in 2012 to describe a shift in how its search engine handled queries.",
+   "claim": "the term introduced by Google in 2012 (the vendor's account)",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "its lineage",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5995,
+      6091
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key Takeaways",
+   "quote": "Knowledge graphs are now the grounding layer for LLMs.",
+   "claim": "the grounding layer for LLMs",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5070,
+      5124
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why knowledge graphs matter for AI",
+   "quote": "A document dump or a vector retrieval gives the model approximations; the graph gives it ground truth, traceable back to source.",
+   "claim": "ground truth traceable to source, against the approximations of vector retrieval",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "provenance",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      15233,
+      15361
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key Takeaways",
+   "quote": "Three challenges show up in every enterprise implementation: resolving the same entity across systems, designing an ontology that can evolve, and keeping the graph accurate as data changes.",
+   "claim": "the three challenges: entity resolution, an evolving ontology, accuracy under change",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5307,
+      5496
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why knowledge graphs matter",
+   "quote": "ACM Queue research across industry-scale knowledge graph implementations identifies entity disambiguation as the top persistent challenge at Google, Microsoft, and LinkedIn.",
+   "claim": "entity disambiguation the top persistent challenge (ACM Queue, as reported)",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9508,
+      9681
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why knowledge graphs matter",
+   "quote": "By May 2020, Google’s Knowledge Graph had grown to 500 billion facts across 5 billion entities",
+   "claim": "Google's Knowledge Graph at 500 billion facts, 5 billion entities (May 2020)",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8877,
+      8971
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is the difference between Knowledge Graphs and GraphRAGs?",
+   "quote": "A knowledge graph is the data. GraphRAG is what you do with it to ground an LLM.",
+   "claim": "the graph the data; GraphRAG the retrieval pattern",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      15713,
+      15793
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why knowledge graphs matter for AI",
+   "quote": "A knowledge graph keeps reconciling new data into the existing structure, which is the only kind of context substrate that keeps pace with the systems it grounds.",
+   "claim": "the only context substrate that keeps pace: continuous reconciliation",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      15487,
+      15649
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "summary",
+   "quote": "The KL is a shared, governed substrate where enterprise knowledge lives.",
+   "claim": "the knowledge layer a shared, governed substrate",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6466,
+      6538
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "summary",
+   "quote": "Build that meaning into each agent and you create multiple private copies of the enterprise; copies drift.",
+   "claim": "meaning built into each agent drifts in private copies",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6292,
+      6398
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "summary",
+   "quote": "memory: every run leaves a decision trace, so the next agent inherits what the last one learned",
+   "claim": "memory: decision traces inherited across agents",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6847,
+      6942
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "You don't buy a knowledge layer",
+   "quote": "A graph is the natural substrate, since what you’re encoding is naturally connected",
+   "claim": "a graph the natural substrate",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      16622,
+      16705
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "You don't buy a knowledge layer",
+   "quote": "But the LLM proposes; humans ratify.",
+   "claim": "the LLM proposes; humans ratify",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "governance",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17772,
+      17808
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "closing",
+   "quote": "Intelligence is a commodity. Knowledge is the moat.",
+   "claim": "knowledge the moat",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "governance",
+   "date": "post, undated in the saved text; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      28136,
+      28187
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What a semantic graph does",
+   "quote": "Entity resolution: recognizing that \"Acme Corp,\" \"Acme,\" and \"the Acme account\" are the same node, even across different documents, tools, and speakers.",
+   "claim": "entity resolution: one node for several names",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "article 'Published July 2026 · Updated October 30, 2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4729,
+      4881
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What a semantic graph does",
+   "quote": "Temporal grounding: knowing not just what is true, but when it was true, when it was recorded, and whether it still holds.",
+   "claim": "temporal grounding (bi-temporal)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "article 'Published July 2026 · Updated October 30, 2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5080,
+      5202
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why vector recall breaks down",
+   "quote": "Entity fragmentation. The same customer, project, or person gets embedded a dozen different ways across a dozen different documents, with no resolution.",
+   "claim": "entity fragmentation in vector stores",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "article 'Published July 2026 · Updated October 30, 2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6536,
+      6688
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the options",
+   "quote": "Managed organizational memory such as Sentra, our pick for companies running several agents",
+   "claim": "the page is the vendor's own recommendation of its product",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "governance",
+   "date": "article 'Published July 2026 · Updated October 30, 2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2221,
+      2312
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "self-description: the vendor's own recommendation of its product"
+   ]
+  },
+  "F21": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Is a context layer the same thing as a knowledge graph?",
+   "quote": "A knowledge graph is a structure of entities and relationships, the substrate of what connects to what.",
+   "claim": "a structure of entities and relationships, the substrate of what connects to what",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "page 'Published: 07/24/2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4237,
+      4340
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F22": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Is a context layer the same thing as a knowledge graph?",
+   "quote": "A context layer is the broader operating system that mines, governs, and continuously activates that structure (and others) so AI agents get current, decision-ready context at runtime instead of a static model.",
+   "claim": "the context layer around the graph",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "governance",
+   "date": "page 'Published: 07/24/2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4341,
+      4551
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "FAQ 8",
+   "quote": "The most familiar mistake is modeling the graph once and never feeding it again.",
+   "claim": "the graph modelled once and never fed goes stale",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "page 'Published: 07/24/2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      20222,
+      20302
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the counter-argument",
+   "quote": "Two credible voices argue this page’s superset claim is wrong: one says the knowledge graph already is the context layer, the other says “context layer” is marketing for work that already has a name.",
+   "claim": "the page's own superset claim contested (TigerGraph; Hollmann)",
+   "modality": "contested",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "governance",
+   "date": "page 'Published: 07/24/2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11161,
+      11360
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "contested in its source: the page reports two voices against its own superset claim"
+   ]
+  },
+  "F25": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "What is a knowledge graph?",
+   "quote": "A knowledge graph answers “what connects to what” with precision; it doesn’t, alone, answer whether that connection is current or approved for an agent to act on today.",
+   "claim": "the graph alone does not answer currency or approval",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "governance",
+   "date": "page 'Published: 07/24/2026'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8589,
+      8757
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data.",
+   "claim": "a knowledge base using a graph-structured data model",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1362,
+      1528
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F27": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Knowledge graphs are often used to store interlinked descriptions of entities – objects, events, situations or abstract concepts – while also encoding the free-form semantics or relationships underlying these entities.",
+   "claim": "interlinked descriptions of entities and their semantics",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1529,
+      1747
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "In 1972, the Austrian linguist Edgar W. Schneider cited HumRRO's presentation in his discussion of how to build modular instructional systems for courses, and coined the term \"Knowledge Graph.\"",
+   "claim": "the term coined in 1972 (Schneider), after HumRRO's 1968 'Subject-Matter Map'",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "its lineage",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2884,
+      3077
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "In subsequent decades, the distinction between semantic networks and knowledge graphs was blurred.",
+   "claim": "semantic networks and knowledge graphs blurred",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "its lineage",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3339,
+      3437
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F30": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "In 2012, Google introduced their Knowledge Graph, … building on DBpedia and Freebase among other sources.",
+   "claim": "Google's Knowledge Graph (2012) built on DBpedia and Freebase",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "its lineage",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4260,
+      4309
+     ],
+     [
+      4314,
+      4367
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "The Google Knowledge Graph became a complement to string-based search within Google, and its popularity online brought the term into more common use.",
+   "claim": "Google's product brought the term into common use",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "its lineage",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4669,
+      4818
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "The term knowledge graph has since broadened to include the dynamically constructed and adaptive graph structures, which support retrieval, reasoning, and summarization in generative systems.",
+   "claim": "the term broadened to graphs supporting retrieval, reasoning and summarization in generative systems",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5458,
+      5649
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "Microsoft Research's GraphRAG (2024) exemplified this development by integrating LLM-generated graphs into retrieval-augmented generation.",
+   "claim": "GraphRAG (2024) as the exemplar",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5650,
+      5788
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Definitions",
+   "quote": "There is no single commonly accepted definition of a knowledge graph.",
+   "claim": "no single accepted definition",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "what it is",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5808,
+      5877
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Entity alignment",
+   "quote": "However, because no single standard for the construction or representation of knowledge graph exists, resolving which entities from disparate graphs correspond to the same real world subject is a non-trivial task.",
+   "claim": "entity alignment across graphs non-trivial",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "entity resolution and its limits",
+   "date": "article as rendered 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10259,
+      10472
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F36": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The data is generated automatically from a variety of sources, covering places, people, businesses, and more.",
+   "claim": "Google's Knowledge Graph generated automatically from a variety of sources",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      559,
+      668
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F37": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "By May 2020, this had grown to 500 billion facts on 5 billion entities.",
+   "claim": "500 billion facts on 5 billion entities (May 2020)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2720,
+      2791
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F38": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "There is no official documentation of how the Google Knowledge Graph is implemented.",
+   "claim": "no official documentation of the implementation",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "provenance",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3460,
+      3544
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F39": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "It has been criticized for providing answers with neither source attribution nor",
+   "claim": "criticized for answers with neither source attribution nor citations",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "provenance",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6147,
+      6227
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the quote ends at the wiki link '[[citation]]s' of the saved wikitext; the claim reads 'citations'"
+   ]
+  },
+  "F40": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Criticism, Lack of source attribution",
+   "quote": "that Google's omission of sources in its knowledge boxes \"undermines people's ability to verify information and, ultimately, to develop well-informed opinions\"",
+   "claim": "the omission of sources undermines verification (Taraborelli, as reported)",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      14580,
+      14739
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F41": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Features, Google Knowledge Panel",
+   "quote": "Panels are generated automatically rather than written by Google staff.",
+   "claim": "panels generated automatically",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11669,
+      11740
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F42": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Criticism, Bias",
+   "quote": "The algorithm has been criticized for presenting biased or inaccurate information, usually because of sourcing information from websites with high",
+   "claim": "criticized for biased or inaccurate information from high-SEO sources",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17372,
+      17518
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the quote ends at the wiki link '[[search engine optimization]]' of the saved wikitext"
+   ]
+  },
+  "F43": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Criticism, Declining Wikipedia article readership",
+   "quote": "the display of direct answers in knowledge panels alongside Google search results caused significant readership declines for",
+   "claim": "direct answers in panels caused readership declines for Wikipedia (The Register, 2014, as reported)",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      15052,
+      15176
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F44": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Criticism, Declining Wikipedia article readership",
+   "quote": "this reduces Wikipedia's popularity, and in turn limited the site's ability to raise new funds and attract new volunteers",
+   "claim": "unrecognized reuse of Wikipedia's answers reduced its popularity, funds and volunteers (Jemielniak 2020, as reported)",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Google's Knowledge Graph",
+   "date": "article wikitext as of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      16967,
+      17088
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F45": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Where knowledge graphs run",
+   "quote": "Wikidata. A community-maintained knowledge graph that now serves as a citation source for Google, LLMs, and academic systems.",
+   "claim": "Wikidata, a community-maintained graph serving as a citation source",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the substrate for AI systems",
+   "date": "page of 2026-06-01 (ranked date); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11829,
+      11954
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/knowledge-graph-as-substrate-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "DataWalk — \"What Is a Knowledge Graph? Structure, Semantics, and the Difference That Matters\" (chip 1, +1; ranked second beneath T)",
+  "B2": "Neo4j — \"The knowledge layer for enterprise AI\" (chip 2, +1)",
+  "B3": "www.sentra.app — \"Semantic Knowledge Graphs for AI Memory\" (chip 3, +2)",
+  "B4": "Atlan — \"Context Layer vs Knowledge Graph: What's the Difference?\" (chip 4, +6; ranked third beneath T as 'Context Layer vs Knowledge Graph: Where the Boundary Sits [2026]')",
+  "B5": "Wikipedia — \"Knowledge graph\" (the rendered article; the wikitext request refused, HTTP 429)",
+  "B6": "Wikipedia — \"Knowledge Graph (Google)\" (wikitext; the article its hatnote distinguishes from the general concept)",
+  "B7": "Wikidata — Q33002955 'knowledge graph' (unreachable: HTTP 429)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "B_R": [
+   "B5",
+   "B6",
+   "B7"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "site": "arXiv",
+   "url": "https://arxiv.org",
+   "title": "Constructing Curriculum Knowledge Graphs as a Substrate for Cognitive ...",
+   "snip": "by S Tamboli · 2026 — We separate the task into two stages: first construct the curriculum's own knowledge graph, the full space of concepts and skills it contains, ...",
+   "rel": "external",
+   "note": null,
+   "n": 1,
+   "id": "O1",
+   "is": "a ranked page of the field (a paper, a vendor or a product page); not the archive's or the entity's own",
+   "archive_or_own_site": false,
+   "fetched": "not fetched (B_O: recorded; v0.11 §3.1 fetches only the archive's or the entity's own)"
+  },
+  {
+   "site": "DataWalk",
+   "url": "https://datawalk.com",
+   "title": "What Is a Knowledge Graph? Structure, Semantics, and the Difference That Matters",
+   "snip": "Jun 1, 2026 — A knowledge graph is a data model that represents real-world entities (people, organizations, transactions, events) as nodes connected by typed ... Medium · Umesh Bhatt",
+   "rel": "external",
+   "note": null,
+   "n": 2,
+   "id": "O2",
+   "is": "B1",
+   "archive_or_own_site": false,
+   "fetched": "B1 (read in full, carried once, in B_D)"
+  },
+  {
+   "site": "Atlan",
+   "url": "https://atlan.com",
+   "title": "Context Layer vs Knowledge Graph: Where the Boundary Sits [2026]",
+   "snip": "Jul 24, 2026 — A knowledge graph is a structure of entities and relationships, the substrate of what connects to what. A context layer is the broader operating ...",
+   "rel": "external",
+   "note": null,
+   "n": 3,
+   "id": "O3",
+   "is": "B4",
+   "archive_or_own_site": false,
+   "fetched": "B4 (read in full, carried once, in B_D)"
+  },
+  {
+   "site": "contextosai.com",
+   "url": "https://contextosai.com",
+   "title": "Knowledge Substrate | ContextOS",
+   "snip": "Oct 16, 2026 — The Knowledge Substrate is the reference component profile that backs the Knowledge Graph spec. A deployment adopting this profile serves typed ...",
+   "rel": "external",
+   "note": null,
+   "n": 4,
+   "id": "O4",
+   "is": "a ranked page of the field (a paper, a vendor or a product page); not the archive's or the entity's own",
+   "archive_or_own_site": false,
+   "fetched": "not fetched (B_O: recorded; v0.11 §3.1 fetches only the archive's or the entity's own)"
+  },
+  {
+   "site": "ScienceDirect.com",
+   "url": "https://www.sciencedirect.com",
+   "title": "GenAlign: Visual knowledge graphs as interactive substrates for property- ...",
+   "snip": "by J Choi · 2027 · Cited by 1 — Rather than logging past user operations, we present GenAlign, a graph-backed, human-in-the-loop design support system that externalizes cognitive visual ... Missing: substrate | Show results with: substrate",
+   "rel": "external",
+   "note": null,
+   "n": 5,
+   "id": "O5",
+   "is": "a ranked page of the field (a paper, a vendor or a product page); not the archive's or the entity's own",
+   "archive_or_own_site": false,
+   "fetched": "not fetched (B_O: recorded; v0.11 §3.1 fetches only the archive's or the entity's own)"
+  },
+  {
+   "site": "Synapt.ai",
+   "url": "https://www.synapt.ai",
+   "title": "Synapt Context Substrate | Knowledge Graph for AI Agents",
+   "snip": "A live knowledge graph that grounds every AI agent in your policies and procedures. Source-linked answers, full audit trails, any LLM, hosted in your cloud. Substack · Sergey Vasiliev",
+   "rel": "external",
+   "note": null,
+   "n": 6,
+   "id": "O6",
+   "is": "a ranked page of the field (a paper, a vendor or a product page); not the archive's or the entity's own",
+   "archive_or_own_site": false,
+   "fetched": "not fetched (B_O: recorded; v0.11 §3.1 fetches only the archive's or the entity's own)"
+  }
+ ]
+}

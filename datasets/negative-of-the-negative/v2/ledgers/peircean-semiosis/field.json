@@ -1,0 +1,1217 @@
+{
+ "row": "peircean-semiosis",
+ "address": "Peircean semiosis",
+ "addresses": [
+  "Peircean semiosis"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's four chips, each a site label only (the paste shows no chip title): Wikipedia (+2) and The Cynefin Co (+1), each identified as its site's one ranked result beneath T and unread (HTTP 429; a bot check), its ranked snippet its text; Oxford Academic (+2), no title and no ranked result, title-only and unreadable; and the Stanford Encyclopedia of Philosophy (+3), which T's first sentence also names, read whole. B_R: Wikipedia 'Semiosis' (raw wikitext), Wikidata (refused, HTTP 429), and Peirce's New List (1867) and How to Make Our Ideas Clear (1878) as the archive seats them (EA-CORPORA-38/12). B_O: the ordinary results beneath the composition, in order (field_by_origin.pool_ranked; never evidence of what the composition drew on); B1, B4 and B2 are ranked first, second and seventh and are carried once, in B_D; no result is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): the theory and its place; the sign relation; icon, index, symbol; the classes of signs; semiosis as process; the three accounts; the categories; later uses of the term.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — Semiotic theory of Charles Sanders Peirce (T's first chip, 'Wikipedia +2', site label only; identified by the site's one ranked result beneath T)",
+   "kind": "the chip shows only its site label; the page is identified as the site's one ranked result beneath T (B_O n=1), https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce; the rendered page and the raw wikitext refused, HTTP 429 (one request each with the row's agent string, and one later retry of the raw by the same route, refused again; no other route); its text here is the ranked snippet of the same page, copied from the raw paste",
+   "role": "the chip after T's sign/representamen line; the two sources behind '+2' are not in the paste; the identification by site is the composer's and is marked so",
+   "files": {
+    "B1-wikipedia-ranked-snippet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/B1-wikipedia-ranked-snippet.txt",
+     "sha256": "440fee0438950433b611c5cb3ade41591fbfcaf7370c5c6a47b14b4dbc567456"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce",
+      "at": "2027-01-01T22:12:38Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4d231ee56500c501d0255912c8bef484c447100e6227a76c81a8256d1332c288",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string; no other route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Semiotic_theory_of_Charles_Sanders_Peirce&action=raw",
+      "at": "2027-01-01T22:12:38Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Semiotic_theory_of_Charles_Sanders_Peirce&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "fc4832fd3d1b4cc1e23633538d822d79c883672cd6359fc690e554fc09bb8444",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string; no other route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Semiotic_theory_of_Charles_Sanders_Peirce&action=raw",
+      "at": "2027-01-01T22:14:26Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Semiotic_theory_of_Charles_Sanders_Peirce&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "aaa724d8e6e8b725e7907858edd4708fb0b469a2ed4645b5b506b049bb53b72b",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string; this the one later retry by the same route; no other route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce",
+   "surfaced_by_T": [
+    {
+     "slug": "peircean-semiosis-bare-aio-20270101",
+     "as": "chip 'Wikipedia +2' after T1-2 (site label only)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "text_note": "the page unread (B1 HTTP 429; B2 a bot check); the results-page snippet of the same page stands as its text (§3.1(a)), copied from the raw paste; the chip's page identified by site (the chip shows only its site label)"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "The Cynefin Co — Signs All the Way Down (T's second chip, 'The Cynefin Co +1', site label only; identified by the site's one ranked result beneath T)",
+   "kind": "the chip shows only its site label; the page is identified as the site's one ranked result beneath T (B_O n=7), dated 'May 3, 2026'; fetched at https://thecynefin.co/signs-all-the-way-down/ (the site's slug form) and answered with a bot check ('Please wait while your request is being verified...'), unread, not retried; its text here is the ranked snippet, copied from the raw paste",
+   "role": "the chip after T's interpretant line; the source behind '+1' is not in the paste",
+   "files": {
+    "B2-cynefin-ranked-snippet.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/B2-cynefin-ranked-snippet.txt",
+     "sha256": "cefc0b34e45f9808e4286dc5e5aba86d1e5cab7f02f075bf8c56c6e931dd3ecc"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://thecynefin.co/signs-all-the-way-down/",
+      "at": "2027-01-01T22:12:38Z",
+      "http": 200,
+      "final_url": "https://thecynefin.co/signs-all-the-way-down/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a4ae47202fc0a406853a464bfcf8e33294817c820da06e63154130fe49524659",
+      "bytes": 12328,
+      "result": "unreadable: HTTP 200 with a bot check ('Please wait while your request is being verified...'); not retried"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://thecynefin.co/signs-all-the-way-down/",
+   "surfaced_by_T": [
+    {
+     "slug": "peircean-semiosis-bare-aio-20270101",
+     "as": "chip 'The Cynefin Co +1' after T1-4 (site label only)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "text_note": "the page unread (B1 HTTP 429; B2 a bot check); the results-page snippet of the same page stands as its text (§3.1(a)), copied from the raw paste; the chip's page identified by site (the chip shows only its site label)"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Oxford Academic (T's third chip, 'Oxford Academic +2', site label only)",
+   "kind": "the chip shows only its site label, with no title, and no result of the site is ranked beneath T; no page can be found by title and site; recorded as title-only and unreadable, with that reason",
+   "role": "the chip after T's icon line; no text, so no claim",
+   "files": {},
+   "fetched": {
+    "tried": []
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "peircean-semiosis-bare-aio-20270101",
+     "as": "chip 'Oxford Academic +2' after T1-5 (site label only)"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stanford Encyclopedia of Philosophy — Peirce's Theory of Signs (Albert Atkin; first published 13 October 2006, substantive revision 4 August 2022) (T's fourth chip, 'Stanford Encyclopedia of Philosophy +3', and named in T's opening sentence)",
+   "kind": "the entry at https://plato.stanford.edu/entries/peirce-semiotics/, fetched 2027-01-01 (HTTP 200, text extracted); ranked second beneath T (B_O n=2)",
+   "role": "the chip after T's paragraph on infinite semiosis, and the entry T's first sentence names; carried once, in B_D (§3.1(a))",
+   "files": {
+    "B4-sep-peirce-semiotics.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/B4-sep-peirce-semiotics.txt",
+     "sha256": "f267e1194fa035aa5a6ed7807c651997a9c3ced7553859fa479bc5580f11e41c"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/",
+      "at": "2027-01-01T22:12:39Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/peirce-semiotics/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "64a1782a109fb183a296638125b558b7bf186180ed9a0bd025d43fe5886a30ab",
+      "bytes": 86595,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/peirce-semiotics/",
+   "surfaced_by_T": [
+    {
+     "slug": "peircean-semiosis-bare-aio-20270101",
+     "as": "chip 'Stanford Encyclopedia of Philosophy +3' after T1-9, and named in T1-1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Semiosis (the reference article on the term)",
+   "kind": "raw wikitext fetched 2027-01-01 (HTTP 200); a plain-text reading derived from the raw by scripts/derive_wikitext.py; the quotes are checked against both",
+   "role": "B_R: the reference article whose subject is semiosis, with its hatnote to the homonym (the novel)",
+   "files": {
+    "BR-wikipedia-semiosis-raw.plain.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/BR-wikipedia-semiosis-raw.plain.txt",
+     "sha256": "8ef6020c44e55d8bf10fc61fbf6b52847fdc5531279fcd07919ab86577fb89b1"
+    },
+    "BR-wikipedia-semiosis-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/BR-wikipedia-semiosis-raw.txt",
+     "sha256": "86b5094473c0175f6bfe8822d723ea0fe3c28a4cbd03c5d27bfde1f1a9786eb1"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Semiosis&action=raw",
+      "at": "2027-01-01T22:12:39Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Semiosis&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4d091350ccfa03b108c71ab88f323e018e3c681dfaca208dd57ec40808c94333",
+      "bytes": 7906,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Semiosis&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "derived": {
+    "from": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/BR-wikipedia-semiosis-raw.txt",
+    "by": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/scripts/derive_wikitext.py",
+    "raw_sha256": "86b5094473c0175f6bfe8822d723ea0fe3c28a4cbd03c5d27bfde1f1a9786eb1"
+   }
+  },
+  {
+   "id": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'Peircean semiosis' (refused, HTTP 429)",
+   "kind": "wbsearchentities for 'Peircean semiosis' requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+   "role": "B_R: unreachable; no text, so no claim",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Peircean%20semiosis&language=en&format=json",
+      "at": "2027-01-01T22:12:39Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Peircean%20semiosis&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7496adbf89a5808817c1559e33f54b114b03e0f97fc27db7b80188aec0e604bd",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string; no other route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Peircean%20semiosis&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "card": "Charles S. Peirce, 'On a New List of Categories' (read 14 May 1867, PAAAS VII) and 'How to Make Our Ideas Clear' (PSM XII, 1878), seated (EA-CORPORA-38/12, #1768)",
+   "kind": "the seated files data/corpora/peirce-logic-papers-1867-1878/text/paaas-vii.ocr.txt and psm-xii.ocr.txt, lines copied verbatim into sources/BR-seated-peirce-1867-1878.txt (sources/seated-records.json holds the seated files' sha256 and the line ranges)",
+   "role": "B_R: the field's primary texts held by the archive, quoted in the original language (English) as seated, OCR included",
+   "files": {
+    "BR-seated-peirce-1867-1878.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/BR-seated-peirce-1867-1878.txt",
+     "sha256": "c2587da26bf60e5841a8c523ed2d2a14f82c20d8e9022a628537aeb28cf20743"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "seated": {
+    "seat": "EA-CORPORA-38/12 (#1768)",
+    "files": {
+     "data/corpora/peirce-logic-papers-1867-1878/text/paaas-vii.ocr.txt": "85c21c163ab98d766711ea6ffada28abd7e2eeabc42b3c728e6c0cadaebfba55",
+     "data/corpora/peirce-logic-papers-1867-1878/text/psm-xii.ocr.txt": "bf4c12788149cd2af1446b911db4ca049209ac06691a118bd56564aa925486bb",
+     "data/corpora/peirce-logic-papers-1867-1878/text/psm-xiii.ocr.txt": "f57aaf2fa3a056a987503e5973bc8af089feb24fb092bcb32ead11630dc0abe0"
+    },
+    "lines": {
+     "paaas-vii.ocr.txt": [
+      "17705-17710",
+      "17917-17932",
+      "17970-17977",
+      "18033-18045",
+      "18074-18087"
+     ],
+     "psm-xii.ocr.txt": [
+      "18958-18963"
+     ]
+    },
+    "licence": "public domain (Peirce d. 1914; volumes 1868, 1878), as the seat records"
+   }
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet (the page refused)",
+   "quote": "In semiosis, every sign is an interpretant in a chain stretching both fore and aft.",
+   "claim": "every sign an interpretant in a chain stretching fore and aft",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the sign relation",
+   "date": "the ranked snippet of the page; read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the page unread: the ranked snippet of the same page stands as its text; the chip's page identified by site"
+   ]
+  },
+  "F2": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet (the page unread: bot check)",
+   "quote": "Where Saussure's sign system is synchronic and closed, Peirce's semiosis is diachronic and open.",
+   "claim": "Peirce's semiosis diachronic and open against Saussure's synchronic, closed system",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "the ranked snippet, dated 'May 3, 2026'; read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the page unread: the ranked snippet of the same page stands as its text; the chip's page identified by site"
+   ]
+  },
+  "F3": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Peirce’s Sign Theory, or Semiotic, is an account of signification, representation, reference and meaning.",
+   "claim": "the sign theory an account of signification, representation, reference and meaning",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the theory and its place",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Peirce’s accounts are distinctive and innovative for their breadth and complexity, and for capturing the importance of interpretation to signification.",
+   "claim": "distinctive for breadth, complexity and the importance of interpretation",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory and its place",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Peirce also treated sign theory as central to his work on logic, as the medium for inquiry and the process of scientific discovery, and even as one possible means for ‘proving’ his pragmatism.",
+   "claim": "sign theory central to logic, inquiry and pragmatism",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory and its place",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "there are three broadly delineable accounts: a concise Early Account from the 1860s; a complete and relatively neat Interim Account developed through the 1880s and 1890s and presented in 1903; and his speculative, rambling, and incomplete Final Account developed between 1906 and 1910.",
+   "claim": "three accounts: 1860s, 1903, 1906–10",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1. Basic Sign Structure (EP2, 478)",
+   "quote": "I define a sign as anything which is so determined by something else, called its Object, and so determines an effect upon a person, which effect I call its interpretant, that the later is thereby mediately determined by the former.",
+   "claim": "Peirce's definition of the sign (EP2, 478)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1. Basic Sign Structure",
+   "quote": "The interpretant, the most innovative and distinctive feature of Peirce’s account, is best thought of as the understanding that we have of the sign/object relation.",
+   "claim": "the interpretant the understanding of the sign/object relation",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1. Basic Sign Structure",
+   "quote": "signification is not a simple dyadic relationship between sign and object: a sign signifies only in being interpreted.",
+   "claim": "signification not dyadic: a sign signifies only in being interpreted",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1.1 The Signifying Element of Signs",
+   "quote": "Peirce uses numerous terms for the signifying element including “sign”, “representamen”, “representation”, and “ground”.",
+   "claim": "sign, representamen, representation, ground: terms for the signifying element",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1.2 The Object",
+   "quote": "the relationship between the object of a sign and the sign that represents it is one of determination: the object determines the sign.",
+   "claim": "the object determines the sign",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "1.3 The Interpretant",
+   "quote": "it is perhaps more properly thought of as the translation or development of the original sign.",
+   "claim": "the interpretant as translation or development of the sign",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the sign relation",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2. Peirce's Early Account: 1867–8",
+   "quote": "Peirce’s earliest significant attempt at an account of signs comes in his 1867 paper “On A New List of Categories” (W2 .49–58).",
+   "claim": "the first account in 'On a New List of Categories' (1867)",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2. Peirce's Early Account: 1867–8",
+   "quote": "As will be obvious, this leads to an infinite chain of signs.",
+   "claim": "each interpretant a further sign: an infinite chain",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2. Peirce's Early Account: 1867–8",
+   "quote": "Some scholars (for example, Short 2004; 2007) think that infinite semiosis is a characteristic only of Peirce’s early account. Others, (Liszka 1996, Savan 1988) treat infinite semiosis as present in all of Peirce’s accounts.",
+   "claim": "contested: infinite semiosis early only (Short) or throughout (Liszka, Savan)",
+   "modality": "contested",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "contested in the pool: the scholars' dispute over the reach of infinite semiosis, both readings composed (P_coh)"
+   ]
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2. Peirce's Early Account: 1867–8",
+   "quote": "This, then, is the very first outing for Peirce’s famous division of signs into Icons, Indexes, and Symbols.",
+   "claim": "the first outing of icon, index and symbol (1867, as likenesses, indices, symbols)",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2.1 Thought-Signs",
+   "quote": "Peirce claims that all thought is in signs (W2. 213).",
+   "claim": "all thought is in signs",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2.2 Infinite Semiosis",
+   "quote": "Peirce was both aware and untroubled by infinite semiosis. In part, this is due to the anti-Cartesian project carried out in Peirce’s work in the 1860s.",
+   "claim": "untroubled by infinite semiosis, from the anti-Cartesian project",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "2.2 Infinite Semiosis (W2. 193)",
+   "quote": "Peirce defines “intuition” as “a cognition not determined by a previous cognition of the same object” (W2. 193)",
+   "claim": "intuition defined as a cognition not determined by a previous cognition",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3. The Interim Account: 1903",
+   "quote": "Peirce dropped the claim that an infinite chain of signs precedes any given sign (see Short 2004, 221–2).",
+   "claim": "1903: the claim of an infinite chain preceding every sign dropped",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F21": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3. The Interim Account: 1903",
+   "quote": "Logic, construed as extensive with semiotic, in Peirce’s hierarchy contained three domains … Speculative Grammar (which is the study of sign classifications); Critical Logic (which is the study of the form and evaluation of arguments); and Methodeutic",
+   "claim": "logic extensive with semiotic: speculative grammar, critical logic, methodeutic",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory and its place",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F22": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.1 Sign-Vehicles",
+   "quote": "signs with these sign-vehicles are classified as qualisigns, sinsigns, and legisigns respectively.",
+   "claim": "qualisign, sinsign, legisign",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the classes of signs",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.2 Objects",
+   "quote": "if the constraints of successful signification require that the sign reflect qualitative features of the object, then the sign is an icon.",
+   "claim": "the icon: qualitative features of the object",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.2 Objects",
+   "quote": "If the constraints of successful signification require that the sign utilize some existential or physical connection between it and its object, then the sign is an index.",
+   "claim": "the index: an existential or physical connection",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F25": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.2 Objects",
+   "quote": "if successful signification of the object requires that the sign utilize some convention, habit, or social rule or law that connects it with its object, then the sign is a symbol.",
+   "claim": "the symbol: convention, habit, social rule or law",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.2 Objects",
+   "quote": "by 1903 Peirce was aware that it would be hard, if not impossible, to find any pure instances of icons and indices.",
+   "claim": "no pure icons or indices (by 1903)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F27": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.3 Interpretants",
+   "quote": "then the sign is a delome, or as Peirce most frequently, but confusingly, calls them, arguments.",
+   "claim": "rheme, dicent, delome (argument)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the classes of signs",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "3.4 The Ten Classes of Signs",
+   "quote": "there are, in fact, only ten types of sign.",
+   "claim": "ten classes of sign (1903)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the classes of signs",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.1 Dividing the Object",
+   "quote": "The former he calls the immediate object, and the later he calls the dynamic object.",
+   "claim": "immediate and dynamic object",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F30": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.2 Dividing the Interpretant",
+   "quote": "He calls these three types of interpretant, the immediate interpretant, the dynamic interpretant and the final interpretant",
+   "claim": "immediate, dynamic and final interpretant",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.2.3 The Final Interpretant (CP8 .184 1909)",
+   "quote": "that which would finally be decided to be the true interpretation if consideration of the matter were carried so far that an ultimate opinion were reached",
+   "claim": "the final interpretant (CP 8.184)",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4. The Final Account: 1906–10",
+   "quote": "it led him to see chains of signs as tending towards a definite but idealized end rather than progressing ad infinitum.",
+   "claim": "the final account: chains of signs tending to an idealized end",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.2 Dividing the Interpretant",
+   "quote": "he saw the three grades of clarity or understanding as reflected in his notion of the interpretant",
+   "claim": "the grades of clarity reflected in the interpretant",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.3.1 The Final Classification",
+   "quote": "Peirce states explicitly that there are sixty-six classes of sign in his final typology.",
+   "claim": "sixty-six classes in the final typology",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the classes of signs",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4.3 Issues with the Final Account",
+   "quote": "there is much to the final account that is still unclear, unsatisfactory, incomplete, and controversial.",
+   "claim": "limit: the final account unclear, incomplete, controversial",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F36": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "4. The Final Account: 1906–10",
+   "quote": "his main outlet was correspondence with the English woman, Lady Victoria Welby.",
+   "claim": "the final account developed in correspondence with Victoria Welby",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F37": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "or sign process, is any form of activity, conduct, or process that involves signs, including the production of meaning.",
+   "claim": "semiosis: any activity, conduct or process that involves signs",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the theory and its place",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F38": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "The term was introduced by Charles Sanders Peirce (1839–1914) to describe a process that interprets signs as referring to their objects, as described in his theory of sign relations, or semiotics.",
+   "claim": "the term introduced by Peirce",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "the theory and its place",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F39": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Other theories of sign processes are sometimes carried out under the heading of semiology, following on the work of Ferdinand de Saussure (1857–1913).",
+   "claim": "semiology (Saussure) the other heading",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "semiosis as process",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F40": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Discussion",
+   "quote": "But semiotics has not offered clear technical definitions, nor is there agreement about how signs should be classified.",
+   "claim": "limit: no clear technical definitions, no agreement on classification",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the classes of signs",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F41": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Discussion",
+   "quote": "Thomas Sebeok suggests that a similar list of properties for life may coincide with the definition of semiosis … This has been called the Sebeok's Thesis.",
+   "claim": "Sebeok's thesis: life and semiosis coincide",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "later uses of the term",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F42": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Discussion",
+   "quote": "There is a new field of research activity termed biosemiotics",
+   "claim": "biosemiotics",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "later uses of the term",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F43": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "hatnote (raw)",
+   "quote": "the concept of semiosis in semiotic and sign processes theory|the 2018 science fiction novel",
+   "claim": "the homonym: Semiosis, the 2018 novel",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "later uses of the term",
+   "date": "article as fetched 2027-01-01 (raw)",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F44": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "New List, paaas-vii ll. 17929–17931",
+   "quote": "Such a mediating representation may be termed an interpretant, because it fulfils the office of an interpreter, who says that a foreigner says the same thing which he himself says.",
+   "claim": "1867: the interpretant named",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the sign relation",
+   "date": "Peirce, 'On a New List of Categories', read 14 May 1867 (PAAAS VII, 1868), seated",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted as seated (OCR text layer)"
+   ]
+  },
+  "F45": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "New List §11, paaas-vii ll. 17974–17976",
+   "quote": "Quality (Reference to a Ground), Relation (Reference to a Correlate), Representation (Reference to an Interpretant),",
+   "claim": "1867: the three categories between being and substance",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the categories",
+   "date": "Peirce, 'On a New List of Categories', read 14 May 1867 (PAAAS VII, 1868), seated",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted as seated (OCR text layer)"
+   ]
+  },
+  "F46": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "New List §14, paaas-vii ll. 18036–18045",
+   "quote": "1st. Those whose relation to their objects is a mere community in some quality, and these representations may be termed Likenesses. … 2d. Those whose relation to their objects consists in a correspondence in fact … which are the same as general signs, and these may be termed Symbols.",
+   "claim": "1867: likenesses, indices, symbols",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "icon, index, symbol",
+   "date": "Peirce, 'On a New List of Categories', read 14 May 1867 (PAAAS VII, 1868), seated",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted as seated (OCR text layer)"
+   ]
+  },
+  "F47": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "New List §15, paaas-vii ll. 18080–18087",
+   "quote": "The first would treat of the formal conditions of symbols having meaning … and this might be called formal grammar … of the force of symbols, or their power of appealing to a mind, that is, of their reference in general to interpretants, and this might be called formal rhetoric.",
+   "claim": "1867: the trivium, formal grammar, logic, formal rhetoric",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the theory and its place",
+   "date": "Peirce, 'On a New List of Categories', read 14 May 1867 (PAAAS VII, 1868), seated",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted as seated (OCR text layer)"
+   ]
+  },
+  "F48": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "How to Make Our Ideas Clear, psm-xii ll. 18959–18963",
+   "quote": "Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object.",
+   "claim": "1878: the pragmatic maxim",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the three accounts",
+   "date": "Peirce, 'How to Make Our Ideas Clear', PSM XII, January 1878, seated",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted as seated (OCR text layer)"
+   ]
+  }
+ },
+ "field_sources": {
+  "B1": "Wikipedia — Semiotic theory of Charles Sanders Peirce (T's first chip, 'Wikipedia +2', site label only; identified by the site's one ranked result beneath T)",
+  "B2": "The Cynefin Co — Signs All the Way Down (T's second chip, 'The Cynefin Co +1', site label only; identified by the site's one ranked result beneath T)",
+  "B3": "Oxford Academic (T's third chip, 'Oxford Academic +2', site label only)",
+  "B4": "Stanford Encyclopedia of Philosophy — Peirce's Theory of Signs (Albert Atkin; first published 13 October 2006, substantive revision 4 August 2022) (T's fourth chip, 'Stanford Encyclopedia of Philosophy +3', and named in T's opening sentence)",
+  "B5": "Wikipedia — Semiosis (the reference article on the term)",
+  "B6": "Wikidata — search for 'Peircean semiosis' (refused, HTTP 429)",
+  "B7": "Charles S. Peirce, 'On a New List of Categories' (read 14 May 1867, PAAAS VII) and 'How to Make Our Ideas Clear' (PSM XII, 1878), seated (EA-CORPORA-38/12, #1768)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "B_R": [
+   "B5",
+   "B6",
+   "B7"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": 1,
+   "site": "Wikipedia",
+   "title": "Semiotic theory of Charles Sanders Peirce",
+   "snippet": "In semiosis, every sign is an interpretant in a chain stretching both fore and aft. The relation of informational or logical determination which constrains ...",
+   "is": "B1 (the chip's page, identified by site; refused, its snippet its text)",
+   "archive_or_own_site": false,
+   "fetched": "B1 (HTTP 429)"
+  },
+  {
+   "n": 2,
+   "site": "Stanford Encyclopedia of Philosophy",
+   "title": "Peirce's Theory of Signs - Stanford Encyclopedia of Philosophy",
+   "snippet": "by A Atkin · 2006 · Cited by 1144 — Peirce's Sign Theory, or Semiotic, is an account of signification, representation, reference and meaning. Although sign theories have a long ...",
+   "is": "B4",
+   "archive_or_own_site": false,
+   "fetched": "B4"
+  },
+  {
+   "n": "paa",
+   "site": "People also ask",
+   "title": "What are Peirce's three types of signs? · What exactly does \"semiotics\" mean? · What are Peirce's three categories of thought? · Did CS Peirce believe in God?",
+   "snippet": null,
+   "is": "the question strip",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 3,
+   "site": "Arkansas Tech University",
+   "title": "Peirce - Semiotics - Research Guides Home at Arkansas Tech University",
+   "snippet": "Oct 22, 2026 — Peirce's model laid the groundwork for much of modern semiotic theory, influencing logic, linguistics, communication studies, and philosophy.",
+   "is": "a library research guide",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 4,
+   "site": "Semioticon.com",
+   "title": "Peirce's Theory of Semiosis: Toward a Logic of Mutual Affection",
+   "snippet": "This is a course on the development of Peirce's theory of signs (semiotics), focusing on various writings of Peirce in more or less chronological order. Just ...",
+   "is": "a course page",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 5,
+   "site": "Edge.org",
+   "title": "Peircean Semiotics",
+   "snippet": "Peirce's theory of semiotics outlines a conceptual progression of signs from indexes, to icons, to human-created symbols. This progression moves to an ...",
+   "is": "an essay page",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 6,
+   "site": "ResearchGate",
+   "title": "The Concept of Semiosis in Peirce and Its Evolution in Cross-disciplinary Research",
+   "snippet": "Nov 13, 2026 — Semiosis is defined as a dynamic triadic process involving sign, object, and interpretant, and is regarded as central to Peircean semiotic ...",
+   "is": "a paper page",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 7,
+   "site": "The Cynefin Co",
+   "title": "Signs All the Way Down",
+   "snippet": "May 3, 2026 — Where Saussure's sign system is synchronic and closed, Peirce's semiosis is diachronic and open. Where Saussure's meaning is relational within a ...",
+   "is": "B2 (the chip's page, identified by site; unread, its snippet its text)",
+   "archive_or_own_site": false,
+   "fetched": "B2 (bot check)"
+  },
+  {
+   "n": 8,
+   "site": "SignoSemio",
+   "title": "Charles Sanders Peirce: Semiotics / Signo",
+   "snippet": "The process of semiosis is a triadic relationship between a sign or representamen (a first), an object (a second) and an interpretant (a third). Each of these ...",
+   "is": "a reference page",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 9,
+   "site": "Reddit · r/askphilosophy",
+   "title": "Peirce, infinite semiosis, and indices? : r/askphilosophy",
+   "snippet": "From the earliest days of the theory of semiotics, Peirce claimed that recursion is a required component of semiosis.",
+   "is": "a forum thread (in the raw paste; not in the registry's organic_results)",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ],
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Charles_Sanders_Peirce_theb3558.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce_theb3558.jpg",
+   "title": "Charles Sanders Peirce theb3558.jpg",
+   "author": "National Oceanic and Atmospheric Administration / Department of Commerce (credit as the file page gives it)",
+   "license": "Public domain (U.S. government work: material of the National Oceanic and Atmospheric Administration made as part of an employee's official duties)",
+   "license_url": "https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce_theb3558.jpg",
+   "caption": "Charles Sanders Peirce (1839–1914), who introduced the term semiosis.",
+   "after_para": 0,
+   "read": "the Commons file page fetched 2027-01-01 with the row's agent string (sources/IMG1-commons-peirce-theb3558.txt): 'This image is in the public domain because it contains materials that originally came from the U.S. National Oceanic and Atmospheric Administration, taken or made as part of an employee's official duties.'; 'Credit: National Oceanic and Atmospheric Administration/Department of Commerce'; the direct file URL answered HTTP 200 to one HEAD request. WebFetch of the file page failed (url_not_found) and is recorded."
+  }
+ ]
+}

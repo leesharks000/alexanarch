@@ -1,0 +1,116 @@
+{
+ "row": "howl-and-other-poems",
+ "address": "Howl and Other Poems",
+ "entity": "Howl and Other Poems (Allen Ginsberg; City Lights Books, San Francisco, 1956; The Pocket Poets Series, no. 4; introduction by William Carlos Williams): the book that carries 'Howl', its 'Footnote', and the shorter poems that follow; the subject of the 1957 obscenity trial.",
+ "procedure": "EA-NEGONT-02 v0.7 §3.4 (D/R/O), working; not frozen",
+ "config": {
+  "row": "howl-and-other-poems",
+  "address": "Howl and Other Poems",
+  "entity": "Howl and Other Poems (Allen Ginsberg; City Lights Books, San Francisco, 1956; The Pocket Poets Series, no. 4; introduction by William Carlos Williams): the book that carries 'Howl', its 'Footnote', and the shorter poems that follow; the subject of the 1957 obscenity trial.",
+  "row_type": "C (a public entity: a book of poems; the archive holds no deposit named for it)",
+  "aliases": [
+   {
+    "pattern": "\\bHowl,? (and|&) Other Poems\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bHOWL &amp; Other Poems\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bPocket Poets\\b",
+    "flags": ""
+   }
+  ],
+  "classes": [],
+  "classes_note": "No O-class. The field sources the book's class as a Beat Generation poetry collection (B3 'one of the principal works of the Beat Generation'; T 'Beat Generation poetry collection'); the Beat Generation has no archive category of its own and is not searched as a class. The poem 'Howl' has its own row (/non/howl/, traversed 2026-10-05 with the title alone) and its poet his (/non/allen-ginsberg/); neither is an alias here: the pass keys on the book's title and its series (recorded as a limit: sentences naming 'Howl' alone that bear on the book are reached through the neighbouring row's reading and the hop).",
+  "exclude_deposits": [],
+  "notes": "entity-keyed pass, 2027-01-01, for the /non row howl-and-other-poems at the address 'Howl and Other Poems' (howl-and-other-poems-bare-aio-20270101, OBS-10234067f708, ADDR-711d89a35c07), Google AI Overview, signed out, incognito. Defining papers read before the pass: #1656 (Part II §0.3, §1.4, §2.2, §2.7, §5.1-5.6, §7.3, §10.3, Appendix A.3, A.6, C.3), #1652 (the work, §2.4), #682 and #69 (§II), #1121 (the description and Sigil's introduction), #1654 §4.3-4.6; the neighbouring row rows/howl.json and its ledger read whole. Second pass: one citation hop forward and back from the deposits admitted and ledgered by reading (hop_from, set after reading).",
+  "hop_from": [
+   69,
+   333,
+   348,
+   682,
+   1121,
+   1651,
+   1652,
+   1654,
+   1656,
+   1713,
+   1715,
+   1726
+  ]
+ },
+ "texts_scanned": 1891,
+ "counts": {
+  "D_sentences": 64,
+  "D_deposits": 16,
+  "R_sentences": 17,
+  "R_deposits": 10,
+  "O_direct": 41,
+  "O_class": 0,
+  "O_deposits": 15,
+  "H_candidates": 235
+ },
+ "per_deposit": {
+  "D": {
+   "69": 3,
+   "682": 1,
+   "700": 1,
+   "1651": 1,
+   "1652": 2,
+   "1654": 1,
+   "1656": 32,
+   "1665": 2,
+   "1671": 2,
+   "1681": 1,
+   "1690": 2,
+   "1701": 1,
+   "1713": 2,
+   "1715": 5,
+   "1717": 5,
+   "1726": 3
+  },
+  "R": {
+   "1654": 1,
+   "1656": 8,
+   "1665": 1,
+   "1671": 1,
+   "1681": 1,
+   "1690": 1,
+   "1701": 1,
+   "1715": 1,
+   "1717": 1,
+   "1726": 1
+  },
+  "O": {
+   "69": 1,
+   "682": 1,
+   "1651": 1,
+   "1652": 2,
+   "1654": 1,
+   "1656": 19,
+   "1665": 2,
+   "1671": 2,
+   "1681": 1,
+   "1690": 2,
+   "1701": 1,
+   "1713": 2,
+   "1715": 2,
+   "1717": 2,
+   "1726": 2
+  }
+ },
+ "registry_entity_triples": [],
+ "integrity_S5": [],
+ "sha256": {
+  "candidates-D.jsonl": "1e357c543d6e0a4fb9d1bc3c58c8b66d05fa63c9563c4674dc8363337ec8afe6",
+  "candidates-R.jsonl": "defb181d947d90cd309cdfe96959299ebcf5cee5a547d4b2259378c8dead0861",
+  "candidates-O.jsonl": "48c6879895416f293024027ff15f64038895e8207044cfdee0000ee2973f3a4a",
+  "candidates-H.jsonl": "e7872be60eb587b29b22e2de57e06765d7d6503bbc4a470f0196cb3a2b29949b"
+ },
+ "category_vocabulary": {
+  "defines_concepts_and_lexical_mints": 11151
+ },
+ "note": "Candidates by string only. Admission by reading, recorded in the row's reading file; nothing here is admitted."
+}

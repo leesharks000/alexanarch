@@ -1,0 +1,30 @@
+[Google AI Overview, signed out, incognito (operator defaults). Select-all paste. The answer; chips rendered inline as [chip: site +N]. Ordinary results in organic_results. Tab row, footer and the location line cut.]
+
+Treating a knowledge graph as a substrate means using a structured network of typed entities, relationships, and rules as the persistent, queryable foundation on which reasoning, retrieval, or AI agents operate. Instead of treating the graph as a static reporting database or final visualization, applications read from and write back to it continuously as an active working layer.
+
+Core Architectural Roles
+Context and grounding layer. In modern AI systems, a graph substrate supplies verified, multi-hop facts with explicit provenance rather than relying solely on opaque text chunks from vector search.
+
+[chip: DataWalk +1]
+Shared ontology across agents. Multiple agents or applications query one governed model of business concepts, policies, and systems, preventing conflicting definitions and redundant data wiring.
+
+[chip: Neo4j +1]
+Execution and state layer. In agentic workflows, an applied knowledge graph records workflow state, tool calls, evidence, and policy checks alongside domain data so agents can track what has happened and what requires review.
+
+Compounding memory. Unlike stateless retrieval, a graph substrate resolves entities over time, tracks validity windows or conflicting facts, and stores decision traces so system knowledge accumulates across sessions.
+
+[chip: www.sentra.app +2]
+Knowledge Graph Substrate vs. Vector-Only Retrieval
+Dimension	Vector Store (Standard RAG)	Knowledge Graph Substrate
+Representation	Unstructured text chunks and embeddings	Typed entities (nodes), explicit relationships (edges), and ontologies
+Query strength	Semantic similarity and broad document lookup	Multi-hop traversal, exact dependencies, and structural inference
+Provenance & audit	Returns text passages; reasoning path is implicit	Returns inspectable traversal paths, source links, and explicit conflicts
+State & updates	Typically stateless; outdated chunks can sit alongside new ones	Supports entity resolution, bi-temporal validity, and live state updates
+Key Trade-offs and Design Considerations
+Governance vs. flexibility. A rigid ontology enforces consistency across teams, whereas schema-agnostic extraction adapts quickly to messy text but risks duplicate nodes ("graph pollution") without strong entity resolution.
+Extraction overhead. Building and updating a graph typically requires extra LLM extraction and validation passes at write time compared to standard embedding pipelines.
+Graph vs. surrounding context layer. Some architects treat the knowledge graph strictly as the structural data component inside a broader "context layer" that handles data mining, access control, and lifecycle activation, while others model execution state directly inside the graph itself.
+Hybrid pairing. Production architectures commonly pair graph traversal with vector or keyword search (GraphRAG) so the system handles both unstructured text nuance and structured relational queries.
+
+[chip: Atlan +6]
+Are you looking at this from a specific angle—such as agent memory architecture, GraphRAG, or enterprise ontology design—so I can share concrete patterns or tooling options?

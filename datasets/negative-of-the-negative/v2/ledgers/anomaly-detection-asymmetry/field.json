@@ -1,0 +1,1447 @@
+{
+ "row": "anomaly-detection-asymmetry",
+ "address": "anomaly-detection asymmetry",
+ "addresses": [
+  "anomaly-detection asymmetry"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's six chip sites, each a label without title or snippet, identified where the page allows: B1 arXiv (three chips) with the body-named Asymmetric Student-Teacher Networks, read; B2 OpenReview with ranked result 5 (TeamWork), read at its proceedings page; B3 MDPI (two chips) with ranked result 3 (the special issue), URL not found, snippet; B4 Stack Exchange, title-only; B5 Ben-Gurion University with ranked result 4, read; B6 PMC, title-only (the ranked PMC page does not hold the chip's sentences). B_R: Wikipedia 'Anomaly detection' (B7), Wikipedia's absence at the entity's name and its refused search (B8), Wikidata refused (B9), and the entity's own papers: Finke et al. 2021 (B10), the normalized autoencoder (B11), the CMS Wasserstein normalized autoencoder (B12). B_O: the eight ranked results beneath T, with the image and scholarly strips recorded; none is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): anomaly detection as the field defines it; the Finke reversal; the normalized autoencoder; the Wasserstein normalized autoencoder; asymmetric student-teacher networks; asymmetric architectures elsewhere; asymmetric error costs; symmetry and asymmetry as topics of anomaly detection.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "arXiv — Rudolph, Wehrbein, Rosenhahn and Wandt, \"Asymmetric Student-Teacher Networks for Industrial Anomaly Detection\" (T's arXiv chips, three; named in T's body)",
+   "kind": "the chips carry the site label only and follow the definition, the student-teacher sentence and 'The problem with symmetry'; the body names the framework ('Frameworks like Asymmetric Student-Teacher Networks') in the next sentence, and the scholarly strip beneath lists '… -teacher networks for industrial anomaly detection, Rudolph · Cited by 500'; the paper's arXiv page (arXiv:2210.07829) found by that name and fetched 2027-01-01",
+   "role": "card (three arXiv chips at sense 1) and body-named; the student-teacher sense of the phrase, a homonym of the entity",
+   "files": {
+    "B2-arxiv-rudolph-ast-2210.07829.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B2-arxiv-rudolph-ast-2210.07829.txt",
+     "sha256": "b70cfb00dea44e3d59a6290bfb7eae8d74122c8234d370cf5288e628bab992d1"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "the body's name 'Asymmetric Student-Teacher Networks' and the scholarly strip's 'Rudolph'",
+      "result": "arXiv:2210.07829 (Rudolph, Wehrbein, Rosenhahn, Wandt, WACV 2023)"
+     },
+     {
+      "url": "https://arxiv.org/abs/2210.07829",
+      "at": "2027-01-01T22:12:49Z",
+      "http": 200,
+      "final_url": "https://arxiv.org/abs/2210.07829",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "15b1238204138b9ad9f53b63fc5626988f767935bdf89526d0d0c9fcb938b339",
+      "bytes": 42934,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B2-arxiv-rudolph-ast-2210.07829.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://arxiv.org/abs/2210.07829",
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "arXiv chips (three), body-named"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "OpenReview — \"TeamWork: Multivariate Time Series Anomaly Detection via Asymmetric Role …\" (T's OpenReview chip +3; ranked result 5)",
+   "kind": "the chip carries the site label only and follows the sentence on 'dominant and auxiliary variables in multivariate time series'; the ranked result of the same site is the paper; its OpenReview URL not found by search (WebSearch by title, 2027-01-01); the same paper's proceedings page (PMLR v306, hu26bf) found and fetched 2027-01-01",
+   "role": "card, identified with the ranked result of its site; read at the paper's proceedings page; an asymmetric architecture, a homonym",
+   "files": {
+    "B3-pmlr-teamwork-hu26bf.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B3-pmlr-teamwork-hu26bf.txt",
+     "sha256": "25eded79e6f6d8acf93f451a4cdef57f695664894cb69f4bb13c8a835407c3bf"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the ranked title with 'openreview', 2027-01-01",
+      "result": "the OpenReview page's URL not found; the paper's PMLR and ICML pages found; PMLR fetched"
+     },
+     {
+      "url": "https://proceedings.mlr.press/v306/hu26bf.html",
+      "at": "2027-01-01T22:13:21Z",
+      "http": 200,
+      "final_url": "https://proceedings.mlr.press/v306/hu26bf.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "c077cada3a6637da08bd9cd7562472ea05321b92f0e5394c10c5c357ce42f6bb",
+      "bytes": 16780,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B3-pmlr-teamwork-hu26bf.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://proceedings.mlr.press/v306/hu26bf.html",
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "OpenReview chip, ranked 5"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "TeamWork: Multivariate Time Series Anomaly Detection via Asymmetric Role ...\nMultivariate time series anomaly detection remains challenging as it requires the joint modeling of variable relationships and temporal dependencies."
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "MDPI — \"Symmetry and Asymmetry in Anomaly Detection: Topics and Applications\" (T's MDPI chips, two; ranked result 3)",
+   "kind": "the chips carry the site label only and follow 'Class imbalance' and the paragraph of sense 4; the ranked result of the same site is the special issue; its URL not found by two searches (WebSearch by the title, with and without the site, 2027-01-01); the ranked result's title and snippet stand as its only text",
+   "role": "card, identified with the ranked result of its site; unreachable for want of a URL; its ranked snippet stands (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch, two queries (the title with 'MDPI Symmetry special issue'; the quoted title with 'mdpi.com'), 2027-01-01",
+      "result": "the special issue's URL not found (other MDPI special issues on symmetry returned); not fetched"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "MDPI chips (two), ranked 3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "Symmetry and Asymmetry in Anomaly Detection: Topics and Applications\nThis Special Issue aims to explore the role of symmetry and asymmetry in the theory, modeling, interpretation, and application of anomaly detection methods. We ..."
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stack Exchange (T's chip +1, following 'One-class modeling')",
+   "kind": "the chip carries the site label only; no ranked result of the site and no title on the page; the target not in the paste",
+   "role": "card, title-only and unreadable: the chip's target is not in the paste (recorded with that reason)",
+   "files": {},
+   "fetched": {
+    "tried": []
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "Stack Exchange chip"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Ben-Gurion University — Kontorovich, Hendler and Menahem, \"Metric anomaly detection via asymmetric risk minimization\" (2011) (T's chip +1; ranked result 4)",
+   "kind": "the chip carries the site label only (אוניברסיטת בן-גוריון) and follows 'Unequal error costs'; the ranked result of the same site is the paper; its page on the university's researcher site found by title (WebSearch, 2027-01-01) and fetched 2027-01-01",
+   "role": "card, identified with the ranked result of its site; asymmetric error costs, a homonym",
+   "files": {
+    "B6-bgu-hendler-asymmetric-risk.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B6-bgu-hendler-asymmetric-risk.txt",
+     "sha256": "d0cf31793f9da58dfbfef087f866572c4cec9a0ed62e5a92e52c4dde904c4ee6"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the ranked title with 'bgu.ac.il', 2027-01-01",
+      "result": "the researcher page and the CRIS record found; the researcher page fetched"
+     },
+     {
+      "url": "https://www.bgu.ac.il/researcher/daniel-hendler/publications/37464034/",
+      "at": "2027-01-01T22:13:20Z",
+      "http": 200,
+      "final_url": "https://www.bgu.ac.il/researcher/daniel-hendler/publications/37464034/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1428102173b503fb5ac1dbb686d714bfb7fbbf4e6a83e5651859a55d4bdc4121",
+      "bytes": 186149,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B6-bgu-hendler-asymmetric-risk.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.bgu.ac.il/researcher/daniel-hendler/publications/37464034/",
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "Ben-Gurion University chip, ranked 4"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "Metric anomaly detection via asymmetric risk minimization\nOct 5, 2011 — We propose what appears to be the first anomaly detection framework that learns from positive examples only and is sensitive to substantial ..."
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "PMC Home (.gov) (T's chip +1, following the opening sentence of sense 3, bilateral symmetry as a biomarker)",
+   "kind": "the chip carries the site label only; the one PMC page the results page shows (ranked result 2, 'MedicalCLIP: Anomaly-Detection Domain Generalization with Asymmetric Constraints', PMC11117918) was fetched 2027-01-01 to test the identification: it holds none of the claims of sense 3 (bilateral symmetry as a biomarker, mammographic asymmetry, MRI and ultrasound), so the identification is not made and the chip stands title-only",
+   "role": "card, title-only: the chip's target is not in the paste, and the ranked page of its site does not hold the chip's sentences (recorded)",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117918/",
+      "at": "2027-01-01T22:13:21Z",
+      "http": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117918/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4371dcb9e644a53f4066646d391c556ccf1feae91956a70636225b11a308c056",
+      "bytes": 239119,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/B7-pmc-medicalclip-PMC11117918.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117918/",
+   "surfaced_by_T": [
+    {
+     "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+     "as": "PMC chip"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Anomaly detection\" (the field's article for the method; not surfaced by T)",
+   "kind": "the article's wikitext (action=raw), one request, fetched 2027-01-01",
+   "role": "B_R: the Wikipedia article of anomaly detection; it holds no account of the direction-dependence (recorded)",
+   "files": {
+    "BR-wikipedia-anomaly-detection-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-wikipedia-anomaly-detection-raw.txt",
+     "sha256": "6fb14dbe34b265b3fd307e45309c60c62a7a472d53ebf2a6e1ff3a094590338f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Anomaly_detection&action=raw",
+      "at": "2027-01-01T22:12:49Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Anomaly_detection&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "9f2e0b94b9e9c28c65271ed0a1d4a37c530bfe2828ed9678284f6d794663ba36",
+      "bytes": 48401,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-wikipedia-anomaly-detection-raw.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Anomaly_detection&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Anomaly detection asymmetry' (HTTP 404); the full-text search refused (HTTP 429)",
+   "kind": "the record of the article's absence at the name, with the search refused and not retried",
+   "role": "B_R: Wikipedia's state at the entity's name, recorded (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Anomaly_detection_asymmetry&action=raw",
+      "at": "2027-01-01T22:12:49Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Anomaly_detection_asymmetry&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e3c7b2c940efd53853f37b4ef940aed44d3dee30664c77ae55aceb70ad86d0b0",
+      "bytes": 3316,
+      "saved": null,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22anomaly+detection%22+asymmetry+autoencoder+jets&fulltext=1&ns0=1",
+      "at": "2027-01-01T22:12:49Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22anomaly+detection%22+asymmetry+autoencoder+jets&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a1ef34c7c8b5c39bf367f89f66035a01cd00a01ea9e637c4549604f3960d24ca",
+      "bytes": 3352,
+      "saved": null,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B9",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'anomaly detection' (unreachable: HTTP 429)",
+   "kind": "one request with the row's agent string; refused with HTTP 429; not retried",
+   "role": "B_R: Wikidata where reachable; not reachable on 2027-01-01, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=anomaly%20detection&language=en&format=json",
+      "at": "2027-01-01T22:12:49Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=anomaly%20detection&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "134bf063f2a0f94d3556f7094588912295a42c90234bd16cfa35443bf0409db3",
+      "bytes": 274,
+      "saved": null,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "card": "Finke, Krämer, Morandini, Mück and Oleksiyuk, \"Autoencoders for unsupervised anomaly detection in high energy physics\", JHEP 06 (2021) 161, arXiv:2104.09051 (the entity's own paper; not surfaced by T)",
+   "kind": "https://arxiv.org/abs/2104.09051, the abstract page, fetched 2027-01-01",
+   "role": "B_R: the received work in which the field states the entity (a declared extension of §3.1(a)'s 'own pages' for a received finding: the finding's own paper); never evidence of what T had",
+   "files": {
+    "BR-arxiv-finke-2104.09051.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-finke-2104.09051.txt",
+     "sha256": "716916698051f475cfa78826cb021d41f69590a81f2c7f5be3349b175d1b70e6"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://arxiv.org/abs/2104.09051",
+      "at": "2027-01-01T22:12:48Z",
+      "http": 200,
+      "final_url": "https://arxiv.org/abs/2104.09051",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e08562e2e4b1bd9a89ac2ae766fd56a08af4402138b60a4e5e19dc854d47f116",
+      "bytes": 44642,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-finke-2104.09051.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://arxiv.org/abs/2104.09051",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B11",
+   "origin": "field_work",
+   "pool": "B_R",
+   "card": "Dillon, Favaro, Plehn, Sorrenson and Krämer, \"A Normalized Autoencoder for LHC Triggers\", arXiv:2206.14225 (the field's remedy; not surfaced by T)",
+   "kind": "https://arxiv.org/abs/2206.14225, the abstract page, fetched 2027-01-01",
+   "role": "B_R: the field's own response to the entity, the normalized autoencoder; named as the field's by the archive (#1449 §2, #1454 ¶36)",
+   "files": {
+    "BR-arxiv-dillon-2206.14225.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-dillon-2206.14225.txt",
+     "sha256": "b9053ab9fc82d9dfe6240e9a2da98e7fe61d5a55a81066734ad074f538a5bf3d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://arxiv.org/abs/2206.14225",
+      "at": "2027-01-01T22:12:48Z",
+      "http": 200,
+      "final_url": "https://arxiv.org/abs/2206.14225",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "015c8cca228cd3f17bf89bcd5a8ddf1a2d3eee827bd62e669ecc9bebf6ec83b2",
+      "bytes": 40417,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-dillon-2206.14225.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://arxiv.org/abs/2206.14225",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B12",
+   "origin": "field_work",
+   "pool": "B_R",
+   "card": "CMS Collaboration, \"Wasserstein normalized autoencoder for anomaly detection\", Mach. Learn.: Sci. Technol. 7 (2026) 035030, arXiv:2510.02168 (not surfaced by T)",
+   "kind": "https://arxiv.org/abs/2510.02168, the abstract page, fetched 2027-01-01",
+   "role": "B_R: the collaboration's own remedy for the failure mode; named as the field's by the archive (#1449 §2, #1454 ¶36)",
+   "files": {
+    "BR-arxiv-cms-wnae-2510.02168.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-cms-wnae-2510.02168.txt",
+     "sha256": "494b99ad3630ca9b673f6b4299686665af0d28c28fcea15b2b8de915e0dd605e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://arxiv.org/abs/2510.02168",
+      "at": "2027-01-01T22:12:48Z",
+      "http": 200,
+      "final_url": "https://arxiv.org/abs/2510.02168",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "048300ee8ef8111f220c9cfd82262732ee42740bfd83fb545c4430148f6e7708",
+      "bytes": 43024,
+      "saved": "datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/BR-arxiv-cms-wnae-2510.02168.txt",
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://arxiv.org/abs/2510.02168",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "The core assumption of student-teacher networks is that the distance between the outputs of both networks is larger for anomalies since they are absent in training.",
+   "claim": "student-teacher anomaly detection: the output distance is larger for anomalies",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "asymmetric student-teacher networks",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-10-14; WACV 2023)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1017,
+      1181
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "However, previous methods suffer from the similarity of student and teacher architecture, such that the distance is undesirably small for anomalies.",
+   "claim": "similar student and teacher architectures make the distance too small for anomalies",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "asymmetric student-teacher networks",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-10-14; WACV 2023)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1182,
+      1330
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "the failure T composes at grain (T-4)"
+   ]
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "We train a normalizing flow for density estimation as a teacher and a conventional feed-forward network as a student to trigger large distances for anomalies",
+   "claim": "a normalizing-flow teacher with a feed-forward student",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric student-teacher networks",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-10-14; WACV 2023)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1402,
+      1559
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "Outside the training distribution the student cannot imitate this divergence due to its fundamentally different architecture.",
+   "claim": "outside the training distribution the student cannot imitate the teacher's divergence",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric student-teacher networks",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-10-14; WACV 2023)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1681,
+      1806
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "We show that our method produces state-of-the-art results on the two currently most relevant defect detection datasets MVTec AD and MVTec 3D-AD",
+   "claim": "state-of-the-art results on MVTec AD and MVTec 3D-AD",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric student-teacher networks",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-10-14; WACV 2023)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1961,
+      2104
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "we propose TeamWork, an asymmetric role-aware channel modeling framework that decouples variables into dominant and auxiliary roles according to their contributions to uncertainty reduction.",
+   "claim": "TeamWork: dominant and auxiliary variable roles in time-series anomaly detection",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "asymmetric architectures elsewhere",
+   "date": "PMLR proceedings page as fetched 2027-01-01 (ICML 2026)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      809,
+      999
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "Dominant variables drive system evolution and their deviations more strongly disrupt normal patterns, while auxiliary variables provide complementary cues.",
+   "claim": "dominant variables' deviations disrupt normal patterns more strongly",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric architectures elsewhere",
+   "date": "PMLR proceedings page as fetched 2027-01-01 (ICML 2026)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1000,
+      1155
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F8": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet",
+   "quote": "This Special Issue aims to explore the role of symmetry and asymmetry in the theory, modeling, interpretation, and application of anomaly detection methods.",
+   "claim": "a special issue on symmetry and asymmetry in anomaly detection",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "symmetry and asymmetry as topics of anomaly detection",
+   "date": "ranked snippet (T, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      69,
+      225
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet as the registry records them",
+   "marks": [
+    "a truncated snippet; the special issue's page unread"
+   ]
+  },
+  "F9": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "Our framework introduces a novel type of asymmetry between how false alarms (misclassifications of a normal instance as an anomaly) and missed anomalies (misclassifications of an anomaly as normal) are penalized",
+   "claim": "an asymmetry between the penalties of false alarms and missed anomalies",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "asymmetric error costs",
+   "date": "the researcher page as fetched 2027-01-01 (the paper of 2011-10-05)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5323,
+      5534
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F10": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "whereas each false alarm incurs a unit cost, our model assumes that a high global cost is incurred if one or more anomalies are missed.",
+   "claim": "a unit cost per false alarm; a high global cost for any missed anomaly",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric error costs",
+   "date": "the researcher page as fetched 2027-01-01 (the paper of 2011-10-05)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5536,
+      5671
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F11": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "We propose what appears to be the first anomaly detection framework that learns from positive examples only",
+   "claim": "learning from positive examples only",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "asymmetric error costs",
+   "date": "the researcher page as fetched 2027-01-01 (the paper of 2011-10-05)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5102,
+      5209
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F12": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "is generally understood to be the identification of rare items, events or observations which deviate significantly from the majority of the data and do not conform to a well defined notion of normal behavior.",
+   "claim": "anomaly detection: identifying rare items that deviate from the majority and from a notion of normal behavior",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "anomaly detection as the field defines it",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      240,
+      448
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F13": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede (categories)",
+   "quote": "However, this approach is rarely used in anomaly detection due to the general unavailability of labelled data and the inherent unbalanced nature of the classes.",
+   "claim": "supervised detection rarely used: labels unavailable, classes unbalanced",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "anomaly detection as the field defines it",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2055,
+      2215
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F14": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede (categories)",
+   "quote": "techniques assume the data is unlabelled and are by far the most commonly used due to their wider and relevant application.",
+   "claim": "unsupervised detection assumes unlabelled data and is the most common",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "anomaly detection as the field defines it",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2631,
+      2754
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F15": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Related terms",
+   "quote": "Novelty detection is consequently often formulated as a form of [[one-class classification]].",
+   "claim": "novelty detection as one-class classification",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "anomaly detection as the field defines it",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      7911,
+      8004
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F16": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Anomaly detection finds application in many domains including [[Computer security|cybersecurity]], [[medicine]], [[machine vision]], [[statistics]], [[neuroscience]]",
+   "claim": "applications across cybersecurity, medicine, machine vision, statistics, neuroscience",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "anomaly detection as the field defines it",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1036,
+      1201
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F17": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "Hence, they have been introduced in high energy physics as a promising tool for model-independent new physics searches.",
+   "claim": "autoencoders introduced in high-energy physics for model-independent searches",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      722,
+      841
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F18": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "As a particle physics benchmark scenario, we study the tagging of top jet images in a background of QCD jet images.",
+   "claim": "the benchmark: top jet images against a QCD jet background",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1002,
+      1117
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F19": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "we show that the standard autoencoder setup cannot be considered as a model-independent anomaly tagger by inverting the task: due to the sparsity and the specific structure of the jet images, the autoencoder fails to tag QCD jets if it is trained on top jets even in a semi-supervised setup.",
+   "claim": "the inverted task: trained on top jets, the autoencoder fails to tag QCD jets; not a model-independent tagger",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1182,
+      1473
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F20": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "Since the same autoencoder architecture can be a good tagger for a specific example of an anomaly and a bad tagger for a different example, we suggest improved performance measures for the task of model-independent anomaly detection.",
+   "claim": "one architecture good for one anomaly and bad for another; improved performance measures proposed",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1474,
+      1707
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F21": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "We also improve the capability of the autoencoder to learn non-trivial features of the jet images, such that it is able to achieve both top jet tagging and the inverse task of QCD jet tagging with the same setup.",
+   "claim": "an improved autoencoder achieves both directions with one setup",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1708,
+      1920
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F22": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "However, we want to stress that a truly model-independent and powerful autoencoder-based unsupervised jet tagger still needs to be developed.",
+   "claim": "the paper's own limit: a truly model-independent autoencoder tagger still to be developed",
+   "modality": "self-description",
+   "kind": "falsification",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1921,
+      2062
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F23": {
+   "source": "B10",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Journal reference",
+   "quote": "JHEP 06 (2021) 161",
+   "claim": "published JHEP 06 (2021) 161",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Finke reversal",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2021-04-19; JHEP 06 (2021) 161)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2457,
+      2475
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F24": {
+   "source": "B11",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "The key challenge is that out-of-distribution anomaly searches based on the compressibility of features do not apply to the LHC, while existing density-based searches lack performance.",
+   "claim": "compressibility-based searches do not apply at the LHC; density-based searches lack performance",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-06-28, v3 2023-06-22)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1004,
+      1188
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F25": {
+   "source": "B11",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "We present the first autoencoder which identifies anomalous jets symmetrically in the directions of higher and lower complexity.",
+   "claim": "the first autoencoder symmetric in the directions of higher and lower complexity",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-06-28, v3 2023-06-22)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1189,
+      1317
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F26": {
+   "source": "B11",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "The normalized autoencoder combines a standard bottleneck architecture with a well-defined probabilistic description.",
+   "claim": "the NAE: a bottleneck architecture with a probabilistic description",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-06-28, v3 2023-06-22)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1318,
+      1435
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F27": {
+   "source": "B11",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "It works better than all available autoencoders for top vs QCD jets and reliably identifies different dark-jet signals.",
+   "claim": "better than available autoencoders on top vs QCD; dark-jet signals identified",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2022-06-28, v3 2023-06-22)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1436,
+      1555
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F28": {
+   "source": "B12",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "The Wasserstein normalized autoencoder (WNAE) is a normalized probabilistic model that minimizes the Wasserstein distance between the learned probability distribution--a Boltzmann distribution where the energy is the reconstruction error of the autoencoder--and the distribution of the training data.",
+   "claim": "the WNAE: a normalized model minimizing a Wasserstein distance; energy the reconstruction error",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Wasserstein normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2025-10-02, v2 2026-05-28)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      594,
+      894
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F29": {
+   "source": "B12",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "recovers strong classification performance for a wide range of signals against the selected background process, for which a standard autoencoder fails because of outlier reconstruction.",
+   "claim": "strong performance where a standard autoencoder fails by outlier reconstruction",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Wasserstein normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2025-10-02, v2 2026-05-28)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1405,
+      1590
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F30": {
+   "source": "B12",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Abstract",
+   "quote": "The WNAE directly tackles the problem of outlier reconstruction, a common failure mode of autoencoders in anomaly detection tasks.",
+   "claim": "outlier reconstruction: a common failure mode of autoencoders",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Wasserstein normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2025-10-02, v2 2026-05-28)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1707,
+      1837
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  },
+  "F31": {
+   "source": "B12",
+   "origin": "field_work",
+   "pool": "B_R",
+   "locus": "Journal reference",
+   "quote": "Mach. Learn.: Sci. Technol. 7 (2026) 035030",
+   "claim": "published in Machine Learning: Science and Technology 7 (2026)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Wasserstein normalized autoencoder",
+   "date": "arXiv abstract page as fetched 2027-01-01 (submitted 2025-10-02, v2 2026-05-28)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2359,
+      2402
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/anomaly-detection-asymmetry-20270101/sources/ (whitespace-normalised)"
+  }
+ },
+ "field_sources": {
+  "B1": "arXiv — Rudolph, Wehrbein, Rosenhahn and Wandt, \"Asymmetric Student-Teacher Networks for Industrial Anomaly Detection\" (T's arXiv chips, three; named in T's body)",
+  "B2": "OpenReview — \"TeamWork: Multivariate Time Series Anomaly Detection via Asymmetric Role …\" (T's OpenReview chip +3; ranked result 5)",
+  "B3": "MDPI — \"Symmetry and Asymmetry in Anomaly Detection: Topics and Applications\" (T's MDPI chips, two; ranked result 3)",
+  "B4": "Stack Exchange (T's chip +1, following 'One-class modeling')",
+  "B5": "Ben-Gurion University — Kontorovich, Hendler and Menahem, \"Metric anomaly detection via asymmetric risk minimization\" (2011) (T's chip +1; ranked result 4)",
+  "B6": "PMC Home (.gov) (T's chip +1, following the opening sentence of sense 3, bilateral symmetry as a biomarker)",
+  "B7": "Wikipedia — \"Anomaly detection\" (the field's article for the method; not surfaced by T)",
+  "B8": "Wikipedia — no article 'Anomaly detection asymmetry' (HTTP 404); the full-text search refused (HTTP 429)",
+  "B9": "Wikidata — search for 'anomaly detection' (unreachable: HTTP 429)",
+  "B10": "Finke, Krämer, Morandini, Mück and Oleksiyuk, \"Autoencoders for unsupervised anomaly detection in high energy physics\", JHEP 06 (2021) 161, arXiv:2104.09051 (the entity's own paper; not surfaced by T)",
+  "B11": "Dillon, Favaro, Plehn, Sorrenson and Krämer, \"A Normalized Autoencoder for LHC Triggers\", arXiv:2206.14225 (the field's remedy; not surfaced by T)",
+  "B12": "CMS Collaboration, \"Wasserstein normalized autoencoder for anomaly detection\", Mach. Learn.: Sci. Technol. 7 (2026) 035030, arXiv:2510.02168 (not surfaced by T)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_R": [
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "id": "O1",
+   "n": "T·1",
+   "transcript": "T",
+   "position": 1,
+   "site": "ScienceDirect.com",
+   "title": "Unsupervised industry anomaly detection via asymmetric reverse distillation",
+   "snippet": "by X Sun · 2024 · Cited by 2 — Surface anomaly detection involves identifying atypical areas, such as scratches and blemishes, that deviate from regular patterns within an image. These ...",
+   "is": "a ranked page on an asymmetric architecture, error cost or medical method, or on anomaly detection in general; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2",
+   "n": "T·2",
+   "transcript": "T",
+   "position": 2,
+   "site": "PMC Home (.gov)",
+   "title": "MedicalCLIP: Anomaly-Detection Domain Generalization with Asymmetric ... - PMC",
+   "snippet": "by L Hua · 2024 · Cited by 19 — In the field of anomaly detection, the problem of domain generalization focuses on detecting and locating anomalies within normal images and ...",
+   "is": "a ranked page on an asymmetric architecture, error cost or medical method, or on anomaly detection in general; not the entity",
+   "archive_or_own_site": false,
+   "fetched": "fetched to test the PMC chip's identification (not confirmed; see B6)"
+  },
+  {
+   "id": "O3",
+   "n": "T·3",
+   "transcript": "T",
+   "position": 3,
+   "site": "MDPI",
+   "title": "Symmetry and Asymmetry in Anomaly Detection: Topics and Applications",
+   "snippet": "This Special Issue aims to explore the role of symmetry and asymmetry in the theory, modeling, interpretation, and application of anomaly detection methods. We ...",
+   "is": "the page of B3's chip site (identified)",
+   "archive_or_own_site": false,
+   "fetched": "URL not found; snippet stands"
+  },
+  {
+   "id": "O4",
+   "n": "T·4",
+   "transcript": "T",
+   "position": 4,
+   "site": "אוניברסיטת בן-גוריון",
+   "title": "Metric anomaly detection via asymmetric risk minimization",
+   "snippet": "Oct 5, 2011 — We propose what appears to be the first anomaly detection framework that learns from positive examples only and is sensitive to substantial ...",
+   "is": "the page of B5's chip site (identified)",
+   "archive_or_own_site": false,
+   "fetched": "fetched as B5"
+  },
+  {
+   "id": "O5",
+   "n": "T·5",
+   "transcript": "T",
+   "position": 5,
+   "site": "OpenReview",
+   "title": "TeamWork: Multivariate Time Series Anomaly Detection via Asymmetric Role ...",
+   "snippet": "Multivariate time series anomaly detection remains challenging as it requires the joint modeling of variable relationships and temporal dependencies.",
+   "is": "the page of B2's chip site (identified)",
+   "archive_or_own_site": false,
+   "fetched": "the paper fetched at its proceedings page as B2"
+  },
+  {
+   "id": "O6",
+   "n": "T·6",
+   "transcript": "T",
+   "position": 6,
+   "site": "MathWorks",
+   "title": "What Is Anomaly Detection - MATLAB & Simulink",
+   "snippet": "Anomaly detection is the process of identifying events or patterns in data that deviate from expected behavior. Anomalies often indicate important behavior, ...",
+   "is": "a ranked page on an asymmetric architecture, error cost or medical method, or on anomaly detection in general; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O7",
+   "n": "T·7",
+   "transcript": "T",
+   "position": 7,
+   "site": "IEEE Xplore",
+   "title": "Tri-Level Asymmetric Decoupling for Zero-Shot Multimodal Industrial Anomaly ...",
+   "snippet": "by S Gao · 2026 — Industrial anomaly detection is a core focus in the instru- mentation and measurement community, prioritizing reliable localization and sensing robustness for ...",
+   "is": "a ranked page on an asymmetric architecture, error cost or medical method, or on anomaly detection in general; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O8",
+   "n": "T·8",
+   "transcript": "T",
+   "position": 8,
+   "site": "Macquarie University",
+   "title": "Hierarchical asymmetric student-teacher framework for 3D point cloud anomaly ...",
+   "snippet": "by C Tian · 2025 · Cited by 2 — 3D data can detect anomalies, such as surface depressions and bumps, which cannot be identified by 2D images from multiple angles. For this, we propose an ... Scholarly articles for anomaly-detection asymmetry",
+   "is": "a ranked page on an asymmetric architecture, error cost or medical method, or on anomaly detection in general; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ],
+ "ranked_extra": {
+  "image_strip": [
+   "Symmetry and Asymmetry in Anomaly Detection: Topics and ... (MDPI)",
+   "Enhancing Multimodal Anomaly Detection via Asymmetric Dual ... (Springer Nature, three)"
+  ],
+  "scholarly_strip": [
+   "… -teacher networks for industrial anomaly detection · Rudolph · Cited by 500",
+   "… pyramid matching for industrial anomaly detection · Zhu · Cited by 36"
+  ],
+  "people_also_ask": [
+   "What are the three types of anomaly detection?",
+   "Why would there be an anomalous result?",
+   "What does it mean when something is \"anomaly detected\"?",
+   "What are the three types of anomalies?"
+  ]
+ },
+ "registry_organic_results": [
+  {
+   "site": "ScienceDirect.com",
+   "url": "https://www.sciencedirect.com",
+   "title": "Unsupervised industry anomaly detection via asymmetric reverse distillation",
+   "snip": "by X Sun · 2024 · Cited by 2 — Surface anomaly detection involves identifying atypical areas, such as scratches and blemishes, that deviate from regular patterns within an image. These ...",
+   "rel": "external",
+   "note": null,
+   "n": 1
+  },
+  {
+   "site": "PMC Home (.gov)",
+   "url": "https://pmc.ncbi.nlm.nih.gov",
+   "title": "MedicalCLIP: Anomaly-Detection Domain Generalization with Asymmetric ... - PMC",
+   "snip": "by L Hua · 2024 · Cited by 19 — In the field of anomaly detection, the problem of domain generalization focuses on detecting and locating anomalies within normal images and ...",
+   "rel": "external",
+   "note": null,
+   "n": 2
+  },
+  {
+   "site": "MDPI",
+   "url": "https://www.mdpi.com",
+   "title": "Symmetry and Asymmetry in Anomaly Detection: Topics and Applications",
+   "snip": "This Special Issue aims to explore the role of symmetry and asymmetry in the theory, modeling, interpretation, and application of anomaly detection methods. We ...",
+   "rel": "external",
+   "note": null,
+   "n": 3
+  },
+  {
+   "site": "אוניברסיטת בן-גוריון",
+   "url": "https://www.bgu.ac.il",
+   "title": "Metric anomaly detection via asymmetric risk minimization",
+   "snip": "Oct 5, 2011 — We propose what appears to be the first anomaly detection framework that learns from positive examples only and is sensitive to substantial ...",
+   "rel": "external",
+   "note": null,
+   "n": 4
+  },
+  {
+   "site": "OpenReview",
+   "url": "https://openreview.net",
+   "title": "TeamWork: Multivariate Time Series Anomaly Detection via Asymmetric Role ...",
+   "snip": "Multivariate time series anomaly detection remains challenging as it requires the joint modeling of variable relationships and temporal dependencies.",
+   "rel": "external",
+   "note": null,
+   "n": 5
+  },
+  {
+   "site": "MathWorks",
+   "url": "https://la.mathworks.com",
+   "title": "What Is Anomaly Detection - MATLAB & Simulink",
+   "snip": "Anomaly detection is the process of identifying events or patterns in data that deviate from expected behavior. Anomalies often indicate important behavior, ...",
+   "rel": "external",
+   "note": null,
+   "n": 6
+  },
+  {
+   "site": "IEEE Xplore",
+   "url": "https://ieeexplore.ieee.org",
+   "title": "Tri-Level Asymmetric Decoupling for Zero-Shot Multimodal Industrial Anomaly ...",
+   "snip": "by S Gao · 2026 — Industrial anomaly detection is a core focus in the instru- mentation and measurement community, prioritizing reliable localization and sensing robustness for ...",
+   "rel": "external",
+   "note": null,
+   "n": 7
+  },
+  {
+   "site": "Macquarie University",
+   "url": "https://researchers.mq.edu.au",
+   "title": "Hierarchical asymmetric student-teacher framework for 3D point cloud anomaly ...",
+   "snip": "by C Tian · 2025 · Cited by 2 — 3D data can detect anomalies, such as surface depressions and bumps, which cannot be identified by 2D images from multiple angles. For this, we propose an ... Scholarly articles for anomaly-detection asymmetry",
+   "rel": "external",
+   "note": null,
+   "n": 8
+  }
+ ]
+}

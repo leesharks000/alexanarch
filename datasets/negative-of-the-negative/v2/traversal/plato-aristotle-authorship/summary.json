@@ -1,0 +1,759 @@
+{
+ "row": "plato-aristotle-authorship",
+ "address": "Plato–Aristotle authorship",
+ "entity": "Plato and Aristotle as authors: the authorship of the corpora received under the names Plato and Aristotle, and the relation between them (the v1 row plato-aristotle-authorship, seated 2026-09-14: 'The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's \"Socrates made beautiful and new\" (314c) is an edition of a received character'; source_deposit #1579; defining_text_locus 'Beautiful and New; Socrates as Orthonym; Many and One')",
+ "procedure": "EA-NEGONT-02 v0.7 §3.4 (D/R/O), working; not frozen",
+ "config": {
+  "row": "plato-aristotle-authorship",
+  "address": "Plato–Aristotle authorship",
+  "entity": "Plato and Aristotle as authors: the authorship of the corpora received under the names Plato and Aristotle, and the relation between them (the v1 row plato-aristotle-authorship, seated 2026-09-14: 'The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's \"Socrates made beautiful and new\" (314c) is an edition of a received character'; source_deposit #1579; defining_text_locus 'Beautiful and New; Socrates as Orthonym; Many and One')",
+  "row_type": "C (a received locus: the authorship of two corpora, on which the archive bears; panel type C, v1 concept_type C)",
+  "aliases": [
+   {
+    "pattern": "\\bPlato[–-]Aristotle\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bPlato and Aristotle\\b[^.]{0,80}\\b(?:author|authors|authorship|maker|makers|corpus|corpora|partition|configuration|heteronym)",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bSocratic[–-]Platonic[–-]Aristotelian\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\borthonym\\b[^.]{0,80}\\b(?:Socrates|Plato|Aristotle)\\b|\\b(?:Socrates|Plato|Aristotle)\\b[^.]{0,80}\\borthonym\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\b(?:survival|systematizing)-heteronym\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bMany and One\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\b(?:two|one) (?:embodied )?makers?\\b[^.]{0,80}\\b(?:Plato|Aristotle|corpus|corpora)\\b|\\b(?:Plato|Aristotle|corpus|corpora)\\b[^.]{0,80}\\b(?:two|one) (?:embodied )?makers?\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bmany-(?:maker|author)\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bΣωκράτους ἐστὶν καλοῦ καὶ νέου\\b|\\bbeautiful and (?:new|young)\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bEp(?:istle|\\.)? ?II\\b[^.]{0,20}314c|\\bSecond Letter\\b[^.]{0,80}\\bSocrates\\b",
+    "flags": ""
+   }
+  ],
+  "classes": [],
+  "classes_note": "No O-class. T composes the entity as a class of authenticity problems (spuria, dubia, the Letters; lecture notes, doublets, pseudo-Aristotle; stylometry, anachronism, testimony); the archive's categories applied to those classes are found through the aliases above where the sentence names Plato and Aristotle (D, R). The Aristotle–Theophrastus seam (its own row, /non/aristotle-theophrastus-seam/), the Socratic problem (/non/the-socratic-problem/) and Theophrastus (/non/theophrastus/) are neighbour entities; candidates about them are read and referred.",
+  "exclude_deposits": [],
+  "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01, T = plato-aristotle-authorship-bare-aio-20270101 (OBS-aeb165b3d096, ADDR-b8e5a402ac3e), address 'Plato–Aristotle authorship', Google AI Overview, signed out, incognito. Second pass: one citation hop forward and back from the fourteen deposits ledgered by reading (hop_from).",
+  "hop_from": [
+   123,
+   136,
+   167,
+   1572,
+   1576,
+   1579,
+   1590,
+   1658,
+   1733,
+   1734,
+   1754,
+   1767,
+   1806,
+   1834
+  ]
+ },
+ "texts_scanned": 1891,
+ "counts": {
+  "D_sentences": 604,
+  "D_deposits": 116,
+  "R_sentences": 169,
+  "R_deposits": 74,
+  "O_direct": 414,
+  "O_class": 0,
+  "O_deposits": 109,
+  "H_candidates": 225
+ },
+ "per_deposit": {
+  "D": {
+   "122": 6,
+   "123": 33,
+   "126": 2,
+   "136": 13,
+   "152": 5,
+   "153": 1,
+   "162": 1,
+   "163": 1,
+   "164": 5,
+   "165": 5,
+   "166": 2,
+   "167": 34,
+   "168": 3,
+   "170": 3,
+   "184": 1,
+   "203": 3,
+   "402": 2,
+   "752": 12,
+   "753": 1,
+   "754": 4,
+   "764": 2,
+   "785": 4,
+   "786": 1,
+   "792": 1,
+   "794": 2,
+   "824": 1,
+   "825": 3,
+   "832": 1,
+   "833": 3,
+   "859": 1,
+   "870": 1,
+   "1202": 1,
+   "1208": 1,
+   "1211": 1,
+   "1213": 3,
+   "1216": 1,
+   "1217": 1,
+   "1218": 1,
+   "1226": 3,
+   "1261": 13,
+   "1396": 3,
+   "1397": 1,
+   "1400": 1,
+   "1401": 3,
+   "1443": 1,
+   "1444": 1,
+   "1457": 1,
+   "1460": 3,
+   "1562": 1,
+   "1564": 1,
+   "1569": 25,
+   "1570": 11,
+   "1571": 15,
+   "1574": 5,
+   "1575": 19,
+   "1576": 11,
+   "1579": 12,
+   "1583": 2,
+   "1584": 1,
+   "1585": 3,
+   "1587": 1,
+   "1588": 2,
+   "1589": 3,
+   "1590": 1,
+   "1594": 5,
+   "1603": 1,
+   "1605": 5,
+   "1658": 3,
+   "1679": 1,
+   "1680": 1,
+   "1684": 13,
+   "1687": 1,
+   "1709": 2,
+   "1711": 2,
+   "1726": 1,
+   "1731": 11,
+   "1732": 12,
+   "1733": 14,
+   "1734": 8,
+   "1741": 1,
+   "1750": 4,
+   "1752": 1,
+   "1753": 9,
+   "1754": 38,
+   "1755": 2,
+   "1756": 3,
+   "1757": 24,
+   "1762": 7,
+   "1764": 2,
+   "1765": 3,
+   "1766": 7,
+   "1767": 8,
+   "1768": 1,
+   "1769": 2,
+   "1771": 2,
+   "1772": 5,
+   "1773": 12,
+   "1783": 3,
+   "1790": 7,
+   "1791": 11,
+   "1793": 2,
+   "1794": 3,
+   "1796": 4,
+   "1797": 6,
+   "1798": 6,
+   "1799": 1,
+   "1800": 5,
+   "1802": 2,
+   "1806": 6,
+   "1807": 4,
+   "1810": 3,
+   "1815": 9,
+   "1829": 3,
+   "1832": 1,
+   "1834": 5,
+   "1862": 3
+  },
+  "R": {
+   "122": 4,
+   "123": 11,
+   "136": 4,
+   "152": 2,
+   "162": 1,
+   "165": 3,
+   "166": 1,
+   "167": 11,
+   "168": 2,
+   "170": 1,
+   "184": 1,
+   "203": 1,
+   "752": 3,
+   "785": 2,
+   "786": 1,
+   "792": 1,
+   "824": 1,
+   "859": 1,
+   "1202": 1,
+   "1208": 1,
+   "1213": 1,
+   "1218": 1,
+   "1226": 1,
+   "1261": 4,
+   "1443": 1,
+   "1444": 1,
+   "1457": 1,
+   "1460": 2,
+   "1569": 1,
+   "1570": 1,
+   "1571": 2,
+   "1574": 1,
+   "1575": 2,
+   "1576": 1,
+   "1579": 2,
+   "1587": 1,
+   "1588": 1,
+   "1603": 1,
+   "1658": 2,
+   "1684": 7,
+   "1709": 2,
+   "1711": 2,
+   "1731": 2,
+   "1732": 2,
+   "1733": 2,
+   "1734": 4,
+   "1750": 2,
+   "1753": 1,
+   "1754": 14,
+   "1755": 2,
+   "1756": 2,
+   "1757": 9,
+   "1762": 6,
+   "1765": 1,
+   "1766": 1,
+   "1767": 2,
+   "1768": 1,
+   "1769": 1,
+   "1771": 1,
+   "1772": 1,
+   "1773": 3,
+   "1790": 3,
+   "1791": 3,
+   "1793": 1,
+   "1794": 1,
+   "1796": 1,
+   "1797": 1,
+   "1798": 1,
+   "1799": 1,
+   "1800": 3,
+   "1806": 1,
+   "1807": 1,
+   "1810": 1,
+   "1834": 3
+  },
+  "O": {
+   "122": 6,
+   "123": 12,
+   "126": 2,
+   "136": 8,
+   "152": 5,
+   "153": 1,
+   "162": 1,
+   "163": 1,
+   "164": 4,
+   "165": 5,
+   "166": 2,
+   "167": 23,
+   "168": 3,
+   "170": 3,
+   "184": 1,
+   "203": 3,
+   "402": 2,
+   "752": 11,
+   "753": 1,
+   "754": 4,
+   "764": 2,
+   "785": 4,
+   "786": 1,
+   "792": 1,
+   "824": 1,
+   "825": 3,
+   "832": 1,
+   "833": 2,
+   "859": 1,
+   "870": 1,
+   "1202": 1,
+   "1208": 1,
+   "1211": 1,
+   "1213": 3,
+   "1216": 1,
+   "1217": 1,
+   "1218": 1,
+   "1226": 3,
+   "1261": 8,
+   "1396": 3,
+   "1397": 1,
+   "1400": 1,
+   "1401": 3,
+   "1443": 1,
+   "1444": 1,
+   "1457": 1,
+   "1460": 1,
+   "1564": 1,
+   "1569": 7,
+   "1570": 2,
+   "1571": 3,
+   "1574": 2,
+   "1575": 5,
+   "1576": 2,
+   "1579": 6,
+   "1583": 2,
+   "1585": 3,
+   "1587": 1,
+   "1588": 2,
+   "1589": 3,
+   "1594": 5,
+   "1603": 1,
+   "1605": 5,
+   "1658": 2,
+   "1679": 1,
+   "1680": 1,
+   "1684": 6,
+   "1687": 1,
+   "1709": 1,
+   "1711": 1,
+   "1731": 11,
+   "1732": 12,
+   "1733": 6,
+   "1734": 7,
+   "1741": 1,
+   "1750": 4,
+   "1752": 1,
+   "1753": 7,
+   "1754": 29,
+   "1755": 2,
+   "1756": 3,
+   "1757": 20,
+   "1762": 4,
+   "1764": 2,
+   "1765": 3,
+   "1766": 6,
+   "1767": 5,
+   "1768": 1,
+   "1769": 2,
+   "1771": 2,
+   "1772": 4,
+   "1773": 9,
+   "1783": 3,
+   "1790": 5,
+   "1791": 9,
+   "1793": 2,
+   "1794": 3,
+   "1796": 4,
+   "1797": 5,
+   "1798": 5,
+   "1799": 1,
+   "1800": 1,
+   "1802": 2,
+   "1806": 3,
+   "1807": 2,
+   "1815": 8,
+   "1829": 3,
+   "1834": 4,
+   "1862": 3
+  }
+ },
+ "registry_entity_triples": [
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "is_type",
+    "object": "Provenance document",
+    "type": "classification",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "belongs_to_family",
+    "object": "GOVERNANCE",
+    "type": "classification",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "institution",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "engages",
+    "object": "Heteronymic Authorship",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 123,
+   "triple": {
+    "subject": "Socrates as Orthonym The Heteronymic Configuration",
+    "predicate": "engages",
+    "object": "SPXI Protocol",
+    "type": "concept",
+    "evidence_status": "inferred"
+   }
+  },
+  {
+   "dep": 164,
+   "triple": {
+    "subject": "Socrates as Orthonym",
+    "predicate": "minted_in",
+    "object": "Capture and Excision: Five Observations on Composition-Layer",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "*The Heteronymic Configuration of Western Philosophy's Founding Figure.* DOI [10.5281/zenodo.2035701"
+   }
+  },
+  {
+   "dep": 164,
+   "triple": {
+    "subject": "The Orthonym (Socrates)",
+    "predicate": "minted_in",
+    "object": "Capture and Excision: Five Observations on Composition-Layer",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The core figure who bears the project's founding gesture—the willing death for logos (reason/truth)—"
+   }
+  },
+  {
+   "dep": 1570,
+   "triple": {
+    "subject": "DISCOVERY reading",
+    "predicate": "minted_in",
+    "object": "The Measurement Register: Every Number Produced by the Authorship Investigation, With Its Refutation",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "The interpretation of the Plato–Aristotle relationship in which an earlier position performs an operation without understanding its range, and a later position discovers what the operation is — requiring no plan, prescience, or concealed confession."
+   }
+  },
+  {
+   "dep": 1570,
+   "triple": {
+    "subject": "encoding reading",
+    "predicate": "minted_in",
+    "object": "The Measurement Register: Every Number Produced by the Authorship Investigation, With Its Refutation",
+    "type": "concept",
+    "evidence_status": "observed",
+    "note": "A superseded interpretive frame for the Plato–Aristotle relationship, contrasted with the DISCOVERY reading, which posited intentional concealment or encoding."
+   }
+  },
+  {
+   "dep": 1575,
+   "triple": {
+    "subject": "Many and One — the reading copy (EA-MANY-AND-ONE-COMPLETE v2.5.1, the machine)",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1575,
+   "triple": {
+    "subject": "Many and One — the reading copy (EA-MANY-AND-ONE-COMPLETE v2.5.1, the machine)",
+    "predicate": "is_type",
+    "object": "Theoretical paper; reading copy with apparatus (research machine)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1575,
+   "triple": {
+    "subject": "Many and One — the reading copy (EA-MANY-AND-ONE-COMPLETE v2.5.1, the machine)",
+    "predicate": "belongs_to_family",
+    "object": "GENERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1575,
+   "triple": {
+    "subject": "Many and One — the reading copy (EA-MANY-AND-ONE-COMPLETE v2.5.1, the machine)",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1576,
+   "triple": {
+    "subject": "Many and One: Division, Unity, and the Boundaries of a Corpus in Plato and Aristotle (MANY-AND-ONE-A",
+    "predicate": "created_by",
+    "object": "Lee Sharks",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1576,
+   "triple": {
+    "subject": "Many and One: Division, Unity, and the Boundaries of a Corpus in Plato and Aristotle (MANY-AND-ONE-A",
+    "predicate": "is_type",
+    "object": "Theoretical paper; journal article as submitted",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1576,
+   "triple": {
+    "subject": "Many and One: Division, Unity, and the Boundaries of a Corpus in Plato and Aristotle (MANY-AND-ONE-A",
+    "predicate": "belongs_to_family",
+    "object": "GENERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1576,
+   "triple": {
+    "subject": "Many and One: Division, Unity, and the Boundaries of a Corpus in Plato and Aristotle (MANY-AND-ONE-A",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1579,
+   "triple": {
+    "subject": "Beautiful and New: The Second Letter's Socrates and the Editing of a Received Character (v0.2)",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1579,
+   "triple": {
+    "subject": "Beautiful and New: The Second Letter's Socrates and the Editing of a Received Character (v0.2)",
+    "predicate": "is_type",
+    "object": "Theoretical paper",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1579,
+   "triple": {
+    "subject": "Beautiful and New: The Second Letter's Socrates and the Editing of a Received Character (v0.2)",
+    "predicate": "belongs_to_family",
+    "object": "GENERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1579,
+   "triple": {
+    "subject": "Beautiful and New: The Second Letter's Socrates and the Editing of a Received Character (v0.2)",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1733,
+   "triple": {
+    "subject": "Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEG",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1733,
+   "triple": {
+    "subject": "Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEG",
+    "predicate": "is_type",
+    "object": "Theoretical paper; reception history with a locus table and SPXI packet",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1733,
+   "triple": {
+    "subject": "Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEG",
+    "predicate": "belongs_to_family",
+    "object": "GENERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1733,
+   "triple": {
+    "subject": "Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEG",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1753,
+   "triple": {
+    "subject": "The Framework Holographic Kernel: A Specification, with Its First Instance, Socrates as Orthonym (EA",
+    "predicate": "created_by",
+    "object": "Kuro, Sen; Fraction, Rex",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1753,
+   "triple": {
+    "subject": "The Framework Holographic Kernel: A Specification, with Its First Instance, Socrates as Orthonym (EA",
+    "predicate": "is_type",
+    "object": "Specification",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1753,
+   "triple": {
+    "subject": "The Framework Holographic Kernel: A Specification, with Its First Instance, Socrates as Orthonym (EA",
+    "predicate": "belongs_to_family",
+    "object": "OPERATIVE",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1753,
+   "triple": {
+    "subject": "The Framework Holographic Kernel: A Specification, with Its First Instance, Socrates as Orthonym (EA",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1754,
+   "triple": {
+    "subject": "Socrates as Orthonym — The Framework Hologram: the Map and the Holographic Kernel (EA-HK-ORTHONYM-01",
+    "predicate": "created_by",
+    "object": "Sharks, Lee",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1754,
+   "triple": {
+    "subject": "Socrates as Orthonym — The Framework Hologram: the Map and the Holographic Kernel (EA-HK-ORTHONYM-01",
+    "predicate": "is_type",
+    "object": "Metadata packet; framework hologram: the framework map (MPAI v2.0, #1677) with its holographic kernel (EA-HK-FRAME-01, #1753)",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1754,
+   "triple": {
+    "subject": "Socrates as Orthonym — The Framework Hologram: the Map and the Holographic Kernel (EA-HK-ORTHONYM-01",
+    "predicate": "belongs_to_family",
+    "object": "MPAI",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1754,
+   "triple": {
+    "subject": "Socrates as Orthonym — The Framework Hologram: the Map and the Holographic Kernel (EA-HK-ORTHONYM-01",
+    "predicate": "is_part_of",
+    "object": "Crimson Hexagonal Archive",
+    "type": "work",
+    "evidence_status": "observed"
+   }
+  },
+  {
+   "dep": 1754,
+   "triple": {
+    "subject": "Socrates as Orthonym — The Framework Hologram: the Map and the Holographic Kernel (EA-HK-ORTHONYM-01",
+    "predicate": "references",
+    "object": "Lee Sharks",
+    "type": "heteronym",
+    "evidence_status": "observed"
+   }
+  }
+ ],
+ "integrity_S5": [],
+ "sha256": {
+  "candidates-D.jsonl": "b39441553c5aaa44da18d6ee67018e17609337f2aae425928224f5c24195ab01",
+  "candidates-R.jsonl": "8dcc48c7f4d6169e441cc5ed690f4fff19894a49c630d269421231f896c4ebf8",
+  "candidates-O.jsonl": "300a579707f5195aad661bc8b138dd609db95893bee6ebf5d74dfce21e365fa2",
+  "candidates-H.jsonl": "c0b4f8978551410de71c078ed8245d56979a2276c263304d1bc8ee1a3dffeb49"
+ },
+ "category_vocabulary": {
+  "defines_concepts_and_lexical_mints": 11151
+ },
+ "note": "Candidates by string only. Admission by reading, recorded in the row's reading file; nothing here is admitted."
+}

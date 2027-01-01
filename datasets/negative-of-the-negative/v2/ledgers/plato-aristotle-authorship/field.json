@@ -1,0 +1,2053 @@
+{
+ "row": "plato-aristotle-authorship",
+ "address": "Plato–Aristotle authorship",
+ "addresses": [
+  "Plato–Aristotle authorship"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's eight chips over five sites, site labels only (B1 SEP 'Plato' and B2 SEP 'The Textual Transmission of the Aristotelian Corpus', identified by the sentences the SEP chips stand beside; B3 Philosophy Stack Exchange 'Did Aristotle write his works?', found through the Stack Exchange API, page refused 403, its ranked snippet stands; B4 TheCollector; B5 Aeon; B6 Wikipedia 'Works of Aristotle'). B_R: Wikipedia's absence at the name with its search (B7), 'Pseudo-Plato' (a redirect; its target refused, B8), 'Pseudo-Aristotle' (B9), 'Epistles (Plato)' (B10), Wikidata refused (B11). B_O: the nine ranked results beneath T as the page shows them; none is the archive's or an own site of the entity.",
+ "lineage_note": "Lineages (§3.6): the voice of the dialogues; the Letters; the Second Letter's sentence; the Platonic spuria and dubia; stylometry and the order of the works; Aristotle as witness to Plato; the Aristotelian corpus; the treatises as school texts; Aristotle's lost dialogues; the transmission; doublets and editorial compilation; the consensus and its burden; pseudo-Aristotle; Wikipedia at the name.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stanford Encyclopedia of Philosophy — \"Plato\" (T chip 1; the SEP chips carry the site label only)",
+   "kind": "the entry found by the site and the sentences the first SEP chip stands beside (the Platonic tiers); fetched 2027-01-01",
+   "role": "card (SEP chip, site label only; entry identified by the Platonic sentences it stands beside, not by the chip)",
+   "files": {
+    "B1-sep-plato.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B1-sep-plato.txt",
+     "sha256": "dbcdabddb1401b037b2dd3b35932fd0d99be18502de480a8c6b19f8130607441"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the site and the words of the sentences the chip stands beside, 2027-01-01",
+      "result": "the page found; fetched as below"
+     },
+     {
+      "url": "https://plato.stanford.edu/entries/plato/",
+      "at": "2027-01-01T22:12:44Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/plato/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0239e463ade775946668160f08ae241d8d62f3cd1abb455969c0b969c583fb1a",
+      "bytes": 95660,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/plato/",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "SEP chip 1 (+2)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stanford Encyclopedia of Philosophy — \"The Textual Transmission of the Aristotelian Corpus\" (T chips 6 and 8; site label only)",
+   "kind": "the entry found by the site and the sentences the Aristotelian SEP chips stand beside (Andronicus, doublets, the lost dialogues and Cicero's praise); fetched 2027-01-01",
+   "role": "card (SEP chips, site label only; entry identified by the Aristotelian sentences)",
+   "files": {
+    "B2-sep-aristotle-text.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B2-sep-aristotle-text.txt",
+     "sha256": "0ff3ecc6cf97716135dae5cc370b59ea45db3783f6baecbff191a2a850f4f9eb"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the site and the words of the sentences the chip stands beside, 2027-01-01",
+      "result": "the page found; fetched as below"
+     },
+     {
+      "url": "https://plato.stanford.edu/entries/aristotle-text/",
+      "at": "2027-01-01T22:12:44Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/aristotle-text/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ddc1431c051ff46917095725b2f32d9df9b4a77c3cde197bfff3021b274b3b26",
+      "bytes": 107490,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/aristotle-text/",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "SEP chips 5 and 8 (+2, +6)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Philosophy Stack Exchange — \"Did Aristotle write his works?\" (T chips 2 and 7; ranked result 1)",
+   "kind": "the question's URL found through the Stack Exchange API by its title (one request, read); the page refused (HTTP 403), one request with the row's agent string, not retried by another route; the ranked result's title and snippet stand as its only text",
+   "role": "card; the page unreachable (403); its ranked snippet stands (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://api.stackexchange.com/2.3/search?order=desc&sort=relevance&intitle=Did%20Aristotle%20write%20his%20works&site=philosophy",
+      "at": "2027-01-01T22:12:44Z",
+      "http": 200,
+      "final_url": "https://api.stackexchange.com/2.3/search?order=desc&sort=relevance&intitle=Did%20Aristotle%20write%20his%20works&site=philosophy",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d45781447da00ac34bf4be615835f7b15061df60820d8da425b43e7b44fdc3ec",
+      "bytes": 759,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://philosophy.stackexchange.com/questions/30294/did-aristotle-write-his-works",
+      "at": "2027-01-01T22:13:06Z",
+      "http": 403,
+      "final_url": "https://philosophy.stackexchange.com/questions/30294/did-aristotle-write-his-works",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "72bf4e021132da3c3a846f7ab1192c0059381e86814a8cc59e11ea35f9ce089a",
+      "bytes": 5462,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://philosophy.stackexchange.com/questions/30294/did-aristotle-write-his-works",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "chips 2 and 6 (+1, +4); ranked 1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "Did Aristotle write his works?\nDec 6, 2015 — I've heard that things like \"ethics\" and \"politics\" are not actual books written by Aristotle, but are instead manuscripts of notes of lectures he gave. ... According to Jonathan Barnes, in his book Aristotle, one of Aristotle's ancient biographers ..."
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "TheCollector — \"3 Contested Dialogues of Plato (Authentic or Not?)\" (Amanda Adie, 7 Nov 2025; T chip 3)",
+   "kind": "the article found by the site and the sentences the chip stands beside (the dubia: First Alcibiades, Hippias Major); fetched 2027-01-01",
+   "role": "card (site label only; article identified by the dubia it stands beside)",
+   "files": {
+    "B4-thecollector-contested-dialogues.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B4-thecollector-contested-dialogues.txt",
+     "sha256": "23c8ebe089fdefd9517c3c35eaef9f1c49002dc45a9ca3fc63228e01f13d3c81"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the site and the words of the sentences the chip stands beside, 2027-01-01",
+      "result": "the page found; fetched as below"
+     },
+     {
+      "url": "https://www.thecollector.com/contested-dialogues-plato-authentic-imitations/",
+      "at": "2027-01-01T22:12:45Z",
+      "http": 200,
+      "final_url": "https://www.thecollector.com/contested-dialogues-plato-authentic-imitations/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a84980c1bf42c0019a257871db5815ec41ec1b8484474a99964f4111b8d4349e",
+      "bytes": 174461,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.thecollector.com/contested-dialogues-plato-authentic-imitations/",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "chip 3 (+3)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Aeon — \"What the controversial letters of Plato reveal about us\" (James Romm; T chip 4)",
+   "kind": "the essay found by the site and the sentences the chip stands beside (the Letters; the Seventh Letter; stylometric defence); fetched 2027-01-01",
+   "role": "card (site label only; essay identified by the Letters it stands beside)",
+   "files": {
+    "B5-aeon-letters-of-plato.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B5-aeon-letters-of-plato.txt",
+     "sha256": "33a576b7c4ab38bd4ec8555bf3bdbe883db6e296ffcf7914d795e483fcb600c9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the site and the words of the sentences the chip stands beside, 2027-01-01",
+      "result": "the page found; fetched as below"
+     },
+     {
+      "url": "https://aeon.co/essays/what-the-controversial-letters-of-plato-reveal-about-us",
+      "at": "2027-01-01T22:12:45Z",
+      "http": 200,
+      "final_url": "https://aeon.co/essays/what-the-controversial-letters-of-plato-reveal-about-us",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "153fcf62f9300693c3db10f7d3904702e7fd1a7ebdfa577d54d6be41973821c8",
+      "bytes": 263465,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://aeon.co/essays/what-the-controversial-letters-of-plato-reveal-about-us",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "chip 4 (+2)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — \"Works of Aristotle\" (Corpus Aristotelicum; T chip 7)",
+   "kind": "the article found by the sentences the Wikipedia chip stands beside (school compilations, Theophrastus and Strato, On Colors); its wikitext (action=raw) read, 2027-01-01",
+   "role": "card (site label only; article identified by the school-compilation sentences)",
+   "files": {
+    "B6-wikipedia-works-of-aristotle-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B6-wikipedia-works-of-aristotle-raw.txt",
+     "sha256": "54f2dd8e4b9cfc1ffe5ac1bc52d1dabec48aae0aaa54033f41be297a5f35d786"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "the Wikipedia articles the sentences beside the chip name (Works of Aristotle, Pseudo-Aristotle) fetched; the sentences (Theophrastus and Strato; On Colors, De Mundo, Mechanics) match Works of Aristotle",
+      "result": "Works of Aristotle taken as the card; Pseudo-Aristotle carried in B_R (B9)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "68056cb879d8cfd5adc7975452ea37f7014b9edb1dbe391d9d08fc6f36bf3bc1",
+      "bytes": 14170,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded",
+      "note": "fetched as B9-wikipedia-works-of-aristotle-raw; renumbered B6 after reading (the sentences beside the Wikipedia chip match this article)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "plato-aristotle-authorship-bare-aio-20270101",
+     "as": "chip 7 (+3)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article \"Plato–Aristotle authorship\" (HTTP 404); the search's record of its absence",
+   "kind": "the title requested as wikitext (HTTP 404), and Wikipedia's search at the entity's name (read: 'does not exist'; 186 results, none an article on the entity)",
+   "role": "B_R: Wikipedia's state at the entity's name, recorded (§3.1(a))",
+   "files": {
+    "B7-wikipedia-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B7-wikipedia-search.txt",
+     "sha256": "a2b63c71c49667374d10a7deb3ee441aa65af7e89a3fe222a1f978b4ffa937ee"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Plato%E2%80%93Aristotle_authorship&action=raw",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Plato%E2%80%93Aristotle_authorship&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "c498e3db2ce4f0a8852df0c91f7285567dbd213f5e2942b02a6b1cf255b60eb4",
+      "bytes": 3316,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=Plato%E2%80%93Aristotle+authorship&fulltext=1&ns0=1",
+      "at": "2027-01-01T22:12:47Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=Plato%E2%80%93Aristotle+authorship&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7a4504e127d00c0e828bd9c94ea11c42c669e9465076d895f3d549acee79a949",
+      "bytes": 208923,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?search=Plato%E2%80%93Aristotle+authorship&fulltext=1&ns0=1",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Pseudo-Plato\" (a redirect to \"Pseudo-Platonica\"; the target refused, HTTP 429)",
+   "kind": "the redirect read (wikitext); the target's wikitext refused (HTTP 429), one request, not retried",
+   "role": "B_R: the field's article for the Platonic spuria and dubia, recorded by its redirect; its text unreachable",
+   "files": {
+    "B8-wikipedia-pseudo-plato-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B8-wikipedia-pseudo-plato-raw.txt",
+     "sha256": "1ce6e36b9377c0cc240f46823745b7ee34931b8ae3b22c8e0477618dd3da94e3"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Plato&action=raw",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Plato&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1ce6e36b9377c0cc240f46823745b7ee34931b8ae3b22c8e0477618dd3da94e3",
+      "bytes": 30,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Platonica&action=raw",
+      "at": "2027-01-01T22:13:06Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Platonica&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "625cf69bb7ef8e124a95b6cb0ed533ac41c9d5c9fc7317352fb727d60abdc32c",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Platonica&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Pseudo-Aristotle\" (not surfaced by T)",
+   "kind": "the article's wikitext (action=raw), fetched 2027-01-01",
+   "role": "B_R: the field's article for the Aristotelian pseudepigrapha",
+   "files": {
+    "B9-wikipedia-pseudo-aristotle-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B9-wikipedia-pseudo-aristotle-raw.txt",
+     "sha256": "bcded2e11d33a3801b50c6d976c1c8b4afe93ed1f5a5162c904d6d24ed8f0e17"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Aristotle&action=raw",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Aristotle&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "813e4e1b22913c66499334222ca127eeb3a3a273c7dc4fe0ab8a9a72e42d2a5a",
+      "bytes": 5197,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded",
+      "note": "fetched as B6-wikipedia-pseudo-aristotle-raw; renumbered B9 after reading (the card is Works of Aristotle)"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Pseudo-Aristotle&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Epistles (Plato)\" (not surfaced by T)",
+   "kind": "the article's wikitext (action=raw), fetched 2027-01-01",
+   "role": "B_R: the field's article for the thirteen Letters, the Second Letter's 314c among them",
+   "files": {
+    "B10-wikipedia-epistles-plato-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/B10-wikipedia-epistles-plato-raw.txt",
+     "sha256": "9fa5697a144f3fa10bd53a012e6ecaeb993cfd93550c5b041994dad76f05b6d9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Epistles_(Plato)&action=raw",
+      "at": "2027-01-01T22:12:46Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Epistles_(Plato)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "f718c3f27340fd494f85cb34cd6605256b89121836b477633366166480ba455d",
+      "bytes": 23609,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Epistles_(Plato)&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B11",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — search 'Plato Aristotle authorship' (unreachable: HTTP 429)",
+   "kind": "one request, refused (HTTP 429), not retried",
+   "role": "B_R: Wikidata at the entity's name; unreachable",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Plato%20Aristotle%20authorship&language=en&format=json",
+      "at": "2027-01-01T22:12:47Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Plato%20Aristotle%20authorship&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "91289652e82f3329856d4fd969c37d562a78c93b176831fa36588cbb7683f033",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Plato%20Aristotle%20authorship&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "a collection of 13 letters has been included among his collected works, but their authenticity as compositions of Plato is not universally accepted among scholars, and many or most of them are almost certainly not his",
+   "claim": "the thirteen Letters in the collected works; most almost certainly not Plato's",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8379,
+      8596
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "the SEP sentence closes on a parenthesis citing Burnyeat and Frede 2015"
+   ]
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§5",
+   "quote": "Plato never speaks to his audience directly (see Frede 1992) and in his own voice",
+   "claim": "Plato never speaks to his audience in his own voice",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the voice of the dialogues",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17044,
+      17125
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§5",
+   "quote": "Strictly speaking, he does not himself affirm anything in his dialogues",
+   "claim": "Plato affirms nothing in the dialogues himself",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the voice of the dialogues",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17127,
+      17198
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§4",
+   "quote": "His use of a figure called “Socrates” in so many of his dialogues should not be taken to mean that Plato is merely preserving for a reading public the lessons he learned from his teacher.",
+   "claim": "the dialogues' Socrates is no mere record of the teacher's lessons",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the voice of the dialogues",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      14520,
+      14707
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§12",
+   "quote": "These five dialogues together with Laws are generally agreed to be his late works, because they have much more in common with each other, when one counts certain stylistic features apparent only to readers of Plato’s Greek, than with any of Plato’s other works.",
+   "claim": "the six late dialogues grouped by stylistic features",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "stylometry and the order of the works",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      47800,
+      48061
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§12",
+   "quote": "the isolation of a group of six dialogues by means of their stylistic commonalities was recognized in the nineteenth century",
+   "claim": "the stylistic grouping recognized in the nineteenth century",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "stylometry and the order of the works",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      48121,
+      48245
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F7": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Bibliography, Primary Literature (Cooper 1997)",
+   "quote": "Contains translations of all the works handed down from antiquity with attribution to Plato, some of which are universally agreed to be spurious",
+   "claim": "works handed down under Plato's name, some universally agreed spurious",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2004-03-20 (first published; substantive revision 2022)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      64820,
+      64964
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "The Aristotelian corpus (corpus aristotelicum) is the collection of the extant works transmitted under the name of Aristotle along with its organizational features, such as its ordering, internal textual divisions (into books and chapters) and titles.",
+   "claim": "the Aristotelian corpus: the extant works transmitted under Aristotle's name, with their organization",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Aristotelian corpus",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      609,
+      860
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F9": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "“spurious” works now regarded as inauthentic have joined the collection",
+   "claim": "spurious works have joined the collection",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "pseudo-Aristotle",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      960,
+      1031
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "The texts it includes are highly technical treatises that were not originally intended for publication and first circulated within Aristotle’s philosophical circle only",
+   "claim": "the treatises technical, unpublished, circulated in Aristotle's circle",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the treatises as school texts",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1131,
+      1299
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "The dialogues are now known only indirectly through quotations in other authors, they were written in a much more accessible style (praised by Cicero for its “golden flow”",
+   "claim": "Aristotle's published dialogues lost, known from quotation, praised by Cicero",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Aristotle's lost dialogues",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1773,
+      1944
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "with Aristotle one gets two doctrines for the price of one",
+   "claim": "Lucian: two doctrines for the price of one",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "Aristotle's lost dialogues",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2162,
+      2220
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "the earliest available manuscripts often go back to the 9th century CE",
+   "claim": "the earliest manuscripts from the ninth century CE",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2440,
+      2510
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "Some striking features of the Aristotelian corpus, such as the presence of “doublets” (identical passages occurring more than once in different books) or the existence of alternative versions, make this history obvious.",
+   "claim": "doublets and alternative versions show the transmission history",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "doublets and editorial compilation",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4402,
+      4621
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "when it comes to suspicions of inauthenticity or textual manipulation, the burden of the proof rests on the prosecution",
+   "claim": "the burden of proof rests on the case for inauthenticity",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the consensus and its burden",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4866,
+      4985
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "preamble",
+   "quote": "there is a high level of scholarly consensus regarding the authenticity of the works which today make up our Aristotelian corpus",
+   "claim": "high consensus on the authenticity of the modern corpus",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the consensus and its burden",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5025,
+      5153
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F17": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "The modern Aristotelian corpus is defined by Bekker’s seminal 1831 edition, on which the standard reference system for Aristotle’s text is based",
+   "claim": "the modern corpus defined by Bekker's 1831 edition and its numbers",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Aristotelian corpus",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5694,
+      5838
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "the extant texts are often described as “lecture notes”, either written down or dictated by Aristotle himself as an instrument for oral performances or by members of his audience as a recording of such performances",
+   "claim": "the extant texts described as lecture notes",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the treatises as school texts",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9361,
+      9575
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "Research efforts have to this day failed to identify stylistic criteria on which a chronology of Aristotle’s works could be securely established",
+   "claim": "no stylistic criteria secure a chronology of Aristotle's works",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "stylometry and the order of the works",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9775,
+      9919
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F20": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.1",
+   "quote": "arranged the works of Aristotle and Theophrastus according to their subject-matter, collecting in the same place the treatments that were akin",
+   "claim": "Porphyry: Andronicus arranged Aristotle's and Theophrastus's works by subject",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "doublets and editorial compilation",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      20069,
+      20211
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F21": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.1",
+   "quote": "The general level of disorganization of the modern corpus, with its textual doublets, “blank” cross-references and incompatible transitions, speaks against its having been shaped once and for all by a single editor.",
+   "claim": "the corpus's disorganization tells against a single shaping editor",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "doublets and editorial compilation",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      27314,
+      27529
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F22": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.1",
+   "quote": "the condemnation of DI as inauthentic because of a puzzling cross-reference to DA in 16a8f.",
+   "claim": "Andronicus condemned De interpretatione on a cross-reference",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the consensus and its burden",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      28575,
+      28666
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F23": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2.2",
+   "quote": "Taking into account the missing parts is liable to change one’s outlook on Aristotle’s output or biography",
+   "claim": "the lost parts could change the view of Aristotle's output or biography",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Aristotle's lost dialogues",
+   "date": "2025-03-07 (first published)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      30687,
+      30793
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F24": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet",
+   "quote": "I've heard that things like \"ethics\" and \"politics\" are not actual books written by Aristotle, but are instead manuscripts of notes of lectures he gave.",
+   "claim": "a forum question: the Ethics and Politics as lecture notes",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the treatises as school texts",
+   "date": "2015-12-06",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      45,
+      197
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet as the registry records them",
+   "marks": [
+    "a truncated snippet; the thread of 2015 unread (403)"
+   ]
+  },
+  "F25": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "There are roughly 35 dialogues written by Plato featuring a cheeky and relentless Socrates.",
+   "claim": "roughly thirty-five dialogues",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      815,
+      906
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F26": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "some dialogues were later universally rejected as having been written by Plato, and others have been the subject of rigorous debate, with many scholars on either side",
+   "claim": "some dialogues universally rejected, others debated",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      959,
+      1125
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F27": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1 Alcibiades Major",
+   "quote": "Ernst Friedrich Schleiermacher was the scholar who first denied that Plato was the author of Alcibiades",
+   "claim": "Schleiermacher first denied the Alcibiades to Plato",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4011,
+      4114
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F28": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2 Greater Hippias",
+   "quote": "a dialogue not being listed by ancient scholars such as Aristotle is an immediate reason to question the authorship",
+   "claim": "absence from Aristotle's citations a ground for doubt",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "Aristotle as witness to Plato",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      7550,
+      7665
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F29": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1 Alcibiades Major",
+   "quote": "Since Aristotle’s writings are a significant tool in the dating, verification, and recording of ancient writers, this is a fairly weighty concern.",
+   "claim": "Aristotle's writings a tool for dating and verifying ancient writers",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "Aristotle as witness to Plato",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4971,
+      5117
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F30": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§2 Greater Hippias",
+   "quote": "This dialogue is masterful in execution and shows many similarities in style with earlier dialogues that have been universally accepted as Plato’s writings.",
+   "claim": "the Hippias Major defended on style",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2025-11-07",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8499,
+      8655
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F31": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Plato kept himself hidden in his dialogues, using his teacher, Socrates, as a mouthpiece for views that may or may not be his own.",
+   "claim": "Plato hidden in the dialogues, Socrates his mouthpiece",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the voice of the dialogues",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      914,
+      1044
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F32": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§ the thirteen",
+   "quote": "There are 13 letters that have come down to us among the works of Plato, a corpus compiled and organised in ancient times.",
+   "claim": "thirteen Letters in a corpus compiled in antiquity",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5498,
+      5620
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F33": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§ the thirteen",
+   "quote": "One of the 13 – the first – is demonstrably not by Plato, and this bad apple has raised doubts about the authenticity of the whole collection.",
+   "claim": "the First Letter demonstrably not Plato's",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5621,
+      5763
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F34": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "They dismiss the Seventh Letter as the work of a forger or fraud, and banish it from the Platonic corpus, along with all the other letters attributed to Plato.",
+   "claim": "a majority reject all the Letters, the Seventh included",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1908,
+      2067
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F35": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "I cannot produce an answer to the question of whether Plato wrote some of the Platonic letters (he certainly did not write them all), nor can anyone, for no such answer is possible ‘beyond a reasonable doubt’.",
+   "claim": "no answer to the Letters' authorship is possible beyond doubt",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3583,
+      3792
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F36": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "A reluctance to accept Plato’s humanity has put a heavy thumb on the scale with which the authenticity question has been weighed.",
+   "claim": "reluctance to accept Plato's humanity has weighted the authenticity question",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5368,
+      5497
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F37": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§ style",
+   "quote": "In the 1980s, Gerard Ledger devised a measure of style based on the frequency of terminal letters of words, a metric that, he supposed, would stay fairly constant within an author’s corpus, regardless of generic differences.",
+   "claim": "Ledger's stylometric measure (1980s)",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "stylometry and the order of the works",
+   "date": "the essay (Aeon)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8509,
+      8733
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F38": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "is the collection of [[Aristotle]]'s works that have survived from antiquity through medieval manuscript transmission",
+   "claim": "the Corpus Aristotelicum: Aristotle's works surviving through medieval transmission",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Aristotelian corpus",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      346,
+      463
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F39": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Modern scholars commonly assume these latter to be Aristotle's own (unpolished) lecture notes (or in some cases possible notes by his students).",
+   "claim": "the esoteric works assumed to be lecture notes",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the treatises as school texts",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1614,
+      1758
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F40": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Some are regarded by most scholars as products of Aristotle's \"school\" and compiled under his direction or supervision.",
+   "claim": "some works products of the school under Aristotle's direction",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "pseudo-Aristotle",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2510,
+      2629
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F41": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Other works, such as ''On Colors'', may have been products of Aristotle's successors at the Lyceum, e.g., [[Theophrastus]] and [[Strato of Lampsacus]].",
+   "claim": "some works possibly by successors, Theophrastus and Strato",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "pseudo-Aristotle",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2630,
+      2781
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F42": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Many modern scholars, however, based simply on lack of evidence, are skeptical of such attempts to determine the chronological order of Aristotle's writings.",
+   "claim": "chronologies of Aristotle's writings doubted for lack of evidence",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "stylometry and the order of the works",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3864,
+      4021
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F43": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "History of the works",
+   "quote": "organized the texts into the first complete edition of Aristotle's works (and works attributed to him)",
+   "claim": "Andronicus's first complete edition",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "doublets and editorial compilation",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6056,
+      6158
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F44": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Bekker numbers",
+   "quote": "As the title suggests, Rose considered these all to be spurious.",
+   "claim": "Rose held the fragments of the lost works all spurious",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "Aristotle's lost dialogues",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      7966,
+      8030
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F45": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "the search page",
+   "quote": "The page \"Plato–Aristotle authorship\" does not exist.",
+   "claim": "no Wikipedia article at the entity's name",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "Wikipedia at the name",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3931,
+      3984
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F46": {
+   "source": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "wikitext",
+   "quote": "#REDIRECT [[Pseudo-Platonica]]",
+   "claim": "Pseudo-Plato redirects to Pseudo-Platonica",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Platonic spuria and dubia",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      30
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F47": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "is a general [[cognomen]] for authors of [[philosophical]] or [[medical]] treatises who attributed their works to the [[Greek philosophy|Greek philosopher]] [[Aristotle]], or whose work was later attributed to him by others",
+   "claim": "Pseudo-Aristotle: authors of works attributed to Aristotle",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "pseudo-Aristotle",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      107,
+      330
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F48": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "The first Pseudo-Aristotelian works were produced by the members of the [[Peripatetic school]], which was founded by Aristotle.",
+   "claim": "the first pseudo-Aristotelian works by members of the Peripatetic school",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "pseudo-Aristotle",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      502,
+      629
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F49": {
+   "source": "B9",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "The term [[Corpus Aristotelicum]] covers both the authentic and spurious works of Aristotle.",
+   "claim": "the Corpus Aristotelicum covers authentic and spurious works",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Aristotelian corpus",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      395,
+      487
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F50": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "are a series of thirteen [[epistle|letters]] traditionally included in the Platonic corpus",
+   "claim": "the Epistles: thirteen letters in the Platonic corpus",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      359,
+      449
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F51": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "With the exception of the [[Seventh Letter]], they are generally considered to be forgeries; many scholars even reject the seventh.",
+   "claim": "all but the Seventh generally considered forgeries; many reject the Seventh",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      451,
+      582
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F52": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "They were \"generally accepted as genuine until modern times\"",
+   "claim": "the Letters accepted as genuine until modern times",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Letters",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      583,
+      643
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F53": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Second Letter",
+   "quote": "The ''Second Letter'' is the source of the oft-cited remark that \"no writing of Plato exists or ever will exist, but those now said to be his are those of a Socrates become beautiful and new (καλός καί νέος).\"",
+   "claim": "the Second Letter: no writing of Plato, those now said his are of a Socrates become beautiful and new",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Second Letter's sentence",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6311,
+      6520
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  },
+  "F54": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Second Letter",
+   "quote": "R. G. Bury argues that the ''Second Letter'' is almost certainly inauthentic",
+   "claim": "Bury: the Second Letter almost certainly inauthentic",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Second Letter's sentence",
+   "date": "the article (Wikipedia)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6536,
+      6612
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/ (whitespace-normalised)"
+  }
+ },
+ "field_sources": {
+  "B1": "Stanford Encyclopedia of Philosophy — \"Plato\" (T chip 1; the SEP chips carry the site label only)",
+  "B2": "Stanford Encyclopedia of Philosophy — \"The Textual Transmission of the Aristotelian Corpus\" (T chips 6 and 8; site label only)",
+  "B3": "Philosophy Stack Exchange — \"Did Aristotle write his works?\" (T chips 2 and 7; ranked result 1)",
+  "B4": "TheCollector — \"3 Contested Dialogues of Plato (Authentic or Not?)\" (Amanda Adie, 7 Nov 2025; T chip 3)",
+  "B5": "Aeon — \"What the controversial letters of Plato reveal about us\" (James Romm; T chip 4)",
+  "B6": "Wikipedia — \"Works of Aristotle\" (Corpus Aristotelicum; T chip 7)",
+  "B7": "Wikipedia — no article \"Plato–Aristotle authorship\" (HTTP 404); the search's record of its absence",
+  "B8": "Wikipedia — \"Pseudo-Plato\" (a redirect to \"Pseudo-Platonica\"; the target refused, HTTP 429)",
+  "B9": "Wikipedia — \"Pseudo-Aristotle\" (not surfaced by T)",
+  "B10": "Wikipedia — \"Epistles (Plato)\" (not surfaced by T)",
+  "B11": "Wikidata — search 'Plato Aristotle authorship' (unreachable: HTTP 429)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_R": [
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "id": "O1",
+   "n": "T·1",
+   "transcript": "T",
+   "position": 1,
+   "site": "Philosophy Stack Exchange",
+   "title": "Did Aristotle write his works?",
+   "is": "the card B3 (its page refused; this snippet stands as its text)",
+   "archive_or_own_site": false,
+   "fetched": "the page refused (403); snippet stands"
+  },
+  {
+   "id": "O2",
+   "n": "T·2",
+   "transcript": "T",
+   "position": 2,
+   "site": "Stanford Encyclopedia of Philosophy",
+   "title": "Aristotle - Stanford Encyclopedia of Philosophy",
+   "is": "the field's reference entry on Aristotle (the person); not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O3",
+   "n": "T·3",
+   "transcript": "T",
+   "position": 3,
+   "site": "Quora",
+   "title": "Did Aristotle publish any of his writing while he was still alive?",
+   "is": "a forum thread on the treatises' publication",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O4",
+   "n": "T·4",
+   "transcript": "T",
+   "position": 4,
+   "site": "PERRLA",
+   "title": "How to Cite Ancient Greek and Roman Works in APA 7",
+   "is": "citation practice (the author's name as it is known); a neighbouring use of authorship",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O5",
+   "n": "T·5",
+   "transcript": "T",
+   "position": 5,
+   "site": "bookishandcompany.com",
+   "title": "A Matter of School: The Collective Authorship of Aristotle's Works",
+   "is": "the school reading of the corpus (collective authorship); on the archive's reading a form of the received reading (#1754 §7.9)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O6",
+   "n": "T·6",
+   "transcript": "T",
+   "position": 6,
+   "site": "PMC Home (.gov)",
+   "title": "Aristotle (384–322 bc): philosopher and scientist of ancient Greece - PMC - NIH",
+   "is": "a biographical article on Aristotle",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O7",
+   "n": "T·7",
+   "transcript": "T",
+   "position": 7,
+   "site": "Wikipedia",
+   "title": "Aristotle",
+   "is": "the article on Aristotle (the person)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O8",
+   "n": "T·8",
+   "transcript": "T",
+   "position": 8,
+   "site": "Great Books Guy",
+   "title": "On the Authorship of Plato",
+   "is": "an essay on the authorship of Plato",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O9",
+   "n": "T·9",
+   "transcript": "T",
+   "position": 9,
+   "site": "Reddit · r/ancientgreece",
+   "title": "How do we know Plato and other philosophers actually wrote and thought?",
+   "is": "a forum thread on the authorship of the philosophers; its sub-results include 'Who argues that Plato's late dialogues we're actually written by Aristotle?' (r/askphilosophy)",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ],
+ "registry_organic_results": [
+  {
+   "site": "Philosophy Stack Exchange",
+   "url": "https://philosophy.stackexchange.com",
+   "title": "Did Aristotle write his works?",
+   "snip": "Dec 6, 2015 — I've heard that things like \"ethics\" and \"politics\" are not actual books written by Aristotle, but are instead manuscripts of notes of lectures he gave. ... According to Jonathan Barnes, in his book Aristotle, one of Aristotle's ancient biographers ...",
+   "rel": "external",
+   "note": null,
+   "n": 1
+  },
+  {
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu",
+   "title": "Aristotle - Stanford Encyclopedia of Philosophy",
+   "snip": "Sep 25, 2008 — Once in Athens, Aristotle remained associated with the Academy until Plato's death in 347, at which time he left for Assos, in Asia Minor, on ... Quora",
+   "rel": "external",
+   "note": null,
+   "n": 2
+  },
+  {
+   "site": "PERRLA",
+   "url": "https://www.perrla.com",
+   "title": "How to Cite Ancient Greek and Roman Works in APA 7",
+   "snip": "Oct 21, 2026 — An APA 7 reference for an ancient Greek or Roman work gives the author's name as it's known (Aristotle, Plato), the year of the translation ...",
+   "rel": "external",
+   "note": null,
+   "n": 3
+  },
+  {
+   "site": "bookishandcompany.com",
+   "url": "https://www.bookishandcompany.com",
+   "title": "A Matter of School: The Collective Authorship of Aristotle's Works",
+   "snip": "Oct 13, 2025 — The anonymity of Plato's own voice finds its parallel in Aristotle's distance from authorship itself. Perhaps that explains the multiple and ...",
+   "rel": "external",
+   "note": null,
+   "n": 4
+  },
+  {
+   "site": "PMC Home (.gov)",
+   "url": "https://pmc.ncbi.nlm.nih.gov",
+   "title": "Aristotle (384–322 bc): philosopher and scientist of ancient Greece - PMC - NIH",
+   "snip": "by PM Dunn · 2006 · Cited by 90 — He believed that every problem had an objective solution. His was a scientific approach. Of his master he wrote: “Plato is my friend but truth is much more”.",
+   "rel": "external",
+   "note": null,
+   "n": 5
+  },
+  {
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org",
+   "title": "Aristotle",
+   "snip": "Aristotle was an ancient Greek philosopher and polymath. His writings span the natural sciences, philosophy, linguistics, economics, politics, psychology, ...",
+   "rel": "external",
+   "note": null,
+   "n": 6
+  },
+  {
+   "site": "Great Books Guy",
+   "url": "https://greatbooksguy.com",
+   "title": "On the Authorship of Plato",
+   "snip": "Apr 3, 2018 — What little we know of Plato is shrouded in myth, and delivered in fragments to us from the writings of his pupil, Aristotle, and the self ... Reddit · r/ancientgreece",
+   "rel": "external",
+   "note": null,
+   "n": 7
+  }
+ ],
+ "images": [
+  {
+   "file": "File:Plato Silanion Musei Capitolini MC1377.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+   "author_as_stated": "Marie-Lan Nguyen",
+   "credit_as_stated": "Own work",
+   "license_as_stated": "CC BY 2.5",
+   "license_url_as_stated": "https://creativecommons.org/licenses/by/2.5",
+   "read": "the file page's metadata through the Commons API (action=query, prop=imageinfo, extmetadata), one request with the row's agent string, 2027-01-01; the WebFetch of the file page failed (url_not_found)",
+   "saved": {
+    "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/images/Plato_Silanion_Musei_Capitolini_MC1377.jpg.json",
+    "sha256": "cb3f59a4b5d53e54a35360533c8fe50f73700946328c019079be033df7c67cb6"
+   }
+  },
+  {
+   "file": "File:Aristotle Altemps Inv8575.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+   "author_as_stated": "After Lysippos",
+   "credit_as_stated": "Jastrow (2006)",
+   "license_as_stated": "Public domain",
+   "license_url_as_stated": null,
+   "read": "the file page's metadata through the Commons API (action=query, prop=imageinfo, extmetadata), one request with the row's agent string, 2027-01-01; the WebFetch of the file page failed (url_not_found)",
+   "saved": {
+    "path": "datasets/negative-of-the-negative/v2/intake/plato-aristotle-authorship-20270101/sources/images/Aristotle_Altemps_Inv8575.jpg.json",
+    "sha256": "eecdeb298a042c4f20f9980b1dff359737aeb2ef2e6b8887d0505c732ed5845e"
+   }
+  },
+  {
+   "file": "File:Bekker 1831 page184.jpg",
+   "read": "refused (HTTP 429) at the Commons API, one request; the WebFetch of the file page failed (url_not_found); not retried; the image left out (brief: 'if it cannot be read, leave the image out')"
+  },
+  {
+   "file": "File:Sanzio 01 Plato Aristotle.jpg",
+   "read": "refused (HTTP 429) at the Commons API, one request; not retried; the image left out"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "row": "plato-aristotle-authorship",
+ "address": "Plato–Aristotle authorship",
+ "entity": "Plato and Aristotle as authors: the authorship of the corpora received under the names Plato and Aristotle, and the relation between them (the v1 row plato-aristotle-authorship, seated 2026-09-14: 'The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's \"Socrates made beautiful and new\" (314c) is an edition of a received character'; source_deposit #1579; defining_text_locus 'Beautiful and New; Socrates as Orthonym; Many and One')",
+ "row_type": "C (a received locus: the authorship of two corpora, on which the archive bears; panel type C, v1 concept_type C)",
+ "aliases": [
+  {
+   "pattern": "\\bPlato[–-]Aristotle\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bPlato and Aristotle\\b[^.]{0,80}\\b(?:author|authors|authorship|maker|makers|corpus|corpora|partition|configuration|heteronym)",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bSocratic[–-]Platonic[–-]Aristotelian\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\borthonym\\b[^.]{0,80}\\b(?:Socrates|Plato|Aristotle)\\b|\\b(?:Socrates|Plato|Aristotle)\\b[^.]{0,80}\\borthonym\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\b(?:survival|systematizing)-heteronym\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bMany and One\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\b(?:two|one) (?:embodied )?makers?\\b[^.]{0,80}\\b(?:Plato|Aristotle|corpus|corpora)\\b|\\b(?:Plato|Aristotle|corpus|corpora)\\b[^.]{0,80}\\b(?:two|one) (?:embodied )?makers?\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bmany-(?:maker|author)\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bΣωκράτους ἐστὶν καλοῦ καὶ νέου\\b|\\bbeautiful and (?:new|young)\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bEp(?:istle|\\.)? ?II\\b[^.]{0,20}314c|\\bSecond Letter\\b[^.]{0,80}\\bSocrates\\b",
+   "flags": ""
+  }
+ ],
+ "classes": [],
+ "classes_note": "No O-class. T composes the entity as a class of authenticity problems (spuria, dubia, the Letters; lecture notes, doublets, pseudo-Aristotle; stylometry, anachronism, testimony); the archive's categories applied to those classes are found through the aliases above where the sentence names Plato and Aristotle (D, R). The Aristotle–Theophrastus seam (its own row, /non/aristotle-theophrastus-seam/), the Socratic problem (/non/the-socratic-problem/) and Theophrastus (/non/theophrastus/) are neighbour entities; candidates about them are read and referred.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01, T = plato-aristotle-authorship-bare-aio-20270101 (OBS-aeb165b3d096, ADDR-b8e5a402ac3e), address 'Plato–Aristotle authorship', Google AI Overview, signed out, incognito. Second pass: one citation hop forward and back from the fourteen deposits ledgered by reading (hop_from).",
+ "hop_from": [
+  123,
+  136,
+  167,
+  1572,
+  1576,
+  1579,
+  1590,
+  1658,
+  1733,
+  1734,
+  1754,
+  1767,
+  1806,
+  1834
+ ]
+}

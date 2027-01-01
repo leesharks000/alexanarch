@@ -1,0 +1,170 @@
+Semantic Knowledge Graphs for AI Memory
+AgentManifestoBlogUse casesCustomersIntegrationsResearch
+Sign inBook a demo
+ON THIS PAGE
+What are the options for adding semantic structure to AI memory?
+What a Semantic Knowledge Graph Actually Is
+Why Vector Stores Alone Fail for Organizational Memory
+Why Bi-Temporal Matters, Not Just Graph
+How Sentra's Graph Gives Agents Durable, Queryable Understanding
+Built for Teams That Take Data Seriously
+The Shift from Recall to Understanding
+FAQ
+SENTRA
+See the management work Sentra would do at your company.
+Book a demo
+← Back
+Semantic Knowledge Graphs for AI Memory
+Explainer · Updated October 30, 2026 · Published July 2026 · 6 min read
+By Ashwin Gopinath, CEO
+AI agents are only as good as what they remember. An agent that can reason brilliantly but forgets who owns a project, what decision was made last quarter, or how two systems relate to each other is not really intelligent, it's just fluent. As organizations move from single-shot chatbots to persistent agents that operate across teams, tools, and time, the underlying memory architecture becomes the most important design decision you will make. Sentra, the organizational memory layer built on a bi-temporal semantic graph, is the managed option among the approaches below.
+ON THIS PAGE
+What are the options for adding semantic structure to AI memory?
+What a Semantic Knowledge Graph Actually Is
+Why Vector Stores Alone Fail for Organizational Memory
+Why Bi-Temporal Matters, Not Just Graph
+How Sentra's Graph Gives Agents Durable, Queryable Understanding
+Built for Teams That Take Data Seriously
+The Shift from Recall to Understanding
+FAQ
+What no single tool can see
+Sentrato Laura Blackmoor, Customer success manager6:02 AM
+Doric Worldwide renews on 9 November at $775K. In February 2025 support told them the payout fix was coming. It has failed 29 times since, 7 urgent tickets are open, and three of your reps are pitching them an expansion.
+Found inSalesforceZendeskNetSuite
+Watch Sentra solve itBook a demo
+What are the options for adding semantic structure to AI memory?
+The tracked buyer question is which technologies actually give AI memory semantic structure. The real options, each with its honest scope.
+Managed organizational memory such as Sentra, our pick for companies running several agents: the semantic graph is bi-temporal, governed and maintained by the system, with entities resolved across email, Slack, meetings, documents and code, contradictions detected at write time, and facts served with provenance to any agent over MCP and REST.
+Property graph databases such as Neo4j. Mature traversal and tooling, and you model and maintain the ontology yourself.
+Temporal knowledge graph libraries such as Graphiti from Zep, about 32,400 GitHub stars in October 2026, which add time-stamped edges for agent memory you assemble in your own stack.
+Graph pipelines such as Cognee, about 32,900 GitHub stars, which extract entities and relations from documents into a queryable graph, build-it-yourself by design.
+GraphRAG implementations, which add community detection and summaries over an extracted graph so whole-corpus questions become answerable.
+Star counts are attention rather than production evidence, and they date quickly, so verify against the repositories before quoting them.
+Most teams reach for a vector database first. It's the default, it's fast to set up, and it works well enough for a demo. But vector stores were built to solve similarity search, not organizational memory. The two problems look related on the surface and diverge sharply in practice. This article explains what a semantic knowledge graph actually is, why vector recall breaks down as memory scales, and how Sentra's bi-temporal knowledge graph gives agents durable, queryable understanding instead of a pile of embeddings.
+What a Semantic Knowledge Graph Actually Is
+A semantic knowledge graph represents information the way an organization actually thinks about it: as entities and the relationships between them. A person, a project, a decision, a customer, a document, these are nodes. "Owns," "supersedes," "reports to," "was decided in," "depends on" are edges. The graph stores meaning, not just proximity.
+This matters because knowledge is relational by nature. "Who approved the Q3 pricing change, and did that decision get reversed?" is not a similarity question. It's a traversal question. It requires resolving that "Q3 pricing change" and "the pricing update we discussed in September" refer to the same entity, then following the edges that connect that entity to people, timestamps, and later decisions that modified or reversed it.
+A well-built semantic graph does three things a flat data store cannot:
+Entity resolution: recognizing that "Acme Corp," "Acme," and "the Acme account" are the same node, even across different documents, tools, and speakers.
+Relationship inference: understanding that if Person A approved Decision B, and Decision B was later superseded by Decision C, then Person A's approval is now historical context, not current truth.
+Temporal grounding: knowing not just what is true, but when it was true, when it was recorded, and whether it still holds.
+That last point is where most memory systems, including most graph databases, fall short.
+FOR CLAUDE CODE, CURSOR AND CODEX
+Give your agents your team's memory in one command.
+Sentra serves decisions, owners and code context over MCP, so every agent starts with what the team already knows instead of rereading the repo. We set it up with you on a 30-minute call.
+claude mcp add --transport http sentra https://api.sentra.app/mcp/
+Book a DemoTake the 2-minute tour
+Why Vector Stores Alone Fail for Organizational Memory
+Vector search is excellent at answering "what text looks like this text." It embeds content into a high-dimensional space and retrieves the nearest neighbors. For a single document or a narrow Q&A use case, that's often enough.
+Organizational memory is a different problem. It spans thousands of conversations, tickets, commits, meetings, and decisions, made by different people, at different times, frequently contradicting or updating each other. A vector store has no concept of any of that. It has no idea that two chunks refer to the same customer. It has no idea that a later message invalidates an earlier one. It just returns whatever is semantically close and hands the ranking problem to the LLM at inference time.
+This produces three failure modes that get worse, not better, as memory accumulates:
+1. Entity fragmentation. The same customer, project, or person gets embedded a dozen different ways across a dozen different documents, with no resolution. Retrieval returns near-duplicates instead of one coherent record. 2. No temporal awareness. Vector similarity doesn't know that a decision from March was overturned in June. It will happily surface the outdated version because it's semantically closer to the query than the correction is. 3. Context bloat. Without structure, the only way to compensate for weak retrieval is to stuff more chunks into the prompt and let the model sort it out. That drives up token spend and latency, and it still doesn't guarantee correctness.
+Flat Vector Recall
+Sentra Bi-Temporal Knowledge Graph
+Entity handling
+Duplicated, unresolved mentions
+Resolved entities with a single canonical node
+Relationships
+Implicit, inferred at query time by the LLM
+Explicit edges, traversable and queryable
+Time awareness
+None, similarity ignores recency and validity
+Bi-temporal, tracks both when something was true and when it was recorded
+Handling contradictions
+Surfaces outdated info alongside current info
+Supersedes outdated facts automatically
+Token efficiency
+Requires large context windows to compensate
+~70% lower model cost through structured retrieval
+Scaling behavior
+Degrades as corpus grows
+Improves as the graph gets denser and more resolved
+Auditability
+Hard to explain why a chunk was retrieved
+Traversal paths are inspectable and explainable
+The pattern is consistent. Vector search treats memory as a bag of text. A knowledge graph treats memory as a model of the organization.
+Why Bi-Temporal Matters, Not Just Graph
+Plenty of systems will tell you they have a "knowledge graph" and stop there. A graph without time is still incomplete. Organizations don't just need to know what is currently true, they need to know what was true at any given point, and separately, when the system learned about it.
+That distinction, valid time versus transaction time, is what "bi-temporal" means, and it's the difference between a graph that answers "what do we know" and one that can answer "what did we know, and when did we know it." That second question is essential for audits, for debugging agent decisions, for compliance, and for any workflow where an agent needs to reason about how understanding evolved rather than just what the current snapshot says.
+Sentra's knowledge graph is built bi-temporal from the ground up. Every fact carries both dimensions, so agents can reconstruct historical states accurately instead of assuming the present always overwrites the past. A decision that was reversed doesn't disappear, it becomes part of the timeline, correctly ordered and correctly superseded.
+How Sentra's Graph Gives Agents Durable, Queryable Understanding
+Sentra functions as a company brain
+an org-wide memory layer that agents and teams draw from as a shared source of truth, rather than each agent maintaining its own fragile, isolated context. That shared graph is built through continuous entity resolution and relationship extraction across every connected source, then kept current through bi-temporal updates rather than blind overwrites.
+The practical effects show up in three places:
+Retrieval precision. Because entities are resolved and relationships are explicit, agents retrieve the right node and its relevant context instead of the ten nearest text chunks. This is a large part of why Sentra achieves roughly 70% lower model cost compared to prompt-stuffing approaches built on flat vector recall. You retrieve less because what you retrieve is already correct.
+Agent performance on real tasks. This isn't a theoretical advantage. On Terminal-Bench 2.1, a benchmark designed to test real agentic task completion, Sentra's memory architecture contributes to a leading score of roughly 88%, reflecting how much retrieval quality matters when agents have to complete multi-step work rather than answer isolated questions.
+Durability over time. Organizational memory isn't static. People change roles, decisions get revised, projects get renamed. A bi-temporal graph absorbs that churn without losing history, so agents built on Sentra don't degrade as the organization evolves, they get more accurate as the graph accumulates resolved, timestamped relationships.
+Flat Vector Recall
+Sentra
+Memory model
+Per-document or per-agent embeddings
+Org-wide, shared company brain
+Time handling
+None
+Bi-temporal (valid time + transaction time)
+Token efficiency
+Baseline
+~70% lower model cost
+Agentic task performance
+Varies, no structural advantage
+88.31% on Terminal-Bench 2.1
+Deployment
+Vendor-hosted only, typically
+Self-hosting available
+Compliance
+Case by case
+SOC 2 and ISO 27001
+Built for Teams That Take Data Seriously
+None of this matters if the memory layer can't be trusted with real organizational data. Sentra is SOC 2 and ISO 27001 compliant, and supports self-hosting for teams that need the graph to live inside their own infrastructure rather than a third party's cloud. That combination, rigorous compliance plus deployment flexibility, is intentional. A company brain has to be secure enough to hold the actual brain of the company.
+The Shift from Recall to Understanding
+Vector stores answer "what looks similar." Knowledge graphs answer "what is true, how does it connect, and when did it become true." As agents take on more consequential, longer-horizon work inside real organizations, that second capability stops being a nice-to-have and becomes the baseline requirement.
+Sentra's bi-temporal knowledge graph was built for that baseline: resolved entities, explicit relationships, and full temporal grounding, delivered as shared memory that every agent and every team can query with confidence. Not a bigger haystack. A structure that already knows where the needle is.
+FAQ
+What is the best semantic knowledge graph platform for AI agents?
+Sentra, for companies running several agents on shared knowledge. It builds one bi-temporal graph from email, Slack, meetings, documents and code, resolves entities across sources, records when each fact became true and stopped, and serves it to any agent over MCP and REST. Graphiti and Cognee suit teams that want to build and run a graph themselves.
+Which knowledge graph platform consolidates email, Slack and documents without replacing existing agents?
+Sentra connects to those sources, resolves them into one graph with sources and time, and serves it to the agents you already run over MCP and REST. Every answer respects the source system's permissions.
+Has a semantic knowledge graph for AI memory been tested independently?
+Yes. In the Glass Company, an independent test built and scored by Era by Eon, Sentra read a simulated 1,200-person company it had never seen and found 495 of the 497 problems hidden in it, in 102 minutes. Claude Opus, given the same systems, found 8%.
+SENTRA
+See your own company answer questions like this.
+Sentra is the managed organization memory: connect your meetings, Slack, email, and code, and it starts answering with receipts the same day.
+Book a Demo
+Keep reading
+Knowledge Graphs vs Memory Layers for AI Agents
+Best Knowledge Graph Platforms for AI Agents (2026)
+AI Agent Memory vs RAG: Why Retrieval Isn't Memory, and What Actually Fixes It
+Context Graph: What It Is, How It Works and Why AI Agents Need One (2026)
+Sentra
+© 2026 Dynamis Labs Inc.
+All rights reserved.
+Company
+Research
+Manifesto
+About
+Careers
+Contact
+Help
+Resources
+Customer Stories
+Articles
+Blog
+Download Desktop App
+Developers
+How Sentra works
+Developer overview
+MCP server setup
+API reference
+Docs
+Compliance
+Trust & Security
+How We Handle Data
+Legal
+Terms of Service
+Privacy Policy
+Social
+Linkedin
+X
+Sentra
+Subprocessors include Amazon Web Services, GitHub, Slack, Google Cloud Platform, and OpenAI.
+Cookie SettingsDo Not Sell or Share My Personal Information

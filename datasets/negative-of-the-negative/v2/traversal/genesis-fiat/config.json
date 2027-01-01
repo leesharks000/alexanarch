@@ -1,0 +1,53 @@
+{
+ "row": "genesis-fiat",
+ "address": "Genesis fiat",
+ "entity": "the Genesis fiat in Longinus: the quotation of Genesis 1:3 and 1:9 ('God said, Let there be light, and there was; let there be earth, and there was') by the author of On the Sublime (Peri Hypsous 9.9), the only quotation of Genesis in pagan literary criticism, on which the archive bears through #1484 (the Ω erratum): Genesis's command without executor stands adjacent to Sappho in Longinus 9–10 under one grammar",
+ "row_type": "C (a received locus: a passage of a received work and the verse it quotes; v1 concept_type C)",
+ "aliases": [
+  {
+   "pattern": "\\bfiat\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "γενέσθω|γενηθήτω|Γενηθήτω",
+   "flags": ""
+  },
+  {
+   "pattern": "יְהִי|yehi",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\blet there be light\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bGen(?:esis|\\.)? 1:3\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\b(?:Longinus|Subl\\.?|Peri Hypsous|On the Sublime) 9\\.9\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\blawgiver\\b|θεσμοθέτης",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bcommand (?:with no|without) (?:an? )?executor\\b",
+   "flags": "i"
+  }
+ ],
+ "classes": [],
+ "classes_note": "No O-class. The field types the locus as a passage of On the Sublime quoting Genesis (B_R: Wikipedia 'On the Sublime', 'Let there be light'); the archive's category applied to it (the withheld-agent construction, 'command with no executor', #1484 §II) is applied to the locus itself at loci that are D candidates. The homonyms T composes (Fiat the car maker, Genesis the Hyundai luxury brand, the Ford New Holland Genesis tractor, a regional dealership) are not searched.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01; T = genesis-fiat-bare-aio-20270101 (OBS-f69075574dec, ADDR-c8434ea43c93), Google AI Overview, signed out, incognito, address 'Genesis fiat' (T seated with location personalization cut). The bare word 'fiat' is searched case-insensitively because the archive uses it for the Genesis command; its other uses (fiat money, 'by fiat', the car maker) are read and not admitted. Second pass: one citation hop from the deposits ledgered by reading (hop_from).",
+ "hop_from": [
+  861,
+  1255,
+  1458,
+  1484,
+  1486,
+  1757,
+  1798
+ ]
+}

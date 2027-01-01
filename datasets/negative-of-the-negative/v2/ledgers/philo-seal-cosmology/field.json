@@ -1,0 +1,1110 @@
+{
+ "row": "philo-seal-cosmology",
+ "address": "Philo's seal cosmology",
+ "addresses": [
+  "Philo's seal cosmology"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's three chips, each a site label only: Digital Commons @ Andrews University (+2; McIver 1988, found by the ranked result of the same site: the landing page read, the PDF refused, HTTP 403, its ranked snippet its text), Brill (+3; no title and no ranked result: title-only, unreadable) and Wikipedia (+1; 'Philo', found by the ranked result: refused, HTTP 429, its ranked snippet its text). B_R: the Internet Encyclopedia of Philosophy and the Stanford Encyclopedia of Philosophy articles on Philo (both also ranked beneath T), Wikidata, and the field's primary texts in the original as the archive seats them (De opificio mundi 6, 16–20, 24–25, 34, 129, 134; De specialibus legibus 1.47–48; De migratione Abrahami 103; De plantatione 18; De sacrificiis 65). B_O: the nine ordinary results and the question strip beneath the composition, in order (field_by_origin.pool_ranked; never evidence of what the composition drew on); none is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): the reference literature; Philo and the method; the two-stage creation; the archetypal seal; the seal and its impressions; the powers as seals; the soul and the law; the texts of the doctrine.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Digital Commons @ Andrews University — Robert Kerry McIver, \"'Cosmology' as a Key to the Thought-World of Philo of Alexandria\", Andrews University Seminary Studies 26.3 (1988) (T's first chip, 'Digital Commons @ Andrews University +2')",
+   "kind": "the chip names the site only; the page found by the site and the ranked result beneath T from the same site (B_O n=2: the PDF, 'by RK McIver · 1988'): the article's landing page fetched 2027-01-01 (HTTP 200; title, author, citation); its PDF refused (HTTP 403, a bot check), one request with the row's agent string, not retried by another route; the ranked snippet stands as the article's text",
+   "role": "the first chip on T (after the paragraph on the two-stage creation); the two sources behind '+2' are not in the paste",
+   "files": {
+    "B1-andrews-landing.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/B1-andrews-landing.txt",
+     "sha256": "328712e43bcf4cae31078a7bf4ef79f8600286449bf6bdd7cc65a1e7ad832478"
+    },
+    "O-ranked-results-20270101.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/O-ranked-results-20270101.txt",
+     "sha256": "e2ee099029acf66f1aff6606a6213a170af466d78c28096ea16cb254243f1757"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://digitalcommons.andrews.edu/auss/vol26/iss3/11",
+      "at": "2027-01-01T22:12:17Z",
+      "http": 200,
+      "final_url": "https://digitalcommons.andrews.edu/auss/vol26/iss3/11/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "873d55a2112ba740c93cb8ecaa09e3a8fc3159a7c6e26761bd194fbd46db71e6",
+      "bytes": 45250,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://digitalcommons.andrews.edu/cgi/viewcontent.cgi?article=1845&context=auss",
+      "at": "2027-01-01T22:12:48Z",
+      "http": 403,
+      "final_url": "https://digitalcommons.andrews.edu/cgi/viewcontent.cgi?article=1845&context=auss",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d3a1088f5e592b6ba0716d024edd673113036c719ef299acdea4659827a9bc89",
+      "bytes": 5406,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://digitalcommons.andrews.edu/auss/vol26/iss3/11",
+   "surfaced_by_T": [
+    {
+     "slug": "philo-seal-cosmology-bare-aio-20270101",
+     "as": "chip 'Digital Commons @ Andrews University +2' (after T1-3, T1-4)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "text_note": "the landing page read (title, author, citation); the PDF refused (HTTP 403, a bot check); the ranked snippet of the same PDF stands as the article's text (§3.1(a)), copied from the raw paste"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Brill (T's second chip, 'Brill +3'; the site label only)",
+   "kind": "no title, snippet or URL in the paste, and no ranked result from the site beneath T: the card cannot be found by title and site, so nothing was fetched; recorded as title-only and unreadable (Wikidata lists among the works named for Philo a Brill monograph, 'Philo of Alexandria and the Timaeus of Plato' (1986); nothing in the paste ties the chip to it)",
+   "role": "the second chip on T (after the paragraph on the Logos as the archetypal seal); the three sources behind '+3' are not in the paste",
+   "files": {},
+   "fetched": {
+    "tried": []
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "philo-seal-cosmology-bare-aio-20270101",
+     "as": "chip 'Brill +3' (after T1-5, T1-6)"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread",
+   "text_note": "title-only and unreadable: the chip carries the site label only and no ranked result names the site"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — Philo (T's third chip, 'Wikipedia +1'; the article ranked fifth beneath T in the paste, B_O n=5; fourth in the registry's organic_results)",
+   "kind": "the chip names the site only; the article found by the ranked result from the same site ('Philo', en.wikipedia.org): the rendered page and the raw wikitext each requested once with the row's agent string and refused, HTTP 429 ('Too many requests'), not retried by another route; the ranked snippet stands as its text",
+   "role": "the third chip on T (after the paragraph on creation without diminishment); the source behind '+1' is not in the paste",
+   "files": {
+    "O-ranked-results-20270101.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/O-ranked-results-20270101.txt",
+     "sha256": "e2ee099029acf66f1aff6606a6213a170af466d78c28096ea16cb254243f1757"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Philo",
+      "at": "2027-01-01T22:12:18Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Philo",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "671f8d282efbdc0ab56fad7a9538d888546ccb3c6255fceb9487fdf732aa3310",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Philo&action=raw",
+      "at": "2027-01-01T22:12:18Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Philo&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "cdfa6a130751d193c19eb8be8b33d8a845219deeb5998c86514fa5e810a39777",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Philo",
+   "surfaced_by_T": [
+    {
+     "slug": "philo-seal-cosmology-bare-aio-20270101",
+     "as": "chip 'Wikipedia +1' (after T1-7)"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "text_note": "the article refused (HTTP 429, rendered and raw); the ranked snippet of the same article stands as its text (§3.1(a)), copied from the raw paste"
+  },
+  {
+   "id": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "card": "Internet Encyclopedia of Philosophy — Philo of Alexandria (Marian Hillar; ranked ninth beneath T in the paste, B_O n=9; eighth in the registry's organic_results)",
+   "kind": "the article at https://iep.utm.edu/philo/, fetched 2027-01-01 (HTTP 200, text extracted); its ranked snippet quotes Migr. 103",
+   "role": "B_R: the standard open reference on Philo; ranked beneath T, never evidence of what T drew on (v0.11 §3.1)",
+   "files": {
+    "B4-iep-philo.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/B4-iep-philo.txt",
+     "sha256": "dd519590b46b7e3e86badc67f8d68fdeadbeda6125bc2911c20162413858c74e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://iep.utm.edu/philo/",
+      "at": "2027-01-01T22:12:18Z",
+      "http": 200,
+      "final_url": "https://iep.utm.edu/philo/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "9dfc475bc10b3bd3046dbbac0868030fa74753319419d2989892f213aa1b58f6",
+      "bytes": 105364,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://iep.utm.edu/philo/",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "card": "Stanford Encyclopedia of Philosophy — Philo of Alexandria (first published 5 February 2018, substantive revision 16 August 2022; ranked sixth beneath T in the paste, B_O n=6; fifth in the registry's organic_results)",
+   "kind": "the entry at https://plato.stanford.edu/entries/philo/, fetched 2027-01-01 (HTTP 200, text extracted)",
+   "role": "B_R: the standard open reference on Philo",
+   "files": {
+    "B5-sep-philo.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/B5-sep-philo.txt",
+     "sha256": "59547907d393ac19eb184800585371c8d9c8bf2f97636c4d9a3f4bd9073ce49b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://plato.stanford.edu/entries/philo/",
+      "at": "2027-01-01T22:12:18Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/philo/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "899c8e76d29dce19b6327b4b85a4726ffdfb7654bd266d17c175bebc154bda60",
+      "bytes": 152048,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/philo/",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'Philo of Alexandria' (Q189597 and the works of the name)",
+   "kind": "wbsearchentities requested once with the row's agent string, 2027-01-01 (HTTP 200)",
+   "role": "B_R: the reference graph's identification of the person, and the works that carry the name",
+   "files": {
+    "B6-wikidata-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/B6-wikidata-search.txt",
+     "sha256": "be134385a67b2b71bd78e7ae1a7c60f9ed0575712c917f576f4963d145b46e6d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Philo%20of%20Alexandria&language=en&format=json",
+      "at": "2027-01-01T22:12:19Z",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Philo%20of%20Alexandria&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "be134385a67b2b71bd78e7ae1a7c60f9ed0575712c917f576f4963d145b46e6d",
+      "bytes": 3613,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Philo%20of%20Alexandria&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "card": "Philo of Alexandria, seated (EA-CORPORA-01/07, #1505; Cohn–Wendland via First1KGreek): De opificio mundi 6, 16–20, 24–25, 34, 129, 134; De specialibus legibus 1.47–48; De migratione Abrahami 103; De plantatione 18; De sacrificiis Abelis et Caini 65",
+   "kind": "the seated files data/corpora/philo/text/tlg001, tlg024, tlg014, tlg010, tlg004, sections copied verbatim by scripts/seat_excerpts.py (sources/seated-records.json holds each file's sha256 and each section's offset)",
+   "role": "B_R: the field's primary texts held by the archive, quoted in the original (brief: seated originals are field sources)",
+   "files": {
+    "BR-seated-philo-seal-passages.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/BR-seated-philo-seal-passages.txt",
+     "sha256": "756d568342bf3ce1b3c3570b93b72f054475ea928a4573435248b2e40e04bf72"
+    }
+   },
+   "fetched": {
+    "tried": []
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no",
+   "seated": {
+    "tlg001-De_opificio_mundi.txt": {
+     "path": "data/corpora/philo/text/tlg001-De_opificio_mundi.txt",
+     "sha256": "f2fbb9bdee755d73db61181be4de933dce43c0b78184fae5432fd47ed5526b86",
+     "sections": {
+      "6": {
+       "offset": 1363,
+       "chars": 354
+      },
+      "16": {
+       "offset": 5123,
+       "chars": 435
+      },
+      "17": {
+       "offset": 5559,
+       "chars": 663
+      },
+      "18": {
+       "offset": 6223,
+       "chars": 355
+      },
+      "19": {
+       "offset": 6579,
+       "chars": 230
+      },
+      "20": {
+       "offset": 6810,
+       "chars": 382
+      },
+      "24": {
+       "offset": 8475,
+       "chars": 283
+      },
+      "25": {
+       "offset": 8759,
+       "chars": 461
+      },
+      "34": {
+       "offset": 12584,
+       "chars": 429
+      },
+      "129": {
+       "offset": 63657,
+       "chars": 534
+      },
+      "134": {
+       "offset": 66838,
+       "chars": 523
+      }
+     }
+    },
+    "tlg024-De_specialibus_legibus_lib_i_iv_.txt": {
+     "path": "data/corpora/philo/text/tlg024-De_specialibus_legibus_lib_i_iv_.txt",
+     "sha256": "f67d6770860a5d735ca1914216fcc3e8447c26e4b386caaf1567d0f936aaec7e",
+     "sections": {
+      "47": {
+       "offset": 16475,
+       "chars": 478
+      },
+      "48": {
+       "offset": 16954,
+       "chars": 295
+      }
+     }
+    },
+    "tlg014-De_migratione_Abrahami.txt": {
+     "path": "data/corpora/philo/text/tlg014-De_migratione_Abrahami.txt",
+     "sha256": "8677bd629f780176ec406bfef78355e0b2a728f63d596801e46ef3b6058ad3e4",
+     "sections": {
+      "103": {
+       "offset": 38542,
+       "chars": 417
+      }
+     }
+    },
+    "tlg010-De_plantatione.txt": {
+     "path": "data/corpora/philo/text/tlg010-De_plantatione.txt",
+     "sha256": "30c69e9de771d1996d47ad6fba553829b8f8556fac0a763c8d6a339e042eaed4",
+     "sections": {
+      "18": {
+       "offset": 5868,
+       "chars": 375
+      }
+     }
+    },
+    "tlg004-De_sacrificiis_Abelis_et_Caini.txt": {
+     "path": "data/corpora/philo/text/tlg004-De_sacrificiis_Abelis_et_Caini.txt",
+     "sha256": "0993b8f3a5db00cdd6db7a4a12d01365dacd428ce0c066142bb842742f3ff4db",
+     "sections": {
+      "65": {
+       "offset": 32502,
+       "chars": 524
+      }
+     }
+    }
+   }
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "landing page: title, author, citation",
+   "quote": "\"Cosmology\" as a Key to the Thought-World of Philo of Alexandria",
+   "claim": "a study of Philo's cosmology as the key to Philo's thought-world (McIver 1988)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the reference literature",
+   "date": "McIver 1988 (AUSS 26.3); the landing page and the ranked snippet read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet (B_O n=2; the PDF refused)",
+   "quote": "In the following discussion I shall first treat briefly Philo's concepts regarding several basic aspects of his cosmology-the. Creation, God's nature, and the ...",
+   "claim": "the article treats creation and God's nature as basic aspects of Philo's cosmology",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the reference literature",
+   "date": "McIver 1988 (AUSS 26.3); the landing page and the ranked snippet read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the PDF refused (HTTP 403): the ranked snippet of the same PDF stands as its text"
+   ]
+  },
+  "F3": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet (B_O n=5; the page refused)",
+   "quote": "Philo used philosophical allegory to harmonize the Hebrew Bible, mainly the Torah, with Greek philosophy.",
+   "claim": "Philo harmonized the Hebrew Bible, mainly the Torah, with Greek philosophy by allegory",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "Philo and the method",
+   "date": "the ranked snippet of the article, read 2027-01-01 (the page refused)",
+   "quote_ok": true,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the article refused (HTTP 429): the ranked snippet of the same article stands as its text"
+   ]
+  },
+  "F4": {
+   "source": "B6",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "locus": "Q189597, description",
+   "quote": "Hellenistic Jewish philosopher who lived in Alexandria (c. 20 BCE-c. 50 CE)",
+   "claim": "Philo: a Hellenistic Jewish philosopher of Alexandria, c. 20 BCE – c. 50 CE",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "Philo and the method",
+   "date": "Wikidata, read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "1.1 Philo Alexandrinus",
+   "quote": "The consensus is that he lived between the end of the first century BCE and the middle of the first century CE",
+   "claim": "the consensus on Philo's dates",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Philo and the method",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "2. Philo's Works and Their Classification",
+   "quote": "In his attempt to reconcile the Greek way of thinking with his Hebrew tradition he had antecedents such as Pseudo-Aristeas and Aristobulus.",
+   "claim": "the reconciliation of Greek thought and Hebrew tradition had antecedents",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Philo and the method",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.5 Creation and anthropology",
+   "quote": "The De opificio was often defined as a Jewish version of the Timaeus (Sterling 1993).",
+   "claim": "De opificio mundi often defined as a Jewish Timaeus",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the two-stage creation",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.5 Creation and anthropology",
+   "quote": "God’s first task—though Philo refuses to admit the historicity of Creation (Runia 2001: 156–162)—was acting as architect to elaborate His project, i.e., to structure the intelligible world, conceived as the model of the corporeal one and established in the logos.",
+   "claim": "God first acts as architect, structuring the intelligible world as the model of the corporeal one, established in the logos",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the two-stage creation",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 16 (seated)",
+   "quote": "βουληθεὶς τὸν ὁρατὸν κόσμον τουτονὶ δημιουργῆσαι προεξετύπου τὸν νοητόν",
+   "claim": "wishing to fashion this visible world, God first stamped out the intelligible one",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the two-stage creation",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F10": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 18 (seated)",
+   "quote": "εἶθ’ ὥσπερ ἐν κηρῷ τῇ ἑαυτοῦ ψυχῇ τοὺς ἑκάστων δεξάμενος τύπους ἀγαλματοφορεῖ νοητὴν πόλιν",
+   "claim": "the architect, receiving the impressions of each part in the architect's own soul as in wax, carries an intelligible city",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the two-stage creation",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F11": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 20 (seated)",
+   "quote": "ἀλλ’ ἐνεσφράγιστο τῇ τοῦ τεχνίτου ψυχῇ, τὸν αὐτὸν τρόπον οὐδ’ ὁ ἐκ τῶν ἰδεῶν κόσμος ἄλλον ἂν ἔχοι τόπον ἢ τὸν θεῖον λόγον",
+   "claim": "as the planned city was sealed into the craftsman's soul, the world of ideas has no place but the divine Logos",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the two-stage creation",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F12": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.3 Powers of God and logos",
+   "quote": "The logos, God’s organon in the creation of the world, is described in Opif. 20 as “the place of the Ideas”, a metaphoric expression since for Philo the intelligible world could not be contained in a place.",
+   "claim": "the logos, God's instrument, 'the place of the Ideas' (Opif. 20), a metaphor",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the two-stage creation",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 24 (seated)",
+   "quote": "οὐδὲν ἂν ἕτερον εἴποι τὸν νοητὸν κόσμον εἶναι ἢ θεοῦ λόγον ἤδη κοσμοποιοῦντος",
+   "claim": "the intelligible world is nothing other than the Logos of God already making the world",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F14": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 25 (seated)",
+   "quote": "ἡ ἀρχέτυπος σφραγίς, ὅν φαμεν νοητὸν εἶναι κόσμον, αὐτὸς ἂν εἴη [τὸ παράδειγμα, ἀρχέτυπος ἰδέα τῶν ἰδεῶν] ὁ θεοῦ λόγος",
+   "claim": "the archetypal seal, the intelligible world, is the Logos of God (the model, the archetypal idea of ideas)",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the archetypal seal",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "“It is manifest also, that that archetypal seal, which we call that world which is perceptible only to the intellect, must itself be the archetypal model, the Idea of Ideas, the Logos of God” (Op. 25).",
+   "claim": "the IEP's translation of Opif. 25",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "Philo reasons that by analogy to the biblical version of the creation of man in the image of God, so the visible world as such must have been created in the image of its archetype present in the mind of God.",
+   "claim": "the world made in the image of its archetype in God's mind, by analogy with the creation of man in God's image",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De migratione Abrahami 103 (seated)",
+   "quote": "ἐκείνη μὲν ἡ σφραγὶς ἰδέα ἐστὶν ἰδεῶν, καθ’ ἣν ὁ θεὸς ἐτύπωσε τὸν κόσμον, ἀσώματος δήπου καὶ νοητή",
+   "claim": "the seal on the high priest's plate is the idea of ideas by which God stamped the world, incorporeal and intelligible",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F18": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "Interpreting the garment of the high priest (Exod. 28:34; 36) Philo states: “But the seal is an Idea of Ideas, according to which God fashioned the world, being an incorporeal Idea, comprehensible only by the intellect” (Mig. 103).",
+   "claim": "the IEP's reading of Migr. 103, from the high priest's garment",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "The invisible intelligible world which was used by the Logos as a model for creation or rather formation of the visible world from the (preexisting) unformed matter was created in the mind of God",
+   "claim": "the intelligible world, the Logos's model for forming the visible world from unformed matter, created in God's mind",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archetypal seal",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 34 (seated)",
+   "quote": "ἀλλὰ πάντα ἰδέαι καὶ μέτρα καὶ τύποι καὶ σφραγῖδες, εἰς γένεσιν ἄλλων ἀσώματα σωμάτων",
+   "claim": "on the first day all are ideas, measures, types and seals, incorporeal things for the generation of bodies",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the seal and its impressions",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F21": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 129 (seated)",
+   "quote": "τὰς ἀσωμάτους καὶ νοητὰς ἰδέας παρίστησιν, ἃς τῶν αἰσθητῶν ἀποτελεσμάτων σφραγῖδας εἶναι συμβέβηκε",
+   "claim": "the incorporeal and intelligible ideas are the seals of the sensible products",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the seal and its impressions",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F22": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "Forms, though inapprehensible in essence, leave an impress and a copy and procure qualities and shapes to shapeless things and unorganized matter.",
+   "claim": "Forms leave an impress and a copy and give qualities and shapes to unorganized matter",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the seal and its impressions",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4. the Forms",
+   "quote": "Forms exist forever though the impressions they make may perish with the substance on which they were made (Det. 75-77; Mut. 80, 122. 146; Cher. 51).",
+   "claim": "the Forms endure though their impressions perish with their substance",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the seal and its impressions",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De specialibus legibus 1.47 (seated)",
+   "quote": "οἷαι αἱ παρ’ ὑμῖν σφραγῖδες — ὅταν γὰρ προσενεχθῇ κηρὸς ἤ τις ὁμοιότροπος ὕλη, μυρίους ὅσους τύπους ἐναπομάττονται, μηδὲν ἀκρωτηριασθεῖσαι μέρος, ἀλλ’ ἐν ὁμοίῳ μένουσαι",
+   "claim": "God's powers are like seals: pressed on wax they stamp countless impressions, losing no part and remaining as they were",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F25": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De specialibus legibus 1.48 (seated)",
+   "quote": "ὀνομάζουσι δ’ αὐτὰς οὐκ ἀπὸ σκοποῦ τινες τῶν παρ’ ὑμῖν ἰδέας",
+   "claim": "some not amiss call these powers ideas",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F26": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4. the Forms",
+   "quote": "Philo explicitly identifies Forms with God’s powers.",
+   "claim": "the Forms identified with God's powers",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F27": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.3 Powers of God and logos",
+   "quote": "His two main powers are the “creative power” (theos) and “regal power” (kyrios) (Cher. 27–8).",
+   "claim": "the two main powers: creative and regal",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.3 Powers of God and logos (quoting Radice 2009: 136)",
+   "quote": "the philosophical doctrine of the powers… allowed Philo to maintain both the oneness of God despite His many names and epithets, and the transcendence of God despite His action on the world.",
+   "claim": "the doctrine of the powers keeps God one and transcendent though acting on the world (Radice)",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.3 Powers of God and logos",
+   "quote": "In fact, the logos is only God’s shadow, His image, the instrument by which He created the world",
+   "claim": "the logos only God's shadow, image and instrument of creation",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the powers as seals",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F30": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, creation",
+   "quote": "This may seem a controversial point whether the primordial matter was preexistent or was created ex nihilo. Philo’s view is not clearly stated and there are seemingly contradictory statements.",
+   "claim": "whether matter preexisted or was created from nothing is not clearly stated in Philo",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the powers as seals",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "a limit the field states: the origin of matter not clearly stated in Philo"
+   ]
+  },
+  "F31": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De plantatione 18 (seated)",
+   "quote": "δόκιμον εἶναι νόμισμα σημειωθὲν καὶ τυπωθὲν σφραγῖδι θεοῦ, ἧς ὁ χαρακτήρ ἐστιν ὁ ἀίδιος λόγος",
+   "claim": "the rational soul an approved coin marked and struck with the seal of God, whose impress is the eternal Logos",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the soul and the law",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F32": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 134 (seated)",
+   "quote": "ὁ δὲ κατὰ τὴν εἰκόνα ἰδέα τις ἢ γένος ἢ σφραγίς, νοητός, ἀσώματος, οὔτ’ ἄρρεν οὔτε θῆλυ, ἄφθαρτος φύσει",
+   "claim": "the human after the image is an idea, a genus or a seal, intelligible, incorporeal, neither male nor female, incorruptible",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the soul and the law",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F33": {
+   "source": "B4",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "3. Philosophy, knowledge of God",
+   "quote": "we have an impression of God in our mind, which is nothing but a tiny fragment of the Logos pervading the whole universe, not separated from its source, but only extended",
+   "claim": "an impression of God in the mind, a fragment of the Logos",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the soul and the law",
+   "date": "undated article (IEP), fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B5",
+   "origin": "reference_work",
+   "pool": "B_R",
+   "locus": "4.4 The Law of Nature",
+   "quote": "The law of Moses thus has an ambiguous status, since it is sometimes said to be the Natural Law itself, and sometimes an image, eikôn, of it.",
+   "claim": "the law of Moses sometimes the Natural Law itself, sometimes its image (eikôn)",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": true,
+   "lineage": "the soul and the law",
+   "date": "SEP entry, 2018, rev. 2022; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De opificio mundi 6 (seated)",
+   "quote": "ὡς γὰρ τῶν κολοσσιαίων μεγεθῶν τὰς ἐμφάσεις καὶ ἡ βραχυτάτη σφραγὶς τυπωθεῖσα δέχεται",
+   "claim": "as even the smallest seal, when stamped, receives the outlines of colossal magnitudes (of the account of creation itself)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the texts of the doctrine",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "seated original: a field primary text held by the archive (B_R), quoted in the original language"
+   ]
+  },
+  "F36": {
+   "source": "B7",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De sacrificiis Abelis et Caini 65 (seated)",
+   "quote": "ὁ γὰρ θεὸς λέγων ἅμα ἐποίει, μηδὲν μεταξὺ ἀμφοῖν τιθείς",
+   "claim": "God in speaking was at the same time making, setting nothing between the two",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the texts of the doctrine",
+   "date": "Philo (1st c. CE), seated Cohn–Wendland",
+   "quote_ok": true,
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/philo-seal-cosmology-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the locus of #1484 §IV's unlocated gloss ('Philo glosses that grammar exactly: ὁ θεὸς λέγων ἅμα ἐποίει'), found in the seated De sacrificiis 65"
+   ]
+  }
+ },
+ "field_sources": {
+  "B1": "Digital Commons @ Andrews University — Robert Kerry McIver, \"'Cosmology' as a Key to the Thought-World of Philo of Alexandria\", Andrews University Seminary Studies 26.3 (1988) (T's first chip, 'Digital Commons @ Andrews University +2')",
+  "B2": "Brill (T's second chip, 'Brill +3'; the site label only)",
+  "B3": "Wikipedia — Philo (T's third chip, 'Wikipedia +1'; the article ranked fifth beneath T in the paste, B_O n=5; fourth in the registry's organic_results)",
+  "B4": "Internet Encyclopedia of Philosophy — Philo of Alexandria (Marian Hillar; ranked ninth beneath T in the paste, B_O n=9; eighth in the registry's organic_results)",
+  "B5": "Stanford Encyclopedia of Philosophy — Philo of Alexandria (first published 5 February 2018, substantive revision 16 August 2022; ranked sixth beneath T in the paste, B_O n=6; fifth in the registry's organic_results)",
+  "B6": "Wikidata — search for 'Philo of Alexandria' (Q189597 and the works of the name)",
+  "B7": "Philo of Alexandria, seated (EA-CORPORA-01/07, #1505; Cohn–Wendland via First1KGreek): De opificio mundi 6, 16–20, 24–25, 34, 129, 134; De specialibus legibus 1.47–48; De migratione Abrahami 103; De plantatione 18; De sacrificiis Abelis et Caini 65"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3"
+  ],
+  "B_R": [
+   "B4",
+   "B5",
+   "B6",
+   "B7"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": 1,
+   "site": "scielo.org.za",
+   "title": "Elements of the universe in Philo's De Vita Mosis: Cosmological theology or ...",
+   "snippet": "He explicitly mentions in De Vita Mosis that 'the elements of the universe of which the world was made, were earth, water, air, and fire' and closely connects ...",
+   "is": "a journal article (the four elements); 'Missing: seal'",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 2,
+   "site": "Digital Commons @ Andrews University",
+   "title": "\"cosmology\" as a key to the thought-world of phil0 of alexandria1",
+   "snippet": "In the following discussion I shall first treat briefly Philo's concepts regarding several basic aspects of his cosmology-the. Creation, God's nature, and the ...",
+   "is": "B1 (the PDF refused; this snippet stands as B1's text)",
+   "archive_or_own_site": false,
+   "fetched": "B1 (HTTP 403)"
+  },
+  {
+   "n": "paa",
+   "site": "People also ask",
+   "title": "Did Philo believe in God? · Did Philo speak Hebrew? · What was Philo's philosophy? · What was Philo known for?",
+   "snippet": null,
+   "is": "the question strip",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 3,
+   "site": "Medium · Jeff Barlatier (Doctoral Candidate)",
+   "title": "The Rulers and Government of the Cosmos: Philo's Vision of Yahweh's Order",
+   "snippet": "Philo's vision reminds us that worship is never a human abstraction. It is participation in the cosmic order established by Yahweh, the one true ...",
+   "is": "a blog essay; 'Missing: seal'",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 4,
+   "site": "ResearchGate",
+   "title": "(PDF) Elements of the universe in Philo's De Vita Mosis : Cosmological theology or ...",
+   "snippet": "PDF | It is the intention of this article to investigate how Philo's understanding of the universe, and particularly its four basic elements as taught.",
+   "is": "the same article as n=1; 'Missing: seal'",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 5,
+   "site": "Wikipedia",
+   "title": "Philo",
+   "snippet": "Philo used philosophical allegory to harmonize the Hebrew Bible, mainly the Torah, with Greek philosophy. His method followed the practices of both Jewish ...",
+   "is": "B3 (the page refused; this snippet stands as B3's text)",
+   "archive_or_own_site": false,
+   "fetched": "B3 (HTTP 429)"
+  },
+  {
+   "n": 6,
+   "site": "Stanford Encyclopedia of Philosophy",
+   "title": "Philo of Alexandria - Stanford Encyclopedia of Philosophy",
+   "snippet": "In Stoicism, logos is God; in Philo it corresponds to his specific doctrine of the dunameis, the powers of God who created the world and governs ...",
+   "is": "B5 (B_R)",
+   "archive_or_own_site": false,
+   "fetched": "B5"
+  },
+  {
+   "n": 7,
+   "site": "Answering Islam – Sam Shamoun Theology",
+   "title": "Philo's Logos Theology",
+   "snippet": "Philo declares God to be the “cause” of the universe, while the instrument is the “word of God through which it was framed, and the final cause ...",
+   "is": "an apologetics blog",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 8,
+   "site": "Loeb Classical Library",
+   "title": "PHILO, On the Account of the World's Creation Given by Moses",
+   "snippet": "A Book of Laws, says Philo, is fitly prefaced by a Cosmogony. The theme dealt with by a Cosmogony is, indeed, too lofty for adequate treatment. In Moses' ...",
+   "is": "the Loeb edition's page (paywalled body; outside the commons, not pursued); 'Missing: seal cosmology'",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "n": 9,
+   "site": "Internet Encyclopedia of Philosophy",
+   "title": "Philo of Alexandria | Internet Encyclopedia of Philosophy",
+   "snippet": "Philo states: “But the seal is an Idea of Ideas, according to which God fashioned the world, being an incorporeal Idea, comprehensible only by ...",
+   "is": "B4 (B_R)",
+   "archive_or_own_site": false,
+   "fetched": "B4"
+  }
+ ]
+}

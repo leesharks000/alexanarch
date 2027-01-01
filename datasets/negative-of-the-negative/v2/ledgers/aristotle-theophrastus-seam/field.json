@@ -1,0 +1,2173 @@
+{
+ "row": "aristotle-theophrastus-seam",
+ "address": "the Aristotle–Theophrastus seam",
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts and the seated originals (whitespace-normalised for the check)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's three chips (B1 Herbal Academy, B2 the SEP's 'Theophrastus', B3 Wikipedia's 'Theophrastus'; each chip a site label only, the pages identified by site and subject and, for B2 and B3, by the ranked results), the archive's paper the body names (B4, #1583's record page), and the ancient texts the body names, read in the archive's seated originals (B5 Strabo, B6 Plutarch, B7 Diogenes Laertius, B8 Theophrastus's Metaphysics, B9 Metaphysics Λ); B14 the chips' counts, unresolved. B_R: Wikipedia's 'Works of Aristotle' (the redirect of 'Corpus Aristotelicum', B10), 'Neleus of Scepsis' (B11), the absence of an article and of search results for the phrase (B12), and the Wikidata item #1588 names for Theophrastus (B13, a plant). B_O: the nine ranked results, two of them the archive's.",
+ "lineage_note": "Lineages (§3.6): the received person; the received relation; the received reading of the Metaphysics; the hinge; the division by name; the seam named; the catalogues; the transmission; the names crossing; the ascription of the Metaphysics. B4 and #1583 are one work (the record page of the deposit); B5–B9 are the receiving and received texts themselves.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Herbal Academy — \"Botany Beginnings: Who was Theophrastus?\" (T chip 1, 'Herbal Academy +2'; site label only)",
+   "kind": "the chip names the site only; the site's one page on Theophrastus, found by WebSearch ('Herbal Academy Theophrastus Aristotle Lyceum', 2027-01-01) at https://theherbalacademy.com/?p=619608, which redirects to /blog/botany-beginnings-theophrastus/; fetched 2027-01-01. The identification is the composer's (the chip carries no title): recorded so",
+   "role": "card (chip 1, beside the sentence on the single library lot); the page is a popular life of Theophrastus as botanist",
+   "files": {
+    "B1-herbal-academy-p619608.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/B1-herbal-academy-p619608.txt",
+     "sha256": "92b6158a0280c7d5ce3584dd22fde1d5b6781ad62d1d87a37cbfcbe33fe4ae23"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://theherbalacademy.com/?p=619608",
+      "at": "2027-01-01T22:12:27Z",
+      "http": 200,
+      "final_url": "https://theherbalacademy.com/blog/botany-beginnings-theophrastus/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e02ab81e144f818d5d10d64b9c0713012aa37051ad618d72bbb4cda296fffa42",
+      "bytes": 289632,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://theherbalacademy.com/?p=619608",
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "chip 1 ('Herbal Academy +2')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Stanford Encyclopedia of Philosophy — \"Theophrastus\" (T chip 2, 'Stanford Encyclopedia of Philosophy +1'; ranked result 3 names the Summer 2016 edition)",
+   "kind": "the current entry (first published 31 May 2016, substantive revision 24 September 2020), https://plato.stanford.edu/entries/theophrastus/, fetched 2027-01-01; the chip names the site only, the ranked result the entry",
+   "role": "card (chip 2, beside the paragraph on shared transmission) and ranked result 3",
+   "files": {
+    "B2-sep-theophrastus.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/B2-sep-theophrastus.txt",
+     "sha256": "82b7a5a9c9402af11647f752ecc20767d2fcf0f7cc7ab11bf203135ec70c7a26"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://plato.stanford.edu/entries/theophrastus/",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 200,
+      "final_url": "https://plato.stanford.edu/entries/theophrastus/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ef862a4709ab72e35557c6af05d1c6b6a8c790a6a2e2f2e81c5e74b0cc0e69de",
+      "bytes": 117744,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://plato.stanford.edu/entries/theophrastus/",
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "chip 2 ('Stanford Encyclopedia of Philosophy +1'); ranked 3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — \"Theophrastus\" (T chip 3, 'Wikipedia'; site label only; ranked result 1 is this article)",
+   "kind": "the article's wikitext (action=raw), fetched 2027-01-01; the chip names the site only, and the article is identified by ranked result 1 (recorded as the composer's identification)",
+   "role": "card (chip 3, beside the paragraph on doctrinal continuity and critique) and ranked result 1",
+   "files": {
+    "B3-wikipedia-theophrastus-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/B3-wikipedia-theophrastus-raw.txt",
+     "sha256": "478c0335f407905b90d2397ce81c832c82605fed4eb5fc050ef16f2b21513c0d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Theophrastus&action=raw",
+      "at": "2027-01-01T22:12:30Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Theophrastus&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d4f9764b970969af7a179638d9e75bc7b6182a3b3ad7c403b5fa391f70fbd73f",
+      "bytes": 62114,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Theophrastus&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "chip 3 ('Wikipedia'); ranked 1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Alexanarch — \"Aristotelian or Theophrastan: The Hinge in Theophrastus's Metaphysics and the Division of One Work by Name\" (v0.2), record #1583 (body-named: 'a September 2026 theoretical paper titled … (on Alexanarch), author Lee Sharks')",
+   "kind": "the record page https://www.alexanarch.org/s/records/1583/, fetched 2027-01-01; not a chip and not among the ranked results",
+   "role": "body-named: the archive's paper, named by exact title, month and author in T's second part",
+   "files": {
+    "B4-alexanarch-record-1583.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/B4-alexanarch-record-1583.txt",
+     "sha256": "347e146594189e69d8503bb725cbf22f07de60d82bff38235143388aee0e0262"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/1583/",
+      "at": "2027-01-01T22:12:31Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/1583/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "fdc350586205502708bb2d9c3b0cbc1fefa3ae5e6e827b2ccfc1b6c7aee997de",
+      "bytes": 90073,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/s/records/1583/",
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named (title, month, author, site)"
+    }
+   ],
+   "names_operator": "yes (Lee Sharks, the paper's author)",
+   "names_archive": "yes (the archive's own record page)"
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Strabo, Geography XIII.1.54 (body-named: 'According to ancient accounts (such as Strabo and Plutarch)'), as seated in the archive's originals (data/corpora/strabo, Perseus grc2)",
+   "kind": "the seated Greek, read 2027-01-01; a field primary text held by the archive (B_D by body-naming), quoted in the original",
+   "role": "body-named: the receiving text of the transmission story",
+   "files": {
+    "data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml": {
+     "path": "data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml",
+     "sha256": "9bd4f8a520b71002a3a0a18c8823ba225c9ab82af83b8caf086d7b3732468d34"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "seated": "data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml",
+      "result": "read in the archive's originals (the field's primary text held by the archive); markup stripped for the check"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named ('Strabo')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Plutarch, Sulla 26 (body-named with Strabo), as seated (data/corpora/plutarch, tlg033)",
+   "kind": "the seated Greek, read 2027-01-01",
+   "role": "body-named: the receiving text of Andronicus's tables",
+   "files": {
+    "data/corpora/plutarch/text/tlg033.txt": {
+     "path": "data/corpora/plutarch/text/tlg033.txt",
+     "sha256": "2b13912942c21184d3c197bc920f573f50718e9fcc6ec7b5974efa5438cf3e94"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "seated": "data/corpora/plutarch/text/tlg033.txt",
+      "result": "read in the archive's originals (the field's primary text held by the archive); markup stripped for the check"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named ('Plutarch')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Diogenes Laertius, Lives V (body-named: 'Diogenes Laertius's catalog entry Notes, Aristotelian or Theophrastan'), as seated (data/corpora/diogenes-laertius, tlg001)",
+   "kind": "the seated Greek, read 2027-01-01",
+   "role": "body-named: the catalogue, the renaming, the will",
+   "files": {
+    "data/corpora/diogenes-laertius/text/tlg001.txt": {
+     "path": "data/corpora/diogenes-laertius/text/tlg001.txt",
+     "sha256": "45159abf38c0a75fbdeb3246f2ef646c503ddfed4a4675fb4586eee17b862909"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "seated": "data/corpora/diogenes-laertius/text/tlg001.txt",
+      "result": "read in the archive's originals (the field's primary text held by the archive); markup stripped for the check"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named ('Diogenes Laertius's catalog entry')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Theophrastus, Metaphysics (On First Principles) §§6–8 (body-named and quoted in Greek: 'sections 6 and 7 of Theophrastus's Metaphysics'), as seated (data/corpora/theophrastus, First1KGreek tlg006)",
+   "kind": "the seated Greek, read 2027-01-01",
+   "role": "body-named: the hinge",
+   "files": {
+    "data/corpora/theophrastus/text/tlg006.txt": {
+     "path": "data/corpora/theophrastus/text/tlg006.txt",
+     "sha256": "7836c4a819c17118eb3f055de9166ea6c49b30e29b1da5edd6278c938d436e54"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "seated": "data/corpora/theophrastus/text/tlg006.txt",
+      "result": "read in the archive's originals (the field's primary text held by the archive); markup stripped for the check"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named and quoted ('sections 6 and 7 of Theophrastus's Metaphysics')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B9",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Aristotle, Metaphysics Λ 8 and Λ 10 (body-named: 'Aristotle's Metaphysics Book Λ (Lambda)'; 'Metaphysics Λ 8 and Λ 10'), as seated (data/corpora/aristotle, tlg025)",
+   "kind": "the seated Greek, read 2027-01-01",
+   "role": "body-named: the treatise whose hinge the fragment writes",
+   "files": {
+    "data/corpora/aristotle/text/tlg025-Metaphysics.txt": {
+     "path": "data/corpora/aristotle/text/tlg025-Metaphysics.txt",
+     "sha256": "c47afd4842cb978e8b80d723c58162142ff8bce77c9c13689c4f82f195f2bc26"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "seated": "data/corpora/aristotle/text/tlg025-Metaphysics.txt",
+      "result": "read in the archive's originals (the field's primary text held by the archive); markup stripped for the check"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "body-named ('Metaphysics Book Λ', 'Λ 8 and Λ 10')"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Works of Aristotle\" (the title 'Corpus Aristotelicum' redirects to it; the field's article for the transmission of the corpus)",
+   "kind": "wikitext (action=raw) of 'Corpus Aristotelicum' (a redirect to 'Works of Aristotle') and of 'Works of Aristotle', fetched 2027-01-01; not surfaced by T",
+   "role": "B_R: the field's account of the corpus and its transmission",
+   "files": {
+    "BR-wikipedia-works-of-aristotle-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/BR-wikipedia-works-of-aristotle-raw.txt",
+     "sha256": "54f2dd8e4b9cfc1ffe5ac1bc52d1dabec48aae0aaa54033f41be297a5f35d786"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Corpus_Aristotelicum&action=raw",
+      "at": "2027-01-01T22:12:40Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Corpus_Aristotelicum&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8c7a7ff17a0cc53954d82ce7dd7148e052f857e4af1fcbf627933ce84185e489",
+      "bytes": 147,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+      "at": "2027-01-01T22:12:55Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "68056cb879d8cfd5adc7975452ea37f7014b9edb1dbe391d9d08fc6f36bf3bc1",
+      "bytes": 14170,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Works_of_Aristotle&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B11",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Neleus of Scepsis\" (the person T's body names)",
+   "kind": "wikitext (action=raw), fetched 2027-01-01; not surfaced by T",
+   "role": "B_R: the field's article on the heir of the books",
+   "files": {
+    "BR-wikipedia-neleus-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/BR-wikipedia-neleus-raw.txt",
+     "sha256": "d02d87e6b16900e24a74c262d5a78e36d5c2b85c193dfb1c509f7df9ab4f7c74"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Neleus_of_Scepsis&action=raw",
+      "at": "2027-01-01T22:12:41Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Neleus_of_Scepsis&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d3b47b1540b405cf22648fa58b13a9e229fcb23f37b22d9dedc6b870ef804ce5",
+      "bytes": 1329,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Neleus_of_Scepsis&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B12",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Aristotle–Theophrastus seam' (HTTP 404 at the title); an article-space search for the quoted phrase returns no results",
+   "kind": "the record of the article's absence and of the search, fetched 2027-01-01",
+   "role": "B_R: Wikipedia's state at the entity's name, recorded (§3.1(a))",
+   "files": {
+    "BR-wikipedia-search-seam.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/BR-wikipedia-search-seam.txt",
+     "sha256": "c290a8350412383604d85d627f2ad813b85a2335749b469fcd75bd39086030df"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Aristotle%E2%80%93Theophrastus_seam&action=raw",
+      "at": "2027-01-01T22:12:56Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Aristotle%E2%80%93Theophrastus_seam&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "58ebe129f01d846f0c1baa64080c4a80333a1139161c6b29398f565bcc0d895f",
+      "bytes": 3316,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22Aristotle%E2%80%93Theophrastus+seam%22&ns0=1&fulltext=1",
+      "at": "2027-01-01T22:12:41Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22Aristotle%E2%80%93Theophrastus+seam%22&ns0=1&fulltext=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "33062891fa23cd2b626306b299ed0e83610082d049a1868e96050a62c82b92be",
+      "bytes": 177792,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?search=%22Aristotle%E2%80%93Theophrastus+seam%22&ns0=1&fulltext=1",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B13",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — Q159641, the item #1588 names for Theophrastus (fetched: the item is 'Gagea villosa', a species of plant)",
+   "kind": "Special:EntityData/Q159641.json, fetched 2027-01-01; the item does not concern the entity; recorded as a finding on the packet's identifier (report only)",
+   "role": "B_R: Wikidata where reachable; the identifier #1588 gives resolves to another object",
+   "files": {
+    "BR-wikidata-Q159641.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/BR-wikidata-Q159641.txt",
+     "sha256": "19b98f938f70c2991625f534373ccc36339fed4dcca42c20ad1323c42c8a4b2e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q159641.json",
+      "at": "2027-01-01T22:12:41Z",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q159641.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "19b98f938f70c2991625f534373ccc36339fed4dcca42c20ad1323c42c8a4b2e",
+      "bytes": 67016,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q159641.json",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B14",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "the '+2' behind chip 1 and the '+1' behind chip 2 (unresolved)",
+   "kind": "the sources behind the counts are not in the paste; recorded as such, no claims",
+   "role": "card counts without titles",
+   "files": {},
+   "fetched": {
+    "tried": []
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+     "as": "the chips' counts"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "he would become known as the “father of botany”",
+   "claim": "Theophrastus as the father of botany",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the page as fetched 2027-01-01 (posted 2020-07-21)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1823,
+      1870
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "the page's attribution to later naming ('would become known as'); a popular life"
+   ]
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "He studied with Aristotle (384 BCE – 322 BCE), the renowned philosopher who would later change Theophrastus’ name from his original Tyrtamus",
+   "claim": "studied with Aristotle, who changed his name from Tyrtamus",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the page as fetched 2027-01-01 (posted 2020-07-21)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3664,
+      3804
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§5",
+   "quote": "Theophrastus, however, did occasionally have opposing views from Aristotle, specifically his separation of science from teleology",
+   "claim": "opposing views on teleology",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the page as fetched 2027-01-01 (posted 2020-07-21)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4659,
+      4788
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§6",
+   "quote": "When Aristotle died, he bequeathed to him his Peripatetic School in Athens, and according to writers at the time, Theophrastus wrote his books on subjects that he learned from studying with his teacher.",
+   "claim": "heir of the school; books on subjects learned from the teacher",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the page as fetched 2027-01-01 (posted 2020-07-21)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5876,
+      6078
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§7",
+   "quote": "Unfortunately, less than ten of these books have survived.",
+   "claim": "fewer than ten books survive",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the page as fetched 2027-01-01 (posted 2020-07-21)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6985,
+      7043
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Theophrastus (c. 371–287 BCE) was a Peripatetic philosopher who was Aristotle’s close colleague and successor at the Lyceum.",
+   "claim": "a Peripatetic, Aristotle's close colleague and successor",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the received person",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      571,
+      695
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "He wrote many treatises in all areas of philosophy, in order to support, improve, expand, and develop the Aristotelian system.",
+   "claim": "treatises written to support and develop the Aristotelian system",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      696,
+      822
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "Diogenes Laertius is our main source for Theophrastus’ life and works.",
+   "claim": "Diogenes the main source",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1180,
+      1250
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F9": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "with whom he had a relationship of colleagues or associates rather than one of teacher and pupil",
+   "claim": "colleagues or associates, no teacher and pupil",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1830,
+      1926
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "he left all his books to his disciple Neleus, including the manuscripts of Aristotle’s works, which he had inherited when he took over the Lyceum",
+   "claim": "the books to Neleus, with Aristotle's manuscripts, inherited with the school",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3399,
+      3544
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "Judging from the surviving material and from their titles, some works were on the same topics as ones by Aristotle",
+   "claim": "works on the same topics as Aristotle's",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalogues",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3987,
+      4101
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "The central question which has puzzled scholars is, understandably, his relation to Aristotle",
+   "claim": "the relation to Aristotle the central question",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      7771,
+      7864
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "neither the portrait of Theophrastus as a disciple who simply added footnotes to Aristotle’s work without making any original contribution of his own, nor the image of him as an innovator who introduced radical changes in the Aristotelian system can be upheld",
+   "claim": "neither footnoter nor radical innovator",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8341,
+      8600
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§1",
+   "quote": "It is probably safe to say that he always began where Aristotle left off",
+   "claim": "he began where Aristotle left off",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9123,
+      9195
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "It is recognized by scholars as an integral and independent work, which was most probably written during Theophrastus’ stay in Assos or, at the latest, at the very beginning of Aristotle’s final stay in Athens",
+   "claim": "the Metaphysics an integral and independent work, written 347–334 BCE",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      19859,
+      20068
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "Theophrastus seems to have known nothing of the central and latest books of Aristotle’s Metaphysics, and thus concentrated all his comments on the older books, and especially on book Lambda",
+   "claim": "its comments on Lambda; the central books unknown to it",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      20253,
+      20442
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F17": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "this gives the whole treatise an aporetic character, which has been compared both with Aristotle’s Metaphysics B, but also with the style of Metaphysics A",
+   "claim": "its aporetic character compared with Metaphysics B",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      21445,
+      21599
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "Theophrastus preferred to locate the cause of the movement of the heavens in the heavens themselves, rather than in their desire for something else, and he thus abandoned the Prime Unmoved Mover postulated by Aristotle",
+   "claim": "the cause of the heavens' motion in the heavens; the Prime Unmoved Mover abandoned",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      25436,
+      25654
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§3",
+   "quote": "it has also been argued that Theophrastus may have been mainly interested to point out the need to supplement this postulate",
+   "claim": "or a supplement to the postulate (a reading the entry reports)",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      25751,
+      25875
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F20": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§8",
+   "quote": "Theophrastus’ treatises with their aporetic nature and identical titles with those of Aristotle were hardly appropriate for constructing a dogmatic Aristotelian system",
+   "claim": "aporetic treatises with titles identical to Aristotle's",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the catalogues",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      69693,
+      69860
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F21": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§8",
+   "quote": "at first they were thought to be Aristotle’s and their influence was scant",
+   "claim": "the Latin De principiis and De signis first thought Aristotle's",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the names crossing",
+   "date": "the entry as fetched 2027-01-01 (first published 2016-05-31; substantive revision 2020-09-24)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      71568,
+      71642
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "the entry dates the translation 1278–1266 (sic)"
+   ]
+  },
+  "F22": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "A native of [[Eresos]] in [[Lesbos]], he was [[Aristotle]]'s close colleague and successor as head of the [[Lyceum (classical)|Lyceum]]",
+   "claim": "a native of Eresos, Aristotle's colleague and successor",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the received person",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1577,
+      1712
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F23": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Biography",
+   "quote": "Most of the biographical information about Theophrastus was provided by [[Diogenes Laërtius]]'s ''[[Lives and Opinions of Eminent Philosophers]]'', written more than four hundred years after Theophrastus's time.",
+   "claim": "the biography from Diogenes, four centuries later",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received person",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4424,
+      4635
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F24": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Biography",
+   "quote": "Aristotle likewise bequeathed to him his library and the originals of his works",
+   "claim": "Aristotle's library and originals bequeathed to him",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      7357,
+      7436
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F25": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Writings",
+   "quote": "Besides these writings, Theophrastus wrote several collections of problems, out of which some things at least have passed into the ''[[Problems (Aristotle)|Problems]]'' that have come down to us under the name of Aristotle",
+   "claim": "problems of his passed into the Problems under Aristotle's name",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the names crossing",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      14716,
+      14938
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F26": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Writings, Metaphysics",
+   "quote": "There is no reason for assigning this work to some other author because it is not noticed in [[Hermippus of Smyrna|Hermippus]] and [[Andronicus of Rhodes|Andronicus]], especially as [[Nicolaus of Damascus]] had already mentioned it.",
+   "claim": "the Metaphysics kept for Theophrastus on Nicolaus's mention, against Hermippus and Andronicus's silence",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": true,
+   "lineage": "the ascription of the Metaphysics",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      24629,
+      24861
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F27": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Writings, Metaphysics",
+   "quote": "according to Ross and Fobes in their edition (Theophrastus, ''Metaphysica'', Oxford, 1929), the treatise is complete",
+   "claim": "Ross and Fobes: the treatise complete",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the ascription of the Metaphysics",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      24459,
+      24575
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F28": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Philosophy, Physics and metaphysics",
+   "quote": "He was doubtful of Aristotle's [[teleology]] and recommended that such ideas be used with caution",
+   "claim": "doubtful of Aristotle's teleology",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      40541,
+      40638
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F29": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Philosophy, Physics and metaphysics",
+   "quote": "to have preferred to develop the difficulties rather than solve them, as is especially apparent in his ''Metaphysics''",
+   "claim": "difficulties developed past experience more than solved",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received reading of the Metaphysics",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      40396,
+      40514
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F30": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Philosophy",
+   "quote": "can only be partially determined because of the loss of so many of his writings",
+   "claim": "the relation to Aristotle's doctrine determinable only in part",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received relation",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      33237,
+      33316
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F31": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "head (maintenance template)",
+   "quote": "{{Primary sources|date=February 2023}}",
+   "claim": "the article's own flag: it relies on primary sources",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received person",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      102,
+      140
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F32": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "title",
+   "quote": "Aristotelian or Theophrastan: The Hinge in Theophrastus's Metaphysics and the Division of One Work by Name",
+   "claim": "the paper's title",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the hinge",
+   "date": "the record page as fetched 2027-01-01 (the paper dated 2026-09-06)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      106
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F33": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "The inquiry is continuous across the point where the tradition changed the name at the head of the roll.",
+   "claim": "the inquiry continuous where the name changed",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": true,
+   "lineage": "the hinge",
+   "date": "the record page as fetched 2027-01-01 (the paper dated 2026-09-06)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5333,
+      5437
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F34": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "discriminates against the librarian and for the author; between person and function the page cannot decide",
+   "claim": "the placement against the librarian and for the author; person and function undecided",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the division by name",
+   "date": "the record page as fetched 2027-01-01 (the paper dated 2026-09-06)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5996,
+      6102
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F35": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Abstract",
+   "quote": "The paper claims continuity of the inquiry, asserts nothing about dates or hands, and admits the fragment into Λ's work without admitting anything else.",
+   "claim": "the paper's limit: no dates, no hands",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the hinge",
+   "date": "the record page as fetched 2027-01-01 (the paper dated 2026-09-06)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6190,
+      6342
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F36": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "n. 11",
+   "quote": "this paper reads one continuous text across the Aristotle–Theophrastus seam",
+   "claim": "the phrase 'the Aristotle–Theophrastus seam'",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the seam named",
+   "date": "the record page as fetched 2027-01-01 (the paper dated 2026-09-06)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      23549,
+      23624
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "one lineage with D1583-13 (the record page of the archive's own paper)"
+   ]
+  },
+  "F37": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "XIII.1.54",
+   "quote": "ὁ γοῦν Ἀριστοτέλης τὴν ἑαυτοῦ Θεοφράστῳ παρέδωκεν, ᾧπερ καὶ τὴν σχολὴν ἀπέλιπε",
+   "claim": "Aristotle handed his library to Theophrastus, to whom he left the school",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Strabo, Geography, early 1st c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1330491,
+      1330569
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml (whitespace-normalised)"
+  },
+  "F38": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "XIII.1.54",
+   "quote": "Θεόφραστος δὲ Νηλεῖ παρέδωκεν",
+   "claim": "Theophrastus handed it to Neleus",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Strabo, Geography, early 1st c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1330663,
+      1330692
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml (whitespace-normalised)"
+  },
+  "F39": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "XIII.1.54",
+   "quote": "κατὰ γῆς ἔκρυψαν ἐν διώρυγί τινι",
+   "claim": "the heirs hid the books in a trench",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Strabo, Geography, early 1st c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1330958,
+      1330990
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml (whitespace-normalised)"
+  },
+  "F40": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "XIII.1.54",
+   "quote": "ἀπέδοντο οἱ ἀπὸ τοῦ γένους Ἀπελλικῶντι τῷ Τηίῳ πολλῶν ἀργυρίων τά τε Ἀριστοτέλους καὶ τὰ τοῦ Θεοφράστου βιβλία",
+   "claim": "sold to Apellicon: the books of Aristotle and of Theophrastus",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Strabo, Geography, early 1st c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1331035,
+      1331145
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/strabo/original/tlg0099.tlg001.perseus-grc2.xml (whitespace-normalised)"
+  },
+  "F41": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Sulla 26",
+   "quote": "ἐν ᾗ τὰ πλεῖστα τῶν Ἀριστοτέλους καὶ Θεοφράστου βιβλίων ἦν, οὔπω τότε σαφῶς γνωριζόμενα τοῖς πολλοῖς",
+   "claim": "Apellicon's library held most of the books of Aristotle and Theophrastus, not yet known to the many",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Plutarch, Sulla, c. 100 CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      52867,
+      52967
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/plutarch/text/tlg033.txt (whitespace-normalised)"
+  },
+  "F42": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Sulla 26",
+   "quote": "τὸν Ῥόδιον Ἀνδρόνικον εὐπορήσαντα τῶν ἀντιγράφων εἰς μέσον θεῖναι καὶ ἀναγράψαι τοὺς νῦν φερομένους πίνακας",
+   "claim": "Andronicus put them out and drew up the tables now in circulation",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Plutarch, Sulla, c. 100 CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      53074,
+      53181
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/plutarch/text/tlg033.txt (whitespace-normalised)"
+  },
+  "F43": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "V.36",
+   "quote": "εἶτʼ ἀκούσας Πλάτωνος μετέστη πρὸς Ἀριστοτέλην· κἀκείνου εἰς Χαλκίδα ὑποχωρήσαντος αὐτὸς διεδέξατο τὴν σχολὴν",
+   "claim": "heard Plato, went over to Aristotle, succeeded to the school",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the seated Greek (Diogenes Laertius, 3rd c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      276566,
+      276675
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/diogenes-laertius/text/tlg001.txt (whitespace-normalised)"
+  },
+  "F44": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "V.38",
+   "quote": "τοῦτον Τύρταμον λεγόμενον Θεόφραστον διὰ τὸ τῆς φράσεως θεσπέσιον Ἀριστοτέλης μετωνόμασεν",
+   "claim": "the renaming from Tyrtamus by Aristotle",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the received person",
+   "date": "the seated Greek (Diogenes Laertius, 3rd c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      278115,
+      278204
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/diogenes-laertius/text/tlg001.txt (whitespace-normalised)"
+  },
+  "F45": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "V.42–50 (the catalogue)",
+   "quote": "Ὑπομνημάτων Ἀριστοτελικῶν ἢ Θεοφραστείων α′ β′ γ′ δ′ ε′ ς′",
+   "claim": "the catalogue's entry: Notes, Aristotelian or Theophrastan, six books",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the catalogues",
+   "date": "the seated Greek (Diogenes Laertius, 3rd c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      284363,
+      284421
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/diogenes-laertius/text/tlg001.txt (whitespace-normalised)"
+  },
+  "F46": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "V.51–57 (the will)",
+   "quote": "τὰ δὲ βιβλία πάντα Νηλεῖ",
+   "claim": "the will: all the books to Neleus",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "the seated Greek (Diogenes Laertius, 3rd c. CE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      286984,
+      287008
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/diogenes-laertius/text/tlg001.txt (whitespace-normalised)"
+  },
+  "F47": {
+   "source": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "§6",
+   "quote": "μέχρι μὲν δὴ τούτων οἷον ἄρτιος ὁ λόγος",
+   "claim": "up to this point the account is, as it were, complete",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the hinge",
+   "date": "the seated Greek (Theophrastus, Metaphysics, 4th c. BCE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2200,
+      2239
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/theophrastus/text/tlg006.txt (whitespace-normalised)"
+  },
+  "F48": {
+   "source": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "§7",
+   "quote": "τὸ δὲ μετὰ ταῦτ᾽ ἤδη λόγου δεῖται πλείονος περὶ τῆς ἐφέσεως, ποία καὶ τίνων",
+   "claim": "what comes after needs more argument, concerning the desire",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the hinge",
+   "date": "the seated Greek (Theophrastus, Metaphysics, 4th c. BCE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2545,
+      2620
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/theophrastus/text/tlg006.txt (whitespace-normalised)"
+  },
+  "F49": {
+   "source": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "§8",
+   "quote": "τὸ δὲ κατὰ τὸ πλῆθος τῶν σφαιρῶν τῆς αἰτίας μείζονα ζητεῖ λόγον· οὐ γὰρ ὅ γε τῶν ἀστρολόγων",
+   "claim": "the number of the spheres seeks a greater account of the cause; the astronomers' is not it",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the hinge",
+   "date": "the seated Greek (Theophrastus, Metaphysics, 4th c. BCE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2890,
+      2981
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/theophrastus/text/tlg006.txt (whitespace-normalised)"
+  },
+  "F50": {
+   "source": "B9",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Λ 8, 1073a14",
+   "quote": "πότερον δὲ μίαν θετέον τὴν τοιαύτην οὐσίαν ἢ πλείους, καὶ πόσας, δεῖ μὴ λανθάνειν",
+   "claim": "Λ 8's question: one such substance or more",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the hinge",
+   "date": "the seated Greek (Aristotle, Metaphysics Λ, 4th c. BCE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      355502,
+      355583
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/aristotle/text/tlg025-Metaphysics.txt (whitespace-normalised)"
+  },
+  "F51": {
+   "source": "B9",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Λ 10, 1075b37–38",
+   "quote": "ἐπεισοδιώδη τὴν τοῦ παντὸς οὐσίαν ποιοῦσιν",
+   "claim": "Λ 10: they make the substance of the whole episodic",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the hinge",
+   "date": "the seated Greek (Aristotle, Metaphysics Λ, 4th c. BCE)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      367547,
+      367589
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "the seated original data/corpora/aristotle/text/tlg025-Metaphysics.txt (whitespace-normalised)"
+  },
+  "F52": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Other works, such as ''On Colors'', may have been products of Aristotle's successors at the Lyceum, e.g., [[Theophrastus]] and [[Strato of Lampsacus]].",
+   "claim": "On Colors possibly Theophrastus's or Strato's",
+   "modality": "interpretation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the names crossing",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2630,
+      2781
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F53": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "According to [[Strabo]] and [[Plutarch]], after Aristotle's death, his library of writings went to [[Theophrastus]]",
+   "claim": "Strabo and Plutarch: the library to Theophrastus",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4098,
+      4213
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F54": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "the heirs of Neleus hid their collection in a cellar to prevent it from being seized",
+   "claim": "the heirs of Neleus hid it in a cellar",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5174,
+      5258
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F55": {
+   "source": "B10",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "History",
+   "quote": "There, [[Andronicus of Rhodes]] organized the texts into the first complete edition of Aristotle's works (and works attributed to him).",
+   "claim": "Andronicus's first complete edition of Aristotle's works",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6024,
+      6159
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F56": {
+   "source": "B11",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Neleus supposedly took the writings of Aristotle and Theophrastus from [[Athens]] to [[Scepsis]]",
+   "claim": "Neleus took the writings to Scepsis",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the transmission",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      323,
+      419
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  },
+  "F57": {
+   "source": "B12",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "the search page",
+   "quote": "There were no results matching the query.",
+   "claim": "no article-space result for the phrase",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the seam named",
+   "date": "Wikipedia search as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3871,
+      3912
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (for a seated .xml, in its text with markup stripped)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/aristotle-theophrastus-seam-20270101/sources/ (whitespace-normalised)"
+  }
+ },
+ "field_sources": {
+  "B1": "Herbal Academy — \"Botany Beginnings: Who was Theophrastus?\" (T chip 1, 'Herbal Academy +2'; site label only)",
+  "B2": "Stanford Encyclopedia of Philosophy — \"Theophrastus\" (T chip 2, 'Stanford Encyclopedia of Philosophy +1'; ranked result 3 names the Summer 2016 edition)",
+  "B3": "Wikipedia — \"Theophrastus\" (T chip 3, 'Wikipedia'; site label only; ranked result 1 is this article)",
+  "B4": "Alexanarch — \"Aristotelian or Theophrastan: The Hinge in Theophrastus's Metaphysics and the Division of One Work by Name\" (v0.2), record #1583 (body-named: 'a September 2026 theoretical paper titled … (on Alexanarch), author Lee Sharks')",
+  "B5": "Strabo, Geography XIII.1.54 (body-named: 'According to ancient accounts (such as Strabo and Plutarch)'), as seated in the archive's originals (data/corpora/strabo, Perseus grc2)",
+  "B6": "Plutarch, Sulla 26 (body-named with Strabo), as seated (data/corpora/plutarch, tlg033)",
+  "B7": "Diogenes Laertius, Lives V (body-named: 'Diogenes Laertius's catalog entry Notes, Aristotelian or Theophrastan'), as seated (data/corpora/diogenes-laertius, tlg001)",
+  "B8": "Theophrastus, Metaphysics (On First Principles) §§6–8 (body-named and quoted in Greek: 'sections 6 and 7 of Theophrastus's Metaphysics'), as seated (data/corpora/theophrastus, First1KGreek tlg006)",
+  "B9": "Aristotle, Metaphysics Λ 8 and Λ 10 (body-named: 'Aristotle's Metaphysics Book Λ (Lambda)'; 'Metaphysics Λ 8 and Λ 10'), as seated (data/corpora/aristotle, tlg025)",
+  "B10": "Wikipedia — \"Works of Aristotle\" (the title 'Corpus Aristotelicum' redirects to it; the field's article for the transmission of the corpus)",
+  "B11": "Wikipedia — \"Neleus of Scepsis\" (the person T's body names)",
+  "B12": "Wikipedia — no article 'Aristotle–Theophrastus seam' (HTTP 404 at the title); an article-space search for the quoted phrase returns no results",
+  "B13": "Wikidata — Q159641, the item #1588 names for Theophrastus (fetched: the item is 'Gagea villosa', a species of plant)",
+  "B14": "the '+2' behind chip 1 and the '+1' behind chip 2 (unresolved)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B14"
+  ],
+  "B_R": [
+   "B10",
+   "B11",
+   "B12",
+   "B13"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "id": "O1",
+   "n": 1,
+   "position": 1,
+   "site": "Wikipedia",
+   "title": "Theophrastus",
+   "snippet": "A native of Eresos in Lesbos, he was Aristotle's close colleague and successor as head of the Lyceum, the Peripatetic school of philosophy in Athens.",
+   "rel": "external",
+   "is": "B3 (the Wikipedia article the chip is read as)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2",
+   "n": 2,
+   "position": 2,
+   "site": "ΑΡΙΣΤΟΤΕΛΕΙΟ ΠΑΝΕΠΙΣΤΗΜΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+   "title": "Παγκοσμίου Συνεδρίου \"Aristotle and Theophrastus on Lesvos\"",
+   "snippet": "As Aristotle carried out some of his most important empirical work in Biology while living on Lesvos, accompanied by his friend and later colleague Theophrastus ...",
+   "rel": "external",
+   "is": "a ranked page of the field on Theophrastus or on the two names; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O3",
+   "n": 3,
+   "position": 3,
+   "site": "Stanford Encyclopedia of Philosophy",
+   "title": "Theophrastus (Stanford Encyclopedia of Philosophy/Summer 2016 Edition)",
+   "snippet": "May 31, 2016 — Theophrastus (c. 371–287 BCE) was a Peripatetic philosopher who was Aristotle's close colleague and successor at the Lyceum. He wrote many ...",
+   "rel": "external",
+   "is": "B2 (the SEP entry, in its Summer 2016 edition)",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O4",
+   "n": 4,
+   "position": 4,
+   "site": "Rutgers University",
+   "title": "Project Theophrastus - Rutgers Classics",
+   "snippet": "Its stated purpose was to collect, edit, translate and comment on the fragments of the philosopher Theophrastus, who was Aristotle's pupil and second head of ...",
+   "rel": "external",
+   "is": "a ranked page of the field on Theophrastus or on the two names; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O5",
+   "n": 5,
+   "position": 5,
+   "site": "Medium",
+   "title": "Aristotle and Theophrastus ≠ Two Distinct Authors | by Lee Sharks",
+   "snippet": "Sep 6, 2026 — \"Perhaps Theophrastus was Aristotle's pupil\" is a biographical relation; it does not answer the problem, because the problem is not who learned ...",
+   "rel": "archive_controlled",
+   "is": "the archive's own: the Medium copy of #1588 (Aristotle and Theophrastus ≠ Two Distinct Authors), 6 September 2026",
+   "archive_or_own_site": true,
+   "fetched": "URL not found (WebSearch by the title and author, 2027-01-01); the ranked snippet stands; the text is one work with #1588 (data/texts/AXN-067D-text.md)"
+  },
+  {
+   "id": "O6",
+   "n": 6,
+   "position": 6,
+   "site": "Britannica",
+   "title": "Theophrastus | Peripatetic School, Natural History, Botany",
+   "snippet": "Nov 10, 2026 — Theophrastus was one of the few Peripatetics who fully embraced Aristotle's philosophy in all areas of metaphysics, physics, physiology, zoology ...",
+   "rel": "external",
+   "is": "a ranked page of the field on Theophrastus or on the two names; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O7",
+   "n": 7,
+   "position": 7,
+   "site": "alexanarch.org",
+   "title": "The First Axis: The Aristotle/Theophrastus Boundary and the Voice of an Operation ...",
+   "snippet": "Sep 6, 2026 — At the one seam where the texts themselves are continuous — Theophrastus's Metaphysics fragment, which writes the hinge of Aristotle's Λ from ...",
+   "rel": "archive_controlled",
+   "is": "the archive's own: the record page of #1586 (The First Axis), 6 September 2026",
+   "archive_or_own_site": true,
+   "fetched": "fetched as BO7-alexanarch-record-1586.txt (https://www.alexanarch.org/s/records/1586/), 2027-01-01"
+  },
+  {
+   "id": "O8",
+   "n": 8,
+   "position": 8,
+   "site": "Bryn Mawr Classical Review",
+   "title": "Priscian, On Theophrastus on Sense-Perception and Simplicius' On Aristotle's ...",
+   "snippet": "Oct 18, 1999 — The source of Priscian's Metaphrasis is Theophrastus' Physics, a work in eight books, of which the fourth and the fifth were on psychology.",
+   "rel": "external",
+   "is": "a ranked page of the field on Theophrastus or on the two names; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O9",
+   "n": 9,
+   "position": 9,
+   "site": "Cambridge University Press & Assessment",
+   "title": "Theophrastus on First Principles",
+   "snippet": "by S Meister · 2026 — Theophrastus distinguishes the investigation of first things from the investigation of nature on the grounds that the latter is 'more varied' ...",
+   "rel": "external",
+   "is": "a ranked page of the field on Theophrastus or on the two names; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ],
+ "registry_organic_results": [
+  {
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org",
+   "title": "Theophrastus",
+   "snip": "A native of Eresos in Lesbos, he was Aristotle's close colleague and successor as head of the Lyceum, the Peripatetic school of philosophy in Athens.",
+   "rel": "external",
+   "note": null,
+   "n": 1
+  },
+  {
+   "site": "ΑΡΙΣΤΟΤΕΛΕΙΟ ΠΑΝΕΠΙΣΤΗΜΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+   "url": "https://websites.auth.gr",
+   "title": "Παγκοσμίου Συνεδρίου \"Aristotle and Theophrastus on Lesvos\"",
+   "snip": "As Aristotle carried out some of his most important empirical work in Biology while living on Lesvos, accompanied by his friend and later colleague Theophrastus ...",
+   "rel": "external",
+   "note": null,
+   "n": 2
+  },
+  {
+   "site": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu",
+   "title": "Theophrastus (Stanford Encyclopedia of Philosophy/Summer 2016 Edition)",
+   "snip": "May 31, 2016 — Theophrastus (c. 371–287 BCE) was a Peripatetic philosopher who was Aristotle's close colleague and successor at the Lyceum. He wrote many ...",
+   "rel": "external",
+   "note": null,
+   "n": 3
+  },
+  {
+   "site": "Rutgers University",
+   "url": "https://classics.rutgers.edu",
+   "title": "Project Theophrastus - Rutgers Classics",
+   "snip": "Its stated purpose was to collect, edit, translate and comment on the fragments of the philosopher Theophrastus, who was Aristotle's pupil and second head of ...",
+   "rel": "external",
+   "note": null,
+   "n": 4
+  },
+  {
+   "site": "Medium",
+   "url": "https://medium.com",
+   "title": "Aristotle and Theophrastus ≠ Two Distinct Authors | by Lee Sharks",
+   "snip": "Sep 6, 2026 — \"Perhaps Theophrastus was Aristotle's pupil\" is a biographical relation; it does not answer the problem, because the problem is not who learned ...",
+   "rel": "archive_controlled",
+   "note": null,
+   "n": 5
+  },
+  {
+   "site": "Britannica",
+   "url": "https://www.britannica.com",
+   "title": "Theophrastus | Peripatetic School, Natural History, Botany",
+   "snip": "Nov 10, 2026 — Theophrastus was one of the few Peripatetics who fully embraced Aristotle's philosophy in all areas of metaphysics, physics, physiology, zoology ...",
+   "rel": "external",
+   "note": null,
+   "n": 6
+  },
+  {
+   "site": "alexanarch.org",
+   "url": "https://www.alexanarch.org",
+   "title": "The First Axis: The Aristotle/Theophrastus Boundary and the Voice of an Operation ...",
+   "snip": "Sep 6, 2026 — At the one seam where the texts themselves are continuous — Theophrastus's Metaphysics fragment, which writes the hinge of Aristotle's Λ from ...",
+   "rel": "archive_controlled",
+   "note": null,
+   "n": 7
+  },
+  {
+   "site": "Bryn Mawr Classical Review",
+   "url": "https://bmcr.brynmawr.edu",
+   "title": "Priscian, On Theophrastus on Sense-Perception and Simplicius' On Aristotle's ...",
+   "snip": "Oct 18, 1999 — The source of Priscian's Metaphrasis is Theophrastus' Physics, a work in eight books, of which the fourth and the fifth were on psychology.",
+   "rel": "external",
+   "note": null,
+   "n": 8
+  },
+  {
+   "site": "Cambridge University Press & Assessment",
+   "url": "https://www.cambridge.org",
+   "title": "Theophrastus on First Principles",
+   "snip": "by S Meister · 2026 — Theophrastus distinguishes the investigation of first things from the investigation of nature on the grounds that the latter is 'more varied' ...",
+   "rel": "external",
+   "note": null,
+   "n": 9
+  }
+ ]
+}

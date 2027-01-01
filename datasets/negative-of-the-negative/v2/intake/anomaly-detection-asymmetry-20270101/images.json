@@ -1,0 +1,12 @@
+{
+ "rule": "v0.11 draft §4.14 and BRIEF-NEW-ROWS-20270101-WAVE3.md: up to three openly licensed or public-domain images from Wikimedia Commons only; author and licence read from the Commons file page itself (WebFetch); if it cannot be read, the image is left out",
+ "images": [],
+ "attempts": [
+  {"at": "2027-01-01", "tool": "WebFetch", "url": "https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png", "result": "failed at its site (url_not_found); nothing retrieved", "candidate_for": "the autoencoder, the architecture in which the reversal was shown"},
+  {"at": "2027-01-01", "tool": "WebFetch", "url": "https://commons.wikimedia.org/wiki/File:Autoencoder_structure.png", "result": "failed at its site (url_not_found); nothing retrieved", "candidate_for": "the autoencoder"},
+  {"at": "2027-01-01", "tool": "WebFetch", "url": "https://commons.wikimedia.org/wiki/Large_Hadron_Collider", "result": "failed at its site (url_not_found); nothing retrieved", "candidate_for": "the Commons gallery of the LHC detectors, to find a CMS detector file"},
+  {"at": "2027-01-01", "tool": "WebFetch", "url": "https://commons.wikimedia.org/wiki/File:Reconstruction_autoencoders_vs_PCA.png", "result": "failed at its site (url_not_found); nothing retrieved", "candidate_for": "autoencoder reconstruction"},
+  {"at": "2027-01-01", "tool": "curl (the row's agent string)", "url": "https://commons.wikimedia.org/w/api.php (imageinfo for four candidate files)", "result": "HTTP 429; not retried"}
+ ],
+ "note": "no image: every Commons file page tried was unreadable on 2027-01-01 (WebFetch url_not_found for four pages; the Commons API refused with HTTP 429), so no author or licence could be read from a file page, and by the brief's rule the images are left out; the candidates (the autoencoder schema, a CMS detector photograph) are recorded for a later pass"
+}

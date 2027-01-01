@@ -1522,7 +1522,7 @@ def main():
          'which is being tested, iterated and revised. <a href="/non/about/">Status, method and procedure</a>.</p>',
          gnosis_line(),
          f'<p class="dl">{len(idxrows)} entries, {sum(1 for x in idxrows if x["ax"])} with an AXN (family NON). '
-         'As data: <a href="/non/index.json">index.json</a> (one row per entry) · <a href="/non/claims.json">claims.json</a> (every field claim quoted, by row) · '
+         'As data: <a href="/non/index.json">index.json</a> (one row per entry) · <a href="/non/claims.json">claims.json</a> (every field claim quoted, indexed by row, one file per row) · '
          f'each entry\'s <code>/non/{{entity}}/entity.json</code> · <a href="{HF_NON}">the dataset on the Hub</a>. '
          'Also: <a href="/non/by/">by type, case and month</a> · <a href="/non/register/">the register</a> (every address and transcript) · '
          '<a href="/non/panel/">the panel</a> (the working list).</p>',
@@ -1651,14 +1651,28 @@ def main():
                 continue
             cl.append({"row": k_, "id": cid, "quote": q, "source": f.get("source"), "source_label": fs.get(f.get("source")),
                        "locus": f.get("locus"), "url": f"{BASE}/non/{k_}/"})
+    # Split by row (operator, 2027-01-01 18:20 EST: "split by row"): the single file passed the 4,000,000-byte fetch ceiling at
+    # 8,712 claims. Each row's claims are their own file, non/claims/{row}.json; claims.json stays at its address as their index.
+    by_row = {}
+    for c_ in cl:
+        by_row.setdefault(c_["row"], []).append(c_)
+    for k_ in sorted(rows):
+        files[f"non/claims/{k_}.json"] = jdump({
+            "id": f"EA-NEGONT-02-NON-CLAIMS-{k_}", "title": f"NonWiki — the field claims of /non/{k_}/, quoted",
+            "canonical": f"{BASE}/non/claims/{k_}.json", "index": f"{BASE}/non/claims.json", "date": reg.get("date"),
+            "row": k_, "axn": (AX.get(k_) or {}).get("axn"),
+            "row_sha256": hashlib.sha256((V2 / "rows" / f"{k_}.json").read_bytes()).hexdigest(),
+            "count": len(by_row.get(k_, [])), "claims": by_row.get(k_, [])})
     files["non/claims.json"] = jdump({
         "id": "EA-NEGONT-02-NON-CLAIMS", "title": "NonWiki (The Negative of the Negative) — every field claim quoted, by row",
         "canonical": f"{BASE}/non/claims.json", "date": reg.get("date"),
         "statement": ("Every field claim of every /non row with its quote as the row holds it, unquoted: a sentence-level reader matches a "
-                      "sentence against these to name the row that already holds it. The row and its ledgers are the authority; this is their index."),
-        "rows": {k_: {"axn": (AX.get(k_) or {}).get("axn"), "row_sha256": hashlib.sha256((V2 / "rows" / f"{k_}.json").read_bytes()).hexdigest()} for k_ in sorted(rows)},
+                      "sentence against these to name the row that already holds it. The row and its ledgers are the authority; this is their index. "
+                      "Split by row on 2027-01-01, when one file passed the 4,000,000-byte fetch ceiling: each row's claims are at its claims_url."),
+        "rows": {k_: {"axn": (AX.get(k_) or {}).get("axn"), "row_sha256": hashlib.sha256((V2 / "rows" / f"{k_}.json").read_bytes()).hexdigest(),
+                      "claims_url": f"{BASE}/non/claims/{k_}.json", "count": len(by_row.get(k_, []))} for k_ in sorted(rows)},
         "service": SERVICE_BLOCK, "spxi_instrument": _spxi_record(f"{BASE}/non/"),
-        "count": len(cl), "claims": cl})
+        "count": len(cl)})
     files["non/index.json"] = jdump({
         "id": "EA-NEGONT-02-NON", "title": "NonWiki (The Negative of the Negative) — table of contents",
         "canonical": f"{BASE}/non/", "version": reg.get("version"), "date": reg.get("date"),

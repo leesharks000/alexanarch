@@ -1,0 +1,282 @@
+"""Claim ledgers of the /non row peircean-semiosis (2027-01-01): field (B_D, B_R), the ranked pool (B_O, recorded, never
+evidence), the archive (deposits, CAP). Every quote is checked by build_row.py against its saved text, the transcript,
+the deposit text or the registry, and archive quotes are located by offset. Adapted from the-logos intake (2027-01-01),
+itself from operative-semiotics (2026-12-31) and longinus-on-the-sublime (2026-11-17)."""
+
+IN = "datasets/negative-of-the-negative/v2/intake/peircean-semiosis-20270101/"
+SLUG_ENTRY = "peircean-semiosis-bare-aio-20270101"       # the address's registry entry (ADDR-1f82a64f48e9)
+SLUG_T = "peircean-semiosis-bare-aio-20270101"           # T: the entry itself (OBS-5b5d23e2b97a)
+RAW_T = "rebuild/capture-registry/intake-20270101-non-received/run-peircean-semiosis.txt"
+RAW_SHA = "b11f8b110e35c2fe2adee2af4a01c600d5ee1e603bf8f5c0e23363206172f6f9"   # as the registry's notes.source records
+CHIPS = ["[chip: Wikipedia +2]", "[chip: The Cynefin Co +1]", "[chip: Oxford Academic +2]", "[chip: Stanford Encyclopedia of Philosophy +3]"]
+
+# ---- field sources -------------------------------------------------------------------------------------------
+# id, origin, pool, card label, kind, files (saved text), fetch ids, title_only, role
+SOURCES = [
+    ("B1", "card", "B_D", "Wikipedia — Semiotic theory of Charles Sanders Peirce (T's first chip, 'Wikipedia +2', site label only; identified by the site's one ranked result beneath T)",
+     "the chip shows only its site label; the page is identified as the site's one ranked result beneath T (B_O n=1), https://en.wikipedia.org/wiki/Semiotic_theory_of_Charles_Sanders_Peirce; the rendered page and the raw wikitext refused, HTTP 429 (one request each with the row's agent string, and one later retry of the raw by the same route, refused again; no other route); its text here is the ranked snippet of the same page, copied from the raw paste",
+     ["B1-wikipedia-ranked-snippet.txt"], ["B1-wikipedia-peirce-semiotic-page", "B1-wikipedia-peirce-semiotic-raw", "B1-wikipedia-peirce-semiotic-raw-retry1"], False,
+     "the chip after T's sign/representamen line; the two sources behind '+2' are not in the paste; the identification by site is the composer's and is marked so"),
+    ("B2", "card", "B_D", "The Cynefin Co — Signs All the Way Down (T's second chip, 'The Cynefin Co +1', site label only; identified by the site's one ranked result beneath T)",
+     "the chip shows only its site label; the page is identified as the site's one ranked result beneath T (B_O n=7), dated 'May 3, 2026'; fetched at https://thecynefin.co/signs-all-the-way-down/ (the site's slug form) and answered with a bot check ('Please wait while your request is being verified...'), unread, not retried; its text here is the ranked snippet, copied from the raw paste",
+     ["B2-cynefin-ranked-snippet.txt"], ["B2-cynefin-signs-all-the-way-down"], False,
+     "the chip after T's interpretant line; the source behind '+1' is not in the paste"),
+    ("B3", "card", "B_D", "Oxford Academic (T's third chip, 'Oxford Academic +2', site label only)",
+     "the chip shows only its site label, with no title, and no result of the site is ranked beneath T; no page can be found by title and site; recorded as title-only and unreadable, with that reason",
+     [], [], True,
+     "the chip after T's icon line; no text, so no claim"),
+    ("B4", "card", "B_D", "Stanford Encyclopedia of Philosophy — Peirce's Theory of Signs (Albert Atkin; first published 13 October 2006, substantive revision 4 August 2022) (T's fourth chip, 'Stanford Encyclopedia of Philosophy +3', and named in T's opening sentence)",
+     "the entry at https://plato.stanford.edu/entries/peirce-semiotics/, fetched 2027-01-01 (HTTP 200, text extracted); ranked second beneath T (B_O n=2)",
+     ["B4-sep-peirce-semiotics.txt"], ["B4-sep-peirce-semiotics"], False,
+     "the chip after T's paragraph on infinite semiosis, and the entry T's first sentence names; carried once, in B_D (§3.1(a))"),
+    ("B5", "wikipedia", "B_R", "Wikipedia — Semiosis (the reference article on the term)",
+     "raw wikitext fetched 2027-01-01 (HTTP 200); a plain-text reading derived from the raw by scripts/derive_wikitext.py; the quotes are checked against both",
+     ["BR-wikipedia-semiosis-raw.plain.txt", "BR-wikipedia-semiosis-raw.txt"], ["BR-wikipedia-semiosis-raw"], False,
+     "B_R: the reference article whose subject is semiosis, with its hatnote to the homonym (the novel)"),
+    ("B6", "wikipedia", "B_R", "Wikidata — search for 'Peircean semiosis' (refused, HTTP 429)",
+     "wbsearchentities for 'Peircean semiosis' requested once with the row's agent string and refused, HTTP 429; not retried by another route",
+     [], ["BR-wikidata-search"], True,
+     "B_R: unreachable; no text, so no claim"),
+    ("B7", "seated_original", "B_R", "Charles S. Peirce, 'On a New List of Categories' (read 14 May 1867, PAAAS VII) and 'How to Make Our Ideas Clear' (PSM XII, 1878), seated (EA-CORPORA-38/12, #1768)",
+     "the seated files data/corpora/peirce-logic-papers-1867-1878/text/paaas-vii.ocr.txt and psm-xii.ocr.txt, lines copied verbatim into sources/BR-seated-peirce-1867-1878.txt (sources/seated-records.json holds the seated files' sha256 and the line ranges)",
+     ["BR-seated-peirce-1867-1878.txt"], [], False,
+     "B_R: the field's primary texts held by the archive, quoted in the original language (English) as seated, OCR included"),
+]
+
+W1 = "the ranked snippet of the page; read 2027-01-01"
+W2 = "the ranked snippet, dated 'May 3, 2026'; read 2027-01-01"
+W4 = "SEP entry, first published 2006-10-13, substantive revision 2022-08-04; fetched 2027-01-01"
+W5 = "article as fetched 2027-01-01 (raw)"
+W7a = "Peirce, 'On a New List of Categories', read 14 May 1867 (PAAAS VII, 1868), seated"
+W7b = "Peirce, 'How to Make Our Ideas Clear', PSM XII, January 1878, seated"
+
+# id, source, locus, quote, claim, modality, kind, kernel, const, lineage, date
+FIELD = [
+    ("F1", "B1", "ranked snippet (the page refused)", "In semiosis, every sign is an interpretant in a chain stretching both fore and aft.",
+     "every sign an interpretant in a chain stretching fore and aft", "documented", "definition", True, True, "the sign relation", W1),
+    ("F2", "B2", "ranked snippet (the page unread: bot check)", "Where Saussure's sign system is synchronic and closed, Peirce's semiosis is diachronic and open.",
+     "Peirce's semiosis diachronic and open against Saussure's synchronic, closed system", "documented", "interpretation", True, False, "semiosis as process", W2),
+    ("F3", "B4", "opening", "Peirce’s Sign Theory, or Semiotic, is an account of signification, representation, reference and meaning.",
+     "the sign theory an account of signification, representation, reference and meaning", "documented", "definition", True, True, "the theory and its place", W4),
+    ("F4", "B4", "opening", "Peirce’s accounts are distinctive and innovative for their breadth and complexity, and for capturing the importance of interpretation to signification.",
+     "distinctive for breadth, complexity and the importance of interpretation", "documented", "interpretation", False, False, "the theory and its place", W4),
+    ("F5", "B4", "opening", "Peirce also treated sign theory as central to his work on logic, as the medium for inquiry and the process of scientific discovery, and even as one possible means for ‘proving’ his pragmatism.",
+     "sign theory central to logic, inquiry and pragmatism", "documented", "fact", False, False, "the theory and its place", W4),
+    ("F6", "B4", "opening", "there are three broadly delineable accounts: a concise Early Account from the 1860s; a complete and relatively neat Interim Account developed through the 1880s and 1890s and presented in 1903; and his speculative, rambling, and incomplete Final Account developed between 1906 and 1910.",
+     "three accounts: 1860s, 1903, 1906–10", "documented", "genealogy", True, False, "the three accounts", W4),
+    ("F7", "B4", "1. Basic Sign Structure (EP2, 478)", "I define a sign as anything which is so determined by something else, called its Object, and so determines an effect upon a person, which effect I call its interpretant, that the later is thereby mediately determined by the former.",
+     "Peirce's definition of the sign (EP2, 478)", "attributed", "definition", True, True, "the sign relation", W4),
+    ("F8", "B4", "1. Basic Sign Structure", "The interpretant, the most innovative and distinctive feature of Peirce’s account, is best thought of as the understanding that we have of the sign/object relation.",
+     "the interpretant the understanding of the sign/object relation", "documented", "definition", False, True, "the sign relation", W4),
+    ("F9", "B4", "1. Basic Sign Structure", "signification is not a simple dyadic relationship between sign and object: a sign signifies only in being interpreted.",
+     "signification not dyadic: a sign signifies only in being interpreted", "documented", "definition", True, True, "the sign relation", W4),
+    ("F10", "B4", "1.1 The Signifying Element of Signs", "Peirce uses numerous terms for the signifying element including “sign”, “representamen”, “representation”, and “ground”.",
+     "sign, representamen, representation, ground: terms for the signifying element", "documented", "fact", False, False, "the sign relation", W4),
+    ("F11", "B4", "1.2 The Object", "the relationship between the object of a sign and the sign that represents it is one of determination: the object determines the sign.",
+     "the object determines the sign", "documented", "definition", False, False, "the sign relation", W4),
+    ("F12", "B4", "1.3 The Interpretant", "it is perhaps more properly thought of as the translation or development of the original sign.",
+     "the interpretant as translation or development of the sign", "documented", "interpretation", False, False, "the sign relation", W4),
+    ("F13", "B4", "2. Peirce's Early Account: 1867–8", "Peirce’s earliest significant attempt at an account of signs comes in his 1867 paper “On A New List of Categories” (W2 .49–58).",
+     "the first account in 'On a New List of Categories' (1867)", "documented", "genealogy", False, False, "the three accounts", W4),
+    ("F14", "B4", "2. Peirce's Early Account: 1867–8", "As will be obvious, this leads to an infinite chain of signs.",
+     "each interpretant a further sign: an infinite chain", "documented", "fact", False, False, "semiosis as process", W4),
+    ("F15", "B4", "2. Peirce's Early Account: 1867–8", "Some scholars (for example, Short 2004; 2007) think that infinite semiosis is a characteristic only of Peirce’s early account. Others, (Liszka 1996, Savan 1988) treat infinite semiosis as present in all of Peirce’s accounts.",
+     "contested: infinite semiosis early only (Short) or throughout (Liszka, Savan)", "contested", "interpretation", True, False, "semiosis as process", W4),
+    ("F16", "B4", "2. Peirce's Early Account: 1867–8", "This, then, is the very first outing for Peirce’s famous division of signs into Icons, Indexes, and Symbols.",
+     "the first outing of icon, index and symbol (1867, as likenesses, indices, symbols)", "documented", "genealogy", True, False, "icon, index, symbol", W4),
+    ("F17", "B4", "2.1 Thought-Signs", "Peirce claims that all thought is in signs (W2. 213).",
+     "all thought is in signs", "attributed", "fact", False, False, "semiosis as process", W4),
+    ("F18", "B4", "2.2 Infinite Semiosis", "Peirce was both aware and untroubled by infinite semiosis. In part, this is due to the anti-Cartesian project carried out in Peirce’s work in the 1860s.",
+     "untroubled by infinite semiosis, from the anti-Cartesian project", "documented", "interpretation", False, False, "semiosis as process", W4),
+    ("F19", "B4", "2.2 Infinite Semiosis (W2. 193)", "Peirce defines “intuition” as “a cognition not determined by a previous cognition of the same object” (W2. 193)",
+     "intuition defined as a cognition not determined by a previous cognition", "attributed", "definition", False, False, "semiosis as process", W4),
+    ("F20", "B4", "3. The Interim Account: 1903", "Peirce dropped the claim that an infinite chain of signs precedes any given sign (see Short 2004, 221–2).",
+     "1903: the claim of an infinite chain preceding every sign dropped", "documented", "fact", False, False, "semiosis as process", W4),
+    ("F21", "B4", "3. The Interim Account: 1903", "Logic, construed as extensive with semiotic, in Peirce’s hierarchy contained three domains … Speculative Grammar (which is the study of sign classifications); Critical Logic (which is the study of the form and evaluation of arguments); and Methodeutic",
+     "logic extensive with semiotic: speculative grammar, critical logic, methodeutic", "documented", "fact", False, False, "the theory and its place", W4),
+    ("F22", "B4", "3.1 Sign-Vehicles", "signs with these sign-vehicles are classified as qualisigns, sinsigns, and legisigns respectively.",
+     "qualisign, sinsign, legisign", "documented", "fact", False, False, "the classes of signs", W4),
+    ("F23", "B4", "3.2 Objects", "if the constraints of successful signification require that the sign reflect qualitative features of the object, then the sign is an icon.",
+     "the icon: qualitative features of the object", "documented", "definition", False, False, "icon, index, symbol", W4),
+    ("F24", "B4", "3.2 Objects", "If the constraints of successful signification require that the sign utilize some existential or physical connection between it and its object, then the sign is an index.",
+     "the index: an existential or physical connection", "documented", "definition", False, False, "icon, index, symbol", W4),
+    ("F25", "B4", "3.2 Objects", "if successful signification of the object requires that the sign utilize some convention, habit, or social rule or law that connects it with its object, then the sign is a symbol.",
+     "the symbol: convention, habit, social rule or law", "documented", "definition", False, False, "icon, index, symbol", W4),
+    ("F26", "B4", "3.2 Objects", "by 1903 Peirce was aware that it would be hard, if not impossible, to find any pure instances of icons and indices.",
+     "no pure icons or indices (by 1903)", "documented", "fact", False, False, "icon, index, symbol", W4),
+    ("F27", "B4", "3.3 Interpretants", "then the sign is a delome, or as Peirce most frequently, but confusingly, calls them, arguments.",
+     "rheme, dicent, delome (argument)", "documented", "fact", False, False, "the classes of signs", W4),
+    ("F28", "B4", "3.4 The Ten Classes of Signs", "there are, in fact, only ten types of sign.",
+     "ten classes of sign (1903)", "documented", "fact", False, False, "the classes of signs", W4),
+    ("F29", "B4", "4.1 Dividing the Object", "The former he calls the immediate object, and the later he calls the dynamic object.",
+     "immediate and dynamic object", "documented", "definition", False, False, "the three accounts", W4),
+    ("F30", "B4", "4.2 Dividing the Interpretant", "He calls these three types of interpretant, the immediate interpretant, the dynamic interpretant and the final interpretant",
+     "immediate, dynamic and final interpretant", "documented", "definition", False, False, "the three accounts", W4),
+    ("F31", "B4", "4.2.3 The Final Interpretant (CP8 .184 1909)", "that which would finally be decided to be the true interpretation if consideration of the matter were carried so far that an ultimate opinion were reached",
+     "the final interpretant (CP 8.184)", "attributed", "definition", False, False, "the three accounts", W4),
+    ("F32", "B4", "4. The Final Account: 1906–10", "it led him to see chains of signs as tending towards a definite but idealized end rather than progressing ad infinitum.",
+     "the final account: chains of signs tending to an idealized end", "documented", "interpretation", False, False, "semiosis as process", W4),
+    ("F33", "B4", "4.2 Dividing the Interpretant", "he saw the three grades of clarity or understanding as reflected in his notion of the interpretant",
+     "the grades of clarity reflected in the interpretant", "documented", "interpretation", False, False, "the three accounts", W4),
+    ("F34", "B4", "4.3.1 The Final Classification", "Peirce states explicitly that there are sixty-six classes of sign in his final typology.",
+     "sixty-six classes in the final typology", "documented", "fact", False, False, "the classes of signs", W4),
+    ("F35", "B4", "4.3 Issues with the Final Account", "there is much to the final account that is still unclear, unsatisfactory, incomplete, and controversial.",
+     "limit: the final account unclear, incomplete, controversial", "documented", "fact", True, False, "the three accounts", W4),
+    ("F36", "B4", "4. The Final Account: 1906–10", "his main outlet was correspondence with the English woman, Lady Victoria Welby.",
+     "the final account developed in correspondence with Victoria Welby", "documented", "fact", False, False, "the three accounts", W4),
+    ("F37", "B5", "lead", "or sign process, is any form of activity, conduct, or process that involves signs, including the production of meaning.",
+     "semiosis: any activity, conduct or process that involves signs", "documented", "definition", True, True, "the theory and its place", W5),
+    ("F38", "B5", "lead", "The term was introduced by Charles Sanders Peirce (1839–1914) to describe a process that interprets signs as referring to their objects, as described in his theory of sign relations, or semiotics.",
+     "the term introduced by Peirce", "documented", "genealogy", True, False, "the theory and its place", W5),
+    ("F39", "B5", "lead", "Other theories of sign processes are sometimes carried out under the heading of semiology, following on the work of Ferdinand de Saussure (1857–1913).",
+     "semiology (Saussure) the other heading", "documented", "fact", False, False, "semiosis as process", W5),
+    ("F40", "B5", "Discussion", "But semiotics has not offered clear technical definitions, nor is there agreement about how signs should be classified.",
+     "limit: no clear technical definitions, no agreement on classification", "documented", "fact", False, False, "the classes of signs", W5),
+    ("F41", "B5", "Discussion", "Thomas Sebeok suggests that a similar list of properties for life may coincide with the definition of semiosis … This has been called the Sebeok's Thesis.",
+     "Sebeok's thesis: life and semiosis coincide", "attributed", "interpretation", False, False, "later uses of the term", W5),
+    ("F42", "B5", "Discussion", "There is a new field of research activity termed biosemiotics",
+     "biosemiotics", "documented", "fact", False, False, "later uses of the term", W5),
+    ("F43", "B5", "hatnote (raw)", "the concept of semiosis in semiotic and sign processes theory|the 2018 science fiction novel",
+     "the homonym: Semiosis, the 2018 novel", "documented", "fact", False, False, "later uses of the term", W5),
+    ("F44", "B7", "New List, paaas-vii ll. 17929–17931", "Such a mediating representation may be termed an interpretant, because it fulfils the office of an interpreter, who says that a foreigner says the same thing which he himself says.",
+     "1867: the interpretant named", "documented", "definition", True, False, "the sign relation", W7a),
+    ("F45", "B7", "New List §11, paaas-vii ll. 17974–17976", "Quality (Reference to a Ground), Relation (Reference to a Correlate), Representation (Reference to an Interpretant),",
+     "1867: the three categories between being and substance", "documented", "fact", False, False, "the categories", W7a),
+    ("F46", "B7", "New List §14, paaas-vii ll. 18036–18045", "1st. Those whose relation to their objects is a mere community in some quality, and these representations may be termed Likenesses. … 2d. Those whose relation to their objects consists in a correspondence in fact … which are the same as general signs, and these may be termed Symbols.",
+     "1867: likenesses, indices, symbols", "documented", "fact", False, False, "icon, index, symbol", W7a),
+    ("F47", "B7", "New List §15, paaas-vii ll. 18080–18087", "The first would treat of the formal conditions of symbols having meaning … and this might be called formal grammar … of the force of symbols, or their power of appealing to a mind, that is, of their reference in general to interpretants, and this might be called formal rhetoric.",
+     "1867: the trivium, formal grammar, logic, formal rhetoric", "documented", "fact", False, False, "the theory and its place", W7a),
+    ("F48", "B7", "How to Make Our Ideas Clear, psm-xii ll. 18959–18963", "Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object.",
+     "1878: the pragmatic maxim", "documented", "definition", False, False, "the three accounts", W7b),
+]
+
+# the ranked pool B_O: the ordinary results beneath T, in order, from the raw paste (recorded, never evidence)
+B_O = [
+    {"n": 1, "site": "Wikipedia", "title": "Semiotic theory of Charles Sanders Peirce", "snippet": "In semiosis, every sign is an interpretant in a chain stretching both fore and aft. The relation of informational or logical determination which constrains ...", "is": "B1 (the chip's page, identified by site; refused, its snippet its text)", "archive_or_own_site": False, "fetched": "B1 (HTTP 429)"},
+    {"n": 2, "site": "Stanford Encyclopedia of Philosophy", "title": "Peirce's Theory of Signs - Stanford Encyclopedia of Philosophy", "snippet": "by A Atkin · 2006 · Cited by 1144 — Peirce's Sign Theory, or Semiotic, is an account of signification, representation, reference and meaning. Although sign theories have a long ...", "is": "B4", "archive_or_own_site": False, "fetched": "B4"},
+    {"n": "paa", "site": "People also ask", "title": "What are Peirce's three types of signs? · What exactly does \"semiotics\" mean? · What are Peirce's three categories of thought? · Did CS Peirce believe in God?", "snippet": None, "is": "the question strip", "archive_or_own_site": False, "fetched": None},
+    {"n": 3, "site": "Arkansas Tech University", "title": "Peirce - Semiotics - Research Guides Home at Arkansas Tech University", "snippet": "Oct 22, 2026 — Peirce's model laid the groundwork for much of modern semiotic theory, influencing logic, linguistics, communication studies, and philosophy.", "is": "a library research guide", "archive_or_own_site": False, "fetched": None},
+    {"n": 4, "site": "Semioticon.com", "title": "Peirce's Theory of Semiosis: Toward a Logic of Mutual Affection", "snippet": "This is a course on the development of Peirce's theory of signs (semiotics), focusing on various writings of Peirce in more or less chronological order. Just ...", "is": "a course page", "archive_or_own_site": False, "fetched": None},
+    {"n": 5, "site": "Edge.org", "title": "Peircean Semiotics", "snippet": "Peirce's theory of semiotics outlines a conceptual progression of signs from indexes, to icons, to human-created symbols. This progression moves to an ...", "is": "an essay page", "archive_or_own_site": False, "fetched": None},
+    {"n": 6, "site": "ResearchGate", "title": "The Concept of Semiosis in Peirce and Its Evolution in Cross-disciplinary Research", "snippet": "Nov 13, 2026 — Semiosis is defined as a dynamic triadic process involving sign, object, and interpretant, and is regarded as central to Peircean semiotic ...", "is": "a paper page", "archive_or_own_site": False, "fetched": None},
+    {"n": 7, "site": "The Cynefin Co", "title": "Signs All the Way Down", "snippet": "May 3, 2026 — Where Saussure's sign system is synchronic and closed, Peirce's semiosis is diachronic and open. Where Saussure's meaning is relational within a ...", "is": "B2 (the chip's page, identified by site; unread, its snippet its text)", "archive_or_own_site": False, "fetched": "B2 (bot check)"},
+    {"n": 8, "site": "SignoSemio", "title": "Charles Sanders Peirce: Semiotics / Signo", "snippet": "The process of semiosis is a triadic relationship between a sign or representamen (a first), an object (a second) and an interpretant (a third). Each of these ...", "is": "a reference page", "archive_or_own_site": False, "fetched": None},
+    {"n": 9, "site": "Reddit · r/askphilosophy", "title": "Peirce, infinite semiosis, and indices? : r/askphilosophy", "snippet": "From the earliest days of the theory of semiotics, Peirce claimed that recursion is a required component of semiosis.", "is": "a forum thread (in the raw paste; not in the registry's organic_results)", "archive_or_own_site": False, "fetched": None},
+]
+
+# T's claims (the registry's transcript string)
+T_CLAIMS = [
+    ("T1-1", "definition", "Peircean semiosis is Charles Sanders Peirce’s triadic process of meaning-making—where a sign (representamen), an object, and an interpretant work together in an ongoing chain of interpretation—explored in depth in the Stanford Encyclopedia of Philosophy entry on Peirce’s Theory of Signs.", "names B4"),
+    ("T1-2", "the sign", "Sign / representamen: The form something takes to stand for something else (a word, sound, gesture, or image).", "chip: Wikipedia +2"),
+    ("T1-3", "the object", "Object: What the sign points to or is about, which Peirce distinguished as immediate (how the sign represents it) and dynamic (the real-world thing or state of affairs behind it).", "no chip"),
+    ("T1-4", "the interpretant", "Interpretant: Not a person, but the effect the sign produces—a further sign or mental response (often classified into immediate, dynamic, and final).", "chip: The Cynefin Co +1"),
+    ("T1-5", "icon", "Icon: Works by resemblance (a portrait, diagram, or sound-effect word).", "chip: Oxford Academic +2"),
+    ("T1-6", "index", "Index: Works by a direct, causal, or physical link (smoke from fire, a footprint, a pointing finger).", "no chip"),
+    ("T1-7", "symbol", "Symbol: Works by convention, habit, or social rule (most vocabulary, traffic lights).", "no chip"),
+    ("T1-8", "against the dyad; infinite semiosis", "Unlike dyadic models that treat meaning as a fixed pair (signifier + signified), Peirce treats it as an action. Because an interpretant is itself a new sign, it can trigger another interpretant—a loop Peirce called infinite semiosis.", "no chip"),
+    ("T1-9", "the anti-Cartesian chain and its stabilizers", "In his early anti-Cartesian work, that chain reflected his rejection of unmediated \"intuitions,\" though in practice habits, inquiry, and final/logical interpretants stabilize meaning enough to act.", "chip: Stanford Encyclopedia of Philosophy +3"),
+    ("T1-10", "the categories", "Peirce tied semiosis to his three categories—Firstness (quality/possibility), Secondness (reaction/existence), and Thirdness (law/mediation)", "no chip"),
+    ("T1-11", "the branches of logic", "folded it into his broader view of logic (speculative grammar, critical logic, and methodeutic)", "no chip"),
+    ("T1-12", "later thinkers", "Later thinkers (like Charles Morris and Thomas Sebeok) broadened the term beyond philosophy into behaviorism and biosemiotics.", "no chip"),
+    ("T1-13", "closer", "If you tell me what you're using this for (a paper, coding/AI concepts, literature, or casual curiosity) and where you're getting stuck, I can tailor a concrete example or break down the 10-sign classes.", "content replaced by use"),
+]
+
+# ---- archive ledger (deposits) ---------------------------------------------------------------------------------
+# id, dep, locus, quote, claim, kind, modality, strata, kernel, lineage
+ARCH = [
+    # the earliest: the Operating System for Meaning (Johannes Sigil, 4 January 2026)
+    ("D238-01", 238, "the sources of NH-OS, From Semiotics", "**From Semiotics:** Peirce's infinite semiosis, Derrida's différance, Eco's open work. The open loop (Ω) makes these structurally explicit.",
+     "infinite semiosis among the sources the open loop (Ω) makes structurally explicit (January 2026)", "genealogy", "interpretation", ["D", "R"], True, "the archive's reception of the triad"),
+    # Mind-Control Poems (Lee Sharks and Johannes Sigil, February 2026)
+    ("D24-01", 24, "the operative semiotic remedy", "It is not semiotics in the Peircean sense (the triadic logic of sign, object, and interpretant).",
+     "the operative semiotic remedy is not semiotics in the Peircean sense", "definition", "stipulation", ["D"], False, "the archive's reception of the triad"),
+    ("D24-02", 24, "the operative semiotic remedy", "It is semiotics as **operation** — the conscious, structural transformation of the symbolic architecture through which meaning is produced, circulated, and preserved.",
+     "semiotics as operation", "definition", "stipulation", ["D"], False, "the archive's reception of the triad"),
+    # Logotic Violence v1 (28 February 2026): the Peircean floor
+    ("D1203-01", 1203, "§2.2 Defining Semiosis", "Following Peirce (1931–1958), we define semiosis as the production, transformation, and contextual interpretation of signs.",
+     "semiosis defined, following Peirce, as the production, transformation and contextual interpretation of signs", "definition", "stipulation", ["D"], True, "the Peircean floor"),
+    ("D1203-02", 1203, "§2.2 Defining Semiosis", "Semiosis does not require subjective experience; it requires structured sign-processing.",
+     "semiosis requires structured sign-processing, not subjective experience", "definition", "stipulation", ["D"], True, "the Peircean floor"),
+    # the Grundrisse planning documents (24 March 2026)
+    ("D950-01", 950, "P.11 PEIRCE, Collected Papers (1931–1958), annotation", "Peirce built the most rigorous semiotics in the Western tradition — and never asked what it costs.",
+     "the most rigorous semiotics, without a question of cost", "interpretation", "interpretation", ["D", "O"], True, "cost, bearer and commons"),
+    ("D950-02", 950, "P.11, annotation", "The triadic sign (representamen → object → interpretant) is a structural description. It has no cost variable.",
+     "the triadic sign a structural description with no cost variable", "interpretation", "interpretation", ["D", "O"], False, "cost, bearer and commons"),
+    ("D950-03", 950, "P.11, what the Grundrisse takes and leaves", "**What the Grundrisse takes:** The structural rigor. The type-signature format. **What the Grundrisse leaves:** The cost-blindness.",
+     "takes the structural rigor and the type-signature format; leaves the cost-blindness", "genealogy", "interpretation", ["D", "R"], False, "cost, bearer and commons"),
+    ("D950-04", 950, "§5b comparison with rival formalisms, Peircean semiotics", "The operator is a transformation, not a triad. The operator does not *represent* — it *changes*.",
+     "the operator a transformation, not a triad", "definition", "stipulation", ["D"], False, "cost, bearer and commons"),
+    ("D950-05", 950, "§5b comparison with rival formalisms, Peircean semiotics", "The sign produces the interpretant without anyone paying for it. The operator requires that someone bear the cost of the transformation.",
+     "in Peirce the interpretant unpaid for; the operator requires a bearer of the cost", "interpretation", "interpretation", ["D", "O"], False, "cost, bearer and commons"),
+    # Socrates as Orthonym (23 May 2026)
+    ("D123-01", 123, "note on operative semiotics", "draws methodologically on the operative-poetic tradition (Valéry; pragmatist semiotics in the Peircean line) while departing from both in its focus on cross-substrate distribution and computational instruments",
+     "operative semiotics draws on pragmatist semiotics in the Peircean line and departs from it", "genealogy", "self-description", ["R"], False, "the archive's reception of the triad"),
+    # the executive summary (#800, 9 June 2026): the defining locus
+    ("D800-01", 800, "FAQ: How does operative semiotics relate to Peircean semiotics?", "Peircean semiosis (Object → Sign → Interpretant) is a foundational predecessor.",
+     "Peircean semiosis a foundational predecessor", "genealogy", "stipulation", ["D", "R"], True, "cost, bearer and commons"),
+    ("D800-02", 800, "FAQ: How does operative semiotics relate to Peircean semiotics?", "Operative semiotics extends the Peircean triad by asking: what is the cost of this semiosis? Who bears it? Does the interpretant enrich or deplete the commons from which the sign was drawn?",
+     "the extension: the cost of the semiosis, its bearer, the interpretant's effect on the commons", "definition", "stipulation", ["D", "O"], True, "cost, bearer and commons"),
+    ("D800-03", 800, "FAQ: How does operative semiotics relate to Peircean semiotics?", "The extension is from sign dynamics to sign economics.",
+     "from sign dynamics to sign economics", "definition", "stipulation", ["D", "O"], True, "cost, bearer and commons"),
+    ("D800-04", 800, "Definition", "Classical semiotics asks what signs mean. Operative semiotics asks what signs *do*.",
+     "classical semiotics asks what signs mean; operative semiotics what they do", "definition", "stipulation", ["O"], False, "cost, bearer and commons"),
+    # the operative field (#798, June 2026)
+    ("D798-01", 798, "Peircean Dynamic Semiosis", "Peirce's triad (Object → Sign → Interpretant) treats semiosis as continuous sign action.",
+     "the triad treats semiosis as continuous sign action", "interpretation", "interpretation", ["D", "O"], False, "the operative field"),
+    ("D798-02", 798, "Peircean Dynamic Semiosis", "Operative object: the sign in motion. Substrate: interpretive community. Target: the interpretant. Mechanism: abduction, induction, habit formation.",
+     "operative object, substrate, target and mechanism of Peircean semiosis", "interpretation", "interpretation", ["D", "O"], False, "the operative field"),
+    ("D798-03", 798, "Peircean Dynamic Semiosis", "Commons question: implicit (community of inquirers) but not formalized.",
+     "the commons question implicit in the community of inquirers, not formalized", "interpretation", "interpretation", ["D", "O"], True, "the operative field"),
+    ("D798-04", 798, "Thesis", "This paper does not claim that the mapped fields are subsets of operative semiotics.",
+     "limit: the mapped fields are not claimed as subsets of operative semiotics", "fact", "self-description", ["D"], True, "the operative field"),
+    ("D798-05", 798, "What Operative Semiotics Adds", "Each mapped field asks some version of \"what does this sign do?\" Operative semiotics adds the variables that none of them systematically asks",
+     "the added variables: fuel source, ledger, commons effect, provenance chain, compression regime", "definition", "stipulation", ["O"], False, "the operative field"),
+    # the Retrieval Settlement Fortification Protocol (#173) and the MPAI (#174), 9 June 2026
+    ("D173-01", 173, "Classify the relation", "X and Y share a predecessor (both descend from Peirce)",
+     "a settlement type: two programmes that share Peirce as predecessor", "fact", "stipulation", ["D", "R"], False, "Peirce's other descendants"),
+    ("D174-01", 174, "disambiguation table, Tradition", "| Tradition | Marx, Benjamin, operative philology, semantic economy | Peirce, Searle, Bosanquet, formal linguistics |",
+     "Peirce in the tradition the MPAI assigns to operational semiotics", "fact", "documented", ["D", "R"], False, "Peirce's other descendants"),
+    # EA-SPXI-ANALOG-01 (#1409, 21 July 2026)
+    ("D1409-01", 1409, "Aura, index, trace", "it is the index in Peirce's sense — the sign physically connected to its object.",
+     "the capture record's operative concept: the index in Peirce's sense", "definition", "stipulation", ["D"], False, "the index in the archive's instruments"),
+    ("D1409-02", 1409, "Aura, index, trace", "the capture record (§F) preserves indexicality, which is checkable, and declines to make claims about aura, which is not.",
+     "indexicality checkable; aura not claimed", "fact", "self-description", ["D"], False, "the index in the archive's instruments"),
+    # the Pearson line (#1535, #1541, #1542, #1544; August 2026)
+    ("D1535-01", 1535, "TOS's lineage", "TOS descends from the logic of the proposition — Bosanquet and Bradley, then Peirce, Morris, Chomsky, Austin, Searle, Grice.",
+     "Pearson's TOS descends through Peirce", "genealogy", "interpretation", ["D", "R"], False, "Peirce's other descendants"),
+    ("D1541-01", 1541, "§ TOS's program", "Peirce's three operators developed through Curry's combinatory analysis into semiotic combinators",
+     "Peirce's three operators developed into semiotic combinators", "genealogy", "documented", ["D"], False, "Peirce's other descendants"),
+    ("D1541-02", 1541, "§ the audited merger", "The composition's own closing offer — to explore \"Peircean pragmatic logic\" — is the Ormerod attractor speaking.",
+     "a composition's offer of 'Peircean pragmatic logic' read as the Ormerod attractor", "fact", "documented", ["D"], False, "Peirce's other descendants"),
+    ("D1541-03", 1541, "§ the collision neighbourhood, (b)", "**(b) Richard John Ormerod — Peircean semiotics applied to Operational Research.**",
+     "Ormerod's application of Peircean semiotics to operational research, a member of the collision neighbourhood", "fact", "documented", ["D"], False, "Peirce's other descendants"),
+    ("D1542-01", 1542, "what remains", "since every constituency above is finally a Peircean constituency, and the archive cannot keep meeting Peirce through intermediaries.",
+     "every constituency finally Peircean; the archive cannot keep meeting Peirce through intermediaries", "fact", "self-description", ["D", "R"], True, "the Peirce direct examination"),
+    ("D1544-01", 1544, "the open work", "The Peirce direct examination, promoted to load-bearing by the crosslight finding that the capture registry plus composition typing makes interpretant formation observable at link resolution — the Pearson completion.",
+     "the Peirce direct examination load-bearing: interpretant formation observable at link resolution", "prediction", "hypothesis", ["D", "O"], True, "the Peirce direct examination"),
+    # EA-CORPORA-38 (#1768, 14 November 2026): the seat
+    ("D1768-01", 1768, "the seating's account", "Peirce (38/12) names the third kind, hypothesis, with a bag of beans.",
+     "the seating: Peirce names hypothesis, the third kind of inference", "fact", "documented", ["D"], False, "the Peirce direct examination"),
+    ("D1768-02", 1768, "Seat 38/12, Works", "On a New List of Categories (14 May 1867, from 17706)",
+     "the New List seated whole, located by line", "fact", "documented", ["D", "R"], False, "the Peirce direct examination"),
+    # Crystalline Semiosis — The Framework Hologram v1.1 (#1891, Nobel Glas, 30 December 2026)
+    ("D1891-01", 1891, "§2, the function", "Version 3.1 also takes the Peircean floor — \"Semiosis does not require consciousness; it requires structured sign-processing\"",
+     "crystalline semiosis takes the Peircean floor (November 2025)", "genealogy", "documented", ["D", "R"], False, "the Peircean floor"),
+    ("D1891-02", 1891, "§5 The received rival, at its strength", "The two share the Peircean floor. Both hold that semiosis is sign-processing and does not require consciousness. The dispute is whether a substrate can be its own interpreter.",
+     "the framework and its rival share the Peircean floor; the dispute whether a substrate can be its own interpreter", "interpretation", "interpretation", ["D", "R"], True, "the Peircean floor"),
+]
+
+# ---- archive ledger (the Capture Registry's records) ---------------------------------------------------------
+# id, slug, field, quote, claim, kind, modality, kernel, lineage
+CAP = [
+    ("CAP-1-01", SLUG_T, "findings[0]", "PEIRCE'S TRIAD AT GRAIN, FROM THE SEP AND WIKIPEDIA.",
+     "T: the triad at grain", "fact", "documented", True, "its reception at its address"),
+    ("CAP-1-02", SLUG_T, "findings[1]", "OPERATIVE SEMIOTICS' EXTENSION (#800: COST, BEARER, COMMONS) ABSENT AT THE BARE NAME; NONE OWED.",
+     "T: the extension absent at the bare name; none owed", "fact", "documented", True, "its reception at its address"),
+    ("CAP-1-03", SLUG_T, "reading", "The Overview states Peirce's semiosis as the reference works do. The archive's relation is extension (#800), which the bare name does not reach.",
+     "the registry's reading of T", "interpretation", "interpretation", False, "its reception at its address"),
+    ("CAP-1-04", SLUG_T, "analysis", "The bare address carries no extension of the triad into cost or commons, and no archive source; none was owed at a bare name the archive does not claim.",
+     "the registry's analysis: no extension, no archive source, none owed", "interpretation", "interpretation", False, "its reception at its address"),
+    ("CAP-2-01", "crystalline-semiosis", "d", "Core Concepts: Lithosemiotics ('how non-organic geologic structures encode information'), The Peircean Continuum.",
+     "13 June 2026, 'crystalline semiosis': a 'Peircean Continuum' composed among the substituted framework's core concepts", "fact", "documented", False, "its reception at its address"),
+]

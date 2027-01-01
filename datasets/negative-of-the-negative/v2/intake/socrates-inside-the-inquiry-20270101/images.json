@@ -1,0 +1,54 @@
+{
+ "rule": "BRIEF-NEW-ROWS-20270101-WAVE3.md: up to three openly licensed or public-domain images from Wikimedia Commons; author and licence read from the Commons file page itself (WebFetch); if it cannot be read, the image is left out; each recorded in the ledger of sources as fetched",
+ "images": [],
+ "attempts": [
+  {
+   "file": "File:Socrates_Louvre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+   "how": "WebFetch, 2027-01-01",
+   "result": "not fetched: the tool reported the page failed at its site (url_not_found); nothing of the page retrieved"
+  },
+  {
+   "file": "File:Aristotle_Altemps_Inv8575.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+   "how": "WebFetch, 2027-01-01",
+   "result": "not fetched: url_not_found"
+  },
+  {
+   "file": "File:Socrate_du_Louvre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Socrate_du_Louvre.jpg",
+   "how": "WebFetch, 2027-01-01",
+   "result": "not fetched: url_not_found"
+  },
+  {
+   "file": "File:Socrates_Louvre.jpg, File:Aristotle_Altemps_Inv8575.jpg, File:Socrate_du_Louvre.jpg",
+   "how": "the Commons API (imageinfo with extmetadata), curl with the row's agent string, one request each, 2027-01-01 about 17:15 UTC-5",
+   "result": "the first two refused (non-JSON bodies, rate-limited); the third returned the file's metadata, read on screen and not saved (no sha256 recorded): Artist 'Copy of Lysippos (?)', Credit 'derived from Socrates Louvre.jpg, Eric Gaba (User:Sting), July 2005', LicenseShortName 'CC BY-SA 2.5', LicenseUrl https://creativecommons.org/licenses/by-sa/2.5, original https://upload.wikimedia.org/wikipedia/commons/b/bc/Socrate_du_Louvre.jpg, description 'Portrait of Socrates. Marble, Roman artwork (1st century), perhaps a copy of a lost bronze statue made by Lysippos.'"
+  },
+  {
+   "file": "File:Socrate_du_Louvre.jpg",
+   "how": "the same API request through fetch.py, twice, to save it with its hash",
+   "result": "refused, HTTP 429 both times (fetch-records.json, IMG1-commons-socrate-du-louvre-imageinfo); not retried by another route",
+   "record": {
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Socrate_du_Louvre.jpg&prop=imageinfo&iiprop=url|extmetadata&format=json",
+    "at": "2027-01-01T22:33:10Z",
+    "http": 429,
+    "final_url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Socrate_du_Louvre.jpg&prop=imageinfo&iiprop=url|extmetadata&format=json",
+    "content_type": "text/plain",
+    "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+    "curl_err": null,
+    "files": {},
+    "kind": "text only (raw not kept: disk); raw sha256 recorded; one request, no retry by another route",
+    "bytes": 274,
+    "raw_sha256": "e9980b274a9847ae0ddb2cdc736ab56802faa92607b0494f73c0dd678057515e",
+    "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: 537f4fad-3e0a-4e9b-8c77-54cc230ae96a"
+   }
+  },
+  {
+   "file": "a Commons search for manuscripts of the Sophistici elenchi",
+   "how": "the Commons API search, one request",
+   "result": "refused, HTTP 429"
+  }
+ ],
+ "decision": "no image entered: the file pages were not read by WebFetch, and the one metadata reading that succeeded was not saved, so its author and licence stand on no recorded fetch. Proposed for the session, to be read from the file page before seating: File:Socrate_du_Louvre.jpg (Roman marble portrait of Socrates, Louvre; photograph Eric Gaba, CC BY-SA 2.5 as the API reported), after paragraph 0; a public-domain photograph of an Aristotle bust, after paragraph 3; a manuscript or early print page of the Sophistici elenchi, after paragraph 1."
+}
