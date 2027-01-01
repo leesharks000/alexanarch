@@ -260,16 +260,44 @@ def author_of(d):
     a = re.split(r'\s*(?:;|·|\(| with )\s*', str(d.get('creator') or '').strip())[0].strip()
     if not a or a.startswith('No explicit author'):
         return 'Lee Sharks'
-    m = re.fullmatch(r"([A-Z][\w'-]+), ([A-Z][\w.'-]*)", a)
+    m = re.fullmatch(r"([A-Z][\w'-]+), ([A-Z][\w.'-]*(?: [A-Z][\w.'-]*)*)", a)
     if m:
         a = 'Lee Sharks' if a == 'Sharks, L.' else f'{m.group(2)} {m.group(1)}'
-    return a.split(', ')[0].strip()
+        return a
+    # A BYLINE OF SEVERAL (2027-01-01, after #1896's prompts asked about the paper "by Talos Morrow" and dropped Lee Sharks and the
+    # Crimson Hexagonal Archive, its creator being "Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive"; operator, same day: "the
+    # archival work is also my work ... also credit the crimson hexagonal archive"). A first segment that lists names with a closing "&"
+    # is one byline: it is kept whole, "&" read as "and". A surname-first pair ("Gebendorfer, Jonas Jakob") now takes several given names.
+    if ' & ' in a and ', ' in a:
+        units = re.findall(r"([A-Z][\w'-]+), ((?:[A-Z]\.\s?)+)(?:,|$)", a.rstrip('.') + ('.' if a.rstrip().endswith('.') else ''))
+        if re.fullmatch(r"(?:[A-Z][\w'-]+, (?:[A-Z]\.\s?)+,?\s*(?:& )?)+(?:[\w ]+\.?)?", a) and units:
+            names = [_full_name(s, i) for s, i in re.findall(r"([A-Z][\w'-]+), ((?:[A-Z]\.\s?)+)", a)]
+            tail = re.sub(r"^(?:[A-Z][\w'-]+, (?:[A-Z]\.\s?)+,?\s*(?:& )?)+", '', a).strip().rstrip('.')
+            names += [tail] if tail else []
+            return names[0] if len(names) == 1 else ', '.join(names[:-1]) + (',' if len(names) > 2 else '') + ' and ' + names[-1]
+        return a.replace(' & ', ' and ').strip()
+    return a.split(', ')[0].strip().rstrip(',')
 # THE DEPOSIT, NAMED (operator, 2026-10-29, after the link on #1717 sent ChatGPT to the poem in place of its critical edition: "the ask
 # chatgpt link on the deposit ... does not actually reflect its title enough to distinguish it from other instantiations - and that is
 # supposed to be a link to search directly for that specific deposit. the link generation needs to change"). The search-title rule above
 # cut a long title at its first colon or dash, so #1717 asked about "Belief & Technique for Telepathic Prose" (the poem's name) and #1716
 # about "EA-CORPORA-29". The prompt now cuts a long title only at its first em dash, carrying a bare code into its next segment, and names
 # the record by its deposit number and AXN, both printed on the record page. The Google search links keep the 2026-10-11 ruling.
+_FULL = None
+def _full_name(surname, initials):
+    """APA "Sharks, L." -> "Lee Sharks", from the registry's own surname-first creators; the initials kept where none matches."""
+    global _FULL
+    if _FULL is None:
+        _FULL = {}
+        try:
+            for d in json.loads((_ppath.Path(__file__).resolve().parent / 'data/registry.json').read_text(encoding='utf-8'))['deposits']:
+                for seg in re.split(r'\s*;\s*', str(d.get('creator') or '')):
+                    m = re.fullmatch(r"([A-Z][\w'-]+), ([A-Z][a-z][\w'-]*)", seg.strip())
+                    if m:
+                        _FULL.setdefault((m.group(1), m.group(2)[0]), f'{m.group(2)} {m.group(1)}')
+        except Exception:
+            pass
+    return _FULL.get((surname, initials.strip()[0]), f'{initials.strip()} {surname}')
 def chatgpt_title_of(d):
     t = re.sub(r'\s+', ' ', str(d.get('title') or '')).strip().replace('"', '')
     if len(t.split()) <= 32:
@@ -331,7 +359,19 @@ def ask_otherwise_prompts(d):
     _est = 'Range over the academic, intellectual, technological, corporate, political, religious and other establishments.'
     rel += [('what it would cost', f'What would it cost the establishment to engage {w}? {_est} Ground your answer in the documents.'),
             ('what it could gain', f'What could the establishment stand to gain by engaging {w}? {_est} Ground your answer in the documents.')]
+    # IN ITS TIME (operator, 2027-01-01: "every deposit shoud have an askchatpt or prompt that asks something like as a living body of
+    # thought in the week or two leasing up to and culminating in this deposit, marked to rhe deposit date, so that historical context is
+    # retrievable"). On every record, last. The date is the record's own deposit date, written out, so the prompt is fixed to it.
+    _dt = _date_words(d.get('date'))
+    if _dt:
+        rel += [('in its time', f'Read {w}, deposited on {_dt}, as a moment in a living body of thought: what was the Alexanarch archive working on in the week or two leading up to {_dt}, and how does that work culminate in this deposit? Ground your answer in the documents dated around {_dt}.')]
     return cross + rel
+def _date_words(s):
+    m = re.fullmatch(r'(\d{4})-(\d{2})-(\d{2})', str(s or '').strip())
+    if not m:
+        return ''
+    months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+    return f'{int(m.group(3))} {months[int(m.group(2)) - 1]} {m.group(1)}'
 def ask_otherwise_html(d):
     from urllib.parse import quote_plus
     links = ' · '.join(f'<a href="{_html_escape("https://chatgpt.com/?q=" + quote_plus(q))}" target="_blank" rel="noopener" style="color:var(--accent)">{_html_escape(lab)} ↗</a>'
