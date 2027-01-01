@@ -2070,6 +2070,19 @@ def regenerate_static_page(d, eidx, registry=None):
                 if in_pre:
                     pre_buf.append(line)
                     continue
+                # FACING IMAGES (2027-01-01, #1897, whose pairs and triples of portraits stand on one line so that each
+                # word-portrait faces its photo-realistic portrait): a line made only of attachment images renders as one
+                # row of figures, side by side, where before only a line holding a single image became a figure and the
+                # rest stayed as raw markdown. One image per line renders as before.
+                _imgs = re.findall(r'!\[([^\]]*)\]\((/?data/attachments/[A-Za-z0-9._/\-]+)\)', stripped)
+                if len(_imgs) > 1 and re.fullmatch(r'(?:!\[[^\]]*\]\(/?data/attachments/[A-Za-z0-9._/\-]+\)\s*)+', stripped):
+                    _p_flush()
+                    _cells = ''.join(
+                        f'<img src="{esc(s2 if s2.startswith("/") else "/" + s2)}" alt="{esc(a2)}" title="{esc(a2)}" loading="lazy" '
+                        f'style="width:{96 // len(_imgs)}%;max-width:320px;height:auto;border:1px solid var(--border);border-radius:6px;margin:0 1%">'
+                        for a2, s2 in _imgs)
+                    ft_lines.append(f'<figure style="margin:16px 0;text-align:center">{_cells}</figure>')
+                    continue
                 img_match = _img_re.match(stripped)
                 if img_match:
                     _p_flush()
