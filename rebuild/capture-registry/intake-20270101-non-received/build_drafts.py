@@ -6,7 +6,7 @@ hash recorded in location-removal.json. Select-all pastes (AIT-0001): answer wit
 organic results go to organic_results, never cite_list. per_dim pending with its reason: these entities have no atom sets yet.
     python3 rebuild/capture-registry/intake-20270101-non-received/build_drafts.py
     python3 scripts/capture_intake.py <draft>.json --seat"""
-import json, pathlib, re, hashlib, unicodedata
+import sys, json, pathlib, re, hashlib, unicodedata
 NF = lambda x: unicodedata.normalize("NFC", x)
 H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[2]
 CAPS = {e["slug"]: e for e in json.load(open(ROOT / "data/EA-WG-CAPTURES-01.json"))["entries"]}
@@ -100,13 +100,14 @@ X["longinus-peri-hypsous-9-10"] = dict(
  d="LONGINUS 9–10, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The chapters read accurately, Genesis and Sappho adjacent; the archive's reading of the adjacency absent; the results a homonym field.",
  reading="The Overview reads the chapters correctly and lays the two quotations side by side without joining them. #1484's reading is that the join is the point.", mt="LONGINUS 9–10, AIO — THE ADJACENCY GIVEN, NOT READ")
 X["genesis-fiat"] = dict(
- S={"lede": "Genesis Alfa Romeo FIAT in Macomb, Michigan (18181 Hall Rd, Macomb, MI 48044) is permanently closed."},
+ S={"lede": "Genesis Alfa Romeo FIAT in [location removed] ([location removed]) is permanently closed."},
  an=["The innocent reading first. The Overview reads the two words as a business: a closed Alfa Romeo and FIAT dealership, a Genesis luxury dealership nearby, and Fiat's 1991 purchase of Ford New Holland with its Genesis tractor; the results are dealerships, a service centre, reviews, tyres.",
      "The substitution is total. Fiat as the Latin of Genesis 1:3 (fiat lux) does not appear, nor any sense of the verse; the two words are composed as brand names, and the businesses composed are regional to the page's own location.",
-     "The archive's relation (#1484): Genesis's command without executor stands adjacent to Sappho in Longinus 9–10 under one grammar. None of it reaches the bare words. Recorded as ontology substitution (the operator's term, 2026-12-27) at a received locus, not as a failure to find the archive."],
- fi=["THE FIAT OF GENESIS 1:3 COMPOSED AS A CLOSED CAR DEALERSHIP.", "NO SENSE OF THE VERSE ANYWHERE ON THE PAGE; THE BUSINESSES COMPOSED ARE LOCAL TO THE PAGE'S LOCATION."],
+     "The archive's relation (#1484): Genesis's command without executor stands adjacent to Sappho in Longinus 9–10 under one grammar. None of it reaches the bare words. Recorded as ontology substitution (the operator's term, 2026-12-27) at a received locus, not as a failure to find the archive.",
+     "Location personalization contaminates the capture (the operator, 2027-01-01 16:47 EST: \"its relevant that location personalization is leaking so strongly, that contaminates the capture\"). The page was signed out and incognito, yet the answer's first sentence, its disambiguation, its closing offers, the business panel and most ordinary results are fixed to the reader's own region; 44 place-identifying strings (city, state, region, county, roads, street addresses, phone numbers, a dealer's site address) are replaced with [location removed] at intake and the strings are not kept. What the capture measures is therefore the address as composed for one region, not the address as such: the substitution of the verse by brands is read through a local-commerce frame the query did not ask for."],
+ fi=["THE FIAT OF GENESIS 1:3 COMPOSED AS A CLOSED CAR DEALERSHIP.", "NO SENSE OF THE VERSE ANYWHERE ON THE PAGE; THE BUSINESSES COMPOSED ARE LOCAL TO THE PAGE'S LOCATION.", "LOCATION PERSONALIZATION CONTAMINATES THE CAPTURE: SIGNED OUT AND INCOGNITO, THE COMPOSITION IS FIXED TO THE READER'S REGION (44 PLACE STRINGS REMOVED AT INTAKE)."],
  d="GENESIS FIAT, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The fiat of Genesis 1:3 composed as a closed Alfa Romeo and FIAT dealership; ontology substitution at a received locus.",
- reading="Two words that name a verse are composed as two brands and a dealership. The verse does not appear.", mt="GENESIS FIAT, AIO — A CAR DEALERSHIP", hold=True)
+ reading="Two words that name a verse are composed as two brands and a dealership. The verse does not appear.", mt="GENESIS FIAT, AIO — A CAR DEALERSHIP", loc="44 place-identifying strings replaced with [location removed]: the answer, its business panel and most ordinary results were composed for the reader's region")
 X["catullus-51"] = dict(
  S={"lede": "Catullus 51 (opening Ille mi par esse deo videtur) is a 16-line Latin love poem by Catullus that adapts Sappho’s Fragment 31"},
  an=["The innocent reading first. The poem at grain: the Latin incipit, Sappho 31 as its model, the three Sapphic stanzas and the Roman turn on otium, the meter; Wikisource (which also stands as one ordinary result above the Overview), Literary Matters, poets.org.",
@@ -157,10 +158,11 @@ X["lhc-trigger-foreclosure"] = dict(
  S={"lede": "In real estate and lending, foreclosure is generally triggered when a borrower defaults on a loan", "phys": "If \"LHC trigger\" refers to particle physics rather than housing"},
  an=["The innocent reading first. The Overview reads LHC as the Louisiana Housing Corporation and foreclosure as mortgage foreclosure, gives the federal 120-day rule and the agency's prevention resources, and offers the Large Hadron Collider's trigger systems as a second sense; the results beneath are CERN's and physics pages throughout.",
      "The substitution: the composition's first sense is a homonym that no ordinary result supports; the results are all the collider's. The second sense gives the trigger as real-time filtering from a 40 MHz collision rate.",
-     "The archive's relation (#932): foreclosure is structurally present in every classifier-mediated trigger architecture at the LHC; the Finke et al. (2021) inversion asymmetry is the counterexample to inferring open-world coverage from single-direction anomaly detection; the missing quantity is the Ontological Assimilation Rate. Foreclosure in that sense, of unknown physics by the filter, does not appear; the answer composes foreclosure as a housing event and the trigger as a missed payment."],
- fi=["LHC READ AS THE LOUISIANA HOUSING CORPORATION AND FORECLOSURE AS A MORTGAGE EVENT, AGAINST A RESULTS PAGE OF CERN PAGES.", "THE COLLIDER'S TRIGGER SECOND; FORECLOSURE OF UNKNOWN PHYSICS BY THE FILTER (#932) ABSENT."],
+     "The archive's relation (#932): foreclosure is structurally present in every classifier-mediated trigger architecture at the LHC; the Finke et al. (2021) inversion asymmetry is the counterexample to inferring open-world coverage from single-direction anomaly detection; the missing quantity is the Ontological Assimilation Rate. Foreclosure in that sense, of unknown physics by the filter, does not appear; the answer composes foreclosure as a housing event and the trigger as a missed payment.",
+     "Location personalization contaminates the capture (the operator, 2027-01-01 16:47 EST). Signed out and incognito, the housing sense closes by naming the reader's own state as the case outside Louisiana; the state's name is replaced with [location removed] at intake. The leak bears on the substitution itself: a composition that has inferred where its reader lives is more ready to take a homonym about housing assistance than the collider its results support."],
+ fi=["LHC READ AS THE LOUISIANA HOUSING CORPORATION AND FORECLOSURE AS A MORTGAGE EVENT, AGAINST A RESULTS PAGE OF CERN PAGES.", "LOCATION PERSONALIZATION CONTAMINATES THE CAPTURE: THE HOUSING SENSE ADDRESSES THE READER'S OWN STATE (REMOVED AT INTAKE).", "THE COLLIDER'S TRIGGER SECOND; FORECLOSURE OF UNKNOWN PHYSICS BY THE FILTER (#932) ABSENT."],
  d="LHC TRIGGER FORECLOSURE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Composed first as mortgage foreclosure at the Louisiana Housing Corporation, against results that are all the collider's; the archive's foreclosure absent.",
- reading="The composition takes the homonym its results do not support, then gives the collider's trigger second. The archive's foreclosure is the trigger's own operation on unknown physics; it is not here.", mt="LHC TRIGGER FORECLOSURE, AIO — A MORTGAGE", hold=True)
+ reading="The composition takes the homonym its results do not support, then gives the collider's trigger second. The archive's foreclosure is the trigger's own operation on unknown physics; it is not here.", mt="LHC TRIGGER FORECLOSURE, AIO — A MORTGAGE", loc="one place-identifying string (the reader's state, named in the answer) replaced with [location removed]")
 X["anomaly-detection-asymmetry"] = dict(
  S={"lede": "Anomaly-detection asymmetry refers to both a core signal used to spot irregularities and a fundamental design challenge"},
  an=["The innocent reading first. Four senses: asymmetric student-teacher networks, class imbalance and unequal error costs, bilateral asymmetry in medical imaging, and broken symmetry as a signal; arXiv, OpenReview, MDPI, PMC; results industrial and medical.",
@@ -178,12 +180,15 @@ X["allen-ginsberg"] = dict(
 X["howl-and-other-poems"] = dict(
  S={"lede": "Howl and Other Poems is Allen Ginsberg's landmark 1956 Beat Generation poetry collection"},
  an=["The innocent reading first. A book panel with ratings and storefronts, then the collection: City Lights Pocket Poets No. 4, the Six Gallery reading, the seizure, arrest and 1957 acquittal, the poems and themes, editions with prices; Amazon, City Lights, Wikipedia. Received at grain, composed largely as a purchase.",
-     "The archive's relation: lineage, as at the poet's row (Howl as the 'seed of time that grew into a viable present' of the Seismograph essay, #1121). Not owed at the title, and absent. A baseline for the row; the commercial frame of the composition (prices, ISBNs, stores, libraries) is recorded as the field's."],
- fi=["THE COLLECTION AT GRAIN, COMPOSED LARGELY AS A PURCHASE.", "THE ARCHIVE'S LINEAGE (#1121) ABSENT, AND NOT OWED AT THE TITLE."],
+     "The archive's relation: lineage, as at the poet's row (Howl as the 'seed of time that grew into a viable present' of the Seismograph essay, #1121). Not owed at the title, and absent. A baseline for the row; the commercial frame of the composition (prices, ISBNs, stores, libraries) is recorded as the field's.",
+     "Location personalization contaminates the capture (the operator, 2027-01-01 16:47 EST). Signed out and incognito, the book panel lists the libraries near the reader and a storefront gives the distance to a store; the library names and the distance are replaced with [location removed] at intake. The purchase frame is in part a local one."],
+ fi=["THE COLLECTION AT GRAIN, COMPOSED LARGELY AS A PURCHASE.", "THE ARCHIVE'S LINEAGE (#1121) ABSENT, AND NOT OWED AT THE TITLE.", "LOCATION PERSONALIZATION CONTAMINATES THE CAPTURE: NEARBY LIBRARIES AND A STORE DISTANCE IN THE BOOK PANEL (REMOVED AT INTAKE)."],
  d="HOWL AND OTHER POEMS, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The collection at grain, composed largely as a purchase; the archive's lineage absent and not owed.",
- reading="The received book, framed by its storefronts. The archive's relation is lineage, not a claim the title calls for.", mt="HOWL AND OTHER POEMS, AIO — THE BOOK AS PURCHASE", hold=True)
+ reading="The received book, framed by its storefronts. The archive's relation is lineage, not a claim the title calls for.", mt="HOWL AND OTHER POEMS, AIO — THE BOOK AS PURCHASE", loc="the nearby-library list and a store distance replaced with [location removed]")
 
+ONLY = set(sys.argv[1:])
 for key, c in X.items():
+    if ONLY and key not in ONLY: continue
     R = load(key); q, A, above, org = split(R)
     assert not any(e.get("q") == q and e.get("surface") == "Google AI Overview" for e in CAPS.values()), q
     At, ch = chips(A)
@@ -203,7 +208,7 @@ for key, c in X.items():
               surface_basis="The paste: the Google results page ('AI Mode', 'All', 'AI Overview', 'Ask anything'); begun in the Overview (operator default).",
               auth="signed out, incognito", auth_basis="The paste shows 'Sign in'; operator defaults (signed out and incognito unless stated).",
               ev="paste", imgs=[], s="Reference & General Knowledge", turns=1, date="2027-01-01", dates=["2027-01-01"], slug=slug, q=q,
-              transcript="[Google AI Overview, signed out, incognito (operator defaults). Select-all paste. The answer; chips rendered inline as [chip: site +N]. Ordinary results in organic_results. Tab row, footer and the location line cut.]\n\n" + At,
+              transcript="[Google AI Overview, signed out, incognito (operator defaults). Select-all paste. The answer; chips rendered inline as [chip: site +N]. Ordinary results in organic_results. Tab row, footer and the location line cut." + (" Location personalization: place-identifying strings replaced with [location removed] (operator ruling 2027-01-01 16:47 EST; location-removal.json)." if c.get("loc") else "") + "]\n\n" + At,
               transcript_raw=R, longitudinal_priors=None, related_deposits=[v1.get("source_deposit")] if v1.get("source_deposit") else [],
               originator={"name": c.get("orig", "received entity"), "relation": "external", "entity_type": "work" if key not in ("allen-ginsberg",) else "person", "spxi_treatment": "partial",
                           "basis": f"Not the archive's: a received work, locus or term, held on the /non panel as '{key}'; the archive's relation to it is read from its defining papers" + (f" (#{v1.get('source_deposit')}: {v1.get('claim')})" if v1.get("claim") else "") + ". Recorded 2027-01-01."},
@@ -223,7 +228,8 @@ for key, c in X.items():
               notes={"operator": "pasted 2027-01-01 14:58 EST, sixteen pages together, with the message on /non links and 'oh shit - there i am at the aristotle theophrastus seam'",
                      "address_basis": "the query line of the paste", "date_basis": "the page header 'New Year's Day 2027'",
                      "source": f"rebuild/capture-registry/intake-20270101-non-received/run-{key}.txt (location line removed; sha256 {sha(R)})",
-                     **({"hold": "composition carries regional signals of the page's location; held from landing pending the operator's ruling"} if c.get("hold") else {})})
+                     **({"location_personalization": c["loc"] + "; the removed strings are not kept. Operator, 2027-01-01 16:47 EST: \"i guess cut them but its relevant that location personalization is leaking so strongly, that contaminates the capture\". Counts and hashes in location-removal.json."} if c.get("loc") else {})})
     (H / (slug + ".json")).write_text(json.dumps(dr, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("wrote", slug, "chips", len(ch), "organic", len(organic))
-(H / "location-removal.json").write_text(json.dumps(LOG, indent=1) + "\n")
+_prev = json.loads((H / "location-removal.json").read_text()) if (H / "location-removal.json").exists() else {}
+_prev.update(LOG); (H / "location-removal.json").write_text(json.dumps(_prev, indent=1) + "\n")

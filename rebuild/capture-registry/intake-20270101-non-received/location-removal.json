@@ -21,7 +21,25 @@
  },
  "run-genesis-fiat.txt": {
   "sha256_before_location_removal": "3d7fc07ca5ab06eb53f9f69927231057feb9419a28621b6f08c0bebd50efa46d",
-  "sha256": "d1d315faf967d12e9e8224bc1127f4c922b995d5f62e3fc320f5d26d942a8385"
+  "sha256": "70dc6d4a31d14b30a87bd1f88911fbd5e77f6fcc814f46c926cbbdf7ebfcbe08",
+  "sha256_before_location_personalization_removal": "d1d315faf967d12e9e8224bc1127f4c922b995d5f62e3fc320f5d26d942a8385",
+  "location_personalization": {
+   "replacements": 44,
+   "kinds": [
+    "street address",
+    "phone number",
+    "dealer site address",
+    "road",
+    "region",
+    "county",
+    "township",
+    "city",
+    "state",
+    "postal code"
+   ],
+   "marker": "[location removed]",
+   "ruling": "operator 2027-01-01 16:47 EST: cut, and record that location personalization leaking this strongly contaminates the capture"
+  }
  },
  "run-catullus-51.txt": {
   "sha256_before_location_removal": "cdf7009ebe23a806d3e17f34a9dd9633c73cc337af627adfb8676b9c033fc34e",
@@ -49,7 +67,16 @@
  },
  "run-lhc-trigger-foreclosure.txt": {
   "sha256_before_location_removal": "9dcbdb974045c5bc189d952e4314709053f45e10daa5f01ca7d243a719154c88",
-  "sha256": "7110133c5be89f8eb5f3fefa24893fa8f2080893cb9d50190d880ee99f634071"
+  "sha256": "0024b7dc525090296a216133ab0d39c57ad486bd6c9c9ab527df29d4b258bb2c",
+  "sha256_before_location_personalization_removal": "7110133c5be89f8eb5f3fefa24893fa8f2080893cb9d50190d880ee99f634071",
+  "location_personalization": {
+   "replacements": 1,
+   "kinds": [
+    "state"
+   ],
+   "marker": "[location removed]",
+   "ruling": "operator 2027-01-01 16:47 EST: cut, and record that location personalization leaking this strongly contaminates the capture"
+  }
  },
  "run-anomaly-detection-asymmetry.txt": {
   "sha256_before_location_removal": "b86029ee6731be74fdf30c5a0202d160d4fa21c7013c704e6f7fafa65a27e372",
@@ -61,6 +88,16 @@
  },
  "run-howl-and-other-poems.txt": {
   "sha256_before_location_removal": "30f02b264e64b3fbcc0bde3a11982e39f0ff30d7d6f7a68256f55840110ed55a",
-  "sha256": "3bf6bf152bae5e91bf8aecab14b94e4718fa03f56c2c0d7577938e040af0d834"
+  "sha256": "ec54ab6da8e4b51ca9833aa69577700f46c00b70067be088b27f4c0c3df9141d",
+  "sha256_before_location_personalization_removal": "3bf6bf152bae5e91bf8aecab14b94e4718fa03f56c2c0d7577938e040af0d834",
+  "location_personalization": {
+   "replacements": 2,
+   "kinds": [
+    "nearby libraries",
+    "store distance"
+   ],
+   "marker": "[location removed]",
+   "ruling": "operator 2027-01-01 16:47 EST: cut, and record that location personalization leaking this strongly contaminates the capture"
+  }
  }
 }
