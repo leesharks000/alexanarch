@@ -10,6 +10,8 @@ heteronyms. but with roles and linkedin style descriptions". Each card now carri
 list, both read from the position's heteronym record (institution, journal seat, office, mantle, rooms; book, major work, works) —
 the titles are the records', linked to their deposits; nothing is added that a record does not state. Styled in alexanarch's own
 palette (data/navigation.json's 2026-08-17 note: pages in the nav keep the site's sans/#fafafa/#1a3a5c, not the heteronym-site serif).
+Operator, 2027-01-01 17:53 EST: the calligram beside the photo-realistic face belongs on each position's own /who card across
+the fleet; "just the photorealistic on alexanarch's cumulative /who". The two-face stack of 17:06 is withdrawn here.
    python3 rebuild/who/build_who.py"""
 import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
@@ -17,13 +19,10 @@ from scripts.render_navbar import render_navbar
 H = ROOT / "datasets/heteronyms"
 SRC = json.loads((ROOT / "rebuild/who/who-sources.json").read_text(encoding="utf-8"))
 out_assets = ROOT / "assets/who"; out_assets.mkdir(parents=True, exist_ok=True)
-AV = json.loads((H / "MANIFEST.json").read_text(encoding="utf-8"))["avatar_lookup_by_slug"]
 rows = []
 for pid, s in SRC.items():
     r = json.loads((H / f"records/{pid}.json").read_text(encoding="utf-8"))
     shutil.copy(H / r["portraits_2027_01"]["480"], out_assets / f"{pid}.webp")
-    av = AV.get(pid, {}).get("240")
-    if av: shutil.copy(H / av, out_assets / f"{pid}-2025.webp")
     rows.append((r.get("dodecad_v1_1_position") or 0, pid, r, s))
 rows.sort()
 e = html.escape
@@ -91,9 +90,7 @@ def roles(pid, r):
     return out
 def card(pos, pid, r, s):
     bio = "".join(f"<p>{e(p)}</p>" for p in s["bio"])
-    older = (f'<figure><img src="/assets/who/{pid}-2025.webp" alt="{e(s["name"])} — the earlier portrait (September 2025)" width="160" height="160" loading="lazy"><figcaption>2025</figcaption></figure>'
-             if AV.get(pid, {}).get("240") else '<figure><div class="who-noportrait">NO PORTRAIT EXISTS<br><span>the absence is the record</span></div><figcaption>no earlier portrait</figcaption></figure>')
-    return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"><figcaption>2027</figcaption></figure>{older}</div>'
+    return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"></figure></div>'
             f'<div><div class="who-fn">{e(s["function"])}</div><h2 class="who-name">{e(s["name"])}</h2>'
             f'<p class="who-lede">{e(s["lede"])}</p>{bio}'
             + (('<h3 class="who-h">Roles</h3><ul class="who-roles">' + "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in roles(pid, r)) + '</ul>') if roles(pid, r) else '')
@@ -145,7 +142,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad he writes through. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; each stands with two faces, the January 2027 photo-realistic portrait beside the earlier one of the September 2025 series, both held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad he writes through. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>
