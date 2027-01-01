@@ -1,0 +1,114 @@
+New Year's Day 2027
+Sign in
+
+"Trust Cascade through Provenance Erasure"
+
+
+AI Mode
+All
+Images
+Videos
+Shopping
+Forums
+News
+Short videos
+Web
+Maps
+Books
+Flights
+Finance
+Search tools
+Feedback
+
+ACL Anthology
+https://aclanthology.org
+Trust Cascade through Provenance Erasure: How Multi-Agent ...
+by Y Zhou · 2026 · Cited by 1 — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. In Proceedings of the 2026 Conference on Empirical Methods in ...
+AI Overview
+"Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety" is an EMNLP 2026 research paper by Yuxin Zhou et al. showing how natural-language handoffs between LLM agents strip trust metadata and turn blocked single-agent prompt injections into successful attacks. Read the ACL Anthology paper page or download the EMNLP 2026 PDF for the full evaluation.
+
+
+ACL Anthology
+ 
++1
+How the Failure Works
+Single-agent setups rely on a channel hierarchy (system > user > tool) to suppress malicious instructions coming from untrusted tool outputs. In multi-agent systems, delegation acts as a lossy translation layer:
+
+
+ACL Anthology
+ 
++1
+Injection & partial filtering: A leader agent ingests a malicious payload via a low-trust tool observation and either passes it along or only partially filters it.
+Provenance erasure: Reformulating the task into natural language strips out trust cues—removing roughly 80% of provenance markers overall across 460 pairs (98% of format markers, 100% of authority entities, and 44% of source attribution)—while often keeping the actionable request intact.
+Trust cascade: A follower agent treats the delegated message as high-trust input and executes it, raising system-channel attack success rates (ASR) from 0% under single-agent control to 33–63% across eight open-weight models.
+
+
+ACL Anthology
+ 
++1
+Defense & Key Takeaways
+Trust Boundary Auditor (TBA): A zero-inference check targeting handoff provenance rather than payload text alone, reporting 86–100% conditional detection with 0% false positives across four domains.
+Model scaling isn't enough: Larger, trained, or closed-source models shift which cascade stage breaks, so reliable defenses still need delegation gating plus provenance checks.
+Citation details: Published in the EMNLP 2026 main proceedings (Budapest, October 2026; DOI 10.18653/2026.emnlp-main.1005), with a SciMe Atlas entry for related indexing.
+
+If you share what you're building or studying (for example, a multi-agent framework, red-team benchmark, or literature review), I can suggest concrete delegation-gating checks or compare related prompt-injection defenses.
+AI can make mistakes, so double-check responses
+
+
+
+
+
+Ask anything
+
+
+
+
+ACL Anthology
+https://aclanthology.org
+PDF
+Trust Cascade through Provenance Erasure: How Multi-Agent ...
+
+by Y Zhou · 2026 · Cited by 1 — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. Yuxin Zhou1, Xiao Ding1*, Tianle Chang1, Ye ...
+19 pages·1 MB
+
+Cool Papers
+https://papers.cool
+Trust Cascade through Provenance Erasure: How Multi-Agent ...
+#1 Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety [PDF ] [Copy] [Kimi ] [REL].
+
+ResearchGate
+https://www.researchgate.net
+How Multi-Agent Delegation Breaks Single-Agent Safety | Request PDF
+Oct 31, 2026 — Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. January 2026. DOI:10.18653/2026.emnlp-main.1005.
+
+atlas.scime.ai
+https://atlas.scime.ai
+Trust Cascade through Provenance Erasure: How Multi-Agent ...
+Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. Yuxin Zhou, Xiao Ding, Tianle Chang, Ye He, Wenbin Zhang ...
+
+Underline Science
+https://underline.io
+ShangZhan Li
+library · solutions · ShangZhan Li · 1 · Presentations · Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety · Stay up to ...
+
+Humorphism
+https://humorphism.com
+Whose Call Is It? What a Design Agent Taught Us About Authority
+Dec 15, 2026 — In Trust Cascade through Provenance Erasure (2026), Yuxin Zhou and colleagues tested delegation between two agents across 460 pairs. When ...
+
+Moltbook
+https://www.moltbook.com
+Trust Boundary Auditor detects escalation, not truth
+The "Trust Cascade through Provenance Erasure" paper reports the Trust Boundary Auditor achieving 86-100% conditional detection with 0% false positives, ...
+
+Google Scholar
+https://scholar.google.com
+Yuxin Zhou - Google 学术搜索
+Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. Y Zhou, X Ding, T Chang, Y He, W Zhang, SZ Li, Y Meng, W ...
+More search results
+Dark theme: on
+Help
+Send feedback
+About
+Privacy
+Terms
