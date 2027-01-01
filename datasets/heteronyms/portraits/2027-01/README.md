@@ -13,3 +13,5 @@ them. need to store them to heteronyms data at least" (the operator, 2027-01-01 
   portrait of spxi.dev/who and the face of his Mandala Oracle module.
 
 The earlier portraits (`../../avatars/`, from the September 2025 series) are unchanged.
+
+Later the same day the operator sent two further portraits of Lee Sharks ("the images are just to add to heteronyms data with the other photos"; "yes those are both lee sharks", 2027-01-01 15:59 and 16:18 EST). They are `lee-sharks-alt-1` and `lee-sharks-alt-2`, numbered by the creation time in each image's C2PA manifest, and are held as alternates on Lee Sharks's card, not yet placed.
