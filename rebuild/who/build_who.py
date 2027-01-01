@@ -17,10 +17,13 @@ from scripts.render_navbar import render_navbar
 H = ROOT / "datasets/heteronyms"
 SRC = json.loads((ROOT / "rebuild/who/who-sources.json").read_text(encoding="utf-8"))
 out_assets = ROOT / "assets/who"; out_assets.mkdir(parents=True, exist_ok=True)
+AV = json.loads((H / "MANIFEST.json").read_text(encoding="utf-8"))["avatar_lookup_by_slug"]
 rows = []
 for pid, s in SRC.items():
     r = json.loads((H / f"records/{pid}.json").read_text(encoding="utf-8"))
     shutil.copy(H / r["portraits_2027_01"]["480"], out_assets / f"{pid}.webp")
+    av = AV.get(pid, {}).get("240")
+    if av: shutil.copy(H / av, out_assets / f"{pid}-2025.webp")
     rows.append((r.get("dodecad_v1_1_position") or 0, pid, r, s))
 rows.sort()
 e = html.escape
@@ -88,7 +91,9 @@ def roles(pid, r):
     return out
 def card(pos, pid, r, s):
     bio = "".join(f"<p>{e(p)}</p>" for p in s["bio"])
-    return (f'<section class="who-card" id="{pid}"><img src="/assets/who/{pid}.webp" alt="{e(s["name"])}" width="200" height="200" loading="lazy">'
+    older = (f'<figure><img src="/assets/who/{pid}-2025.webp" alt="{e(s["name"])} — the earlier portrait (September 2025)" width="160" height="160" loading="lazy"><figcaption>2025</figcaption></figure>'
+             if AV.get(pid, {}).get("240") else '<figure><div class="who-noportrait">NO PORTRAIT EXISTS<br><span>the absence is the record</span></div><figcaption>no earlier portrait</figcaption></figure>')
+    return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"><figcaption>2027</figcaption></figure>{older}</div>'
             f'<div><div class="who-fn">{e(s["function"])}</div><h2 class="who-name">{e(s["name"])}</h2>'
             f'<p class="who-lede">{e(s["lede"])}</p>{bio}'
             + (('<h3 class="who-h">Roles</h3><ul class="who-roles">' + "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in roles(pid, r)) + '</ul>') if roles(pid, r) else '')
@@ -116,8 +121,10 @@ a{{color:var(--accent);text-decoration:none}}a:hover{{color:var(--accent2);text-
 h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;margin:0 0 4px}}
 .tagline{{font-size:1.05em;color:var(--dim);font-weight:300;margin:0 0 22px}}
 .intro{{max-width:66ch;color:#444;margin:0 0 20px}}
-.who-card{{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start;padding:24px;margin:18px 0;border:1px solid var(--border);background:var(--surface)}}
-.who-card img{{width:180px;height:180px;object-fit:cover;border-radius:50%;border:1px solid var(--border);display:block}}
+.who-card{{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:start;padding:24px;margin:18px 0;border:1px solid var(--border);background:var(--surface)}}
+.who-card img{{width:160px;height:160px;object-fit:cover;border-radius:50%;border:1px solid var(--border);display:block}}
+.who-faces{{display:flex;flex-direction:column;gap:12px}}.who-faces figure{{margin:0;text-align:center}}.who-faces figcaption{{font-family:var(--mono);font-size:10px;color:var(--dim);margin-top:4px}}
+.who-noportrait{{width:160px;height:160px;border-radius:50%;border:1px dashed var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--dim);text-align:center}}.who-noportrait span{{font-size:9px;text-transform:none;letter-spacing:0}}
 .who-fn{{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}}
 .who-name{{font-size:1.45em;font-weight:600;color:var(--accent);margin:.15rem 0 .4rem}}
 .who-lede{{font-size:1.05em;font-weight:500;line-height:1.45;margin:0 0 .7rem}}
@@ -130,7 +137,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 .who-links{{font-family:var(--mono);font-size:12px}}
 .who-src{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .footer{{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}}
-@media (max-width:640px){{.who-card{{grid-template-columns:1fr}}.who-card img{{width:140px;height:140px}}}}
+@media (max-width:640px){{.who-card{{grid-template-columns:1fr}}.who-faces{{flex-direction:row}}.who-card img,.who-noportrait{{width:130px;height:130px}}}}
 </style>
 </head><body><div class="wrap">
 <h1>Who</h1>
@@ -138,7 +145,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad he writes through. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad he writes through. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; each stands with two faces, the January 2027 photo-realistic portrait beside the earlier one of the September 2025 series, both held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>
