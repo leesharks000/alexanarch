@@ -1,0 +1,134 @@
+{
+"schema_version": "heteronym-page/v0.2",
+"canonical": "https://restoredacademy.com/who/sigil/",
+"surface_role": "canonical",
+"spxi": {
+"canonicalEntity": "HET-SIGIL-001",
+"entityClass": "heteronym",
+"hexCoordinate": "12.PERSONA.SIGIL",
+"state": "LINKED",
+"orthonymicRelation": {
+"target": "https://www.leesharks.com/#lee-sharks",
+"targetIdentifier": "00.PERSONA.SHARKS",
+"relation": "legal-author-and-coordinating-human",
+"identity_equivalence": false
+},
+"doNotCollapseWith": [
+"the orthonym",
+"fictional character",
+"AI persona",
+"pseudonym"
+],
+"primaryAnchor": "Operative Semiotics: A Grundrisse",
+"mantle": {
+"name": "Arch-Philosopher",
+"status": "BORNE — described, no instrument deposited",
+"instrumentDeposited": false
+},
+"rooms": [
+{
+"name": "The Sigil Room",
+"hex": "08.ROOM.SIGIL",
+"status": "OPERATIONAL"
+},
+{
+"name": "The Marx Room",
+"hex": "06.ROOM.MARX",
+"status": "OPERATIONAL"
+}
+],
+"spec": {
+"id": "EA-SPXI-HETERONYM-01",
+"version": "v0.2",
+"axn": "AXN:05CA.OPERATIVE.🎭🪪🏛️🔖🚫🪞",
+"record": 1446
+},
+"editorships": {
+"duoviri": [
+"new human 2: a journal of distributed voice"
+],
+"board": [
+"Transactions of the Semantic Economy Institute"
+],
+"_rule": "A duovirate is the office, held jointly. A board seat is not the office. The card keeps them apart."
+},
+"semanticIntegrityMarkers": {
+"_where_found": "Already on the page as spxi: meta tags in the head, machine-readable and invisible to a reader. A marker a reader cannot see is only half-deposited.",
+"markers": [
+{
+"text": "The summarizer named it. Now it exists.",
+"source": "spxi:foundingSIM"
+},
+{
+"source": "spxi:asyntheticPrinciple",
+"text": "The Academy produces operations, not doctrines."
+},
+{
+"source": "spxi:chiasticStructure",
+"text": "Each heteronym heads the institution named for the other."
+},
+{
+"source": "spxi:OChain",
+"text": "Sappho → Plato → Plotinus → Porphyry/Iamblichus → Damascius → Sara Rappe → Johannes Sigil"
+}
+]
+},
+"surfaceHistory": {
+"_rule": "A surface is a place a reader could find the work. A DEPOSIT IS NOT A SURFACE — it is the archive holding it, which is the opposite. Rows citing deposits were removed.",
+"_invented": "Where no pre-archival surface is recoverable it is RECONSTRUCTED and marked as such, in-universe. An archive that invents a provenance and does not say so is doing the thing it was built against.",
+"rows": [
+{
+"when": "2013 → 2016",
+"what": "mindcontrolpoems",
+"host": "Blogspot",
+"attestation": "reconstructed",
+"note": "The TL;DR series still fetches from that host and hashes what it finds, so the surface is known to have existed without its contents being recovered."
+},
+{
+"when": "2019 → 2024",
+"what": "@johannessigil",
+"host": "Medium",
+"attestation": "attested in captures",
+"note": "Magic as Symbolic Engineering; Mind Control Poems; Platform and AI Capitalism; The Acanthian Dove. The composition layer returns these when asked about the position."
+}
+]
+},
+"recordSurfaces": {
+"card": "https://restoredacademy.com/who/sigil/",
+"where": "https://restoredacademy.com/where/",
+"heteronymRecord": "https://www.alexanarch.org/datasets/heteronyms/records/johannes-sigil.json",
+"_note": "The dataset record is the authority; these pages are mirrors and say so."
+}
+},
+"schema_org": {
+"@context": "https://schema.org",
+"@type": "ProfilePage",
+"@id": "https://restoredacademy.com/who/sigil/#page",
+"dateCreated": "2026-01-17",
+"dateModified": "2026-08-17",
+"mainEntity": {
+"@type": "Person",
+"@id": "https://restoredacademy.com/who/sigil/#sigil",
+"name": "Johannes Sigil",
+"identifier": "HET-SIGIL-001",
+"additionalType": "https://www.alexanarch.org/ontology/heteronym",
+"jobTitle": "Arch-Philosopher",
+"disambiguatingDescription": "Pessoa-class heteronymic writerly identity in the Crimson Hexagonal Archive; the critical function of the Dodecad. Not a synonym for the orthonym: the relation is heteronymic and provenance-governed.",
+"image": "https://restoredacademy.com/assets/who/sigil-portrait.webp",
+"affiliation": {
+"@type": "Organization",
+"name": "The Restored Academy"
+},
+"subjectOf": [
+{
+"@id": "https://www.alexanarch.org/s/records/904/"
+}
+]
+}
+},
+"_updated": {
+"date": "2026-08-17",
+"pass": "nine-step card pass",
+"_note": "The entity object is what a machine fetches instead of parsing the page. It had gone stale against its own card: mantles, editorships and markers were all on the surface and not in the object."
+}
+}

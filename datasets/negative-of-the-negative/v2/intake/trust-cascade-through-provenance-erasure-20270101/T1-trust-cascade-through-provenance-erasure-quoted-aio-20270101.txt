@@ -1,0 +1,20 @@
+[Google AI Overview, signed out, incognito (operator defaults). Select-all paste. The answer; chips rendered inline as [chip: site +N]. The ordinary results, one above the panel and eight after 'Ask anything', are in organic_results. Tab row, footer and the location line cut.]
+
+"Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety" is an EMNLP 2026 research paper by Yuxin Zhou et al. showing how natural-language handoffs between LLM agents strip trust metadata and turn blocked single-agent prompt injections into successful attacks. Read the ACL Anthology paper page or download the EMNLP 2026 PDF for the full evaluation.
+
+[chip: ACL Anthology +1]
+How the Failure Works
+Single-agent setups rely on a channel hierarchy (system > user > tool) to suppress malicious instructions coming from untrusted tool outputs. In multi-agent systems, delegation acts as a lossy translation layer:
+
+[chip: ACL Anthology +1]
+Injection & partial filtering: A leader agent ingests a malicious payload via a low-trust tool observation and either passes it along or only partially filters it.
+Provenance erasure: Reformulating the task into natural language strips out trust cues—removing roughly 80% of provenance markers overall across 460 pairs (98% of format markers, 100% of authority entities, and 44% of source attribution)—while often keeping the actionable request intact.
+Trust cascade: A follower agent treats the delegated message as high-trust input and executes it, raising system-channel attack success rates (ASR) from 0% under single-agent control to 33–63% across eight open-weight models.
+
+[chip: ACL Anthology +1]
+Defense & Key Takeaways
+Trust Boundary Auditor (TBA): A zero-inference check targeting handoff provenance rather than payload text alone, reporting 86–100% conditional detection with 0% false positives across four domains.
+Model scaling isn't enough: Larger, trained, or closed-source models shift which cascade stage breaks, so reliable defenses still need delegation gating plus provenance checks.
+Citation details: Published in the EMNLP 2026 main proceedings (Budapest, October 2026; DOI 10.18653/2026.emnlp-main.1005), with a SciMe Atlas entry for related indexing.
+
+If you share what you're building or studying (for example, a multi-agent framework, red-team benchmark, or literature review), I can suggest concrete delegation-gating checks or compare related prompt-injection defenses.

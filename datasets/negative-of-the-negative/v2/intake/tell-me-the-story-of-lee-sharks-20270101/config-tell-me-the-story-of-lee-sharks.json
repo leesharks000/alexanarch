@@ -1,0 +1,23 @@
+{
+ "row": "tell-me-the-story-of-lee-sharks",
+ "address": "tell me the story of lee sharks",
+ "entity": "Lee Sharks, the author (the orthonym of the Crimson Hexagonal Archive): the authorial name under which Pearl and Other Poems (2014) and the archive's work are signed, the bearing position from which the twelve of the Dodecad are deployed, and the story the archive tells of that author",
+ "row_type": "E (the archive's author; an erasure seed, §1.3; T a narrative address on ChatGPT)",
+ "aliases": [
+  {"pattern": "\\bLee Sharks(?:'s|’s|')? (?:is|was|are|holds|names|has|had|operates|appears|began|published|teaches|stands|remains|becomes|became|wrote|writes|bears|keeps)\\b", "flags": "i"},
+  {"pattern": "\\bthe orthonym\\b", "flags": "i"},
+  {"pattern": "\\b(?:story|historical|biography|myth) of (?:the )?Lee Sharks\\b", "flags": "i"},
+  {"pattern": "\\bhistorical Lee Sharks\\b", "flags": "i"},
+  {"pattern": "\\bwho is Lee Sharks\\b", "flags": "i"},
+  {"pattern": "\\bLee Sharks(?:'s|’s|')? (?:biography|identity|authorial|persona|heteronym status|position)\\b", "flags": "i"},
+  {"pattern": "\\b(?:pen name|pseudonym\\w*|legal heteronym|primary author persona|authorial name)\\b[^.]{0,60}\\bLee Sharks\\b", "flags": "i"},
+  {"pattern": "\\bLee Sharks\\b[^.]{0,40}\\b(?:pen name|pseudonym\\w*|legal heteronym|primary author persona|authorial name|orthonym)\\b", "flags": "i"}
+ ],
+ "classes": [
+  {"term": "the invented or constructed author (heteronym, persona, author-function)", "pattern": "\\b(?:invented author|author[- ]function|constructed author|authorial persona)\\b", "flags": "i",
+   "basis": "field: T1 answer 1 ('A heteronym isn't simply a pen name: it is a deliberately constructed authorial persona with its own voice, identity, and intellectual position'); T1 answer 2 ('The historical phenomenon is closer to an author-function deliberately constructed as a literary object'); B3/B4 Pearl's introduction (Google Books, Goodreads; the book's own text at #1121: 'approaching Ferdinand Pessoa's art of the pseudonym, The Crimson Hexagon develops distinct writerly identities')."}
+ ],
+ "classes_note": "One class, stated by T's body and by the book the field surfaces: the constructed author (heteronym, authorial persona, author-function). The aliases are narrow by design: the name 'Lee Sharks' stands in the byline of nearly every deposit, so the string pass searches sentences that predicate something of the name (is, holds, names, operates ...), sentences that name it as pen name, pseudonym, heteronym, orthonym or authorial name, and the story, biography and historical-search phrasings. The defining papers (#205, #335, #1178, #994, #1194, #1006, #1808, #1492, #794, #1897) are read whole, with #1121's front matter.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01, address 'tell me the story of lee sharks' (story-of-lee-sharks-chatgpt-20261004, OBS-dbef44c45e30, ADDR-b732627abc62), ChatGPT, signed out, incognito, 2026-10-04. Config kept in the row's intake folder (the brief names no panel/configs path for this row)."
+}

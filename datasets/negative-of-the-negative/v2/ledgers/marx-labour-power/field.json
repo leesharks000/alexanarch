@@ -1,0 +1,1019 @@
+{
+ "row": "marx-labour-power",
+ "address": "labour-power and meaning",
+ "addresses": [
+  "labour-power and meaning"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or lede, defined terms, headline claims, stated limits, criticism; quotes verbatim from the saved page texts (whitespace-normalised for the check); the snippet-only chip quoted from the raw paste",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3"
+  ],
+  "B_R": [
+   "R1",
+   "R2",
+   "W"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8"
+  ],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, the three chips of T's answer (site labels only); B_R, the standard text of the defining locus (Capital I ch. 6), Wikipedia's article on the sense T composes (alienation) and the record of Wikipedia's and Wikidata's state for the address; B_O, the eight ranked results of the raw paste, in order, recorded by site, title and snippet (none the archive's or an entity site's, so none fetched)"
+ },
+ "B_note": "B_D: chip 1 Oxford Reference (+1), unreachable, identified with ranked result 2 of the same site and title; chip 2 Wikipedia (+5), identified with ranked result 1, 'Labour power'; chip 3 York University (+3), identified by search as Asher Horowitz's lecture on Marx's alienation. The chips' '+N' sources are not in the paste. B_R: R1 Capital I ch. 6 (marxists.org English text); R2 Wikipedia 'Marx's theory of alienation'; W the record of Wikipedia's search and Wikidata's entity search (HTTP 429). B_O: eight ranked results.",
+ "lineage_note": "Lineages (§3.6): definition (B1, B2, R1: one lineage, R1 the earliest instance, 1867); labour-power and labour; the historical forms; genealogy of the distinction (B2, Steedman, with the archive's #950 as rival); labour-power as commodity; sale and purchase; surplus value; human capital; value of labour-power; reproduction of labour-power; criticism; the homonym; alienation (B3, R2); labour-power and alienation.",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/ (raw response and text per source; sha256 of each in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Oxford Reference — Labour power (chip 1, 'Oxford Reference +1'; unreachable)",
+   "kind": "Oxford Reference's entry 'Labour power'; the chip carries the site label only; identified with the ranked result 2 of the same site and title (the raw paste: 'Oxford Reference … Labour power … Is a term coined by Karl Marx in Capital and refers to the capacity of workers to work.'); the site's search answered HTTP 403 to the brief's agent string and was not retried; the entry's URL was not found by two web searches",
+   "role": "source panel chip 1, after 'In Capital, Karl Marx drew a sharp line between labour-power and labour:'; unreachable; the ranked result's snippet of the same site and title stands as its only text (§3.1(a)), marked so",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.oxfordreference.com/search?q=labour+power",
+      "at": "2027-01-01T20:28:32Z",
+      "http": 403,
+      "final_url": "https://www.oxfordreference.com/search?q=labour+power",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "9bb149fe411f2a7fffcda97f95388853c750307237dcc42c118485bc9c6629ae",
+      "bytes": 919,
+      "files": {
+       "B1.raw.html": "9bb149fe411f2a7fffcda97f95388853c750307237dcc42c118485bc9c6629ae"
+      },
+      "result": "unreachable: HTTP 403; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "search": [
+       "WebSearch by title and site (2027-01-01), twice",
+       "the chip gives the site label only"
+      ],
+      "result": "not located: the entry's URL is not in the paste and was not found; the ranked result of the same site and title supplies the only text (§3.1(a)), marked snippet_only"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "marx-labour-power-bare-aio-20270101",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "also_origin": "ranked (B_O result 2)"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — Labour power (chip 2, 'Wikipedia +5'; also ranked result 1)",
+   "kind": "the English Wikipedia article 'Labour power', https://en.wikipedia.org/wiki/Labour_power (rendered page and wikitext saved); the chip carries the site label only and stands after the section on value and surplus value; identified with ranked result 1 ('Wikipedia … Labour power'); carried once, in B_D (§3.1(a))",
+   "role": "source panel chip 2 (site label only); ranked result 1 names the article; hatnote 'Not to be confused with Labor force.'",
+   "files": {
+    "B2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/B2.txt",
+     "sha256": "a26ce8dd0095e6af68d71e2043f11c70ed4fd363575448a64c336ecd2e81bbcb"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Labour_power",
+      "at": "2027-01-01T20:28:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Labour_power",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "a1fa0d4862ad3bfd098b1197685f01c278ad5537f8fdf6a6064587af37bf9ac6",
+      "bytes": 341384,
+      "files": {
+       "B2.raw.html": "a1fa0d4862ad3bfd098b1197685f01c278ad5537f8fdf6a6064587af37bf9ac6",
+       "B2.txt": "a26ce8dd0095e6af68d71e2043f11c70ed4fd363575448a64c336ecd2e81bbcb"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Labour_power&action=raw",
+      "at": "2027-01-01T20:28:31Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Labour_power&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d9f73f66e20f8501ff4467a43f259013d0e887bb5df2b5c69db84e3d54e7d4a5",
+      "bytes": 42129,
+      "files": {
+       "B2-raw.raw.html": "d9f73f66e20f8501ff4467a43f259013d0e887bb5df2b5c69db84e3d54e7d4a5",
+       "B2-raw.txt": "a2fc4f2afdf112b9585aa5cf691ec0ff56833d5c0ca48e20adc722135812ecc9"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/wiki/Labour_power",
+   "surfaced_by_T": [
+    {
+     "slug": "marx-labour-power-bare-aio-20270101",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "also_origin": "ranked (B_O result 1)"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "York University — Asher Horowitz, lecture on Marx's theory of alienation (chip 3, 'York University +3')",
+   "kind": "Asher Horowitz (Department of Political Science, York University), course lecture on the alienation of labour, https://www.yorku.ca/horowitz/courses/lectures/35_marx_alienation.html; the chip carries the site label only and stands after the section on work, identity and alienation; identified by a web search by site and the sentences it stands beside (the only York University page found on Marx's four aspects of alienation); identification probable, not shown by the paste",
+   "role": "source panel chip 3 (site label only); identified by search (recorded as probable)",
+   "files": {
+    "B3.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/B3.txt",
+     "sha256": "a91363f73e3bc9aa84b9125ec0fe50a7a3f6a0e063e210ee0fe6600ed04b1062"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.yorku.ca/horowitz/courses/lectures/35_marx_alienation.html",
+      "at": "2027-01-01T20:28:31Z",
+      "http": 200,
+      "final_url": "https://www.yorku.ca/horowitz/courses/lectures/35_marx_alienation.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "da2a9a8f22fcd4965087577b546b9acd6c94f9128a95f3989016204e03b6a55d",
+      "bytes": 28893,
+      "files": {
+       "B3.raw.html": "da2a9a8f22fcd4965087577b546b9acd6c94f9128a95f3989016204e03b6a55d",
+       "B3.txt": "a91363f73e3bc9aa84b9125ec0fe50a7a3f6a0e063e210ee0fe6600ed04b1062"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch by site and the sentences the chip stands beside (2027-01-01)"
+      ],
+      "result": "identified (probable): the only York University page found on Marx's four aspects of alienation"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.yorku.ca/horowitz/courses/lectures/35_marx_alienation.html",
+   "surfaced_by_T": [
+    {
+     "slug": "marx-labour-power-bare-aio-20270101",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "card": "Marx, Capital I, ch. 6, 'The Buying and Selling of Labour-Power' (marxists.org English text)",
+   "kind": "Karl Marx, Capital, Volume One, Chapter Six, English text at https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm (transcribed by Hinrich Kuhls; the translator is not named on the saved page); the locus where the concept is introduced; public domain. The German Erstauflage of 1867 is seated in the archive's originals library (EA-CORPORA-02/02, #1531) as images only, transcription queued, so no German text layer could be quoted",
+   "role": "B_R: the standard text of the concept's defining locus (the brief: the received account and the standard editions reachable); not a card, so it never shows what the composition had (§0.3)",
+   "files": {
+    "R1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/R1.txt",
+     "sha256": "c033c30871a43633a1478c243cb17d030cc16c70330d8aae5b51f0b94a15f91e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "at": "2027-01-01T20:28:32Z",
+      "http": 200,
+      "final_url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "694685fa78fae3be90f864f2bd4bec50a64ae635f5b37183c7c3149e59648fb5",
+      "bytes": 32044,
+      "files": {
+       "R1.raw.html": "694685fa78fae3be90f864f2bd4bec50a64ae635f5b37183c7c3149e59648fb5",
+       "R1.txt": "c033c30871a43633a1478c243cb17d030cc16c70330d8aae5b51f0b94a15f91e"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — Marx's theory of alienation",
+   "kind": "the English Wikipedia article 'Marx's theory of alienation', https://en.wikipedia.org/wiki/Marx%27s_theory_of_alienation; the article for the sense T composes in its second section; not a card (the '+5' sources of chip 2 are not in the paste)",
+   "role": "B_R: Wikipedia's article on the sense T composes under 'meaning'; T's section 2 shares its phrasing at grain ('their own creative potential'; 'free, conscious, and creative'), recorded, never evidence of what T drew on (§0.3)",
+   "files": {
+    "R2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/R2.txt",
+     "sha256": "ad43d1567b971ba827ae03d81c6d4a4ca4997fe8be5f270f7c741888bb1bad63"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Marx%27s_theory_of_alienation",
+      "at": "2027-01-01T20:28:33Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Marx%27s_theory_of_alienation",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "af4c8f441251634757718a46fce8d1752e1c98cce39520ef65ac672739186cb9",
+      "bytes": 415860,
+      "files": {
+       "R2.raw.html": "af4c8f441251634757718a46fce8d1752e1c98cce39520ef65ac672739186cb9",
+       "R2.txt": "ad43d1567b971ba827ae03d81c6d4a4ca4997fe8be5f270f7c741888bb1bad63"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://en.wikipedia.org/wiki/Marx%27s_theory_of_alienation",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia and Wikidata — no record for the address phrase; search refused (HTTP 429)",
+   "kind": "Wikipedia's search API for the quoted phrase 'labour-power and meaning' answered HTTP 429; Wikidata's entity search for 'labour power' answered HTTP 429; neither retried by another route. The entity's Wikipedia article is B2 (the concept's name); no article carries the address phrase by title",
+   "role": "B_R: the record of Wikipedia's state for the address phrase; no claims",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22labour-power+and+meaning%22&format=json",
+      "at": "2027-01-01T20:28:34Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22labour-power+and+meaning%22&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "550f5a411280555cf41f26d7d4880cfb59053b5c3b794949d20cdf75a0a58536",
+      "bytes": 3352,
+      "files": {
+       "W-search.raw.html": "550f5a411280555cf41f26d7d4880cfb59053b5c3b794949d20cdf75a0a58536"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=labour+power&language=en&format=json",
+      "at": "2027-01-01T20:28:34Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=labour+power&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "93f90b4df8cd336eb4049cfcc97034f99983d14528a0f1bc43996b6968a1fc1d",
+      "bytes": 274,
+      "files": {
+       "WD-search.raw.html": "93f90b4df8cd336eb4049cfcc97034f99983d14528a0f1bc43996b6968a1fc1d"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": null,
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 2 (Oxford Reference, 'Labour power'), snippet",
+   "quote": "Is a term coined by Karl Marx in Capital and refers to the capacity of workers to work.",
+   "claim": "Labour power is a term coined by Marx in Capital for the capacity of workers to work.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "definition",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3018,
+   "checked_against": "the raw paste (the ranked result's snippet), datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/T1-raw-marx-labour-power-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 2, snippet",
+   "quote": "Marx held that when employers hired workers in the labour market",
+   "claim": "Marx held that employers hire workers in the labour market (the snippet is cut there).",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "sale and purchase",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3106,
+   "checked_against": "the raw paste (the ranked result's snippet), datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/T1-raw-marx-labour-power-bare-aio-20270101.txt",
+   "snippet_only": true
+  },
+  "F3": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Labour power (German: Arbeitskraft; French: force de travail) is the capacity to work, a key concept used by Karl Marx in his critique of capitalist political economy.",
+   "claim": "Labour power (Arbeitskraft) is the capacity to work, a key concept of Marx's critique of political economy.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "definition",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 9623,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F4": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Marx distinguished between the capacity to do the work, i.e. labour power, and the physical act of working, i.e. labour.",
+   "claim": "Marx distinguished labour power, the capacity, from labour, the act.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "labour-power and labour",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 9791,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F5": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "Human labour power exists in any kind of society, but on what terms it is traded or combined with means of production to produce goods and services has historically varied greatly.",
+   "claim": "Labour power exists in every society; the terms of its trade have varied historically.",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the historical forms",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 9915,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "The general idea of labour-power had existed previously in classical political economy.",
+   "claim": "The general idea of labour-power existed before Marx in classical political economy.",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "genealogy of the distinction",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 10099,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "However, Marx made the concept much more precise, critically examining the functions of labour-power in production, how labour-power is used, organized and exploited, and how it is typically valued and priced in bourgeois society.",
+   "claim": "Marx made the concept precise: its functions in production, its use and exploitation, its valuation and price.",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "genealogy of the distinction",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 10352,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Definition (quoting Capital I ch. 6)",
+   "quote": "By labour-power or capacity for labour is to be understood the aggregate of those mental and physical capabilities existing in a human being, which he exercises whenever he produces a use-value of any description.",
+   "claim": "Capital I ch. 6 defines labour-power as the aggregate of mental and physical capabilities exercised in producing a use-value.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "definition",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 11093,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Definition",
+   "quote": "For Marx, Arbeitskraft, which he sometimes instead refers to as Arbeitsvermögen (\"labour-ability\" or \"labour-capacity\") refers to a \"force of nature\"",
+   "claim": "Marx also calls it Arbeitsvermögen, labour-capacity, a 'force of nature'.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "definition",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 11818,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Definition",
+   "quote": "Labour power is, in this sense, also the aspect of labour that becomes a commodity within capitalist society and is alienated from labourers when it is sold to capitalists.",
+   "claim": "Labour power is the aspect of labour that becomes a commodity and is alienated from labourers when sold.",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "labour-power as commodity",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 12155,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Labour power and labour",
+   "quote": "The distinction between labour and labour-power, according to Marx, helped to solve a problem that David Ricardo had failed to solve, i.e. explaining why the surplus value resulting from profit normally arises out of the process of production itself",
+   "claim": "The distinction explains, against Ricardo, why surplus value arises in production.",
+   "modality": "attributed",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "surplus value",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 12670,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Labour power and labour",
+   "quote": "Marx's concept of labour power is sometimes compared to that of human capital.",
+   "claim": "The concept is sometimes compared to human capital (Marx would have called that a reification).",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "human capital",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 13912,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Labour power as commodity",
+   "quote": "Under capitalism, according to Marx, labour-power becomes a commodity – it is sold and bought on the market.",
+   "claim": "Under capitalism labour-power is a commodity sold and bought on the market.",
+   "modality": "attributed",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "labour-power as commodity",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 15306,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Labour power as commodity",
+   "quote": "If successful (the only alternative being unemployment), this exchange involves submitting to the authority of the capitalist for a specific period of time.",
+   "claim": "The sale submits the worker to the capitalist's authority for a specific period.",
+   "modality": "documented",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "sale and purchase",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 15512,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Labour power as commodity",
+   "quote": "Labour power is a peculiar commodity, because it is an attribute of living persons, who own it themselves in their living bodies.",
+   "claim": "Labour power is a peculiar commodity: an attribute of living persons who own it in their bodies; sold permanently, they would be slaves.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "labour-power as commodity",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 18057,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F17": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The value of labor power",
+   "quote": "the value of labour power (as distinct from fluctuating market prices for work effort) is equal to its normal or average (re-)production cost",
+   "claim": "The value of labour power equals its average (re)production cost.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "value of labour-power",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 19073,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F18": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The value of labor power",
+   "quote": "Included in the value of labour power is both a physical component (the minimum physical requirements for a healthy worker) and a moral-historical component",
+   "claim": "Its value has a physical and a moral-historical component.",
+   "modality": "documented",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "value of labour-power",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 20442,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F19": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "The reproduction of workers",
+   "quote": "Marxist-Feminists have argued that in reality, household (domestic) labour by housewives which forms, maintains and restores the capacity to work is a large \"free gift\" to the capitalist economy.",
+   "claim": "Marxist feminists argue that unpaid domestic labour reproducing the capacity to work is a 'free gift' to capital.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "reproduction of labour-power",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 28362,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F20": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Criticism",
+   "quote": "It has been argued by Ian Steedman that Marx's own concept of labour power was in truth very similar to that of David Ricardo and Adam Smith and, therefore, that Marx was not saying anything really new.",
+   "claim": "Steedman argued the concept is close to Ricardo's and Smith's and not new.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "genealogy of the distinction",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 39651,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F21": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Criticism",
+   "quote": "Marx's thesis is based on two dubious assumptions, namely that labour needs to be offered for sale by the person who is the actual bearer and owner of such labour, and that the person who sells the labour sells nothing else.",
+   "claim": "Van der Linden criticizes two assumptions: the seller is the bearer, and sells nothing else.",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "criticism",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 40806,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F22": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "hatnote",
+   "quote": "Not to be confused with Labor force.",
+   "claim": "The article marks labor force as a different object.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the homonym",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 1587,
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F23": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "In the Economic and Philosophic Manuscripts, Marx discusses four aspects of the alienation of labour, as it takes place in capitalist society: one is alienation from the product of labour; another is alienation from the activity of labour; a third is alienation from one’s own specific humanity; and a fourth is alienation from others, from society.",
+   "claim": "In the 1844 Manuscripts Marx discusses four aspects of alienated labour: product, activity, one's own humanity, others.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 533,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F24": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "It is, on the contrary, a single total reality that can be analyzed from a number of different points of view.",
+   "claim": "The four aspects are one total reality analysed from several points of view, not four types.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 422,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F25": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§ on alienation in general",
+   "quote": "In capitalist society the most important such separation, the one that ultimately underlies many, if not most other forms, is the separation of most of the producers from the means of production.",
+   "claim": "The separation underlying alienation is that of the producers from the means of production.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 1421,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F26": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "§ on alienation in general",
+   "quote": "So alienation is not meant by Marx to indicate merely an attitude, a subjective feeling of being without control.",
+   "claim": "Alienation is not merely a subjective feeling; it is the objective structure of experience and activity.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2042,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F27": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the second aspect",
+   "quote": "The only relation that the activity has with me is that it is a way of filling my belly and keeping a roof over my head.",
+   "claim": "Alienated activity relates to the worker only as a means of subsistence.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 6718,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F28": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the second aspect",
+   "quote": "What could and should be free conscious activity, and what they tell me I have contracted to do as a free worker, becomes forced labour.",
+   "claim": "Free conscious activity becomes forced labour.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 7581,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F29": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "the third aspect",
+   "quote": "To alienate my labour-power, to be forced to sell it as a commodity on the market, is to lose my life-activity, which is my very self.",
+   "claim": "To alienate labour-power by selling it is to lose one's life-activity, one's self.",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "labour-power and alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 10495,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F30": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "ch. 6, the definition",
+   "quote": "By labour-power or capacity for labour is to be understood the aggregate of those mental and physical capabilities existing in a human being, which he exercises whenever he produces a use-value of any description.",
+   "claim": "The definition of labour-power at its locus.",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "definition",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 1474,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F31": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "ch. 6, the first condition",
+   "quote": "The continuance of this relation demands that the owner of the labour-power should sell it only for a definite period, for if he were to sell it rump and stump, once for all, he would be selling himself, converting himself from a free man into a slave, from an owner of a commodity into a commodity.",
+   "claim": "Labour-power is sold only for a definite period; sold once for all, its owner would become a slave.",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "sale and purchase",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 2538,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F32": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "ch. 6, the value of labour-power",
+   "quote": "The value of labour-power is determined, as in the case of every other commodity, by the labour-time necessary for the production, and consequently also the reproduction, of this special article.",
+   "claim": "The value of labour-power is the labour-time necessary for its production and reproduction.",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "value of labour-power",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 7857,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F33": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "ch. 6, the value of labour-power",
+   "quote": "there enters into the determination of the value of labour-power a historical and moral element.",
+   "claim": "The value of labour-power contains a historical and moral element.",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "value of labour-power",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 9946,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F34": {
+   "source": "R1",
+   "origin": "primary_text",
+   "pool": "B_R",
+   "locus": "ch. 6, the value of labour-power",
+   "quote": "Labour-power, however, becomes a reality only by its exercise; it sets itself in action only by working. But thereby a definite quantity of human muscle, nerve, brain, &c., is wasted, and these require to be restored.",
+   "claim": "Labour-power becomes real only in working, which wastes muscle, nerve and brain that must be restored.",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "reproduction of labour-power",
+   "date": "1867",
+   "quote_ok": true,
+   "offset_normalised": 8783,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F35": {
+   "source": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Marx's theory of alienation describes the estrangement of people from aspects of their essential human nature as a consequence of living in a society structured by private property and wage labour.",
+   "claim": "Marx's theory of alienation describes estrangement from essential human nature under private property and wage labour.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 7160,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F36": {
+   "source": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "At its core, it posits that under the capitalist mode of production, workers are inevitably separated from the products they create, the activity of production, their fellow human beings, and their own creative potential.",
+   "claim": "Workers are separated from products, activity, fellow humans and their own creative potential.",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 7528,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  },
+  "F37": {
+   "source": "R2",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Alienation of the worker from their species-being",
+   "quote": "For Marx, humanity's \"species-being\" (Gattungswesen) is its essence as a free, conscious, and creative producer.",
+   "claim": "Species-being (Gattungswesen) is humanity's essence as a free, conscious and creative producer.",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "alienation",
+   "date": "2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 22629,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/marx-labour-power-20270101/sources/, whitespace-normalised"
+  }
+ },
+ "field_sources": {
+  "B1": "Oxford Reference — Labour power (chip 1, 'Oxford Reference +1'; unreachable)",
+  "B2": "Wikipedia — Labour power (chip 2, 'Wikipedia +5'; also ranked result 1)",
+  "B3": "York University — Asher Horowitz, lecture on Marx's theory of alienation (chip 3, 'York University +3')",
+  "R1": "Marx, Capital I, ch. 6, 'The Buying and Selling of Labour-Power' (marxists.org English text)",
+  "R2": "Wikipedia — Marx's theory of alienation",
+  "W": "Wikipedia and Wikidata — no record for the address phrase; search refused (HTTP 429)"
+ },
+ "ranked": [
+  {
+   "n": 1,
+   "site": "Wikipedia",
+   "title": "Labour power",
+   "snip": "Labour power is the capacity to work, a key concept used by Karl Marx in his critique of capitalist political economy. Marx distinguished between the ...",
+   "note": "external; carried in B_D as B2",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 2,
+   "site": "Oxford Reference",
+   "title": "Labour power",
+   "snip": "Is a term coined by Karl Marx in Capital and refers to the capacity of workers to work. Marx held that when employers hired workers in the labour market ...",
+   "note": "external; identified with chip 1 (B1), its snippet B1's only text",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 3,
+   "site": "Reddit · r/Marxism",
+   "title": "am i understanding the difference between labor and labor-power correctly?",
+   "snip": "i'm reading value, price & profit, and here are the notes i took on sections seven and nine: The worker does not sell his labor but rather his \"laboring ...",
+   "note": "external; forum block with two further Reddit threads (r/communism101, r/Socialism_101); absent from the registry's organic_results",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 4,
+   "site": "Marxists Internet Archive",
+   "title": "Glossary of Terms: La",
+   "snip": "Labour-power exists only as a capacity, or power of the living individual. Its production consequently pre-supposes his existence. Given the individual, the ...",
+   "note": "external; the snippet is Capital I ch. 6 (R1) verbatim",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 5,
+   "site": "Quality Research International",
+   "title": "Labour power",
+   "snip": "Labour power means the capacity or ability to do work. It is the commodification of labour power that makes capitalist accumulation possible as in essence the ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 6,
+   "site": "The University of Texas at Austin",
+   "title": "Chapter 19: The Transformation of the Value of Labour-Power into Wages",
+   "snip": "Those who do the work of repairing, on a daily and weekly basis, the labor power of waged workers are reproducing the current generation of waged workers.",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 7,
+   "site": "Historical Materialism | Research in Critical Marxist Theory",
+   "title": "Wage-Labour: The Production and Sale of the Commodity Labour-Power [1977]",
+   "snip": "Jun 5, 2020 — Marx defines labour-power, or labour-capacity, as 'the aggregate of those mental and physical capabilities existing in the physical form, the ...",
+   "note": "external",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  },
+  {
+   "n": 8,
+   "site": "Academia.edu",
+   "title": "(PDF) What Is Labour-Power",
+   "snip": "Labour-power is both a workforce and the generative force of surplus-value in capitalism. The text analyzes the complex social relations defining labour-power ...",
+   "note": "external; not by the archive (the snippet's work is not a deposit; no archive record names the title)",
+   "pool": "B_O",
+   "archive_or_entity_site": false,
+   "fetched": false,
+   "position_ok": true
+  }
+ ]
+}

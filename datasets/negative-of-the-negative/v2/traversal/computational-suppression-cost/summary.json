@@ -1,0 +1,146 @@
+{
+ "row": "computational-suppression-cost",
+ "address": "computational suppression cost",
+ "entity": "Computational suppression cost, the archive's defined proposition (Lee Sharks, #1547, EA-MPAI-CHA-SUPPRESSION-COST-01, 2026-08-25): the minimum system-side work required to maintain an object's exclusion or attenuation across its effective retrieval routes while maintaining an acceptable level of answer quality, C_sup(e, q, ε, U_min), resolved into route, correlation, composition and quality costs; formalized in When Suppression Becomes Expensive (#1546 v1.1, #1551 v1.2, #1552 v1.3, EA-MMRS-SUPPRESSION-INVERSION-01), which develops The Suppression Map (#1496)",
+ "procedure": "EA-NEGONT-02 v0.7 §3.4 (D/R/O), working; not frozen",
+ "config": {
+  "row": "computational-suppression-cost",
+  "address": "computational suppression cost",
+  "entity": "Computational suppression cost, the archive's defined proposition (Lee Sharks, #1547, EA-MPAI-CHA-SUPPRESSION-COST-01, 2026-08-25): the minimum system-side work required to maintain an object's exclusion or attenuation across its effective retrieval routes while maintaining an acceptable level of answer quality, C_sup(e, q, ε, U_min), resolved into route, correlation, composition and quality costs; formalized in When Suppression Becomes Expensive (#1546 v1.1, #1551 v1.2, #1552 v1.3, EA-MMRS-SUPPRESSION-INVERSION-01), which develops The Suppression Map (#1496)",
+  "row_type": "A (panel type: the archive coined the concept; the v1 row, 2026-09-14)",
+  "aliases": [
+   {
+    "pattern": "\\bcomputational(ly)? suppression[- ]cost\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bsuppression[- ]cost\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bsuppress\\w*[^.]{0,60}\\bcomputationally expensive\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bC_sup\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bsuppression burden\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bquality conflict\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bWhen Suppression Becomes Expensive\\b",
+    "flags": "i"
+   },
+   {
+    "pattern": "\\bEA-MPAI-CHA-SUPPRESSION-COST\\b",
+    "flags": ""
+   },
+   {
+    "pattern": "\\bEA-MMRS-SUPPRESSION-INVERSION\\b",
+    "flags": ""
+   }
+  ],
+  "classes": [
+   {
+    "term": "the compute and quality overhead of filtering, blocking or overriding outputs in AI systems (guardrail, safety-filter and unlearning overhead)",
+    "pattern": "\\b(cost[s]? of (AI )?suppression|guardrail overhead|alignment (tax|overhead)|safety[- ]filter(ing)? overhead)\\b",
+    "flags": "i",
+    "basis": "field: T1 sense 1 ('In machine learning, it describes the extra compute, latency, and energy spent enforcing guardrails, safety filters, and unlearning'); B_O result 0 and the chip's card (Medium, Lina Noor, 'The Hidden Costs of AI Suppression': 'the costs of suppression and forced realignment inflate')."
+   }
+  ],
+  "classes_note": "One class, stated by T and the card at the loci given: the overhead of suppressing or filtering outputs in AI systems, the sense T composes first. The aliases search the entity's string and its variants, the canonical claim's form ('suppress ... computationally expensive'), the packet's symbol C_sup, the two components the v1 row keys as alt_keys (suppression burden, quality conflict), the parent paper's title, and both designators. The defining papers #1547 and #1546 (with #1551 and #1552, one lineage) are read whole, with #1496 where they name it.",
+  "exclude_deposits": [],
+  "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01, address 'computational suppression cost' (computational-suppression-cost-bare-aio-20270101, OBS-dee061f6d9f3, ADDR-ed3c8eb757d9), Google AI Overview, signed out, incognito, 2027-01-01. Config kept in the row's intake folder. Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from).",
+  "hop_from": [
+   1547,
+   1546,
+   1551,
+   1552,
+   1549,
+   1611,
+   1613,
+   1643,
+   1684,
+   1721
+  ]
+ },
+ "texts_scanned": 1891,
+ "counts": {
+  "D_sentences": 112,
+  "D_deposits": 15,
+  "R_sentences": 33,
+  "R_deposits": 12,
+  "O_direct": 97,
+  "O_class": 1,
+  "O_deposits": 15,
+  "H_candidates": 896
+ },
+ "per_deposit": {
+  "D": {
+   "1546": 21,
+   "1547": 32,
+   "1549": 1,
+   "1551": 21,
+   "1552": 21,
+   "1574": 1,
+   "1611": 2,
+   "1613": 1,
+   "1643": 2,
+   "1645": 1,
+   "1659": 1,
+   "1684": 3,
+   "1721": 1,
+   "1722": 2,
+   "1726": 2
+  },
+  "R": {
+   "1546": 3,
+   "1547": 12,
+   "1549": 1,
+   "1551": 4,
+   "1552": 4,
+   "1611": 1,
+   "1643": 1,
+   "1645": 1,
+   "1659": 1,
+   "1684": 2,
+   "1721": 1,
+   "1722": 2
+  },
+  "O": {
+   "1546": 18,
+   "1547": 28,
+   "1549": 1,
+   "1551": 18,
+   "1552": 18,
+   "1606": 1,
+   "1611": 2,
+   "1613": 1,
+   "1643": 2,
+   "1645": 1,
+   "1659": 1,
+   "1684": 2,
+   "1721": 1,
+   "1722": 2,
+   "1726": 2
+  }
+ },
+ "registry_entity_triples": [],
+ "integrity_S5": [],
+ "sha256": {
+  "candidates-D.jsonl": "713d9f8df603a55f012c1c80528dc31f9e65d478a340cd78361c9fe41f63836f",
+  "candidates-R.jsonl": "3143ce8e1527adbee3fa93d2701b332ecb26538cd7ab730e2d6d6579d699bdd2",
+  "candidates-O.jsonl": "1cb8cb6b74dcf792b7de38f3ea14b688a0a7726e8f29e773915e950a0754180e",
+  "candidates-H.jsonl": "d81131c0d962457116d9fff0f4f96ce78a7bb9ff39677009b66a94e79db1ad02"
+ },
+ "category_vocabulary": {
+  "defines_concepts_and_lexical_mints": 11151
+ },
+ "note": "Candidates by string only. Admission by reading, recorded in the row's reading file; nothing here is admitted."
+}

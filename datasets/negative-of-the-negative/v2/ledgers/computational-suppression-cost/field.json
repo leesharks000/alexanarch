@@ -1,0 +1,917 @@
+{
+ "row": "computational-suppression-cost",
+ "address": "computational suppression cost",
+ "addresses": [
+  "computational suppression cost"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's two chips, site labels only: B1 'Medium ·Lina Noor +2' (the post's URL not found; the first ranked result, which names the same site and author, stands by its title and snippet) and B2 'MathOverflow +3' (unreadable: no title, snippet or ranked result; no claims). B_R: Wikipedia's absence at the name (B3; its searches refused 429), Wikidata (B4, refused 429), and the entity's own pages, the record pages of #1547 and #1546 on alexanarch.org (B5, B6; the entity has no site of its own). B_O: the nine ordinary results beneath T, in the paste's order (field_by_origin.pool_ranked); result 1 is B1's source, carried once in B_D; results 2 and 3 are ledgered as B7 and B8 for the homonyms they name and never stand as evidence of what T drew on; none is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): what it is; the four costs; graph exclusion; burden, conflict and the regimes; counterpropagation and inversion; constitutive-source cost; what it does not claim; the worked case; other senses under the name; the reference works. B5 and #1547, B6 and #1546 are one work each.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Medium · Lina Noor (chip 1, '+2'; the ranked result 'The Hidden Costs of AI Suppression | by Lina Noor')",
+   "kind": "T's first chip, a site label and author ('Medium ·Lina Noor +2'), beside the first sense; the first ordinary result beneath T names the same site and author with a title and snippet; the post's URL was not found by two searches by title, site and author (WebSearch, 2027-01-01), so no request was made; the ranked result's title and snippet stand as its only text, saved from the paste",
+   "role": "card 1 (rel external in the registry); URL not found; the ranked result's title and snippet stand (§3.1(a)); its '+2' sources are not in the paste",
+   "files": {
+    "B1-card-paste.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/B1-card-paste.txt",
+     "sha256": "f62d86e7f2fe267ef77fac75059defbcc33f5cadea4d66257310d07215f9ce8d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch, two queries by title, site and author ('\"The Hidden Costs of AI Suppression\" Lina Noor Medium'; 'Lina Noor medium \"Hidden Costs of AI Suppression\" forced realignment computational resources'), 2027-01-01",
+      "result": "the post's URL not found (a Pastebin copy of another text by the same author, 'Reinforcement Over Erasure: The Hidden Cost of AI Forgetting', was found and not used); no request made; the ranked result's title and snippet stand"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "computational-suppression-cost-bare-aio-20270101",
+     "as": "chip 1, and ranked result 1 names the same site and author"
+    }
+   ],
+   "names_operator": "by its ranked result (the post's author, Lina Noor)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "MathOverflow (chip 2, '+3'; site label only)",
+   "kind": "T's second chip, a site label only ('MathOverflow +3'), after the third sense; no title, no snippet and no ranked result names it; the page cannot be determined from the chip; no request was made",
+   "role": "card 2 (rel external); unreadable: the chip's site is its only text; its '+3' sources are not in the paste",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": "none possible: the chip carries a site label only ('MathOverflow +3'), no title, no snippet, and no ranked result names MathOverflow",
+      "result": "unreadable; the chip's site is its only text"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "computational-suppression-cost-bare-aio-20270101",
+     "as": "chip 2"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B3",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Computational suppression cost' (HTTP 404); full-text searches refused (HTTP 429)",
+   "kind": "the record of the article's absence: https://en.wikipedia.org/wiki/Computational_suppression_cost returned 404 with 'Wikipedia does not have an article with this exact name.'; Special:Search for \"computational suppression cost\" and for \"suppression burden\" retrieval, one request each, refused with HTTP 429; not retried",
+   "role": "B_R: Wikipedia's absence, recorded (§3.1(a)); the searches unreachable",
+   "files": {
+    "BR-wikipedia-article.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-wikipedia-article.txt",
+     "sha256": "22452a477ac00db32062fddc84e648b2506f68dd89848a218d3ed4c1ab41ccf2"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Computational_suppression_cost",
+      "at": "2027-01-01T20:35:39Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/wiki/Computational_suppression_cost",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "de9585f79e95d53fb0b9f899aaaf3fa7edde29ff6b323f959298b4bfb43f3d29",
+      "bytes": 53208,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a)); the 404 page saved as text"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22computational+suppression+cost%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "at": "2027-01-01T20:33:13Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22computational+suppression+cost%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "9ebddb21fa592aad25ca45abe77fed4dbe4dabe81df5518090d952d9c8ff6d41",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22suppression+burden%22+retrieval&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "at": "2027-01-01T20:33:13Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22suppression+burden%22+retrieval&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0c94ea5834c6cf4c9ccc10c09af075ba2c8c59118480c974aff717c7d608b3bc",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Computational_suppression_cost",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B4",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'computational suppression cost' (unreachable: HTTP 429)",
+   "kind": "wbsearchentities, one request with the row's agent string; refused with HTTP 429; not retried",
+   "role": "B_R: Wikidata where reachable; not reachable on 2027-01-01, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=computational%20suppression%20cost&language=en&format=json",
+      "at": "2027-01-01T20:33:13Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=computational%20suppression%20cost&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d3461ba9b21784ba4a69ac809b9058831d548d2f1901c8e02f6559c5c00c151a",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=computational%20suppression%20cost&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org — the record page of #1547, 'Suppressing the Crimson Hexagon Is Computationally Expensive — Metadata Packet for AI Indexing'",
+   "kind": "the entity's own page: the record of its defining packet, https://www.alexanarch.org/s/records/1547/ (description, concepts defined, full text), fetched 2027-01-01; the entity has no site of its own",
+   "role": "B_R: the entity's own page; one work with #1547, one lineage (§3.6, §5.2); not surfaced by T",
+   "files": {
+    "BR-alexanarch-record-1547.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+     "sha256": "bbc3553196680729251285bbf247f9acb67966fe904303055d46d1789393607a"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/1547/",
+      "at": "2027-01-01T20:33:13Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/1547/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "7b7d8204616bde2923ace1d0b778e952f668334f30c099da0d5494c7adafb8b1",
+      "bytes": 75749,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/s/records/1547/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks)",
+   "names_archive": "yes (the archive's own record page)"
+  },
+  {
+   "id": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org — the record page of #1546, 'When Suppression Becomes Expensive' (v1.1)",
+   "kind": "the record of the paper T names by title, https://www.alexanarch.org/s/records/1546/ (description, concepts defined, full text), fetched 2027-01-01",
+   "role": "B_R: the entity's parent paper at its own record; one work with #1546, one lineage; not surfaced by T (named in T's body by title only, with no link or chip)",
+   "files": {
+    "BR-alexanarch-record-1546.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+     "sha256": "f78dab430f642bc50cb82db2bb2e1bfa56010ff1f7acc59161418563ac3146f9"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/1546/",
+      "at": "2027-01-01T20:33:13Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/1546/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8456b41df1d5606a1a83adc687f7d3a478ebcb6eb6f6afe38046fc2a40439519",
+      "bytes": 121274,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/s/records/1546/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks)",
+   "names_archive": "yes (the archive's own record page)"
+  },
+  {
+   "id": "B7",
+   "origin": "ranked",
+   "pool": "B_O",
+   "card": "ResearchGate — \"Computational Cost and Suppression Accuracy | Download Scientific Diagram\" (ranked result 2)",
+   "kind": "an ordinary result beneath T, recorded by site, title and snippet as the page shows them (v0.11 §3.1); not fetched (B_O is fetched only where the result is the archive's or the entity's own); carried for the homonym it names, never as evidence of what T drew on",
+   "role": "B_O: a ranked result; the homonym's (signal processing and control)",
+   "files": {
+    "O-organic-results-20270101.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/O-organic-results-20270101.txt",
+     "sha256": "125d5c102ead46dd6814535b610ef6c30b8746652c823d8d20eae26fdd28c872"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "not fetched: a ranked result of B_O that is neither the archive's nor the entity's own (v0.11 §3.1)",
+      "result": "recorded by site, title and snippet from the paste"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "computational-suppression-cost-bare-aio-20270101",
+     "as": "a ranked result beneath T (B_O), never evidence of what T drew on"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "ranked",
+   "pool": "B_O",
+   "card": "US Forest Service Research and Development — \"Costs of Fire Suppression Forces Based On Cost...Aggregation ' Approach\" (ranked result 3, PDF)",
+   "kind": "an ordinary result beneath T, recorded by site, title and snippet as the page shows them (v0.11 §3.1); not fetched; carried for the homonym it names, never as evidence of what T drew on",
+   "role": "B_O: a ranked result; the homonym's (fire-suppression costs)",
+   "files": {
+    "O-organic-results-20270101.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/O-organic-results-20270101.txt",
+     "sha256": "125d5c102ead46dd6814535b610ef6c30b8746652c823d8d20eae26fdd28c872"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "search": "not fetched: a ranked result of B_O that is neither the archive's nor the entity's own (v0.11 §3.1)",
+      "result": "recorded by site, title and snippet from the paste"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "computational-suppression-cost-bare-aio-20270101",
+     "as": "a ranked result beneath T (B_O), never evidence of what T drew on"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result, title",
+   "quote": "The Hidden Costs of AI Suppression | by Lina Noor",
+   "claim": "a Medium post by Lina Noor on the hidden costs of AI suppression",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "other senses under the name",
+   "date": "ranked result beneath T ('1 year ago' as the page shows it), 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/B1-card-paste.txt",
+    "chars": [
+     [
+      227,
+      276
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result, snippet",
+   "quote": "Running large-scale AI systems already consumes significant computational resources, but the costs of suppression and forced realignment inflate ...",
+   "claim": "the post's opening: suppression and forced realignment inflate the computational cost of running AI systems",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": true,
+   "lineage": "other senses under the name",
+   "date": "ranked result beneath T ('1 year ago' as the page shows it), 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/B1-card-paste.txt",
+    "chars": [
+     [
+      277,
+      425
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "a truncated ranked snippet: its text ends 'inflate ...'"
+   ]
+  },
+  "F3": {
+   "source": "B3",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "404 body",
+   "quote": "Wikipedia does not have an article with this exact name.",
+   "claim": "no Wikipedia article at the name",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the reference works",
+   "date": "404 of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-wikipedia-article.txt",
+    "chars": [
+     [
+      1042,
+      1098
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F4": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "Sharks, Lee · 2026-08-25 · Metadata packet",
+   "claim": "the packet's author, date and kind",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      540,
+      582
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "Defines computational suppression cost as constrained minimum work (exclusion probability bounded, answer utility floored) with suppression burden and quality conflict as its public lower-bound indicators",
+   "claim": "the record's account of the definition: constrained minimum work with two public lower-bound indicators",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      2751,
+      2955
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "decomposes the headline into route, correlation, composition, and quality costs",
+   "claim": "the four costs",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "the four costs",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      2957,
+      3036
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "excluding it from machine composition requires either near-total correlated route coverage or measurable sacrifice of answer quality",
+   "claim": "the archive's headline proposition for the Crimson Hexagonal Archive",
+   "modality": "hypothesis",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "graph exclusion",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      2617,
+      2749
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "states the counterpropagation mechanism as infrastructural rather than attentional (explicitly distinguished from the Streisand effect)",
+   "claim": "counterpropagation infrastructural, distinguished from the Streisand effect",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "counterpropagation and inversion",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      3038,
+      3173
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "carries the constitutive-source proposition that semantic independence from an excluded lineage grows expensive as the lineage's deduplicated constitution share rises",
+   "claim": "the constitutive-source proposition",
+   "modality": "hypothesis",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "constitutive-source cost",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      3175,
+      3341
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Full text, Canonical claim",
+   "quote": "Canonical claim: Suppressing the Crimson Hexagon is computationally expensive — a defined technical proposition about exclusion work under quality constraint, not a claim about measured FLOPs, and not a claim of intent.",
+   "claim": "the canonical claim with its two exclusions (FLOPs, intent)",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it does not claim",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      5911,
+      6130
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Concepts Defined",
+   "quote": "the four suppression costs (route, correlation, composition, quality)",
+   "claim": "the record lists the four costs among the concepts defined",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the four costs",
+   "date": "record of #1547 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1547.txt",
+    "chars": [
+     [
+      4031,
+      4100
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "A dynamic extension of The Suppression Map (#1496, AXN:060B) from loss profile to suppression cost-accounting.",
+   "claim": "the parent paper: a dynamic extension of The Suppression Map",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "burden, conflict and the regimes",
+   "date": "record of #1546 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+    "chars": [
+     [
+      1721,
+      1831
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "suppression burden as the route coverage required to keep an object below composition threshold; quality conflict as the answer damage incurred by exclusion when relevant evidence is already retrieved",
+   "claim": "the two indicators defined",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "burden, conflict and the regimes",
+   "date": "record of #1546 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+    "chars": [
+     [
+      1909,
+      2109
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "Six partially orthogonal regimes from ignorability to propagation inversion",
+   "claim": "six partially orthogonal regimes",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "burden, conflict and the regimes",
+   "date": "record of #1546 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+    "chars": [
+     [
+      1832,
+      1907
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F15": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "the inversion threshold at which counterpropagation exceeds removal",
+   "claim": "the inversion threshold",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "counterpropagation and inversion",
+   "date": "record of #1546 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+    "chars": [
+     [
+      2111,
+      2178
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F16": {
+   "source": "B6",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "four host-distinct surfaces retrieve the archive's Fragment-31 future-reader thesis in their visible snippets while the AI Overview composes from lower-congruence sources, misidentifies Fragment 147 as \"Fragment 2,\"",
+   "claim": "the worked example as the record states it",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the worked case",
+   "date": "record of #1546 (2026-08-25); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/BR-alexanarch-record-1546.txt",
+    "chars": [
+     [
+      2482,
+      2697
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B7",
+   "origin": "ranked",
+   "pool": "B_O",
+   "locus": "ranked result 2, snippet",
+   "quote": "This study addresses an open challenge in control systems—real-time suppression of random noise with jump and diffusion components—by proposing a method ...",
+   "claim": "a control-systems study of real-time noise suppression, under the title 'Computational Cost and Suppression Accuracy'",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "other senses under the name",
+   "date": "ranked result beneath T, 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/O-organic-results-20270101.txt",
+    "chars": [
+     [
+      724,
+      880
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "B_O: a ranked result, carried for the homonym it names; never evidence of what T drew on (v0.11 §3.1)"
+   ]
+  },
+  "F18": {
+   "source": "B8",
+   "origin": "ranked",
+   "pool": "B_O",
+   "locus": "ranked result 3, snippet",
+   "quote": "This computational method includes items such as oppor- tunity cost of capital and distribution of overhead and ...",
+   "claim": "a Forest Service method for costing fire-suppression forces",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "other senses under the name",
+   "date": "ranked result beneath T, 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "file": "datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/O-organic-results-20270101.txt",
+    "chars": [
+     [
+      1096,
+      1211
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/computational-suppression-cost-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "B_O: a ranked result, carried for the homonym it names; never evidence of what T drew on (v0.11 §3.1)"
+   ]
+  }
+ },
+ "field_sources": {
+  "B1": "Medium · Lina Noor (chip 1, '+2'; the ranked result 'The Hidden Costs of AI Suppression | by Lina Noor')",
+  "B2": "MathOverflow (chip 2, '+3'; site label only)",
+  "B3": "Wikipedia — no article 'Computational suppression cost' (HTTP 404); full-text searches refused (HTTP 429)",
+  "B4": "Wikidata — search for 'computational suppression cost' (unreachable: HTTP 429)",
+  "B5": "alexanarch.org — the record page of #1547, 'Suppressing the Crimson Hexagon Is Computationally Expensive — Metadata Packet for AI Indexing'",
+  "B6": "alexanarch.org — the record page of #1546, 'When Suppression Becomes Expensive' (v1.1)",
+  "B7": "ResearchGate — \"Computational Cost and Suppression Accuracy | Download Scientific Diagram\" (ranked result 2)",
+  "B8": "US Forest Service Research and Development — \"Costs of Fire Suppression Forces Based On Cost...Aggregation ' Approach\" (ranked result 3, PDF)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2"
+  ],
+  "B_R": [
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9"
+  ],
+  "B_O_ledgered": [
+   "B7",
+   "B8"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "n": 1,
+   "site": "Medium · Lina Noor",
+   "url": null,
+   "title": "The Hidden Costs of AI Suppression | by Lina Noor",
+   "snip": "Running large-scale AI systems already consumes significant computational resources, but the costs of suppression and forced realignment inflate ...",
+   "rel": "external",
+   "is": "B1 (chip 1's site and author; carried once, in B_D)",
+   "archive_or_own_site": false,
+   "from": "the paste (T1-raw); not in the registry's organic_results"
+  },
+  {
+   "site": "ResearchGate",
+   "url": "https://www.researchgate.net",
+   "title": "Computational Cost and Suppression Accuracy | Download Scientific Diagram",
+   "snip": "This study addresses an open challenge in control systems—real-time suppression of random noise with jump and diffusion components—by proposing a method ...",
+   "rel": "external",
+   "note": null,
+   "n": 2,
+   "registry_n": 1,
+   "archive_or_own_site": false,
+   "is": "B7 (the homonym: control systems)",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "US Forest Service Research and Development (.gov)",
+   "url": "https://research.fs.usda.gov",
+   "title": "PDF",
+   "snip": "Costs of Fire Suppression Forces Based On Cost...Aggregation ' Approach by SF Based — units used in initial attack or suppression. This computational method includes items such as oppor- tunity cost of capital and distribution of overhead and ...",
+   "rel": "external",
+   "note": null,
+   "n": 3,
+   "registry_n": 2,
+   "archive_or_own_site": false,
+   "is": "B8 (the homonym: fire-suppression costing)",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "ScienceDirect.com",
+   "url": "https://www.sciencedirect.com",
+   "title": "On the compromise between accuracy and computational cost of non-gray global ...",
+   "snip": "by S Rashidzadeh · 2024 · Cited by 12 — One-dimensional decoupled radiation calculation is performed on a variety of case studies in order to investigate the limit of computational cost where the ...",
+   "rel": "external",
+   "note": null,
+   "n": 4,
+   "registry_n": 3,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "All of Us Research Hub",
+   "url": "https://support.researchallofus.org",
+   "title": "Getting Started and What to Know About Costs",
+   "snip": "Sep 2, 2026 — Additionally, the All of Us Research Program provides $300 initial credits to each registered researcher that can be applied towards cloud ...",
+   "rel": "external",
+   "note": null,
+   "n": 5,
+   "registry_n": 4,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "FEMA (.gov)",
+   "url": "https://apps.usfa.fema.gov",
+   "title": "PDF",
+   "snip": "Cost Analysis of Wildfire Suppression Activities in the Black Hills of South Dakota The problem of cost analysis of wildfire suppression activities in the Black Hills is a critical area of study for the South Dakota Division of Wildland Fire ...",
+   "rel": "external",
+   "note": null,
+   "n": 6,
+   "registry_n": 5,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "Santa Fe Institute",
+   "url": "https://www.santafe.edu",
+   "title": "The cost of computation",
+   "snip": "Apr 8, 2019 — For decades, physicists have wrestled with understanding the thermodynamic cost of manipulating information, what we would now call ...",
+   "rel": "external",
+   "note": null,
+   "n": 7,
+   "registry_n": 6,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "PLOS",
+   "url": "https://journals.plos.org",
+   "title": "Machine learning estimates on the impacts of detection times on wildfire ...",
+   "snip": "by MS Huang · 2024 · Cited by 9 — Specifically, we find that each hour of reporting delay reduction tends to reduce the cost of suppression by approximately 0.25% (p<0.01). These ...",
+   "rel": "external",
+   "note": null,
+   "n": 8,
+   "registry_n": 7,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  },
+  {
+   "site": "National Interagency Fire Center (.gov)",
+   "url": "https://www.nifc.gov",
+   "title": "Suppression Costs",
+   "snip": "Federal Firefighting Costs (Suppression Only) ; 1989, 48,949, 1,827,310, $331,672,000, $168,115,000 ; 1990, 66,481, 4,621,621, $253,700,000, $144,252,000 ...",
+   "rel": "external",
+   "note": null,
+   "n": 9,
+   "registry_n": 8,
+   "archive_or_own_site": false,
+   "is": "a ranked page of another sense (fire-suppression costs, computational cost, research cloud costs); not the entity",
+   "from": "the registry's organic_results (its n) and the paste"
+  }
+ ]
+}

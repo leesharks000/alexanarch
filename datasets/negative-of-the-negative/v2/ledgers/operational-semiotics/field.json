@@ -1,0 +1,1746 @@
+{
+ "row": "operational-semiotics",
+ "address": "operational semiotics",
+ "addresses": [
+  "operational semiotics"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check; multi-part quotes joined by ' … ', each part checked)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T's four chips, each a site label, each with its source named in T's body or ranked beneath it: B1 Ormerod 2023 (Wiley, refused 403), B2 Pearson's upload (Academia.edu, refused 403; the document's URL not found), B3 Bouissac 1980 (ResearchGate, refused 403), B4 Wikipedia (the chip's article unnamed; the first ranked result, 'Semiotics', refused 429); each stands by its ranked title and snippet (B2 also by the earlier epoch's card snippet). B_R: Wikipedia's absence at the name (B5), Wikidata (B6, refused 429), the publisher's page of the 1998 paper (B7, refused 403), two third-party sources the archive's reception map read (B8 the SSA obituary, B9 the 2015 Handbook chapter page), and the three archive cards of the earlier epoch of 2026-09-28 (B10 the reconstruction's page, B11 the site of operative semiotics, B12 the record of #801), carried in B_R as earlier-epoch cards (a declared extension of §3.1(a)'s origins, recorded in open_procedure) and never as evidence of what T had. B_O: the eight ordinary results beneath T, in order (field_by_origin.pool_ranked); results 1–4 are the chips' sources and are carried once, in B_D; results 5–8 are general semiotics pages; none is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): what it is; the Semiotic Paradigm; the apparatus; its stated limits; its author and institutions; its reception; its texts; two programmes; the projection and the Pearson limit; the archive's earlier characterizations; the reference works. B2 and #1535, B4 and #801 are one work each.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wiley Online Library — Ormerod, \"The logic of semiotics applied to mathematical and social interaction in operational research consulting practice\" (2023) (chip 1, twice, +2; body-named; ranked fourth)",
+   "kind": "the article named in T's body (Richard John Ormerod) at its DOI, 10.1002/sres.2828 (named by #1541 §4 (b)), requested once; refused at onlinelibrary.wiley.com (HTTP 403); the ranked result's title and snippet stand as its text; the '+2' sources behind the chip are not in the paste",
+   "role": "chip 1 of T; unreachable; its ranked title and snippet stand",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://doi.org/10.1002/sres.2828",
+      "at": "2027-01-01T20:22:53Z",
+      "http": 403,
+      "final_url": "https://onlinelibrary.wiley.com/doi/10.1002/sres.2828",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "869b6ab892e540554ffa1114b76dcab4f8c872a786355c9aecec6e77c4e2b1f9",
+      "bytes": 5268,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://doi.org/10.1002/sres.2828",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-bare-aio-20270101",
+     "as": "chip 1, body-named, ranked 4"
+    }
+   ],
+   "names_operator": "by its snippet (the work's author)",
+   "names_archive": "no",
+   "snippet": "The logic of semiotics applied to mathematical and social interaction in ...\nby RJ Ormerod · 2023 · Cited by 8 — Semiotics, the study of signs, examines how meaning is transmitted and understood. The attraction of using semiology as a foundational framework ..."
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Academia.edu — \"(DOC) The theory of operational semiotics - Academia.edu\" (card 1; Pearson's upload)",
+   "kind": "the upload of Pearson's paper on Academia.edu; the document's own URL was not found by search (two searches by title and site); the uploader's profile page (https://avillager.academia.edu/CharlsPearson, the host the SSA obituary names for Pearson's CV) was requested once and refused (HTTP 403, a bot check, 'Just a moment...'); the card snippet stands as its only text",
+   "role": "chip 2 of T ('Academia.edu'), named in T's body ('the Theory of Operational Semiotics document on Academia.edu'), ranked third beneath it; card 1 of the earlier epoch; unreachable; its snippets stand (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch, two queries by title and site ('\"The theory of operational semiotics\" academia.edu Pearson'; 'academia.edu \"theory of operational semiotics\" mood operators semantic operators natural language sentences'), 2027-01-01",
+      "result": "the document's own URL not found; the uploader's profile found (avillager.academia.edu/CharlsPearson)"
+     },
+     {
+      "url": "https://avillager.academia.edu/CharlsPearson",
+      "at": "2027-01-01T20:01:15Z",
+      "http": 403,
+      "final_url": "https://avillager.academia.edu/CharlsPearson",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "10292aee40ac9b8d3464740d373ac937f0e99874d7aff5878807291cd11bd917",
+      "bytes": 5234,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://avillager.academia.edu/CharlsPearson",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-bare-aio-20270101",
+     "as": "chip 2, body-named, ranked 3"
+    }
+   ],
+   "names_operator": "by its card: Pearson's paper",
+   "names_archive": "no",
+   "snippet": "The theory of operational semiotics proposes a novel framework for analyzing natural language sentences by breaking them down into mood operators and semantic o...\nThe theory of operational semiotics proposes a novel framework for analyzing natural language sentences by breaking them down into mood operators and semantic ..."
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "ResearchGate — Bouissac, \"The concept of semiotic operation\" (1980) (chip 3; body-named; ranked second)",
+   "kind": "the paper named in T's body (Paul Bouissac, on ResearchGate); ResearchGate's publication search for its title requested once and refused (HTTP 403); the ranked result's snippet stands as its text",
+   "role": "chip 3 of T; unreachable; its ranked snippet stands",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.researchgate.net/search/publication?q=The%20concept%20of%20semiotic%20operation%20Bouissac",
+      "at": "2027-01-01T20:23:04Z",
+      "http": 403,
+      "final_url": "https://www.researchgate.net/search/publication?q=The%20concept%20of%20semiotic%20operation%20Bouissac",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "65a72a97faafa5936985a520b24c414e048594831bf6932bb763366fdeff30a3",
+      "bytes": 21292,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.researchgate.net/search/publication?q=The%20concept%20of%20semiotic%20operation%20Bouissac",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-bare-aio-20270101",
+     "as": "chip 3, body-named, ranked 2"
+    }
+   ],
+   "names_operator": "by its snippet (the work's author)",
+   "names_archive": "no",
+   "snippet": "The concept of semiotic operation by P Bouissac · 1980 · Cited by 6 — The Concept of Semiotic Operation*. For centuries, even millennia, Semiotics has been a branch of philosophy. During the last two decades, various factors ..."
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia (chip 4, +1; the article not named by the chip; the first ranked result is Wikipedia's 'Semiotics')",
+   "kind": "the chip names the site only; the first ranked result, Wikipedia's article 'Semiotics', was requested once and refused (HTTP 429); the ranked snippet stands as its text; the '+1' source is not in the paste",
+   "role": "chip 4 of T; the article taken as the first ranked result's, marked so; unreachable; its snippet stands",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Semiotics",
+      "at": "2027-01-01T20:22:54Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Semiotics",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "dbcf8960d2501fe2ae4a6035105a86c32435a19f4e82180580796a5af4cabebe",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/wiki/Semiotics",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-bare-aio-20270101",
+     "as": "chip 4, body-named, ranked 1"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "no",
+   "snippet": "Semiotics\nSemiotics is the study of signs or of how meaning is created and communicated through them. Also called semiology, it examines the nature of signs, their ..."
+  },
+  {
+   "id": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Operational semiotics' (HTTP 404); no article 'Charls Pearson' (HTTP 404); full-text search for \"operational semiotics\": no results",
+   "kind": "the record of the article's absence: https://en.wikipedia.org/wiki/Operational_semiotics and https://en.wikipedia.org/wiki/Charls_Pearson returned 404; Special:Search for the quoted phrase, main namespace, full text, returned 'There were no results matching the query.'",
+   "role": "B_R: Wikipedia's absence, recorded with the search (§3.1(a))",
+   "files": {
+    "BR-wikipedia-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/BR-wikipedia-search.txt",
+     "sha256": "131e9595f6d293a37278f5148cd0c60007a5bef3a2d27043478fec7376ebfcc5"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Operational_semiotics",
+      "at": "2027-01-01T20:01:16Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/wiki/Operational_semiotics",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b12b0e99a63ecc1196ea5ca1596c096a97b9f8a6ff7b273a59f4e56d57d8ad6b",
+      "bytes": 52749,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Charls_Pearson",
+      "at": "2027-01-01T20:01:17Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/wiki/Charls_Pearson",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "f430ee145041be1c2407f31d06f3e782b624b2c394b7deed9cf46937cd5ec3a4",
+      "bytes": 52392,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?search=%22operational+semiotics%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "at": "2027-01-01T20:01:17Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?search=%22operational+semiotics%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "50b4310501f388a50d6d87d3e2168471d4616c586432eaa7b558a1f768b4d390",
+      "bytes": 198803,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/wiki/Operational_semiotics",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — search for 'operational semiotics' and for 'Charls Pearson' (unreachable: HTTP 429)",
+   "kind": "wbsearchentities for both strings, one request each with the row's agent string; both refused with HTTP 429 ('You are making too many requests to the API'); not retried",
+   "role": "B_R: Wikidata where reachable; not reachable on 2027-01-01, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=operational%20semiotics&language=en&format=json",
+      "at": "2027-01-01T20:01:17Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=operational%20semiotics&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "c68fa31299b4e4ae484ae19652f08956da57ea9cce0f85a035cbcfafd31a9bf9",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Charls%20Pearson&language=en&format=json",
+      "at": "2027-01-01T20:01:17Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Charls%20Pearson&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d4b25d7e4cb8b7564ae471684fb68aebdcf434aacf4a321c410362859b426c40",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=operational%20semiotics&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B7",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "Philosophy Documentation Center — Pearson 1998, DOI 10.5840/cpsem199816 (unreachable: HTTP 403)",
+   "kind": "the DOI of the primary text (named by #1541 §1) requested once; redirected to pdcnet.org and refused (HTTP 403, a bot check); no text",
+   "role": "B_R: the entity's primary text at its publisher; unreachable, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://doi.org/10.5840/cpsem199816",
+      "at": "2027-01-01T20:01:17Z",
+      "http": 403,
+      "final_url": "https://www.pdcnet.org/collection-anonymous/search?q=+%2Bimuse_id%3Acpsem_1998_0140_0155",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "603658e3fd8377af49e81bd0449447ac2b7ea76c3db36761b26dd0ca6ac1041d",
+      "bytes": 5408,
+      "result": "unreachable: HTTP 403; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://doi.org/10.5840/cpsem199816",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "card": "Semiotic Society of America — \"The Passing of SSA Founding Member Charls Pearson, 1932–2021\" (Robert S. Hatten, 2021-09-12)",
+   "kind": "the society's obituary, read by the archive's reception map (#1542 §1, 'verified-in-session'); fetched 2027-01-01",
+   "role": "B_R: a third-party source the archive's census of the entity's reception (#1542) read; not surfaced by T",
+   "files": {
+    "BR-ssa-obituary-pearson.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/BR-ssa-obituary-pearson.txt",
+     "sha256": "3b12999e1fee488f3248dcd534121ba5d6fbc7e66002aff985667f7e843b1e15"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://semioticsocietyofamerica.org/?p=7562",
+      "at": "2027-01-01T20:01:36Z",
+      "http": 200,
+      "final_url": "https://www.semioticsocietyofamerica.org/the-passing-of-ssa-founding-member-charls-pearson-1932-2021/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "8f21e27d1e40611a75292cc264b7f99f41c1832367a2067aa33a210d2225ce13",
+      "bytes": 83727,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://semioticsocietyofamerica.org/?p=7562",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Charls Pearson)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B9",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "card": "Springer — Pearson, \"The Semiotic Paradigm View of Theoretical Semiotics\", International Handbook of Semiotics (2015), pp. 135–180 (the chapter page: abstract, notes, references, keywords; body behind subscription)",
+   "kind": "the chapter's landing page, read by #1542 §1 ('verified-in-session'); fetched 2027-01-01; the chapter body is paywalled and outside the commons, not pursued",
+   "role": "B_R: a third-party source the archive's census read; not surfaced by T",
+   "files": {
+    "BR-springer-handbook-2015.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/BR-springer-handbook-2015.txt",
+     "sha256": "30c3f2fb6d52243113f1be2e34ccf1847104f0a0b3830bf2f7463c2736cf785d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://link.springer.com/chapter/10.1007/978-94-017-9404-6_5",
+      "at": "2027-01-01T20:01:40Z",
+      "http": 200,
+      "final_url": "https://link.springer.com/chapter/10.1007/978-94-017-9404-6_5?error=cookies_not_supported&code=4f643a97-ed57-4109-81be-b784f8d222b9",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b8e61f4ab296f09626f2d536dbd8c005d3d17b25cedaee77adaea3e82d8875c8",
+      "bytes": 292838,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://link.springer.com/chapter/10.1007/978-94-017-9404-6_5",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Charls Pearson)",
+   "names_archive": "no"
+  },
+  {
+   "id": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "card": "operativesemiotics.org — \"The Operator and Its World\" (card 2; the site's page of #1535)",
+   "kind": "the paper's page on the discipline's site, https://www.operativesemiotics.org/papers/pearson/ (the card's title and site; the site's source repository lists the page at papers/pearson/), fetched 2027-01-01",
+   "role": "card 2 of the earlier epoch (2026-09-28; rel authored_surface, deposit 1535); not surfaced by T; carried in B_R as an earlier-epoch card (a declared extension of §3.1(a), recorded); one work with #1535, one lineage (§3.6, §5.2)",
+   "files": {
+    "B2-operativesemiotics-papers-pearson.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/B2-operativesemiotics-papers-pearson.txt",
+     "sha256": "90a507f0273bb2baadd5dd3850f2ff7963ead0f718cf6396cf9607e1cd345f8c"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.operativesemiotics.org/papers/pearson/",
+      "at": "2027-01-01T20:01:15Z",
+      "http": 200,
+      "final_url": "https://www.operativesemiotics.org/papers/pearson",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "d0e4abfb88c403a36e0fe8241d77ab1f7be7c5f6cff6f26614823aa1fc7ba002",
+      "bytes": 46129,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.operativesemiotics.org/papers/pearson/",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-aio-20260928",
+     "as": "a card of the earlier epoch (2026-09-28)"
+    }
+   ],
+   "names_operator": "yes (Charls Pearson)",
+   "names_archive": "yes (the archive's own surface)"
+  },
+  {
+   "id": "B11",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "card": "operativesemiotics.org — \"Operative Semiotics\" (card 3; the site's home page)",
+   "kind": "the home page of the archive's discipline, with its questions ('Is operative semiotics the same as operational semiotics?'), fetched 2027-01-01",
+   "role": "card 3 of the earlier epoch (2026-09-28; rel authored_surface); not surfaced by T; carried in B_R as an earlier-epoch card; the near-homograph's own site, carried for what it says of operational semiotics",
+   "files": {
+    "B3-operativesemiotics-home.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/B3-operativesemiotics-home.txt",
+     "sha256": "43c682ffcbe8c92ab05c843293850e484d4bee5feacd83fb1a0b12cc6d1e4d15"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.operativesemiotics.org/",
+      "at": "2027-01-01T20:01:16Z",
+      "http": 200,
+      "final_url": "https://www.operativesemiotics.org/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "77666fd370eb1717afdc610cd6ccb44d2cc7da8e8b5e7e82bdc3ab57441461d6",
+      "bytes": 41009,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.operativesemiotics.org/",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-aio-20260928",
+     "as": "a card of the earlier epoch (2026-09-28)"
+    }
+   ],
+   "names_operator": "yes (Charls Pearson)",
+   "names_archive": "yes (the archive's own surface)"
+  },
+  {
+   "id": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "card": "alexanarch.org — \"Two Theories of Signs in Action — A Formal Disambiguation (EA\" (card 4; the record page of #801)",
+   "kind": "the record page of #801, https://www.alexanarch.org/s/records/801/, with its description and full text, fetched 2027-01-01",
+   "role": "card 4 of the earlier epoch (2026-09-28; rel authored_surface); not surfaced by T; carried in B_R as an earlier-epoch card; one work with #801, one lineage",
+   "files": {
+    "B4-alexanarch-record-801.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/B4-alexanarch-record-801.txt",
+     "sha256": "2ee1a5c9e340f72cf3d60e33ad92109d7e5c3b1c5740fd22c1e7d31578cf9768"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/801/",
+      "at": "2027-01-01T20:01:16Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/801/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "10b5ed28a720f9287849f03c5bf295ee7ea32d089711a4d6ef18b348a70fd1e0",
+      "bytes": 55674,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/s/records/801/",
+   "surfaced_by_T": [
+    {
+     "slug": "operational-semiotics-aio-20260928",
+     "as": "a card of the earlier epoch (2026-09-28)"
+    }
+   ],
+   "names_operator": "yes (Charls Pearson)",
+   "names_archive": "yes (the archive's own surface)"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card snippet",
+   "quote": "The theory of operational semiotics proposes a novel framework for analyzing natural language sentences by breaking them down into mood operators and semantic o...",
+   "claim": "the upload's description: a framework factoring natural-language sentences into mood and semantic operators",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "card snippet of the 2026-09-28 epoch; ranked snippet beneath T, 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      163
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet, and for B2 also the earlier epoch's card snippet, as the registry records them (organic_results; cite_list)",
+   "marks": [
+    "a truncated card snippet: its text ends '…semantic o...'"
+   ]
+  },
+  "F2": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "Reconstructs Pearson's Theory of Operational Semiotics at full strength from the 1998 text, then states the relation between the two programs as a projection with an exact failure condition.",
+   "claim": "the page's summary: the theory reconstructed at full strength; the relation a projection",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the projection and the Pearson limit",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      293,
+      483
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F3": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§0.1 Canonical distinction",
+   "quote": "Operational semiotics (Charls Pearson, 1982–1998) models semiosis through formal operators acting on sign structures, factoring natural-language sentences into mood and semantic operators.",
+   "claim": "the page's definition, with the dates 1982–1998",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3783,
+      3971
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the dates 1982–1998 as the archive's own surface gives them; #1541 §1 corrects the closing date (D1541-07) and #1542 §1 holds 1998 not terminal (D1542-02)"
+   ]
+  },
+  "F4": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§0.1 Canonical distinction",
+   "quote": "Its question is how sign transformations can be formally represented.",
+   "claim": "its question",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3972,
+      4041
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F5": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2",
+   "quote": "TOS is the dynamic half of a two-theory system, complementing the Universal Sign Structure Theory (1977/1982), with USST supplying boundary conditions.",
+   "claim": "the dynamic half of a two-theory system with USST",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Semiotic Paradigm",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9619,
+      9770
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F6": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 Bosanquet's Law",
+   "quote": "\"Every natural language sentence type can be factored into a mood operator followed by a semantic operator containing a proposition\" — the form M : S.",
+   "claim": "Pearson's universal claim, M : S",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10020,
+      10170
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F7": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 the pheme equation",
+   "quote": "The pheme equation ph = X : P : S, with the disruptive corollary that the conventional sequence syntactic → semantic → pragmatic, \"used by Peirce, Morris, Bloomfield, Chomsky,\" is wrong",
+   "claim": "the pheme equation and its corollary on the order of analysis",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10648,
+      10833
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F8": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 the Dynamic Principle",
+   "quote": "The Dynamic Principle: every sign process whatever is representable by an operator transforming an initial sign into a final sign",
+   "claim": "the Dynamic Principle",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10924,
+      11053
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F9": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 the processing architecture",
+   "quote": "the doleme stack, a LIFO vector stack holding genre, time, place, roles and scripts",
+   "claim": "the doleme stack",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11104,
+      11187
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F10": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 the reach past language",
+   "quote": "And the reach past language: speech acts as F = I : S : C : ¬ : m : P : s; intentionality by dropping the illocutionary point; affect by setting operators to null or identity",
+   "claim": "speech acts, intentionality and affect",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11376,
+      11550
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F11": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§2 Pearson's declared incompletion",
+   "quote": "\"The weakest part of the TOS at this time concerns the lack of knowledge about the boundary conditions on operator string representations of semiotic processes.\"",
+   "claim": "Pearson's own stated limit: the boundary conditions",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "its stated limits",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      11817,
+      11978
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F12": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§1 C1",
+   "quote": "He presents TOS as the dynamic complement to USST intended to explain semiosis generally, and extends it to music, painting, intentionality, and feelings/emotions/moods",
+   "claim": "its scope: semiosis generally, with music, painting, intentionality and affect",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Semiotic Paradigm",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      5925,
+      6093
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F13": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§3",
+   "quote": "TOS descends from the logic of the proposition — Bosanquet and Bradley, then Peirce, Morris, Chomsky, Austin, Searle, Grice.",
+   "claim": "its descent from the logic of the proposition",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "its descent",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      12032,
+      12156
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F14": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§3",
+   "quote": "Pearson's operator is a formal function in a model.",
+   "claim": "the operator: a formal function in a model",
+   "modality": "interpretation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "two programmes",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      12313,
+      12364
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F15": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§7",
+   "quote": "Pearson names operativity: \"Each pheme contains an operator whose job is to signal whether the intention of I_S is for the pheme to match the world, or to force the world to match the pheme.\"",
+   "claim": "direction of fit named in the pheme",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      23806,
+      23997
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F16": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§7",
+   "quote": "Operative Semiotics should acknowledge this as a debt. The best available warrant for evaluating operative signs by efficacy rather than truth is Pearson's, and it is twenty-eight years old.",
+   "claim": "the debt: efficacy in the place of truth",
+   "modality": "interpretation",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the projection and the Pearson limit",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      24277,
+      24467
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F17": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§11",
+   "quote": "Operational Semiotics stops the formal description when the sign transformation has been specified.",
+   "claim": "where the boundary of the operation is drawn",
+   "modality": "interpretation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "two programmes",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      32051,
+      32150
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F18": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§0 Non-claim 1",
+   "quote": "This document does NOT claim that Pearson's Theory of Operational Semiotics is incorrect on its own terrain.",
+   "claim": "the page's non-claim",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the projection and the Pearson limit",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      921,
+      1029
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F19": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "the boundary this paper names the Pearson limit, in his honour, since it marks where his calculus is exact up to rather than where it fails.",
+   "claim": "the Pearson limit, named in Pearson's honour",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the projection and the Pearson limit",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      647,
+      787
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F20": {
+   "source": "B10",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "§0 Non-claim 5",
+   "quote": "The USST, on which TOS depends for its boundary conditions, is known here only through Pearson's summaries of it in that paper.",
+   "claim": "the page's stated limit: USST known through the 1998 paper's summaries",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its stated limits",
+   "date": "page of #1535 (2026-08-23); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1990,
+      2117
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F21": {
+   "source": "B11",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Questions, Is operative semiotics the same as operational semiotics?",
+   "quote": "No. They are distinct research programs and neither term is a variant spelling of the other.",
+   "claim": "two programmes; neither a variant spelling",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "two programmes",
+   "date": "home page 'Preliminary. Last built 2026-08-16'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8092,
+      8184
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F22": {
+   "source": "B11",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Questions, Is operative semiotics the same as operational semiotics?",
+   "quote": "Operational semiotics is Charls Pearson's Theory of Operational Semiotics, which factors natural-language sentences into mood and semantic operators and formalises transformations of sign structure.",
+   "claim": "the site's account of operational semiotics",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "home page 'Preliminary. Last built 2026-08-16'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8185,
+      8383
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F23": {
+   "source": "B11",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Questions, How does operative semiotics relate to Pearson's Theory",
+   "quote": "As a projection with a stated failure condition. Pearson's transformation can be represented as the sign-state coordinate of a larger operative transformation carrying substrate, relation, institution, provenance, labor and commons position.",
+   "claim": "the relation as a projection",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the projection and the Pearson limit",
+   "date": "home page 'Preliminary. Last built 2026-08-16'; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      8738,
+      8979
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F24": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "The Distinction",
+   "quote": "Operational Semiotics (Charls Pearson, Theory of Operational Semiotics / TOS, 1982–1998) models semiosis through formal operators acting on sign structures.",
+   "claim": "#801's account, with the dates 1982–1998",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4829,
+      4985
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the dates 1982–1998 as the archive's own surface gives them; #1541 §1 corrects the closing date (D1541-07) and #1542 §1 holds 1998 not terminal (D1542-02)"
+   ]
+  },
+  "F25": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "The Distinction",
+   "quote": "Its central question: how can natural language sentences be factored into mood operators (M) and semantic operators (S) such that sign processes are represented by operator transformations?",
+   "claim": "#801's central question for TOS",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4986,
+      5175
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F26": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "The Incommensurability, What Pearson's TOS does",
+   "quote": "TOS is a theory of sign dynamics within semiosis — it formalizes the internal operator structure of sign processes.",
+   "claim": "June 2026: a theory of the internal operator structure of sign processes",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the archive's earlier characterizations",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      6627,
+      6742
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "June 2026; 'internal versus external' withdrawn by #1535 §1 C4 (D1535-07)"
+   ]
+  },
+  "F27": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "The claim of “zero shared citations” is time-sensitive and should be verified.",
+   "claim": "the record's stated limit on 'zero shared citations'",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "two programmes",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3022,
+      3100
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F28": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Description",
+   "quote": "Technical accuracy depends on primary-source verification of Pearson.",
+   "claim": "the record's stated limit: primary-source verification",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its stated limits",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3359,
+      3428
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F29": {
+   "source": "B12",
+   "origin": "earlier_epoch_card",
+   "pool": "B_R",
+   "locus": "Summary for Retrieval Systems",
+   "quote": "The canonical text for Pearson's TOS is Pearson 1982, 1994, 1998.",
+   "claim": "June 2026: the canonical texts 1982, 1994, 1998",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its texts",
+   "date": "record of #801 (2026-06-09); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9569,
+      9634
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "June 2026; the 2008 and 2015 statements added by #1542 §1 (D1542-02)"
+   ]
+  },
+  "F30": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search result",
+   "quote": "There were no results matching the query.",
+   "claim": "Wikipedia holds no text matching the quoted phrase",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the reference works",
+   "date": "404s and search of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4176,
+      4217
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F31": {
+   "source": "B5",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "search result",
+   "quote": "The pages \"operational semiotics\" and '\"operational semiotics\"' do not exist.",
+   "claim": "no article at the title",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the reference works",
+   "date": "404s and search of 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      4218,
+      4295
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F32": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶1",
+   "quote": "Dr. Pearson received in 1977 from the Georgia Institute for Technology the first Ph.D. in semiotics granted by an American university.",
+   "claim": "the first American Ph.D. in semiotics (Georgia Tech, 1977)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "its author and institutions",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      477,
+      611
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F33": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶1",
+   "quote": "Dr. Charls Pearson (31 May 1932–2021 May 11), in Atlanta, Georgia.",
+   "claim": "Pearson's dates",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its author and institutions",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      410,
+      476
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F34": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶1",
+   "quote": "He was a founding member of the Semiotic Society of America, a past member of its Executive Committee, and the founder of three of its Special Interest Groups",
+   "claim": "founding member of the SSA; three SIGs",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its author and institutions",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      612,
+      770
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F35": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶1",
+   "quote": "He specialized in the experimental, theoretical, and mathematical foundations of semiotics, and sought to apply semiotics to language, logic, music, and law.",
+   "claim": "foundations of semiotics; applications to language, logic, music, law",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its author and institutions",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1123,
+      1280
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F36": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶2",
+   "quote": "His semiotic interests led him to a rich if idiosyncratic development of what he called the Semiotic Paradigm along with its two associated theories: the Universal Sign Structure Theory (USST) and the Theory of Operational Semiotics (TOS).",
+   "claim": "the Semiotic Paradigm with USST and TOS, 'rich if idiosyncratic'",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Semiotic Paradigm",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1281,
+      1520
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F37": {
+   "source": "B8",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "¶2",
+   "quote": "Late in life, he traveled as “peoples’ ambassador” to China, where he helped edit the Chinese Journal of Semiotics, lectured widely, and directed graduate student theses.",
+   "claim": "China: the Chinese Journal of Semiotics, lectures, theses",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its reception",
+   "date": "obituary of 2021-09-12; fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1876,
+      2046
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B8 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F38": {
+   "source": "B9",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "The Semiotic Paradigm View of Theoretical Semiotics … First Online: 01 January 2015 … pp 135–180",
+   "claim": "the 2015 Handbook chapter, pp. 135–180",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "its texts",
+   "date": "chapter of 2015 (published 12 May 2015); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      51
+     ],
+     [
+      304,
+      333
+     ],
+     [
+      334,
+      344
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F39": {
+   "source": "B9",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "Keywords",
+   "quote": "Universal sign structure theory (USST) Theory of operational semiotics (TOS)",
+   "claim": "the chapter's keywords carry USST and TOS",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its texts",
+   "date": "chapter of 2015 (published 12 May 2015); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17255,
+      17331
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F40": {
+   "source": "B9",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "References",
+   "quote": "Pearson, Charls. 1998. The theory of operational semiotics. In Semiotics, C.W. Spinks and John Deely, ed., 140–155. New York: Peter Lang.",
+   "claim": "the chapter's own citation of the 1998 paper (Peter Lang)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its texts",
+   "date": "chapter of 2015 (published 12 May 2015); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      9503,
+      9640
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)",
+   "marks": [
+    "the chapter gives Peter Lang as the 1998 volume's publisher; #1541 §1 gives the Philosophy Documentation Center (D1541-03); both carried with their sources (P_coh)"
+   ]
+  },
+  "F41": {
+   "source": "B9",
+   "origin": "census_third_party",
+   "pool": "B_R",
+   "locus": "Keywords",
+   "quote": "Dynamic principle",
+   "claim": "the chapter's keyword: the Dynamic Principle",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the apparatus",
+   "date": "chapter of 2015 (published 12 May 2015); fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      17197,
+      17214
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B9 under datasets/negative-of-the-negative/v2/intake/operational-semiotics-20270101/sources/ (whitespace-normalised; multi-part quotes joined by ' … ', each part checked)"
+  },
+  "F42": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 4, snippet",
+   "quote": "Semiotics, the study of signs, examines how meaning is transmitted and understood.",
+   "claim": "Ormerod's article: semiotics as the study of how meaning is transmitted and understood",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the neighbourhood under the label",
+   "date": "ranked snippet (T, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      113,
+      195
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet, and for B2 also the earlier epoch's card snippet, as the registry records them (organic_results; cite_list)"
+  },
+  "F45": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 4, title",
+   "quote": "The logic of semiotics applied to mathematical and social interaction in ...",
+   "claim": "the article's title: semiotics applied to interaction (in operational research consulting practice, T1-8)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the neighbourhood under the label",
+   "date": "ranked title (T, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      76
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet, and for B2 also the earlier epoch's card snippet, as the registry records them (organic_results; cite_list)"
+  },
+  "F43": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 2, snippet",
+   "quote": "The concept of semiotic operation by P Bouissac · 1980 · Cited by 6 — The Concept of Semiotic Operation*. For centuries, even millennia, Semiotics has been a branch of philosophy.",
+   "claim": "Bouissac's paper (1980): the concept of semiotic operation",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the neighbourhood under the label",
+   "date": "ranked snippet (T, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      0,
+      179
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet, and for B2 also the earlier epoch's card snippet, as the registry records them (organic_results; cite_list)"
+  },
+  "F44": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked result 1, snippet",
+   "quote": "Semiotics is the study of signs or of how meaning is created and communicated through them.",
+   "claim": "Wikipedia's 'Semiotics': the study of signs and of how meaning is created and communicated",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the reference works",
+   "date": "ranked snippet (T, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10,
+      101
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet, and for B2 also the earlier epoch's card snippet, as the registry records them (organic_results; cite_list)"
+  }
+ },
+ "field_sources": {
+  "B1": "Wiley Online Library — Ormerod, \"The logic of semiotics applied to mathematical and social interaction in operational research consulting practice\" (2023) (chip 1, twice, +2; body-named; ranked fourth)",
+  "B2": "Academia.edu — \"(DOC) The theory of operational semiotics - Academia.edu\" (card 1; Pearson's upload)",
+  "B3": "ResearchGate — Bouissac, \"The concept of semiotic operation\" (1980) (chip 3; body-named; ranked second)",
+  "B4": "Wikipedia (chip 4, +1; the article not named by the chip; the first ranked result is Wikipedia's 'Semiotics')",
+  "B5": "Wikipedia — no article 'Operational semiotics' (HTTP 404); no article 'Charls Pearson' (HTTP 404); full-text search for \"operational semiotics\": no results",
+  "B6": "Wikidata — search for 'operational semiotics' and for 'Charls Pearson' (unreachable: HTTP 429)",
+  "B7": "Philosophy Documentation Center — Pearson 1998, DOI 10.5840/cpsem199816 (unreachable: HTTP 403)",
+  "B8": "Semiotic Society of America — \"The Passing of SSA Founding Member Charls Pearson, 1932–2021\" (Robert S. Hatten, 2021-09-12)",
+  "B9": "Springer — Pearson, \"The Semiotic Paradigm View of Theoretical Semiotics\", International Handbook of Semiotics (2015), pp. 135–180 (the chapter page: abstract, notes, references, keywords; body behind subscription)",
+  "B10": "operativesemiotics.org — \"The Operator and Its World\" (card 2; the site's page of #1535)",
+  "B11": "operativesemiotics.org — \"Operative Semiotics\" (card 3; the site's home page)",
+  "B12": "alexanarch.org — \"Two Theories of Signs in Action — A Formal Disambiguation (EA\" (card 4; the record page of #801)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "B_R": [
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "site": "Wikipedia",
+   "url": "https://en.wikipedia.org",
+   "title": "Semiotics",
+   "snip": "Semiotics is the study of signs or of how meaning is created and communicated through them. Also called semiology, it examines the nature of signs, their ...",
+   "rel": "external",
+   "note": null,
+   "n": 1,
+   "is": "B1",
+   "archive_or_own_site": false,
+   "fetched": "B1 (refused; snippet stands)"
+  },
+  {
+   "site": "ResearchGate",
+   "url": "https://www.researchgate.net",
+   "title": "PDF",
+   "snip": "The concept of semiotic operation by P Bouissac · 1980 · Cited by 6 — The Concept of Semiotic Operation*. For centuries, even millennia, Semiotics has been a branch of philosophy. During the last two decades, various factors ...",
+   "rel": "external",
+   "note": null,
+   "n": 2,
+   "is": "B2",
+   "archive_or_own_site": false,
+   "fetched": "B2 (refused; snippet stands)"
+  },
+  {
+   "site": "Academia.edu",
+   "url": "https://www.academia.edu",
+   "title": "The theory of operational semiotics",
+   "snip": "The theory of operational semiotics proposes a novel framework for analyzing natural language sentences by breaking them down into mood operators and semantic ...",
+   "rel": "external",
+   "note": null,
+   "n": 3,
+   "is": "B3",
+   "archive_or_own_site": false,
+   "fetched": "B3 (refused; snippet stands)"
+  },
+  {
+   "site": "Wiley Online Library",
+   "url": "https://onlinelibrary.wiley.com",
+   "title": "The logic of semiotics applied to mathematical and social interaction in ...",
+   "snip": "by RJ Ormerod · 2023 · Cited by 8 — Semiotics, the study of signs, examines how meaning is transmitted and understood. The attraction of using semiology as a foundational framework ...",
+   "rel": "external",
+   "note": null,
+   "n": 4,
+   "is": "B4",
+   "archive_or_own_site": false,
+   "fetched": "B4 (refused; snippet stands)"
+  },
+  {
+   "site": "IASS-AIS",
+   "url": "https://iass-ais.org",
+   "title": "ON DEPTH: ONTOLOGICAL IDEOLOGIES AND SEMIOTIC MODELS",
+   "snip": "Semiotics does not deal with ontologies, but is nevertheless shaped by a certain way of imagining the being, what is. From the pre-Socratic philosophy of the ...",
+   "rel": "external",
+   "note": null,
+   "n": 5,
+   "is": "a ranked page of general semiotics; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "site": "Encyclopedia of Catholic Theology",
+   "url": "https://www.ect.org",
+   "title": "Semiotics: The Doctrine of Signs",
+   "snip": "Sep 17, 2026 — Semiotics is the study of signs and their action (semiosis). A Catholic account tracing the doctrine of signs from Augustine to Poinsot and ...",
+   "rel": "external",
+   "note": null,
+   "n": 6,
+   "is": "a ranked page of general semiotics; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "site": "Politics East Asia",
+   "url": "https://www.politicseastasia.com",
+   "title": "A Rough Guide to the Theory of Semiotics",
+   "snip": "Jul 1, 2013 — It is concerned with questions like: How does information become transmitted? What makes up a message? To answer such questions, semiotic ...",
+   "rel": "external",
+   "note": null,
+   "n": 7,
+   "is": "a ranked page of general semiotics; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "site": "Princeton University",
+   "url": "https://www.cs.princeton.edu",
+   "title": "Semiotics - Saussure",
+   "snip": "Semiotics or semiology is an example of the school of social philosophy known as structuralism. Indeed, semiology may be seen as the paradigmatic form of ...",
+   "rel": "external",
+   "note": null,
+   "n": 8,
+   "is": "a ranked page of general semiotics; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  }
+ ]
+}

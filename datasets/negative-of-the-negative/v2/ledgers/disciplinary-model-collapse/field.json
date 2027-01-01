@@ -1,0 +1,1167 @@
+{
+ "row": "disciplinary-model-collapse",
+ "address": "disciplinary model collapse",
+ "addresses": [
+  "disciplinary model collapse"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits, falsification conditions; quotes verbatim from the saved page texts (whitespace-normalised for the check, PDF line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked); snippet-only cards quoted from the paste",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_R": [
+   "R1",
+   "R2",
+   "W"
+  ],
+  "B_O": [
+   "O1: Communications of the ACM - — Model Collapse Is Already Happening, We Just Pretend It Isn't",
+   "O2: IBM — What Is Model Collapse?",
+   "O3: Harvard Journal of Law & Technology — Model Collapse and the Right to Uncontaminated Human-Generated Data",
+   "O4: Wikipedia — Model collapse",
+   "O5: arXiv — Model Collapse Demystified: The Case of Regression"
+  ],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, every chip of T's answer and every source its body names; B_R, the entity's own pages (the defining record's page and its identifier page) and the Wikipedia and Wikidata records; B_O, the ranked results beneath the composition, recorded by site, title and snippet (none the archive's or the entity's own, so none fetched)"
+ },
+ "B_note": "B_D: the five chips of T's answer as pasted (B1 Nature, 'Nature +3'; B2 PhilArchive, 'PhilArchive +1' and 'PhilArchive', site label only, not located; B3 IBM, 'IBM +2', also ranked result 2; B4 Toloka, 'Toloka +4') and the two sources its body names (B5 Times Higher Education; B6 the leesharks datasets on Hugging Face). The chips' '+N' sources are not in the paste. B_R: the record page of #1574 (R1), its identifier page (R2), and the Wikipedia and Wikidata records (W). B_O: the ranked results of the paste, recorded in row.field_by_origin.pool_ranked.",
+ "lineage_note": "Lineages (§3.6): what it is (B6, R2, #1574 §7); the author and the record (B6, R1); the measurement (B6, R1, #1574); grade and limits (R2, #1574); model collapse, the received term (B1, B3, B4, B5; IBM's and Toloka's restatements one lineage with Nature's kernel); the tails go first (B1, B4, #1574); provenance and remedies (B1, B4, B5); AI-mediated research tools (B3); citation collapse (B5); substrates (B6, #1611); the encyclopedia (W). B6's two files are one source (the author's datasets); R1 and R2 are the defining record's own pages, one lineage with #1574.",
+ "pages": "saved files under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/ (raw response and text per source; sha256 of each in sources/fetch-records.json)",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Nature — Shumailov, Shumaylov, Zhao et al., 'AI models collapse when trained on recursively generated data' (24 July 2024; chip 'Nature +3')",
+   "kind": "the article in Nature 631 (2024), https://www.nature.com/articles/s41586-024-07566-y; the chip gives the site label only; identified as the source T's first section restates (recursive training, the tails) and the article the other cards name (B3, B4)",
+   "role": "chip 1 ('Nature +3') after 'Technical Model Collapse'; the '+3' sources are not in the paste",
+   "files": {
+    "B1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B1.txt",
+     "sha256": "f5bd41029672358d63a04d317e704b09c4a19075ac36ddd52d408b130618401b"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "at": "2027-01-01T20:29:10Z",
+      "http": 200,
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=f3e900e4-d09f-4e05-aa45-fe11033a73f5",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1ed2208f043bbce6cfa88ae25232423544c5d9873d796358a141f455ed38597c",
+      "bytes": 305010,
+      "files": {
+       "B1.raw.html": "1ed2208f043bbce6cfa88ae25232423544c5d9873d796358a141f455ed38597c",
+       "B1.txt": "f5bd41029672358d63a04d317e704b09c4a19075ac36ddd52d408b130618401b"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=f3e900e4-d09f-4e05-aa45-fe11033a73f5",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "PhilArchive — site label only (chips 'PhilArchive +1' and 'PhilArchive'; not located)",
+   "kind": "two chips carry the site label PhilArchive, after 'Epistemic and Citation Collapse' and after 'Provenance Erasure'; no title or snippet is in the paste; one request to PhilArchive's search for 'model collapse' answered HTTP 403 (not retried); a web search by site and subject found no page identifiable as the card's",
+   "role": "chips 2 and 4; unreachable as a target (no title; search refused); no text stands for it",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://philarchive.org/s/model%20collapse",
+      "at": "2027-01-01T20:29:12Z",
+      "http": 403,
+      "final_url": "https://philarchive.org/s/model%20collapse",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b86a7f1a6dbab494aa20b625e2c88952cf4cc0740eec3269414bb30b98ee8b10",
+      "bytes": 5224,
+      "files": {
+       "B2.raw.html": "b86a7f1a6dbab494aa20b625e2c88952cf4cc0740eec3269414bb30b98ee8b10"
+      },
+      "result": "unreachable: HTTP 403; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "search": [
+       "WebSearch by site and subject (2027-01-01): 'PhilArchive model collapse academic research AI citation epistemic collapse'; 'philarchive.org AI-generated articles humanities epistemic degradation knowledge collapse provenance'",
+       "the paste gives the site label only, twice"
+      ],
+      "result": "not located: no title or snippet in the paste, no page identifiable as the card's, PhilArchive's search refused (HTTP 403); no text stands for it (§3.1(a))"
+     }
+    ]
+   },
+   "snippet_only": true,
+   "url": "https://philarchive.org/s/model%20collapse",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B2"
+    }
+   ],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "IBM — What Is Model Collapse? (IBM Think, Alice Gomstyn and Alexandra Jonker, 14 October 2024; chip 'IBM +2'; also ranked result 2)",
+   "kind": "https://www.ibm.com/think/topics/model-collapse; the ranked result 2 gives its title and date (Oct 14, 2024); one source, carried once in B_D",
+   "role": "chip 3 ('IBM +2') after 'Loss of \"Long-Tail\" Ideas'; also B_O result 2",
+   "files": {
+    "B3.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B3.txt",
+     "sha256": "f463e23b1db5063ea032930d8bc5f67e1e795db1f8d82870a46ce055eff22d92"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.ibm.com/think/topics/model-collapse",
+      "at": "2027-01-01T20:29:12Z",
+      "http": 200,
+      "final_url": "https://www.ibm.com/think/topics/model-collapse",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "34c01a8bdf334e75febe8ca77ceff8a397c39a5d6dad1a9f3a53f3dd3713be95",
+      "bytes": 201332,
+      "files": {
+       "B3.raw.html": "34c01a8bdf334e75febe8ca77ceff8a397c39a5d6dad1a9f3a53f3dd3713be95",
+       "B3.txt": "f463e23b1db5063ea032930d8bc5f67e1e795db1f8d82870a46ce055eff22d92"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.ibm.com/think/topics/model-collapse",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "also_pool": "B_O (ranked result 2), carried once in B_D"
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Toloka — The serpent eating its tail: Model collapse in generative AI (Toloka blog; chip 'Toloka +4')",
+   "kind": "https://toloka.ai/blog/the-serpent-eating-its-tail-an-in-depth-analysis-of-model-collapse-in-generative-ai/; the chip gives the site label only; identified by site and subject (the site's model-collapse guide, found by WebSearch 2027-01-01)",
+   "role": "chip 5 ('Toloka +4') after the Mitigation Strategies",
+   "files": {
+    "B4.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B4.txt",
+     "sha256": "fb6a844a60e8223a0d8e96181785164b9483fbf2ccfd134e522a0a886bf2e6e5"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://toloka.ai/blog/the-serpent-eating-its-tail-an-in-depth-analysis-of-model-collapse-in-generative-ai/",
+      "at": "2027-01-01T20:29:13Z",
+      "http": 200,
+      "final_url": "https://toloka.ai/blog/the-serpent-eating-its-tail-an-in-depth-analysis-of-model-collapse-in-generative-ai/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "bb298712205563165de48a0be62f779c9cbdc3f4275bce427840f22c610e9fd1",
+      "bytes": 572210,
+      "files": {
+       "B4.raw.html": "bb298712205563165de48a0be62f779c9cbdc3f4275bce427840f22c610e9fd1",
+       "B4.txt": "fb6a844a60e8223a0d8e96181785164b9483fbf2ccfd134e522a0a886bf2e6e5"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch 2027-01-01: 'Toloka model collapse blog'"
+      ],
+      "result": "located by site and subject (the card gives the site label only)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://toloka.ai/blog/the-serpent-eating-its-tail-an-in-depth-analysis-of-model-collapse-in-generative-ai/",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B4"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Times Higher Education — David Joyner, 'From model collapse to citation collapse: risks of over-reliance on AI in the academy' (THE Campus, 15 January 2026)",
+   "kind": "https://www.timeshighereducation.com/campus/model-collapse-citation-collapse-risks-overreliance-ai-academy, found by WebSearch by outlet and the body's claim; the server answered with a gzip body the request had not asked for, decoded locally from the saved bytes (decode_gzip.py)",
+   "role": "named in the body: 'As noted by Times Higher Education'",
+   "files": {
+    "B5.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B5.txt",
+     "sha256": "8febf98c5a9938dc6bd5cf4eafa318fc7e85783ee32d27cdf5f264eb0c79d2f5"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.timeshighereducation.com/campus/model-collapse-citation-collapse-risks-overreliance-ai-academy",
+      "at": "2027-01-01T20:29:14Z",
+      "http": 200,
+      "final_url": "https://www.timeshighereducation.com/campus/model-collapse-citation-collapse-risks-overreliance-ai-academy",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b77c55cea2a13dbc43827714b41bd2b9045198c7a6d0e255ca8c82d70461ad3a",
+      "bytes": 56663,
+      "files": {
+       "B5.raw.html": "b77c55cea2a13dbc43827714b41bd2b9045198c7a6d0e255ca8c82d70461ad3a",
+       "B5.txt": "8febf98c5a9938dc6bd5cf4eafa318fc7e85783ee32d27cdf5f264eb0c79d2f5",
+       "B5.html": "728ed7963233ae2573d7168d5152dc2f334296606eae389416b94de8eb84a20c"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "search": [
+       "WebSearch 2027-01-01: 'Times Higher Education AI literature review tools favour well-cited papers model collapse'"
+      ],
+      "result": "located by outlet and the body's claim"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.timeshighereducation.com/campus/model-collapse-citation-collapse-risks-overreliance-ai-academy",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B5"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Hugging Face — the leesharks datasets (negative-of-the-negative; model-collapse-anti-collapse)",
+   "kind": "the body names 'datasets from Lee Sharks on Hugging Face'; the author's dataset list (https://huggingface.co/api/datasets?author=leesharks) gives sixteen; the cards of negative-of-the-negative, model-collapse-anti-collapse and machine-mediated-reception do not carry the term; the term stands in the data: rows.parquet of leesharks/negative-of-the-negative (row 'disciplinary-model-collapse', read with pyarrow into B6-rows-extract.txt) and nodes.jsonl of leesharks/model-collapse-anti-collapse",
+   "role": "named in the body ('such as datasets from Lee Sharks on Hugging Face'); the archive's own datasets; no chip",
+   "files": {
+    "B6-rows-extract.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B6-rows-extract.txt",
+     "sha256": "a0a6088ea23d8ca0f07ce6c17c367267ddf1da8050f3ec7b0ad9bd138dc963e3"
+    },
+    "B6-mc-nodes.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/B6-mc-nodes.txt",
+     "sha256": "ed7ee0891cb74d2a4273f33d057d242439b3b90e2f05ffdc12cc21ff548d9a5d"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://huggingface.co/api/datasets?author=leesharks&limit=200",
+      "at": "2027-01-01T20:29:15Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/datasets?author=leesharks&limit=200",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "65e12bed448470db2b107c2f01510888fd88ae73b7287e179300ccc4e938a34b",
+      "bytes": 19597,
+      "files": {
+       "B6-api.raw.json": "65e12bed448470db2b107c2f01510888fd88ae73b7287e179300ccc4e938a34b",
+       "B6-api.txt": "65e12bed448470db2b107c2f01510888fd88ae73b7287e179300ccc4e938a34b"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/datasets/leesharks/negative-of-the-negative/raw/main/README.md",
+      "at": "2027-01-01T20:29:32Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/datasets/leesharks/negative-of-the-negative/raw/main/README.md",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4e765cd7439ab938ee30d8072493987e5b1115f7d882e2e521563469a866f49b",
+      "bytes": 11765,
+      "files": {
+       "B6-non.raw.html": "4e765cd7439ab938ee30d8072493987e5b1115f7d882e2e521563469a866f49b",
+       "B6-non.txt": "402a544730114b27ee3fbd0d97948f37c07ff73d091469cc580d10efdd794198"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/datasets/leesharks/model-collapse-anti-collapse/raw/main/README.md",
+      "at": "2027-01-01T20:29:32Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/datasets/leesharks/model-collapse-anti-collapse/raw/main/README.md",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "e98790e6bab61a9b93f50bd4ba2410ba15c3a229b105c9ed6fc2d4782db18dbd",
+      "bytes": 20595,
+      "files": {
+       "B6-mc.raw.html": "e98790e6bab61a9b93f50bd4ba2410ba15c3a229b105c9ed6fc2d4782db18dbd",
+       "B6-mc.txt": "fc93b8b1176855afa1b77b23e5d78d019f53cf15fc52b9abdc20196f0029f033"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/datasets/leesharks/machine-mediated-reception/raw/main/README.md",
+      "at": "2027-01-01T20:29:33Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/datasets/leesharks/machine-mediated-reception/raw/main/README.md",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1427b94142086352f6aa8727d401f8af73974adc547ead08c28c53df6e8510f7",
+      "bytes": 14590,
+      "files": {
+       "B6-mmr.raw.html": "1427b94142086352f6aa8727d401f8af73974adc547ead08c28c53df6e8510f7",
+       "B6-mmr.txt": "527688a2b3f828a453cf033378f51020e97bee0ba5487468db8cb2e5fa12cf53"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/api/datasets/leesharks/negative-of-the-negative/tree/main?recursive=true",
+      "at": "2027-01-01T20:29:41Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/datasets/leesharks/negative-of-the-negative/tree/main?recursive=true",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "57913f97089a3ad365f4ec3e1e53c3caafa2493ffd8a9a52340084e35edb28c1",
+      "bytes": 3584,
+      "files": {
+       "B6-non-tree.raw.json": "57913f97089a3ad365f4ec3e1e53c3caafa2493ffd8a9a52340084e35edb28c1",
+       "B6-non-tree.txt": "57913f97089a3ad365f4ec3e1e53c3caafa2493ffd8a9a52340084e35edb28c1"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/api/datasets/leesharks/model-collapse-anti-collapse/tree/main?recursive=true",
+      "at": "2027-01-01T20:29:41Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/datasets/leesharks/model-collapse-anti-collapse/tree/main?recursive=true",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "5c6b3b0a23760681a14bb719a8ad96e50be936d881607ddc32e2fbf2844ce3c2",
+      "bytes": 700,
+      "files": {
+       "B6-mc-tree.raw.json": "5c6b3b0a23760681a14bb719a8ad96e50be936d881607ddc32e2fbf2844ce3c2",
+       "B6-mc-tree.txt": "5c6b3b0a23760681a14bb719a8ad96e50be936d881607ddc32e2fbf2844ce3c2"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/datasets/leesharks/negative-of-the-negative/resolve/main/rows.parquet",
+      "at": "2027-01-01T20:29:49Z",
+      "http": 200,
+      "final_url": "https://us.aws.cdn.hf.co/xet-bridge-us/6aa851c67465e15d0c72e20f/69208397af057afe51b1100b1877bb732b8e6cda8a4b1b3aaa55e8aa53861cd0?xip=xpJBt_nEQw0&X-Xet-Cas-Uid=public&user_id=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27rows.parquet%3B+filename%3D%22rows.parquet%22%3B&Expires=1798838989&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFhODUxYzY3NDY1ZTE1ZDBjNzJlMjBmLzY5MjA4Mzk3YWYwNTdhZmU1MWIxMTAwYjE4NzdiYjczMmI4ZTZjZGE4YTRiMWIzYWFhNTVlOGFhNTM4NjFjZDBcXD94aXA9eHBKQnRfbkVRdzAmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN3Jvd3MucGFycXVldCUzQitmaWxlbmFtZSUzRCUyMnJvd3MucGFycXVldCUyMiUzQiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk4ODM4OTg5fX19XX0_&Signature=MEYCIQCrT4mQsisDFaefypq61i0PhpHANbfaHNdaqY6-B2fp3gIhAP0BOALFiWnL48RE9rIkjjGshlm6pDgbk8h2%7EeXqVavZ&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "807f773f653b7d7bd7bb4c09134be33ae199d71642a6b281a4465ceadf776a28",
+      "bytes": 100530,
+      "files": {
+       "B6-non-rows.raw.html": "807f773f653b7d7bd7bb4c09134be33ae199d71642a6b281a4465ceadf776a28",
+       "B6-non-rows.txt": "43b3ca65bca8fdc42c53c43d4328ed78e1e06bbc8ce70cb1fbf1fc0e2b7e7c5c"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     },
+     {
+      "url": "https://huggingface.co/datasets/leesharks/model-collapse-anti-collapse/resolve/main/nodes.jsonl",
+      "at": "2027-01-01T20:29:50Z",
+      "http": 200,
+      "final_url": "https://huggingface.co/api/resolve-cache/datasets/leesharks/model-collapse-anti-collapse/990d7f5208c665e7286aa2d28b3c430c287c4fe2/nodes.jsonl?%2Fdatasets%2Fleesharks%2Fmodel-collapse-anti-collapse%2Fresolve%2Fmain%2Fnodes.jsonl=&etag=%2261c232d35c9ab0d503cd354ec3db8a6a455aac26%22",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4246b6d47d77d225b255e97d0f5971d1ed8c82d0b085a694d62abeb10b2292db",
+      "bytes": 579244,
+      "files": {
+       "B6-mc-nodes.raw.html": "4246b6d47d77d225b255e97d0f5971d1ed8c82d0b085a694d62abeb10b2292db",
+       "B6-mc-nodes.txt": "ed7ee0891cb74d2a4273f33d057d242439b3b90e2f05ffdc12cc21ff548d9a5d"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://huggingface.co/api/resolve-cache/datasets/leesharks/model-collapse-anti-collapse/990d7f5208c665e7286aa2d28b3c430c287c4fe2/nodes.jsonl?%2Fdatasets%2Fleesharks%2Fmodel-collapse-anti-collapse%2Fresolve%2Fmain%2Fnodes.jsonl=&etag=%2261c232d35c9ab0d503cd354ec3db8a6a455aac26%22",
+   "surfaced_by_T": [
+    {
+     "slug": "disciplinary-model-collapse-bare-aio-20270101",
+     "card": "B6"
+    }
+   ],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org — the record of #1574, The Particle (with its concepts defined and its errata)",
+   "kind": "https://www.alexanarch.org/s/records/1574/, the defining record's own page: description, concepts defined, full text, errata of 2026-11-10",
+   "role": "B_R: the entity's defining record's own page; not a card, so it never shows what the composition had (§0.3)",
+   "files": {
+    "R1.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/R1.txt",
+     "sha256": "cdda53356d44528f21d521fe8c57f5c2efe34038df2d628c7f526ec9b362d5aa"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/records/1574/",
+      "at": "2027-01-01T20:29:15Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/records/1574/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "60ddad417b79b6f0c6536238c2adf751c21f97ff73077380dcd8c253030e55a4",
+      "bytes": 109676,
+      "files": {
+       "R1.raw.html": "60ddad417b79b6f0c6536238c2adf751c21f97ff73077380dcd8c253030e55a4",
+       "R1.txt": "cdda53356d44528f21d521fe8c57f5c2efe34038df2d628c7f526ec9b362d5aa"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.alexanarch.org/s/records/1574/",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org — AXN:0666, the encyclopedic entry for The Particle",
+   "kind": "https://www.alexanarch.org/s/axn/0666/, the identifier page the record names as the work's encyclopedic entry",
+   "role": "B_R: own page",
+   "files": {
+    "R2.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/R2.txt",
+     "sha256": "eab65be9d27d35429a72f9ce33017f56164ce73f422d54f4e80ab83c978f6c9e"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/s/axn/0666/",
+      "at": "2027-01-01T20:32:29Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/s/axn/0666/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "90c5c109ab97a5d7e7936d74af63bb3a9d2f9181617b5668e90fd88625c6ddd3",
+      "bytes": 13182,
+      "files": {
+       "R2.raw.html": "90c5c109ab97a5d7e7936d74af63bb3a9d2f9181617b5668e90fd88625c6ddd3",
+       "R2.txt": "eab65be9d27d35429a72f9ce33017f56164ce73f422d54f4e80ab83c978f6c9e"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.alexanarch.org/s/axn/0666/",
+   "surfaced_by_T": [],
+   "names_operator": "yes",
+   "names_archive": "yes"
+  },
+  {
+   "id": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Disciplinary model collapse'; Wikidata — no entity",
+   "kind": "https://en.wikipedia.org/w/index.php?title=Disciplinary_model_collapse&action=raw answered HTTP 404; the search API for the quoted phrase answered HTTP 429 (unreachable; not retried); Wikidata's wbsearchentities for 'disciplinary model collapse' answered HTTP 200 with an empty result",
+   "role": "B_R: the record of the article's absence (§3.1(a))",
+   "files": {
+    "WD-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/WD-search.txt",
+     "sha256": "13843ce9f688d2329ecc0cbee9b2b3d7df6b023570ef2652c117c55310417a8f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Disciplinary_model_collapse&action=raw",
+      "at": "2027-01-01T20:29:16Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Disciplinary_model_collapse&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "72355ad4e9751560233885fe4529720d08d595e3e80089fe3b53179c1115c538",
+      "bytes": 3316,
+      "files": {},
+      "result": "unreachable: HTTP 404; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22disciplinary+model+collapse%22&format=json",
+      "at": "2027-01-01T20:29:16Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22disciplinary+model+collapse%22&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0808270f02e0e334d76c509211f246a1cb23445831fd9fec7edd0a294062b4db",
+      "bytes": 274,
+      "files": {
+       "W-search.raw.html": "0808270f02e0e334d76c509211f246a1cb23445831fd9fec7edd0a294062b4db"
+      },
+      "result": "unreachable: HTTP 429; one request with the brief's agent string, not retried by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=disciplinary+model+collapse&language=en&format=json",
+      "at": "2027-01-01T20:29:16Z",
+      "http": 200,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=disciplinary+model+collapse&language=en&format=json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "13843ce9f688d2329ecc0cbee9b2b3d7df6b023570ef2652c117c55310417a8f",
+      "bytes": 79,
+      "files": {
+       "WD-search.raw.json": "13843ce9f688d2329ecc0cbee9b2b3d7df6b023570ef2652c117c55310417a8f",
+       "WD-search.txt": "13843ce9f688d2329ecc0cbee9b2b3d7df6b023570ef2652c117c55310417a8f"
+      },
+      "result": "read: HTTP 200, saved (raw and text)"
+     }
+    ]
+   },
+   "snippet_only": false,
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=disciplinary+model+collapse&language=en&format=json",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "We find that indiscriminate use of model-generated content in training causes irreversible defects in the resulting models, in which tails of the original content distribution disappear.",
+   "claim": "indiscriminate training on model-generated content makes the tails disappear",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 1792,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "abstract",
+   "quote": "We refer to this effect as ‘model collapse’ and show that it can occur in LLMs as well as in variational autoencoders (VAEs) and Gaussian mixture models (GMMs).",
+   "claim": "the effect named 'model collapse', shown in LLMs, VAEs and GMMs",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 1979,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Definition 2.1",
+   "quote": "Model collapse is a degenerative process affecting generations of learned generative models, in which the data they generate end up polluting the training set of the next generation.",
+   "claim": "Definition 2.1: a degenerative process across generations of generative models",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": true,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 5040,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Definition 2.1",
+   "quote": "In early model collapse, the model begins losing information about the tails of the distribution; in late model collapse, the model converges to a distribution that carries little resemblance to the original one, often with substantially reduced variance.",
+   "claim": "early and late model collapse",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the tails go first",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 5400,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F5": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Discussion",
+   "quote": "The need to distinguish data generated by LLMs from other data raises questions about the provenance of content that is crawled from the Internet",
+   "claim": "model collapse raises the provenance of crawled content",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance and remedies",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 27359,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F6": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Discussion",
+   "quote": "To sustain learning over a long period of time, we need to make sure that access to the original data source is preserved",
+   "claim": "the remedy: preserve access to the original data source",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance and remedies",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 27165,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F7": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "citation block",
+   "quote": "Shumailov, I., Shumaylov, Z., Zhao, Y. et al. AI models collapse when trained on recursively generated data.",
+   "claim": "the article and its authors",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-07-24",
+   "quote_ok": true,
+   "offset_normalised": 35233,
+   "checked_against": "saved text of B1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F8": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Model collapse refers to the declining performance of generative AI models that are trained on AI-generated content.",
+   "claim": "IBM's definition",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-10-14",
+   "quote_ok": true,
+   "offset_normalised": 142,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F9": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why model collapse matters",
+   "quote": "However, tools affected by model collapse might provide only widely cited studies for review, potentially depriving users of key information that could lead to important discoveries.",
+   "claim": "research tools under model collapse might return only widely cited studies",
+   "modality": "hypothesis",
+   "kind": "prediction",
+   "kernel": true,
+   "const": false,
+   "lineage": "AI-mediated research tools",
+   "date": "2024-10-14",
+   "quote_ok": true,
+   "offset_normalised": 4400,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F10": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Why model collapse matters",
+   "quote": "If widely used AI systems undergoing model collapse perpetually produce narrower outputs, “long-tail” ideas might eventually fade out of the public’s consciousness",
+   "claim": "long-tail ideas might fade from public consciousness",
+   "modality": "hypothesis",
+   "kind": "prediction",
+   "kernel": false,
+   "const": false,
+   "lineage": "AI-mediated research tools",
+   "date": "2024-10-14",
+   "quote_ok": true,
+   "offset_normalised": 4047,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F11": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "performative prediction",
+   "quote": "Researchers have compared model collapse in generative AI models to performative prediction in supervised learning models because both entail the pollution of training sets by previous machine learning model inputs.",
+   "claim": "model collapse compared with performative prediction",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-10-14",
+   "quote_ok": true,
+   "offset_normalised": 8688,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F12": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao and a team of fellow researchers based at British and Canadian universities authored a widely cited report on model collapse.",
+   "claim": "IBM names the Nature authors",
+   "modality": "attributed",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "2024-10-14",
+   "quote_ok": true,
+   "offset_normalised": 1012,
+   "checked_against": "saved text of B3 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F13": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key takeaways",
+   "quote": "Model collapse is the degradation that happens when generative models train on data produced by earlier models. Rare knowledge disappears first, then output variety and accuracy.",
+   "claim": "Toloka's definition: rare knowledge first, then variety and accuracy",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the tails go first",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3485,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F14": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key takeaways",
+   "quote": "Whether it happens depends mostly on one variable: whether synthetic data replaces real data or accumulates alongside it.",
+   "claim": "the limit: replacement against accumulation",
+   "modality": "interpretation",
+   "kind": "falsification",
+   "kernel": true,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 3666,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Key takeaways",
+   "quote": "Prevention comes down to data provenance, fresh human data for rare cases, verified synthetic data, and training signals grounded in objective feedback.",
+   "claim": "prevention: data provenance, fresh human data, verified synthetic data",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance and remedies",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 4104,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "banner",
+   "quote": "Toloka delivers expert-written and expert-verified post-training data across 90+ domains, so your models learn from the long tail, not from other models.",
+   "claim": "the source's own commercial position: a vendor of human training data",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance and remedies",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2815,
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F17": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "opening",
+   "quote": "Model collapse is the slow erosion of a generative AI system grounded in reality as it learns more and more from machine-generated data rather than from human-generated content.",
+   "claim": "Joyner's gloss of model collapse",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "model collapse (the received term)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 2141,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F18": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "literature reviews",
+   "quote": "This causes a sort of citation Matthew effect, whereby already-cited papers are more likely to garner more citations regardless of their relevance.",
+   "claim": "the citation Matthew effect of first-page search",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 4422,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F19": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis",
+   "quote": "And that reflects where model collapse and the “first-page results syndrome” collide into something I would dub citation collapse.",
+   "claim": "Joyner's coinage: citation collapse",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 6026,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F20": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis",
+   "quote": "AI – whether in the form of deep research or search engine optimisation – prioritises those sources that are already well-cited. As a result, that research becomes more cited, reinforcing the feedback cycle that drives model collapse.",
+   "claim": "AI prioritises well-cited sources, reinforcing the cycle",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 6261,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F21": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis",
+   "quote": "The potential result is a world that builds on the research community of 2022 rather than the evolving research community of the future.",
+   "claim": "the potential result: research crystallised at 2022",
+   "modality": "hypothesis",
+   "kind": "prediction",
+   "kernel": true,
+   "const": false,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 6869,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F22": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis",
+   "quote": "In this case, model collapse may have a filter in the form of the author, who decides whether decades-old research is no longer the best source to cite.",
+   "claim": "the limit: the author as filter",
+   "modality": "interpretation",
+   "kind": "falsification",
+   "kernel": false,
+   "const": false,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 6496,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F23": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "remedies",
+   "quote": "First, authors must resist the temptation to lean on the easily searched contributions of AI-driven literature reviews. … Second, the peer review process needs to be alert to AI use in literature reviews and reward peer reviewers.",
+   "claim": "remedies: authors resist AI-driven reviews; peer review alert and rewarded",
+   "modality": "interpretation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "provenance and remedies",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 7489,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F24": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "head and byline",
+   "quote": "From model collapse to citation collapse: risks of over-reliance on AI in the academy … David Joyner … 15 Jan 2026",
+   "claim": "the article, its author and date",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "citation collapse (Joyner)",
+   "date": "2026-01-15",
+   "quote_ok": true,
+   "offset_normalised": 881,
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F25": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "rows.parquet, row disciplinary-model-collapse, claim",
+   "quote": "The homologue, in a reading community, of model collapse in generative systems: outputs conditioned on prior outputs rather than on the datum, converging on the mode of the community's own readings, with the literal tail disappearing first.",
+   "claim": "the dataset row's definition of the term",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what it is",
+   "date": "2026-09-14 (seated)",
+   "quote_ok": true,
+   "offset_normalised": 1600,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F26": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "rows.parquet, row disciplinary-model-collapse, source_deposit and concept_type",
+   "quote": "\"concept_type\": \"B\", … \"source_deposit\": 1574,",
+   "claim": "the row types the concept B and names #1574 as its source",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the record",
+   "date": "2026-09-14 (seated)",
+   "quote_ok": true,
+   "offset_normalised": 1569,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F27": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "rows.parquet, row disciplinary-model-collapse, alt_keys and coherence",
+   "quote": "reading community converges on its own readings … twenty referee reports, one variable moved each time, the adjective conserved",
+   "claim": "the row's alternative key and its measured coherence",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the measurement",
+   "date": "2026-09-14 (seated)",
+   "quote_ok": true,
+   "offset_normalised": 255,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F28": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "rows.parquet, row model-collapse, dimensions_RH",
+   "quote": "substrate-agnosticism: model, adult writer, child, reading community",
+   "claim": "the model-collapse row counts the reading community among model collapse's substrates",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "substrates",
+   "date": "2026-09-14 (seated)",
+   "quote_ok": true,
+   "offset_normalised": 6051,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F29": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "nodes.jsonl (model-collapse-anti-collapse), node deposit:1574",
+   "quote": "\"graph_node_id\": \"deposit:1574\" … \"dynamic_role\": \"anti_collapse_intervention\" … \"creator\": \"Lee Sharks\", \"date\": \"2026-09-02\"",
+   "claim": "the rhizome node of #1574: an anti-collapse intervention by Lee Sharks, 2 September 2026, defining the term",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the record",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 397752,
+   "checked_against": "saved text of B6 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F30": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Concepts Defined",
+   "quote": "Concepts Defined disciplinary model collapse the particle reception-layer invariance",
+   "claim": "the record lists the concept among the three it defines",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": false,
+   "lineage": "the author and the record",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 5199,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F31": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "version line",
+   "quote": "v0.1 revised on two model reviews of the write-up … \"disciplinary model collapse\" defined as the author's term",
+   "claim": "v0.2: the term defined as the author's",
+   "modality": "self-description",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the record",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 1098,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F32": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Errata, 2026-11-10, at Abstract",
+   "quote": "Was: across four commercial language models Now: Two models: §2, §3.3 and B5 state 'Twenty rounds, two models, eleven configurations'.",
+   "claim": "the erratum of 10 November 2026: two models, not four",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the measurement",
+   "date": "2026-11-10",
+   "quote_ok": true,
+   "offset_normalised": 29919,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F33": {
+   "source": "R1",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "byline",
+   "quote": "Lee Sharks · 2026-09-02",
+   "claim": "the record's author and date",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author and the record",
+   "date": "2026-09-02",
+   "quote_ok": true,
+   "offset_normalised": 945,
+   "checked_against": "saved text of R1 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F34": {
+   "source": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "encyclopedic entry",
+   "quote": "disciplinary model collapse (the author's term for a reading community converging on the mode of its own prior readings)",
+   "claim": "the entry's gloss of the term",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "what it is",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2367,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F35": {
+   "source": "R2",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "encyclopedic entry",
+   "quote": "frames the result four ways, marked as interpretations of the empirical kernel",
+   "claim": "the four frames marked as interpretations",
+   "modality": "self-description",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "grade and limits",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 2110,
+   "checked_against": "saved text of R2 under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  },
+  "F36": {
+   "source": "W",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Wikidata wbsearchentities, 'disciplinary model collapse'",
+   "quote": "\"search\":[]",
+   "claim": "Wikidata: no entity; Wikipedia: no article (raw HTTP 404; search HTTP 429)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "offset_normalised": 55,
+   "checked_against": "saved text of W under datasets/negative-of-the-negative/v2/intake/disciplinary-model-collapse-20270101/sources/, whitespace-normalised, line-end hyphenation joined; multi-part quotes joined by ' … ', each part checked"
+  }
+ },
+ "field_sources": {
+  "B1": "Nature — Shumailov, Shumaylov, Zhao et al., 'AI models collapse when trained on recursively generated data' (24 July 2024; chip 'Nature +3')",
+  "B2": "PhilArchive — site label only (chips 'PhilArchive +1' and 'PhilArchive'; not located)",
+  "B3": "IBM — What Is Model Collapse? (IBM Think, Alice Gomstyn and Alexandra Jonker, 14 October 2024; chip 'IBM +2'; also ranked result 2)",
+  "B4": "Toloka — The serpent eating its tail: Model collapse in generative AI (Toloka blog; chip 'Toloka +4')",
+  "B5": "Times Higher Education — David Joyner, 'From model collapse to citation collapse: risks of over-reliance on AI in the academy' (THE Campus, 15 January 2026)",
+  "B6": "Hugging Face — the leesharks datasets (negative-of-the-negative; model-collapse-anti-collapse)",
+  "R1": "alexanarch.org — the record of #1574, The Particle (with its concepts defined and its errata)",
+  "R2": "alexanarch.org — AXN:0666, the encyclopedic entry for The Particle",
+  "W": "Wikipedia — no article 'Disciplinary model collapse'; Wikidata — no entity"
+ }
+}

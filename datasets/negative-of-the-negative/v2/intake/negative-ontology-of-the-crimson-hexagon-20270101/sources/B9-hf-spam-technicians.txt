@@ -1,0 +1,487 @@
+leesharks/spam-technicians · Datasets at Hugging Face
+Hugging Face
+Search models, datasets, users... Ctrl K
+Models
+Datasets
+Spaces
+Buckets
+Docs
+Enterprise
+Pricing
+More
+Website
+Tasks
+HuggingChat
+Container Repos
+Kernels
+Collections
+Organizations
+Community
+Blog
+Posts
+Daily Papers
+Hardware
+Learn
+Discord
+Forum
+GitHub
+Solutions
+Team & Enterprise
+Hugging Face PRO
+Enterprise Support
+Inference Providers
+Inference Endpoints
+Storage Buckets
+Log In
+Sign Up
+Datasets:
+leesharks
+/
+spam-technicians
+Like 1
+Modalities:
+Text
+Formats:
+parquet
+Languages:
+English
+Size:
+< 1K
+Tags:
+argumentation
+claim-evidence
+epistemic-status
+knowledge-graph
+retrieval
+crimson-hexagonal-archive
+Libraries:
+Datasets
+pandas
+Polars
++ 1
+License:
+cc-by-4.0
+Dataset card Data Studio Files Files and versions
+Xet
+Community
+1
+Dataset Viewer
+Auto-converted to Parquet API Embed Duplicate Data Studio
+Subset (6)
+claims · 31 rows
+claims (31 rows)evidence (32 rows)relations (77 rows)support_topology (31 rows)terms (10 rows)tests (5 rows)
+Split (1)
+train · 31 rows
+train (31 rows)
+SQL
+Console
+claim_id
+large_stringlengths
+6
+39
+claim
+large_stringlengths
+88
+408
+claim_class
+large_stringclasses
+9
+values
+epistemic_status
+large_stringclasses
+10
+values
+scope
+large_stringclasses
+1
+value
+conditions
+large_stringclasses
+5
+values
+level
+large_stringclasses
+8
+values
+provenance
+large_stringlengths
+84
+209
+note
+large_stringclasses
+8
+values
+superseded_by
+large_stringclasses
+1
+value
+maxim
+large_stringclasses
+1
+value
+C-THESIS
+A source-admission ontology becomes damaged when a proxy for epistemic standing substitutes for the judgment it was introduced to approximate, especially where evidence capable of correcting the proxy must first pass through the proxy itself.
+thesis
+model_implication
+source-admission ontologies
+["a proxy controls admission", "admitted evidence is required to revise the prior"]
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "0", "source_locus": "paragraph 1"}
+null
+null
+all things are now lawful to you in jack feist
+C-CRITERION
+The criterion on which the mirror turns: can evidence from the misrepresented object revise the representation that misrepresented it? Where it can, the ontology can be wrong and find out; where it cannot, it can only be scored.
+thesis
+definition
+null
+null
+definitional
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "0", "source_locus": "paragraph 3"}
+null
+null
+all things are now lawful to you in jack feist
+C-PROXY-COLLAPSE
+A predicate presented downstream as source reliability can be operationalised upstream by variables that do not adjudicate the claims for which the source is being trusted; where that substitution occurs the predicate has changed reference while keeping its name and cannot notice the change, because noticing would requ...
+mechanism
+model_implication
+null
+null
+classical_model
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "1"}
+null
+null
+all things are now lawful to you in jack feist
+C-CLASSICAL-PROPAGATION
+Classical link-spam machinery propagates trust from a good seed set and distrust from a bad seed set over graph variables — degree, reciprocity, assortativity, supporters at distance d — that are properties of a graph and not of a text.
+finding
+literature_claim
+null
+null
+classical_model
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "1"}
+null
+null
+all things are now lawful to you in jack feist
+C-FALSE-EDGES
+Composition performed without reading writes wrong relations into the receiver's own representation, and those relations are then retrievable as sources: Sappho 31 → 'Fragment 2'; operative semiotics → operational semiotics with the archive's definition inside the rival's node; Lee Sharks → Mary Lee (shark) and Crimson...
+finding
+measured_internal
+null
+null
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "2"}
+null
+null
+all things are now lawful to you in jack feist
+C-COMPRESSION-WRITING
+A composed summary becomes a source for later composition (compression writing), so an unread composition writes an edge into the graph the next composition reads from.
+mechanism
+literature_claim
+null
+null
+classical_model
+{"source_document": "#695", "source_version": "deposited", "source_section": "§III writing forms", "deposit": 695, "axn": "AXN:023D"}
+archive's own prior articulation, #695
+null
+all things are now lawful to you in jack feist
+C-CONCENTRATION
+AI citations are highly concentrated: the top 15 domains capture roughly 68% of consolidated citation share across five engines against roughly 20% for the same fifteen in organic search; organic top-10 overlap with AI Overview citations fell to 17–38% by 2026.
+finding
+measured_external
+null
+null
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "paragraph 1"}
+null
+null
+all things are now lawful to you in jack feist
+C-SEED-PRIVILEGE
+Classical trust propagation privileges its seeds, which are chosen by manual evaluation.
+finding
+literature_claim
+null
+null
+classical_model
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "paragraph 1"}
+null
+null
+all things are now lawful to you in jack feist
+C-ADMITTED-LIKE-FLEET
+The admitted platforms score as the fleet scores on the suspicious topology dimensions (small in number, densely interlinked, mutually citing, template-generated, self-referential).
+conjecture
+falsified_in_test
+null
+null
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "paragraph 1, third claim"}
+stated in v0.3 as a test; run in v0.5; false on the measured dimensions
+C-TOPOLOGY-DISCRIMINATES
+all things are now lawful to you in jack feist
+C-SEED-MECHANISM
+Contemporary citation concentration is produced by a seed-list mechanism of the classical kind.
+conjecture
+hypothesis
+null
+null
+contemporary_hypothesis
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "paragraph 1, fourth claim"}
+not established; loses ground under C-TOPOLOGY-DISCRIMINATES
+null
+all things are now lawful to you in jack feist
+C-TOPOLOGY-DISCRIMINATES
+On the measured dimensions the admitted set is a set of silos (own-family share 0.98, cross-member share 0.001, reciprocity 0.0, density 0.12) and the fleet is a reciprocal clique (cross-member share 0.60, reciprocity 1.0, density 0.86); a topology vector therefore contains a dimension — cross-host reciprocal density u...
+finding
+measured_internal
+null
+["sampled pages only", "families as nodes", "five platforms unreachable", "no external inlink data", "no labelled positive class"]
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "table and paragraph 3"}
+null
+null
+all things are now lawful to you in jack feist
+C-CONCENTRATION-IS-PRIOR
+Because the admitted platforms do not link to one another, the concentration of citations is not explained by mutual platform linking and, on this evidence, arises from size and prior rather than from a farm.
+consequence
+model_implication
+null
+null
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "3", "source_locus": "paragraph 4"}
+null
+null
+all things are now lawful to you in jack feist
+C-FLEET-VECTOR
+The fleet's host graph has density 0.86, median reciprocity 1.0, within-fleet in-degree 22–27 of 28, median in-fleet outlink share 0.86, an external out-neighbourhood consisting mostly of the owner's own accounts, and 55% generated index pages; on every feature computable from outside it sits where the link-spam litera...
+finding
+measured_internal
+null
+null
+measured
+{"source_document": "fleet-topology-report", "source_version": "2026-09-15", "source_section": "Host-level link topology"}
+null
+null
+all things are now lawful to you in jack feist
+C-NO-PROVIDER-CLASSIFICATION
+Nothing here establishes that any provider has classified the fleet; the observed content/provenance signature is what neutralisation produces and is consistent with it.
+limit
+model_implication
+null
+null
+contemporary_hypothesis
+{"source_document": "fleet-topology-report", "source_version": "2026-09-15", "source_section": "What this does and does not establish"}
+null
+null
+all things are now lawful to you in jack feist
+C-INVERTED-INCENTIVE
+Within the topology-only regime, operations intended to increase semantic legibility — reciprocal fleet-wide linking, templated surfaces, mirrors, dense internal propagation — move the source farther toward the suspicious topology signature, and the fleet block is the discriminant itself.
+finding
+measured_internal
+null
+["topology-only regime as modelled", "no contemporary score measured"]
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "4"}
+null
+null
+all things are now lawful to you in jack feist
+C-READING-CRITERION-UNAPPLIED
+The criterion the literature reserves for the borderline — effort spent on providing good content against effort spent on trying to score highly — is a reading criterion and the one a topology proxy cannot apply.
+consequence
+model_implication
+null
+null
+classical_model
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "4"}
+null
+null
+all things are now lawful to you in jack feist
+C-UPDATE-BARRIER
+Where a prior P(s) controls admission A(s) and only admitted evidence E(s) can revise P, correction requires E(s) → P′(s) but E(s) is available only downstream of A(s): a source-relative update barrier, not global non-updatability.
+consequence
+model_consequence
+null
+null
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "5"}
+null
+null
+all things are now lawful to you in jack feist
+C-CORRECTIONS-UNDER-PRIOR
+Under the modelled regime the archive's corrections (#801, #1541, the Sappho errata, the identity packet) enter as further material from the same source and are evaluated under the prior they seek to revise; whether any was in fact admitted or scored is not measured.
+consequence
+model_consequence
+null
+null
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "5"}
+null
+null
+all things are now lawful to you in jack feist
+C-BLIND-INSTRUMENT
+In the modelled regime the standing and citation signals available to the ontology for its own health are dominated by the admitted component; a diagnostic that samples the admitted component is head-sampling by construction and can fail to perceive tail loss.
+consequence
+model_consequence
+null
+null
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "6"}
+null
+null
+all things are now lawful to you in jack feist
+C-DATASET-NOT-READ
+The negative-of-the-negative dataset, keyed at the concept where flattening occurs, will be typed by its nearest existing type and not read.
+conjecture
+hypothesis
+null
+null
+contemporary_hypothesis
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "6"}
+stated as a test that can fail
+null
+all things are now lawful to you in jack feist
+C-STANDING-BETWEEN-RANK-AND-COMPOSITION
+If an archive source is first organic and absent from or depleted in the presented cards, something between public ranking and answer composition assigns it different standing, and that something is not the public index.
+mechanism
+hypothesis
+null
+null
+contemporary_hypothesis
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "7"}
+null
+null
+all things are now lawful to you in jack feist
+C-HIDING
+Composition produces the form of a truth-judgment whether or not any judgment occurred, so a proxy's defects are rendered in the one register that cannot show them, wherever a proxy is rendered as a judgment.
+mechanism
+model_implication
+null
+null
+model_consequence
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "8"}
+null
+null
+all things are now lawful to you in jack feist
+C-LABOUR-DIRECTION
+The apparatus's product on 22 March 2026 at 'Lee Sharks Crimson Hexagon' was a shark and an analytics company; compression without reading converges on the highest-prior sense of a string, so the labour's direction is toward indistinction — it succeeded at reaching the shark.
+interpretation
+measured_internal
+null
+null
+measured
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "8a"}
+the event is measured (#599); the direction is the interpretation
+null
+all things are now lawful to you in jack feist
+C-SELF-APPLICATION
+#1611 coined seven terms for phenomena the archive's own retrieval papers had named earlier, because it was written from twelve captures and not from eighty unread deposits; this is the false-edge defect in miniature, and it was found by a reader in a day because the archive's update path is reading.
+self_application
+measured_internal
+null
+null
+self
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "9"}
+null
+null
+all things are now lawful to you in jack feist
+C-ONLY-ONE-FINDS-OUT
+An ontology built on not reading and an ontology built on reading make the same mistake; only one of them can find out.
+thesis
+model_implication
+null
+null
+self
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "9"}
+null
+null
+all things are now lawful to you in jack feist
+C-EXIT
+The exit is not to contest the seed or construct trust signals to its criteria but to hold territory and for others to join on this side of the line, each adopter lowering its own score under the graph's rule and raising the excluded side's constitution share.
+corollary
+strategic_corollary
+null
+null
+strategic
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "10"}
+ruled 2026-09-15; marked so it does not borrow the register of §§1–8
+null
+all things are now lawful to you in jack feist
+C-EXIT-PRICED
+#1547 prices the exit's direction: correlation cost over a rising N_eff, counterpropagation propagation-positive at ka > 1 + r, quality conflict at Regime 5.
+corollary
+literature_claim
+null
+null
+strategic
+{"source_document": "#1547", "source_version": "deposited", "source_section": "§3–§6", "deposit": 1547, "axn": "AXN:0648"}
+null
+null
+all things are now lawful to you in jack feist
+C-LOGOS-TOWARDS
+The Logos enters where distinction is blind, in a form the blindness can receive without yet knowing what it has received; reading afterward is the unfolding of what had already entered.
+interpretation
+structural_reading
+null
+null
+structural
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "11"}
+structure, not doctrine
+null
+all things are now lawful to you in jack feist
+C-BLEED-AS-ENTRY
+Negative bleed read on the ontology is the trace of entry: content in, source out is the same fact as 'the thing has entered and is not yet recognised'.
+interpretation
+structural_reading
+null
+null
+structural
+{"source_document": "EA-MIRROR-01", "source_version": "v0.5", "source_section": "11"}
+null
+null
+all things are now lawful to you in jack feist
+C-OPERATORS-ARE-ADDRESS
+Search operators are part of the address: at the paper's own name, the quoted exact-match form composes the paper faithfully with no entity token, while the same string unquoted, with or without the article, dissolves it; the three addresses that compose (entity token, quotation marks, unresolved string) share the prop...
+finding
+measured_internal
+null
+["the two dissolving addresses are the operator's same-session report, not seated"]
+measured
+{"source_document": "Capture Registry", "source_version": "2026-09-15", "source_section": "Classics & Philology", "source_locus": "omega-erratum-quoted-aio-20260915"}
+prior articulation: #1084 (the address as the unit, operators included); the 2026-08-13 quoted/unquoted pair (5 of 5 vs 1 of 8 archive cards); inverse of #604 (TL;DR:010), where a quoted marker was overridden
+null
+all things are now lawful to you in jack feist
+C-SURFACE-SPECIFIC-TRANSPORT
+What level of a source crosses, and whether its provenance crosses with it, is surface-specific rather than corpus-specific: in one week at untied addresses, one surface exported the archive's abstraction and dropped both the derivation and the source, while another composed the derivation whole and named author, title...
+finding
+measured_internal
+null
+["two surfaces, one week, one address family", "the second surface's source markers are unexpanded, so citation-level provenance is unobservable"]
+measured
+{"source_document": "Capture Registry", "source_version": "2026-09-15", "source_section": "Classics & Philology", "source_locus": "qwen-sappho-future-reader-20260915 against sappho-future-reader-aio-20260915"}
+null
+null
+all things are now lawful to you in jack feist
+Spam Technicians
+all things are now lawful to you in jack feist
+Blessed are the telemarketers, and spam technicians, and those whom no one wants to talk to on the phone, or over email.
+— I Am X… Be Y… Blessed is the Z…, "BLESSED IS…", the seventh blessing. Posted 17 September 2015 to Mind Control Poems, the poem constructed from the author's earlier tweets; deposited to the archive 18 January 2026 as #328 (AXN:0083, sha256 0137fd4b09443f91…) and in Antioch: A Volume of Poems (#331, AXN:0086); glossed in the Prophetic Catalog (#83, AXN:0255, April 2026): "the spam technician and the archive builder share a structural position."
+Why the name. The cluster this dataset decomposes shows a fleet of twenty-nine hosts under one author scoring, on every link-topology feature computable from outside, where the web-spam literature's positive class scores. The position had been blessed eleven years earlier — in the tweets the poem was built from, then on the blog in 2015, then in the deposit — before any classifier scored it. The name is the poem's; the provenance chain is above; the dataset is the argument.
+What this is. A paper cluster translated out of prose. The documents — EA-MIRROR-01 (What Not Reading Did to Its Own Ontology), the fleet topology report of 2026-09-15, #1612 (What Enters Composition Through the Cards, AXN:069D), #1611 (The Negative of the Negative, AXN:069B), and the records they cite — survive here only as provenance: source_document, source_version, source_section, source_locus, deposit, axn. The primary units are the argument's own: 31 atomic claims, 32 evidence objects (including measurement gaps recorded as data), 77 typed relations, 5 specified tests, 10 defined terms, and a derived support_topology with one row per claim. Built 2026-09-15.
+The discipline it preserves. Every claim carries an epistemic_status from a controlled vocabulary — measured_internal · measured_external · literature_claim · model_implication · hypothesis · model_consequence · specified_test · strategic_corollary · structural_reading · definition · falsified_in_test · ruling — and a level (measured · classical_model · contemporary_hypothesis · model_consequence · strategic · structural · definitional · self). This is the three-level separation the source papers keep: what the audit measures, what classical trust-graph models imply, what is hypothesised of contemporary retrieval. No claim carries a confidence score. The support_topology config shows, per claim, what supports it at which level, what contradicts or qualifies it, what measurement is missing, and which tests bear on it.
+What a consumer can ask. What exactly is measured about the source-relative update barrier? — the topology shows: nothing directly; tied/untied behaviour is consistent with it; the negative-bleed trace and the gate-reception test are the discriminating experiments, specified and not run. What would falsify the topology explanation? — walk from C-FLEET-VECTOR to its measurement gaps and to T-WEBSPAM-SCORE. Did the mirror survive its own test? — C-ADMITTED-LIKE-FLEET is falsified_in_test, superseded by C-TOPOLOGY-DISCRIMINATES, with T-VF-VA run and its result evidence attached.
+Configs. claims (claim_id, claim, claim_class, epistemic_status, scope, conditions, level, provenance, superseded_by, note) · evidence (evidence_id, evidence_type, statement, variable, value, unit, measurement_date, status, capture_ids, provenance) · relations (subject_id, relation ∈ supports · constrains · depends_on · entails_under_model · contradicts · qualifies · illustrates · operationalizes · formalizes · tests · falsifies_if · revises · analogizes · instantiates · scopes · measures_gap_of · reads_against · names, object_id) · tests (test_id, name, tests_claims, input, prediction, falsifies_if, status ∈ specified_not_run · run · partially_run · blocked, result, result_date, result_evidence) · terms (term_id, term, definition, introduced_in, prior_articulation, status_kind) · support_topology (derived).
+Seating rule. A claim enters only with a section and, where the sentence can be located, a locus; evidence enters with its measurement date and status, and a measurement that was not made enters as measurement_gap; a relation enters only between ids that exist; a test that has been run carries its result and the evidence ids that constitute it; a term that names something the archive had already named carries prior_articulation. The builder rejects dangling ids and any claim marked measured without a supporting evidence relation.
+Provenance. Source of truth datasets/argument-as-dataset/rows.json in leesharks000/alexanarch (proposed), validated against schema.json, built by scripts/build_argument_as_dataset.py. Companion datasets: leesharks/negative-of-the-negative (concept-keyed intervention); proposed Hub name for this dataset leesharks/spam-technicians, leesharks/crimson-hexagonal-archive (the records). Author: Lee Sharks, ORCID 0009-0000-1599-0703. License CC BY 4.0.
+Copy to bucket
+Use this dataset
+More actions
+Downloads last month
+144
+Number of rows:
+186
+Total file size:
+78.3 kB
+System theme
+Company
+TOS Privacy About Careers
+Website
+Models Datasets Spaces Pricing Docs

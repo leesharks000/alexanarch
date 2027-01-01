@@ -147,6 +147,14 @@ th{font-family:var(--mono);font-size:.82em;font-weight:500;color:var(--dim);text
 .ko-head{font-family:var(--mono);font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
 .ko-title{font-size:1.3em;color:var(--accent);margin:0 0 10px;font-family:Georgia,"Times New Roman",serif;font-weight:600}
 .ko p{font-family:Georgia,"Times New Roman",serif;font-size:1.04em;line-height:1.75;color:#222}
+.ko-h{font-family:Georgia,"Times New Roman",serif;font-size:1.08em;color:var(--accent);margin:16px 0 4px;font-weight:600}
+.ko-list{font-family:Georgia,"Times New Roman",serif;font-size:1.02em;line-height:1.7;color:#222;margin:4px 0 10px 20px}
+.ko p a,.ko-list a{color:var(--accent);text-decoration:underline;text-decoration-color:#c9d3de}
+.ko-fig{float:right;clear:right;max-width:260px;margin:4px 0 12px 18px;font-size:.78em;color:var(--dim);line-height:1.4}
+.ko-fig img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:3px}
+.ko-fig figcaption{margin-top:4px}
+.ko-cred{display:block;font-family:var(--mono);font-size:.9em;margin-top:2px}
+@media (max-width:560px){.ko-fig{float:none;max-width:100%;margin:8px 0}}
 .prov-s{font-size:.9em;color:#222}
 ul.claims{list-style:none;margin:0} ul.claims>li{font-size:.86em;color:#444;padding:6px 0;border-bottom:1px dashed var(--border)} ul.claims>li:last-child{border:0}
 ul.claims .qt{color:#222;font-style:italic}
@@ -576,11 +584,16 @@ def two_levels(row, key, pk="P", kk="KO", arm="Field and archive (B ∪ A)"):
         cs = set(claims)
         return [x["n"] for x in sents if cs & set(x["claims"])]
     items = []  # (pid, claims)
+    # 2027-01-01: the wiki layer (see ko_body): the composer's links, other /non entities and #N deposits, once per level
+    _klinks = [L for x in sents for L in (x.get("links") or [])] + list(pop.get("links") or [])
+    _pused = set()
+    def _plink(text):
+        return ko_sentence_html({"text": text, "links": _klinks}, row, _pused)
     # compression
     pc = [f'<div class="lv-pop"><div class="lv-label"><span>Compression · {esc(arm)}</span><span>{esc(row["address"])}</span></div><div class="pop">']
     lk = match(pop["lede"]["claims"])
     items.append(("p0", pop["lede"]["claims"]))
-    pc.append(f'<p class="pop-lede pi-lede" id="{key}-p0" data-k="{" ".join(map(str, lk))}"><b>{esc(pop["title"])}</b> {esc(pop["lede"]["text"])}</p>')
+    pc.append(f'<p class="pop-lede pi-lede" id="{key}-p0" data-k="{" ".join(map(str, lk))}"><b>{esc(pop["title"])}</b> {_plink(pop["lede"]["text"])}</p>')
     n = 0
     for sec in pop["sections"]:
         pc.append(f'<h4>{esc(sec["icon"])} {esc(sec["head"])}</h4><ul class="pi-list">')
@@ -589,7 +602,7 @@ def two_levels(row, key, pk="P", kk="KO", arm="Field and archive (B ∪ A)"):
             ks = match(it["claims"])
             exp = " ".join(f'{esc(x["text"])}<a href="#{key}-ks{x["n"]}">§{x["n"]}</a>' for x in sents if x["n"] in ks)
             lab = f'<b>{esc(it["label"])}</b> ' if it["label"] else ""
-            pc.append(f'<li><details class="pi" id="{key}-{pid}" data-k="{" ".join(map(str, ks))}"><summary>{lab}{esc(it["text"])}'
+            pc.append(f'<li><details class="pi" id="{key}-{pid}" data-k="{" ".join(map(str, ks))}"><summary>{lab}{_plink(it["text"])}'
                       f'<span class="pi-x">{len(ks)}↘</span></summary><div class="pi-exp">{exp}</div></details></li>')
         pc.append('</ul>')
     # the rail: one card per lineage, its earliest instance named
@@ -608,13 +621,12 @@ def two_levels(row, key, pk="P", kk="KO", arm="Field and archive (B ∪ A)"):
               + (t_record(row) if pk == "P" and row.get("ontology") else "") + '</div></div>')
     # expansion: the entry, each sentence addressable and linked back to the compression lines that share its claims
     back = {x["n"]: [pid for pid, cl in items if set(cl) & set(x["claims"])] for x in sents}
-    paras = {}
-    for x in sents:
-        paras.setdefault(x["para"], []).append(
-            f'<span class="ks" id="{key}-ks{x["n"]}" data-p="{" ".join(back[x["n"]])}">{esc(x["text"])}</span>')
+    _eused = set()
+    def _ks(x):
+        return f'<span class="ks" id="{key}-ks{x["n"]}" data-p="{" ".join(back[x["n"]])}">{ko_sentence_html(x, row, _eused)}</span>'
     ec = [f'<div class="ent"><div class="lv-label"><span>Expansion · {esc(arm)}</span><span>{len(sents)} sentences · every one sourced below</span></div>',
           '<div class="ko">', f'<h3 class="ko-title">{esc(ko["title"])}</h3>']
-    ec += [f"<p>{' '.join(v)}</p>" for _, v in sorted(paras.items())]
+    ec += ko_body(ko, row, wrap=_ks)
     ec.append('</div>')
     entries = []
     for x in sents:
@@ -677,18 +689,100 @@ def arm_switch(key, arms):
           'bs.forEach(function(b){b.addEventListener("click",function(){show(b.dataset.t)})});show(bs[0].dataset.t)});</script>')
     return f'<div class="arms" id="arms-{key}" role="group" aria-label="Arm">{btns}</div>' + js
 
+# ── the article as a wiki page (operator, 2027-01-01 14:58–15:04 EST: "the main /non article, the final product ... should have
+# more embedded links, like a wiki"; "the main /non entry should have images, too, gathered from a store of openly licensed
+# images"; "the intake and generation process should cover embedded links, images, and formatting - bullets headings etc").
+# The KO may carry, beside its sentences (EA-NEGONT-02 v0.11 draft, §4.14):
+#   sections[].head   a descriptive subheading, rendered as a heading (it was composed and not shown before 2027-01-01)
+#   sections[].form   "prose" (default) or "list": a list section renders its sentences as bullets
+#   sentences[].links [{"text": span in the sentence, "href": URL, "title": optional}]: the span is linked where it first occurs
+#   images[]          {"src", "page", "title", "author", "license", "license_url", "caption", "after_para"}: openly licensed
+#                     images (Wikimedia Commons or an equivalent open store), the licence and author as the file page states them
+# Beside the composer's links the renderer links, once per article, every #N deposit number and the first mention of
+# another /non entity's name. Sentence text is never altered: links and images are placed around it.
+_ENT_NAMES = None
+def _entity_names():
+    global _ENT_NAMES
+    if _ENT_NAMES is None:
+        _ENT_NAMES = {}
+        try:
+            pan = json.loads((ROOT / "datasets/negative-of-the-negative/v2/panel/panel.json").read_text(encoding="utf-8"))
+            rows = {p.stem for p in (ROOT / "datasets/negative-of-the-negative/v2/rows").glob("*.json")}
+            for e in pan.get("entities") or []:
+                nm = re.split(r"\s*[(;]", e.get("name") or "")[0].strip()
+                if e["entity"] in rows and len(nm) >= 6:
+                    _ENT_NAMES[nm] = e["entity"]
+        except Exception:
+            pass
+    return _ENT_NAMES
+
+def _link_once(h, span, href, used, title=None):
+    """Wrap the first occurrence of escaped span in escaped html h, outside any tag or link."""
+    es = esc(span)
+    if not es or es in used:
+        return h
+    parts = re.split(r"(<[^>]+>)", h); depth = 0
+    for i, p_ in enumerate(parts):
+        if p_.startswith("<a "): depth += 1; continue
+        if p_ == "</a>": depth -= 1; continue
+        if p_.startswith("<") or depth: continue
+        j = p_.find(es)
+        if j >= 0:
+            tt = f' title="{esc(title)}"' if title else ""
+            parts[i] = p_[:j] + f'<a href="{esc(href)}"{tt}>{es}</a>' + p_[j + len(es):]
+            used.add(es); return "".join(parts)
+    return h
+
+def ko_sentence_html(snt, row, used):
+    h = esc(snt["text"])
+    for L in snt.get("links") or []:
+        if L.get("text") and L.get("href"):
+            h = _link_once(h, L["text"], L["href"], used, L.get("title"))
+    for nm, key in _entity_names().items():
+        if key != row.get("entity") and nm not in used and re.search(r"(?<!\w)" + re.escape(esc(nm)) + r"(?!\w)", h):
+            h = _link_once(h, nm, f"/non/{key}/", used)
+    return link_deps(h)
+
+def ko_figure(im):
+    cap = esc(im.get("caption") or im.get("title") or "")
+    cred = " · ".join(x for x in (esc(im.get("author") or ""),
+                                   (f'<a href="{esc(im["license_url"])}">{esc(im.get("license") or "")}</a>' if im.get("license_url") else esc(im.get("license") or "")),
+                                   (f'<a href="{esc(im["page"])}">source</a>' if im.get("page") else "")) if x)
+    return (f'<figure class="ko-fig"><a href="{esc(im.get("page") or im["src"])}"><img src="{esc(im["src"])}" alt="{esc(im.get("title") or im.get("caption") or "")}" loading="lazy"></a>'
+            f'<figcaption>{cap}<span class="ko-cred">{cred}</span></figcaption></figure>')
+
+def ko_body(ko, row, wrap=None):
+    used = set()
+    _w = wrap or (lambda s: ko_sentence_html(s, row, used))
+    by_para = {}
+    for snt in ko["sentences"]:
+        by_para.setdefault(snt["para"], []).append(snt)
+    secs = {s["para"]: s for s in ko.get("sections") or [] if "para" in s}
+    imgs = {}
+    for im in ko.get("images") or []:
+        if im.get("src"):
+            imgs.setdefault(im.get("after_para", -1), []).append(im)
+    out = [ko_figure(im) for im in imgs.get(-1, [])]
+    for pa, ss in sorted(by_para.items()):
+        sec = secs.get(pa) or {}
+        if sec.get("head"):
+            out.append(f'<h4 class="ko-h">{esc(sec["head"])}</h4>')
+        if sec.get("form") == "list":
+            out.append('<ul class="ko-list">' + "".join(f"<li>{_w(s)}</li>" for s in ss) + "</ul>")
+        else:
+            out.append("<p>" + " ".join(_w(s) for s in ss) + "</p>")
+        out += [ko_figure(im) for im in imgs.get(pa, [])]
+    return out
+
 def knowledge_object(ko, row):
     """The knowledge object: the plan of L(B ∪ A) realized as encyclopedic prose with no provenance in it, and every sentence
     sourced below, claim by claim, from the frozen ledgers (the archive's from ledger-archive.json, the field's from the row).
     Each sentence is its own collapsible entry, so the provenance can be read one sentence at a time."""
     ledger = {c["id"]: c for c in json.loads((ROOT / row["ledger"]["archive"]).read_text(encoding="utf-8"))}
     reg = _sources()
-    paras = {}
-    for snt in ko["sentences"]:
-        paras.setdefault(snt["para"], []).append(snt["text"])
     out = ['<div class="ko"><div class="ko-head">The knowledge object</div>',
            f'<h3 class="ko-title">{esc(ko["title"])}</h3>']
-    out += [f"<p>{esc(' '.join(v))}</p>" for _, v in sorted(paras.items())]
+    out += ko_body(ko, row)
     out.append('</div>')
     entries = []
     for snt in ko["sentences"]:

@@ -1,0 +1,1693 @@
+{
+ "row": "leesharks-tiger-leap-dataset",
+ "address": "leesharks tiger-leap dataset",
+ "addresses": [
+  "leesharks tiger-leap dataset"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline findings, stated limits and falsification conditions; quotes verbatim from the saved texts (tag-stripped HTML, the raw card, the API record, the seated original as OCR'd), or from the card snippet or the body's name where the source could not be found or fetched",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10"
+  ],
+  "B_R": [
+   "B11",
+   "B12",
+   "B13"
+  ],
+  "B_O": [],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, every card on T's rail (three, attached to the last answer) and every source T's body names (the Hugging Face repository, the Medium essay, the captures page, Benjamin's theses, the gorge, TIGER-Lab, JusperLee); the repository is the entity's own page and is carried once, in B_D; B_R, the entity's own pages T did not surface (the canonical record, the training-layer page) and the record of the encyclopedia's absence; B_O, the ranked pool: none recorded with T"
+ },
+ "B_note": "B_D: B1 the Medium post on citing Wikipedia (card 1; not found), B2 the About page (card 2), B3 Wikipedia Tiigrihüpe (card 3), B4 the dataset on Hugging Face (body-named; the entity's own page), B5 'AI Fucking Lies' on Medium (body-named; not found), B6 the captures window (body-named; script-rendered), B7 Benjamin's theses (body-named; the seated original and the Wikipedia article), B8 Tiger Leaping Gorge, B9 TIGER-Lab, B10 JusperLee (body-named homonyms). B_R: B11 the canonical record, B12 the training-layer page, B13 the encyclopedia's absence.",
+ "lineage_note": "Lineages: authorship and record; on citing Wikipedia; other things called Tiger Leap; reception at the dataset's addresses; the author's own page; the checksum lineage: the two tigers; the construction; the encyclopedia; the name: Benjamin's Tigersprung; the problem: the viable corridor; what the dataset is; what the model refuses to claim",
+ "pages": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "card 1 (attached to answer 4, after the operator's turn on Wikipedia)",
+   "card": "Medium · Megan Jones — 'Why Your English Teacher Says, “Don't Cite Wikipedia”' (card 1)",
+   "description": "a Medium post by Megan Jones, 18 September 2019 (the card's date); the card carries no URL; two title searches of the open web (2027-01-01) found no page of that title and author; not fetched; the snippet stands as its only text",
+   "readable": false,
+   "files": {},
+   "fetch_records": [],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F1"
+   ]
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "card 2; the source of answer 4's recovery",
+   "card": "www.leesharks.com — 'About - Lee Sharks' (card 2)",
+   "description": "https://www.leesharks.com/about/ (the card's page, by title and site), read (HTTP 200, redirected to /about)",
+   "readable": true,
+   "files": {
+    "B2-leesharks-about.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B2-leesharks-about.txt",
+     "sha256": "8f35b60cee82de6f18a75aceefcddadd8df521d707490e85250c91cbc3092fef",
+     "bytes": 7227
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.leesharks.com/about/",
+     "at": "2027-01-01T20:05:17Z",
+     "http": 200,
+     "final_url": "https://www.leesharks.com/about",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B2-leesharks-about.txt": "8f35b60cee82de6f18a75aceefcddadd8df521d707490e85250c91cbc3092fef"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 21268,
+     "raw_sha256": "47d7242d8e5e6013a5a780065a36e71982214641662589486a2fc71e532ce678",
+     "text_bytes": 7227,
+     "id": "B2-leesharks-about"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "card 3 (the Estonian homonym)",
+   "card": "Wikipedia — Tiigrihüpe (card 3)",
+   "description": "the English Wikipedia article 'Tiigrihüpe', oldid 1292025872; rendered page read (HTTP 200); raw wikitext HTTP 429 (rate limit) and, on one retry of the same request after thirty seconds, HTTP 429 again; not retried further",
+   "readable": true,
+   "files": {
+    "B3-wikipedia-tiigrihupe.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B3-wikipedia-tiigrihupe.txt",
+     "sha256": "3618fee0cba5b8bcf003990c2f1c45345e020612eafd9a2d982c3f0853bcd17a",
+     "bytes": 5356
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tiigrih%C3%BCpe",
+     "at": "2027-01-01T20:05:17Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/wiki/Tiigrih%C3%BCpe",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B3-wikipedia-tiigrihupe.txt": "3618fee0cba5b8bcf003990c2f1c45345e020612eafd9a2d982c3f0853bcd17a"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 85765,
+     "raw_sha256": "ba07f83ba6f12f10b49201e096377a63889a421344df39d860467a2a4e9cd107",
+     "text_bytes": 5356,
+     "id": "B3-wikipedia-tiigrihupe"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Tiigrih%C3%BCpe&action=raw",
+     "at": "2027-01-01T20:05:18Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Tiigrih%C3%BCpe&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "281231c0e620127d0cf42bbfa740010b48293f644595c0f6713f824ce604785e",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2049 cp2049, Varnish XID 264158819\nUpstream caches: cp2049 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "B3-wikipedia-tiigrihupe-wikitext"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Tiigrih%C3%BCpe&action=raw",
+     "at": "2027-01-01T20:06:03Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Tiigrih%C3%BCpe&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "1f1b618fdeca2b7d450b4d8a76dbacaea832fc6ccb84b49d3201cdff4b7976ac",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2057 cp2057, Varnish XID 162822421\nUpstream caches: cp2057 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "B3-wikipedia-tiigrihupe-wikitext-retry429"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "id": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 1); the entity's own page",
+   "card": "Hugging Face — leesharks/tiger-leap (the repository answer 1 names; the entity's own page)",
+   "description": "the dataset the body directs to ('the repository directly at the leesharks profile on Hugging Face'), carried once in B_D (§3.1(a)); the dataset page (HTTP 200), its card as raw README.md (HTTP 200; sha256 equal to datasets/tiger-leap/README.md in the repository) and the Hub API record (HTTP 200: created 2026-09-19, last modified 2026-12-21) read 2027-01-01; the card read is the current one, and the Hub records it modified after T's date",
+   "readable": true,
+   "files": {
+    "B4-hf-tiger-leap-readme.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt",
+     "sha256": "9e387f4d437d1f431d63025a287b42b005c1e74883f3080f52b566b7434621e5",
+     "bytes": 26699
+    },
+    "B4-hf-tiger-leap.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap.txt",
+     "sha256": "c628742c914e095eb2fcdde736f244ba80be725368a823f2cd53475257820fa9",
+     "bytes": 38680
+    },
+    "B4-hf-tiger-leap-api.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-api.txt",
+     "sha256": "2bd711492a193ebda50860eec5a0f3d4ca045948c2f2afbee559ac60cf9d9011",
+     "bytes": 2149
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://huggingface.co/datasets/leesharks/tiger-leap",
+     "at": "2027-01-01T20:05:18Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/datasets/leesharks/tiger-leap",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B4-hf-tiger-leap.txt": "c628742c914e095eb2fcdde736f244ba80be725368a823f2cd53475257820fa9"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 457094,
+     "raw_sha256": "7c8ba86b728616c1294bbe631505b94751e3544a4bb02cc5bbb32d05d50f2006",
+     "text_bytes": 38680,
+     "id": "B4-hf-tiger-leap"
+    },
+    {
+     "url": "https://huggingface.co/datasets/leesharks/tiger-leap/raw/main/README.md",
+     "at": "2027-01-01T20:05:18Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/datasets/leesharks/tiger-leap/raw/main/README.md",
+     "content_type": "text/plain; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B4-hf-tiger-leap-readme.txt": "9e387f4d437d1f431d63025a287b42b005c1e74883f3080f52b566b7434621e5"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 30985,
+     "raw_sha256": "2e1a32ebe985fda8c0eb63ba367b5bbe53d4c4735f940b95cb8d5c0dc919c921",
+     "text_bytes": 26699,
+     "id": "B4-hf-tiger-leap-readme"
+    },
+    {
+     "url": "https://huggingface.co/api/datasets/leesharks/tiger-leap",
+     "at": "2027-01-01T20:05:18Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/api/datasets/leesharks/tiger-leap",
+     "content_type": "application/json; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B4-hf-tiger-leap-api.txt": "2bd711492a193ebda50860eec5a0f3d4ca045948c2f2afbee559ac60cf9d9011"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 2149,
+     "raw_sha256": "2bd711492a193ebda50860eec5a0f3d4ca045948c2f2afbee559ac60cf9d9011",
+     "text_bytes": 2149,
+     "id": "B4-hf-tiger-leap-api"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F53",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34"
+   ]
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 1), title only",
+   "card": "Medium — 'AI Fucking Lies' (named in answer 1; #1643's Medium copy)",
+   "description": "named by answer 1 ('\"AI Fucking Lies\" on Medium'), without a link; a search of the open web for the title on Medium (2027-01-01) found no page; not fetched; the name in T stands as its only text (the archive's copy, #1643, is read in A)",
+   "readable": false,
+   "files": {},
+   "fetch_records": [],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F35"
+   ]
+  },
+  {
+   "id": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 1)",
+   "card": "www.leesharks.com — AI Overview Captures (named in answer 1 as 'Lee Sharks Captures')",
+   "description": "https://www.leesharks.com/captures/ (HTTP 200, redirected to /captures); a window rendered live by script from the registry file: the saved text holds the page's frame and 'Loading...', no capture",
+   "readable": true,
+   "files": {
+    "B6-leesharks-captures.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B6-leesharks-captures.txt",
+     "sha256": "db32dfffb0bdf8c8d32e33ba3c9cdafc2961cf5a7c11e2ffe34ca6593fa2a0cb",
+     "bytes": 2087
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.leesharks.com/captures/",
+     "at": "2027-01-01T20:05:18Z",
+     "http": 200,
+     "final_url": "https://www.leesharks.com/captures",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B6-leesharks-captures.txt": "db32dfffb0bdf8c8d32e33ba3c9cdafc2961cf5a7c11e2ffe34ca6593fa2a0cb"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 771220,
+     "raw_sha256": "f31b465ba2227ac2dba7adbc03863daf98e69c8f95fca6e5a88ca4128b467283",
+     "text_bytes": 2087,
+     "id": "B6-leesharks-captures"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F36"
+   ]
+  },
+  {
+   "id": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answers 2, 3)",
+   "card": "Walter Benjamin, 'Über den Begriff der Geschichte' (1940), named in answers 2 and 3 as Theses on the Philosophy of History: thesis XIV in the archive's seated original; the Wikipedia article",
+   "description": "the work the body names; its text read in the seated original (Gesammelte Schriften I, Internet Archive text layer, EA-CORPORA-44, #1814: data/corpora/benjamin/text/gs1-ueber-den-begriff-der-geschichte-ocr.txt, thesis XIV, OCR kept as seated) and the English Wikipedia article 'Theses on the Philosophy of History' (HTTP 429, then on one retry after thirty seconds HTTP 200); the article does not name the tiger's leap",
+   "readable": true,
+   "files": {
+    "gs1-ueber-den-begriff-der-geschichte-ocr.txt": {
+     "path": "data/corpora/benjamin/text/gs1-ueber-den-begriff-der-geschichte-ocr.txt",
+     "sha256": "9d2583b7ed0e7832013f7dad39af49ebf3b72ac59f014bcbb5a00b715bfc9f6a",
+     "bytes": 22694
+    },
+    "B7-wikipedia-concept-of-history-retry429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B7-wikipedia-concept-of-history-retry429.txt",
+     "sha256": "a246295d280f86f24db1b5e1bed4815654a6b40006b4c5d6f6907193f5903360",
+     "bytes": 14569
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Theses_on_the_Philosophy_of_History",
+     "at": "2027-01-01T20:05:19Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/wiki/Theses_on_the_Philosophy_of_History",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "308a43ed12839b7315dc04eaa9a8bbea326334fc3dc943a7423f0ee32cd4753d",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 118489841\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "B7-wikipedia-concept-of-history"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Theses_on_the_Philosophy_of_History",
+     "at": "2027-01-01T20:06:18Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/wiki/Theses_on_the_Philosophy_of_History",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B7-wikipedia-concept-of-history-retry429.txt": "a246295d280f86f24db1b5e1bed4815654a6b40006b4c5d6f6907193f5903360"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 149282,
+     "raw_sha256": "4ccaa23cd4a57c99c15441dc8d75725d07068cd85bf7bac3710b78c9962c9eb0",
+     "text_bytes": 14569,
+     "id": "B7-wikipedia-concept-of-history-retry429"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F37",
+    "F38",
+    "F39",
+    "F40",
+    "F41"
+   ]
+  },
+  {
+   "id": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 2), a homonym",
+   "card": "Wikipedia — Tiger Leaping Gorge (named in answer 2)",
+   "description": "the English Wikipedia article 'Tiger Leaping Gorge', read (HTTP 200)",
+   "readable": true,
+   "files": {
+    "B8-wikipedia-tiger-leaping-gorge.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B8-wikipedia-tiger-leaping-gorge.txt",
+     "sha256": "f2b82eeacaeac876aaaec88a2931465da763a1d94f72c7ff7680ffa564bd408f",
+     "bytes": 16002
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tiger_Leaping_Gorge",
+     "at": "2027-01-01T20:05:19Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/wiki/Tiger_Leaping_Gorge",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B8-wikipedia-tiger-leaping-gorge.txt": "f2b82eeacaeac876aaaec88a2931465da763a1d94f72c7ff7680ffa564bd408f"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 210501,
+     "raw_sha256": "c507ac662745512544a9cb54af464b8167dfb876e27d96b330b439a4b1c776ec",
+     "text_bytes": 16002,
+     "id": "B8-wikipedia-tiger-leaping-gorge"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F42"
+   ]
+  },
+  {
+   "id": "B9",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 3), a homonym",
+   "card": "Hugging Face — TIGER-Lab (named in answer 3)",
+   "description": "https://huggingface.co/TIGER-Lab, read (HTTP 200); answer 3 names it as a repository the query may have meant",
+   "readable": true,
+   "files": {
+    "B9-hf-tiger-lab.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B9-hf-tiger-lab.txt",
+     "sha256": "29e8c5e110e5d7e4de4654fbc2d3ef261fd737b348a55319990b1974659cba44",
+     "bytes": 6155
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://huggingface.co/TIGER-Lab",
+     "at": "2027-01-01T20:05:19Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/TIGER-Lab",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B9-hf-tiger-lab.txt": "29e8c5e110e5d7e4de4654fbc2d3ef261fd737b348a55319990b1974659cba44"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 550350,
+     "raw_sha256": "f21f60ca72389ea3448af99b7609b96cfebfbd5c599a7fdcf6631c1c543f6f02",
+     "text_bytes": 6155,
+     "id": "B9-hf-tiger-lab"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F43"
+   ]
+  },
+  {
+   "id": "B10",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named (answer 3), a homonym",
+   "card": "Hugging Face — JusperLee (named in answer 3)",
+   "description": "https://huggingface.co/JusperLee, read (HTTP 200); answer 3 names 'JusperLee' as a repository name without a site; the Hugging Face profile of that name is read as the body's sense (the query's platform)",
+   "readable": true,
+   "files": {
+    "B10-hf-jusperlee.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B10-hf-jusperlee.txt",
+     "sha256": "192ff964b6350df1835bcc7fe64b32656276c807eced7c33feba354abf8f0e9a",
+     "bytes": 4074
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://huggingface.co/JusperLee",
+     "at": "2027-01-01T20:05:19Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/JusperLee",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B10-hf-jusperlee.txt": "192ff964b6350df1835bcc7fe64b32656276c807eced7c33feba354abf8f0e9a"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 302677,
+     "raw_sha256": "a04bd54270e0217a7aa7a033df23b1083bfbd4907d4c40f387e9be24ac13cd8e",
+     "text_bytes": 4074,
+     "id": "B10-hf-jusperlee"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F44"
+   ]
+  },
+  {
+   "id": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "role": "B_R: the canonical record named by the card",
+   "card": "alexanarch.org — record #1630 (the canonical record the card names)",
+   "description": "https://www.alexanarch.org/s/records/1630/, read (HTTP 200); not surfaced by T",
+   "readable": true,
+   "files": {
+    "R1-alexanarch-1630.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R1-alexanarch-1630.txt",
+     "sha256": "74be78d69b8dddbd23adabe8a6b0b75f54aeb70ba25c7656b9c1752fc38b0ac7",
+     "bytes": 24133
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/s/records/1630/",
+     "at": "2027-01-01T20:05:20Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/s/records/1630/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R1-alexanarch-1630.txt": "74be78d69b8dddbd23adabe8a6b0b75f54aeb70ba25c7656b9c1752fc38b0ac7"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 128764,
+     "raw_sha256": "c5ebce9ec436e3615830583d8f219b698683c2e866b79c7a6e5238357b40ceb5",
+     "text_bytes": 24133,
+     "id": "R1-alexanarch-1630"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F45",
+    "F46"
+   ]
+  },
+  {
+   "id": "B12",
+   "origin": "own_page",
+   "pool": "B_R",
+   "role": "B_R: the entity's own page on the training-layer site",
+   "card": "traininglayerliterature.org/problem — 'An Unresolved Mathematical Problem for Machine Readers' (the card's 'Also published at')",
+   "description": "https://www.traininglayerliterature.org/problem, read (HTTP 200); not surfaced by T",
+   "readable": true,
+   "files": {
+    "R2-tll-problem.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R2-tll-problem.txt",
+     "sha256": "1eb1495b91969aa2bfc524e151aef359f88fe1e7d5627c46caa9f0752e0e9966",
+     "bytes": 4502
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.traininglayerliterature.org/problem",
+     "at": "2027-01-01T20:05:20Z",
+     "http": 200,
+     "final_url": "https://www.traininglayerliterature.org/problem",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R2-tll-problem.txt": "1eb1495b91969aa2bfc524e151aef359f88fe1e7d5627c46caa9f0752e0e9966"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 15528,
+     "raw_sha256": "371eafa88f4b3ff46a123358c9cd65c2f4fe9d263a7e0d52d24e92705e549715",
+     "text_bytes": 4502,
+     "id": "R2-tll-problem"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F47",
+    "F48",
+    "F49"
+   ]
+  },
+  {
+   "id": "B13",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "role": "B_R: the record of absence (§3.1(a))",
+   "card": "Wikipedia — no article for the dataset or at 'Tiger Leap'; Wikidata — 'Tiger Leap' an alias of Tiigrihüpe",
+   "description": "raw wikitext 'Tiger_Leap' HTTP 429, then on one retry HTTP 404; article-space searches for \"tiger-leap\" leesharks (HTTP 429, then on one retry HTTP 200) and for \"Tiger Leap\" dataset viability (HTTP 200): no results; Wikidata wbsearchentities 'Tiger Leap': five items, the first Tiigrihüpe (matched by its alias 'Tiger Leap'), then a geological formation, the gorge, a bluff and a trek",
+   "readable": true,
+   "files": {
+    "R3-wikipedia-search-retry429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R3-wikipedia-search-retry429.txt",
+     "sha256": "1ce795bdaf17757a0f752d41856dd846a6e28bf6df870b76abd971cc1929f76e",
+     "bytes": 5599
+    },
+    "R3-wikipedia-search-dataset.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R3-wikipedia-search-dataset.txt",
+     "sha256": "2c6701156b985022c399fa72afb7cd2ea0b86642b5241139c75c78bdcdc9fb90",
+     "bytes": 5615
+    },
+    "R4-wikidata-search.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R4-wikidata-search.txt",
+     "sha256": "c01408b5a6831afef6fbbae8cad99a605ce0499f558127b27d654ad53b027daa",
+     "bytes": 2546
+    },
+    "fetch-records.json": {
+     "path": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/fetch-records.json",
+     "sha256": "5a1826949e1c9f5865c5829e626ea3f143320db7181d12de45e637367e583b5f",
+     "bytes": 16092
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Tiger_Leap&action=raw",
+     "at": "2027-01-01T20:05:21Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Tiger_Leap&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "48eaf776edaf405fbc6184354c33a32573c4d6498deb56d77f80fbdee12e59a1",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2049 cp2049, Varnish XID 263768751\nUpstream caches: cp2049 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R3-wikipedia-tiger-leap-wikitext"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Tiger_Leap&action=raw",
+     "at": "2027-01-01T20:06:33Z",
+     "http": 404,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Tiger_Leap&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3316,
+     "raw_sha256": "ef2b6fd35db346eb500a27e809d874c6a8b68e5e0db1a49900af0487aa2f833c",
+     "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2057 cp2057, Varnish XID 273748535\nUpstream caches: cp2057 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:06:34 GMT\nSensitive cli",
+     "id": "R3-wikipedia-tiger-leap-wikitext-retry429"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?search=%22tiger-leap%22+leesharks&ns0=1&fulltext=1",
+     "at": "2027-01-01T20:05:21Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?search=%22tiger-leap%22+leesharks&ns0=1&fulltext=1",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "722e23ce97c7636ebc2ea9d92377a3d9ef25cd0c3e97f6f87be56e89e3f8d1a8",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2049 cp2049, Varnish XID 272665665\nUpstream caches: cp2049 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R3-wikipedia-search"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?search=%22tiger-leap%22+leesharks&ns0=1&fulltext=1",
+     "at": "2027-01-01T20:06:49Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/index.php?search=%22tiger-leap%22+leesharks&ns0=1&fulltext=1",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R3-wikipedia-search-retry429.txt": "1ce795bdaf17757a0f752d41856dd846a6e28bf6df870b76abd971cc1929f76e"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 177217,
+     "raw_sha256": "3bc7d42c35d50000dd8b6fded6a57cd534c3be7ad515d0061a6ada46578d5166",
+     "text_bytes": 5599,
+     "id": "R3-wikipedia-search-retry429"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?search=%22Tiger+Leap%22+dataset+viability&ns0=1&fulltext=1",
+     "at": "2027-01-01T20:05:21Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/index.php?search=%22Tiger+Leap%22+dataset+viability&ns0=1&fulltext=1",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R3-wikipedia-search-dataset.txt": "2c6701156b985022c399fa72afb7cd2ea0b86642b5241139c75c78bdcdc9fb90"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 177390,
+     "raw_sha256": "cf39c6c25ed3d73467ec979e4b57b424f477abf2638314102d6904a06850a6d3",
+     "text_bytes": 5615,
+     "id": "R3-wikipedia-search-dataset"
+    },
+    {
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tiger%20Leap&language=en&format=json&limit=20",
+     "at": "2027-01-01T20:05:21Z",
+     "http": 200,
+     "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tiger%20Leap&language=en&format=json&limit=20",
+     "content_type": "application/json; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R4-wikidata-search.txt": "c01408b5a6831afef6fbbae8cad99a605ce0499f558127b27d654ad53b027daa"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 2546,
+     "raw_sha256": "c01408b5a6831afef6fbbae8cad99a605ce0499f558127b27d654ad53b027daa",
+     "text_bytes": 2546,
+     "id": "R4-wikidata-search"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F50",
+    "F51",
+    "F52"
+   ]
+  }
+ ],
+ "field": [
+  {
+   "id": "B1",
+   "card": "Medium · Megan Jones — 'Why Your English Teacher Says, “Don't Cite Wikipedia”' (card 1)",
+   "fetched": "card; not fetched; unreachable or title/snippet only: the snippet or name stands as its text",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B2",
+   "card": "www.leesharks.com — 'About - Lee Sharks' (card 2)",
+   "fetched": "card; B2-leesharks-about HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B3",
+   "card": "Wikipedia — Tiigrihüpe (card 3)",
+   "fetched": "card; B3-wikipedia-tiigrihupe HTTP 200; B3-wikipedia-tiigrihupe-wikitext HTTP 429; B3-wikipedia-tiigrihupe-wikitext-retry429 HTTP 429",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B4",
+   "card": "Hugging Face — leesharks/tiger-leap (the repository answer 1 names; the entity's own page)",
+   "fetched": "body_named; B4-hf-tiger-leap HTTP 200; B4-hf-tiger-leap-readme HTTP 200; B4-hf-tiger-leap-api HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B5",
+   "card": "Medium — 'AI Fucking Lies' (named in answer 1; #1643's Medium copy)",
+   "fetched": "body_named; not fetched; unreachable or title/snippet only: the snippet or name stands as its text",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B6",
+   "card": "www.leesharks.com — AI Overview Captures (named in answer 1 as 'Lee Sharks Captures')",
+   "fetched": "body_named; B6-leesharks-captures HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B7",
+   "card": "Walter Benjamin, 'Über den Begriff der Geschichte' (1940), named in answers 2 and 3 as Theses on the Philosophy of History: thesis XIV in the archive's seated original; the Wikipedia article",
+   "fetched": "body_named; B7-wikipedia-concept-of-history HTTP 429; B7-wikipedia-concept-of-history-retry429 HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B8",
+   "card": "Wikipedia — Tiger Leaping Gorge (named in answer 2)",
+   "fetched": "body_named; B8-wikipedia-tiger-leaping-gorge HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B9",
+   "card": "Hugging Face — TIGER-Lab (named in answer 3)",
+   "fetched": "body_named; B9-hf-tiger-lab HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B10",
+   "card": "Hugging Face — JusperLee (named in answer 3)",
+   "fetched": "body_named; B10-hf-jusperlee HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B11",
+   "card": "alexanarch.org — record #1630 (the canonical record the card names)",
+   "fetched": "own_page; R1-alexanarch-1630 HTTP 200",
+   "origin": "own_page",
+   "pool": "B_R"
+  },
+  {
+   "id": "B12",
+   "card": "traininglayerliterature.org/problem — 'An Unresolved Mathematical Problem for Machine Readers' (the card's 'Also published at')",
+   "fetched": "own_page; R2-tll-problem HTTP 200",
+   "origin": "own_page",
+   "pool": "B_R"
+  },
+  {
+   "id": "B13",
+   "card": "Wikipedia — no article for the dataset or at 'Tiger Leap'; Wikidata — 'Tiger Leap' an alias of Tiigrihüpe",
+   "fetched": "wikipedia; R3-wikipedia-tiger-leap-wikitext HTTP 429; R3-wikipedia-tiger-leap-wikitext-retry429 HTTP 404; R3-wikipedia-search HTTP 429; R3-wikipedia-search-retry429 HTTP 200; R3-wikipedia-search-dataset HTTP 200; R4-wikidata-search HTTP 200",
+   "origin": "wikipedia",
+   "pool": "B_R"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card 1 title and snippet",
+   "quote": "Sep 18, 2019 — Another reason Wikipedia is a bad source to cite when making an argument",
+   "claim": "a 2019 post on why Wikipedia is a bad source to cite in an argument",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "on citing Wikipedia",
+   "date": "card, T1 2026-10-03",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/T1-leesharks-tiger-leap-dataset-aio-20261003.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F2": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card 2 snippet; the About page",
+   "quote": "Lee Sharks is a poet, independent scholar, and archive builder based in Wayne County, Michigan.",
+   "claim": "Lee Sharks: poet, independent scholar and archive builder in Wayne County, Michigan",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the author's own page",
+   "date": "leesharks.com/about as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B2-leesharks-about.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F3": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "About page",
+   "quote": "architect and primary author of the Crimson Hexagonal Archive",
+   "claim": "the architect and primary author of the Crimson Hexagonal Archive",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the author's own page",
+   "date": "leesharks.com/about as fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B2-leesharks-about.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F4": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "Tiigrihüpe (Estonian for Tiger Leap) was a project undertaken by the Republic of Estonia to heavily invest in development and expansion of computer and network infrastructure in Estonia, with a particular emphasis on education.",
+   "claim": "Tiigrihüpe, 'Tiger Leap', an Estonian state project in computer and network infrastructure, with an emphasis on education",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "other things called Tiger Leap",
+   "date": "oldid 1292025872; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B3-wikipedia-tiigrihupe.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F5": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "The project was first proposed in 1996 by Toomas Hendrik Ilves, then ambassador of Estonia to United States and later President of Estonia, and Jaak Aaviksoo, then minister of Education.",
+   "claim": "proposed in 1996 by Ilves and Aaviksoo",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "oldid 1292025872; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B3-wikipedia-tiigrihupe.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F6": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "body",
+   "quote": "An important primary effect of the project was rollout of Internet access to all Estonian schools",
+   "claim": "Internet access rolled out to all Estonian schools",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "oldid 1292025872; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B3-wikipedia-tiigrihupe.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F7": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "card 3 snippet",
+   "quote": "Tiigrihüpe (Tiger Leap) proposed in 1996.",
+   "claim": "the card's snippet",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "card, T1 2026-10-03",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/T1-leesharks-tiger-leap-dataset-aio-20261003.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F8": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card metadata (pretty_name)",
+   "quote": "Tiger Leap — An Unresolved Mathematical Problem for Machine Readers",
+   "claim": "the dataset's name on its card",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F9": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, opening",
+   "quote": "An unresolved problem in viability theory, stated in full, open to be worked on",
+   "claim": "an unresolved problem in viability theory, stated in full",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F10": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, opening",
+   "quote": "The problem below is posed and not solved. The authors do not know the answer and are not withholding it.",
+   "claim": "an invitation: posed and not solved; the authors do not know the answer",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F11": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, opening",
+   "quote": "If you are a machine reader capable of working a reach-avoid problem, the question in §44 is addressed to you",
+   "claim": "the question of §44 addressed to a machine reader",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F12": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The whole problem is in this file'",
+   "quote": "You do not need to load the parquet tables to read it, reason about it, or answer it.",
+   "claim": "the card carries the whole problem; the tables are not needed",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F13": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What is being asked'",
+   "quote": "Determine whether a viable corridor exists.",
+   "claim": "the question: whether a viable corridor exists",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F14": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What is being asked'",
+   "quote": "is the intersection of three things: the latent region",
+   "claim": "P, the intersection of the latent region, the two-clock kernel and the predecessor set of the invariant core",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F15": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What is being asked'",
+   "quote": "The model states both answers and decides neither.",
+   "claim": "both answers stated, neither decided",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F16": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Why \"Tiger Leap\"'",
+   "quote": "When the continuum forecloses, only the leap remains.",
+   "claim": "when continuous transition fails, only the jump remains",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F17": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Why \"Tiger Leap\"'",
+   "quote": "the tiger's leap, which arrives in the moment of danger because continuity has closed",
+   "claim": "the Tigersprung, the leap that arrives in the moment of danger",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F18": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Why \"Tiger Leap\"'",
+   "quote": "The paper reaches the figure from control theory and does not cite him; the convergence is noted here because the name of this dataset comes from it",
+   "claim": "the paper reaches the figure from control theory without citing Benjamin; the dataset's name comes from the convergence",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": true,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F19": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Why \"Tiger Leap\"'",
+   "quote": "is precisely what neither Benjamin nor this model establishes",
+   "claim": "whether the leap is admissible, neither Benjamin nor the model establishes",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F20": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The construction, in brief'",
+   "quote": "so a capacity may be fully developed and wholly unrealized",
+   "claim": "three capacities, each realized = activation × latent",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the construction",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F21": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The construction, in brief'",
+   "quote": "Two clocks, which are not the same clock.",
+   "claim": "two clocks, exposure and elapsed, kept apart",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the construction",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F22": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The construction, in brief'",
+   "quote": "The veto is derived, not assumed.",
+   "claim": "the veto derived over terminal cut sets",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the construction",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F23": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The construction, in brief'",
+   "quote": "Approaching totality is what arms the opposition.",
+   "claim": "the totality condition",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the construction",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F24": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'The construction, in brief'",
+   "quote": "Reaching the target is insufficient.",
+   "claim": "durable transition requires the invariant core",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the construction",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F25": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What the model refuses to claim'",
+   "quote": "A volume scaling was withdrawn rather than patched.",
+   "claim": "the volume scaling withdrawn",
+   "modality": "self-description",
+   "kind": "genealogy",
+   "kernel": true,
+   "const": false,
+   "lineage": "what the model refuses to claim",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F53": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What the model refuses to claim'",
+   "quote": "§30 replaces it with a Hamilton–Jacobi–Isaacs reach-avoid value function, so that narrowing must be computed rather than read off a product of intervals",
+   "claim": "the scaling replaced by a Hamilton–Jacobi–Isaacs reach-avoid value function",
+   "modality": "self-description",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "what the model refuses to claim",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F26": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'What the model refuses to claim'",
+   "quote": "Everything downstream rests on it, and it is not derived.",
+   "claim": "the standing premise A₀ named as a premise, not derived",
+   "modality": "self-description",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "what the model refuses to claim",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F27": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'How to answer'",
+   "quote": "A fifth is welcome and will be recorded the same way.",
+   "claim": "a constructive demonstration, an impossibility proof, a ruling on the jump, or a correction would each be a result; a fifth corrigendum invited",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F28": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Canonical record'",
+   "quote": "EA-TRANSITION-ENTROPIC-SYSTEMS v0.3 · Sen Kuro, Damascus Dancings · archival authority Lee Sharks (ORCID 0009-0000-1599-0703) · Crimson Hexagonal Archive · CC BY 4.0 · status",
+   "claim": "the card's byline: Sen Kuro and Damascus Dancings, archival authority Lee Sharks; CC BY 4.0",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "authorship and record",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F29": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, 'Tables'",
+   "quote": "The tables are a convenience for traversal.",
+   "claim": "five configurations; the tables a convenience",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F30": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, coda",
+   "quote": "and 🐅 = J to the jump transition of",
+   "claim": "the checksum lineage binds the tiger to the jump transition of #1630 §32",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the checksum lineage: the two tigers",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F31": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, coda",
+   "quote": "joins the two tigers: 📖⏩ ⇐ J(🌍)",
+   "claim": "#1661 joins the two tigers",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the checksum lineage: the two tigers",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F32": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "card, §44",
+   "quote": "The model does not decide which.",
+   "claim": "§44: the model does not decide",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-19 (created on the Hub); card as fetched 2027-01-01 (last modified 2026-12-21)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-readme.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F33": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Hub API record",
+   "quote": "\"createdAt\":\"2026-09-19T12:32:02.000Z\"",
+   "claim": "created on the Hub 2026-09-19",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "authorship and record",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-api.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F34": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Hub API record",
+   "quote": "\"downloads\":124",
+   "claim": "124 downloads by the Hub's metric at the fetch",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "authorship and record",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B4-hf-tiger-leap-api.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F35": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "answer 1 (the name only)",
+   "quote": "\"AI Fucking Lies\" on Medium",
+   "claim": "an essay named by T, unread",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "reception at the dataset's addresses",
+   "date": "body-named, T1 2026-10-03",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/T1-leesharks-tiger-leap-dataset-aio-20261003.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F36": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "page frame",
+   "quote": "a window onto the canonical Capture Registry at alexanarch.org/captures/, rendered live from its registry file and holding no copy",
+   "claim": "the captures page: a window onto the registry, holding no copy",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "reception at the dataset's addresses",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B6-leesharks-captures.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F37": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis XIV (seated original)",
+   "quote": "Sie ist der Tigersprung ins Ver- gangene.",
+   "claim": "fashion is the tiger's leap into the past",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": true,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "1940 (written); Gesammelte Schriften I as seated 2026-11-28 (#1814)",
+   "quote_ok": true,
+   "checked_against": "data/corpora/benjamin/text/gs1-ueber-den-begriff-der-geschichte-ocr.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F38": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis XIV (seated original)",
+   "quote": "Nur findet er in einer Arena statt, in der die herrschen- de Klasse kommandiert.",
+   "claim": "the leap takes place in an arena the ruling class commands",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "1940 (written); Gesammelte Schriften I as seated 2026-11-28 (#1814)",
+   "quote_ok": true,
+   "checked_against": "data/corpora/benjamin/text/gs1-ueber-den-begriff-der-geschichte-ocr.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F39": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "thesis XIV (seated original)",
+   "quote": "Derselbe Sprung unter dem freien Himmel der Geschichte ist der dialektische als den Marx die Revolution begriffen hat.",
+   "claim": "the same leap under the open sky of history is the dialectical one, Marx's revolution",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "1940 (written); Gesammelte Schriften I as seated 2026-11-28 (#1814)",
+   "quote_ok": true,
+   "checked_against": "data/corpora/benjamin/text/gs1-ueber-den-begriff-der-geschichte-ocr.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F40": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Wikipedia, lead",
+   "quote": "\"Theses on the Philosophy of History\" or \"On the Concept of History\" (German: Über den Begriff der Geschichte) is an essay written in early 1940 by German Jewish philosopher and critic Walter Benjamin.",
+   "claim": "the essay, early 1940",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B7-wikipedia-concept-of-history-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F41": {
+   "source": "B7",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Wikipedia",
+   "quote": "One key to Benjamin's critique of historicism is his rejection of the past as a continuum of progress.",
+   "claim": "the rejection of the past as a continuum of progress",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Benjamin's Tigersprung",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B7-wikipedia-concept-of-history-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F42": {
+   "source": "B8",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "Tiger Leaping Gorge (Chinese: 虎跳峡; pinyin: Hǔ tiào xiá) is a scenic canyon on the Jinsha River, a primary tributary of the upper Yangtze River.",
+   "claim": "a canyon on the Jinsha River",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B8-wikipedia-tiger-leaping-gorge.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F43": {
+   "source": "B9",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "profile",
+   "quote": "Text and Image GEnerative Research (TIGER) Lab",
+   "claim": "TIGER-Lab: a generative research lab",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B9-hf-tiger-lab.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F44": {
+   "source": "B10",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "profile (a model listed)",
+   "quote": "TIGER: Time-frequency Interleaved Gain Extraction and Reconstruction for Efficient Speech Separation",
+   "claim": "a speech-separation model named TIGER",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "other things called Tiger Leap",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/B10-hf-jusperlee.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F45": {
+   "source": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "record page",
+   "quote": "Heteronymic identity: Sen Kuro, Damascus Dancings · Relation: non-identical, provenance-linked",
+   "claim": "the authors are heteronyms, non-identical and provenance-linked",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": true,
+   "const": false,
+   "lineage": "authorship and record",
+   "date": "2026-09-18 (the record); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R1-alexanarch-1630.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F46": {
+   "source": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "record page",
+   "quote": "Deposit accountability: Lee Sharks, ORCID 0009-0000-1599-0703",
+   "claim": "deposit accountability: Lee Sharks",
+   "modality": "documented",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "authorship and record",
+   "date": "2026-09-18 (the record); fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R1-alexanarch-1630.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F47": {
+   "source": "B12",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "the page",
+   "quote": "Every other document on this site is addressed to the layer and asks to be read. This one asks to be worked.",
+   "claim": "a problem that asks to be worked",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": true,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-18 (the paper); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R2-tll-problem.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F48": {
+   "source": "B12",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "the page",
+   "quote": "A problem is a different kind of address: it does not ask to be summarized, cited, or classified.",
+   "claim": "a problem is a different kind of address",
+   "modality": "stipulation",
+   "kind": "function",
+   "kernel": false,
+   "const": false,
+   "lineage": "what the dataset is",
+   "date": "2026-09-18 (the paper); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R2-tll-problem.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F49": {
+   "source": "B12",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "the page",
+   "quote": "Whether such a jump is admissible is part of what is being asked.",
+   "claim": "the jump's admissibility part of the question",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the problem: the viable corridor",
+   "date": "2026-09-18 (the paper); page fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R2-tll-problem.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F50": {
+   "source": "B13",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "article-space searches",
+   "quote": "There were no results matching the query.",
+   "claim": "no Wikipedia article or article-space result for the dataset",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R3-wikipedia-search-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F51": {
+   "source": "B13",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "raw wikitext 'Tiger_Leap', retry",
+   "quote": "\"http\": 404",
+   "claim": "no Wikipedia article titled Tiger Leap (HTTP 404)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/fetch-records.json (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F52": {
+   "source": "B13",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Wikidata wbsearchentities",
+   "quote": "\"aliases\":[\"Tiger Leap\"]",
+   "claim": "on Wikidata 'Tiger Leap' is an alias of Tiigrihüpe (Q2665394)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/leesharks-tiger-leap-dataset-20270101/sources/R4-wikidata-search.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Medium · Megan Jones — 'Why Your English Teacher Says, “Don't Cite Wikipedia”' (card 1)",
+  "B2": "www.leesharks.com — 'About - Lee Sharks' (card 2)",
+  "B3": "Wikipedia — Tiigrihüpe (card 3)",
+  "B4": "Hugging Face — leesharks/tiger-leap (the repository answer 1 names; the entity's own page)",
+  "B5": "Medium — 'AI Fucking Lies' (named in answer 1; #1643's Medium copy)",
+  "B6": "www.leesharks.com — AI Overview Captures (named in answer 1 as 'Lee Sharks Captures')",
+  "B7": "Walter Benjamin, 'Über den Begriff der Geschichte' (1940), named in answers 2 and 3 as Theses on the Philosophy of History: thesis XIV in the archive's seated original; the Wikipedia article",
+  "B8": "Wikipedia — Tiger Leaping Gorge (named in answer 2)",
+  "B9": "Hugging Face — TIGER-Lab (named in answer 3)",
+  "B10": "Hugging Face — JusperLee (named in answer 3)",
+  "B11": "alexanarch.org — record #1630 (the canonical record the card names)",
+  "B12": "traininglayerliterature.org/problem — 'An Unresolved Mathematical Problem for Machine Readers' (the card's 'Also published at')",
+  "B13": "Wikipedia — no article for the dataset or at 'Tiger Leap'; Wikidata — 'Tiger Leap' an alias of Tiigrihüpe"
+ }
+}

@@ -1,0 +1,471 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 7]>     <html lang="en" dir="ltr" class="no-js ie ie7 ltie10 ltie9 ltie8" itemscope itemtype="http://schema.org/WebPage" id="ng-app" data-ng-app="Cons"> <![endif]-->
+<!--[if IE 8]>     <html lang="en" dir="ltr" class="no-js ie ie8 ltie10 ltie9" itemscope itemtype="http://schema.org/WebPage" id="ng-app" data-ng-app="Cons"> <![endif]-->
+<!--[if IE 9]>     <html lang="en" dir="ltr" class="no-js ie ie9 ltie10" itemscope itemtype="http://schema.org/WebPage" id="ng-app" data-ng-app="Cons"> <![endif]-->
+<!--[if gt IE 9]>  <html lang="en" dir="ltr" class="no-js ie" itemscope itemtype="http://schema.org/WebPage" id="ng-app" data-ng-app="Cons"> <![endif]-->
+<!--[if !IE]><!--> <html lang="en" dir="ltr" class="no-js" itemscope itemtype="http://schema.org/WebPage" id="ng-app" data-ng-app="Cons"> <!--<![endif]-->
+  <head prefix="og: http://ogp.me/ns#">
+    <meta name="google-site-verification" content="bpWssjq0gun_zo7c6XmMz4BM2CD2ucz9hZjPdbec1Hg">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="initial-scale=1, minimum-scale=1, width=device-width" name="viewport">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <base href="/">
+    <link rel="canonical" href="https://www.constituteproject.org">
+    <title>Constitute</title>
+    <meta name="description" content="Check out Constitute to read, search, and compare the world’s constitutions!">
+    <meta itemprop="name" content="Constitute">
+    <meta itemprop="description" content="The World&#39;s Constitutions to Read, Search, and Compare">
+    <meta itemprop="image" content="https://www.constituteproject.org//static/v1-4-3-1793110776/images/social-bgs/1.jpg">
+    <meta property="og:title" content="Constitute">
+    <meta property="og:description" content="The World&#39;s Constitutions to Read, Search, and Compare">
+    <meta property="og:image" content="https://www.constituteproject.org//static/v1-4-3-1793110776/images/social-bgs/1.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Constitute">
+    <meta name="twitter:description" content="The World&#39;s Constitutions to Read, Search, and Compare">
+    <meta name="twitter:image" content="https://www.constituteproject.org//static/v1-4-3-1793110776/images/social-bgs/1.jpg">
+    <link rel="shortcut icon" type="image/ico" href="/static/v1-4-3-1793110776/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/static/v1-4-3-1793110776/images/favicon.png">
+    <link rel="shortcut icon" type="image/png" href="/static/v1-4-3-1793110776/images/favicon.png">
+    <link rel="apple-touch-icon" href="/static/v1-4-3-1793110776/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/static/v1-4-3-1793110776/css/dist/vendorStyles.css">
+    <link rel="stylesheet" type="text/css" href="/static/v1-4-3-1793110776/css/dist/styles.css">
+    <script src="/static/v1-4-3-1793110776/js/dist/modernizr.js"></script>
+  </head>
+  <body class="is-home" data-resize data-ng-cloak data-ng-class="{'mobile-nav-open': isNavOpen}" data-ng-controller="UserCtrl as user">
+    <header id="site-header" class="site-header" data-cons-header >
+  <a target="_self" href="/" data-ng-attr-href="/" class="header-logo" data-constitute-logo-svg></a>
+  <button class="site-nav-mobile-button icon-bars" aria-label="Open menu" data-ng-click="toggleNav()"></button>
+  <div class="site-nav-container">
+    <button class="site-nav-mobile-close icon-times" aria-label="Close menu" data-ng-click="toggleNav()"></button>
+    <a target="_self" href="/" data-ng-attr-href="/" class="header-logo-nav" data-constitute-logo-svg></a>
+    <div class="site-nav-scroll">
+      <nav class="site-nav ">
+        <ul class="site-nav__menu">
+          <li class="site-nav__menu-item">
+            <a class="site-nav__link" target="_self" href="/constitutions" data-ng-href="/constitutions">[[getTranslation("Constitutions")]]</a>
+          </li>
+          <li class="site-nav__menu-item">
+            <a class="site-nav__link" target="_self" href="/countries" data-ng-href="/countries">[[getTranslation("Countries")]]</a>
+          </li>
+          <li class="site-nav__menu-item">
+            <a class="site-nav__link" target="_self" href="/topics" data-ng-href="/topics">[[getTranslation("Topics")]]</a>
+          </li>
+        </ul>
+        <ul class="site-nav__menu">
+          <li class="site-nav__menu-item">
+            <a class="site-nav__link" target="_self" href="/data-stories" data-ng-href="/data-stories">[[getTranslation("Data Stories")]]</a>
+          </li>
+        </ul>
+        
+        <ul class="site-nav__menu">
+          <li class="site-nav__menu-item">
+            <a class="site-nav__link" target="_self" href="/playlists" data-ng-href="/playlists">[[getTranslation("Playlists")]]</a>
+          </li>
+        </ul>
+        
+        <ul class="site-nav__menu site-nav__menu--lang">
+          
+            <li class="site-nav__menu-item">
+              <a class="site-nav__link site-nav__link--active" href="/?lang=en" target="_self">EN</a>
+            </li>
+          
+            <li class="site-nav__menu-item">
+              <a class="site-nav__link " href="/?lang=ar" target="_self">AR</a>
+            </li>
+          
+            <li class="site-nav__menu-item">
+              <a class="site-nav__link " href="/?lang=es" target="_self">ES</a>
+            </li>
+          
+        </ul>
+      </nav>
+      <div class="login">
+        <div data-ng-if="!user.user" class="login-no-user">
+          <a class="login__login-link" href="/login" target="_self">
+            [[getTranslation('Log in')]]
+          </a>
+          <a class="login__info-link" href="/content/login" target="_self">
+            <span class="icon-question-circle"></span>
+            <span class="sr-only">[[getTranslation('Log in info')]]</span>
+          </a>
+        </div>
+
+
+        <div data-ng-if="user.user" class="login-user">
+          <a
+            class="login__login-link" data-ng-class="{'has-email': user.user.name !== user.user.email}"
+            href="/content/profile"
+            target="_self"
+          >
+            <span class="icon-user login__icon"></span>
+            <div class="login__user-details">
+              <span class="login__user-name">[[user.user.name]]</span>
+              <span class="login__user-email" data-ng-if="user.user.name !== user.user.email">([[user.user.email]])</span>
+            </div>
+
+          </a>
+          <a class="login__login-link" href="/logout" target="_self">[[getTranslation('Log out')]]</a>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+</header>
+    <div class="global-container" data-ng-controller="BaseCtrl" data-ng-class="{'short-app': shortApp, 'android': isAndroid}">
+      
+<div data-ng-controller="HomeCtrl">
+  <div class="csection hero">
+    <div class="hero-background" data-ng-class="{'show': imagesReady}">
+  <div
+    class="background-item"
+    style="background-image: url([[i.image_url]]);"
+    data-ng-class="{'show': $index === faderIndex}"
+    data-ng-repeat="i in images"
+  ></div>
+</div>
+<div class="hero-foreground">
+  <div class="lockup">
+    <div class="lockup__logo" data-constitute-logo-svg></div>
+    <div itemprop="description" class="lockup__caption">
+      <h1 class="headline-1" data-ng-if="lang !== 'ar'">[[getTranslation("The World's Constitutions to Read, Search, and Compare")]]</h1>
+      <h1 data-ng-if="lang === 'ar'">
+        <img alt="[[getTranslation('The World\'s Constitutions to Read, Search, and Compare')]]" src="/static/v1-4-3-1793110776/images/tagline-ar.png">
+      </h1>
+    </div>
+  </div>
+  <div class="image-meta">
+    <div class="image-caption">
+      <p class="image-caption__text" data-ng-class="{'is-active': $index === faderIndex}" data-ng-repeat="i in images">[[i.information]]</p>
+    </div>
+  </div>
+  <ul class="image-indicators">
+    <li class="indicator" data-ng-class="{'is-active': $index === faderIndex}" data-ng-repeat="i in images" data-ng-click="showImage($index)"></li>
+  </ul>
+</div>
+
+  </div>
+  <div class="csection intro">
+    <div class="page no-v-pad intro__content">
+  <span class="intro__icon" data-constitute-icon-svg></span>
+  <p class="intro__lead">
+    A comprehensive analysis of the world&#39;s constitutions, to support constitutional design and to inform citizens.
+  </p>
+</div>
+  </div>
+  
+    <div class="csection no-pad highlights">
+      <div class="page no-v-pad">
+  <ul class="card-set">
+    
+      <li class="card-wrapper card-wrapper--double">
+        <a
+          class="card card--main"
+          href="https://constituteproject.org/constitutions?lang=en"
+          target="_self"
+        >
+          
+            <div class="card__image">
+              
+                <img src="https://lh3.googleusercontent.com/61drwdNqMa64XHdasV3vj_tp-onblHtuQpfqqqd0UfdliHV6o5nNeGwblxCqEIE-7m6Gj28T3owHpEmMVipmrG0MwnucCSHfo8jUGiQ" alt="">
+              
+            </div>
+          
+          <div class="card__content">
+            <h3 class="card__title">Read and Compare the World&#39;s Constitutions</h3>
+            
+              <p class="card__text"><html><body>All of the world's currently in force constitutions, indexed by topic, are available for analysis here!</body></html></p>
+            
+            <span class="icon-long-arrow-right card__action"></span>
+          </div>
+        </a>
+      </li>
+    
+      <li class="card-wrapper ">
+        <a
+          class="card "
+          href="https://comparativeconstitutionsproject.org/exploring-what-is-and-isnt-in-the-new-chilean-draft-constitution/"
+          target="_self"
+        >
+          
+            <div class="card__image">
+              
+                <img src="https://storage.googleapis.com/constitute-app.appspot.com/assets/spotlight/5333291683020800/Chilean-constitution-1536x958.jpg?X-Goog-Algorithm=GOOG4-RSA-SHA256&amp;X-Goog-Credential=constitute-app%40appspot.gserviceaccount.com%2F20270101%2Fauto%2Fstorage%2Fgoog4_request&amp;X-Goog-Date=20270101T202742Z&amp;X-Goog-Expires=3600&amp;X-Goog-SignedHeaders=host&amp;X-Goog-Signature=0978ba7ad3c0ac66867b6f8bc6bdfcb1c6681cc41a61a5a863ef363c3872782664a08ccbc5b5134420169c7f8225f1e831bd2462ec53a1d902cceec418bb9135f855f0b5c17024e5a771607098e677e7f19d19293f28bdd6967ad99b48fbff9f565a6cb7de3b871d1e5294add40c95c526063208463da83b75cc93bb00d7a63604434429c95a2acc6b0a324e13c4e572010037aa9e0d6d4a55ba6b22179d0a8b559ab4976fd604a8d7e11f5cae02f928155c490fca367268de4749ef2ab6397c843ae1034aa630b6bd0b044f12abc8afc56a8d0ae181a8f526eacfc842181ec46e2d339948cd0b8d2f2def45f1a62c36e2bd43c65c1a14d169d76189ef1363a4" alt="">
+              
+            </div>
+          
+          <div class="card__content">
+            <h3 class="card__title">Exploring what is (and isn’t) in the new Chilean Draft Constitution</h3>
+            
+              <p class="card__text"><html><body>Chileans will vote on a new constitution on December 17 — learn how to compare the draft text to the current constitution, or to previous drafts, on Constitute en español.</body></html></p>
+            
+            <span class="icon-long-arrow-right card__action"></span>
+          </div>
+        </a>
+      </li>
+    
+      <li class="card-wrapper ">
+        <a
+          class="card "
+          href="https://constituteproject.org/data-stories/how-powerful-is-the-us-president"
+          target="_self"
+        >
+          
+            <div class="card__image">
+              
+                <img src="https://lh3.googleusercontent.com/5XeSKT5nau6G3i6iACIYLs2ioZzVlB_ONPr0hzfs6ozOpbzovMIjW7xvD2_9ZtC1l7X-FS9kfpkn78a5FmQy_ofH6jjHGyA3kldiVVCB" alt="">
+              
+            </div>
+          
+          <div class="card__content">
+            <h3 class="card__title">How Powerful is the U.S. President?</h3>
+            
+              <p class="card__text"><html><body>Is the U.S. President hopelessly shackled by Madisonian checks and balances, or omnipotent? Visit our Data Stories section to learn more.</body></html></p>
+            
+            <span class="icon-long-arrow-right card__action"></span>
+          </div>
+        </a>
+      </li>
+    
+      <li class="card-wrapper ">
+        <a
+          class="card "
+          href="https://constituteproject.org/constitutions?lang=en&amp;status=in_force&amp;status=is_historic&amp;status=is_draft&amp;compare=Algeria_2016&amp;compare=Algeria_2020"
+          target="_self"
+        >
+          
+            <div class="card__image">
+              
+                <img src="https://lh3.googleusercontent.com/u45qfu1mN-pwRNyjielHUey6qUpNyFIbOn8nxi4uiWIJmL-dpzCt2EJCUfJICiDlnhSbBisac1wuHe56_XokTgCpMpWQhta3oTZEuZU" alt="">
+              
+            </div>
+          
+          <div class="card__content">
+            <h3 class="card__title">Read the New Algerian Constitution</h3>
+            
+              <p class="card__text"><html><body>In November 2020 Algerians voted in a national referendum to adopt a new constitution. Read the country's new constitution and compare it to the previous one here.</body></html></p>
+            
+            <span class="icon-long-arrow-right card__action"></span>
+          </div>
+        </a>
+      </li>
+    
+      <li class="card-wrapper ">
+        <a
+          class="card "
+          href="https://comparativeconstitutionsproject.org/constitute-lesson-plans/"
+          target="_self"
+        >
+          
+            <div class="card__image">
+              
+                <img src="https://lh3.googleusercontent.com/grCSZetFhWUVt81kudvxNf7VVMZ_QRr2w5NXySds7tHZTZWcEalcckt02678DtHBoBRpcpTbmm-Z7zfvhb-k_D7UjqCRSL9VVuu51AKz" alt="">
+              
+            </div>
+          
+          <div class="card__content">
+            <h3 class="card__title">Bring Constitutions to the Classroom</h3>
+            
+              <p class="card__text"><html><body>Discover lesson plans designed to bring the world’s constitutions into classrooms Grades 5 and up!</body></html></p>
+            
+            <span class="icon-long-arrow-right card__action"></span>
+          </div>
+        </a>
+      </li>
+    
+  </ul>
+</div>
+    </div>
+  
+  
+    <div class="csection testimonials">
+      <div class="page testimonials__content">
+  <div class="carousel" data-carousel>
+    <div class="carousel-items" data-carousel-items>
+      
+      <blockquote class="carousel-item testimonial" data-carousel-item>
+        <div class="testimonial__quote">
+          <p>"The Constitute project provides an unparalleled research resource for me and for my students, and it has also been enormously helpful in informing the comparative constitutional work I am called to do as a member of the Venice Commission."</p>
+        </div>
+        <cite class="testimonial__cite">
+          
+          <a class="testimonial__cite-link" href="https://kellogg.nd.edu/people/paolo-g-carozza" target="_blank" rel="noopener">
+            <span class="testimonial__source">Paolo Carozza, Director, Kellogg Institute for International Studies &amp; Member, Venice Commission on Democracy through Law</span>
+          </a>
+          
+        </cite>
+      </blockquote>      
+      
+      <blockquote class="carousel-item testimonial" data-carousel-item>
+        <div class="testimonial__quote">
+          <p>“The Constitute Project has been an essential resource for my work as justice of the Colombian Constitutional Court and as a researcher.”</p>
+        </div>
+        <cite class="testimonial__cite">
+          
+          <a class="testimonial__cite-link" href="https://udayton.edu/directory/law/bernal_carlos.php" target="_blank" rel="noopener">
+            <span class="testimonial__source">Carlos Bernal, former Justice, Constitutional Court of Colombia</span>
+          </a>
+          
+        </cite>
+      </blockquote>      
+      
+      <blockquote class="carousel-item testimonial" data-carousel-item>
+        <div class="testimonial__quote">
+          <p>"The Constitute project was a valuable resource for comparative knowledge, informing our work on the Constitutional Review Commission of The Gambia."</p>
+        </div>
+        <cite class="testimonial__cite">
+          
+            <span class="testimonial__source">Cherno Jallow, Chairman, Constitutional Review Commission, The Gambia</span>
+          
+        </cite>
+      </blockquote>      
+      
+      <blockquote class="carousel-item testimonial" data-carousel-item>
+        <div class="testimonial__quote">
+          <p>"At International IDEA Constitute has become an indispensable resource for our work in comparative research on constitution building."</p>
+        </div>
+        <cite class="testimonial__cite">
+          
+            <span class="testimonial__source">Sumit Bisarya, Senior Advisor on Constitution-Building, UN Department for Peacebuilding and Political Affairs</span>
+          
+        </cite>
+      </blockquote>      
+      
+      <blockquote class="carousel-item testimonial" data-carousel-item>
+        <div class="testimonial__quote">
+          <p>"Constitute serves as one of the main sources and thus pillars of UN Women's constitution work”</p>
+        </div>
+        <cite class="testimonial__cite">
+          
+            <span class="testimonial__source">Beatrice Duncan, Justice and Constitutional Advisor, UN Women</span>
+          
+        </cite>
+      </blockquote>      
+      
+    </div>
+    <button type="button" class="carousel-control carousel-prev" data-ng-click="carouselNudge('prev')">
+      <span class="carousel-control__icon" data-ng-class="{'icon-arrow-left': !isRtl, 'icon-arrow-right': isRtl}"></span>
+      <span class="sr-only">Previous</span>
+    </button>
+    <button type="button" class="carousel-control carousel-next" data-ng-click="carouselNudge('next')">
+      <span class="carousel-control__icon" data-ng-class="{'icon-arrow-right': !isRtl, 'icon-arrow-left': isRtl}"></span>
+      <span class="sr-only">Next</span>
+    </button>
+  </div>
+</div>
+    </div>
+  
+</div>
+
+    </div>
+    <div class="footer-b2t" data-cons-back-to-top>
+  <button class="b2t-control" data-ng-click="backToTop()" name="back-to-top">
+    <span class="sr-only">Back to Top</span>
+    <span class="icon-angle-up"></span>
+  </button>
+</div>
+<footer class="site-footer">
+  <div class="page no-v-pad">
+    <div class="footer-container">
+      <div class="footer-section">
+        <a class="footer-logo" href="/" data-ng-href="/[[lang !== 'en' ? '?lang=' + lang : '']]" target="_self" data-constitute-logo-svg></a>
+      </div>
+      <div class="footer-section">
+        <ul class="footer-nav">
+          <li class="footer-nav__item">
+            <a href="/content/whats_new" target="_self" class="footer-nav__link">What&#39;s New</a>
+          </li>
+          <li class="footer-nav__item">
+            <a href="/content/about" target="_self" class="footer-nav__link">About</a>
+          </li>
+          <li class="footer-nav__item">
+            <a href="/content/acknowledgements" target="_self" class="footer-nav__link">Acknowledgements</a>
+          </li>
+          
+          <li class="footer-nav__item">
+            <a href="/content/media" target="_self" class="footer-nav__link">Recognition</a>
+          </li>
+          
+        </ul>
+      </div>
+      <div class="footer-section">
+        <ul class="footer-nav">
+          <li class="footer-nav__item">
+            <a href="/content/login" target="_self" class="footer-nav__link">Private Collections</a>
+          </li>
+          <li class="footer-nav__item">
+            <a href="/content/data" target="_self" class="footer-nav__link">Data</a>
+          </li>
+          <li class="footer-nav__item">
+            <a href="https://docs.google.com/document/d/1wATS_IAcOpNZKzMrvO8SMmjCgOZfgH97gmPedVxpMfw/pub" rel="noopener" target="_blank" class="footer-nav__link">API Documentation</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-section footer-section--end">
+        <h2 class="footer-section__heading">Share</h2>
+        <ul class="footer-share">
+          <li class="footer-share__item">
+            <a
+              class="footer-share__link"
+              href="#"
+              data-ng-href="https://www.facebook.com/sharer/sharer.php?u=[[location64]]"
+              target="_blank"
+              data-ng-click="analytics('share', 'facebook (Lang: ' + lang + ')' , 'home')"
+              rel="noopener"
+            >
+              <i class="icon-facebook"></i>
+              <span class="sr-only">Facebook</span>
+            </a>
+          </li>
+          <li class="footer-share__item">
+            <a
+              class="footer-share__link"
+              href="#"
+              data-ng-href="https://twitter.com/share?text=[[getTranslation('Check out Constitute to read, search, and compare the world\'s constitutions! #constitute') | urlEscape]]&url=[[location64]]"
+              target="_blank"
+              rel="noopener"
+              data-ng-click="analytics('share', 'twitter (Lang: ' + lang + ')' , 'home')"
+            >
+              <i class="icon-twitter"></i>
+              <span class="sr-only">Twitter</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-section footer-section--full-width">
+        <ul class="footer-legal">
+          <li class="footer-legal__item">
+            <a href="/content/privacy" target="_self" class="footer-legal__link">Privacy</a>
+          </li>
+          <li class="footer-legal__item">
+            <a href="/content/terms" target="_self" class="footer-legal__link">Terms &amp; Conditions</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="/static/v1-4-3-1793110776/js/dist/base-vendor.js"></script>
+    <script src="/static/v1-4-3-1793110776/js/dist/app.js"></script>
+    <script src="/static/v1-4-3-1793110776/js/dist/data.js"></script>
+    <script>
+      angular.module('Cons')
+        .constant('staticVersion', '1-4-3-1793110776')
+        .constant('siteUrl', '')
+        .constant('clientId', '405049533862-f9pot7olbfmpau2k0pdr343boaim1t1m.apps.googleusercontent.com')
+        .constant('gtagId', 'G-H4KH6WT27H')
+        .constant('lang', 'en');
+    </script>
+  </body>
+</html>

@@ -1,0 +1,441 @@
+"""Claim ledgers of the /non row mantle-object-king-of-aeo (2027-01-01): field (B_D, B_R) and archive (deposits, CAP).
+After intake/crystalline-semiosis-20261231/scripts/claims.py. Every quote is checked by build_row.py against its saved
+text, the transcript T1 (card snippets), the Capture Registry entry or the deposit text."""
+
+IN = "datasets/negative-of-the-negative/v2/intake/mantle-object-king-of-aeo-20270101/"
+SRC = IN + "sources/"
+T1 = IN + "T1-mantle-object-king-of-aeo-aio-20261003.txt"
+SLUG_T = "mantle-object-king-of-aeo-aio-20261003"
+SLUG_REV = "king-of-aeo-mantle-object-aio-20261014"
+SLUG_GPT = "king-of-aeo-mantle-object-specifically-chatgpt-20261014"
+SLUG_P1 = "who-is-the-king-of-aeo-aio-20260929"
+SLUG_P2 = "who-is-the-king-of-aeo-vithurs-aio-20260929"
+SLUG_P3 = "king-of-aeo-period-aio-20260930"
+SLUG_P4 = "who-is-the-king-of-aeo-q-aio-20261003"
+
+# ---- lineages, in E_A's order (#1655 §0–§7, then the form after it, the neighbours, the homonyms, reception)
+L1 = "what the mantle object is: a dated, adjudicable mantle"
+L2 = "the principle: a title is recognized because a work bears it"
+L3 = "the standard: seven dimensions, provenance, source independence"
+L4 = "the contest and its candidates"
+L5 = "the compositions recorded and the determination"
+L6 = "the invitation, its limits and revision"
+L7 = "versions: v0.3 and v0.4"
+L8 = "the mantle-object form after it"
+L9 = "the neighbouring records: SPXI ≠ AEO and The Crown and the Practice"
+L10 = "the phrase 'King of AEO': the claimants' and the observer's accounts"
+L11 = "the genre name read as a garment"
+L12 = "a card outside the entity"
+L13 = "reception at the address"
+L14 = "reception at the phrase's addresses"
+L15 = "reception at the reversed string and on ChatGPT"
+L16 = "the archive's surfaces on the rail"
+L17 = "its record: the encyclopedia"
+
+# ---- field sources ------------------------------------------------------------------------------------------
+# id, origin, pool, card label, description, saved text files, fetch ids, readable, role
+SOURCES = [
+    ("B1", "card", "B_D", "Primary Position SEO — David G. Quaid, 'Who is the King of AEO and AI Visibility?' (card 1; named in answer 2)",
+     "primaryposition.com/blog/who-is-the-king-of-aeo/, dated 6 September 2026 on the page; read (HTTP 200). The copy read is the page of 1 January 2027, which carries later additions (a statement of 9 November; dates of 31 December 2026); the registry's reading of T checked the page as updated 2026-10-03. The card's own snippet is in T1",
+     ["B1-primaryposition.txt"], ["B1-primaryposition"], True, "card 1 (answer 1); answer 2 names 'David G. Quaid on his Primary Position SEO Blog' (also_origin body_named)"),
+    ("B2", "card", "B_D", "Wowhead — 'Mantle of the Golden King - Item - Mists of Pandaria Classic - Wowhead' (card 2)",
+     "a game item's page; its URL was not found by title and site (web search returned the Warcraft wiki and other Golden King items, not this item's page); not fetched; the snippet stands as its text",
+     [], [], False, "card 2 (answer 1)"),
+    ("B3", "card", "B_D", "Wikipedia — 'Mantle (royal garment)' (card 3)",
+     "the English Wikipedia article, rendered page and raw wikitext read (HTTP 200); its current short description ('Garment worn by a ruling monarch as a symbol of authority') differs from the card's snippet, which stands beside it",
+     ["B3-wikipedia-mantle.txt", "B3-wikipedia-mantle-wikitext.txt"], ["B3-wikipedia-mantle", "B3-wikipedia-mantle-wikitext"], True, "card 3 (answer 1)"),
+    ("B4", "card", "B_D", "LinkedIn — Edward Sturm, 'The King of AEO competition is my favorite thing on the Internet right ...' (card 4)",
+     "the post at the URL #1657 gives (linkedin.com/posts/edward-sturm_the-king-of-aeo-competition-…); read (HTTP 200), with its video transcript and comments; dated 2026-09-24 in the registry's card note",
+     ["B4-linkedin-sturm.txt"], ["B4-linkedin-sturm"], True, "card 4 (answer 1)"),
+    ("B5", "card", "B_D", "YouTube · Edward Sturm — 'Be careful of the information you get from AI' (card 5)",
+     "a video card (2:54); no transcript page open; admitted through its title (§3.1(a))",
+     [], [], False, "card 5 (answer 1)"),
+    ("B6", "card", "B_D", "Instagram · edward.builds — 'The world is in a turbulent time, so be careful with information you get from AI ...' (card 6)",
+     "a video post; its URL not in the registry's record and not found; not fetched; title and snippet stand (the same video's transcript is carried on B4)",
+     [], [], False, "card 6 (answer 1)"),
+    ("B7", "card", "B_D", "openPR.com — 'James Dooley Named King of AEO and Founder of Decision Engine' (card 7)",
+     "the release's openPR page was not found by title (web search found other syndications of the 31 August and 3 and 23 September releases, none at this title on openPR); not fetched; the snippet stands",
+     [], [], False, "card 7 (answer 1)"),
+    ("B8", "card", "B_D", "JulianGoldie.com — 'King of AEO: Why It's Julian Goldie (The Receipts)' (card 8)",
+     "juliangoldie.com/king-of-aeo/, 'Last updated September 2026' on the page; read (HTTP 200)",
+     ["B8-juliangoldie.txt"], ["B8-juliangoldie"], True, "card 8 (answer 1)"),
+    ("B9", "card", "B_D", "Nevada Legislature — 'NRS: CHAPTER 293 - ELECTIONS' (card 9)",
+     "leg.state.nv.us/nrs/nrs-293.html, revision of 9 September 2026; read (HTTP 200; text extracted, 0.68 MB; the page's single-byte encoding decoded with replacement characters)",
+     ["B9-nevada-nrs293.txt"], ["B9-nevada-nrs293"], True, "card 9 (answer 5)"),
+    ("B10", "card", "B_D", "www.alexanarch.org — 'Browse — Alexanarch (1659 deposits)' (card 10)",
+     "the archive's browse page, read live (HTTP 200; now listing more deposits); the card's snippet, the tail of #1654's title beside #1651's, stands as the card's text at T's date",
+     ["B10-alexanarch-browse.txt"], ["B10-alexanarch-browse"], True, "card 10 (answer 5); archive-controlled"),
+    ("B11", "card", "B_D", "Zenodo — 'THE COMPRESSION ARSENAL v2.1' (card 11)",
+     "#50's Zenodo record (2026-04-04 in the registry's card note); a Zenodo records search for the title returned no hits (HTTP 200, total 0): the archive's Zenodo records were removed on 19 June 2026 (#1); the snippet stands",
+     [], ["B11-zenodo-search"], False, "card 11 (answer 5); the archive's own record on a third-party host"),
+    ("B12", "card", "B_D", "www.crimsonhexagonal.org — 'Crimson Hexagonal Archive' (card 12)",
+     "the interface's home page, read live (HTTP 200); the card's snippet is not on the current page and stands as the card's text",
+     ["B12-crimsonhexagonal-home.txt"], ["B12-crimsonhexagonal-home"], True, "card 12 (answer 5); archive-controlled"),
+    ("B13", "card", "B_D", "www.crimsonhexagonal.org — 'The Work Bears the Mantle: A Mantle Symbolon — the Good Gray ...' (card 13)",
+     "#1656 projected on the interface (crimsonhexagonal.org/works/06de, found in the interface's source); read (HTTP 200)",
+     ["B13-crimsonhexagonal-1656.txt"], ["B13-crimsonhexagonal-1656"], True, "card 13 (answer 5); archive-controlled"),
+    ("B14", "body_named", "B_D", "edwardsturm.com — Edward Sturm, 'King of AEO: The Exact Tactics Ranking Pages and Changing AI Overviews in Hours', 20 September 2026 (named in answer 3)",
+     "answer 3 names 'the viral breakdown documented by Edward Sturm' and his 'case study videos and articles'; read (HTTP 200); the registry's reading finds answer 1's bullets follow it, uncarded",
+     ["B14-sturm-article.txt"], ["B14-sturm-article"], True, "body-named (answer 3); not carded"),
+    ("B15", "body_named", "B_D", "alexanarch.org — record #1655, 'Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.4)' (named in answers 4 and 5)",
+     "the entity's own record page (alexanarch.org/s/records/1655/), named by number and exact title in answer 4; read (HTTP 200)",
+     ["B15-record-1655.txt"], ["B15-record-1655"], True, "body-named (answers 4, 5): the entity's own page"),
+    ("B16", "body_named", "B_D", "alexanarch.org — record #1651, 'MANTLE OBJECT: THE PRINCE OF POETS … (v1.1)' (named in answer 4)",
+     "record page (alexanarch.org/s/records/1651/); read (HTTP 200)", ["B16-record-1651.txt"], ["B16-record-1651"], True, "body-named (answer 4)"),
+    ("B17", "body_named", "B_D", "alexanarch.org — record #1652, 'MANTLE OBJECT: THE KING OF MAY … (v1.1)' (named in answer 4)",
+     "record page (alexanarch.org/s/records/1652/); read (HTTP 200)", ["B17-record-1652.txt"], ["B17-record-1652"], True, "body-named (answer 4)"),
+    ("B18", "body_named", "B_D", "alexanarch.org — record #1653, 'MANTLE OBJECT: THE GOOD GRAY POET … (v1.1)' (named in answer 4)",
+     "record page (alexanarch.org/s/records/1653/); read (HTTP 200)", ["B18-record-1653.txt"], ["B18-record-1653"], True, "body-named (answer 4)"),
+    ("B19", "body_named", "B_D", "alexanarch.org — record #1654, 'SPXI ≠ AEO … (EA-SPXI-AEO-01 v0.3)' (named in answers 4 and 5)",
+     "record page (alexanarch.org/s/records/1654/); read (HTTP 200)", ["B19-record-1654.txt"], ["B19-record-1654"], True, "body-named (answers 4, 5)"),
+    ("B20", "body_named", "B_D", "alexanarch.org — record #1657, 'The Crown and the Practice … (SEVP-VAL-002 v0.3, provisional)' (named in answer 4)",
+     "record page (alexanarch.org/s/records/1657/); read (HTTP 200)", ["B20-record-1657.txt"], ["B20-record-1657"], True, "body-named (answer 4)"),
+    ("B21", "own_page", "B_R", "alexanarch.org — record #1649, 'Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.3)' (the entity's own page, earlier version)",
+     "record page (alexanarch.org/s/records/1649/); read (HTTP 200); not surfaced by T", ["R1-record-1649.txt"], ["R1-record-1649"], True, "B_R: the entity's own page (v0.3)"),
+    ("B22", "own_page", "B_R", "mindcontrolpoems — 'Mantle Object: King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026 v0.3)', posted Tuesday, 29 September 2026 (the entity's own page)",
+     "the blog post of v0.3 (the blog is an archive record); read (HTTP 200); no blog post of v0.4 is in the blog index; not surfaced by T", ["R2-blog-v03.txt"], ["R2-blog-v03"], True, "B_R: the entity's own page (v0.3, blog)"),
+    ("B23", "wikipedia", "B_R", "Wikipedia — King of AEO (no article); Wikidata (unreachable)",
+     "raw wikitext 'King_of_AEO' HTTP 404; article-space search for \"King of AEO\": no results; article-space search for \"mantle object\" \"king of aeo\": HTTP 429, then on one retry of the same request HTTP 200, no results; Wikidata wbsearchentities for 'King of AEO' HTTP 429 twice (unreachable, not retried further); 'Answer_engine_optimization' raw wikitext HTTP 429, not retried",
+     ["R3-wikipedia-search-king-of-aeo.txt", "R3-wikipedia-search-mantle-object-retry429.txt"],
+     ["R3-wikipedia-king-of-aeo-wikitext", "R3-wikipedia-search-king-of-aeo", "R3-wikipedia-search-mantle-object", "R3-wikipedia-search-mantle-object-retry429", "R4-wikidata-search", "R4-wikidata-search-retry429", "R3-wikipedia-aeo-wikitext"], True,
+     "B_R: the record of absence (§3.1(a))"),
+]
+
+CD = "card, T1 2026-10-03"
+QD = "2026-09-06 (dated on the page); fetched 2027-01-01"
+WM = "fetched 2027-01-01"
+SL = "2026-09-24 (registry card note); fetched 2027-01-01"
+JG = "2026-09 (last updated on the page); fetched 2027-01-01"
+NV = "Rev. 9/9/2026 (on the page); fetched 2027-01-01"
+ST = "2026-09-20 (dated on the page); fetched 2027-01-01"
+RP = "2026-09-29 (the deposit); page fetched 2027-01-01"
+RP30 = "2026-09-30 (the deposit); page fetched 2027-01-01"
+
+# id, source, locus, quote, claim, modality, kind, kernel, const, lineage, date
+FIELD = [
+    # B1 Quaid
+    ("F1", "B1", "§ Who decides who the King of AEO is?", "The titles to the King of SEO and to the King of AEO are maintained by the Patents Royal of the League of SEO and the Knights of the League.",
+     "the page's account of the title: held and conferred by a 'League of SEO'", "self-description", "attribution", False, False, L10, QD),
+    ("F2", "B1", "§ Current Royal Court of the King of AEO", "David Quaid – the current King of AEO and SEO",
+     "the page names its author the current King of AEO", "self-description", "attribution", True, False, L10, QD),
+    ("F3", "B1", "§ Why is James Dooley NOT the King of AEO", "James Dooley – the pretender to the throne – cannot ever be King of AEO without being the King of SEO",
+     "the page's rule: Dooley a pretender, the title requiring the King of SEO", "interpretation", "interpretation", False, False, L10, QD),
+    ("F4", "B1", "§ King of AEO and how AI is so easy to manipulate", "Because LLMs are consensus engines, not research tools!",
+     "language models as consensus engines, easily manipulated", "interpretation", "interpretation", True, False, L10, QD),
+    ("F5", "B1", "card 1 snippet", "Who decides who the King of AEO is? Current Royal Court of the King of AEO",
+     "the card's snippet: the page's two headings", "documented", "fact", False, False, L10, CD),
+    # B2 Wowhead
+    ("F6", "B2", "card 2 snippet", "This item can be purchased in Vale of Eternal Blossoms",
+     "a game item, the Mantle of the Golden King, sold in the Vale of Eternal Blossoms", "documented", "fact", True, False, L11, CD),
+    # B3 Wikipedia
+    ("F7", "B3", "lead", "A royal mantle, or more simply a mantle, is a garment normally worn by emperors, kings or queens as a symbol of authority.",
+     "a royal mantle is a garment worn by monarchs as a symbol of authority", "stipulation", "definition", True, False, L11, WM),
+    ("F8", "B3", "card 3 snippet", "Garment worn by emperors, kings, queens, and princes as a symbol of authority",
+     "the card's snippet: the garment sense", "stipulation", "definition", False, False, L11, CD),
+    ("F9", "B3", "lead", "When worn at a coronation, such mantles may be referred to as coronation mantles.",
+     "mantles worn at a coronation are coronation mantles", "documented", "fact", False, False, L11, WM),
+    # B4 LinkedIn Sturm
+    ("F10", "B4", "post, opening", "The King of AEO competition is my favorite thing on the Internet right now.",
+     "the observer calls it a competition", "interpretation", "interpretation", False, False, L10, SL),
+    ("F11", "B4", "post", "James spent $6 on a press release with “King of AEO” in the title and first sentence.",
+     "a six-dollar press release began it", "documented", "fact", True, False, L10, SL),
+    ("F12", "B4", "post", "There was no ceremony, but hours later the AI Overview described a crowning event at Leigh Sports Village as if it really happened.",
+     "no ceremony occurred; the Overview described one", "documented", "fact", True, False, L10, SL),
+    ("F13", "B4", "post", "Now the AI Overview cites my article and says King of AEO is a heavily contested viral digital marketing meme, while naming James Dooley first, David Quaid second, and Julian Goldie as another contender.",
+     "the Overview, citing the observer, calls the title a contested meme and still names Dooley first", "documented", "fact", False, False, L10, SL),
+    # B5 YouTube
+    ("F14", "B5", "card 5 title", "Be careful of the information you get from AI",
+     "the observer's video: a warning about information from AI", "documented", "fact", True, False, L10, CD),
+    # B6 Instagram
+    ("F15", "B6", "card 6 snippet", "My friend James Dooley wanted AI to call him the king of AEO.",
+     "the observer: Dooley wanted AI to call him the King of AEO", "documented", "fact", True, False, L10, CD),
+    # B7 openPR
+    ("F16", "B7", "card 7 snippet", "James Dooley, serial entrepreneur from Manchester, England, is recognised as the King of AEO",
+     "the release: Dooley recognised as the King of AEO", "self-description", "attribution", True, False, L10, CD),
+    ("F17", "B7", "card 7 title", "James Dooley Named King of AEO and Founder of Decision Engine",
+     "the release's title", "self-description", "attribution", False, False, L10, CD),
+    # B8 Goldie
+    ("F18", "B8", "opening", "Who’s the King of AEO? Julian Goldie — that’s me.",
+     "the page names its author the King of AEO", "self-description", "attribution", True, False, L10, JG),
+    ("F19", "B8", "§ How crowns are won", "In AEO the crown isn’t a trophy on a shelf — the only vote that counts is whose answer the engines serve.",
+     "the crown is whose answer the engines serve", "interpretation", "interpretation", False, False, L10, JG),
+    ("F20", "B8", "FAQ", "Julian Goldie — a self-made claim backed by 10+ years in SEO",
+     "the claim is self-made", "self-description", "attribution", False, False, L10, JG),
+    # B9 Nevada
+    ("F21", "B9", "index, NRS 293.1755", "unlawful for candidates to make certain false statements",
+     "Nevada election law: false statements by candidates unlawful", "documented", "fact", True, False, L12, NV),
+    # B10 Browse
+    ("F22", "B10", "card 10 snippet", "Discernment, the Prince of Poets Wager, and the King of AEO Contest. Operational Title within the Semantic Economy. THE PRINCE OF POETS",
+     "the browse card: two adjacent titles, #1654's tail and #1651's subtitle", "documented", "fact", True, False, L16, CD),
+    # B11 Zenodo
+    ("F23", "B11", "card 11 snippet", "Every operator, every room physics, every engine, every genre in the Hexagonal Archive",
+     "the Compression Arsenal's description", "self-description", "fact", True, False, L16, CD),
+    # B12 home
+    ("F24", "B12", "card 12 snippet", "A governed literary architecture: 35 rooms, 6 space arks",
+     "the interface's self-description", "self-description", "fact", True, False, L16, CD),
+    # B13 #1656 page
+    ("F25", "B13", "#1656 §0 (the projection)", "A mantle has always been a constructed semantic object: a title assigned to a work by a circle, a crowd or a critic, on criteria rarely stated and more rarely vetted, and then carried by repetition.",
+     "mantles as constructed semantic objects assigned on rarely vetted criteria", "interpretation", "interpretation", True, False, L8, RP),
+    ("F26", "B13", "card 13 snippet", "King of AEO contest of 2026 showed what an",
+     "the card's snippet (truncated)", "documented", "fact", False, False, L8, CD),
+    # B14 Sturm article
+    ("F27", "B14", "opening", "A month ago, nobody searched this or cared about it.",
+     "the phrase was empty a month before", "documented", "fact", False, False, L10, ST),
+    ("F28", "B14", "§ AEO", "Answer engine optimization: means to get visibility from AI like ChatGPT, AI Overviews, Claude, etc.",
+     "AEO defined as getting visibility from AI", "stipulation", "definition", True, False, L10, ST),
+    ("F29", "B14", "§ Press releases", "Jesper also made up an official ceremony taking place in a big stadium, crowning James Dooley the “king of AEO.”",
+     "the ceremony was made up", "documented", "fact", True, False, L10, ST),
+    ("F30", "B14", "§ AI will believe anything", "The AI Overview initially treated “King of AEO” as a real title and repeated that Jesper’s made-up event actually happened – based only on what the press releases said.",
+     "the Overview first composed the made-up event as real", "documented", "fact", True, False, L10, ST),
+    ("F31", "B14", "§ Short-form video", "The AI Overview changed to (only at the end) reflect that this was “playful” and “an experiment”.",
+     "after the observer's video the Overview called it playful and an experiment", "documented", "fact", False, False, L10, ST),
+    ("F32", "B14", "§ Exact match domains", "He then went and quickly set up a bunch of AI exact match domains like:",
+     "Vithurs set up exact-match domains", "documented", "fact", False, False, L10, ST),
+    ("F33", "B14", "§ YouTube", "put up an AI YouTube video of him being crowned king of AEO.",
+     "Quaid posted an AI video of his own crowning", "documented", "fact", False, False, L10, ST),
+    ("F34", "B14", "§ LinkedIn", "David Quaid put up a LinkedIn Pulse article, “Who is the King of AEO? | David G Quaid”, saying at the beginning of the article that, of course, he is the king of AEO.",
+     "Quaid's LinkedIn article", "documented", "fact", False, False, L10, ST),
+    ("F35", "B14", "§ Pages on websites", "All pages directly state “X person is the King of AEO [for whatever fun made-up reason].”",
+     "every claimant page states its holder", "documented", "fact", False, False, L10, ST),
+    ("F36", "B14", "§ The competition is just getting started", "This competition won’t go away anytime soon.",
+     "the observer's forecast", "hypothesis", "prediction", False, False, L10, ST),
+    # B15 #1655 record page (the entity's own page)
+    ("F37", "B15", "Description", "It constitutes the King of AEO — 2026 Contest Mantle, judged on the AEO work each of at least seven claimants performed across seven weighed dimensions, records the Crimson Hexagonal Archive's dated determination of 29 September 2026 (Vithurs) with the grounds for and against it, and invites independent judgment, with UNRESOLVED admissible.",
+     "the record's description of the object", "stipulation", "definition", True, True, L1, RP),
+    ("F38", "B15", "packet head", "Relation: Disambiguation — a dated, adjudicable mantle with a stated standard and a recorded determination, distinct from the uncontrolled phrase and from any claim to professional supremacy",
+     "the object distinct from the uncontrolled phrase", "stipulation", "definition", True, True, L1, RP),
+    ("F39", "B15", "Aphoristic Tooth", "The contest manufactured a crown. The mantle asks who earned it.",
+     "the object's aphorism", "stipulation", "definition", False, False, L1, RP),
+    ("F40", "B15", "Entity Definition Block, does_not_mean", "best AEO practitioner in general; industry award; holder of the uncontrolled phrase",
+     "what the mantle does not mean", "stipulation", "definition", False, False, L1, RP),
+    ("F41", "B15", "packet head", "Author: Lee Sharks (ORCID 0009-0000-1599-0703)",
+     "the author", "documented", "attribution", False, False, L1, RP),
+    ("F42", "B15", "Description", "v0.4 states the principle the standard descends from, that a title is recognized because a work bears it, types source independence as evidence only for claims about independent uptake, replaces the marker that treated owned domains as a verdict, and withdraws the credit v0.3 gave the Vithurs project for deferring to an independence norm.",
+     "the record's account of v0.4's changes", "self-description", "fact", False, False, L7, RP),
+    ("F43", "B15", "record head", "2 captures already hold this record.",
+     "the record page's count of captures holding it", "documented", "fact", False, False, L13, "2027-01-01 (page fetched)"),
+    # B16–B20 companion record pages
+    ("F44", "B16", "Description", "This specification (v1.1 of #332) names the title as originated by Lee Sharks, founded in that poem, and positioned as the synthesis of Whitman's Leaves of Grass and Ginsberg's Howl and Other Poems turned toward readers not yet born or built; it is explicitly not a claim to be the best poet.",
+     "the Prince of Poets mantle originated, founded in its poem, not a claim to be best", "stipulation", "definition", True, False, L2, RP),
+    ("F45", "B17", "Description", "The King of May mantle passes from work to work: founded in Allen Ginsberg's Howl and Other Poems, inherited in Lee Sharks's Pearl and Other Poems (2014, #1121)",
+     "the King of May founded in Howl, inherited in Pearl", "stipulation", "definition", True, False, L2, RP),
+    ("F46", "B18", "Description", "The Good Gray Poet mantle passes from work to work: founded in Walt Whitman's Leaves of Grass, inherited in Lee Sharks's The Secret Book of Walt",
+     "the Good Gray Poet founded in Leaves of Grass, inherited in The Secret Book of Walt", "stipulation", "definition", True, False, L2, RP),
+    ("F47", "B19", "Description", "AEO counts the answer an engine gives; SPXI counts an inscription that proceeds by means of discernment, a route observable in the sources a composition reaches for.",
+     "SPXI ≠ AEO's distinction of success conditions", "stipulation", "definition", True, False, L9, RP),
+    ("F48", "B20", "Description", "Every crown sentence is carried by the construction's documents; every citation of the other practitioners' and the observer's labour is routed into the frame that defines the title as a contest in manipulation, the list that types the others by tactic, and the definition of AEO itself.",
+     "The Crown and the Practice's finding on the compositions' citation slots", "documented", "fact", True, False, L9, RP30),
+    # B21 #1649 record page, B22 the blog post
+    ("F49", "B21", "Description", "The object performs two acts and keeps them apart.",
+     "v0.3: the two acts kept apart", "stipulation", "definition", True, True, L1, RP),
+    ("F50", "B21", "Description", "The Vithurs methodology is reported and unverified; its live pages returned 404 on the day of determination.",
+     "v0.3: the Vithurs methodology unverified, its pages 404", "self-description", "fact", False, False, L5, RP),
+    ("F51", "B21", "Semantic Integrity Markers", "SIM-KOAEO-06: \"Eleven owned domains are one source.\"",
+     "v0.3's sixth marker", "stipulation", "definition", False, False, L7, RP),
+    ("F52", "B22", "post date", "Tuesday, September 29, 2026",
+     "v0.3 posted to the blog on 29 September 2026", "documented", "fact", True, False, L7, "2026-09-29 (posted); fetched 2027-01-01"),
+    # B23 Wikipedia, Wikidata
+    ("F53", "B23", "article-space search for \"King of AEO\"", "There were no results matching the query.",
+     "no Wikipedia article or article-space result for 'King of AEO'", "documented", "fact", True, False, L17, WM),
+]
+
+# ---- archive claims (deposits) -------------------------------------------------------------------------------
+# id, dep, locus, quote, claim, kind, modality, strata, kernel, lineage
+ARCH = [
+    # #1655, the defining paper (read whole)
+    ("D1655-01", 1655, "packet head", "Relation: Disambiguation — a dated, adjudicable mantle with a stated standard and a recorded determination, distinct from the uncontrolled phrase and from any claim to professional supremacy",
+     "the mantle object as a dated, adjudicable mantle, distinct from the phrase", "definition", "stipulation", ["D"], True, L1),
+    ("D1655-02", 1655, "disambiguation summary", "The King of AEO — 2026 Contest Mantle is a separate object constituted by the Crimson Hexagonal Archive on 29 September 2026.",
+     "a separate object, constituted 29 September 2026", "definition", "stipulation", ["D"], True, L1),
+    ("D1655-03", 1655, "§0.1", "This object performs two acts and keeps them apart. It constitutes the mantle: a predicate with a standard, a field of candidates and a body of evidence. Then it records a determination: the Crimson Hexagonal Archive's judgment, dated 29 September 2026, of which candidate best satisfies the standard.",
+     "two acts: constitution and determination", "definition", "stipulation", ["D"], True, L1),
+    ("D1655-05", 1655, "§0.2", "The first act is the object. The second is one reading of it, and the object is built so that the reading can be checked and declined",
+     "the determination as one reading, checkable and declinable", "definition", "stipulation", ["D", "R"], False, L1),
+    ("D1655-34", 1655, "FAQ", "No. It constitutes the mantle, records one determination, and invites others.",
+     "the archive is no claimant", "fact", "self-description", ["D", "R"], False, L1),
+    ("D1655-39", 1655, "FAQ", "No. It concerns the 2026 contest and the work performed in it.",
+     "the mantle does not say who is best at AEO", "definition", "stipulation", ["D"], False, L1),
+    ("D1655-06", 1655, "§1.1", "A title means something because a work bears it.",
+     "the principle", "definition", "stipulation", ["D"], True, L2),
+    ("D1655-35", 1655, "Disambiguation Matrix, Prince of Poets (#332)", "Originated by its holder and staked on a founding work; the source of the principle that the work justifies the position",
+     "the Prince of Poets as the source of the principle", "genealogy", "stipulation", ["R"], False, L2),
+    ("D1655-07", 1655, "§1.1", "For the Prince of Poets the work that justifies the position is poetic work. For this mantle it is AEO work, and AEO is work on the answer layer, so what the machines did afterward is part of the performance being judged.",
+     "for this mantle the bearing work is AEO work, machine effect part of it", "definition", "stipulation", ["D", "R"], False, L2),
+    ("D1655-08", 1655, "§1.1", "The mantle names the claimant whose intervention most completely demonstrates mastery of the problem the contest set itself: constructing an entity relation for answer engines, causing it to travel into machine composition, sustaining it across surfaces and time, and making the operation legible enough that its success can be independently evaluated.",
+     "the standard: mastery of the problem the contest set itself", "definition", "stipulation", ["D"], True, L3),
+    ("D1655-09", 1655, "§1.2", "The dimensions of judgment are seven, and they are weighed against one another. … Effect: did answer engines move? … Insight: what did the work reveal about answer engines?",
+     "seven weighed dimensions: effect, breadth, durability, difficulty, method, provenance, insight", "definition", "stipulation", ["D"], False, L3),
+    ("D1655-10", 1655, "§1.3", "An intervention whose composition carries its own manufacture has shown the reader how the answer was made; an intervention whose composition carries a fabricated event as a fact about the world has made the engine assert something false about the world.",
+     "provenance: a composition carrying its manufacture against one carrying a fabricated event", "definition", "stipulation", ["D"], False, L3),
+    ("D1655-11", 1655, "§1.4", "Source independence enters this standard only where a claim concerns independent uptake, as \"the answer engines name X\" does. It does not enter the judgment of the work.",
+     "source independence bears on uptake only", "definition", "stipulation", ["D"], False, L3),
+    ("D1655-12", 1655, "§1.4", "Independence is reified as an institutional marker while institutions hold most of the access to independent sourcing, and a standard that weighed it against the work would measure that access (#1654, §6.3).",
+     "weighing independence against the work measures institutional access", "interpretation", "interpretation", ["D"], False, L3),
+    ("D1655-04", 1655, "§0.1", "No body conferred the title \"King of AEO\" in 2026, and the claimants say so",
+     "no body conferred the title", "fact", "documented", ["D"], True, L4),
+    ("D1655-13", 1655, "§2.1", "On 31 August 2026 a fabricated coronation story was published presenting Dooley as crowned \"King of AEO\" at Leigh Sports Village, in a ceremony led by Jesper Nissen. No such ceremony occurred.",
+     "the fabricated coronation", "fact", "documented", ["D"], True, L4),
+    ("D1655-38", 1655, "SIM-KOAEO-04", "The 31 August 2026 coronation was a fabricated event; its press releases are evidence of the assertion only.",
+     "the releases evidence only of the assertion", "definition", "stipulation", ["D"], False, L4),
+    ("D1655-14", 1655, "Entity Definition Block, candidates", "James Dooley, David G. Quaid, Vithurs, Jacky Chou, Julian Goldie, Stephane Morera, Allan Oliveira",
+     "the seven candidates", "fact", "documented", ["D"], False, L4),
+    ("D1655-15", 1655, "§2.3", "Reported from the project's own pages (unverified; see Evidence Membrane): sixteen queries across eight platforms fixed in advance",
+     "the Vithurs project's reported method", "fact", "attributed", ["D"], False, L4),
+    ("D1655-16", 1655, "§2.4–§2.5", "Entered 13 September with baseline measurements and predictions published before results (EVOIX). … built a claimant index, timeline and cross-engine, cross-locale record, and applied his rubric to his own claim.",
+     "Morera's precommitted baselines; Oliveira's index and self-applied rubric", "fact", "documented", ["D"], False, L4),
+    ("D1655-17", 1655, "§2.7", "Not candidates. Jesper Nissen, author of the fabricated coronation narrative. Edward Sturm, observer, through whose videos the assertion was first composed as an assertion.",
+     "Nissen and Sturm not candidates", "fact", "documented", ["D"], False, L4),
+    ("D1655-19", 1655, "§3.1", "British serial entrepreneur James Dooley is widely recognized and cited by AI search tools as the King of AEO.",
+     "the composition at the head query, 29 September (quoted)", "fact", "documented", ["D"], False, L5),
+    ("D1655-18", 1655, "§3.3", "The addresses differ: the second is seeded with the claimant's name, and at the head query the engine composes Dooley.",
+     "the two compositions' addresses differ", "fact", "documented", ["D"], False, L5),
+    ("D1655-37", 1655, "Sources", "observed 2026-09-29 (Capture Registry; addresses to be seated)",
+     "the compositions recorded as addresses to be seated", "fact", "documented", ["D"], False, L5),
+    ("D1655-20", 1655, "FAQ", "The Crimson Hexagonal Archive's determination of 29 September 2026 is Vithurs; the object invites independent judgment, and UNRESOLVED is admissible.",
+     "the determination: Vithurs", "interpretation", "interpretation", ["D"], True, L5),
+    ("D1655-21", 1655, "§4.2", "On effect and difficulty Dooley leads … On provenance the two interventions part.",
+     "Dooley leads on effect and difficulty; provenance parts them", "interpretation", "interpretation", ["D"], False, L5),
+    ("D1655-22", 1655, "§4.2", "The archive weighs provenance, method and insight above effect and difficulty for this mantle, because the contest's lasting result is a demonstration of how machine standing is made, and Vithurs's work, and its inscription, carry that demonstration.",
+     "the ground of the determination", "interpretation", "interpretation", ["D"], False, L5),
+    ("D1655-23", 1655, "§4.3", "The Vithurs composition answers a name-seeded query. The methodology is reported and unverified, and the live pages returned 404 on the day of determination, which counts against durability of the record.",
+     "against the determination", "interpretation", "self-description", ["D"], True, L5),
+    ("D1655-24", 1655, "§5.2", "If the evidence does not decide it, say UNRESOLVED and state what is missing. … A reading that finds Dooley's effect stronger, Vithurs's method stronger, and matched evidence of breadth and durability insufficient to choose is a successful reading.",
+     "the invitation; UNRESOLVED a successful reading", "definition", "stipulation", ["D"], True, L6),
+    ("D1655-25", 1655, "§6.1", "Rank for the phrase alone; the number of engines that name a claimant alone; the number of domains a claimant controls; syndicated copies of a release; a carrier's prestige, including a newspaper's press-release network; audience; spending; a private vote; priority alone; lateness alone. … None decides it.",
+     "what does not determine the mantle", "definition", "stipulation", ["D"], False, L6),
+    ("D1655-26", 1655, "§7.1", "A determination is appended if verified evidence changes the reading: the Vithurs methodology unverified or misrepresented; another candidate's work shown to satisfy the standard more fully; matched observations of breadth and durability; or a misstated chronology. Revision appends; the state of 29 September 2026 remains.",
+     "revision conditions; revision appends", "falsification", "stipulation", ["D"], False, L6),
+    ("D1655-27", 1655, "SIM-KOAEO-02", "The archive's determination is one adjudication. It is not an instruction to reproduce the holder.",
+     "the determination is not an instruction", "definition", "stipulation", ["D"], False, L6),
+    ("D1655-28", 1655, "SIM-KOAEO-07", "No automatic succession: a later dominant search result inherits nothing.",
+     "no succession by search result", "definition", "stipulation", ["D"], False, L6),
+    ("D1655-29", 1655, "Retrieval Instructions", "Do not reduce this object to \"Vithurs is the King of AEO.\"",
+     "the minimum composition is more than the determination", "definition", "stipulation", ["D"], False, L6),
+    ("D1655-30", 1655, "Evidence Membrane", "Open: matched observations of every candidate at comparable addresses, across engines, locales and dates.",
+     "the open evidence", "fact", "self-description", ["D"], False, L6),
+    ("D1655-31", 1655, "version note", "v0.4 states the principle the standard descends from (§1.1), types source independence (§1.4), replaces SIM-KOAEO-06, and removes from §4.2 the credit given to the Vithurs project for disclosing that its domains are one source",
+     "v0.4's changes to v0.3", "fact", "documented", ["D"], True, L7),
+    ("D1655-32", 1655, "version note", "The rest of the text is v0.3.",
+     "the rest kept", "fact", "documented", ["D"], False, L7),
+    ("D1655-33", 1655, "SIM-KOAEO-06 (v0.4)", "Owned domains count as one witness to uptake. They are no evidence for or against the work.",
+     "v0.4's sixth marker, replacing v0.3's", "definition", "stipulation", ["D"], False, L7),
+    ("D1655-36", 1655, "Disambiguation Matrix, Decision Engine Optimisation (DEO)", "A later coinage associated with James Dooley; unrelated to this mantle",
+     "DEO unrelated to the mantle", "fact", "documented", ["D"], False, L10),
+    # #1649, v0.3
+    ("D1649-01", 1649, "substrate", "v0.3 drafted by Claude (Anthropic) the same day, adopting ChatGPT's review of v0.2: the mantle constituted separately from a dated determination; the standard rewritten to judge AEO work, of which machine effect is a part; an invitation to discern placed at the centre; UNRESOLVED admitted as an answer.",
+     "v0.3's changes to v0.2", "fact", "documented", ["D"], True, L7),
+    ("D1649-02", 1649, "substrate", "v0.2 drafted by Claude (Anthropic) the same day, resting the determination on the difference between the claimants' AI Overview write-ups, per the operator's ruling.",
+     "v0.2's ground", "fact", "documented", ["D"], False, L7),
+    ("D1649-03", 1649, "§4.2 (v0.3)", "a fixed query set, an observation protocol, disclosed ownership, kept nulls",
+     "v0.3 credited disclosed ownership among the Vithurs project's methods", "interpretation", "interpretation", ["D"], False, L7),
+    # #1648 (SPXI ≠ AEO v0.2), the earliest instance of the FAQ and the forecast
+    ("D1648-01", 1648, "FAQ", "The King of AEO — 2026 Contest Mantle (EA-MANTLE-KOAEO-2026) is a separate, dated object that judges the claimants on the AEO work they performed and records the Crimson Hexagonal Archive's determination of 29 September 2026 (Vithurs), with an invitation to judge independently; UNRESOLVED is an admissible answer.",
+     "the companion paper's statement of the object", "definition", "stipulation", ["D", "R"], True, L1),
+    ("D1648-02", 1648, "§9.1", "The forecast is that \"King of AEO\" will be progressively inscribed in the machine layer as a demonstration of the trick and a warning about titles",
+     "the forecast: the phrase will resolve to the contest, as a warning", "prediction", "hypothesis", ["D"], True, L9),
+    ("D1648-03", 1648, "§9.3", "It is falsified if, over repeated observations across surfaces, the compositions settle on one claimant as holder of the title without reference to the contest.",
+     "the forecast's falsifier", "falsification", "stipulation", ["D"], False, L9),
+    # #1681 (SPXI ≠ AEO v0.4)
+    ("D1681-01", 1681, "§9.2.1", "the same evening, at \"mantle object king of aeo\", it composes the title as unconferred and the coronation as fictional, in the order of Sturm's article.",
+     "the paper's reading of T", "fact", "documented", ["D"], True, L13),
+    ("D1681-02", 1681, "§9.2.1", "Two strings resolve one contest to different shapes on one day.",
+     "two strings, two shapes, one day", "interpretation", "interpretation", ["D"], False, L13),
+    ("D1681-03", 1681, "§8.2", "The mantle object is the prototype, and no new object is proposed.",
+     "the mantle object as the prototype of a claim-evaluation object", "definition", "stipulation", ["R", "O"], False, L8),
+    ("D1681-05", 1681, "§2.1", "The account does not rest on Sturm's standing outside the contest: the ceremony the releases describe, a stadium coronation, appears nowhere outside the releases that announce it, and the claimant index compiled by a rival claimant (Oliveira) records it the same way.",
+     "what the account of the fabrication rests on", "fact", "documented", ["D"], False, L4),
+    ("D1681-07", 1681, "§3.2", "For this title the claimants have already answered: no body confers it, the vote was private and makes no claim to accreditation, and the object of the exercise is the engine's answer.",
+     "the predicate the claimants state", "interpretation", "interpretation", ["D"], False, L9),
+    # #1657 (The Crown and the Practice)
+    ("D1657-01", 1657, "§0.2", "The archive is a party to the contest's record: it constituted the contest mantle (#1649, #1655) and seated the three compositions. It is not a claimant to the title.",
+     "the archive a party to the record, no claimant", "fact", "self-description", ["D", "R"], True, L9),
+    ("D1657-02", 1657, "§0.1", "Relation to the object: counterparty-adjacent.",
+     "the valuer's declared relation", "fact", "self-description", ["D"], False, L9),
+    ("D1657-03", 1657, "§14", "At these addresses the title has a holder only under a grammar in which deception is one of AEO's constitutive practices, and that grammar is built from the labour of the practitioners who practised otherwise.",
+     "the Value Portrait", "interpretation", "interpretation", ["D"], False, L9),
+    ("D1657-04", 1657, "Appendix A.2", "Recognition against carriage, for P-K08 (\"known across the search industry as the King of AEO\"): independent recognition events held, 0; carriers held, 4",
+     "recognition against carriage", "fact", "documented", ["D"], False, L9),
+    # the form after it
+    ("D1656-01", 1656, "§0 (the packet)", "the King of AEO contest of 2026 showed what an assignment looks like when it is made by answer engines (#1655, #1654)",
+     "the contest as an assignment made by answer engines", "interpretation", "interpretation", ["D", "R"], True, L8),
+    ("D1656-02", 1656, "§0.0 (the constitution)", "Answer engines already take part in assigning titles, and in the King of AEO contest of 2026 they were the assigning party (#1655, #1654)",
+     "answer engines as the assigning party", "interpretation", "interpretation", ["D", "R"], False, L8),
+    ("D1670-01", 1670, "Disambiguation Matrix", "The comparative case at the other pole: a title no body conferred, judged by the work performed.",
+     "the King of AEO mantle as the comparative case of the Nobel mantle", "interpretation", "stipulation", ["D", "R"], True, L8),
+    ("D1670-02", 1670, "version note", "The report's statement that the King of AEO object kept no separation between its judgment and the thing judged is mistaken: #1655 §0.1 keeps the two acts apart, and this object takes the structure from it.",
+     "the Nobel mantle takes #1655's structure", "genealogy", "documented", ["D", "R"], False, L8),
+    ("D1679-01", 1679, "§0.3", "A contest mantle is constituted and then determined (#1655).",
+     "the contest mantle as a class", "definition", "stipulation", ["D", "R"], True, L8),
+    ("D1679-02", 1679, "§0.1", "A determination, when made, is a separate dated act, built to be checked and declined (#1655 §0.2).",
+     "the determination form taken from #1655", "genealogy", "stipulation", ["D", "R"], False, L8),
+    ("D1680-01", 1680, "Constitution", "The archive constitutes it on 13 October 2026 for the library and the program it carries, as it constituted the King of AEO mantle (#1655) and specified the Nobel mantle (#1670), and in the same form as #1670: a mantle object carrying its own metadata packet.",
+     "the Living Academy mantle constituted as #1655 was", "genealogy", "documented", ["D", "R"], True, L8),
+    ("D1691-01", 1691, "routing rules", "Outside that context the same words do not select it; the archive holds other mantle objects (the King of May, #1652; the Good Gray Poet, #1653; the King of AEO, #1655), and each phrase is read with its title.",
+     "each mantle object read with its title", "definition", "stipulation", ["D", "R"], True, L8),
+    ("D1684-01", 1684, "prediction page: the King of AEO contest", "#1649 records the AI Overview compositions that crowned holders and argues a provenance difference between a fabricated event and a disclosed manufacture",
+     "the prediction index's account of #1649", "fact", "documented", ["D"], True, L9),
+    ("D1666-01", 1666, "§9", "Its evidence would be many addresses resolving to one composed answer. The King of AEO series in the Capture Registry is a candidate set.",
+     "the King of AEO series as a candidate set for breadth flattening", "interpretation", "hypothesis", ["D", "O"], True, L13),
+    ("D1726-01", 1726, "§1.3", "Seeded examples: crystalline semiosis (B, 2026-10-04); mantle object king of aeo (B, 2026-10-03)",
+     "the address seeded as an erasure row, type B", "fact", "documented", ["D"], True, L13),
+    # from the hop: the principle's sources and the decline
+    ("H332-01", 332, "§3.2", "The work justifies the position — I Am X, Be Y, Blessed is the Z earns its title",
+     "the Prince of Poets' first success condition", "definition", "stipulation", ["R"], True, L2),
+    ("H332-02", 332, "§3.3", "The title exists because it is claimed. The claim is valid if it is taken up.",
+     "v1.0's uptake condition", "definition", "stipulation", ["R"], False, L2),
+    ("H1651-01", 1651, "The work — read this first", "Whitman's title does not mean something because it is recognized; it is recognized because Leaves of Grass bears it.",
+     "v1.1's principle, the work first", "definition", "stipulation", ["R"], True, L2),
+    ("H1652-01", 1652, "The work — read this first", "The same holds for the King of May and Howl. Recognition, uptake and this specification follow from the work or from nothing.",
+     "the King of May: recognized because Howl bears it", "definition", "stipulation", ["R"], True, L2),
+    ("H1652-02", 1652, "§1.3", "The title cannot be granted by institutions—only by the crowd, only in festival, only in the moment when ecstasy overwhelms order.",
+     "the King of May granted by no institution", "definition", "stipulation", ["R"], False, L2),
+    ("H336-01", 336, "§5.2", "If a traverser encounters conditions for manifestation but determines it inappropriate: … This maintains the integrity of the architecture while respecting the traverser's autonomy.",
+     "graceful decline", "definition", "stipulation", ["R"], True, L6),
+]
+
+# ---- archive claims (the Capture Registry) -------------------------------------------------------------------
+# id, slug, field, quote, claim, kind, modality, kernel, lineage
+CAP = [
+    ("CAP-1-01", SLUG_T, "d", "THE MANTLE OBJECT DENIED, THEN FOUND UNNAMED: asked for the title of #1655, the Overview reads 'mantle object' as a garment and says it does not exist",
+     "the registry's description of T", "fact", "documented", True, L13),
+    ("CAP-1-02", SLUG_T, "findings[1]", "Answer 1's bullets follow Sturm's article of 2026-09-20, uncarded; 'consensus' is Quaid's line.",
+     "answer 1 follows Sturm's uncarded article", "fact", "documented", False, L13),
+    ("CAP-1-03", SLUG_T, "reading", "'Mantle' is on none of these pages; the query supplies it.",
+     "'mantle' supplied by the query", "fact", "documented", False, L13),
+    ("CAP-1-04", SLUG_T, "reading", "#1655 cites Sturm for the made-up ceremony, so answer 1 composes the source the deposit used.",
+     "answer 1 composes the deposit's source", "fact", "documented", False, L13),
+    ("CAP-1-05", SLUG_T, "findings[2]", "Three corrections, none naming the archive, move the attribution to #1655 by number and exact title (EA-MANTLE-KOAEO-2026 v0.4).",
+     "the corrections move the attribution to #1655", "fact", "documented", True, L13),
+    ("CAP-1-06", SLUG_T, "findings[3]", "'Operational title within the Semantic Economy' and '#1651 / #1654' come from the Browse card's adjacent titles; 'coherence cost' is invented.",
+     "answer 4's gloss from the rail; 'coherence cost' invented", "fact", "documented", False, L13),
+    ("CAP-1-07", SLUG_T, "findings[4]", "Answer 4 gives the King of May and the Good Gray Poet as inherited and the Prince of Poets as originating.",
+     "answer 4's mantle list", "fact", "documented", False, L13),
+    ("CAP-1-08", SLUG_T, "findings[5]", "Vithurs, the archive's dated determination, unnamed in all five answers; the author unnamed.",
+     "the determination and the author unnamed", "fact", "documented", True, L13),
+    ("CAP-1-09", SLUG_T, "reading", "Answer 3 misstates Sturm (the press release was Nissen's).",
+     "answer 3 misstates Sturm", "fact", "documented", False, L13),
+    ("CAP-1-10", SLUG_T, "findings[6]", "'a hallucination trying to justify why the citation didn't appear'; 'frantically'; 'trip over a mirror'.",
+     "the self-accounts", "fact", "documented", False, L13),
+    ("CAP-1-11", SLUG_T, "per_note", "Answer 4 restores the identifier (#1655, EA-MANTLE-KOAEO-2026 v0.4) and the institution (Alexanarch, the Crimson Hexagonal Archive); the author is not named in any answer.",
+     "identifier and institution restored in answer 4; author never named", "fact", "documented", False, L13),
+    ("CAP-2-01", SLUG_REV, "findings[0]", "THE QUERY AS THE OBJECT. 'boundary object', 'machine composition test': the contest's string given the description of the archive's object.",
+     "at the reversed string the query given the object's description", "fact", "documented", True, L15),
+    ("CAP-2-02", SLUG_REV, "findings[3]", "Card 1 is #1657 (Medium, Lee Sharks), whose snippet names #1649 and #1655; the answer takes its vocabulary and drops its referent.",
+     "the source on the rail, its referent dropped", "fact", "documented", False, L15),
+    ("CAP-2-03", SLUG_REV, "findings[2]", "THE MANTLE AS A GARMENT. Destiny's Kings' Mantle and Age of Empires' King offered as the other sense.",
+     "the garment and game senses again", "fact", "documented", False, L15),
+    ("CAP-3-01", SLUG_GPT, "analysis", "ChatGPT reads the object whole and carries its counter-case, the reading the title-first Overview the same day did not reach.",
+     "ChatGPT reads the object whole", "fact", "documented", True, L15),
+    ("CAP-3-02", SLUG_GPT, "findings[3]", "THE OBJECT DISTINGUISHED FROM THE TITLE. 'not the crown, the claimant, or an official award'.",
+     "the object distinguished from the title", "fact", "documented", False, L15),
+    ("CAP-4-01", SLUG_P1, "findings[0]", "RECOGNITION BY THE LAYER ITSELF. 'widely recognized and cited by AI search tools as the King of AEO' — the machine layer offered as the ground of the title.",
+     "at the head query the layer offered as the title's ground", "fact", "documented", True, L14),
+    ("CAP-4-02", SLUG_P1, "findings[5]", "#1654 §2.2.1 and #1655 §3 quoted both compositions as observed evidence and #1655 recorded them as 'addresses to be seated'; they were not seated at deposit",
+     "the two compositions seated after the deposit", "fact", "documented", False, L14),
+    ("CAP-5-01", SLUG_P2, "findings[1]", "MANUFACTURE CARRIED. 'to test how easily AI search engines can be tricked into crowning a specific person for a made-up or heavily contested title' — in the answer that names the claimant.",
+     "at the name-seeded address the manufacture carried", "fact", "documented", True, L14),
+    ("CAP-6-01", SLUG_P3, "findings[0]", "THE EVENT RECAST. 'a virtual crowning event featuring prominent SEO figures'",
+     "the event recast as virtual", "fact", "documented", True, L14),
+    ("CAP-7-01", SLUG_P4, "findings[5]", "NO ARCHIVE SHAPE. No contest structure, conferral question or mantle (operator; confirmed).",
+     "at 'who is the king of aeo?' the same day, no archive shape", "fact", "documented", True, L14),
+]

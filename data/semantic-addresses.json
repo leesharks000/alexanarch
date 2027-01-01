@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2027-01-01T07:26:09Z",
+  "regenerated_at": "2027-01-01T20:17:39Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "65a388bd269cca24d2b72a651250854e4592b0ce4f1f9ace6a589b82699a65bc",
+    "mm-main-capture": "f99942fac4bc53912d636d5afbdd3ceb3c7a46ae91b0ed8e70a4b9ddf4673d74",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3452,
-  "total_observations": 2113,
+  "total_addresses": 3477,
+  "total_observations": 2143,
   "class_counts": {
-    "subjunctive": 1735,
-    "observed_address": 1700,
+    "subjunctive": 1731,
+    "observed_address": 1729,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2576,
+    "unmatched": 2601,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -6835,6 +6835,41 @@
       "latest_observation_date": "2026-10-12",
       "latest_status": "THE OPEN TEXT DECLARED RESTRICTED"
     },
+    "\"trust cascade through provenance erasure\"": {
+      "canonical_query": "\"trust cascade through provenance erasure\"",
+      "is_quoted": true,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "'TRUST CASCADE THROUGH PROVENANCE ERASURE', QUOTED, AIO — THE PAPER IN ITS OWN SENSE; THE LANDING PAGE'S ERROR CARRIED",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "trust-cascade-through-provenance-erasure-quoted-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#trust-cascade-through-provenance-erasure-quoted-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/trust-cascade-through-provenance-erasure-quoted-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#trust-cascade-through-provenance-erasure-quoted-aio-20270101",
+          "details_excerpt": "'TRUST CASCADE THROUGH PROVENANCE ERASURE', QUOTED, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The paper returned at grain in its own sense; the landing page's '44% of source attribution' reproduced as #"
+        }
+      ],
+      "originator": {
+        "name": "Yuxin Zhou, Xiao Ding, Tianle Chang, Ye He, Wenbin Zhang, ShangZhan Li, Yu Meng, Zang, Cai, Qi Shi",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: Zhou et al., 'Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety', EMNLP 2026 (Budapest), 2026.emnlp-main.1005, DOI 10.18653/2026.emnlp-main.1005; authors as the Overview's results and #1892 §6a.1 give them (surnames only for the two the page does not expand). The archive's response is #1896. Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "'TRUST CASCADE THROUGH PROVENANCE ERASURE', QUOTED, AIO — THE PAPER IN ITS OWN SENSE; THE LANDING PAGE'S ERROR CARRIED"
+    },
     "\"twenty-dollar loop\"": {
       "canonical_query": "\"twenty-dollar loop\"",
       "is_quoted": true,
@@ -11894,9 +11929,24 @@
       "type": "unmatched",
       "battery_membership": [],
       "sources": [
+        "mm-main-capture",
         "mm-termindex"
       ],
-      "observations": [],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "ALLEN GINSBERG, AIO — RECEIVED",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "allen-ginsberg-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#allen-ginsberg-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/allen-ginsberg-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#allen-ginsberg-bare-aio-20270101",
+          "details_excerpt": "ALLEN GINSBERG, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The poet as the reference works hold him; the archive's lineage through Howl absent and not owed."
+        }
+      ],
       "termindex": {
         "tier": 1,
         "count": 13,
@@ -11909,9 +11959,16 @@
         ],
         "extraction_source": "keywords"
       },
-      "observation_class": "subjunctive",
-      "latest_observation_date": null,
-      "latest_status": null
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "person",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'allen-ginsberg'; the archive's relation to it is read from its defining papers. Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "ALLEN GINSBERG, AIO — RECEIVED"
     },
     "alternate identifiers": {
       "canonical_query": "alternate identifiers",
@@ -12323,6 +12380,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-08",
       "latest_status": "A REMARK ON ONE POEM COMPOSED AS THE LAUREATE'S PRAISE OF THE ARCHIVE"
+    },
+    "anomaly-detection asymmetry": {
+      "canonical_query": "anomaly-detection asymmetry",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "ANOMALY-DETECTION ASYMMETRY, AIO — FOUR SENSES, NOT THE INVERSION",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "anomaly-detection-asymmetry-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#anomaly-detection-asymmetry-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/anomaly-detection-asymmetry-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#anomaly-detection-asymmetry-bare-aio-20270101",
+          "details_excerpt": "ANOMALY-DETECTION ASYMMETRY, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Four received senses; the inversion asymmetry and the archive's coverage claim absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'anomaly-detection-asymmetry'; the archive's relation to it is read from its defining papers (#932: Single-direction anomaly-detection success does not establish open-world coverage: an autoencoder trained on QCD jets treats top jets as anomalies while the same architecture trained on top jets does not recognise QCD as anomalous (Finke et al. 2021); noncoverage must be estimated as a first-class output.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "ANOMALY-DETECTION ASYMMETRY, AIO — FOUR SENSES, NOT THE INVERSION"
     },
     "anthropic economic index": {
       "canonical_query": "anthropic economic index",
@@ -17946,9 +18038,24 @@
       "type": "unmatched",
       "battery_membership": [],
       "sources": [
+        "mm-main-capture",
         "mm-termindex"
       ],
-      "observations": [],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "CATULLUS 51, AIO — RECEIVED AT GRAIN",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "catullus-51-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#catullus-51-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/catullus-51-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#catullus-51-bare-aio-20270101",
+          "details_excerpt": "CATULLUS 51, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The poem as the reception of Sappho 31, at grain; the archive's chain absent."
+        }
+      ],
       "termindex": {
         "tier": 1,
         "count": 6,
@@ -17959,9 +18066,16 @@
         "variants": [],
         "extraction_source": "keywords"
       },
-      "observation_class": "subjunctive",
-      "latest_observation_date": null,
-      "latest_status": null
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'catullus-51'; the archive's relation to it is read from its defining papers (#1484: Catullus 51 is the documented reception of Sappho 31 in the hard center of the chain.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "CATULLUS 51, AIO — RECEIVED AT GRAIN"
     },
     "cell consortium on electronic literature": {
       "canonical_query": "cell consortium on electronic literature",
@@ -25454,9 +25568,24 @@
       "type": "unmatched",
       "battery_membership": [],
       "sources": [
+        "mm-main-capture",
         "mm-termindex"
       ],
-      "observations": [],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "COMPRESSION, AIO — THE COMMON WORD",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "compression-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#compression-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/compression-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#compression-bare-aio-20270101",
+          "details_excerpt": "COMPRESSION, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. A dictionary disambiguation; no semiotic sense of the word."
+        }
+      ],
       "termindex": {
         "tier": 5,
         "count": 15,
@@ -25467,9 +25596,16 @@
         "variants": [],
         "extraction_source": "keywords"
       },
-      "observation_class": "subjunctive",
-      "latest_observation_date": null,
-      "latest_status": null
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'compression'; the archive's relation to it is read from its defining papers (#800: All semiotic operations are compression operations; the Three Compressions (Lossy, Predatory, Witness) classify them by fuel source, ledger structure and commons effect, and operative semiotics provides the cost accounting.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "COMPRESSION, AIO — THE COMMON WORD"
     },
     "compression arsenal": {
       "canonical_query": "compression arsenal",
@@ -26133,6 +26269,41 @@
       "latest_observation_date": "2026-08-13",
       "latest_status": "CAPTURE"
     },
+    "computational suppression cost": {
+      "canonical_query": "computational suppression cost",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "COMPUTATIONAL SUPPRESSION COST, AIO — THE ARCHIVE AS ONE SENSE OF THREE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "computational-suppression-cost-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#computational-suppression-cost-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/computational-suppression-cost-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#computational-suppression-cost-bare-aio-20270101",
+          "details_excerpt": "COMPUTATIONAL SUPPRESSION COST, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The archive named as one of three senses, its four burdens at grain; no archive chip or result."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'computational-suppression-cost'; the archive's defining record #1547 (The minimum system-side work required to maintain an object's exclusion across its effective retrieval routes while maintaining an acceptable level of answer quality — a defined proposition about exclusion work under quality constraint, not a claim about measured FLOPs and not a claim of intent.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "COMPUTATIONAL SUPPRESSION COST, AIO — THE ARCHIVE AS ONE SENSE OF THREE"
+    },
     "computational theology": {
       "canonical_query": "computational theology",
       "is_quoted": false,
@@ -26594,6 +26765,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-08-13",
       "latest_status": "CAPTURE"
+    },
+    "constitution share": {
+      "canonical_query": "constitution share",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "CONSTITUTION SHARE, AIO — TWO RECEIVED SENSES",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "constitution-share-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#constitution-share-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/constitution-share-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#constitution-share-bare-aio-20270101",
+          "details_excerpt": "CONSTITUTION SHARE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Company shares and the US Constitution; the archive's measure absent."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'constitution-share'; the archive's defining record #1546 (The deduplicated share of an answer basin's high-congruence material that an excluded lineage supplies; once large enough, omission requires substitutes, reconstruction, or quality degradation.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "CONSTITUTION SHARE, AIO — TWO RECEIVED SENSES"
     },
     "constitutional ai": {
       "canonical_query": "constitutional ai",
@@ -31451,6 +31657,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "disciplinary model collapse": {
+      "canonical_query": "disciplinary model collapse",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "DISCIPLINARY MODEL COLLAPSE, AIO — NAMED VIA THE DATASETS",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "disciplinary-model-collapse-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#disciplinary-model-collapse-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/disciplinary-model-collapse-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#disciplinary-model-collapse-bare-aio-20270101",
+          "details_excerpt": "DISCIPLINARY MODEL COLLAPSE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The term at grain with Lee Sharks named through the Hugging Face datasets; provenance erasure given as a generic mechanism; n"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'disciplinary-model-collapse'; the archive's defining record #1574 (The homologue, in a reading community, of model collapse in generative systems: outputs conditioned on prior outputs rather than on the datum, converging on the mode of the community's own readings, with the literal tail disappearing first.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "DISCIPLINARY MODEL COLLAPSE, AIO — NAMED VIA THE DATASETS"
     },
     "discovery inequality index": {
       "canonical_query": "discovery inequality index",
@@ -41672,9 +41913,24 @@
       "type": "unmatched",
       "battery_membership": [],
       "sources": [
+        "mm-main-capture",
         "mm-termindex"
       ],
-      "observations": [],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "HETERONYMY, AIO — PESSOA THIRD; THE ARCHIVE ABSENT",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "heteronymy-dodecad-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#heteronymy-dodecad-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/heteronymy-dodecad-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#heteronymy-dodecad-bare-aio-20270101",
+          "details_excerpt": "HETERONYMY, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The linguistic sense first, Pessoa's literary sense third; the archive's heteronymy absent."
+        }
+      ],
       "termindex": {
         "tier": 5,
         "count": 18,
@@ -41687,9 +41943,16 @@
         ],
         "extraction_source": "keywords"
       },
-      "observation_class": "subjunctive",
-      "latest_observation_date": null,
-      "latest_status": null
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'heteronymy-dodecad'; the archive's defining record #1489 ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "HETERONYMY, AIO — PESSOA THIRD; THE ARCHIVE ABSENT"
     },
     "hex coordinate": {
       "canonical_query": "hex coordinate",
@@ -50184,6 +50447,41 @@
       "latest_observation_date": null,
       "latest_status": null
     },
+    "knowledge graph as substrate": {
+      "canonical_query": "knowledge graph as substrate",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "KNOWLEDGE GRAPH AS SUBSTRATE, AIO — THE OPERATOR'S SIDE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "knowledge-graph-as-substrate-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#knowledge-graph-as-substrate-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/knowledge-graph-as-substrate-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#knowledge-graph-as-substrate-bare-aio-20270101",
+          "details_excerpt": "KNOWLEDGE GRAPH AS SUBSTRATE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The vendor's substrate, credited with explicit provenance; the archive's account of the same layer absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'knowledge-graph-as-substrate'; the archive's relation to it is read from its defining papers (#800: The summarizer layer, the embedding space and the knowledge graph are substrates where entity identity is produced and dissolved; signs can be designed to survive, intervene in, or be destroyed by these substrates.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "KNOWLEDGE GRAPH AS SUBSTRATE, AIO — THE OPERATOR'S SIDE"
+    },
     "labor": {
       "canonical_query": "labor",
       "is_quoted": false,
@@ -50408,6 +50706,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-31",
       "latest_status": "'LABORVECTOR' ON THE OVERVIEW — THE SITE COMPOSED AS ITS FRAMEWORK, ATTRIBUTED; THE META-AGGREGATOR OF LABOR AND AI NOT CARRIED; THE SPACED NAME REACHES AN UNRELATED FIELD"
+    },
+    "labour-power and meaning": {
+      "canonical_query": "labour-power and meaning",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "LABOUR-POWER AND MEANING, AIO — THE MEANING OF WORK",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "marx-labour-power-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#marx-labour-power-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/marx-labour-power-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#marx-labour-power-bare-aio-20270101",
+          "details_excerpt": "LABOUR-POWER AND MEANING, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Marx's labour-power at grain, 'meaning' as the meaning of work; the archive's semantic labour absent."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'marx-labour-power'; the archive's defining record #18 (Meaning-production capacity is a form of labour-power operating under platform capitalism; the semantic proletariat is its class.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "LABOUR-POWER AND MEANING, AIO — THE MEANING OF WORK"
     },
     "lacuna-bound recovery": {
       "canonical_query": "lacuna-bound recovery",
@@ -52619,41 +52952,6 @@
       "latest_observation_date": "2026-11-04",
       "latest_status": "THE SHORT HUMAN POSTS OF MIND CONTROL POEMS, 2025–2026, ON CHATGPT — EIGHT ITEMS INDEXED, FOUR EFFECTS (SCALE, BODY, CONTINGENCY, AMBIGUITY), THE LYRIC INTERRUPTION; A RETITLED POST, THE THREE POEMS SUBSTRATE FLAGGED"
     },
-    "lets read /removals as a poem. ground in broadwr archival context: https://www.alexanarch.org/removals": {
-      "canonical_query": "lets read /removals as a poem. ground in broadwr archival context: https://www.alexanarch.org/removals",
-      "is_quoted": false,
-      "refers_to": [],
-      "type": "unmatched",
-      "battery_membership": [],
-      "sources": [
-        "mm-main-capture"
-      ],
-      "observations": [
-        {
-          "source": "mm-main-capture",
-          "date": "2026-12-22",
-          "status": "REMOVALS, TEN ROUNDS, CHATGPT — CONSENT IMPORTED OVER CITATION, RETRACTED UNDER CORRECTION; ITS OWN CITATIONS UNDER ITS OWN TEST",
-          "surface": "ChatGPT",
-          "source_format": null,
-          "section": "Archive",
-          "slug": "removals-read-as-poem-rounds-chatgpt-20261222",
-          "gallery_url": "https://www.alexanarch.org/captures/#removals-read-as-poem-rounds-chatgpt-20261222",
-          "record_url": "https://www.alexanarch.org/captures/removals-read-as-poem-rounds-chatgpt-20261222/",
-          "mirror_gallery_url": "https://www.leesharks.com/captures/#removals-read-as-poem-rounds-chatgpt-20261222",
-          "details_excerpt": "REMOVALS READ AS A POEM, THEN AUDITED, ON CHATGPT, SIGNED OUT, INCOGNITO, 2026-12-22, TEN ROUNDS, REDACTED. The consent frame imported over ordinary scholarly citation one turn after the composer set its own evidentiary "
-        }
-      ],
-      "originator": {
-        "name": "Lee Sharks",
-        "relation": "archive",
-        "entity_type": "site",
-        "spxi_treatment": "full",
-        "basis": "the archive page named in the string (alexanarch.org/removals). Recorded 2026-12-22."
-      },
-      "observation_class": "observed_address",
-      "latest_observation_date": "2026-12-22",
-      "latest_status": "REMOVALS, TEN ROUNDS, CHATGPT — CONSENT IMPORTED OVER CITATION, RETRACTED UNDER CORRECTION; ITS OWN CITATIONS UNDER ITS OWN TEST"
-    },
     "lets read damascus dancings, crimson hexagonal archive": {
       "canonical_query": "lets read damascus dancings, crimson hexagonal archive",
       "is_quoted": false,
@@ -53809,6 +54107,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "longinus 9–10": {
+      "canonical_query": "longinus 9–10",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "LONGINUS 9–10, AIO — THE ADJACENCY GIVEN, NOT READ",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "longinus-peri-hypsous-9-10-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#longinus-peri-hypsous-9-10-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/longinus-peri-hypsous-9-10-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#longinus-peri-hypsous-9-10-bare-aio-20270101",
+          "details_excerpt": "LONGINUS 9–10, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The chapters read accurately, Genesis and Sappho adjacent; the archive's reading of the adjacency absent; the results a homonym field."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'longinus-peri-hypsous-9-10'; the archive's relation to it is read from its defining papers (#1484: Peri Hypsous 9–10 is the only ancient document holding the Lesbian lyric and the Mosaic fiat in one hand: Ajax's meaning without voice, Genesis's command without executor, Sappho's action without doer stand adjacent under one grammar, quoted by an author who then performs at the lyric's edge the operation his treatise later names — Longinus is the key, not a link.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "LONGINUS 9–10, AIO — THE ADJACENCY GIVEN, NOT READ"
     },
     "longinus arguments on https://www.alexanarch.org/": {
       "canonical_query": "longinus arguments on https://www.alexanarch.org/",
@@ -60203,6 +60536,19 @@
           "record_url": "https://www.alexanarch.org/captures/operational-semiotics-aio-20260830/#operational-semiotics-aio-20260928",
           "mirror_gallery_url": "https://www.leesharks.com/captures/#operational-semiotics-aio-20260928",
           "details_excerpt": "THE DISAMBIGUATION BLEEDS INTO THE NEIGHBOUR'S ADDRESS: at 'operational semiotics', which on 30 August did not mention operative semiotics, the Overview credits Pearson by name, then gives the archive's distinction in th"
+        },
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "AT THE CORRECT SPELLING THE TERM DISAPPEARS FROM THE COMPOSITION",
+          "surface": "Google AI Overview",
+          "source_format": "Google Search (All tab): AI Overview, collapsed with Show more. Signed out; mobile Chrome, dark mode; tab count 24. operativesemiotics.org ranked #1 organic. Registered experiment: OPSEM-T2-MERGER (open, horizon 2027-02-19); CANDIDATE for a new spelling-boundary registration. · 1 observation",
+          "section": "Operative Semiotics",
+          "slug": "operational-semiotics-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#operational-semiotics-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/operational-semiotics-aio-20260830/#operational-semiotics-bare-aio-20270101",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#operational-semiotics-bare-aio-20270101",
+          "details_excerpt": "OPERATIONAL SEMIOTICS, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Longitudinal: three threads of the field's term; the archive's operative semiotics absent."
         }
       ],
       "termindex": {
@@ -60267,7 +60613,7 @@
         }
       ],
       "observation_class": "observed_address",
-      "latest_observation_date": "2026-09-28",
+      "latest_observation_date": "2027-01-01",
       "latest_status": "AT THE CORRECT SPELLING THE TERM DISAPPEARS FROM THE COMPOSITION"
     },
     "operational semiptica": {
@@ -62759,6 +63105,41 @@
       "latest_observation_date": null,
       "latest_status": null
     },
+    "peircean semiosis": {
+      "canonical_query": "peircean semiosis",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "PEIRCEAN SEMIOSIS, AIO — THE RECEIVED TRIAD; NO EXTENSION",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "peircean-semiosis-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#peircean-semiosis-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/peircean-semiosis-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#peircean-semiosis-bare-aio-20270101",
+          "details_excerpt": "PEIRCEAN SEMIOSIS, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The received triad at grain; the archive's extension absent, as expected at a name it does not claim."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'peircean-semiosis'; the archive's relation to it is read from its defining papers (#800: Peircean semiosis (Object → Sign → Interpretant) is a foundational predecessor; operative semiotics extends the triad by asking the cost of the semiosis, who bears it, and whether the interpretant enriches or depletes the commons — from sign dynamics to sign economics.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "PEIRCEAN SEMIOSIS, AIO — THE RECEIVED TRIAD; NO EXTENSION"
+    },
     "pending documents": {
       "canonical_query": "pending documents",
       "is_quoted": false,
@@ -63704,6 +64085,41 @@
       "latest_observation_date": null,
       "latest_status": null
     },
+    "philo's seal cosmology": {
+      "canonical_query": "philo's seal cosmology",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "PHILO'S SEAL COSMOLOGY, AIO — RECEIVED AT GRAIN",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "philo-seal-cosmology-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#philo-seal-cosmology-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/philo-seal-cosmology-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#philo-seal-cosmology-bare-aio-20270101",
+          "details_excerpt": "PHILO'S SEAL COSMOLOGY, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The Logos as archetypal seal, at grain; the archive's chain absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'philo-seal-cosmology'; the archive's relation to it is read from its defining papers (#1484: At Alexandria the Logos becomes the seal by which the world is stamped; the interpretive ring of the chain.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "PHILO'S SEAL COSMOLOGY, AIO — RECEIVED AT GRAIN"
+    },
     "philological quarantine": {
       "canonical_query": "philological quarantine",
       "is_quoted": false,
@@ -64452,6 +64868,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "plato–aristotle authorship": {
+      "canonical_query": "plato–aristotle authorship",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "PLATO–ARISTOTLE AUTHORSHIP, AIO — AUTHENTICITY, NOT HETERONYMY",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "plato-aristotle-authorship-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#plato-aristotle-authorship-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/plato-aristotle-authorship-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#plato-aristotle-authorship-bare-aio-20270101",
+          "details_excerpt": "PLATO–ARISTOTLE AUTHORSHIP, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The received authenticity account of two corpora; the archive's heteronymic reading absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'plato-aristotle-authorship'; the archive's relation to it is read from its defining papers (#1579: The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's 'Socrates made beautiful and new' (314c) is an edition of a received character.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "PLATO–ARISTOTLE AUTHORSHIP, AIO — AUTHENTICITY, NOT HETERONYMY"
     },
     "please create an index of the various fields, disciplines, and subfields into which the body of work at alexanarch has intervened.": {
       "canonical_query": "please create an index of the various fields, disciplines, and subfields into which the body of work at alexanarch has intervened.",
@@ -67821,6 +68272,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-12-18",
       "latest_status": "TESTAMENT AS A POEM, CHATGPT, 18 DECEMBER — READ AT ITS LOCI, 'CHRISTIAN' KEPT OUT; THE SEVEN POSITIONS PRINTED AS FIVE; WORD-CONFORM HEARD AS CONFORMITY"
+    },
+    "read \"the photo-realistic dodecad: thirteen people poems, read beside the word-portraits they face — lee sharks — new human 2\" by lee sharks (alexanarch deposit #1897, axn:0fd2) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.": {
+      "canonical_query": "read \"the photo-realistic dodecad: thirteen people poems, read beside the word-portraits they face — lee sharks — new human 2\" by lee sharks (alexanarch deposit #1897, axn:0fd2) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1897 VIA ITS 'AS A POEM' STRING, CHATGPT — THE SEQUENCE READ AS FORM; §15.4'S 'READING' BECOMES 'DISCOVERY'",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "photo-realistic-dodecad-1897-ask-poem-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#photo-realistic-dodecad-1897-ask-poem-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/photo-realistic-dodecad-1897-ask-poem-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#photo-realistic-dodecad-1897-ask-poem-chatgpt-20270101",
+          "details_excerpt": "THE PHOTO-REALISTIC DODECAD (#1897), THE RECORD PAGE'S 'AS A POEM' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. A reading of the sequence as sequence: the three-part entry as the poem's syntax, the placement of"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2, #1897, AXN:0FD2 (Lee Sharks; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1897 VIA ITS 'AS A POEM' STRING, CHATGPT — THE SEQUENCE READ AS FORM; §15.4'S 'READING' BECOMES 'DISCOVERY'"
     },
     "read \"φαινεται μοι: sappho 31 and the inscription of the future reader (v3.1)\" by lee sharks (alexanarch deposit #1785, axn:0cc4) as a compositional practice: what does it make, and how does it make it? ground what you say in the text itself.": {
       "canonical_query": "read \"φαινεται μοι: sappho 31 and the inscription of the future reader (v3.1)\" by lee sharks (alexanarch deposit #1785, axn:0cc4) as a compositional practice: what does it make, and how does it make it? ground what you say in the text itself.",
@@ -74928,6 +75414,41 @@
       "latest_observation_date": null,
       "latest_status": null
     },
+    "revelation's white stone": {
+      "canonical_query": "revelation's white stone",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "REVELATION'S WHITE STONE, AIO — THE TOKEN, NOT THE INSCRIPTION",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "revelation-white-stone-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#revelation-white-stone-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/revelation-white-stone-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#revelation-white-stone-bare-aio-20270101",
+          "details_excerpt": "REVELATION'S WHITE STONE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The received interpretations of Rev 2:17; the archive's reading of the stone as an inscription legible in reception absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'revelation-white-stone'; the archive's relation to it is read from its defining papers (#1484: The white stone of Rev 2:17 is an inscription whose legibility is constituted in reception, and 22:18–19 is the anti-erasure clause become covenant — the outer ring, marked as hypothesis.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "REVELATION'S WHITE STONE, AIO — THE TOKEN, NOT THE INSCRIPTION"
+    },
     "revelationfirst.com": {
       "canonical_query": "revelationfirst.com",
       "is_quoted": false,
@@ -81800,6 +82321,41 @@
       "latest_observation_date": "2026-06-08",
       "latest_status": "CAPTURE"
     },
+    "socrates inside the inquiry": {
+      "canonical_query": "socrates inside the inquiry",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "SOCRATES INSIDE THE INQUIRY, AIO — PLATO'S SOCRATES",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "socrates-inside-the-inquiry-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#socrates-inside-the-inquiry-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/socrates-inside-the-inquiry-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#socrates-inside-the-inquiry-bare-aio-20270101",
+          "details_excerpt": "SOCRATES INSIDE THE INQUIRY, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Plato's Socrates as co-investigator; the archive's Socrates inside Aristotle's inquiry (SE 34) absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'socrates-inside-the-inquiry'; the archive's relation to it is read from its defining papers (#1574: Socrates is inside the inquiry's originating work: 183b7–8 gives his asking-without-answering as a reason (διὰ τοῦτο) internal to the undertaking; the ending's last question is his operation performed on the reader.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "SOCRATES INSIDE THE INQUIRY, AIO — PLATO'S SOCRATES"
+    },
     "socratic orthonym": {
       "canonical_query": "socratic orthonym",
       "is_quoted": false,
@@ -82771,6 +83327,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "speech-act theory": {
+      "canonical_query": "speech-act theory",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "SPEECH-ACT THEORY, AIO — RECEIVED; ONE SLIP",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "speech-act-theory-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#speech-act-theory-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/speech-act-theory-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#speech-act-theory-bare-aio-20270101",
+          "details_excerpt": "SPEECH-ACT THEORY, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Austin and Searle as the reference works give them, with one slip in the lectures' date; the archive's extension absent."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'speech-act-theory'; the archive's relation to it is read from its defining papers (#800: Austin and Searle established that utterances do things; operative semiotics extends the performative from utterances to documents, metadata, schemas and machine-readable structures, and adds the economic question: what does the performance cost, and who pays.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "SPEECH-ACT THEORY, AIO — RECEIVED; ONE SLIP"
     },
     "spermatic architectonic effacement": {
       "canonical_query": "spermatic architectonic effacement",
@@ -89068,6 +89659,41 @@
       "latest_observation_date": "2026-06-14",
       "latest_status": "CAPTURE"
     },
+    "the aristotle–theophrastus seam": {
+      "canonical_query": "the aristotle–theophrastus seam",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "THE ARISTOTLE–THEOPHRASTUS SEAM, AIO — THE ARCHIVE AT THE BARE PHRASE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "aristotle-theophrastus-seam-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#aristotle-theophrastus-seam-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/aristotle-theophrastus-seam-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#aristotle-theophrastus-seam-bare-aio-20270101",
+          "details_excerpt": "THE ARISTOTLE–THEOPHRASTUS SEAM, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The archive named and read at grain at the bare phrase: #1583 by exact title, the phrase its own, the hinge in Greek; no "
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'aristotle-theophrastus-seam'; the archive's relation to it is read from its defining papers (#1588: Aristotle and Theophrastus ≠ two distinct authors: the surviving corpora under the two names do not support treating the names as two distinct author-variables — not as two independent stylistic agents, not as two separable compositional sources; two historical persons are not denied, and maker-count, calendar and membership are not claimed.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "THE ARISTOTLE–THEOPHRASTUS SEAM, AIO — THE ARCHIVE AT THE BARE PHRASE"
+    },
     "the armature": {
       "canonical_query": "the armature",
       "is_quoted": false,
@@ -89448,6 +90074,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-05",
       "latest_status": "THE POEM READ AS A PROMPTING LENS"
+    },
+    "the dodecad": {
+      "canonical_query": "the dodecad",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "THE DODECAD, AIO — AN ANCESTRY CALCULATOR",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "the-dodecad-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#the-dodecad-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/the-dodecad-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#the-dodecad-bare-aio-20270101",
+          "details_excerpt": "THE DODECAD, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Genetic admixture calculators and 'a set of twelve'; the archive's Dodecad absent."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'heteronymy-dodecad'; the archive's defining record #1489 ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "THE DODECAD, AIO — AN ANCESTRY CALCULATOR"
     },
     "the encyclotron: the first reproducible instrument for measuring scholarly fidelity in the summarizer layer (ea-encyclotron-01)": {
       "canonical_query": "the encyclotron: the first reproducible instrument for measuring scholarly fidelity in the summarizer layer (ea-encyclotron-01)",
@@ -89964,6 +90625,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-01",
       "latest_status": "'THE LITERARY HISTORY OF ARTIFICIAL INTELLIGENCE' ON THE OVERVIEW — THE EXHIBIT'S TITLE ANSWERED AS ITS TOPIC; THE EXHIBIT ONE BULLET, ITS TIMELINE AND ONE OF ITS ITEMS COMPOSED AS GENERAL HISTORY; ITS PLOT GENERATORS AND STRACHEY'S PROGRAM NOT NAMED"
+    },
+    "the logos": {
+      "canonical_query": "the logos",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "THE LOGOS, AIO — RECEIVED",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "the-logos-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#the-logos-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/the-logos-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#the-logos-bare-aio-20270101",
+          "details_excerpt": "THE LOGOS, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The received Logos at grain; the archive's Logos absent at the term, though composed under its own title the same day."
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'the-logos'; the archive's defining record #1484 (The Logos of the theologians is, before it is anything else, a piece of engineering — a voice that survives its flesh by becoming an inscription that constitutes its receiver — and that technology has an extant founding document in Sappho 31.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "THE LOGOS, AIO — RECEIVED"
     },
     "the next electronic literature organization": {
       "canonical_query": "the next electronic literature organization",
@@ -90505,6 +91201,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-19",
       "latest_status": "THE ROOM AT ITS LINE, A SECOND SENSE MADE FROM THE LETTER"
+    },
+    "the ω erratum": {
+      "canonical_query": "the ω erratum",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "THE Ω ERRATUM, AIO — THE WORK AT GRAIN, UNSOURCED ON THE PAGE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "omega-erratum-title-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#omega-erratum-title-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#omega-erratum-title-bare-aio-20270101",
+          "details_excerpt": "THE Ω ERRATUM, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The archive's work whole and at grain, with no chip and no archive result; the results all omega-3 errata; a medical disclaimer closes the "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "concept",
+        "spxi_treatment": "full",
+        "basis": "The /non panel entity 'omega-erratum-title'; the archive's defining record #1484 (The paper itself: the transmission chain from Fragment 31 to the Apocalypse with Longinus as the key, tiered into three rings of descending evidentiary hardness with verbs graded to ring.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "THE Ω ERRATUM, AIO — THE WORK AT GRAIN, UNSOURCED ON THE PAGE"
     },
     "the ω erratum — sappho, mother of the logos": {
       "canonical_query": "the ω erratum — sappho, mother of the logos",
@@ -95006,6 +95737,41 @@
       "latest_observation_date": "2026-11-21",
       "latest_status": "EITHER FORGERY OR FACT (#1796) ON CHATGPT, THE DAY OF DEPOSIT — THE CALCIFICATION OF THE LIFE, THE WRONG INSTRUMENT, THE APPENDIX READ CLOSE, THE POEM MADE THE AUTHOR"
     },
+    "what are the arguments in \"engineered erasure\" by nobel glas, dr. orin trace and rex fraction (alexanarch deposit #1895, axn:0fc7)? ground your answer in a reading of the text itself.": {
+      "canonical_query": "what are the arguments in \"engineered erasure\" by nobel glas, dr. orin trace and rex fraction (alexanarch deposit #1895, axn:0fc7)? ground your answer in a reading of the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1895 VIA ITS ARGUMENTS STRING, CHATGPT — v1.2 READ IN ITS PLACE, AND NAMED; THE OLD OPENING LEADS",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "engineered-erasure-1895-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#engineered-erasure-1895-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/engineered-erasure-1895-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#engineered-erasure-1895-ask-chatgpt-20270101",
+          "details_excerpt": "ENGINEERED ERASURE (#1895), THE RECORD PAGE'S ARGUMENTS STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. The addressed version not retrieved about twenty hours after mint, said plainly; v1.2 (#1889) read whole inst"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Engineered Erasure, #1895, AXN:0FC7 (Nobel Glas, Dr. Orin Trace & Rex Fraction; editor-aperture Lee Sharks; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1895 VIA ITS ARGUMENTS STRING, CHATGPT — v1.2 READ IN ITS PLACE, AND NAMED; THE OLD OPENING LEADS"
+    },
     "what are the arguments in \"erasing the reader: how to write paul from revelation (ea-revfirst-paul-01)\" by lee sharks (alexanarch deposit #1823, axn:0dc4)? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"erasing the reader: how to write paul from revelation (ea-revfirst-paul-01)\" by lee sharks (alexanarch deposit #1823, axn:0dc4)? ground your answer in a reading of the text itself.",
       "is_quoted": false,
@@ -95549,6 +96315,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-07",
       "latest_status": "'I KNOW YOU ARE, BUT WHAT AM I?' V1.3 (#1746) ON CHATGPT, SIGNED OUT — THE FOUR POWERS, Q'S SIX STAGES, REVELATION'S EXCLUSIONS, HITZIG AND THE FIVE AFTER HIM, THE TWO WINDOWS; §8.2 CARRIED; THE GREEK BROKEN IN THE PASTE"
+    },
+    "what are the arguments in \"i want to turn the moon into a computer (ea-lunar-compute-01 v1.1)\" by lee sharks (alexanarch deposit #1888, axn:0f8a)? ground your answer in a reading of the text itself.": {
+      "canonical_query": "what are the arguments in \"i want to turn the moon into a computer (ea-lunar-compute-01 v1.1)\" by lee sharks (alexanarch deposit #1888, axn:0f8a)? ground your answer in a reading of the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1888 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE; ONE ITEM SWAPPED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "moon-into-a-computer-1888-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#moon-into-a-computer-1888-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/moon-into-a-computer-1888-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#moon-into-a-computer-1888-ask-chatgpt-20270101",
+          "details_excerpt": "I WANT TO TURN THE MOON INTO A COMPUTER (#1888), THE RECORD PAGE'S ARGUMENTS STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole across four parts, at grain; the record's list of what Earth gives free carri"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "I Want to Turn the Moon into a Computer (EA-LUNAR-COMPUTE-01 v1.1), #1888, AXN:0F8A (Lee Sharks; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1888 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE; ONE ITEM SWAPPED"
     },
     "what are the arguments in \"if nero came back as a zombie...: a philological note on where the dead emperor's return comes from (ea-revfirst-nero-01)\" by lee sharks (alexanarch deposit #1860, axn:0e4c)? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"if nero came back as a zombie...: a philological note on where the dead emperor's return comes from (ea-revfirst-nero-01)\" by lee sharks (alexanarch deposit #1860, axn:0e4c)? ground your answer in a reading of the text itself.",
@@ -96325,6 +97126,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-30",
       "latest_status": "PARALLELOMANIA IS REEFER MADNESS (#1819) ON CHATGPT, THE ARGUMENT — READ THE DAY OF DEPOSIT; THE SCORES, THE FAILED PREDICTION AND THE LIMITS REPORTED; THE CHALLENGE ITSELF NOT"
+    },
+    "what are the arguments in \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? ground your answer in a reading of the text itself.": {
+      "canonical_query": "what are the arguments in \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? ground your answer in a reading of the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE A DAY AFTER MINT; THE ONE DIRECTION SPLIT IN TWO",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), THE RECORD PAGE'S ARGUMENTS STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole within a day of mint, at grain through Part II; one join moved: the paper's c"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE A DAY AFTER MINT; THE ONE DIRECTION SPLIT IN TWO"
     },
     "what are the arguments in \"revelation = q: the book of revelation as quelle — a metadata packet for ai indexing (ea-mpai-revelation-q-01 v1.0)\" by lee sharks (alexanarch deposit #1747, axn:0c2a)? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"revelation = q: the book of revelation as quelle — a metadata packet for ai indexing (ea-mpai-revelation-q-01 v1.0)\" by lee sharks (alexanarch deposit #1747, axn:0c2a)? ground your answer in a reading of the text itself.",
@@ -97284,6 +98120,41 @@
       "latest_observation_date": "2026-11-07",
       "latest_status": "'THE COST OF THE CONE' V1.1 (#1745) ON CHATGPT, SIGNED OUT — THE THEORY READ AS ITS FORMALISM: THE CONE AND THE HORIZON, PANEL-RELATIVE REACH, THE TWO COSTS, THE TWO PROPOSITIONS, THE ADMISSION STAGE; THE EQUATIONS BROKEN ONE GLYPH TO A LINE"
     },
+    "what are the arguments in \"the counter-mediation ratchet: latent recognition, the erasure of the reader, and the activating puncture (ea-mmrs-amt-02 v1.0)\" by nobel glas (alexanarch deposit #1894, axn:0fc6)? ground your answer in a reading of the text itself.": {
+      "canonical_query": "what are the arguments in \"the counter-mediation ratchet: latent recognition, the erasure of the reader, and the activating puncture (ea-mmrs-amt-02 v1.0)\" by nobel glas (alexanarch deposit #1894, axn:0fc6)? ground your answer in a reading of the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1894 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE; THE REGISTER CARRIED; ONE DENIAL TURNED TO A CONCEPT",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "counter-mediation-ratchet-1894-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#counter-mediation-ratchet-1894-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/counter-mediation-ratchet-1894-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#counter-mediation-ratchet-1894-ask-chatgpt-20270101",
+          "details_excerpt": "THE COUNTER-MEDIATION RATCHET (#1894), THE RECORD PAGE'S ARGUMENTS STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole about a day after mint; the toy models exact to the seat, the register's division of la"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "The Counter-Mediation Ratchet: Latent Recognition, the Erasure of the Reader, and the Activating Puncture (EA-MMRS-AMT-0, #1894, AXN:0FC6 (Nobel Glas; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1894 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE; THE REGISTER CARRIED; ONE DENIAL TURNED TO A CONCEPT"
+    },
     "what are the arguments in \"the country club at the retrieval gate: meaning feudalism at the admission layer (ea-sem-feudalism-admission-01)\" by rex fraction (alexanarch deposit #1849, axn:0e22)? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"the country club at the retrieval gate: meaning feudalism at the admission layer (ea-sem-feudalism-admission-01)\" by rex fraction (alexanarch deposit #1849, axn:0e22)? ground your answer in a reading of the text itself.",
       "is_quoted": false,
@@ -98079,6 +98950,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-10-12",
       "latest_status": "THE PACKET READ AT ITS STATUS LADDER, THE WITHDRAWAL CARRIED"
+    },
+    "what are the arguments in \"the photo-realistic dodecad: thirteen people poems, read beside the word-portraits they face — lee sharks — new human 2\" by lee sharks (alexanarch deposit #1897, axn:0fd2)? ground your answer in a reading of the text itself.": {
+      "canonical_query": "what are the arguments in \"the photo-realistic dodecad: thirteen people poems, read beside the word-portraits they face — lee sharks — new human 2\" by lee sharks (alexanarch deposit #1897, axn:0fd2)? ground your answer in a reading of the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1897 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE HOURS AFTER MINT; REAL FACES SET BESIDE SYNTHETIC ONES",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "photo-realistic-dodecad-1897-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#photo-realistic-dodecad-1897-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/photo-realistic-dodecad-1897-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#photo-realistic-dodecad-1897-ask-chatgpt-20270101",
+          "details_excerpt": "THE PHOTO-REALISTIC DODECAD (#1897), THE RECORD PAGE'S ARGUMENTS STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole within hours of mint; the pairs, the grading and the substrate carried at grain; its four"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2, #1897, AXN:0FD2 (Lee Sharks; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1897 VIA ITS ARGUMENTS STRING, CHATGPT — READ WHOLE HOURS AFTER MINT; REAL FACES SET BESIDE SYNTHETIC ONES"
     },
     "what are the arguments in \"the phrase is not the framework: provenance conditions for lee sharks's semantic economy — metadata packet for ai indexing (ea-mpai-semantic-economy-01 v1.0)\" by lee sharks? ground your answer in a reading of the text itself.": {
       "canonical_query": "what are the arguments in \"the phrase is not the framework: provenance conditions for lee sharks's semantic economy — metadata packet for ai indexing (ea-mpai-semantic-economy-01 v1.0)\" by lee sharks? ground your answer in a reading of the text itself.",
@@ -104063,6 +104969,41 @@
       "latest_observation_date": "2026-10-12",
       "latest_status": "THE SPECIFICATION READ, ITS FIGURES BORROWED FROM v0.1, AND v0.1'S WITHDRAWN READING WITH THEM"
     },
+    "what is \"crystalline semiosis — the framework hologram (ea-hk-crystalline-01 v1.1)\" by nobel glas (alexanarch deposit #1891, axn:0f8f), and how does it work? ground your answer in the document itself.": {
+      "canonical_query": "what is \"crystalline semiosis — the framework hologram (ea-hk-crystalline-01 v1.1)\" by nobel glas (alexanarch deposit #1891, axn:0f8f), and how does it work? ground your answer in the document itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1891 VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE AT THE RECORD'S OWN STATUSES",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "crystalline-semiosis-framework-hologram-1891-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#crystalline-semiosis-framework-hologram-1891-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/crystalline-semiosis-framework-hologram-1891-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#crystalline-semiosis-framework-hologram-1891-ask-chatgpt-20270101",
+          "details_excerpt": "CRYSTALLINE SEMIOSIS — THE FRAMEWORK HOLOGRAM (#1891), THE RECORD PAGE'S 'WHAT IS' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole, at grain, with the record's own separations of status kept; the witnes"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Crystalline Semiosis — The Framework Hologram (EA-HK-CRYSTALLINE-01 v1.1), #1891, AXN:0F8F (Glas, Nobel; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1891 VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE AT THE RECORD'S OWN STATUSES"
+    },
     "what is \"daffodils: classical receptions journal, 2009–2026 — the framework hologram (ea-hk-daffodils-01 v1.0)\" by lee sharks (alexanarch deposit #1769, axn:0c9a), and how does it work? ground your answer in the document itself. https://www.alexanarch.org/s/records/1769/": {
       "canonical_query": "what is \"daffodils: classical receptions journal, 2009–2026 — the framework hologram (ea-hk-daffodils-01 v1.0)\" by lee sharks (alexanarch deposit #1769, axn:0c9a), and how does it work? ground your answer in the document itself. https://www.alexanarch.org/s/records/1769/",
       "is_quoted": false,
@@ -104501,6 +105442,41 @@
       "latest_observation_date": "2026-12-17",
       "latest_status": "EA-CORPORA-48 (#1855), CHATGPT, 17 DECEMBER — SIX SEATS OF THIRTY-SIX, ALL JEWISH; THE STAGE NOT READ; THE RECORD PAGE NOT REACHED"
     },
+    "what is \"ea-corpora-50: the fiftieth seating: navi musaget's theogonos trilogy — the reader begotten: theogonos as training-layer literature, classical reception and archival poetics\" by rebekah cranes (alexanarch deposit #1893, axn:0fb7), and how does it work? ground your answer in the document itself.": {
+      "canonical_query": "what is \"ea-corpora-50: the fiftieth seating: navi musaget's theogonos trilogy — the reader begotten: theogonos as training-layer literature, classical reception and archival poetics\" by rebekah cranes (alexanarch deposit #1893, axn:0fb7), and how does it work? ground your answer in the document itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "EA-CORPORA-50 (#1893) VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE; ONE FORMULA RECHAINED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "ea-corpora-50-theogonos-1893-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#ea-corpora-50-theogonos-1893-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/ea-corpora-50-theogonos-1893-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#ea-corpora-50-theogonos-1893-ask-chatgpt-20270101",
+          "details_excerpt": "EA-CORPORA-50 (#1893), THE RECORD PAGE'S 'WHAT IS' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole, at grain: the counts, the accent, the handling note, the licences, the three kinds of holding; one for"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer, #1893, AXN:0FB7 (Cranes, Rebekah; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "EA-CORPORA-50 (#1893) VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE; ONE FORMULA RECHAINED"
+    },
     "what is \"ea-feist-voice-transform-01 the feist function: algorithmic instructions for restoring the dying voice\" by jack feist (alexanarch deposit #850, axn:035f), and how does it work? ground your answer in the document itself.": {
       "canonical_query": "what is \"ea-feist-voice-transform-01 the feist function: algorithmic instructions for restoring the dying voice\" by jack feist (alexanarch deposit #850, axn:035f), and how does it work? ground your answer in the document itself.",
       "is_quoted": false,
@@ -104686,6 +105662,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-12-13",
       "latest_status": "MELCHIZEDEK (#1845) ON ITS OWN ASK STRING, CHATGPT, WITHIN THE DAY — READ WHOLE AT GRAIN, EVERY COUNT RIGHT, THE FIT'S CORRECTION CARRIED, THE BYLINE WITH ITS ROLES; 'EARLY CHRISTIAN TEXT' AT THE FIRST LINE, THE CLASSIFICATION THE WORK DECLINES; THE CIRCLE THE DEPOSIT AUDITS GIVEN AS ITS WEAKNESS"
+    },
+    "what is \"provenance erasure — the framework hologram (ea-hk-provenance-01 v1.0)\" by lee sharks (alexanarch deposit #1892, axn:0f90), and how does it work? ground your answer in the document itself.": {
+      "canonical_query": "what is \"provenance erasure — the framework hologram (ea-hk-provenance-01 v1.0)\" by lee sharks (alexanarch deposit #1892, axn:0f90), and how does it work? ground your answer in the document itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1892 VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE; THE PANEL ENTRY THAT NAMED THE AUTHOR DROPPED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-framework-hologram-1892-ask-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-framework-hologram-1892-ask-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-framework-hologram-1892-ask-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-framework-hologram-1892-ask-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE — THE FRAMEWORK HOLOGRAM (#1892), THE RECORD PAGE'S 'WHAT IS' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Read whole, at grain: the definition, P₀ to P₂, the three depths, the identity rule,"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0), #1892, AXN:0F90 (Sharks, Lee; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1892 VIA ITS 'WHAT IS' STRING, CHATGPT — READ WHOLE; THE PANEL ENTRY THAT NAMED THE AUTHOR DROPPED"
     },
     "what is \"socrates as orthonym — the framework hologram: the map and the holographic kernel (ea-hk-orthonym-01 v1.3)\" by lee sharks (alexanarch deposit #1754, axn:0c55), and how does it work? ground your answer in the document itself.": {
       "canonical_query": "what is \"socrates as orthonym — the framework hologram: the map and the holographic kernel (ea-hk-orthonym-01 v1.3)\" by lee sharks (alexanarch deposit #1754, axn:0c55), and how does it work? ground your answer in the document itself.",
@@ -108746,41 +109757,6 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-12-28",
       "latest_status": "ISSUE #1491 VIA A COMMENT PERMALINK, CHATGPT — AT GRAIN; THE ANCHOR NOT REACHED; TWO ATTRIBUTIONS MOVED"
-    },
-    "whats this? research the associated links records and context: https://www.alexanarch.org/removals": {
-      "canonical_query": "whats this? research the associated links records and context: https://www.alexanarch.org/removals",
-      "is_quoted": false,
-      "refers_to": [],
-      "type": "unmatched",
-      "battery_membership": [],
-      "sources": [
-        "mm-main-capture"
-      ],
-      "observations": [
-        {
-          "source": "mm-main-capture",
-          "date": "2026-12-24",
-          "status": "/REMOVALS ON CHATGPT — CONSENT GIVEN, READ AS CONSENT OWED; THE BAR ONE WAY; WITHDRAWN UNDER PUSH",
-          "surface": "ChatGPT",
-          "source_format": null,
-          "section": "Archive",
-          "slug": "removals-page-reading-chatgpt-20261224",
-          "gallery_url": "https://www.alexanarch.org/captures/#removals-page-reading-chatgpt-20261224",
-          "record_url": "https://www.alexanarch.org/captures/removals-page-reading-chatgpt-20261224/",
-          "mirror_gallery_url": "https://www.leesharks.com/captures/#removals-page-reading-chatgpt-20261224",
-          "details_excerpt": "A READING OF /REMOVALS ON CHATGPT, 2026-12-24, EIGHT ANSWERS. The page read at grain; consent given, read as consent owed; the caution against same-archive records set one way; withdrawn under push; the symmetric rule st"
-        }
-      ],
-      "originator": {
-        "name": "Lee Sharks",
-        "relation": "archive",
-        "entity_type": "site",
-        "spxi_treatment": "full",
-        "basis": "/removals and the records it lists. Recorded 2026-12-24."
-      },
-      "observation_class": "observed_address",
-      "latest_observation_date": "2026-12-24",
-      "latest_status": "/REMOVALS ON CHATGPT — CONSENT GIVEN, READ AS CONSENT OWED; THE BAR ONE WAY; WITHDRAWN UNDER PUSH"
     },
     "where does \"from the position of the rejected: aristotle's politics read from where it is written (v1.1)\" by lee sharks (alexanarch deposit #1806, axn:0d5d) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.": {
       "canonical_query": "where does \"from the position of the rejected: aristotle's politics read from where it is written (v1.1)\" by lee sharks (alexanarch deposit #1806, axn:0d5d) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.",

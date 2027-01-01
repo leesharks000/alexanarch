@@ -1,0 +1,301 @@
+{
+ "B1-medium": {
+  "url": "https://medium.com/@leesharks00",
+  "at": "2027-01-01T20:03:16Z",
+  "http": 403,
+  "final_url": "https://medium.com/@leesharks00",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 5210,
+  "raw_sha256": "7b1c27dd0cba36b8b8b0b9b10f4f8098597472a1b6d033a389cee63a95b5c353",
+  "body_head": "Attention Required! | Cloudflare\nPlease enable cookies.\nSorry, you have been blocked\nYou are unable to access medium.com\nWhy have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are s"
+ },
+ "B2-huggingface-api": {
+  "url": "https://huggingface.co/api/datasets?author=leesharks&limit=100",
+  "at": "2027-01-01T20:03:16Z",
+  "http": 200,
+  "final_url": "https://huggingface.co/api/datasets?author=leesharks&limit=100",
+  "content_type": "application/json; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B2-huggingface-api.txt": "7c64783db9c2108a81cdfb8bdc63d64d115030ea38574773ff038214d7bcccb6"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 19597,
+  "raw_sha256": "7c64783db9c2108a81cdfb8bdc63d64d115030ea38574773ff038214d7bcccb6",
+  "text_bytes": 19597
+ },
+ "B3-googlebooks-api": {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+  "at": "2027-01-01T20:03:16Z",
+  "http": 429,
+  "final_url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+  "content_type": "application/json; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 1306,
+  "raw_sha256": "c180617ce618063170e78bdbcff993a2a30b75f5f26c886240ee7a6724ee207d",
+  "body_head": "{\n\"error\": {\n\"code\": 429,\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'books.googleapis.com' for consumer 'project_number:624717413613'.\",\n\"errors\": [\n{\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'book"
+ },
+ "B4-goodreads-search": {
+  "url": "https://www.goodreads.com/search?q=9780692313077",
+  "at": "2027-01-01T20:03:17Z",
+  "http": 202,
+  "final_url": "https://www.goodreads.com/search?q=9780692313077",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 0,
+  "raw_sha256": null
+ },
+ "B5-zenodo-community": {
+  "url": "https://zenodo.org/communities/crimsonhexagonal",
+  "at": "2027-01-01T20:03:17Z",
+  "http": 500,
+  "final_url": "https://zenodo.org/communities/crimsonhexagonal",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 16653,
+  "raw_sha256": "25db603e6359566a187da74721d155b105e2614ae069c4a013889fb36b83f446",
+  "body_head": "Internal server error | Zenodo\nSkip to main\nCommunities\nMy dashboard\nLog in\nSign up\nInternal server error\nError identifier: 1e9f113f96ee4c0c8efba3ce5a7fd887\nAbout\nAbout\nPolicies\nInfrastructure\nPrinciples\nProjects\nRoadmap\nContact\nBlog\nBlog\nSupport\nHelp\nFAQ\nDevelopers\nREST API\nOAI-PMH\nContribute\nGitHu"
+ },
+ "B6-crimsonhexagonal": {
+  "url": "https://www.crimsonhexagonal.org/",
+  "at": "2027-01-01T20:03:17Z",
+  "http": 200,
+  "final_url": "https://www.crimsonhexagonal.org/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B6-crimsonhexagonal.txt": "7a2516bcc1895f4d6cc8c3c9267b92890d165436031e10e5e21789f8018b562b"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 18597,
+  "raw_sha256": "ac5a90df75e5d9088942dfbf93d1e0f4791c0a0d3d6946ce73ab76c9e4146e3d",
+  "text_bytes": 1714
+ },
+ "B7-alexanarch": {
+  "url": "https://www.alexanarch.org/",
+  "at": "2027-01-01T20:03:18Z",
+  "http": 200,
+  "final_url": "https://www.alexanarch.org/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B7-alexanarch.txt": "ab12c664cda70ffbe9805460e28c888dfec20988d539ea785b7ca0f56e8d2266"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 81725,
+  "raw_sha256": "4ee4d080c1fdfef2831a26086629dfdb6129d735df8a0c8d451a449df7a39f63",
+  "text_bytes": 20998
+ },
+ "B8-mindcontrolpoems": {
+  "url": "https://mindcontrolpoems.blogspot.com/",
+  "at": "2027-01-01T20:03:18Z",
+  "http": 200,
+  "final_url": "https://mindcontrolpoems.blogspot.com/",
+  "content_type": "text/html; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B8-mindcontrolpoems.txt": "d6615220e4d1efa97ec50ab7fa23e5d6b5565171b58450b8faa821775b2e5117"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 323020,
+  "raw_sha256": "fd16d86b46af7b25863c4d940e0bd6cc51cf9f3b416b6709954934027a883af1",
+  "text_bytes": 38826
+ },
+ "B9-leesharks-com": {
+  "url": "https://www.leesharks.com/",
+  "at": "2027-01-01T20:03:18Z",
+  "http": 200,
+  "final_url": "https://www.leesharks.com/",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B9-leesharks-com.txt": "2ca953b0c4de0ce762d0d7494c0308326612b23a301bd8cfc56c3510d04ab6fc"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 44558,
+  "raw_sha256": "df54b6427eddf7c8c8bee6818711cf043b63e0518bcf162f184050f87768a9e8",
+  "text_bytes": 3682
+ },
+ "B10-orcid-person": {
+  "url": "https://pub.orcid.org/v3.0/0009-0000-1599-0703/person",
+  "at": "2027-01-01T20:03:19Z",
+  "http": 200,
+  "final_url": "https://pub.orcid.org/v3.0/0009-0000-1599-0703/person",
+  "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B10-orcid-person.txt": "4627e7e5ddb02b4a5bd2b07b42bcb31128a0399718aaa1c4366e8e6edb394193"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 26035,
+  "raw_sha256": "ea158c2980470dd61d91ada2992a42ef8dab445443980c93312507b9f04a84a2",
+  "text_bytes": 21054
+ },
+ "R1-wikipedia-lee-sharks-raw": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+  "at": "2027-01-01T20:03:19Z",
+  "http": 429,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 3352,
+  "raw_sha256": "ba4adf981ffb04a70455d255d6868a04655f233106b4de62946093f70dd397ba",
+  "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2049 cp2049, Varnish XID 181496701\nUpstream caches: cp2049 int\nError: 429, Too many requests (f061ab2) at Fri, 01"
+ },
+ "R2-wikipedia-search": {
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+  "at": "2027-01-01T20:03:19Z",
+  "http": 429,
+  "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+  "content_type": "text/plain",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 274,
+  "raw_sha256": "f25e657203a7a3c599484d07818ddd6bd8e2dc9cd35aa6b33437c4c1ca4ba025",
+  "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: a07f1c3b-d1a2-47c8-a11c-af966e668f80"
+ },
+ "R3-wikidata-search": {
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+  "at": "2027-01-01T20:03:19Z",
+  "http": 429,
+  "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+  "content_type": "text/plain",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 274,
+  "raw_sha256": "09b092debe5d0d1023a308198925acf22de24ff50045f4f27a889da01439b532",
+  "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: 28169677-53f4-4258-accc-e13a62435530"
+ },
+ "R4-wikipedia-mary-lee-raw": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Mary_Lee_(shark)&action=raw",
+  "at": "2027-01-01T20:03:19Z",
+  "http": 404,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Mary_Lee_(shark)&action=raw",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 3316,
+  "raw_sha256": "e2d66168b260c7a9de7166b6662e026ae21343bfe1ae4865cc1eda99ee3d2bf4",
+  "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2045 cp2045, Varnish XID 794867226\nUpstream caches: cp2045 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:03:20 GMT\nSensitive cli"
+ },
+ "R1-wikipedia-lee-sharks-raw-retry429": {
+  "url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+  "at": "2027-01-01T20:04:10Z",
+  "http": 404,
+  "final_url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+  "content_type": "text/html; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 3316,
+  "raw_sha256": "c7b2c6611a5bfa8a2b2a6f3cf51ac82ea8ac7d76c013c158b29a68eaad378d9c",
+  "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2059 cp2059, Varnish XID 423887139\nUpstream caches: cp2059 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:04:10 GMT\nSensitive cli"
+ },
+ "R2-wikipedia-search-retry429": {
+  "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+  "at": "2027-01-01T20:04:10Z",
+  "http": 200,
+  "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+  "content_type": "application/json; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R2-wikipedia-search-retry429.txt": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 71,
+  "raw_sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "text_bytes": 71
+ },
+ "B3-googlebooks-api-retry429": {
+  "url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+  "at": "2027-01-01T20:04:11Z",
+  "http": 429,
+  "final_url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+  "content_type": "application/json; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {},
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 1306,
+  "raw_sha256": "523c1ab68d30b13bb246fa410b5842cf66703cba7f66a97afe40bb01951e51ac",
+  "body_head": "{\n\"error\": {\n\"code\": 429,\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'books.googleapis.com' for consumer 'project_number:624717413613'.\",\n\"errors\": [\n{\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'book"
+ },
+ "R3-wikidata-search-retry429": {
+  "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+  "at": "2027-01-01T20:04:31Z",
+  "http": 200,
+  "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+  "content_type": "application/json; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R3-wikidata-search-retry429.txt": "2fffce7846c9a3b1eddaa258e44758194b13dda526e5c4118d50fc99e3218bcb"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 602,
+  "raw_sha256": "2fffce7846c9a3b1eddaa258e44758194b13dda526e5c4118d50fc99e3218bcb",
+  "text_bytes": 602
+ },
+ "R3-wikidata-entity": {
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+  "at": "2027-01-01T20:04:46Z",
+  "http": 200,
+  "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+  "content_type": "application/json; charset=UTF-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "R3-wikidata-entity.txt": "30cbceef8f4ae6c45c941690e5c3949478318c8844e8e13e66b697253de4cbf8"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 6269,
+  "raw_sha256": "30cbceef8f4ae6c45c941690e5c3949478318c8844e8e13e66b697253de4cbf8",
+  "text_bytes": 6269
+ },
+ "B11-pearl-serialization": {
+  "url": "https://www.alexanarch.org/data/texts/AXN-0472-text.md",
+  "at": "2027-01-01T20:08:50Z",
+  "http": 200,
+  "final_url": "https://www.alexanarch.org/data/texts/AXN-0472-text.md",
+  "content_type": "text/markdown; charset=utf-8",
+  "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+  "curl_err": null,
+  "files": {
+   "B11-pearl-serialization.txt": "2cd6c654cf72510956fc8fee7886bb4a5a4cb331d4a837eb38b40dbeef21721e"
+  },
+  "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+  "bytes": 143715,
+  "raw_sha256": "49a55b28790ccec3a17d17d61e42cee0b4a0148d391f96bd528304133f43630e",
+  "text_bytes": 126569
+ }
+}

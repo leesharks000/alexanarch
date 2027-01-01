@@ -31,6 +31,16 @@ from collections import defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
+
+def _wd_banner(a):
+    # 2027-01-01: positions of kind 'editorial' are withdrawn by editorial decision (operator, 2026-12-31): a neutral notice, no link to /removals/.
+    if a.get("kind") == "editorial":
+        return (html.escape(a.get("withdrawn_reason") or "Withdrawn from public circulation by editorial decision.") +
+                " Its query, transcript, analysis and measures are not kept in public; the position and its identifiers are kept. Not to be cited as the capture.")
+    return ("This capture was withdrawn on 20 December 2026, under protest. Its query, transcript, analysis and measures are not kept in public;\n"
+            "the position and its identifiers are kept, because removing them would hide the withdrawal. Not to be cited as the capture.\n"
+            '<div style="margin-top:8px"><a href="/removals/" style="color:#1a3a5c">The notice of removal</a></div>')
+
 def _md_inline(t):
     """The wiki article's inline emphasis (**bold**, *italic*), escaped and rendered."""
     import re as _re
@@ -369,7 +379,7 @@ machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
             if hx in idx:
                 print(f"axn resolver: withdrawn capture position {hx} collides; not written", file=_sys_axd.stderr); continue
             axn_url = f"https://www.alexanarch.org/s/axn/{hx}/"
-            idx[hx] = {"source": "capture", "status": "WITHDRAWN", "root": a['root'], "record": "https://www.alexanarch.org/removals/",
+            idx[hx] = {"source": "capture", "status": "WITHDRAWN", "root": a['root'], "record": (None if a.get("kind") == "editorial" else "https://www.alexanarch.org/removals/"),
                        "observations": [{"axn": o['axn'], "sha256": o['sha256'], "date": o.get('date'), "surface": o.get('surface')} for o in a['observations']]}
             cap_lm[hx] = a.get('withdrawn_at') or a.get('allocated') or ''
             rows = "".join(f"<section><h2><code>{html.escape(o['axn'])}</code></h2>\n<dl><dt>Observation</dt><dd>{html.escape(str(o.get('surface') or ''))}, "
@@ -394,9 +404,7 @@ machine index: <a href="/api/axn-index.json">/api/axn-index.json</a></p>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
 <div style="border:1px solid #d8a9a9;background:#fdf4f4;padding:14px 18px;margin:0 0 18px;border-radius:4px;font-size:.92em;line-height:1.6">
 <div style="font-family:ui-monospace,monospace;font-size:.78em;letter-spacing:.12em;text-transform:uppercase;color:#a41623;margin-bottom:6px">Withdrawn capture — not the capture</div>
-This capture was withdrawn on 20 December 2026, under protest. Its query, transcript, analysis and measures are not kept in public;
-the position and its identifiers are kept, because removing them would hide the withdrawal. Not to be cited as the capture.
-<div style="margin-top:8px"><a href="/removals/" style="color:#1a3a5c">The notice of removal</a></div>
+{_wd_banner(a)}
 </div>
 <h1>{html.escape(a['root'])}</h1>
 <dl>

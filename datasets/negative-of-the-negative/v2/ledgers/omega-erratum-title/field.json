@@ -1,0 +1,1092 @@
+{
+ "row": "omega-erratum-title",
+ "address": "the Ω erratum",
+ "addresses": [
+  "the Ω erratum"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline findings, stated limits and falsification conditions; quotes verbatim from the saved texts (tag-stripped HTML or raw wikitext), the seated originals, or the fetch records for absent pages, whitespace-normalised for the check, multi-part quotes joined by ' … ', each part checked; 27/27 verified by script",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "B_R": [
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9"
+  ],
+  "B_O": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8"
+  ],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, every card on T's rail and every source its body names (T has no card: B_D is the body's names, the venue B1 and the archive's record B2 located by the exact names T gives, and the two homonyms its parenthetical names, B3 and B4); B_R, the entity's own pages (the v1.0 record B5), the record of Wikipedia's absence (B6), the article on the genre word (B7), and two received texts of the title's phrase seated in the archive's originals library (B8 Maximus, B9 Philo); B_O, the eight ordinary results beneath the composition, all external, and the image strip"
+ },
+ "B_note": "B_D (body-named; T has no card): B1 Grammata's catalogue page, B2 #1484's record page, B3 Wikipedia 'Omega (journal)' (a different Omega from the one T names), B4 Wikipedia 'Omega Centauri'. T's 'rulebooks for tabletop and card games' names a class with no page; recorded, not fetched. B_R: B5 #1483's record page, B6 Wikipedia (no article; search and Wikidata rate-limited, unreachable), B7 Wikipedia 'Erratum', B8 Maximus, Or. 18.7 (seated), B9 Philo, De fuga 109 (seated). B_O: eight ordinary results, every one an erratum to an omega-3 study, and four image results (CASRAI, Wikipedia 'Erratum', Yugipedia 'Card Errata:Constellar Omega', YouTube).",
+ "lineage_note": "Lineages: its name and its sequence; its versions and its record; reception of the work; the claim: the Logos as engineering; the encyclopedia; the instrument: Sappho 31; the key: Peri Hypsous; the name: Ω and errata; the phrase in the received texts; the rings and their warrant; the work, its author and its venue",
+ "pages": [
+  {
+   "id": "B1",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named: the venue",
+   "card": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+   "description": "https://www.alexanarch.org/where/grammata/, the journal's catalogue page (generated from the registry 2027-01-01); HTTP 200; T names the journal ('Published in Grammata: Journal of Operative Philology'); no card; located by the name T gives",
+   "readable": true,
+   "files": {
+    "B1-grammata.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B1-grammata.txt",
+     "sha256": "79c9d2949e0e68bb44a0390ce9cb0edd6746e20ee9c5e005d10c42c094ecf519",
+     "bytes": 44663
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/where/grammata/",
+     "at": "2027-01-01T20:29:28Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/where/grammata/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B1-grammata.txt": "79c9d2949e0e68bb44a0390ce9cb0edd6746e20ee9c5e005d10c42c094ecf519"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 87131,
+     "raw_sha256": "fcc11419bc618a7397c2a3664444171bd588b711fff6cbb53fbd171063aed7be",
+     "text_bytes": 44663,
+     "id": "B1-grammata"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "id": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named: the archive's record of the work",
+   "card": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+   "description": "https://www.alexanarch.org/s/records/1484/, the deposit's record page with its full text; HTTP 200; T names the archive ('archived on Alexanarch') and gives the exact title; no card; located by the exact title T gives",
+   "readable": true,
+   "files": {
+    "B2-record-1484.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt",
+     "sha256": "72e12a17bccef5a7820c1174c1cec57e68ad2daa9820e8a542739c85d31612eb",
+     "bytes": 56150
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/s/records/1484/",
+     "at": "2027-01-01T20:29:28Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/s/records/1484/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B2-record-1484.txt": "72e12a17bccef5a7820c1174c1cec57e68ad2daa9820e8a542739c85d31612eb"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 150681,
+     "raw_sha256": "033ce2919326aaa1be93a9ab9f7291bc2b2e5721ef0853850ab9ef58bac37896",
+     "text_bytes": 56150,
+     "id": "B2-record-1484"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16"
+   ]
+  },
+  {
+   "id": "B3",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named: a homonym (journal errata)",
+   "card": "Wikipedia — Omega (journal) (the homonym T's body names: 'Omega: The International Journal of Management Science')",
+   "description": "T's parenthetical names 'Omega: The International Journal of Management Science'; no page of that journal was located by name; the English Wikipedia article at the title 'Omega (journal)', fetched as raw wikitext (HTTP 200), is a different journal (SAGE's Omega, discipline 'Death'); recorded as the homonym's field and as the record that the journal T names is not the journal Wikipedia holds at the name",
+   "readable": true,
+   "files": {
+    "B3-wikipedia-omega-journal-wikitext.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B3-wikipedia-omega-journal-wikitext.txt",
+     "sha256": "732fbdd3ee43e3e3bae646a0b42ab0fabd6a5b0f7c9eb834fc97cb46a5de1d2a",
+     "bytes": 2908
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Omega_(journal)&action=raw",
+     "at": "2027-01-01T20:29:29Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Omega_(journal)&action=raw",
+     "content_type": "text/x-wiki; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B3-wikipedia-omega-journal-wikitext.txt": "732fbdd3ee43e3e3bae646a0b42ab0fabd6a5b0f7c9eb834fc97cb46a5de1d2a"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3105,
+     "raw_sha256": "ab431dc9ca7a443380cfe13fd0ff88a8d51df5943bce02d3e4accaba99375372",
+     "text_bytes": 2908,
+     "id": "B3-wikipedia-omega-journal-wikitext"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F17",
+    "F18"
+   ]
+  },
+  {
+   "id": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named: a homonym (astrophysics)",
+   "card": "Wikipedia — Omega Centauri (the homonym T's body names: 'astrophysics papers on Omega Centauri')",
+   "description": "raw wikitext HTTP 429 (rate limit), then on one retry of the same request HTTP 200",
+   "readable": true,
+   "files": {
+    "B4-wikipedia-omega-centauri-wikitext-retry429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B4-wikipedia-omega-centauri-wikitext-retry429.txt",
+     "sha256": "49832357b2c057694abc140b0890f8773cd5c98856b5db7062e2c9b62a5c5b7e",
+     "bytes": 30488
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Omega_Centauri&action=raw",
+     "at": "2027-01-01T20:29:29Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Omega_Centauri&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "8e8a91eabc50e529eab668f253c55c07f5dd59afdcb74c60cdbc8e60d8308e05",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 112241682\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "B4-wikipedia-omega-centauri-wikitext"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Omega_Centauri&action=raw",
+     "at": "2027-01-01T20:30:02Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Omega_Centauri&action=raw",
+     "content_type": "text/x-wiki; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B4-wikipedia-omega-centauri-wikitext-retry429.txt": "49832357b2c057694abc140b0890f8773cd5c98856b5db7062e2c9b62a5c5b7e"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 31290,
+     "raw_sha256": "b0356dadaddb2bfe170a87d6ffd7a8e3562cedcc0cbd637ccbfc31292d5d6476",
+     "text_bytes": 30488,
+     "id": "B4-wikipedia-omega-centauri-wikitext-retry429"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F19"
+   ]
+  },
+  {
+   "id": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "role": "B_R: the first version's record",
+   "card": "Alexanarch — #1483, the Ω erratum (v1.0), the record page (the entity's own page)",
+   "description": "https://www.alexanarch.org/s/records/1483/; HTTP 200; not surfaced by T",
+   "readable": true,
+   "files": {
+    "R1-record-1483.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R1-record-1483.txt",
+     "sha256": "9ec36c91e4f5ea6e2ea6e2f169641e982581c3866808cbf513833b38e7107fdc",
+     "bytes": 50269
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/s/records/1483/",
+     "at": "2027-01-01T20:29:29Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/s/records/1483/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R1-record-1483.txt": "9ec36c91e4f5ea6e2ea6e2f169641e982581c3866808cbf513833b38e7107fdc"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 124829,
+     "raw_sha256": "71250aded120f30b78f78dc8323a918328feaef51d211f067dc8aeb4fc63c8e9",
+     "text_bytes": 50269,
+     "id": "R1-record-1483"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F20",
+    "F21"
+   ]
+  },
+  {
+   "id": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "role": "B_R: the record of absence (§3.1(a))",
+   "card": "Wikipedia — 'Ω erratum', 'Mother of the Logos' (no article); Wikidata (unreachable)",
+   "description": "raw wikitext 'Ω_erratum' HTTP 404; raw wikitext 'Mother_of_the_Logos' HTTP 404; article-space search for \"Ω erratum\" and for \"mother of the logos\" HTTP 429, then on one retry HTTP 429 (unreachable); Wikidata wbsearchentities HTTP 429, then on one retry HTTP 429 (unreachable); the 404 bodies are kept in the fetch records",
+   "readable": true,
+   "files": {
+    "fetch-records.json": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/fetch-records.json",
+     "sha256": "b9f0e119615fe1068efaf5af4971725299a58982612dad32d475eb647dbdd421",
+     "bytes": 12899
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=%CE%A9_erratum&action=raw",
+     "at": "2027-01-01T20:32:05Z",
+     "http": 404,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=%CE%A9_erratum&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3315,
+     "raw_sha256": "71ed2c42c59604935b55091e17fde78ebf1bbcb90f1e1f6bf8a8e70331b4752b",
+     "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2059 cp2059, Varnish XID 418033271\nUpstream caches: cp2059 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:32:06 GMT\nSensitive cli",
+     "id": "R2-wikipedia-omega-erratum-wikitext"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Mother_of_the_Logos&action=raw",
+     "at": "2027-01-01T20:32:36Z",
+     "http": 404,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Mother_of_the_Logos&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3315,
+     "raw_sha256": "97fc7072ebda0011a26e969e83d0bf2157a3fe6f652522b0dbed5a5eb8c427af",
+     "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2059 cp2059, Varnish XID 408374883\nUpstream caches: cp2059 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:32:37 GMT\nSensitive cli",
+     "id": "R2-wikipedia-mother-of-the-logos-wikitext"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%CE%A9+erratum%22&format=json",
+     "at": "2027-01-01T20:29:29Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%CE%A9+erratum%22&format=json",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "5576c9c3e013689d22f19978b114ea7bcf537248ea3c8ca98a7f0c90b1d2d65d",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 120200067\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R3-wikipedia-search"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%CE%A9+erratum%22&format=json",
+     "at": "2027-01-01T20:30:28Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%CE%A9+erratum%22&format=json",
+     "content_type": "text/plain",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 274,
+     "raw_sha256": "3e463899c2dd49564599afc9abf56569c47cfbbc08ee0049e7882a5c0365a618",
+     "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: 81e85e9d-3dcf-4b99-94a3-443bc1b004ca",
+     "id": "R3-wikipedia-search-retry429"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22mother+of+the+logos%22&format=json",
+     "at": "2027-01-01T20:29:30Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22mother+of+the+logos%22&format=json",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "e66eccc8d914ba8304c823e60f538cdb4b305b62f5a66cfb2d0e4d9b23eaabed",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 102428868\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R3-wikipedia-search-mother"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22mother+of+the+logos%22&format=json",
+     "at": "2027-01-01T20:30:53Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22mother+of+the+logos%22&format=json",
+     "content_type": "text/plain",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 274,
+     "raw_sha256": "48ee48ee947d9c9d70d336458d1c89fc080621a0af99ff022344c9c055761592",
+     "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: d16fc4a3-0b83-4961-a2e8-712ff5458205",
+     "id": "R3-wikipedia-search-mother-retry429"
+    },
+    {
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=%CE%A9%20erratum&language=en&format=json",
+     "at": "2027-01-01T20:29:30Z",
+     "http": 429,
+     "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=%CE%A9%20erratum&language=en&format=json",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "632ea42deef7fff06d991985583dec8545f8b60d74202c204ad4c311a6c97dce",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2053 cp2053, Varnish XID 611789761\nUpstream caches: cp2053 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R4-wikidata-search"
+    },
+    {
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=%CE%A9%20erratum&language=en&format=json",
+     "at": "2027-01-01T20:31:19Z",
+     "http": 429,
+     "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=%CE%A9%20erratum&language=en&format=json",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "29da9090b25802dedd831dfabb581dbdfd46c2b43771523733bc2c5df3c3e750",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2048 cp2048, Varnish XID 100136439\nUpstream caches: cp2048 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R4-wikidata-search-retry429"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F22"
+   ]
+  },
+  {
+   "id": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "role": "B_R: the genre word of the name",
+   "card": "Wikipedia — Erratum (the common noun of the name)",
+   "description": "the English Wikipedia article 'Erratum', raw wikitext (HTTP 200); also among the image results beneath T ('Erratum - Wikipedia', B_O)",
+   "readable": true,
+   "files": {
+    "R5-wikipedia-erratum-wikitext.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R5-wikipedia-erratum-wikitext.txt",
+     "sha256": "1db75f44c58790686643e3dd1a6215b7a247c35d03eb8921e4a9339d39c47d5a",
+     "bytes": 5681
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Erratum&action=raw",
+     "at": "2027-01-01T20:29:30Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Erratum&action=raw",
+     "content_type": "text/x-wiki; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R5-wikipedia-erratum-wikitext.txt": "1db75f44c58790686643e3dd1a6215b7a247c35d03eb8921e4a9339d39c47d5a"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 5693,
+     "raw_sha256": "6b5e24302082e5718ea3de01e81caf1ffb0ce8d5c25e97e528332d1d3d57d7f5",
+     "text_bytes": 5681,
+     "id": "R5-wikipedia-erratum-wikitext"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F23",
+    "F24"
+   ]
+  },
+  {
+   "id": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "role": "B_R: a received prior use of the title's phrase",
+   "card": "Maximus of Tyre, Dissertationes 18.7 (Hobein 1910, First1KGreek), as seated in the archive's originals library (EA-CORPORA-36/37)",
+   "description": "the received text of the phrase 'the mother of the logos' (ἡ τοῦ λόγου μήτηρ), seated 2026-11-07; a field primary text held by the archive (read as B_R, quoted in the original), located by the archive's own citation (#1775 §, #1790 §2.7)",
+   "readable": true,
+   "files": {
+    "data/corpora/maximus-tyrius/text/maximus-dissertationes.txt": {
+     "path": "data/corpora/maximus-tyrius/text/maximus-dissertationes.txt",
+     "sha256": "4d8c5ecbea4b370a119e48eb7c418a1e3edf502b99323d275cc245e6e8161ae9",
+     "bytes": 1379199
+    }
+   },
+   "fetch_records": [],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F25",
+    "F26"
+   ]
+  },
+  {
+   "id": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "role": "B_R: a received prior use of the title's phrase, in another sense",
+   "card": "Philo of Alexandria, De fuga et inventione 109, as seated in the archive's originals library (data/corpora/philo)",
+   "description": "the received text in which the Logos has God as father and Wisdom (σοφία) as mother; a field primary text held by the archive (B_R, quoted in the original), located by the archive's own citation (#1812 III.7 table)",
+   "readable": true,
+   "files": {
+    "data/corpora/philo/text/tlg017-De_fuga_et_inventione.txt": {
+     "path": "data/corpora/philo/text/tlg017-De_fuga_et_inventione.txt",
+     "sha256": "f8d91635aeaf1c795207b4b77bfe46d1225be9b9491603e5055fe855a26e5faf",
+     "bytes": 143706
+    }
+   },
+   "fetch_records": [],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F27"
+   ]
+  }
+ ],
+ "field": [
+  {
+   "id": "B1",
+   "card": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+   "fetched": "body_named; B1-grammata HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B2",
+   "card": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+   "fetched": "body_named; B2-record-1484 HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B3",
+   "card": "Wikipedia — Omega (journal) (the homonym T's body names: 'Omega: The International Journal of Management Science')",
+   "fetched": "body_named; B3-wikipedia-omega-journal-wikitext HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B4",
+   "card": "Wikipedia — Omega Centauri (the homonym T's body names: 'astrophysics papers on Omega Centauri')",
+   "fetched": "body_named; B4-wikipedia-omega-centauri-wikitext HTTP 429; B4-wikipedia-omega-centauri-wikitext-retry429 HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B5",
+   "card": "Alexanarch — #1483, the Ω erratum (v1.0), the record page (the entity's own page)",
+   "fetched": "own_page; R1-record-1483 HTTP 200",
+   "origin": "own_page",
+   "pool": "B_R"
+  },
+  {
+   "id": "B6",
+   "card": "Wikipedia — 'Ω erratum', 'Mother of the Logos' (no article); Wikidata (unreachable)",
+   "fetched": "wikipedia; R2-wikipedia-omega-erratum-wikitext HTTP 404; R2-wikipedia-mother-of-the-logos-wikitext HTTP 404; R3-wikipedia-search HTTP 429; R3-wikipedia-search-retry429 HTTP 429; R3-wikipedia-search-mother HTTP 429; R3-wikipedia-search-mother-retry429 HTTP 429; R4-wikidata-search HTTP 429; R4-wikidata-search-retry429 HTTP 429",
+   "origin": "wikipedia",
+   "pool": "B_R"
+  },
+  {
+   "id": "B7",
+   "card": "Wikipedia — Erratum (the common noun of the name)",
+   "fetched": "wikipedia; R5-wikipedia-erratum-wikitext HTTP 200",
+   "origin": "wikipedia",
+   "pool": "B_R"
+  },
+  {
+   "id": "B8",
+   "card": "Maximus of Tyre, Dissertationes 18.7 (Hobein 1910, First1KGreek), as seated in the archive's originals library (EA-CORPORA-36/37)",
+   "fetched": "seated_original; seated original, read from the repository",
+   "origin": "seated_original",
+   "pool": "B_R"
+  },
+  {
+   "id": "B9",
+   "card": "Philo of Alexandria, De fuga et inventione 109, as seated in the archive's originals library (data/corpora/philo)",
+   "fetched": "seated_original; seated original, read from the repository",
+   "origin": "seated_original",
+   "pool": "B_R"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "head",
+   "quote": "Grammata: Journal of Operative Philology",
+   "claim": "the venue's name",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the work, its author and its venue",
+   "date": "catalogue generated 2027-01-01; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B1-grammata.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F2": {
+   "source": "B1",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "the charter (#516)",
+   "quote": "original research in operative philology — the study of how language acts on reality rather than merely representing it",
+   "claim": "the journal's charter scope: operative philology",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the work, its author and its venue",
+   "date": "catalogue generated 2027-01-01; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B1-grammata.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F3": {
+   "source": "B1",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Published, read 2026-12-31: groups",
+   "quote": "Sappho 31, the erratum chain, and classical reconstruction",
+   "claim": "the group in which the journal's reading places #1483 and #1484",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "its name and its sequence",
+   "date": "catalogue generated 2027-01-01; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B1-grammata.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F4": {
+   "source": "B1",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "How this journal publishes",
+   "quote": "The journal publishes by serial accretion. Each work joins at deposit, recorded in the work's own record.",
+   "claim": "publication by serial accretion: a work joins at deposit",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the work, its author and its venue",
+   "date": "catalogue generated 2027-01-01; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B1-grammata.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F5": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "head",
+   "quote": "Sharks, Lee · 2026-08-15 · Paper · v1.1",
+   "claim": "author, date, type, version",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": true,
+   "lineage": "the work, its author and its venue",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "the Logos of the theologians is, before anything else, a piece of engineering — a voice that survives its flesh by becoming an inscription that constitutes its receiver",
+   "claim": "the claim: the Logos as engineering",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the claim: the Logos as engineering",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F7": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "a poem that decommissions its speaker's body channel by channel, names the color of the writing surface the body is becoming, and ends on a form grammar forbids to name its own agent",
+   "claim": "Sappho 31 as the founding document",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the instrument: Sappho 31",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F8": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "The key is Peri Hypsous, the only ancient document holding the Lesbian lyric and the Mosaic fiat in one hand: three peaks under one grammar — Ajax's meaning without voice, Genesis's command without executor, Sappho's action without doer",
+   "claim": "the key: Peri Hypsous, three peaks under one grammar",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the key: Peri Hypsous",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F9": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "The argument is tiered visibly into three rings of descending evidentiary hardness, with verbs graded to ring",
+   "claim": "the three rings",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the rings and their warrant",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F10": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "Reviewed by Assembly and accepted; the chloros-to-papyrus reading held at full strength by operator decision, with the risk claimed rather than hedged.",
+   "claim": "review and the chloros reading held with its risk claimed",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the instrument: Sappho 31",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F11": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "v1.1 adds the ratification appendix the review requested",
+   "claim": "v1.1's appendix",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its versions and its record",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F12": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Falsification Conditions",
+   "quote": "The hard center is falsified by recounts against the TEI, by demonstration that the 9–10 adjacency does not carry the claimed grammar, or by a reading of tolmaton that admits a nominative agent.",
+   "claim": "the hard center's falsifiers",
+   "modality": "stipulation",
+   "kind": "falsification",
+   "kernel": false,
+   "const": false,
+   "lineage": "the rings and their warrant",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F13": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "In the registry",
+   "quote": "In the registry: 2026-08 · PHILOLOGICAL · Grammata: Journal of Operative Philology",
+   "claim": "the record's venue line",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the work, its author and its venue",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F14": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "rooms",
+   "quote": "Seated in the Crimson Hexagon — R:r.01 The Sappho Room · R:r.07 Revelation · R:r.34 Operator // Vertical",
+   "claim": "the rooms the record is seated in",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its versions and its record",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F15": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Record modifications",
+   "quote": "§I's 'aorist optative' for ζώοι corrected to 'present optative'",
+   "claim": "the record's modification of 2026-11-09",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its versions and its record",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F16": {
+   "source": "B2",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "head",
+   "quote": "4 captures already hold this record.",
+   "claim": "captures holding the record, as the page counts them",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "reception of the work",
+   "date": "record page; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B2-record-1484.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F17": {
+   "source": "B3",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "infobox",
+   "quote": "| discipline = [[Death]]",
+   "claim": "the journal Wikipedia holds at 'Omega (journal)' is a journal of death studies",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name: Ω and errata",
+   "date": "Wikipedia raw wikitext; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B3-wikipedia-omega-journal-wikitext.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F18": {
+   "source": "B3",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "infobox",
+   "quote": "| publisher = [[SAGE Publications]]",
+   "claim": "its publisher",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Ω and errata",
+   "date": "Wikipedia raw wikitext; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B3-wikipedia-omega-journal-wikitext.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F19": {
+   "source": "B4",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "lead",
+   "quote": "is a [[globular cluster]] in the [[constellation]] of [[Centaurus]] that was first identified as a non-stellar object by [[Edmond Halley]] in 1677",
+   "claim": "Omega Centauri, a globular cluster",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name: Ω and errata",
+   "date": "Wikipedia raw wikitext; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/B4-wikipedia-omega-centauri-wikitext-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F20": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "⚠ Superseded — this is version v1.0",
+   "claim": "v1.0 superseded",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "its versions and its record",
+   "date": "record page of the superseded v1.0; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R1-record-1483.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F21": {
+   "source": "B5",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "§I",
+   "quote": "closing on an aorist optative, μολπὰ γράμμασι ζώοι",
+   "claim": "v1.0's text at the optative",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "its versions and its record",
+   "date": "record page of the superseded v1.0; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R1-record-1483.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F22": {
+   "source": "B6",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "raw wikitext 'Ω_erratum' (HTTP 404)",
+   "quote": "Not Found",
+   "claim": "no Wikipedia article at the title",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "fetch records, 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/fetch-records.json (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F23": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "is a correction of a published text",
+   "claim": "an erratum is a correction of a published text",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the name: Ω and errata",
+   "date": "Wikipedia raw wikitext; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R5-wikipedia-erratum-wikitext.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F24": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lead",
+   "quote": "Generally, publishers issue an erratum for a production error (i.e., an error introduced during the publishing process) and a corrigendum for an author's error.",
+   "claim": "erratum for a production error, corrigendum for an author's",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the name: Ω and errata",
+   "date": "Wikipedia raw wikitext; fetched 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/sources/R5-wikipedia-erratum-wikitext.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F25": {
+   "source": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Or. 18.7 (book 18, section 7, subsection d)",
+   "quote": "ἀλλὰ εἴτε Μαντινική, εἴτε καὶ Λεσβία τὶς ἦν ἡ τοῦ λόγου μήτηρ, πάντως γε οὐκ ἴδιοι οἱ τοῦ Σωκράτους ἐρωτικοὶ λόγοι, οὐδὲ πρώτου",
+   "claim": "whether Mantinean or Lesbian, the mother of the logos, Socrates' erotic speeches are not his own",
+   "modality": "attributed",
+   "kind": "attribution",
+   "kernel": true,
+   "const": true,
+   "lineage": "the phrase in the received texts",
+   "date": "Maximus of Tyre (2nd c. CE); Hobein 1910; seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "data/corpora/maximus-tyrius/text/maximus-dissertationes.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F26": {
+   "source": "B8",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "Or. 18.7 (subsection b)",
+   "quote": "πλῆρες τὸ στῆθος ἔχων ὥσπερ ἀγγεῖον, ἀλλοτρίων ναμάτων, ἦπου Σαπφοῦς τῆς καλῆς",
+   "claim": "Socrates' breast full of others' streams, of Sappho the beautiful perhaps (after Phaedrus 235c)",
+   "modality": "attributed",
+   "kind": "attribution",
+   "kernel": false,
+   "const": false,
+   "lineage": "the phrase in the received texts",
+   "date": "Maximus of Tyre (2nd c. CE); Hobein 1910; seated 2026-11-07",
+   "quote_ok": true,
+   "checked_against": "data/corpora/maximus-tyrius/text/maximus-dissertationes.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F27": {
+   "source": "B9",
+   "origin": "seated_original",
+   "pool": "B_R",
+   "locus": "De fuga 109",
+   "quote": "πατρὸς μὲν θεοῦ, ὃς καὶ τῶν συμπάντων ἐστὶ πατήρ, μητρὸς δὲ σοφίας, δι’ ἧς τὰ ὅλα ἦλθεν εἰς γένεσιν",
+   "claim": "the Logos's father God, its mother Wisdom, through whom all things came into being",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the phrase in the received texts",
+   "date": "Philo (1st c. CE); seated text",
+   "quote_ok": true,
+   "checked_against": "data/corpora/philo/text/tlg017-De_fuga_et_inventione.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+  "B2": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+  "B3": "Wikipedia — Omega (journal) (the homonym T's body names: 'Omega: The International Journal of Management Science')",
+  "B4": "Wikipedia — Omega Centauri (the homonym T's body names: 'astrophysics papers on Omega Centauri')",
+  "B5": "Alexanarch — #1483, the Ω erratum (v1.0), the record page (the entity's own page)",
+  "B6": "Wikipedia — 'Ω erratum', 'Mother of the Logos' (no article); Wikidata (unreachable)",
+  "B7": "Wikipedia — Erratum (the common noun of the name)",
+  "B8": "Maximus of Tyre, Dissertationes 18.7 (Hobein 1910, First1KGreek), as seated in the archive's originals library (EA-CORPORA-36/37)",
+  "B9": "Philo of Alexandria, De fuga et inventione 109, as seated in the archive's originals library (data/corpora/philo)"
+ },
+ "pool_ranked": {
+  "results": [
+   {
+    "n": 1,
+    "site": "Diabetes & Metabolism Journal",
+    "url": "https://www.e-dmj.org",
+    "title": "Erratum: Type of Manuscript Correction. Effects of Omega-3 Supplementation on ...",
+    "snip": "by T Becic · 2018 — Erratum: Type of Manuscript Correction. Effects of Omega-3 Supplementation on Adipocytokines in Prediabetes and Type 2 Diabetes Mellitus: Systematic Review ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 2,
+    "site": "National Institutes of Health (NIH) | (.gov)",
+    "url": "https://pmc.ncbi.nlm.nih.gov",
+    "title": "Erratum: Type of Manuscript Correction. Effects of Omega-3 Supplementation on ...",
+    "snip": "by T Becic · 2018 — This corrects the article \"Effects of Omega-3 Supplementation on Adipocytokines in Prediabetes and Type 2 Diabetes Mellitus: Systematic Review and Meta-Analysis ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 3,
+    "site": "Nature",
+    "url": "https://www.nature.com",
+    "title": "Nutritional omega-3 modulates neuronal morphology in the prefrontal cortex along ...",
+    "snip": "by T Larrieu · 2014 · Cited by 181 — Erratum: Nutritional omega-3 modulates neuronal morphology in the prefrontal cortex along with depression-related behaviour through corticosterone secretion.",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 4,
+    "site": "Atherosclerosis Journal",
+    "url": "https://www.atherosclerosis-journal.com",
+    "title": "Erratum",
+    "snip": "by RM Machado · 2013 · Cited by 2 — Erratum. Erratum to “Omega-6 polyunsaturated fatty acids prevent atherosclerosis development in LDLr-KO mice, in spite of displaying a pro-inflammatory ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 5,
+    "site": "Springer",
+    "url": "https://link.springer.com",
+    "title": "U.S. adults are not meeting recommended levels for fish and omega-3 fatty acid ...",
+    "snip": "by Y Papanikolaou · 2014 · Cited by 374 — Erratum to: U.S. adults are not meeting recommended levels for fish and omega-3 fatty acid intake: results of an analysis using observational ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 6,
+    "site": "ScienceDirect.com",
+    "url": "https://www.sciencedirect.com",
+    "title": "Erratum to “A pilot randomized controlled trial testing supplements of omega-3 fatty ...",
+    "snip": "by LC Reigada · 2022 — This randomized control trial did not find sufficient evidence to support that omega-3 and probiotic supplements improve psychological symptoms compared to the ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 7,
+    "site": "Karger Publishers",
+    "url": "https://karger.com",
+    "title": "Erratum - International Society for Nutritional Psychiatry Research Practice ...",
+    "snip": "Jul 10, 2020 — Erratum - International Society for Nutritional Psychiatry Research Practice Guidelines for Omega-3 Fatty Acids in the Treatment of Major ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   },
+   {
+    "n": 8,
+    "site": "American Journal of Cardiology",
+    "url": "https://www.ajconline.org",
+    "title": "Erratum for Maki KC, et al. “Effects of Adding Prescription Omega-3 Acid Ethyl Esters ...",
+    "snip": "by POM Simvastatin — Effects of Adding Prescription Omega-3 Acid Ethyl Esters to Simvastatin (20 mg/day) on Lipids and Lipoprotein Particles in Men and Women ...",
+    "rel": "external",
+    "archive_or_entity_site": false
+   }
+  ],
+  "images": [
+   "Erratum Meaning and Definition — CASRAI (CASRAI)",
+   "Erratum - Wikipedia (Wikipedia; B7 in B_R)",
+   "Card Errata:Constellar Omega - Yugipedia (Yugipedia)",
+   "😎 Erratum Meaning - Errata Definition - Erratum Defined - Erratum Examples - Erratum - Errata (YouTube)"
+  ]
+ }
+}

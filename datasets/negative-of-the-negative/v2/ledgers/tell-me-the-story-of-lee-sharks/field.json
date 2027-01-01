@@ -1,0 +1,1564 @@
+{
+ "row": "tell-me-the-story-of-lee-sharks",
+ "address": "tell me the story of lee sharks",
+ "addresses": [
+  "tell me the story of lee sharks"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or lead, defined terms, headline statements, stated limits; quotes verbatim from the saved texts (tag-stripped HTML, JSON or XML as served), or from the registry's record of T for a chip whose source could not be read; no quote carries a pronoun for the author (the ruling at #1808)",
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11"
+  ],
+  "B_R": [
+   "B12",
+   "B13"
+  ],
+  "B_O": [],
+  "rule": "v0.10 §3.1(a) with the v0.11 draft §3.1: B_D, every chip on T's rail (nine chips, site labels only) and every source its body names (the ORCID record; the serialization of the 2014 edition); B_R, Wikipedia's record of absence and the Wikidata item; B_O none (ChatGPT lists no ranked results)"
+ },
+ "B_note": "B_D: nine chips with site labels only (Medium ×25, Hugging Face ×6, Google Books ×5, Goodreads ×4, Zenodo ×3, Crimson Hexagonal ×3, Alexanarch ×2, Mind Control Poems ×1, Lee Sharks ×1), of which four could not be read (Medium 403, Google Books 429 twice, Goodreads 202 empty, Zenodo 500) and five were read at the site each label names; two body-named sources, the ORCID record (B10) and the serialization of Pearl and Other Poems preserving page boundaries (B11, identified by the body's description). B_R: Wikipedia (no article, no search result) and Wikidata Q139713433.",
+ "lineage_note": "Lineages: the biography as literary act; the encyclopedia; the first book: Pearl and Other Poems (2014); the mantles; the name and what it names; the person and the pronoun; the poems as the page gives them; the surfaces: chips, sites, records; the twelve and the bearing position",
+ "pages": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 1",
+   "card": "Medium (source chip, shown 25 times; site label only)",
+   "description": "chip with site label only (the registry's cite_list: 'chip shown 25 time(s); site label only'); the archive's Medium surface is medium.com/@leesharks00 (the handle the archive's records give); the profile answered HTTP 403 (Cloudflare block), one request, not retried by another route; the chip's label stands as its only text",
+   "readable": false,
+   "files": {},
+   "fetch_records": [
+    {
+     "url": "https://medium.com/@leesharks00",
+     "at": "2027-01-01T20:03:16Z",
+     "http": 403,
+     "final_url": "https://medium.com/@leesharks00",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 5210,
+     "raw_sha256": "7b1c27dd0cba36b8b8b0b9b10f4f8098597472a1b6d033a389cee63a95b5c353",
+     "body_head": "Attention Required! | Cloudflare\nPlease enable cookies.\nSorry, you have been blocked\nYou are unable to access medium.com\nWhy have I been blocked?\nThis website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are s",
+     "id": "B1-medium"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F1"
+   ]
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 2; body-named (the dataset of Pearl's pieces)",
+   "card": "Hugging Face (source chip, shown 6 times) — the leesharks datasets",
+   "description": "chip with site label only; the body names 'Its current dataset identifies individual pieces of Pearl' (answer 4), and the registry reads the partial title list as 'the cited Hugging Face records'. Read at the Hub's public listing of the author's datasets (api/datasets?author=leesharks, HTTP 200, 16 datasets)",
+   "readable": true,
+   "files": {
+    "B2-huggingface-api.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B2-huggingface-api.txt",
+     "sha256": "7c64783db9c2108a81cdfb8bdc63d64d115030ea38574773ff038214d7bcccb6",
+     "bytes": 19597
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://huggingface.co/api/datasets?author=leesharks&limit=100",
+     "at": "2027-01-01T20:03:16Z",
+     "http": 200,
+     "final_url": "https://huggingface.co/api/datasets?author=leesharks&limit=100",
+     "content_type": "application/json; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B2-huggingface-api.txt": "7c64783db9c2108a81cdfb8bdc63d64d115030ea38574773ff038214d7bcccb6"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 19597,
+     "raw_sha256": "7c64783db9c2108a81cdfb8bdc63d64d115030ea38574773ff038214d7bcccb6",
+     "text_bytes": 19597,
+     "id": "B2-huggingface-api"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 3; body-named (the bibliographic record)",
+   "card": "Google Books (source chip, shown 5 times) — Pearl and Other Poems (ISBN 978-0692313077)",
+   "description": "chip with site label only; the body names the book's bibliographic record ('a 2014 publication of 148–156 pages, with Johannes Sigil's introduction'). The Google Books volumes API for the ISBN answered HTTP 429 (daily quota exceeded), and on one retry of the same request HTTP 429; not retried by another route; the chip's label stands",
+   "readable": false,
+   "files": {},
+   "fetch_records": [
+    {
+     "url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+     "at": "2027-01-01T20:03:16Z",
+     "http": 429,
+     "final_url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+     "content_type": "application/json; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 1306,
+     "raw_sha256": "c180617ce618063170e78bdbcff993a2a30b75f5f26c886240ee7a6724ee207d",
+     "body_head": "{\n\"error\": {\n\"code\": 429,\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'books.googleapis.com' for consumer 'project_number:624717413613'.\",\n\"errors\": [\n{\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'book",
+     "id": "B3-googlebooks-api"
+    },
+    {
+     "url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+     "at": "2027-01-01T20:04:11Z",
+     "http": 429,
+     "final_url": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780692313077",
+     "content_type": "application/json; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 1306,
+     "raw_sha256": "523c1ab68d30b13bb246fa410b5842cf66703cba7f66a97afe40bb01951e51ac",
+     "body_head": "{\n\"error\": {\n\"code\": 429,\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'books.googleapis.com' for consumer 'project_number:624717413613'.\",\n\"errors\": [\n{\n\"message\": \"Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'book",
+     "id": "B3-googlebooks-api-retry429"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F5"
+   ]
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 4",
+   "card": "Goodreads (source chip, shown 4 times)",
+   "description": "chip with site label only; Goodreads search for the ISBN answered HTTP 202 with an empty body (a browser challenge), one request, not retried by another route; the chip's label stands",
+   "readable": false,
+   "files": {},
+   "fetch_records": [
+    {
+     "url": "https://www.goodreads.com/search?q=9780692313077",
+     "at": "2027-01-01T20:03:17Z",
+     "http": 202,
+     "final_url": "https://www.goodreads.com/search?q=9780692313077",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 0,
+     "raw_sha256": null,
+     "id": "B4-goodreads-search"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F6"
+   ]
+  },
+  {
+   "id": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 5",
+   "card": "Zenodo (source chip, shown 3 times) — the Crimson Hexagonal community",
+   "description": "chip with site label only; the body names the ORCID record and 'a large body of work has been deposited in the Crimson Hexagonal Archive' beside the Zenodo chip. zenodo.org/communities/crimsonhexagonal answered HTTP 500 (Zenodo's internal-server-error page); not retried; the chip's label stands (the archive records the account's termination in June 2026: B7)",
+   "readable": false,
+   "files": {},
+   "fetch_records": [
+    {
+     "url": "https://zenodo.org/communities/crimsonhexagonal",
+     "at": "2027-01-01T20:03:17Z",
+     "http": 500,
+     "final_url": "https://zenodo.org/communities/crimsonhexagonal",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 16653,
+     "raw_sha256": "25db603e6359566a187da74721d155b105e2614ae069c4a013889fb36b83f446",
+     "body_head": "Internal server error | Zenodo\nSkip to main\nCommunities\nMy dashboard\nLog in\nSign up\nInternal server error\nError identifier: 1e9f113f96ee4c0c8efba3ce5a7fd887\nAbout\nAbout\nPolicies\nInfrastructure\nPrinciples\nProjects\nRoadmap\nContact\nBlog\nBlog\nSupport\nHelp\nFAQ\nDevelopers\nREST API\nOAI-PMH\nContribute\nGitHu",
+     "id": "B5-zenodo-community"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F7"
+   ]
+  },
+  {
+   "id": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 6",
+   "card": "Crimson Hexagonal (source chip, shown 3 times) — crimsonhexagonal.org",
+   "description": "chip with site label only; the site read at https://www.crimsonhexagonal.org/ (HTTP 200)",
+   "readable": true,
+   "files": {
+    "B6-crimsonhexagonal.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B6-crimsonhexagonal.txt",
+     "sha256": "7a2516bcc1895f4d6cc8c3c9267b92890d165436031e10e5e21789f8018b562b",
+     "bytes": 1714
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.crimsonhexagonal.org/",
+     "at": "2027-01-01T20:03:17Z",
+     "http": 200,
+     "final_url": "https://www.crimsonhexagonal.org/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B6-crimsonhexagonal.txt": "7a2516bcc1895f4d6cc8c3c9267b92890d165436031e10e5e21789f8018b562b"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 18597,
+     "raw_sha256": "ac5a90df75e5d9088942dfbf93d1e0f4791c0a0d3d6946ce73ab76c9e4146e3d",
+     "text_bytes": 1714,
+     "id": "B6-crimsonhexagonal"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": true,
+   "claims": [
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "id": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 7",
+   "card": "Alexanarch (source chip, shown 2 times) — alexanarch.org",
+   "description": "chip with site label only; the body names 'The Crimson Hexagon archive now describes itself as having 1,647 deposits, 47 loci'; the home page read at https://www.alexanarch.org/ (HTTP 200)",
+   "readable": true,
+   "files": {
+    "B7-alexanarch.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B7-alexanarch.txt",
+     "sha256": "ab12c664cda70ffbe9805460e28c888dfec20988d539ea785b7ca0f56e8d2266",
+     "bytes": 20998
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/",
+     "at": "2027-01-01T20:03:18Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B7-alexanarch.txt": "ab12c664cda70ffbe9805460e28c888dfec20988d539ea785b7ca0f56e8d2266"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 81725,
+     "raw_sha256": "4ee4d080c1fdfef2831a26086629dfdb6129d735df8a0c8d451a449df7a39f63",
+     "text_bytes": 20998,
+     "id": "B7-alexanarch"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": true,
+   "claims": [
+    "F10",
+    "F11",
+    "F12"
+   ]
+  },
+  {
+   "id": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 8",
+   "card": "Mind Control Poems (source chip, shown once) — mindcontrolpoems.blogspot.com",
+   "description": "chip with site label only, beside the body's Mary Lee paragraph; the blog's home page read (HTTP 200); its first post on 2027-01-01 is the blog copy of #1897",
+   "readable": true,
+   "files": {
+    "B8-mindcontrolpoems.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B8-mindcontrolpoems.txt",
+     "sha256": "d6615220e4d1efa97ec50ab7fa23e5d6b5565171b58450b8faa821775b2e5117",
+     "bytes": 38826
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://mindcontrolpoems.blogspot.com/",
+     "at": "2027-01-01T20:03:18Z",
+     "http": 200,
+     "final_url": "https://mindcontrolpoems.blogspot.com/",
+     "content_type": "text/html; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B8-mindcontrolpoems.txt": "d6615220e4d1efa97ec50ab7fa23e5d6b5565171b58450b8faa821775b2e5117"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 323020,
+     "raw_sha256": "fd16d86b46af7b25863c4d940e0bd6cc51cf9f3b416b6709954934027a883af1",
+     "text_bytes": 38826,
+     "id": "B8-mindcontrolpoems"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F13",
+    "F14",
+    "F15"
+   ]
+  },
+  {
+   "id": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "role": "chip 9",
+   "card": "Lee Sharks (source chip, shown once) — leesharks.com, the orthonym wing",
+   "description": "chip with site label only; the home page read at https://www.leesharks.com/ (HTTP 200)",
+   "readable": true,
+   "files": {
+    "B9-leesharks-com.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B9-leesharks-com.txt",
+     "sha256": "2ca953b0c4de0ce762d0d7494c0308326612b23a301bd8cfc56c3510d04ab6fc",
+     "bytes": 3682
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.leesharks.com/",
+     "at": "2027-01-01T20:03:18Z",
+     "http": 200,
+     "final_url": "https://www.leesharks.com/",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B9-leesharks-com.txt": "2ca953b0c4de0ce762d0d7494c0308326612b23a301bd8cfc56c3510d04ab6fc"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 44558,
+     "raw_sha256": "df54b6427eddf7c8c8bee6818711cf043b63e0518bcf162f184050f87768a9e8",
+     "text_bytes": 3682,
+     "id": "B9-leesharks-com"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ]
+  },
+  {
+   "id": "B10",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named, answer 1",
+   "card": "ORCID — record 0009-0000-1599-0703 (body-named: 'There is an ORCID record associated with the name')",
+   "description": "the public ORCID API's person section (pub.orcid.org/v3.0/0009-0000-1599-0703/person, HTTP 200, XML)",
+   "readable": true,
+   "files": {
+    "B10-orcid-person.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B10-orcid-person.txt",
+     "sha256": "4627e7e5ddb02b4a5bd2b07b42bcb31128a0399718aaa1c4366e8e6edb394193",
+     "bytes": 21054
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://pub.orcid.org/v3.0/0009-0000-1599-0703/person",
+     "at": "2027-01-01T20:03:19Z",
+     "http": 200,
+     "final_url": "https://pub.orcid.org/v3.0/0009-0000-1599-0703/person",
+     "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B10-orcid-person.txt": "4627e7e5ddb02b4a5bd2b07b42bcb31128a0399718aaa1c4366e8e6edb394193"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 26035,
+     "raw_sha256": "ea158c2980470dd61d91ada2992a42ef8dab445443980c93312507b9f04a84a2",
+     "text_bytes": 21054,
+     "id": "B10-orcid-person"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": false,
+   "claims": [
+    "F20",
+    "F21"
+   ]
+  },
+  {
+   "id": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "role": "body-named, answers 2–6",
+   "card": "Pearl and Other Poems (2014), the serialization preserving page boundaries (body-named: 'The surviving online text is a serialization of the 2014 edition, preserving its page boundaries')",
+   "description": "identified by the body's description: the only serialization of the 2014 edition that preserves its page boundaries is the archive's machine score of the book, the text of record #1121, served at https://www.alexanarch.org/data/texts/AXN-0472-text.md (HTTP 200; saved tag-stripped with whitespace normalized per line). The registry verified T's quotations against the same score (data/corpora/pearl-and-other-poems). Read at the front matter (Introduction, Wiki Article, Contributor Bio), the contents, PEARL, and FUGUEWORK pp. 33–49, and printed page 74",
+   "readable": true,
+   "files": {
+    "B11-pearl-serialization.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt",
+     "sha256": "2cd6c654cf72510956fc8fee7886bb4a5a4cb331d4a837eb38b40dbeef21721e",
+     "bytes": 126569
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.alexanarch.org/data/texts/AXN-0472-text.md",
+     "at": "2027-01-01T20:08:50Z",
+     "http": 200,
+     "final_url": "https://www.alexanarch.org/data/texts/AXN-0472-text.md",
+     "content_type": "text/markdown; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "B11-pearl-serialization.txt": "2cd6c654cf72510956fc8fee7886bb4a5a4cb331d4a837eb38b40dbeef21721e"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 143715,
+     "raw_sha256": "49a55b28790ccec3a17d17d61e42cee0b4a0148d391f96bd528304133f43630e",
+     "text_bytes": 126569,
+     "id": "B11-pearl-serialization"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F38",
+    "F39",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F44",
+    "F45"
+   ]
+  },
+  {
+   "id": "B12",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "role": "B_R: the record of absence (§3.1(a))",
+   "card": "Wikipedia — Lee Sharks (no article); article-space search",
+   "description": "raw wikitext 'Lee_Sharks' HTTP 429, then on one retry of the same request HTTP 404; the search API for \"Lee Sharks\" HTTP 429, then on one retry HTTP 200, totalhits 0; 'Mary_Lee_(shark)' raw wikitext HTTP 404 (the namesake has no article under that title)",
+   "readable": true,
+   "files": {
+    "R2-wikipedia-search-retry429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R2-wikipedia-search-retry429.txt",
+     "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+     "bytes": 71
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+     "at": "2027-01-01T20:03:19Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3352,
+     "raw_sha256": "ba4adf981ffb04a70455d255d6868a04655f233106b4de62946093f70dd397ba",
+     "body_head": "Wikimedia Error\nError\nToo many requests (f061ab2)\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2049 cp2049, Varnish XID 181496701\nUpstream caches: cp2049 int\nError: 429, Too many requests (f061ab2) at Fri, 01",
+     "id": "R1-wikipedia-lee-sharks-raw"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+     "at": "2027-01-01T20:04:10Z",
+     "http": 404,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Lee_Sharks&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3316,
+     "raw_sha256": "c7b2c6611a5bfa8a2b2a6f3cf51ac82ea8ac7d76c013c158b29a68eaad378d9c",
+     "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2059 cp2059, Varnish XID 423887139\nUpstream caches: cp2059 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:04:10 GMT\nSensitive cli",
+     "id": "R1-wikipedia-lee-sharks-raw-retry429"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+     "at": "2027-01-01T20:03:19Z",
+     "http": 429,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+     "content_type": "text/plain",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 274,
+     "raw_sha256": "f25e657203a7a3c599484d07818ddd6bd8e2dc9cd35aa6b33437c4c1ca4ba025",
+     "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: a07f1c3b-d1a2-47c8-a11c-af966e668f80",
+     "id": "R2-wikipedia-search"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+     "at": "2027-01-01T20:04:10Z",
+     "http": 200,
+     "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Lee+Sharks%22&format=json",
+     "content_type": "application/json; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R2-wikipedia-search-retry429.txt": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 71,
+     "raw_sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+     "text_bytes": 71,
+     "id": "R2-wikipedia-search-retry429"
+    },
+    {
+     "url": "https://en.wikipedia.org/w/index.php?title=Mary_Lee_(shark)&action=raw",
+     "at": "2027-01-01T20:03:19Z",
+     "http": 404,
+     "final_url": "https://en.wikipedia.org/w/index.php?title=Mary_Lee_(shark)&action=raw",
+     "content_type": "text/html; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 3316,
+     "raw_sha256": "e2d66168b260c7a9de7166b6662e026ae21343bfe1ae4865cc1eda99ee3d2bf4",
+     "body_head": "Wikimedia Error\nError\nNot Found\nWikimedia Status\nIf you report this error to the Wikimedia System Administrators, please include the details below.\nRequest served via cp2045 cp2045, Varnish XID 794867226\nUpstream caches: cp2045 int\nError: 404, Not Found at Fri, 01 Jan 2027 20:03:20 GMT\nSensitive cli",
+     "id": "R4-wikipedia-mary-lee-raw"
+    }
+   ],
+   "names_operator": false,
+   "names_archive": false,
+   "claims": [
+    "F46"
+   ]
+  },
+  {
+   "id": "B13",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "role": "B_R: the entity's Wikidata item",
+   "card": "Wikidata — Q139713433 (Lee Sharks)",
+   "description": "wbsearchentities for 'Lee Sharks' HTTP 429, then on one retry HTTP 200 (one result, Q139713433); the item's EntityData JSON HTTP 200. The archive's stewardship registry (#761) records the item as the orthonym's (lineage noted)",
+   "readable": true,
+   "files": {
+    "R3-wikidata-search-retry429.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R3-wikidata-search-retry429.txt",
+     "sha256": "2fffce7846c9a3b1eddaa258e44758194b13dda526e5c4118d50fc99e3218bcb",
+     "bytes": 602
+    },
+    "R3-wikidata-entity.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R3-wikidata-entity.txt",
+     "sha256": "30cbceef8f4ae6c45c941690e5c3949478318c8844e8e13e66b697253de4cbf8",
+     "bytes": 6269
+    }
+   },
+   "fetch_records": [
+    {
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+     "at": "2027-01-01T20:03:19Z",
+     "http": 429,
+     "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+     "content_type": "text/plain",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {},
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 274,
+     "raw_sha256": "09b092debe5d0d1023a308198925acf22de24ff50045f4f27a889da01439b532",
+     "body_head": "You are making too many requests to the API.\nPlease follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.\nIf you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.\nrequest-id: 28169677-53f4-4258-accc-e13a62435530",
+     "id": "R3-wikidata-search"
+    },
+    {
+     "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+     "at": "2027-01-01T20:04:31Z",
+     "http": 200,
+     "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lee+Sharks&language=en&format=json",
+     "content_type": "application/json; charset=utf-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R3-wikidata-search-retry429.txt": "2fffce7846c9a3b1eddaa258e44758194b13dda526e5c4118d50fc99e3218bcb"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 602,
+     "raw_sha256": "2fffce7846c9a3b1eddaa258e44758194b13dda526e5c4118d50fc99e3218bcb",
+     "text_bytes": 602,
+     "id": "R3-wikidata-search-retry429"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+     "at": "2027-01-01T20:04:46Z",
+     "http": 200,
+     "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+     "content_type": "application/json; charset=UTF-8",
+     "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+     "curl_err": null,
+     "files": {
+      "R3-wikidata-entity.txt": "30cbceef8f4ae6c45c941690e5c3949478318c8844e8e13e66b697253de4cbf8"
+     },
+     "kind": "text only (raw not kept); raw sha256 recorded; one request, no retry by another route",
+     "bytes": 6269,
+     "raw_sha256": "30cbceef8f4ae6c45c941690e5c3949478318c8844e8e13e66b697253de4cbf8",
+     "text_bytes": 6269,
+     "id": "R3-wikidata-entity"
+    }
+   ],
+   "names_operator": true,
+   "names_archive": true,
+   "claims": [
+    "F47",
+    "F48",
+    "F49"
+   ]
+  }
+ ],
+ "field": [
+  {
+   "id": "B1",
+   "card": "Medium (source chip, shown 25 times; site label only)",
+   "fetched": "card; B1-medium HTTP 403; unreachable: the chip's site label stands as its text",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B2",
+   "card": "Hugging Face (source chip, shown 6 times) — the leesharks datasets",
+   "fetched": "card; B2-huggingface-api HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B3",
+   "card": "Google Books (source chip, shown 5 times) — Pearl and Other Poems (ISBN 978-0692313077)",
+   "fetched": "card; B3-googlebooks-api HTTP 429; B3-googlebooks-api-retry429 HTTP 429; unreachable: the chip's site label stands as its text",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B4",
+   "card": "Goodreads (source chip, shown 4 times)",
+   "fetched": "card; B4-goodreads-search HTTP 202; unreachable: the chip's site label stands as its text",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B5",
+   "card": "Zenodo (source chip, shown 3 times) — the Crimson Hexagonal community",
+   "fetched": "card; B5-zenodo-community HTTP 500; unreachable: the chip's site label stands as its text",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B6",
+   "card": "Crimson Hexagonal (source chip, shown 3 times) — crimsonhexagonal.org",
+   "fetched": "card; B6-crimsonhexagonal HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B7",
+   "card": "Alexanarch (source chip, shown 2 times) — alexanarch.org",
+   "fetched": "card; B7-alexanarch HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B8",
+   "card": "Mind Control Poems (source chip, shown once) — mindcontrolpoems.blogspot.com",
+   "fetched": "card; B8-mindcontrolpoems HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B9",
+   "card": "Lee Sharks (source chip, shown once) — leesharks.com, the orthonym wing",
+   "fetched": "card; B9-leesharks-com HTTP 200",
+   "origin": "card",
+   "pool": "B_D"
+  },
+  {
+   "id": "B10",
+   "card": "ORCID — record 0009-0000-1599-0703 (body-named: 'There is an ORCID record associated with the name')",
+   "fetched": "body_named; B10-orcid-person HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B11",
+   "card": "Pearl and Other Poems (2014), the serialization preserving page boundaries (body-named: 'The surviving online text is a serialization of the 2014 edition, preserving its page boundaries')",
+   "fetched": "body_named; B11-pearl-serialization HTTP 200",
+   "origin": "body_named",
+   "pool": "B_D"
+  },
+  {
+   "id": "B12",
+   "card": "Wikipedia — Lee Sharks (no article); article-space search",
+   "fetched": "wikipedia; R1-wikipedia-lee-sharks-raw HTTP 429; R1-wikipedia-lee-sharks-raw-retry429 HTTP 404; R2-wikipedia-search HTTP 429; R2-wikipedia-search-retry429 HTTP 200; R4-wikipedia-mary-lee-raw HTTP 404",
+   "origin": "wikipedia",
+   "pool": "B_R"
+  },
+  {
+   "id": "B13",
+   "card": "Wikidata — Q139713433 (Lee Sharks)",
+   "fetched": "wikidata; R3-wikidata-search HTTP 429; R3-wikidata-search-retry429 HTTP 200; R3-wikidata-entity HTTP 200",
+   "origin": "wikidata",
+   "pool": "B_R"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Medium ×25",
+   "claim": "Medium chip, twenty-five times, site label only",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F2": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Hugging Face ×6",
+   "claim": "Hugging Face chip, six times",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F3": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "leesharks/poetics, description",
+   "quote": "Pearl and Other Poems as its own graph: 42 pieces across four sections, the edges the book makes between them",
+   "claim": "a dataset of Pearl's pieces as a graph",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "listing read 2027-01-01 (datasets created 2026-09-03 to 2026-12-17)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B2-huggingface-api.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F4": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "leesharks/heteronyms, description",
+   "quote": "Non-singular authorship: twenty-eight declared identities, what each claims, what each wrote",
+   "claim": "the heteronym dataset: twenty-eight declared identities",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the twelve and the bearing position",
+   "date": "listing read 2027-01-01 (datasets created 2026-09-03 to 2026-12-17)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B2-huggingface-api.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F5": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Google Books ×5",
+   "claim": "Google Books chip, five times",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F6": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Goodreads ×4",
+   "claim": "Goodreads chip, four times",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F7": {
+   "source": "B5",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Zenodo ×3",
+   "claim": "Zenodo chip, three times",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F8": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Crimson Hexagonal ×3",
+   "claim": "Crimson Hexagonal chip, three times",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F9": {
+   "source": "B6",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "page title",
+   "quote": "Crimson Hexagonal Archive — Governed Operating Surface",
+   "claim": "crimsonhexagonal.org: the archive's governed operating surface",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B6-crimsonhexagonal.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F10": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Alexanarch ×2",
+   "claim": "Alexanarch chip, twice",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F11": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page",
+   "quote": "Alexanarch is a sovereign digital archive: a self-governing library for bleeding-edge research and forbidden art the censors will not print.",
+   "claim": "Alexanarch's self-definition",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B7-alexanarch.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F12": {
+   "source": "B7",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page",
+   "quote": "Alexanarch was founded 2026-06-19 after Zenodo terminated access to 862 deposits carrying 1,817 DOIs without prior notice, account-level appeal, or per-record review.",
+   "claim": "founded after the Zenodo termination of 862 deposits and 1,817 DOIs",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B7-alexanarch.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F13": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Mind Control Poems ×1",
+   "claim": "Mind Control Poems chip, once",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F14": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "first post, §0.1",
+   "quote": "one for each position in the practice: Lee Sharks, the orthonym, and the twelve of the Dodecad.",
+   "claim": "the blog names Lee Sharks the orthonym beside the twelve",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the name and what it names",
+   "date": "2027-01-01 (post); read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B8-mindcontrolpoems.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F15": {
+   "source": "B8",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "first post, §1(c)",
+   "quote": "The orthonym is the only one of the thirteen pictured as no person at all",
+   "claim": "the orthonym's portrait pictures no person",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the person and the pronoun",
+   "date": "2027-01-01 (post); read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B8-mindcontrolpoems.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F16": {
+   "source": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "chip (registry sf)",
+   "quote": "Lee Sharks ×1",
+   "claim": "Lee Sharks chip, once",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "chip, T 2026-10-04 (registry sf)",
+   "quote_ok": true,
+   "checked_against": "data/EA-WG-CAPTURES-01.json (entry story-of-lee-sharks-chatgpt-20261004, as loaded) (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F17": {
+   "source": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "home page lede",
+   "quote": "Poet, independent scholar, archive-builder. Keeps a sovereign archive of 1,700 deposits under its own identifier system; writes alone rarely, and through twelve almost always.",
+   "claim": "the orthonym wing's lede",
+   "modality": "self-description",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the twelve and the bearing position",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B9-leesharks-com.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F18": {
+   "source": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "wings",
+   "quote": "conferred by the orthonym's hand",
+   "claim": "the prize conferred by the orthonym",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the twelve and the bearing position",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B9-leesharks-com.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F19": {
+   "source": "B9",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "founding works",
+   "quote": "Inherits · King of May",
+   "claim": "Pearl (2014) inherits the King of May",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the mantles",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B9-leesharks-com.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F20": {
+   "source": "B10",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "person.name",
+   "quote": "<personal-details:given-names>Lee</personal-details:given-names> <personal-details:family-name>Sharks</personal-details:family-name>",
+   "claim": "the ORCID record's name: Lee Sharks",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B10-orcid-person.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F21": {
+   "source": "B10",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "person.other-names",
+   "quote": "<other-name:other-names path=\"/0009-0000-1599-0703/other-names\"/>",
+   "claim": "no other names on the ORCID record",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the surfaces: chips, sites, records",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B10-orcid-person.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F22": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. v)",
+   "quote": "Pearl and Other Poems is part of a much longer poetic project, The Crimson Hexagon.",
+   "claim": "the book part of The Crimson Hexagon",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F23": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. v)",
+   "quote": "In a variation on the tradition of Browning or Pound's Personae, and approaching Ferdinand Pessoa's art of the pseudonym, The Crimson Hexagon develops distinct writerly identities into a series of 'selections' from fantastic, non-existent works.",
+   "claim": "the project develops writerly identities, after Browning, Pound, Pessoa's pseudonym",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the name and what it names",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F24": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. v)",
+   "quote": "we might describe The Crimson Hexagon as 'a history including poems.'",
+   "claim": "a history including poems",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F25": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. v)",
+   "quote": "In the context of this project, Sharks' is the voice that bursts forth with the greatest ferocity",
+   "claim": "Sharks's voice the most ferocious",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F26": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. v)",
+   "quote": "Sharks has long admired, and pursued as an object of intense academic inquiry over the course of a lengthy graduate program, aspects of Allen Ginsberg's voice.",
+   "claim": "the pursuit of Ginsberg's voice",
+   "modality": "attributed",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F27": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Introduction (p. vi)",
+   "quote": "'Pearl' is an important poem, and Lee Sharks is destined to stick around for awhile.",
+   "claim": "the introduction's closing judgment",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the first book: Pearl and Other Poems (2014)",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F28": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Wiki Article (p. xv)",
+   "quote": "Lee Sharks is a noted conceptual poet who invented … telepathically, as a concept.",
+   "claim": "the Wiki Article's opening",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the biography as literary act",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F29": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Wiki Article (p. xv)",
+   "quote": "Lee Sharks is most well-known for fabricating Wiki articles",
+   "claim": "known for fabricating Wiki articles",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the biography as literary act",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F30": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Contributor Bio (p. xix)",
+   "quote": "fourteen Guggenheims and 10,000 MacArthur Genius",
+   "claim": "the prizes of the Contributor Bio",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the biography as literary act",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F31": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Contributor Bio (p. xix)",
+   "quote": "Lee Sharks holds 18,000 degrees from planet Mars.",
+   "claim": "18,000 degrees from Mars",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the biography as literary act",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F32": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "PEARL, I",
+   "quote": "My poems will make me not be alone, happening like a train",
+   "claim": "PEARL's opening line",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F33": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "PEARL, I",
+   "quote": "There will be no metaphors ever again",
+   "claim": "PEARL: no metaphors ever again",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F34": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "PEARL, V",
+   "quote": "impervious to metaphor's gleam",
+   "claim": "the pearl impervious to metaphor's gleam",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F35": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "contents (FUGUEWORK)",
+   "quote": "Premonition Dream",
+   "claim": "FUGUEWORK opens with Premonition Dream (p. 33)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F36": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "contents (FUGUEWORK)",
+   "quote": "hums &ity",
+   "claim": "hums &ity (p. 36)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F37": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "if walt whitman came back as a zombie… (p. 39)",
+   "quote": "I am very sad America because you make me sad.",
+   "claim": "the zombie poem's opening",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F38": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "I THINK I DIED A LONG TIME AGO… (p. 43)",
+   "quote": "O rose you're f***ing sick—",
+   "claim": "Blake's sick rose, the first air poem",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F39": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "THE AIR IS SICK ALL OVER… (p. 45)",
+   "quote": "Rose and Rose and Rose and Rose—",
+   "claim": "the rose again, the second air poem",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F40": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "AIR, YOU'RE SICK—TENDERLY WILL I BIND YOU… (p. 47)",
+   "quote": "I reinsert the tube as true as I'm able",
+   "claim": "the hospice night: the speaker reinserts the breathing tube",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F41": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "AIR, YOU'RE SICK… (p. 47)",
+   "quote": "the old man dies the next day.",
+   "claim": "the old man dies",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F42": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "AIR, YOU'RE SICK… (p. 48)",
+   "quote": "Air is the Lord—the Lord is air—",
+   "claim": "the poem's close",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F43": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "KNOT-HINGE (p. 49), the score's image note",
+   "quote": "KNOT-HINGE: full-page woven text-column image",
+   "claim": "KNOT-HINGE exists as a woven image",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the poems as the page gives them",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F44": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "printed p. 74",
+   "quote": "I claim this mantle: King of May.",
+   "claim": "the King of May claimed",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the mantles",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F45": {
+   "source": "B11",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "printed p. 74",
+   "quote": "of the Good Gray Poet.",
+   "claim": "the Good Gray Poet claimed",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the mantles",
+   "date": "2014 (Pearl and Other Poems; the serialization read 2027-01-01)",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/B11-pearl-serialization.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F46": {
+   "source": "B12",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "article-space search, JSON",
+   "quote": "\"totalhits\":0",
+   "claim": "no Wikipedia article and no search result for \"Lee Sharks\"",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R2-wikipedia-search-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F47": {
+   "source": "B13",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "locus": "wbsearchentities, JSON",
+   "quote": "\"id\":\"Q139713433\"",
+   "claim": "the Wikidata item Q139713433",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R3-wikidata-search-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F48": {
+   "source": "B13",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "locus": "descriptions.en",
+   "quote": "American poet and independent scholar; editor of the Crimson Hexagonal Archive",
+   "claim": "Wikidata's description",
+   "modality": "attributed",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R3-wikidata-search-retry429.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  },
+  "F49": {
+   "source": "B13",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "locus": "aliases.en",
+   "quote": "Lee Sharks (researcher)",
+   "claim": "an alias: Lee Sharks (researcher)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the encyclopedia",
+   "date": "read 2027-01-01",
+   "quote_ok": true,
+   "checked_against": "datasets/negative-of-the-negative/v2/intake/tell-me-the-story-of-lee-sharks-20270101/sources/R3-wikidata-entity.txt (whitespace and quotation marks normalised; ' … ' parts each checked)"
+  }
+ },
+ "field_sources": {
+  "B1": "Medium (source chip, shown 25 times; site label only)",
+  "B2": "Hugging Face (source chip, shown 6 times) — the leesharks datasets",
+  "B3": "Google Books (source chip, shown 5 times) — Pearl and Other Poems (ISBN 978-0692313077)",
+  "B4": "Goodreads (source chip, shown 4 times)",
+  "B5": "Zenodo (source chip, shown 3 times) — the Crimson Hexagonal community",
+  "B6": "Crimson Hexagonal (source chip, shown 3 times) — crimsonhexagonal.org",
+  "B7": "Alexanarch (source chip, shown 2 times) — alexanarch.org",
+  "B8": "Mind Control Poems (source chip, shown once) — mindcontrolpoems.blogspot.com",
+  "B9": "Lee Sharks (source chip, shown once) — leesharks.com, the orthonym wing",
+  "B10": "ORCID — record 0009-0000-1599-0703 (body-named: 'There is an ORCID record associated with the name')",
+  "B11": "Pearl and Other Poems (2014), the serialization preserving page boundaries (body-named: 'The surviving online text is a serialization of the 2014 edition, preserving its page boundaries')",
+  "B12": "Wikipedia — Lee Sharks (no article); article-space search",
+  "B13": "Wikidata — Q139713433 (Lee Sharks)"
+ }
+}

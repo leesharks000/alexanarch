@@ -1,0 +1,67 @@
+{
+ "row": "computational-suppression-cost",
+ "address": "computational suppression cost",
+ "entity": "Computational suppression cost, the archive's defined proposition (Lee Sharks, #1547, EA-MPAI-CHA-SUPPRESSION-COST-01, 2026-08-25): the minimum system-side work required to maintain an object's exclusion or attenuation across its effective retrieval routes while maintaining an acceptable level of answer quality, C_sup(e, q, ε, U_min), resolved into route, correlation, composition and quality costs; formalized in When Suppression Becomes Expensive (#1546 v1.1, #1551 v1.2, #1552 v1.3, EA-MMRS-SUPPRESSION-INVERSION-01), which develops The Suppression Map (#1496)",
+ "row_type": "A (panel type: the archive coined the concept; the v1 row, 2026-09-14)",
+ "aliases": [
+  {
+   "pattern": "\\bcomputational(ly)? suppression[- ]cost\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bsuppression[- ]cost\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bsuppress\\w*[^.]{0,60}\\bcomputationally expensive\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bC_sup\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bsuppression burden\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bquality conflict\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bWhen Suppression Becomes Expensive\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bEA-MPAI-CHA-SUPPRESSION-COST\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bEA-MMRS-SUPPRESSION-INVERSION\\b",
+   "flags": ""
+  }
+ ],
+ "classes": [
+  {
+   "term": "the compute and quality overhead of filtering, blocking or overriding outputs in AI systems (guardrail, safety-filter and unlearning overhead)",
+   "pattern": "\\b(cost[s]? of (AI )?suppression|guardrail overhead|alignment (tax|overhead)|safety[- ]filter(ing)? overhead)\\b",
+   "flags": "i",
+   "basis": "field: T1 sense 1 ('In machine learning, it describes the extra compute, latency, and energy spent enforcing guardrails, safety filters, and unlearning'); B_O result 0 and the chip's card (Medium, Lina Noor, 'The Hidden Costs of AI Suppression': 'the costs of suppression and forced realignment inflate')."
+  }
+ ],
+ "classes_note": "One class, stated by T and the card at the loci given: the overhead of suppressing or filtering outputs in AI systems, the sense T composes first. The aliases search the entity's string and its variants, the canonical claim's form ('suppress ... computationally expensive'), the packet's symbol C_sup, the two components the v1 row keys as alt_keys (suppression burden, quality conflict), the parent paper's title, and both designators. The defining papers #1547 and #1546 (with #1551 and #1552, one lineage) are read whole, with #1496 where they name it.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass (ruled 2026-10-07 and 2026-11-25), 2027-01-01, address 'computational suppression cost' (computational-suppression-cost-bare-aio-20270101, OBS-dee061f6d9f3, ADDR-ed3c8eb757d9), Google AI Overview, signed out, incognito, 2027-01-01. Config kept in the row's intake folder. Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from).",
+ "hop_from": [
+  1547,
+  1546,
+  1551,
+  1552,
+  1549,
+  1611,
+  1613,
+  1643,
+  1684,
+  1721
+ ]
+}

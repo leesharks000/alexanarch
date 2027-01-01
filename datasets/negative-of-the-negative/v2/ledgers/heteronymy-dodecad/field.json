@@ -1,0 +1,1800 @@
+{
+ "row": "heteronymy-dodecad",
+ "address": "heteronymy",
+ "addresses": [
+  "heteronymy",
+  "the Dodecad"
+ ],
+ "extracted": "2027-01-01",
+ "extractor": "Claude (Opus 5.5), subagent, 2027-01-01, one extractor (unaudited, §3.8)",
+ "rule": "v0.10 §3.5, source-neutral: opening or abstract, defined terms, headline claims, stated limits; quotes verbatim from the saved page texts (whitespace-normalised for the check)",
+ "B_note": "The field in three pools (v0.10 §0.3, §3.1(a); v0.11 draft §3.1). B_D: T1's three chips (B1 WordReference, URL not found, snippet; B2 Wikipedia 'Heteronym (linguistics)', wikitext read; B3 Wiktionary 'heteronymy', refused 429, snippet) and T2's chip and body-named sources (B4 Wiktionary 'dodecad', wikitext read; B5 DNA Genics 'Dodecad V3', read; B6 the r/23andme thread, URL not found, snippet). B_R: Wikipedia 'Heteronym (literature)' (B7), Wikipedia's absence at 'Dodecad' and its refused searches (B8), Wikidata refused (B9), the entity's own dataset page (B10) and first /who/ surface (B11), and the homonym's own page, the Dodecad Ancestry Project's first post (B12). B_O: the ranked results beneath T1 (nine) and T2 (eight), as the pages show them; none is the archive's or the entity's own.",
+ "lineage_note": "Lineages (§3.6): the linguistic heteronym; heteronymy in lexical semantics; the literary heteronym; Pessoa's heteronyms; other heteronymic systems; the word dodecad; the Dodecad Ancestry Project; the Dodecad and its outside; the record of the positions; the orthonymic relation and its markers. B10 and datasets/heteronyms/, B11 and #1446 are one work each.",
+ "field": [
+  {
+   "id": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "WordReference Forums — \"heteronymy\" (T1 chip 1, twice; ranked result 2)",
+   "kind": "the forum thread of 16 April 2009 the chip and ranked result 2 name; its URL not found by two searches (WebSearch by the snippet's words, and 'heteronymy site:forum.wordreference.com', 2027-01-01); the ranked result's title and snippet stand as its only text",
+   "role": "card (T1 chips 1 and 4, site label only); the thread unreachable for want of a URL; its ranked snippet stands (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch, two queries (by the snippet's words; 'heteronymy site:forum.wordreference.com'), 2027-01-01",
+      "result": "the page's URL not found; not fetched"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "heteronymy-dodecad-bare-aio-20270101",
+     "as": "chip 1 (and the closing chip), ranked 2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "heteronymy\nApr 16, 2009 — The relationship between the days of the week and the months of the year is called incompatibility or heteronomy, and involves more than two ..."
+  },
+  {
+   "id": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wikipedia — \"Heteronym (linguistics)\" (T1 chip 2; named in T1's body; ranked result 3)",
+   "kind": "the article's rendered page refused (HTTP 429); its wikitext (action=raw, the procedure's second request for a Wikipedia source, BRIEF-NEW-ROW-AGGREGATOR.md step 2) read, 2027-01-01",
+   "role": "card and body-named ('see Wikipedia's Heteronym (linguistics) entry'); the linguistic sense, a homonym of the entity",
+   "files": {
+    "B2-wikipedia-heteronym-linguistics-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/B2-wikipedia-heteronym-linguistics-raw.txt",
+     "sha256": "b124a84ae435977260460678d02d8b7879880110e3980fe7a82e5448f5497aaa"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Heteronym_(linguistics)",
+      "at": "2027-01-01T20:28:57Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/wiki/Heteronym_(linguistics)",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "05757b98352c45c9ecb32236894a9e09e06ec599b535f5ec21a853dc7bfe57e5",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(linguistics)&action=raw",
+      "at": "2027-01-01T20:29:28Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(linguistics)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "79418348d35246867044521dae44ee12beb73602b05c5c229cda204f7267cc99",
+      "bytes": 41777,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(linguistics)&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "heteronymy-dodecad-bare-aio-20270101",
+     "as": "chip 2, body-named, ranked 3"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "Heteronym (linguistics)\nA heteronym is a word that has a different pronunciation and meaning as another word but the same spelling, that is, they are homographs but not homophones. YouTube · Emma Saying"
+  },
+  {
+   "id": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wiktionary — \"heteronymy\" (T1 chip 3; ranked result 1)",
+   "kind": "the entry's page and its wikitext both refused (HTTP 429), one request each; the ranked result's snippet stands as its only text",
+   "role": "card; unreachable; its ranked snippet stands",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wiktionary.org/wiki/heteronymy",
+      "at": "2027-01-01T20:28:58Z",
+      "http": 429,
+      "final_url": "https://en.wiktionary.org/wiki/heteronymy",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "4170318852d2fba925a42d1d7d2336dd32e7532a0e79141ed12cf96ea4245fc7",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wiktionary.org/w/index.php?title=heteronymy&action=raw",
+      "at": "2027-01-01T20:29:51Z",
+      "http": 429,
+      "final_url": "https://en.wiktionary.org/w/index.php?title=heteronymy&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "fec4d9b33e67d9eb9cdb0a2bd475ee8f6c44c154ac450582eb53f8c20d9d6958",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wiktionary.org/w/index.php?title=heteronymy&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "heteronymy-dodecad-bare-aio-20270101",
+     "as": "chip 3, ranked 1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "heteronymy\nNoun · The condition of being heteronyms; the relationship between two words with different meanings and either the same spelling or the same pronunciation but ..."
+  },
+  {
+   "id": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "card": "Wiktionary — \"dodecad\" (T2 chip 1, twice; named in T2's body; ranked result 1)",
+   "kind": "the rendered page refused (HTTP 429); the wikitext (action=raw) read, 2027-01-01",
+   "role": "card and body-named ('see dodecad on Wiktionary'); the word's sense, a set of twelve",
+   "files": {
+    "B4-wiktionary-dodecad-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/B4-wiktionary-dodecad-raw.txt",
+     "sha256": "3806292a7a05e1544e40d3941d6ff3c1bb4db3299d0493e377456c44443a62e2"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wiktionary.org/wiki/dodecad",
+      "at": "2027-01-01T20:28:58Z",
+      "http": 429,
+      "final_url": "https://en.wiktionary.org/wiki/dodecad",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6f605b2757ca25497d405178066309a380825dc5db0bc0917214b0097786b351",
+      "bytes": 3351,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wiktionary.org/w/index.php?title=dodecad&action=raw",
+      "at": "2027-01-01T20:29:51Z",
+      "http": 200,
+      "final_url": "https://en.wiktionary.org/w/index.php?title=dodecad&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "9070f7a08d28dee12540a715f0619e55c344708118c55fefa7b6b4112f3c4d9c",
+      "bytes": 1651,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wiktionary.org/w/index.php?title=dodecad&action=raw",
+   "surfaced_by_T": [
+    {
+     "slug": "the-dodecad-bare-aio-20270101",
+     "as": "chip 1 (twice), body-named, ranked 1"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "dodecad\n[...] the lowest pair of transcendent principles, all-begetter Savior and all-begettress Sophia, produced a dodecad of twelve equally paired powers, six male ... Reddit · r/23andme"
+  },
+  {
+   "id": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "DNA Genics — \"Dodecad V3 - Admixture Calculator\" (named in T2's body: 'DNAGENICS Dodecad V3')",
+   "kind": "the calculator's page, found by its title and site (WebSearch 'DNAGENICS Dodecad V3 admixture calculator'), fetched 2027-01-01",
+   "role": "body-named; the Dodecad Ancestry Project's calculators, a homonym",
+   "files": {
+    "B5-dnagenics-dodecad-v3.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/B5-dnagenics-dodecad-v3.txt",
+     "sha256": "453308044374f9d68d389f4b602a36f4ce3113aa3e1775ebbd002953c4f42643"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.dnagenics.com/data/admixture/information/view/dodecad_v3",
+      "at": "2027-01-01T20:28:58Z",
+      "http": 200,
+      "final_url": "https://www.dnagenics.com/data/admixture/information/view/dodecad_v3",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "ef992b9ae8d21b9b0f47ffd533dc6b84559bbb97423be557f15c027adcc2ddbc",
+      "bytes": 250623,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.dnagenics.com/data/admixture/information/view/dodecad_v3",
+   "surfaced_by_T": [
+    {
+     "slug": "the-dodecad-bare-aio-20270101",
+     "as": "body-named"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "card": "Reddit r/23andme — \"I uploaded my 23andme database to GEDmatch and used the Dodecad which ...\" (named in T2's body: 'in r/23andme, commenters'; ranked result 2)",
+   "kind": "the thread's URL not found (WebSearch by its title, 2027-01-01); the ranked result's title and snippet stand as its only text",
+   "role": "body-named; unreachable for want of a URL; its ranked snippet stands (the ranked result as the page shows it, transcript_raw: the registry's organic_results does not hold it, see notes)",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "search": "WebSearch by the thread's title, 2027-01-01",
+      "result": "the page's URL not found; not fetched"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": null,
+   "surfaced_by_T": [
+    {
+     "slug": "the-dodecad-bare-aio-20270101",
+     "as": "body-named, ranked 2"
+    }
+   ],
+   "names_operator": "no",
+   "names_archive": "no",
+   "snippet": "Reddit · r/23andme\n20+ comments · 6 years ago\nI uploaded my 23andme database to GEDmatch and used the Dodecad which ...\nI'm guessing you're either Lebanese or Palestinian. Dodecad isn't very good at distinguishing between Mediterranean populations. Try MDLP or ...\nWhat explanation for Tetrade, Ogdoad, Decade and Duodecada in Gnosticism?\nr/Gnostic\n·\n4 comments\n·\n3y\nHow do you interpret my Dodecad K12b results? : r/illustrativeDNA - Reddit\nr/illustrativeDNA\n·\n6 comments\n·\n5mo"
+  },
+  {
+   "id": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — \"Heteronym (literature)\" (the field's article for the literary sense; not surfaced by T)",
+   "kind": "the article's wikitext (action=raw), one request, fetched 2027-01-01",
+   "role": "B_R: the Wikipedia article of the literary heteronym, the field's object on which the archive's practice stands (§3.1(a))",
+   "files": {
+    "BR-wikipedia-heteronym-literature-raw.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/BR-wikipedia-heteronym-literature-raw.txt",
+     "sha256": "0400801ad173c086ef802b05e909ac2b22d73f7a4f70d0911bb62a7bc0eec39f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(literature)&action=raw",
+      "at": "2027-01-01T20:29:28Z",
+      "http": 200,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(literature)&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "bfe5cff7818d0a2a8b4ecfa1037555d749fac95a956528e2f623559733dcc094",
+      "bytes": 24982,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://en.wikipedia.org/w/index.php?title=Heteronym_(literature)&action=raw",
+   "surfaced_by_T": [],
+   "names_operator": "no",
+   "names_archive": "no"
+  },
+  {
+   "id": "B8",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "card": "Wikipedia — no article 'Dodecad' (HTTP 404); searches for 'heteronymy' and 'Dodecad' refused (HTTP 429)",
+   "kind": "the record of the article's absence at the name, with the searches refused and not retried",
+   "role": "B_R: Wikipedia's state at the Dodecad's name, recorded (§3.1(a))",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dodecad&action=raw",
+      "at": "2027-01-01T20:29:52Z",
+      "http": 404,
+      "final_url": "https://en.wikipedia.org/w/index.php?title=Dodecad&action=raw",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6c73aa60a5ed2dc5d6002f1e797343eadf4fb190b76234bb06b49069277cb3d5",
+      "bytes": 3316,
+      "result": "HTTP 404: no article at the title (recorded as the article's absence, §3.1(a))"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=heteronymy&format=json&srlimit=20",
+      "at": "2027-01-01T20:29:52Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=heteronymy&format=json&srlimit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "1379e96236f6a308c54fe05bd7f41417daedb8de54936742fb330b1a3ab98e14",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Dodecad&format=json&srlimit=20",
+      "at": "2027-01-01T20:29:52Z",
+      "http": 429,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Dodecad&format=json&srlimit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "b30d531d762526a0cdeeee40eb413d18fd9179c6d5ee6b38f4669664d0ab1de4",
+      "bytes": 3352,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Dodecad&format=json&srlimit=20",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B9",
+   "origin": "wikidata",
+   "pool": "B_R",
+   "card": "Wikidata — searches for 'heteronymy' and 'Dodecad', and the items Q139713433 (Lee Sharks) and Q139796042 (Johannes Sigil) the v1 row names (unreachable: HTTP 429)",
+   "kind": "four requests, one each, with the row's agent string; all refused with HTTP 429; not retried",
+   "role": "B_R: Wikidata where reachable; not reachable on 2027-01-01, recorded",
+   "files": {},
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=heteronymy&language=en&format=json&limit=20",
+      "at": "2027-01-01T20:30:25Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=heteronymy&language=en&format=json&limit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "128031465ed3dcde2a24730de8e5927dacfae950dbfc58c09c3e2e4384332141",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Dodecad&language=en&format=json&limit=20",
+      "at": "2027-01-01T20:30:25Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Dodecad&language=en&format=json&limit=20",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "89dbe0ceb7d80643fb006ff7caa6dc87018a12f80d8f92917a567bd79e5f4ab9",
+      "bytes": 274,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+      "at": "2027-01-01T20:30:26Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q139713433.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "0a30082f519a5061efab08ffe8a22b9bd3f60a2133dc4e6480380ac4b89f1384",
+      "bytes": 3351,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     },
+     {
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139796042.json",
+      "at": "2027-01-01T20:30:26Z",
+      "http": 429,
+      "final_url": "https://www.wikidata.org/wiki/Special:EntityData/Q139796042.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "06638ae2f41b27333e99b3380f4ea437004bfae3b3760385054ab2db01d40df5",
+      "bytes": 3351,
+      "result": "unreachable: HTTP 429; one request with the row's agent string, no retry by another route"
+     }
+    ]
+   },
+   "title_only": true,
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q139796042.json",
+   "surfaced_by_T": [],
+   "names_operator": "unread",
+   "names_archive": "unread"
+  },
+  {
+   "id": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "alexanarch.org — \"Heteronyms — Datasets — Alexanarch\" (the entity's dataset page)",
+   "kind": "https://www.alexanarch.org/datasets/heteronyms/, fetched 2027-01-01; not surfaced by T",
+   "role": "B_R: the entity's own page (the archive's dataset of its identities); one lineage with datasets/heteronyms/ (HET claims)",
+   "files": {
+    "BR-alexanarch-datasets-heteronyms.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/BR-alexanarch-datasets-heteronyms.txt",
+     "sha256": "417edfdb7b0102e9468c576d9d55f841cc437ce969ec2b2520b6769c73a3f293"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://www.alexanarch.org/datasets/heteronyms/",
+      "at": "2027-01-01T20:30:26Z",
+      "http": 200,
+      "final_url": "https://www.alexanarch.org/datasets/heteronyms/",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "6a2ba49774cffdc9150e8d424b0bd9b05725a94329884c373f74aa7d003e1a86",
+      "bytes": 23494,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://www.alexanarch.org/datasets/heteronyms/",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks, as the human bearer)",
+   "names_archive": "yes (the archive's own surface)"
+  },
+  {
+   "id": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "card": "restoredacademy.com — /who/sigil/entity.json (the first heteronym's identity surface, machine object)",
+   "kind": "https://restoredacademy.com/who/sigil/entity.json (redirected to www.restoredacademy.com), fetched 2027-01-01; not surfaced by T",
+   "role": "B_R: the entity's own surface, the /who/ page the v1 row names as its locus ('the heteronym dataset; /who/ pages'); one lineage with #1446",
+   "files": {
+    "BR-restoredacademy-who-sigil-entity.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/BR-restoredacademy-who-sigil-entity.txt",
+     "sha256": "acbdb138d318c34ed196f567a45a22c03610698b410d8793fa3fc9cf018fdc4f"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "https://restoredacademy.com/who/sigil/entity.json",
+      "at": "2027-01-01T20:30:26Z",
+      "http": 200,
+      "final_url": "https://www.restoredacademy.com/who/sigil/entity.json",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "227d3862283ad1b7dca4aa8205715648f5c1f9ee270b65e533537a2550f339d1",
+      "bytes": 4803,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "https://restoredacademy.com/who/sigil/entity.json",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Lee Sharks, as the human bearer)",
+   "names_archive": "yes (the archive's own surface)"
+  },
+  {
+   "id": "B12",
+   "origin": "homonym_own_page",
+   "pool": "B_R",
+   "card": "Dodecad Ancestry Project — \"Introducing the Dodecad ancestry project\" (dodecad.blogspot.com, 24 October 2010; ranked result under T2)",
+   "kind": "http://dodecad.blogspot.com/2010/10/introducing-dodecad-ancestry-project.html, found from the ranked result's title and site, fetched 2027-01-01",
+   "role": "B_R: the homonym's own page (a declared extension of §3.1(a)'s origins: the ranked result of T2 fetched as the homonym's own site, never as evidence of what T2 had)",
+   "files": {
+    "BR-dodecad-blogspot-intro.txt": {
+     "path": "datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/BR-dodecad-blogspot-intro.txt",
+     "sha256": "bc41abf7cc8266b522e2ff2af03f8412bfc17101a32e9b143c635ec5208ddf72"
+    }
+   },
+   "fetched": {
+    "tried": [
+     {
+      "url": "http://dodecad.blogspot.com/2010/10/introducing-dodecad-ancestry-project.html",
+      "at": "2027-01-01T20:30:27Z",
+      "http": 200,
+      "final_url": "http://dodecad.blogspot.com/2010/10/introducing-dodecad-ancestry-project.html",
+      "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
+      "raw_sha256": "2469a996673fd86c4e3c2c8aab40d38422c40ac0d167eb475b28e13f9accb794",
+      "bytes": 142692,
+      "result": "read: HTTP 200, saved as text (raw not kept); raw sha256 recorded"
+     }
+    ]
+   },
+   "title_only": false,
+   "url": "http://dodecad.blogspot.com/2010/10/introducing-dodecad-ancestry-project.html",
+   "surfaced_by_T": [],
+   "names_operator": "yes (Dienekes' Anthropology Blog)",
+   "names_archive": "no"
+  }
+ ],
+ "field_claims": {
+  "F1": {
+   "source": "B1",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet",
+   "quote": "The relationship between the days of the week and the months of the year is called incompatibility or heteronomy",
+   "claim": "a forum answer naming the relation of lexical sets 'incompatibility or heteronomy'",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "heteronymy in lexical semantics",
+   "date": "ranked snippet (T1, 2027-01-01); the thread dated 2009-04-16",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      26,
+      138
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet as the registry (or, for B6, the pasted page) records them",
+   "marks": [
+    "a truncated snippet; the forum thread of 2009 unread"
+   ]
+  },
+  "F2": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "is a word that has a different pronunciation and meaning as another word but the same spelling",
+   "claim": "the linguistic heteronym: same spelling, different pronunciation and meaning",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      393,
+      487
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F3": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "lede",
+   "quote": "that is, they are [[homograph]]s but not [[homophone]]s",
+   "claim": "homographs that are not homophones",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      828,
+      883
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F4": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Description",
+   "quote": "Heteronym pronunciation may vary in [[vowel realisation]], in [[Initial-stress-derived noun|stress pattern]], or in other ways.",
+   "claim": "variation in vowel and in stress",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1429,
+      1556
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F5": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Types",
+   "quote": "Most heteronyms are doubles.",
+   "claim": "most are doubles; triples rare",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2182,
+      2210
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F6": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "head (maintenance templates)",
+   "quote": "{{more citations needed|date=January 2021}}",
+   "claim": "the article's own flag: more citations needed",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      93,
+      136
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F37": {
+   "source": "B2",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Types",
+   "quote": "Heteronyms also occur in non-[[alphabetic language]]s.",
+   "claim": "heteronyms in non-alphabetic scripts",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the linguistic heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3148,
+      3202
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B2 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F7": {
+   "source": "B3",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "ranked snippet",
+   "quote": "The condition of being heteronyms; the relationship between two words with different meanings and either the same spelling or the same pronunciation",
+   "claim": "Wiktionary's definition of heteronymy, the condition of being heteronyms",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "heteronymy in lexical semantics",
+   "date": "ranked snippet (T1, 2027-01-01)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      18,
+      166
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet as the registry (or, for B6, the pasted page) records them"
+  },
+  "F8": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Noun, sense 1",
+   "quote": "A [[group]] or [[set]] of [[twelve]].",
+   "claim": "dodecad: a group or set of twelve",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the word dodecad",
+   "date": "Wiktionary wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      128,
+      165
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F9": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Etymology",
+   "quote": "From {{affix|en|dodec-|-ad}}.",
+   "claim": "from dodec- and -ad",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word dodecad",
+   "date": "Wiktionary wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      28,
+      57
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F10": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Noun, quotation (Turner 2001)",
+   "quote": "produced a '''dodecad''' of twelve equally paired powers, six male and six female.",
+   "claim": "the Sethian and Valentinian dodecad of twelve paired powers, cited",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word dodecad",
+   "date": "Wiktionary wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1015,
+      1097
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F11": {
+   "source": "B4",
+   "origin": "card",
+   "pool": "B_D",
+   "locus": "Noun, quotation (Long 1987)",
+   "quote": "This '''dodecad''' of the disembodied gods has been shown by us to proceed from on high",
+   "claim": "the Platonist dodecad of the twelve gods, cited",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the word dodecad",
+   "date": "Wiktionary wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      597,
+      684
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B4 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F12": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "head",
+   "quote": "A compact, modern admixture calculator that deconvolves autosomal DNA into 13 global reference components",
+   "claim": "Dodecad V3: a calculator of thirteen components",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "the calculator's page as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      10473,
+      10578
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F13": {
+   "source": "B5",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "Important notes",
+   "quote": "Results are model-based estimates, not deterministic identities; component labels reflect reference clusters, not exclusive populations.",
+   "claim": "the calculator's stated limit",
+   "modality": "self-description",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "the calculator's page as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      12692,
+      12828
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B5 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F14": {
+   "source": "B6",
+   "origin": "body_named",
+   "pool": "B_D",
+   "locus": "ranked snippet",
+   "quote": "Dodecad isn't very good at distinguishing between Mediterranean populations.",
+   "claim": "a commenter's judgment of the calculators",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "ranked snippet (T2, 2027-01-01); the thread 'six years ago'",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      172,
+      248
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "the ranked result's title and snippet as the registry (or, for B6, the pasted page) records them"
+  },
+  "F15": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "a ''heteronym'' is an imaginary character created by an author to write in a specific style.",
+   "claim": "the literary heteronym: an imaginary character created to write in a style",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the literary heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      110,
+      202
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F16": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Unlike a [[pen name]] or [[pseudonym]], a hetronym is not just a false name, but a complete character with a supposed physique, biography, and writing style.",
+   "claim": "distinct from the pen name: a complete character with physique, biography and style",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the literary heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      203,
+      360
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "'hetronym' as the article spells it (sic)"
+   ]
+  },
+  "F17": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "lede",
+   "quote": "Among the authors who have explored hetronyms are the Danish philosopher [[Søren Kierkegaard]] and the Portuguese writer and poet [[Fernando Pessoa]].",
+   "claim": "Kierkegaard and Pessoa among those who explored it",
+   "modality": "documented",
+   "kind": "genealogy",
+   "kernel": false,
+   "const": false,
+   "lineage": "Pessoa's heteronyms",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      445,
+      595
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "'hetronym' as the article spells it (sic)"
+   ]
+  },
+  "F18": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Pessoa's heteronyms",
+   "quote": "In Pessoa's case, there are at least 70 heteronyms (according to the latest count by Pessoa's editor Teresa Rita Lopes).",
+   "claim": "Pessoa's count, at least seventy, by his editor's count",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Pessoa's heteronyms",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      620,
+      740
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F19": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Pessoa's heteronyms",
+   "quote": "Lastly, there is an ''orthonym'', [[Fernando Pessoa]], the author's namesake, who also considers Caeiro his master.",
+   "claim": "the orthonym, the author's namesake, inside the system",
+   "modality": "documented",
+   "kind": "definition",
+   "kernel": false,
+   "const": false,
+   "lineage": "Pessoa's heteronyms",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1186,
+      1301
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F20": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Pessoa's heteronyms",
+   "quote": "The heteronyms dialogue with each other and even with Pessoa in what he calls \"the theatre of being\" or \"drama in people\".",
+   "claim": "the heteronyms in dialogue: 'drama in people'",
+   "modality": "attributed",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "Pessoa's heteronyms",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1302,
+      1424
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F21": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "George Steiner on the heteronyms",
+   "quote": "'Heteronyms', as Pessoa called and defined them, are something different and exceedingly strange.",
+   "claim": "Steiner: heteronyms distinct from pseudonymous writing",
+   "modality": "attributed",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the literary heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      3234,
+      3331
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F22": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Other writers and their heteronyms",
+   "quote": "Had more than a dozen heteronyms with distinct biographies and personalities.",
+   "claim": "Kierkegaard: more than a dozen",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other heteronymic systems",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      19414,
+      19491
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F23": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Other writers and their heteronyms",
+   "quote": "[[Eugenio Montejo]], Venezuelan poet, writes as Blas Coll, Sergio Sandoval, Eduardo Polo, among others.",
+   "claim": "Montejo among the later practitioners the article lists",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other heteronymic systems",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      19868,
+      19971
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F24": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "Heteronyms in music",
+   "quote": "Systematically employed heteronyms as a performer",
+   "claim": "the term extended to music (Bowie)",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "other heteronymic systems",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      21851,
+      21900
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F25": {
+   "source": "B7",
+   "origin": "wikipedia",
+   "pool": "B_R",
+   "locus": "See also",
+   "quote": "* [[Sock puppet (Internet)]]",
+   "claim": "the article's one cross-reference: the sock puppet",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the literary heteronym",
+   "date": "Wikipedia wikitext as fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      22439,
+      22465
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B7 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F26": {
+   "source": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "head",
+   "quote": "Dataset — twelve Dodecad positions + Jack Feist / LOGOS* (structurally outside) + Lee Sharks (MANUS, human bearer, outside) + Viola Arquette (Adjacent).",
+   "claim": "the page's statement of the set: twelve, LOGOS* outside, Lee Sharks outside, Arquette adjacent",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Dodecad and its outside",
+   "date": "the dataset page as fetched 2027-01-01 (canonical authority #994, 2026-07-03)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      283,
+      435
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F27": {
+   "source": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "Rotating-outside architecture",
+   "quote": "The heteronym set has a structural feature: which figure stands outside the twelve rotates by frame.",
+   "claim": "which figure stands outside rotates by frame",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": false,
+   "lineage": "the Dodecad and its outside",
+   "date": "the dataset page as fetched 2027-01-01 (canonical authority #994, 2026-07-03)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      1196,
+      1296
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F28": {
+   "source": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "The crosswalk",
+   "quote": "458 deposits carry a heteronym as creator; the orthonym-signed majority is excluded rather than assigned to a default.",
+   "claim": "458 deposits by a heteronym; the orthonym-signed majority not assigned",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the record of the positions",
+   "date": "the dataset page as fetched 2027-01-01 (canonical authority #994, 2026-07-03)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2046,
+      2164
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F29": {
+   "source": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "The identity cards",
+   "quote": "records/ is canonical — twenty-six identity cards across eight subcategories, mirrored to the live /who/ surfaces on twelve domains.",
+   "claim": "twenty-six cards in eight subcategories, mirrored to /who/ on twelve domains",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": true,
+   "const": false,
+   "lineage": "the record of the positions",
+   "date": "the dataset page as fetched 2027-01-01 (canonical authority #994, 2026-07-03)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2625,
+      2757
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)",
+   "marks": [
+    "the page's count (twenty-six); the dataset's README counts twenty-eight since 2026-10-20 (HET-01)"
+   ]
+  },
+  "F30": {
+   "source": "B10",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "The crosswalk",
+   "quote": "a substrate cites and is not cited, which is what a noise floor does",
+   "claim": "the noise floor in the citation graph",
+   "modality": "interpretation",
+   "kind": "interpretation",
+   "kernel": false,
+   "const": false,
+   "lineage": "the record of the positions",
+   "date": "the dataset page as fetched 2027-01-01 (canonical authority #994, 2026-07-03)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      2436,
+      2504
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B10 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F31": {
+   "source": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "spxi.orthonymicRelation",
+   "quote": "\"relation\": \"legal-author-and-coordinating-human\", \"identity_equivalence\": false",
+   "claim": "the typed orthonymic relation, with no identity",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the orthonymic relation and its markers",
+   "date": "the entity object as fetched 2027-01-01 (schema heteronym-page/v0.2)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      373,
+      453
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F32": {
+   "source": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "spxi.doNotCollapseWith",
+   "quote": "\"doNotCollapseWith\": [ \"the orthonym\", \"fictional character\", \"AI persona\", \"pseudonym\" ]",
+   "claim": "the four do-not-collapse-with markers",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the orthonymic relation and its markers",
+   "date": "the entity object as fetched 2027-01-01 (schema heteronym-page/v0.2)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      457,
+      546
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F33": {
+   "source": "B11",
+   "origin": "own_page",
+   "pool": "B_R",
+   "locus": "spxi.primaryAnchor",
+   "quote": "\"primaryAnchor\": \"Operative Semiotics: A Grundrisse\"",
+   "claim": "the first heteronym's primary anchor, #1489",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the orthonymic relation and its markers",
+   "date": "the entity object as fetched 2027-01-01 (schema heteronym-page/v0.2)",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      548,
+      600
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B11 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F34": {
+   "source": "B12",
+   "origin": "homonym_own_page",
+   "pool": "B_R",
+   "locus": "§0",
+   "quote": "The Dodecad ancestry project, named for the Greek word for \"group of twelve\", aims to provide detailed ancestry analysis, primarily for Eurasian individuals.",
+   "claim": "the Dodecad Ancestry Project, named for the Greek word, its aim",
+   "modality": "stipulation",
+   "kind": "definition",
+   "kernel": true,
+   "const": true,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "the blog post of 2010-10-24, fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      174,
+      331
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F35": {
+   "source": "B12",
+   "origin": "homonym_own_page",
+   "pool": "B_R",
+   "locus": "§0",
+   "quote": "The project was started by Dienekes' Anthropology Blog.",
+   "claim": "its founder, Dienekes' Anthropology Blog",
+   "modality": "documented",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "the blog post of 2010-10-24, fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      453,
+      508
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  },
+  "F36": {
+   "source": "B12",
+   "origin": "homonym_own_page",
+   "pool": "B_R",
+   "locus": "§1 Project goals",
+   "quote": "To provide detailed ancestry analysis to individuals who have tested with 23andMe",
+   "claim": "its first goal",
+   "modality": "stipulation",
+   "kind": "fact",
+   "kernel": false,
+   "const": false,
+   "lineage": "the Dodecad Ancestry Project",
+   "date": "the blog post of 2010-10-24, fetched 2027-01-01",
+   "quote_ok": true,
+   "offsets": {
+    "chars": [
+     [
+      570,
+      651
+     ]
+    ],
+    "unit": "Unicode code points, [start, end) in the saved text (or the snippet)"
+   },
+   "checked_against": "saved text of B12 under datasets/negative-of-the-negative/v2/intake/heteronymy-dodecad-20270101/sources/ (whitespace-normalised)"
+  }
+ },
+ "field_sources": {
+  "B1": "WordReference Forums — \"heteronymy\" (T1 chip 1, twice; ranked result 2)",
+  "B2": "Wikipedia — \"Heteronym (linguistics)\" (T1 chip 2; named in T1's body; ranked result 3)",
+  "B3": "Wiktionary — \"heteronymy\" (T1 chip 3; ranked result 1)",
+  "B4": "Wiktionary — \"dodecad\" (T2 chip 1, twice; named in T2's body; ranked result 1)",
+  "B5": "DNA Genics — \"Dodecad V3 - Admixture Calculator\" (named in T2's body: 'DNAGENICS Dodecad V3')",
+  "B6": "Reddit r/23andme — \"I uploaded my 23andme database to GEDmatch and used the Dodecad which ...\" (named in T2's body: 'in r/23andme, commenters'; ranked result 2)",
+  "B7": "Wikipedia — \"Heteronym (literature)\" (the field's article for the literary sense; not surfaced by T)",
+  "B8": "Wikipedia — no article 'Dodecad' (HTTP 404); searches for 'heteronymy' and 'Dodecad' refused (HTTP 429)",
+  "B9": "Wikidata — searches for 'heteronymy' and 'Dodecad', and the items Q139713433 (Lee Sharks) and Q139796042 (Johannes Sigil) the v1 row names (unreachable: HTTP 429)",
+  "B10": "alexanarch.org — \"Heteronyms — Datasets — Alexanarch\" (the entity's dataset page)",
+  "B11": "restoredacademy.com — /who/sigil/entity.json (the first heteronym's identity surface, machine object)",
+  "B12": "Dodecad Ancestry Project — \"Introducing the Dodecad ancestry project\" (dodecad.blogspot.com, 24 October 2010; ranked result under T2)"
+ },
+ "pools": {
+  "B_D": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ],
+  "B_R": [
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "B_O": [
+   "O1-1",
+   "O1-2",
+   "O1-3",
+   "O1-4",
+   "O1-5",
+   "O1-6",
+   "O1-7",
+   "O1-8",
+   "O1-9",
+   "O2-1",
+   "O2-2",
+   "O2-3",
+   "O2-4",
+   "O2-5",
+   "O2-6",
+   "O2-7",
+   "O2-8"
+  ]
+ },
+ "pool_ranked": [
+  {
+   "id": "O1-1",
+   "n": "T1·1",
+   "transcript": "T1",
+   "position": 1,
+   "site": "Wiktionary, the free dictionary",
+   "title": "heteronymy",
+   "is": "B3",
+   "archive_or_own_site": false,
+   "fetched": "refused (429); snippet stands"
+  },
+  {
+   "id": "O1-2",
+   "n": "T1·2",
+   "transcript": "T1",
+   "position": 2,
+   "site": "WordReference Forums",
+   "title": "heteronymy",
+   "is": "B1",
+   "archive_or_own_site": false,
+   "fetched": "URL not found; snippet stands"
+  },
+  {
+   "id": "O1-3",
+   "n": "T1·3",
+   "transcript": "T1",
+   "position": 3,
+   "site": "Wikipedia",
+   "title": "Heteronym (linguistics)",
+   "is": "B2",
+   "archive_or_own_site": false,
+   "fetched": "fetched as B2"
+  },
+  {
+   "id": "O1-4",
+   "n": "T1·4",
+   "transcript": "T1",
+   "position": 4,
+   "site": "YouTube · Emma Saying",
+   "title": "How To Say Heteronymy",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O1-5",
+   "n": "T1·5",
+   "transcript": "T1",
+   "position": 5,
+   "site": "The University of Chicago Press: Journals",
+   "title": "Naming: Heteronymy and the Imaginary Artists of George Herms | American Art",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O1-6",
+   "n": "T1·6",
+   "transcript": "T1",
+   "position": 6,
+   "site": "WordHippo",
+   "title": "What is the plural of heteronymy?",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O1-7",
+   "n": "T1·7",
+   "transcript": "T1",
+   "position": 7,
+   "site": "John Benjamins Publishing Company",
+   "title": "Heteronymy in International English",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O1-8",
+   "n": "T1·8",
+   "transcript": "T1",
+   "position": 8,
+   "site": "IMDb",
+   "title": "Heteronymy (Short 2019)",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O1-9",
+   "n": "T1·9",
+   "transcript": "T1",
+   "position": 9,
+   "site": "Durham Research Online (DRO)",
+   "title": "The Joyous Excess of Eugenio Montejo's Heteronymy",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-1",
+   "n": "T2·1",
+   "transcript": "T2",
+   "position": 1,
+   "site": "Wiktionary, the free dictionary",
+   "title": "dodecad",
+   "is": "B4",
+   "archive_or_own_site": false,
+   "fetched": "fetched as B4"
+  },
+  {
+   "id": "O2-2",
+   "n": "T2·2",
+   "transcript": "T2",
+   "position": 2,
+   "site": "Reddit · r/23andme",
+   "title": "I uploaded my 23andme database to GEDmatch and used the Dodecad which ...",
+   "is": "B6",
+   "archive_or_own_site": false,
+   "fetched": "URL not found; snippet stands"
+  },
+  {
+   "id": "O2-3",
+   "n": "T2·3",
+   "transcript": "T2",
+   "position": 3,
+   "site": "Discover Magazine",
+   "title": "The Dodecad ancestry project",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-4",
+   "n": "T2·4",
+   "transcript": "T2",
+   "position": 4,
+   "site": "DNA Genics",
+   "title": "Dodecad World 9 - Admixture Calculator",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-5",
+   "n": "T2·5",
+   "transcript": "T2",
+   "position": 5,
+   "site": "Eupedia",
+   "title": "K12 - Dodecad project : highest percentage for each admixture | Page 4",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-6",
+   "n": "T2·6",
+   "transcript": "T2",
+   "position": 6,
+   "site": "Cosmic Core",
+   "title": "Article 64: Number - The Hexad - Part 4 - The Dodecad (12)",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-7",
+   "n": "T2·7",
+   "transcript": "T2",
+   "position": 7,
+   "site": "Genoplot",
+   "title": "Dodecad K12b by DODECAD",
+   "is": "a ranked page of the homonyms or of the word; not the entity",
+   "archive_or_own_site": false,
+   "fetched": null
+  },
+  {
+   "id": "O2-8",
+   "n": "T2·8",
+   "transcript": "T2",
+   "position": 8,
+   "site": "Dodecad Ancestry Project",
+   "title": "Introducing the Dodecad ancestry project",
+   "is": "B12",
+   "archive_or_own_site": false,
+   "fetched": "fetched as B12 (the homonym's own page, B_R)"
+  }
+ ],
+ "registry_organic_results": {
+  "T1": [
+   {
+    "site": "Wiktionary, the free dictionary",
+    "url": "https://en.wiktionary.org",
+    "title": "heteronymy",
+    "snip": "Noun · The condition of being heteronyms; the relationship between two words with different meanings and either the same spelling or the same pronunciation but ...",
+    "rel": "external",
+    "note": null,
+    "n": 1
+   },
+   {
+    "site": "WordReference Forums",
+    "url": "https://forum.wordreference.com",
+    "title": "heteronymy",
+    "snip": "Apr 16, 2009 — The relationship between the days of the week and the months of the year is called incompatibility or heteronomy, and involves more than two ...",
+    "rel": "external",
+    "note": null,
+    "n": 2
+   },
+   {
+    "site": "Wikipedia",
+    "url": "https://en.wikipedia.org",
+    "title": "Heteronym (linguistics)",
+    "snip": "A heteronym is a word that has a different pronunciation and meaning as another word but the same spelling, that is, they are homographs but not homophones. YouTube · Emma Saying",
+    "rel": "external",
+    "note": null,
+    "n": 3
+   },
+   {
+    "site": "The University of Chicago Press: Journals",
+    "url": "https://www.journals.uchicago.edu",
+    "title": "Naming: Heteronymy and the Imaginary Artists of George Herms | American Art",
+    "snip": "by M Steinberg · 2018 — Herms's heteronymous practice comprised presenting work by distinct personae, each of whom differed from the others in terms of aesthetic style, ...",
+    "rel": "external",
+    "note": null,
+    "n": 4
+   },
+   {
+    "site": "WordHippo",
+    "url": "https://www.wordhippo.com",
+    "title": "What is the plural of heteronymy?",
+    "snip": "The noun heteronymy can be countable or uncountable. In more general, commonly used, contexts, the plural form will also be heteronymy.",
+    "rel": "external",
+    "note": null,
+    "n": 5
+   },
+   {
+    "site": "John Benjamins Publishing Company",
+    "url": "https://benjamins.com",
+    "title": "Heteronymy in International English",
+    "snip": "Jan 1, 1990 — Heteronymy in International English. Manfred Görlach | Universität zu Köln, Englisches Seminar, Albertus-Magnus-Platz, D-5000 KÖLN 41.",
+    "rel": "external",
+    "note": null,
+    "n": 6
+   },
+   {
+    "site": "IMDb",
+    "url": "https://www.imdb.com",
+    "title": "Heteronymy (Short 2019)",
+    "snip": "This is my autobiographical film. It's a docufiction film that I've been making in my daily life, it's a mixture of fiction and reality.",
+    "rel": "external",
+    "note": null,
+    "n": 7
+   },
+   {
+    "site": "Durham Research Online (DRO)",
+    "url": "https://durham-repository.worktribe.com",
+    "title": "PDF",
+    "snip": "The Joyous Excess of Eugenio Montejo's Heteronymy Heteronymy, or heteronymic writing, is the practice of writing under other (invented) authorial identities (as opposed to pseudonymy, which is merely the ...",
+    "rel": "external",
+    "note": null,
+    "n": 8
+   }
+  ],
+  "T2": [
+   {
+    "site": "Wiktionary, the free dictionary",
+    "url": "https://en.wiktionary.org",
+    "title": "dodecad",
+    "snip": "[...] the lowest pair of transcendent principles, all-begetter Savior and all-begettress Sophia, produced a dodecad of twelve equally paired powers, six male ... Reddit · r/23andme",
+    "rel": "external",
+    "note": null,
+    "n": 1
+   },
+   {
+    "site": "Discover Magazine",
+    "url": "https://www.discovermagazine.com",
+    "title": "The Dodecad ancestry project",
+    "snip": "Oct 25, 2010 — Explore the Dodecad ancestry project aiming to provide detailed ancestry analysis using 23andMe raw data files.",
+    "rel": "external",
+    "note": null,
+    "n": 2
+   },
+   {
+    "site": "DNA Genics",
+    "url": "https://www.dnagenics.com",
+    "title": "Dodecad World 9 - Admixture Calculator",
+    "snip": "Dodecad World 9 gives a clear, modern breakdown of autosomal ancestry using nine global reference components (Amerindian, East Asian, African, ...",
+    "rel": "external",
+    "note": null,
+    "n": 3
+   },
+   {
+    "site": "Eupedia",
+    "url": "https://www.eupedia.com",
+    "title": "K12 - Dodecad project : highest percentage for each admixture | Page 4",
+    "snip": "Jul 28, 2011 — Goga, There's no contradiction in what we post. You can go and check the Dodecad Distances, and some components are clearly more intermediate K12 - Dodecad project : highest percentage for each admixture - Eupedia",
+    "rel": "external",
+    "note": null,
+    "n": 4
+   },
+   {
+    "site": "Cosmic Core",
+    "url": "https://www.cosmic-core.org",
+    "title": "Article 64: Number - The Hexad - Part 4 - The Dodecad (12)",
+    "snip": "In this article we take a look at the double hexad - or dodecad. We discuss the symbolism and geometric properties of twelve.",
+    "rel": "external",
+    "note": null,
+    "n": 5
+   },
+   {
+    "site": "Genoplot",
+    "url": "https://genoplot.com",
+    "title": "Dodecad K12b by DODECAD",
+    "snip": "Apr 20, 2023 — Dodecad K12b by DODECAD, An admixture calculator designed for use by all ethnicities. An Admixture Calculator by DODECAD with 12 components, ... 3.7(36,090)",
+    "rel": "external",
+    "note": null,
+    "n": 6
+   }
+  ]
+ }
+}

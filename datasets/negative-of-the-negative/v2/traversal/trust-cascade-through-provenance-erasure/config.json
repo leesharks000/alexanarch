@@ -1,0 +1,51 @@
+{
+ "row": "trust-cascade-through-provenance-erasure",
+ "address": "\"Trust Cascade through Provenance Erasure\"",
+ "entity": "Zhou, Ding, Chang, He, Zhang, Li, Meng, Zang, Cai and Shi, Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety, Proceedings of EMNLP 2026 (Budapest, October 2026), pp. 23130–23148, Anthology 2026.emnlp-main.1005, DOI 10.18653/2026.emnlp-main.1005: an external work (type C)",
+ "row_type": "C (an external work, a research paper, on which the archive bears: the archive's response #1896 and its priority record #1878)",
+ "aliases": [
+  {
+   "pattern": "\\bTrust Cascade\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bZhou et al\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bZhou, (Yuxin|Y\\.)|\\bYuxin Zhou\\b",
+   "flags": ""
+  },
+  {
+   "pattern": "\\bTrust Boundary Auditor\\b",
+   "flags": "i"
+  },
+  {
+   "pattern": "emnlp-main\\.1005",
+   "flags": "i"
+  },
+  {
+   "pattern": "\\bErasureRate\\b",
+   "flags": ""
+  }
+ ],
+ "classes": [
+  {
+   "term": "research on prompt injection and trust across multi-agent LLM delegation (multi-agent safety)",
+   "pattern": "\\b(multi-?agent (delegation|safety|security|LLM)|prompt[- ]injection|delegation boundary|leader agent|follower agent|trust metadata)\\b",
+   "flags": "i",
+   "basis": "field: B2 (the PDF, §2 Background and Related Work, 'Indirect Prompt Injection' and 'Multi-Agent Security'; abstract: 'Multi-agent LLM systems delegate through natural language, creating trust boundaries that single-agent safety hierarchies were not designed to preserve'); T ('an EMNLP 2026 research paper ... showing how natural-language handoffs between LLM agents strip trust metadata and turn blocked single-agent prompt injections into successful attacks')"
+  }
+ ],
+ "classes_note": "One class, stated by the field at the loci given: research on prompt injection and trust across multi-agent delegation, the paper's own field (B2 §2; T's lede). The aliases search the paper's mechanism name (which is also its title's head), its first author as cited, its defense, its Anthology identifier and its equation label. 'provenance erasure' and 'provenance erasure rate' are not aliases of this entity: they name the archive's concept and measure, the homonym here, which have their own rows (/non/provenance-erasure/, /non/provenance-erasure-rate/); the paper's use of the phrase is found through the aliases above wherever the archive speaks of the paper.",
+ "exclude_deposits": [],
+ "notes": "entity-keyed pass, 2027-01-01, address \"Trust Cascade through Provenance Erasure\" (quoted), trust-cascade-through-provenance-erasure-quoted-aio-20270101, OBS-21e586a37bb2, ADDR-64e58974f56f, Google AI Overview, signed out, incognito. Config kept in the row's traversal folder (the brief's file rule: only rows/, ledgers/, traversal/, intake/ paths for the row). Second pass: one citation hop forward and back from the deposits admitted by reading (hop_from).",
+ "hop_from": [
+  1874,
+  1877,
+  1878,
+  1892,
+  1896,
+  194
+ ]
+}
