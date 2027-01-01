@@ -94,3 +94,27 @@ updated on the seat and total_captures was not, so the chain passed its gate and
 the projection still announced 372 for a 373-entry registry. Both declared counts
 are now checked by check_capture_page_current.py. A count that some consumer
 prefers is a count the gate must hold.
+
+## AIO INTERFACE QUALITIES (operator, 2027-01-01)
+
+"i dont know. the interface changed at some point. what we need is an aio
+interface qualities tracker or metadata field. i cant specify when the interface
+changed. ... but yet now select all selects organic, not source panels. leave
+things as they are and distinguish going forwars."
+
+- **Forward-only.** Captures seated before 2027-01-01 are left as they are:
+  their `cites` and `cite_list` stand, and their interface is not recorded and
+  never inferred.
+- **From 2027-01-01 every capture carries `interface`**: the method (select-all
+  paste, screenshot, ...), the regions of the page present, the region
+  `cite_list` is drawn from, and the basis. A draft without one is seated with
+  `interface.recorded = false` and intake prints a RECORD line; the absence is
+  in the output, not a refusal.
+- **Organic results never enter `cite_list`.** In a select-all paste the list
+  after "Ask anything", with "People also ask" interleaved, is the results
+  page, not the Overview's cards (AIT-0001). It is seated as `organic_results`.
+  `cite_list` holds the inline chips, and the source panel where the capture
+  shows it.
+- **The tracker** `data/aio-interface-tracker.json` logs each interface quality
+  by date and kind (operator, archive, external). A capture's
+  `interface.tracker` names the entry in force on its date.

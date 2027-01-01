@@ -1,0 +1,28 @@
+{
+ "id": "AIO-INTERFACE-TRACKER-01",
+ "title": "AI Overview interface qualities, by date",
+ "opened": "2027-01-01",
+ "ruling": "operator, 2027-01-01 01:29 EST: \"i dont know. the interface changed at some point. what we need is an aio interface qualities tracker or metadata field. i cant specify when the interface changed. lets see if anyone else is tracking that kind of change. but yet now select all selects organic, not source panels. leave things as they are and distinguish going forwars.\"",
+ "what_it_is": "A dated log of the qualities of Google's AI Overview (and AI Mode) pages that decide what a capture holds: which regions a capture method takes from the page, where the composition's citations appear, and what sits beside them. A capture's `interface` field (EA-WG-CAPTURES-01 schema, from 2027-01-01) names the entry in force on its date. Captures seated before 2027-01-01 are left as they are; their interface is not recorded and is not inferred from this log.",
+ "kinds": {
+  "operator": "what the operator observed and attests, on the surface as he uses it",
+  "archive": "what a seated capture shows, cited by slug or path",
+  "external": "a public report of a change or a test, by someone else; context, not an observation of the operator's surface, and most are desktop"
+ },
+ "others_tracking": "Searched 2027-01-01. No public, systematic, dated log of AI Overview interface states was found. Changes are reported piecemeal: Search Engine Roundtable posts tests as they are spotted (mostly desktop, from screenshots sent in); SE Ranking keeps a running article of AI Overview updates; Google announces some changes on its blog and its executives' posts. The external entries below are from those reports.",
+ "entries": [
+  {"id": "AIT-0001", "kind": "operator", "observed": "2027-01-01", "since": null, "since_note": "the operator cannot say when this began: 'the interface changed at some point. i cant specify when'",
+   "surface": "Google AI Overview", "method": "select-all paste",
+   "quality": "Select-all copies the answer (with the inline chips' labels where they sit in the text), the 'Ask anything' box, and then the ordinary results of the page, with 'People also ask' interleaved, to 'More search results' and the footer. It does not copy the Overview's source panel.",
+   "consequence": "In a select-all paste, the list after 'Ask anything' is organic results, not the Overview's cards. From 2027-01-01 it is seated as organic_results; cite_list holds only the inline chips (and the source panel where a capture shows it).",
+   "basis": "operator attestation (ruling above); the 25 December 2026 pastes show this shape, e.g. rebuild/capture-registry/intake-20261225-aio-circuit-midst-lee-sharks/run-semantic-economy.txt and run-operative-semiotics.txt",
+   "earlier_captures": "left as seated: captures before 2027-01-01 that count this list in cites or cite_list keep it (operator: 'leave things as they are')"},
+  {"id": "AIT-X001", "kind": "external", "reported": "2026-05-06", "surface": "AI Overviews and AI Mode", "quality": "Google announced five link changes, among them inline links placed beside the generated text rather than grouped at the end, hover previews on desktop, labels for the user's subscriptions, and quotes from forums.", "source": "https://searchengineland.com/google-updates-links-within-ai-overviews-ai-mode-476571"},
+  {"id": "AIT-X002", "kind": "external", "reported": "2026-09-08", "surface": "AI Overviews, desktop", "quality": "A test of a thinner citations panel on the right of the Overview.", "source": "https://seroundtable.com/google-thinner-ai-overview-citations-panel-42040.html"},
+  {"id": "AIT-X003", "kind": "external", "reported": "2026-09-29", "surface": "AI Overviews, desktop", "quality": "A test placing the citation cards at the bottom of the Overview rather than on the right, reported as a recurrence.", "source": "https://www.seroundtable.com/google-ai-overviews-citations-cards-bottom-42177.html"},
+  {"id": "AIT-X004", "kind": "external", "reported": "2026-10-15", "surface": "AI Overviews and AI Mode", "quality": "Google said inline links would appear higher in responses more often, and the links at the end of some responses would carry thumbnails.", "source": "https://9to5google.com/2026/10/15/google-ai-mode-overviews-links/"},
+  {"id": "AIT-X005", "kind": "external", "reported": "2026-10-29", "surface": "AI Overviews, desktop", "quality": "Reports of a test removing the citations card from the Overview.", "source": "https://seroundtable.com/citations-cards-google-ai-overviews-42413.html"},
+  {"id": "AIT-X006", "kind": "external", "reported": "2026-11-11", "surface": "AI Overviews", "quality": "A test moving the source icons to the very bottom of the Overview, the full list shown on hover.", "source": "https://seroundtable.com/google-ai-overview-source-icons-bottom-42519.html"},
+  {"id": "AIT-X007", "kind": "external", "reported": "ongoing", "surface": "AI Overviews", "quality": "A running article of AI Overview changes since SGE, including the mobile 'show more' opening AI Mode (reported as rolled out globally in January 2026).", "source": "https://seranking.com/blog/ai-overviews/"}
+ ]
+}

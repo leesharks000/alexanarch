@@ -280,6 +280,22 @@ def derive_scope(e):
     return "archive", f"originator {rel or 'not recorded'}" + ("; archive sources cited" if engages else "")
 
 
+# AIO INTERFACE QUALITIES (operator, 2027-01-01: "the interface changed at some point. what we need is an aio interface qualities
+# tracker or metadata field. i cant specify when the interface changed ... but yet now select all selects organic, not source panels.
+# leave things as they are and distinguish going forward"). Forward-only, like the surface rule: captures seated before the rule keep
+# interface absent (not recorded, never inferred) and their cite_list as it stands. From 2027-01-01 every capture carries the field; a
+# draft that brings none is seated with interface.recorded = false, so the absence is in the output (laws record; they do not prevent).
+# Organic results go to organic_results, never to cite_list. The qualities in force are logged by date in data/aio-interface-tracker.json.
+INTERFACE_RULE_FROM = "2027-01-01"
+def interface_of(draft):
+    if draft.get("interface") is not None:
+        return draft["interface"]
+    if str(draft.get("date") or "") >= INTERFACE_RULE_FROM:
+        print("   RECORD     no interface record in the draft: seated with interface.recorded = false")
+        return {"recorded": False, "basis": "the intake draft carried no interface record (rule of 2027-01-01)"}
+    return None
+
+
 def seat_flat(draft, registry, schema):
     """ADMIT → ROUTE → NORMALISE → VALIDATE → INSERT, on the flat record shape. Returns (kind, entry)."""
     import jsonschema
@@ -383,9 +399,10 @@ def seat_flat(draft, registry, schema):
             # its presented set, and its reading. Found missing on the 11 Sept seatings and repaired by hand
             # at the mint of #1611; fixed here at intake so it is never missing again (2026-09-15).
             obs["slug"] = draft.get("slug") or f"{e['slug']}-{draft['date'].replace('-', '')}"
-            for k in ("surface", "cite_list", "archive_controlled_cites", "reading", "findings", "analysis", "sf", "transcript_class", "transcript_complete", "transcript_read", "per", "per_note", "longitudinal_priors", "per_v", "per_corrected", "per_dim", "per_dim_pending", "availability", "es", "es_applicability", "es_pending"):
+            for k in ("surface", "cite_list", "archive_controlled_cites", "reading", "findings", "analysis", "sf", "transcript_class", "transcript_complete", "transcript_read", "per", "per_note", "longitudinal_priors", "per_v", "per_corrected", "per_dim", "per_dim_pending", "availability", "es", "es_applicability", "es_pending", "organic_results"):
                 if draft.get(k) is not None:
                     obs[k] = draft[k]
+            obs["interface"] = interface_of(draft)
             # 2026-09-21: an entry seated before observations existed has no `observations` list, and its root
             # IS its first observation. Appending to an empty list and counting it gave n_observations = 1 for
             # an entry with two dates. 357 of 370 multi-observation entries carry the root duplicated as
@@ -428,6 +445,7 @@ def seat_flat(draft, registry, schema):
     e["match"] = match_of(draft["q"]); e["match_note"] = None
     e["transcript_class"] = e.get("transcript_class") or "CAPTURE-TIME VERBATIM RECORD"; e["transcript_complete"] = e.get("transcript_complete") or "complete as supplied"; e["transcript_read"] = e.get("transcript_read") or ("READ IN FULL " + draft["date"])
     link_cards(e, e.get("cite_list"))
+    e["interface"] = interface_of(draft)
     e["findings"] = list(draft.get("findings") or []); e["defects"] = _flat_defects(e)
     e["scope"], e["scope_basis"] = derive_scope(e)
     e["citable_unit"] = e.get("citable_unit") or "address — the exact issued string on one surface, per the Surface Rule (MANUS, 2026-08-15)"
