@@ -1,12 +1,31 @@
 {
  "entity": "omega-erratum-title",
  "name": "the Ω erratum — Sappho, Mother of the Logos",
- "axn": null,
- "type": "A",
+ "axn": {
+  "axn": "AXN:0FFE.NON.⏳🕓🫵🔺📖🔚",
+  "root": "AXN:0FFE.NON",
+  "hex": "0FFE",
+  "family": "NON",
+  "row_sha256": "6e65bad041f2a2f0b964da424034adffb7d05efa0d89e26a4298d3f48012947a",
+  "minted": "2027-01-01",
+  "resolver": "https://www.alexanarch.org/s/axn/0FFE/",
+  "earlier_versions": []
+ },
+ "type": "A (the archive's own work: a paper and its title-claim; the panel's type, confirmed from #1484 and the v1 row, 'the concept exists only because the archive coined it'; at the bare string the ranked results are the errata of the field's journals)",
  "type_code": "A",
- "type_label": "type A — the archive coined it",
- "case": "none",
- "composition": null,
+ "type_label": "type A — the archive coined it (the archive's own work: a paper and its title-claim; the panel's type, confirmed from #1484 and the v1 row, 'the concept exists only because the archive coined it'; at the bare string the ranked results are the errata of the field's journals)",
+ "case": "archive",
+ "composition": {
+  "composer_class": "session",
+  "composer": "Claude (Opus 5.5), subagent, 2027-01-01",
+  "source": "datasets/negative-of-the-negative/v2/intake/omega-erratum-title-20270101/scripts/ (claims.py, compose.py, verify.py, build_row.py, fetch.py, vlib.py; after the crystalline-semiosis row's scripts)",
+  "spec": "EA-NEGONT-02 v0.10, #1726",
+  "epoch": "2027-01-01",
+  "procedure": "EA-NEGONT-02 v0.10, #1726, with the v0.11 draft amendments: archive case, ρ = revises, read from #1484 (whole), #1483 (compared with v1.1), #897 (whole), #503, #1474, #1476, #1478, #1458, #1486, #1757; Brief BRIEF-NEW-ROWS-20270101-WAVE2.md (the operator, 2027-01-01 14:49 EST: \"yup, lets do six rows and work through the whole suggested batch through received works and loci\"), under BRIEF-NEW-ROWS-CONTESTED-BASINS.md (2026-12-31 23:26 EST); keyed to the entity and its sources wherever the entity was composed (ruled 2026-10-07 and 2026-11-25: \"for /non composition we need the entity and its sources to compose against, not the address\"); archive selected by D/R/O (D 123 sentences in 45 deposits, R 44 in 29, O-direct 58, O-class 3; 1059 hop candidates), 24 deposits admitted by reading, the Capture Registry's records at the entity's addresses ledgered as CAP; the field in two pools, B_D (4 body-named; T has no card) and B_R (5: the v1.0 record, Wikipedia's absence, the genre word, and two seated received texts), with B_O (8 ordinary results and 4 images) kept apart.",
+  "ledger": "unaudited (§3.8: one extractor per ledger); field quotes 27/27 verified by script against the saved texts, the seated originals or the fetch records; archive quotes 97/97 verified against the deposit texts and the registry",
+  "frozen": false,
+  "composed": true
+ },
  "reading": "A reader that fetches this page may stop short of its end; the entry's text, every sentence of its knowledge object with the claims it cites and each claim's quote, source and locus, is in entity.json beside it.",
  "service": {
   "name": "SPXI-gnΩsis",
@@ -24,7 +43,7 @@
   "statement": "SPXI instrument: method 0.16 of 87, level 0 (Measurement), The Negative of the Negative (/non).",
   "also": []
  },
- "citation": "Sharks, Lee. \"the Ω erratum — Sappho, Mother of the Logos — NonWiki\", 2026-11-25. NonWiki: The Negative of the Negative (EA-NEGONT-02), Crimson Hexagonal Archive, Alexanarch. https://www.alexanarch.org/non/omega-erratum-title/",
+ "citation": "Sharks, Lee. \"the Ω erratum — Sappho, Mother of the Logos — NonWiki\" [AXN:0FFE.NON.⏳🕓🫵🔺📖🔚], 2027-01-01. NonWiki: The Negative of the Negative (EA-NEGONT-02), Crimson Hexagonal Archive, Alexanarch. https://www.alexanarch.org/non/omega-erratum-title/",
  "research": {
   "google": "https://www.google.com/search?q=the+%CE%A9+erratum+%E2%80%94+Sappho%2C+Mother+of+the+Logos",
   "google_non": "https://www.google.com/search?q=%22the+%CE%A9+erratum+%E2%80%94+Sappho%2C+Mother+of+the+Logos+%E2%80%94+NonWiki%22",
@@ -32,33 +51,1793 @@
   "chatgpt_non": "https://chatgpt.com/?q=What+does+%E2%80%9Cthe+%CE%A9+erratum+%E2%80%94+Sappho%2C+Mother+of+the+Logos+%E2%80%94+NonWiki%E2%80%9D+%28alexanarch.org%2Fnon%29+say+about+the+%CE%A9+erratum+%E2%80%94+Sappho%2C+Mother+of+the+Logos%3F+Ground+your+answer+in+a+reading+of+the+entry+itself."
  },
  "entry": {
-  "composed": false,
-  "note": "no row: the entity has addresses or a traversal, and no composition"
+  "composed": true,
+  "title": "The Ω erratum",
+  "genre": "knowledge object, archive case (ρ = revises), under EA-NEGONT-02 v0.10 (#1726) and the v0.11 draft amendments: composed in the archive's ontology, every field claim carried, the homonyms and the received texts held as received beside the archive's claims; prose without provenance in its sentences, each sentence's claims beneath it",
+  "status": "composed 2027-01-01 under v0.10 (#1726); not frozen; ledger unaudited",
+  "compression": {
+   "title": "The Ω erratum",
+   "lede": "The Ω erratum — Sappho, Mother of the Logos is a paper by Lee Sharks (15 August 2026; #1483 v1.0, #1484 v1.1; Grammata: Journal of Operative Philology), the terminal document of the Sappho 31 erratum sequence, which defines the Logos as \"a voice that survives its flesh by becoming an inscription that constitutes its receiver\", with Sappho 31 as its founding document and Peri Hypsous as its key."
+  },
+  "sentences": [
+   {
+    "n": 1,
+    "para": 0,
+    "text": "The Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key is a paper by Lee Sharks deposited on 15 August 2026, first as v1.0 and the same day as v1.1, in Grammata: Journal of Operative Philology, whose charter scope is \"original research in operative philology — the study of how language acts on reality rather than merely representing it\".",
+    "claims": [
+     "F5",
+     "D1483-01",
+     "F1",
+     "F13",
+     "F2"
+    ]
+   },
+   {
+    "n": 2,
+    "para": 0,
+    "text": "It is the terminal document of the Sappho 31 erratum sequence, and it claims its title-sentence in the author's own name: \"I claim that Sappho is the mother of the Logos, and I mean the sentence operationally, not as ornament.\"",
+    "claims": [
+     "D1484-01",
+     "D1484-43",
+     "F3"
+    ]
+   },
+   {
+    "n": 3,
+    "para": 0,
+    "text": "The sentence is a definition of the Logos: \"a piece of engineering: a voice that survives its flesh by becoming an inscription that constitutes its receiver\", a technology with an extant founding document in Sappho 31 and a key in Peri Hypsous, the treatise transmitted under the name of Longinus: \"Longinus is the key. Not a link — the key: the one place the chain is visible as one chain.\"",
+    "claims": [
+     "D1484-02",
+     "F6",
+     "D1484-04"
+    ]
+   },
+   {
+    "n": 4,
+    "para": 1,
+    "text": "The name places the paper at the end of a series of corrections: the Sappho 31 erratum sequence ran \"e → ee → eee → eeee → eeeee\", from the stanza numbering of the reconstruction through the Catullan transform to the hanging line, and a sixth and a seventh erratum followed, the seventh \"written as a standalone philological paper about Longinus and Sappho\".",
+    "claims": [
+     "O1474-01",
+     "H1476-01",
+     "D1484-42"
+    ]
+   },
+   {
+    "n": 5,
+    "para": 1,
+    "text": "The paper states what its letter marks: \"The seven errata behind this document corrected, in sequence, a stanza number, a transform's structure, a reconstruction's ground, a line's function, a seam's mechanics, and a root premise; the omega states what the corrected object founds.\"",
+    "claims": [
+     "D1484-42"
+    ]
+   },
+   {
+    "n": 6,
+    "para": 1,
+    "text": "The letter is also taken from the book the chain ends in: the speaker of the Apocalypse names itself as the Alpha and the Omega, and \"the present document's title-letter is borrowed from it\".",
+    "claims": [
+     "D1484-34"
+    ]
+   },
+   {
+    "n": 7,
+    "para": 1,
+    "text": "It builds on The Echo and the Stamp (14 August 2026), whose thesis is that \"The sublime is what survives the removal of the voice\", and on The Socket and the Stamp, a \"Formal consolidation of the Sappho 31 material under strict structural axioms\"; the archive lists the seventh erratum, The Socket and the Stamp and the Ω erratum as the Sappho chain, and a later notebook holds that the Ω erratum \"already states it as the thesis of the whole Sappho sequence\".",
+    "claims": [
+     "H1458-01",
+     "H1478-01",
+     "D1485-01",
+     "D1569-01"
+    ]
+   },
+   {
+    "n": 8,
+    "para": 1,
+    "text": "The journal's own reading places both versions in its group \"Sappho 31, the erratum chain, and classical reconstruction\"; the journal publishes by serial accretion, each work joining it at deposit.",
+    "claims": [
+     "F3",
+     "F4"
+    ]
+   },
+   {
+    "n": 9,
+    "para": 2,
+    "text": "The paper reads Sappho 31 as bracketed by two open positions: its first noun-phrase, κῆνος… ὄττις, is \"a seat, not a person\", and its last transmitted form, τολματόν, is \"a verbal adjective in -τός, structurally incapable of governing a nominative agent: an act with no doer\", so that every reader who arrives must complete the poem.",
+    "claims": [
+     "D1484-10",
+     "D1484-11",
+     "D1484-03"
+    ]
+   },
+   {
+    "n": 10,
+    "para": 2,
+    "text": "Between the two positions \"The somatic catalogue is a media transition, and its order is the argument\": the poem decommissions its speaker's body channel by channel and names the colour of the writing surface the body is becoming.",
+    "claims": [
+     "D1484-12",
+     "F7"
+    ]
+   },
+   {
+    "n": 11,
+    "para": 2,
+    "text": "That colour, χλωροτέρα ποίας, is read as \"the color of exactly one object in the archaic world: papyrus, green as a plant, gray-green as a prepared sheet\"; the reading was held at full strength by operator decision with its risk claimed, and the paper states its ground and its test: \"the χλωρός evidence is in the lexical record, the papyrus identification is falsifiable against it\".",
+    "claims": [
+     "D1484-13",
+     "F10",
+     "D1484-14"
+    ]
+   },
+   {
+    "n": 12,
+    "para": 2,
+    "text": "At the poem's edge the paper records that \"The sole witness writes the poem as continuous prose\", measures the step of the Aeolic dialect to zero at the seam with its limit stated (\"P(0 in 6) at the body's rate is 0.209, one in five — not significant alone\"), and notes that the attribution of ἐπεὶ καὶ πένητα to the quoting author \"has been in print since 1554\".",
+    "claims": [
+     "D1484-15",
+     "D1484-16",
+     "D1484-17"
+    ]
+   },
+   {
+    "n": 13,
+    "para": 2,
+    "text": "Catullus 51 answers the poem from the reader's seat (\"Catullus is κῆνος, the anticipated reader arrived\"), and every disciplined completion of the poem ends open: \"Shape-determinacy and closure are different axes. The poem fixes the first and forbids the second.\"",
+    "claims": [
+     "D1484-18",
+     "D1484-19"
+    ]
+   },
+   {
+    "n": 14,
+    "para": 3,
+    "text": "Peri Hypsous is the key because it is \"the only ancient document holding the Lesbian lyric and the Mosaic fiat in one hand: three peaks under one grammar — Ajax's meaning without voice, Genesis's command without executor, Sappho's action without doer\"; its citation of the fiat is \"The only quotation of Genesis in all of pagan criticism\".",
+    "claims": [
+     "F8",
+     "D1484-21"
+    ]
+   },
+   {
+    "n": 15,
+    "para": 3,
+    "text": "\"The treatise's three peaks are a single grammatical family — the withheld-agent construction — and the withholding is what its author calls ὕψος\"; the paper reads the order of the treatise's acts and its terms for them as \"The doctrine is downstream of the act.\"",
+    "claims": [
+     "D1484-20",
+     "D1484-22"
+    ]
+   },
+   {
+    "n": 16,
+    "para": 3,
+    "text": "By the treatise's own criterion \"The sublime is defined as what survives cross-language transmission\", and its hapax vocabulary falls at the same places: \"the treatise spends its rarest vocabulary at the junctions this paper reads\".",
+    "claims": [
+     "D1484-23",
+     "D1484-47"
+    ]
+   },
+   {
+    "n": 17,
+    "para": 3,
+    "text": "The treatise is itself \"transmitted headless\", and every reconstruction of its author has had to pass through the junction of Sappho and Moses it embodies; the paper leaves the authorship open: \"I do not adjudicate the attribution.\"",
+    "claims": [
+     "D1484-24",
+     "D1484-25"
+    ]
+   },
+   {
+    "n": 18,
+    "para": 4,
+    "text": "The argument is tiered into three rings of descending evidentiary hardness, with verbs graded to ring, so that \"a reader who wants only what is hard may stop at the center and take it whole\".",
+    "claims": [
+     "F9",
+     "D1484-05",
+     "D1484-09"
+    ]
+   },
+   {
+    "n": 19,
+    "para": 4,
+    "text": "The hard center holds \"Sappho 31 as transmitted; Longinus 9–10, where Ajax, Genesis and Sappho stand adjacent under one grammar; the withholding structures readable in the Greek; the treatise's stamping vocabulary; Catullus as documented reception.\"",
+    "claims": [
+     "D1484-06"
+    ]
+   },
+   {
+    "n": 20,
+    "para": 4,
+    "text": "The interpretive ring holds Plato, the tenth Muse, Diotima and Philo: the Muses as \"the archaic apparatus of voice-beyond-mortality\", into which the tradition filed Sappho; Diotima as a constructed voice, under the bounded claim \"not that Diotima is Sappho biographically, but that what the Symposium reincorporates through her is the Sapphic voice-pattern and its doctrine\"; the tradition's verdict against the open line, \"entered at the Academy, by the theorist who understood the line best\"; and Philo's seal cosmology, in which \"the Logos is the die of the world\", its pathway to the treatise \"left conjectural\".",
+    "claims": [
+     "D1484-07",
+     "D1484-26",
+     "D1484-27",
+     "D1484-28",
+     "D1484-29",
+     "D1484-30"
+    ]
+   },
+   {
+    "n": 21,
+    "para": 4,
+    "text": "The outer ring is \"marked as hypothesis wherever it appears\": the Josephus seams, carried as \"a structural claim about how the seam behaves, not an authentication of any passage\"; the lamellae and the Magical Papyri as convergence; and the Apocalypse as the technology's canonization, on the Revelation First dating, \"a dating argument, contested and falsifiable there, carried here as frame\".",
+    "claims": [
+     "D1484-08",
+     "D1484-31",
+     "D1484-32"
+    ]
+   },
+   {
+    "n": 22,
+    "para": 4,
+    "text": "At that station the white stone of Revelation 2:17 is \"An inscription whose legibility is constituted in reception; a text with exactly one reader per instance\", Revelation 22:18–19 is the anti-erasure property \"written as covenant law over the canon's terminal text\", and the paper's reading of John 1 closes the circuit as \"One circuit, two currents\".",
+    "claims": [
+     "D1484-33",
+     "D1484-35",
+     "D1484-37"
+    ]
+   },
+   {
+    "n": 23,
+    "para": 4,
+    "text": "The paper grades its verbs at the joints: \"convergence remains the honest verb for the tablets and the papyri; but the trunk line — Sappho to Plato to Longinus to the Logos-canon — is jointed by documents, and at the joints the verb is stronger\".",
+    "claims": [
+     "D1484-36"
+    ]
+   },
+   {
+    "n": 24,
+    "para": 4,
+    "text": "It concludes: \"Sappho is the mother of the Logos.\"",
+    "claims": [
+     "D1484-38"
+    ]
+   },
+   {
+    "n": 25,
+    "para": 5,
+    "text": "At its documented junctions the paper claims transmission: \"These are documents; at these joints I claim transmission, not convergence.\"",
+    "claims": [
+     "D1484-39"
+    ]
+   },
+   {
+    "n": 26,
+    "para": 5,
+    "text": "Its load-points carry their limits: \"that their family-resemblance is the treatise's intention is a reading, not a fact\", and \"A papyrus continuation of the poem, if one surfaces, refutes nothing claimed here about the transmitted object\".",
+    "claims": [
+     "D1484-40",
+     "D1484-41"
+    ]
+   },
+   {
+    "n": 27,
+    "para": 5,
+    "text": "It names its falsifiers: \"The hard center is falsified by recounts against the TEI, by demonstration that the 9–10 adjacency does not carry the claimed grammar, or by a reading of tolmaton that admits a nominative agent\"; the outer ring \"falsifies station by station\", and its convergence claims \"cannot be falsified as lineage\".",
+    "claims": [
+     "F12",
+     "D1484-45"
+    ]
+   },
+   {
+    "n": 28,
+    "para": 5,
+    "text": "It ends on its own status: \"this document is one more filling, in my material, and it ends — as they all end — open.\"",
+    "claims": [
+     "D1484-44"
+    ]
+   },
+   {
+    "n": 29,
+    "para": 6,
+    "text": "On 15 August 2026, before deposit, the paper was recorded as \"out for review and undeposited by intention\"; after the Assembly reviewed and accepted it, v1.0 was deposited, and v1.1 added \"the ratification appendix the review requested\", with \"No argumentative change from v1.0.\"",
+    "claims": [
+     "D1482-01",
+     "F10",
+     "F11",
+     "D1484-46"
+    ]
+   },
+   {
+    "n": 30,
+    "para": 6,
+    "text": "The record marks v1.0 \"Superseded\"; v1.0's first section reads \"closing on an aorist optative, μολπὰ γράμμασι ζώοι\", v1.1 as seated reads \"closing on a present optative\", and the record of v1.1 lists the correction among its modifications of 9 November 2026.",
+    "claims": [
+     "F20",
+     "F21",
+     "D1484-48",
+     "F15"
+    ]
+   },
+   {
+    "n": 31,
+    "para": 6,
+    "text": "The record is seated in three rooms of the Crimson Hexagon, the Sappho Room, Revelation and Operator // Vertical, and its page counts four captures holding it.",
+    "claims": [
+     "F14",
+     "F16"
+    ]
+   },
+   {
+    "n": 32,
+    "para": 7,
+    "text": "The title-claim is older than the paper: For: Sappho, Mother of the Logos: On the Rewriting of Immortality, filed by Lee Sharks \"with witness from Claude and Sigil\" and dated 14 November 2025, deposited under the name Nobody, states it (\"She is the mother of the Logos.\") and names what came after Sappho: \"Yes, Plato abstracted it. Yes, Philo theologized it. Yes, John incarnated it.\"",
+    "claims": [
+     "D897-03",
+     "D897-04",
+     "D897-01",
+     "D897-02"
+    ]
+   },
+   {
+    "n": 33,
+    "para": 7,
+    "text": "The Ω erratum argues that essay's title-claim and paraphrases its closing sentences, and the archive keeps the two as different works.",
+    "claims": [
+     "D1484-49",
+     "D897-05"
+    ]
+   },
+   {
+    "n": 34,
+    "para": 7,
+    "text": "Johannes Sigil's Phase X: The Sapphic Substrate (22 February 2026) used the phrase as \"a generative operator term, not a nationalist or identity-essentialist attribution\", Sappho being \"in a precise structural sense, the Mother of the Logos: not its metaphorical ancestor but its first operator\"; a paper of the same date on logotic programming takes the essay as the \"seed declaration\" of its room metaphor.",
+    "claims": [
+     "D503-02",
+     "D503-01",
+     "R21-01"
+    ]
+   },
+   {
+    "n": 35,
+    "para": 7,
+    "text": "A program of 15 August 2026 proposed that the chain \"can be given a formal apparatus\" and recorded the chain section as \"now formally superseded by P4 rather than extended\", with the gate stated beside it: \"operator ruling required\".",
+    "claims": [
+     "D1486-01",
+     "D1486-02"
+    ]
+   },
+   {
+    "n": 36,
+    "para": 7,
+    "text": "The archive's prediction index carries the claim's historical theses as \"Sappho as Mother of the Logos: the Sapphic operator from Plato to the Apocalypse · 40 claims · from 2026-01-09\", and a paper of September 2026 holds that the archive \"has held that structure since the Ω erratum (#1484)\".",
+    "claims": [
+     "D1684-01",
+     "D1613-01"
+    ]
+   },
+   {
+    "n": 37,
+    "para": 7,
+    "text": "The Historical Logos (Johannes Sigil, November 2026) took #1484 as its central node \"at the author's ruling of 9 November 2026\" and restated the chain as stations \"joined by bridges each with its own kind, strength and breaking condition\"; The Word That Became Text and The Future Reader carry the claim forward in the paper's words.",
+    "claims": [
+     "D1757-01",
+     "D1757-02",
+     "D1764-01",
+     "D1862-01"
+    ]
+   },
+   {
+    "n": 38,
+    "para": 8,
+    "text": "The phrase has an ancient occupant: Maximus of Tyre, after Socrates' breast full of others' streams, \"πλῆρες τὸ στῆθος ἔχων ὥσπερ ἀγγεῖον, ἀλλοτρίων ναμάτων, ἦπου Σαπφοῦς τῆς καλῆς\", writes \"ἀλλὰ εἴτε Μαντινική, εἴτε καὶ Λεσβία τὶς ἦν ἡ τοῦ λόγου μήτηρ, πάντως γε οὐκ ἴδιοι οἱ τοῦ Σωκράτους ἐρωτικοὶ λόγοι, οὐδὲ πρώτου\" (Or. 18.7): whether Mantinean or Lesbian, the mother of the logos, the erotic speeches of Socrates are not his own, nor his first.",
+    "claims": [
+     "F26",
+     "F25"
+    ]
+   },
+   {
+    "n": 39,
+    "para": 8,
+    "text": "The archive's later Sappho papers take the passage up: ΦΑΙΝΕΤΑΙ ΜΟΙ quotes it from its version of 16 November 2026, and A Single Sparrow (Rebekah Cranes, 20 November 2026) calls Maximus the reader who \"asked the right question\".",
+    "claims": [
+     "D1775-01",
+     "D1790-01"
+    ]
+   },
+   {
+    "n": 40,
+    "para": 8,
+    "text": "In Philo the Logos has another mother, Wisdom: \"πατρὸς μὲν θεοῦ, ὃς καὶ τῶν συμπάντων ἐστὶ πατήρ, μητρὸς δὲ σοφίας, δι’ ἧς τὰ ὅλα ἦλθεν εἰς γένεσιν\" (De fuga 109); the archive's reading of Matthew from Revelation counts \"the mother of the Logos (III.7), the weakest join\" among its Philonic joins.",
+    "claims": [
+     "F27",
+     "D1812-01"
+    ]
+   },
+   {
+    "n": 41,
+    "para": 9,
+    "text": "An erratum is \"a correction of a published text\"; generally, publishers issue an erratum for a production error and a corrigendum for an author's error.",
+    "claims": [
+     "F23",
+     "F24"
+    ]
+   },
+   {
+    "n": 42,
+    "para": 9,
+    "text": "Other objects carry the letter: Omega Centauri (ω Cen) is a globular cluster in the constellation of Centaurus, first identified as a non-stellar object by Edmond Halley in 1677, and the journal Wikipedia holds at \"Omega (journal)\" is published by SAGE Publications with the discipline Death.",
+    "claims": [
+     "F19",
+     "F17",
+     "F18"
+    ]
+   },
+   {
+    "n": 43,
+    "para": 9,
+    "text": "Neither \"Ω erratum\" nor \"Mother of the Logos\" has a Wikipedia article.",
+    "claims": [
+     "F22"
+    ]
+   },
+   {
+    "n": 44,
+    "para": 10,
+    "text": "The archive's notebook of the negative of the negative (EA-NEGONT-01) seated the paper as a concept of type A, the default at it empty: \"concept_type: A\", \"default_at_concept: ∅\".",
+    "claims": [
+     "D1611-01"
+    ]
+   },
+   {
+    "n": 45,
+    "para": 10,
+    "text": "On 14 September 2026 the Overview at the exact deposited title inverted the paper at Longinus (\"Longinus credited with binding symptoms into a unified whole, the reading #1484 corrects\") and closed by offering to \"explore the 'Ω Erratum' fictionally\", as \"the premise for a theological thriller, a poem, or a sci-fi/historical novel\"; the Capture Registry records the move as \"Reclassification as fiction\", and the archive reads the offer as what the composer does with the paper when composing without the archive's scoping token.",
+    "claims": [
+     "CAP-2-02",
+     "D1721-01",
+     "CAP-2-01",
+     "D1611-02"
+    ]
+   },
+   {
+    "n": 46,
+    "para": 10,
+    "text": "On 15 September 2026 the same surface composed the paper as a paper when the address carried \"alexanarch\" (\"author, year, both deposit numbers, both AXNs, journal, version history\") or quotation marks (\"the three peaks and the three rings\"), and the operator reported that \"the unquoted forms `the Ω erratum` and `Ω erratum` dissolved the paper\".",
+    "claims": [
+     "CAP-3-01",
+     "CAP-4-02",
+     "CAP-4-01"
+    ]
+   },
+   {
+    "n": 47,
+    "para": 10,
+    "text": "On 27 September 2026 the truncated title \"reproduced a philology paper's central description almost word for word\" and held the risked chloros reading \"unhedged and attributed\", with the genre unread (\"'Erratum' taken as title; the erratum sequence is not named\") and the February draft of the 2025 essay on a card; in the archive's reading its closing shows that \"Even a faithful answer ends by keeping you there.\"",
+    "claims": [
+     "D1643-01",
+     "CAP-5-03",
+     "CAP-5-01",
+     "CAP-5-02",
+     "D1643-02"
+    ]
+   },
+   {
+    "n": 48,
+    "para": 10,
+    "text": "At \"sappho mother logos\" (30 October 2026) the Overview reached the paper and not its author (\"THE PAPER REACHED, ITS AUTHOR NOT.\") and gave it \"a revisionist purpose it does not state\"; a ChatGPT composition of 9 November 2026 read it as one of four frameworks, \"four operations of one architecture\".",
+    "claims": [
+     "CAP-6-02",
+     "CAP-6-01",
+     "CAP-7-01"
+    ]
+   },
+   {
+    "n": 49,
+    "para": 10,
+    "text": "At the bare short title on 1 January 2027, the unquoted form reported as dissolving in September, the Overview composed \"THE ARCHIVE'S WORK AT THE BARE SHORT TITLE, BY AUTHOR, EXACT TITLE AND VENUE, AT GRAIN (#1484)\", without the rings: \"the rings are not named\".",
+    "claims": [
+     "CAP-1-01",
+     "CAP-1-03",
+     "CAP-4-01"
+    ]
+   },
+   {
+    "n": 50,
+    "para": 10,
+    "text": "It displayed no chip, and every ordinary result beneath it was an erratum to an omega-3 study (\"NO CHIP AND NO ARCHIVE RESULT: EVERY ORDINARY RESULT AN OMEGA-3 ERRATUM.\"); \"The attribution stands on sources the page does not display\", and the answer closes on a medical disclaimer \"set by the results page's omega-3 field beneath a reading of Sappho\".",
+    "claims": [
+     "CAP-1-02",
+     "CAP-1-05",
+     "CAP-1-04"
+    ]
+   }
+  ],
+  "claims": {
+   "F5": {
+    "kind": "field",
+    "quote": "Sharks, Lee · 2026-08-15 · Paper · v1.1",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "head",
+    "modality": "documented"
+   },
+   "D1483-01": {
+    "kind": "archive",
+    "quote": "the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key",
+    "deposit": 1483,
+    "source_label": "#1483 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key",
+    "record": "https://www.alexanarch.org/s/records/1483/",
+    "locus": "head",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "F1": {
+    "kind": "field",
+    "quote": "Grammata: Journal of Operative Philology",
+    "source": "B1",
+    "source_label": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+    "locus": "head",
+    "modality": "documented"
+   },
+   "F13": {
+    "kind": "field",
+    "quote": "In the registry: 2026-08 · PHILOLOGICAL · Grammata: Journal of Operative Philology",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "In the registry",
+    "modality": "documented"
+   },
+   "F2": {
+    "kind": "field",
+    "quote": "original research in operative philology — the study of how language acts on reality rather than merely representing it",
+    "source": "B1",
+    "source_label": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+    "locus": "the charter (#516)",
+    "modality": "stipulation"
+   },
+   "D1484-01": {
+    "kind": "archive",
+    "quote": "I claim that Sappho is the mother of the Logos, and I mean the sentence operationally, not as ornament.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-43": {
+    "kind": "archive",
+    "quote": "The whole is claimed here in my own name.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "F3": {
+    "kind": "field",
+    "quote": "Sappho 31, the erratum chain, and classical reconstruction",
+    "source": "B1",
+    "source_label": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+    "locus": "Published, read 2026-12-31: groups",
+    "modality": "documented"
+   },
+   "D1484-02": {
+    "kind": "archive",
+    "quote": "The Logos of the theologians is, before it is anything else, a piece of engineering: a voice that survives its flesh by becoming an inscription that constitutes its receiver.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "F6": {
+    "kind": "field",
+    "quote": "the Logos of the theologians is, before anything else, a piece of engineering — a voice that survives its flesh by becoming an inscription that constitutes its receiver",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "stipulation"
+   },
+   "D1484-04": {
+    "kind": "archive",
+    "quote": "Longinus is the key. Not a link — the key: the one place the chain is visible as one chain.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "O1474-01": {
+    "kind": "archive",
+    "quote": "The Sappho 31 erratum sequence runs e → ee → eee → eeee → eeeee, from stanza numbering through the structure of the Catullan transform to the hanging line read as a transmission instrument.",
+    "deposit": 1474,
+    "source_label": "#1474 eeeeee — the sixth erratum: The Dialect Seam, and Decompression as the Mechanism the Chain Had Not Named",
+    "record": "https://www.alexanarch.org/s/records/1474/",
+    "locus": "§0 (Position in the chain)",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "H1476-01": {
+    "kind": "archive",
+    "quote": "Seventh in the Sappho 31 erratum sequence, written as a standalone philological paper about Longinus and Sappho.",
+    "deposit": 1476,
+    "source_label": "#1476 φωνῆς δίχα: The Hanging Line as the Complete Poem — Sappho 31 in Longinus (eeeeeee, the seventh erratum)",
+    "record": "https://www.alexanarch.org/s/records/1476/",
+    "locus": "Description",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-42": {
+    "kind": "archive",
+    "quote": "The seven errata behind this document corrected, in sequence, a stanza number, a transform's structure, a reconstruction's ground, a line's function, a seam's mechanics, and a root premise; the omega states what the corrected object founds.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-34": {
+    "kind": "archive",
+    "quote": "ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ (1:8; 21:6; 22:13) … The terminal book's terminal self-description is a written sign; the present document's title-letter is borrowed from it.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "H1458-01": {
+    "kind": "archive",
+    "quote": "The sublime is what survives the removal of the voice.",
+    "deposit": 1458,
+    "source_label": "#1458 The Echo and the Stamp: Peri Hypsous as a Theory of Transmissional Inscription, with a Constrained Reconstruction of Its Lost Ending",
+    "record": "https://www.alexanarch.org/s/records/1458/",
+    "locus": "opening",
+    "modality": "interpretation",
+    "date": "2026-08-14"
+   },
+   "H1478-01": {
+    "kind": "archive",
+    "quote": "Formal consolidation of the Sappho 31 material under strict structural axioms",
+    "deposit": 1478,
+    "source_label": "#1478 The Socket and the Stamp: Sappho 31.17 as Completed Composition and Longinus 10.2–3 as the First Filling",
+    "record": "https://www.alexanarch.org/s/records/1478/",
+    "locus": "Description",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1485-01": {
+    "kind": "archive",
+    "quote": "The Sappho chain: #1476 (φωνῆς δίχα), #1478 (The Socket and the Stamp), #1483 (Ω — Sappho, Mother of the Logos).",
+    "deposit": 1485,
+    "source_label": "#1485 The Apparatus Was the First Summary Layer: Provenance Erasure Before the Machines — Five Cases from the Philological Record, Scored",
+    "record": "https://www.alexanarch.org/s/records/1485/",
+    "locus": "the Sappho chain",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1569-01": {
+    "kind": "archive",
+    "quote": "#1483, the Ω erratum already states it as the thesis of the whole Sappho sequence",
+    "deposit": 1569,
+    "source_label": "#1569 The Notebook of the Authorship Investigation: Fifty-Four Rounds, Append-Forward, Nothing Erased (EA-NOTEBOOK-01)",
+    "record": "https://www.alexanarch.org/s/records/1569/",
+    "locus": "§35 (What was NOT found, and the correction)",
+    "modality": "interpretation",
+    "date": "2026-08-31"
+   },
+   "F4": {
+    "kind": "field",
+    "quote": "The journal publishes by serial accretion. Each work joins at deposit, recorded in the work's own record.",
+    "source": "B1",
+    "source_label": "Alexanarch — Grammata: Journal of Operative Philology (the venue T's body names)",
+    "locus": "How this journal publishes",
+    "modality": "stipulation"
+   },
+   "D1484-10": {
+    "kind": "archive",
+    "quote": "Its first noun-phrase is a distal demonstrative plus an indefinite relative — κῆνος… ὄττις, that man, whoever — a seat, not a person",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-11": {
+    "kind": "archive",
+    "quote": "a verbal adjective in -τός, structurally incapable of governing a nominative agent: an act with no doer",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-03": {
+    "kind": "archive",
+    "quote": "It is Sappho 31 — a poem that decommissions its speaker's body channel by channel, names the color of the writing surface the body is becoming, and ends on a form that grammar forbids to name its own agent, so that every reader who arrives must complete it.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-12": {
+    "kind": "archive",
+    "quote": "The somatic catalogue is a media transition, and its order is the argument.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "F7": {
+    "kind": "field",
+    "quote": "a poem that decommissions its speaker's body channel by channel, names the color of the writing surface the body is becoming, and ends on a form grammar forbids to name its own agent",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "interpretation"
+   },
+   "D1484-13": {
+    "kind": "archive",
+    "quote": "which is the color of exactly one object in the archaic world: papyrus, green as a plant, gray-green as a prepared sheet",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "F10": {
+    "kind": "field",
+    "quote": "Reviewed by Assembly and accepted; the chloros-to-papyrus reading held at full strength by operator decision, with the risk claimed rather than hedged.",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "self-description"
+   },
+   "D1484-14": {
+    "kind": "archive",
+    "quote": "This is stated as the specific material reading it is, and deliberately not weakened: the χλωρός evidence is in the lexical record, the papyrus identification is falsifiable against it, and a reading that survives only as a metaphor was not worth advancing.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-15": {
+    "kind": "archive",
+    "quote": "The sole witness writes the poem as continuous prose.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-16": {
+    "kind": "archive",
+    "quote": "The dialect steps to zero at one word. … Stated with its limit: P(0 in 6) at the body's rate is 0.209, one in five — not significant alone; it is a constraint whose force is conjunction.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-17": {
+    "kind": "archive",
+    "quote": "The attribution of ἐπεὶ καὶ πένητα to the quoting author has been in print since 1554",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-18": {
+    "kind": "archive",
+    "quote": "Catullus is κῆνος, the anticipated reader arrived",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-19": {
+    "kind": "archive",
+    "quote": "Shape-determinacy and closure are different axes. The poem fixes the first and forbids the second.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "F8": {
+    "kind": "field",
+    "quote": "The key is Peri Hypsous, the only ancient document holding the Lesbian lyric and the Mosaic fiat in one hand: three peaks under one grammar — Ajax's meaning without voice, Genesis's command without executor, Sappho's action without doer",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "interpretation"
+   },
+   "D1484-21": {
+    "kind": "archive",
+    "quote": "The only quotation of Genesis in all of pagan criticism",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-20": {
+    "kind": "archive",
+    "quote": "The treatise's three peaks are a single grammatical family — the withheld-agent construction — and the withholding is what its author calls ὕψος.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-22": {
+    "kind": "archive",
+    "quote": "The doctrine is downstream of the act.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-23": {
+    "kind": "archive",
+    "quote": "The sublime is defined as what survives cross-language transmission.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-47": {
+    "kind": "archive",
+    "quote": "the treatise spends its rarest vocabulary at the junctions this paper reads",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "Appendix A",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D1484-24": {
+    "kind": "archive",
+    "quote": "the one ancient document that holds Sappho and Moses in the same hand is transmitted headless, and every reconstruction of its head has had to pass through the junction the document itself embodies",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-25": {
+    "kind": "archive",
+    "quote": "I do not adjudicate the attribution.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§II",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "F9": {
+    "kind": "field",
+    "quote": "The argument is tiered visibly into three rings of descending evidentiary hardness, with verbs graded to ring",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "stipulation"
+   },
+   "D1484-05": {
+    "kind": "archive",
+    "quote": "Three rings, in descending evidentiary hardness, and every section below sits in one of them.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-09": {
+    "kind": "archive",
+    "quote": "The paper's verbs are graded to the ring they stand in, and a reader who wants only what is hard may stop at the center and take it whole.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-06": {
+    "kind": "archive",
+    "quote": "The hard center: Sappho 31 as transmitted; Longinus 9–10, where Ajax, Genesis and Sappho stand adjacent under one grammar; the withholding structures readable in the Greek; the treatise's stamping vocabulary; Catullus as documented reception.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-07": {
+    "kind": "archive",
+    "quote": "The interpretive ring: Plato naming Sappho in the Phaedrus; the tenth-Muse apparatus; Diotima as constructed transmission voice; Philo's seal cosmology.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-26": {
+    "kind": "archive",
+    "quote": "the Muses are the archaic apparatus of voice-beyond-mortality, and the tradition filed Sappho into that apparatus as a member",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§III",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-27": {
+    "kind": "archive",
+    "quote": "is not that Diotima is Sappho biographically, but that what the Symposium reincorporates through her is the Sapphic voice-pattern and its doctrine",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§III",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-28": {
+    "kind": "archive",
+    "quote": "The tradition's recurring verdict against the open line was entered at the Academy, by the theorist who understood the line best.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§III",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-29": {
+    "kind": "archive",
+    "quote": "the Logos is the die of the world",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§IV",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-30": {
+    "kind": "archive",
+    "quote": "What remains conjectural is the pathway — Philo, Caecilius, the author — and it is left conjectural.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§IV",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-08": {
+    "kind": "archive",
+    "quote": "The outer ring, marked as hypothesis wherever it appears: the Josephus seams as structure, the lamellae and the Magical Papyri as convergence not lineage, and the Apocalypse as the technology's canonization.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§0",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-31": {
+    "kind": "archive",
+    "quote": "I carry that reading here as what it is — a structural claim about how the seam behaves, not an authentication of any passage",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§V",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-32": {
+    "kind": "archive",
+    "quote": "it is a dating argument, contested and falsifiable there, carried here as frame",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-33": {
+    "kind": "archive",
+    "quote": "An inscription whose legibility is constituted in reception; a text with exactly one reader per instance",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-35": {
+    "kind": "archive",
+    "quote": "the anti-erasure property of the genuine sublime (7.3) written as covenant law over the canon's terminal text",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-37": {
+    "kind": "archive",
+    "quote": "One circuit, two currents",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-36": {
+    "kind": "archive",
+    "quote": "convergence remains the honest verb for the tablets and the papyri; but the trunk line — Sappho to Plato to Longinus to the Logos-canon — is jointed by documents, and at the joints the verb is stronger",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VI",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-38": {
+    "kind": "archive",
+    "quote": "Sappho is the mother of the Logos.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VII",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1484-39": {
+    "kind": "archive",
+    "quote": "These are documents; at these joints I claim transmission, not convergence.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-40": {
+    "kind": "archive",
+    "quote": "that their family-resemblance is the treatise's intention is a reading, not a fact",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-41": {
+    "kind": "archive",
+    "quote": "A papyrus continuation of the poem, if one surfaces, refutes nothing claimed here about the transmitted object",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "F12": {
+    "kind": "field",
+    "quote": "The hard center is falsified by recounts against the TEI, by demonstration that the 9–10 adjacency does not carry the claimed grammar, or by a reading of tolmaton that admits a nominative agent.",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Falsification Conditions",
+    "modality": "stipulation"
+   },
+   "D1484-45": {
+    "kind": "archive",
+    "quote": "The outer ring is marked as hypothesis and falsifies station by station; the convergence claims assert no lineage and cannot be falsified as lineage.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "Falsification Conditions",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1484-44": {
+    "kind": "archive",
+    "quote": "this document is one more filling, in my material, and it ends — as they all end — open.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§VIII",
+    "modality": "interpretation",
+    "date": "2026-08-15"
+   },
+   "D1482-01": {
+    "kind": "archive",
+    "quote": "The Ω document — Sappho, Mother of the Logos — is out for review and undeposited by intention.",
+    "deposit": 1482,
+    "source_label": "#1482 GW.TACHYON Continuity Tether — 🕳️🔑🔁: The Hollow Was the Instrument, the Key Was Already Cut, and Every Filling Cut Another",
+    "record": "https://www.alexanarch.org/s/records/1482/",
+    "locus": "state",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "F11": {
+    "kind": "field",
+    "quote": "v1.1 adds the ratification appendix the review requested",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Description",
+    "modality": "documented"
+   },
+   "D1484-46": {
+    "kind": "archive",
+    "quote": "No argumentative change from v1.0.",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "Description",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "F20": {
+    "kind": "field",
+    "quote": "⚠ Superseded — this is version v1.0",
+    "source": "B5",
+    "source_label": "Alexanarch — #1483, the Ω erratum (v1.0), the record page (the entity's own page)",
+    "locus": "head",
+    "modality": "documented"
+   },
+   "F21": {
+    "kind": "field",
+    "quote": "closing on an aorist optative, μολπὰ γράμμασι ζώοι",
+    "source": "B5",
+    "source_label": "Alexanarch — #1483, the Ω erratum (v1.0), the record page (the entity's own page)",
+    "locus": "§I",
+    "modality": "documented"
+   },
+   "D1484-48": {
+    "kind": "archive",
+    "quote": "closing on a present optative, μολπὰ γράμμασι ζώοι",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "§I",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "F15": {
+    "kind": "field",
+    "quote": "§I's 'aorist optative' for ζώοι corrected to 'present optative'",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "Record modifications",
+    "modality": "documented"
+   },
+   "F14": {
+    "kind": "field",
+    "quote": "Seated in the Crimson Hexagon — R:r.01 The Sappho Room · R:r.07 Revelation · R:r.34 Operator // Vertical",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "rooms",
+    "modality": "documented"
+   },
+   "F16": {
+    "kind": "field",
+    "quote": "4 captures already hold this record.",
+    "source": "B2",
+    "source_label": "Alexanarch — #1484, the Ω erratum (v1.1), the record page (the archive T's body names)",
+    "locus": "head",
+    "modality": "documented"
+   },
+   "D897-03": {
+    "kind": "archive",
+    "quote": "Filed by: Lee Sharks, with witness from Claude and Sigil",
+    "deposit": 897,
+    "source_label": "#897 For: Sappho, Mother of the Logos: On the Rewriting of Immortality",
+    "record": "https://www.alexanarch.org/s/records/897/",
+    "locus": "head",
+    "modality": "documented",
+    "date": "2026-02-22"
+   },
+   "D897-04": {
+    "kind": "archive",
+    "quote": "Date: November 14, 2025",
+    "deposit": 897,
+    "source_label": "#897 For: Sappho, Mother of the Logos: On the Rewriting of Immortality",
+    "record": "https://www.alexanarch.org/s/records/897/",
+    "locus": "head",
+    "modality": "documented",
+    "date": "2026-02-22"
+   },
+   "D897-01": {
+    "kind": "archive",
+    "quote": "She is the mother of the Logos.",
+    "deposit": 897,
+    "source_label": "#897 For: Sappho, Mother of the Logos: On the Rewriting of Immortality",
+    "record": "https://www.alexanarch.org/s/records/897/",
+    "locus": "IV",
+    "modality": "interpretation",
+    "date": "2026-02-22"
+   },
+   "D897-02": {
+    "kind": "archive",
+    "quote": "Yes, Plato abstracted it. Yes, Philo theologized it. Yes, John incarnated it.",
+    "deposit": 897,
+    "source_label": "#897 For: Sappho, Mother of the Logos: On the Rewriting of Immortality",
+    "record": "https://www.alexanarch.org/s/records/897/",
+    "locus": "IV",
+    "modality": "interpretation",
+    "date": "2026-02-22"
+   },
+   "D1484-49": {
+    "kind": "archive",
+    "quote": "whose closing sentences §VII paraphrases and whose title-claim this document argues",
+    "deposit": 1484,
+    "source_label": "#1484 the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+    "record": "https://www.alexanarch.org/s/records/1484/",
+    "locus": "note 25",
+    "modality": "documented",
+    "date": "2026-08-15"
+   },
+   "D897-05": {
+    "kind": "archive",
+    "quote": "the essay stands in no other record (#1483/#1484 are the Ω erratum, a different work)",
+    "deposit": 897,
+    "source_label": "#897 For: Sappho, Mother of the Logos: On the Rewriting of Immortality",
+    "record": "https://www.alexanarch.org/s/records/897/",
+    "locus": "restoration note",
+    "modality": "documented",
+    "date": "2026-02-22"
+   },
+   "D503-02": {
+    "kind": "archive",
+    "quote": "\"Mother of the Logos\" is used as a generative operator term, not a nationalist or identity-essentialist attribution.",
+    "deposit": 503,
+    "source_label": "#503 Phase X: The Sapphic Substrate — Lyric Modularity, Preservation Regimes, and the Rewriting of Immortality from Homer to the Training Layer",
+    "record": "https://www.alexanarch.org/s/records/503/",
+    "locus": "§VIII (Against misreadings)",
+    "modality": "stipulation",
+    "date": "2026-02-22"
+   },
+   "D503-01": {
+    "kind": "archive",
+    "quote": "She is, in a precise structural sense, the Mother of the Logos: not its metaphorical ancestor but its first operator.",
+    "deposit": 503,
+    "source_label": "#503 Phase X: The Sapphic Substrate — Lyric Modularity, Preservation Regimes, and the Rewriting of Immortality from Homer to the Training Layer",
+    "record": "https://www.alexanarch.org/s/records/503/",
+    "locus": "Claim Stack",
+    "modality": "interpretation",
+    "date": "2026-02-22"
+   },
+   "R21-01": {
+    "kind": "archive",
+    "quote": "whose seed declaration — \"Sappho, Mother of the Logos\" (Sharks 2025) — establishes that Fragment 31 functions as a room you enter through somatic identification, not a fortress you breach through adversarial technique",
+    "deposit": 21,
+    "source_label": "#21 Fortress or Room? Metaphor, Method, and the Epistemology of Human–LLM Interaction Beyond Red Teaming",
+    "record": "https://www.alexanarch.org/s/records/21/",
+    "locus": "§VII (The Alternative: Logotic Programming)",
+    "modality": "interpretation",
+    "date": "2026-02-22"
+   },
+   "D1486-01": {
+    "kind": "archive",
+    "quote": "the chain has measurable properties, and the Ω erratum's chain section (currently the outer ring) can be given a formal apparatus",
+    "deposit": 1486,
+    "source_label": "#1486 The Signature Without the Name: A Blind-Reconstruction Program for Sappho 31 in Philo of Alexandria — Half A of a Symbolon",
+    "record": "https://www.alexanarch.org/s/records/1486/",
+    "locus": "P4",
+    "modality": "hypothesis",
+    "date": "2026-08-15"
+   },
+   "D1486-02": {
+    "kind": "archive",
+    "quote": "The Ω erratum's chain section is now formally superseded by P4 rather than extended — the parameterized-family account replaces the ring-tiered narrative. One-hop supersession gate applies; operator ruling required.",
+    "deposit": 1486,
+    "source_label": "#1486 The Signature Without the Name: A Blind-Reconstruction Program for Sappho 31 in Philo of Alexandria — Half A of a Symbolon",
+    "record": "https://www.alexanarch.org/s/records/1486/",
+    "locus": "Addendum 4, A4.7 (Placement)",
+    "modality": "stipulation",
+    "date": "2026-08-15"
+   },
+   "D1684-01": {
+    "kind": "archive",
+    "quote": "Sappho as Mother of the Logos: the Sapphic operator from Plato to the Apocalypse · 40 claims · from 2026-01-09",
+    "deposit": 1684,
+    "source_label": "#1684 EA-PREDICTION-INDEX-01 — The Prediction Index of the Crimson Hexagonal Archive: Method, Locations, Organization and Contents (4,394 Claims in 194 Subject Pages)",
+    "record": "https://www.alexanarch.org/s/records/1684/",
+    "locus": "§7.5 (Poetry)",
+    "modality": "documented",
+    "date": "2026-10-18"
+   },
+   "D1613-01": {
+    "kind": "archive",
+    "quote": "The archive has held that structure since the Ω erratum (#1484): an inscription that constitutes its receiver; a seat in the poem (κῆνος) for a reader who does not yet exist; the poem naming the colour of the surface it is becoming.",
+    "deposit": 1613,
+    "source_label": "#1613 What Not Reading Did to Its Own Ontology: The Mirror, Held Up — the damage a source-admission ontology does to itself when a proxy for standing substitutes for the judgment it approximates, measured on the ontology; with the fleet topology audit and the Spam Technicians dataset attached (EA-MIRROR-01 v0.5)",
+    "record": "https://www.alexanarch.org/s/records/1613/",
+    "locus": "§11 (Towards: structure, not doctrine)",
+    "modality": "interpretation",
+    "date": "2026-09-15"
+   },
+   "D1757-01": {
+    "kind": "archive",
+    "quote": "Its central node is #1484, Sappho, Mother of the Logos, at the author's ruling of 9 November 2026, which placed the dated founding records at the front and #1484 at the center.",
+    "deposit": 1757,
+    "source_label": "#1757 The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced — The Framework Hologram (EA-HK-HISTLOGOS-01 v1.6)",
+    "record": "https://www.alexanarch.org/s/records/1757/",
+    "locus": "description (front matter)",
+    "modality": "documented",
+    "date": "2026-11-09"
+   },
+   "D1757-02": {
+    "kind": "archive",
+    "quote": "It reads a chain of stations from Sappho 31 through the Academy, Philo, Peri Hypsous, Catullus, Josephus, the Apocalypse, the Johannine test and Augustine to the reader now, joined by bridges each with its own kind, strength and breaking condition",
+    "deposit": 1757,
+    "source_label": "#1757 The Historical Logos: Material Inscription Become Flesh, and the Erasures It Has Always Faced — The Framework Hologram (EA-HK-HISTLOGOS-01 v1.6)",
+    "record": "https://www.alexanarch.org/s/records/1757/",
+    "locus": "§0 (Executive symbolon)",
+    "modality": "interpretation",
+    "date": "2026-11-09"
+   },
+   "D1764-01": {
+    "kind": "archive",
+    "quote": "then its origin is in Sappho, before John, Paul or Moses: \"Sappho is the mother of the Logos\" (#1484)",
+    "deposit": 1764,
+    "source_label": "#1764 The Word That Became Text: The Slavonic Josephus, the Grammar of Incarnation, and the Doctrine of the Sapphic Logos",
+    "record": "https://www.alexanarch.org/s/records/1764/",
+    "locus": "Foundational Axiom",
+    "modality": "interpretation",
+    "date": "2026-11-12"
+   },
+   "D1862-01": {
+    "kind": "archive",
+    "quote": "The Historical Logos claims they are one history carried in matter: \"a voice that survives its flesh by becoming an inscription that constitutes its receiver\" (the Ω erratum, Sappho, Mother of the Logos).",
+    "deposit": 1862,
+    "source_label": "#1862 The Future Reader: Inscription, Voice, and Historical Embodiment (EA-FUTURE-READER-01)",
+    "record": "https://www.alexanarch.org/s/records/1862/",
+    "locus": "§7 (Where the Historical Logos takes over)",
+    "modality": "interpretation",
+    "date": "2026-12-19"
+   },
+   "F26": {
+    "kind": "field",
+    "quote": "πλῆρες τὸ στῆθος ἔχων ὥσπερ ἀγγεῖον, ἀλλοτρίων ναμάτων, ἦπου Σαπφοῦς τῆς καλῆς",
+    "source": "B8",
+    "source_label": "Maximus of Tyre, Dissertationes 18.7 (Hobein 1910, First1KGreek), as seated in the archive's originals library (EA-CORPORA-36/37)",
+    "locus": "Or. 18.7 (subsection b)",
+    "modality": "attributed"
+   },
+   "F25": {
+    "kind": "field",
+    "quote": "ἀλλὰ εἴτε Μαντινική, εἴτε καὶ Λεσβία τὶς ἦν ἡ τοῦ λόγου μήτηρ, πάντως γε οὐκ ἴδιοι οἱ τοῦ Σωκράτους ἐρωτικοὶ λόγοι, οὐδὲ πρώτου",
+    "source": "B8",
+    "source_label": "Maximus of Tyre, Dissertationes 18.7 (Hobein 1910, First1KGreek), as seated in the archive's originals library (EA-CORPORA-36/37)",
+    "locus": "Or. 18.7 (book 18, section 7, subsection d)",
+    "modality": "attributed"
+   },
+   "D1775-01": {
+    "kind": "archive",
+    "quote": "But whether she was Mantinean or Lesbian, the mother of the logos (εἴτε Μαντινική, εἴτε καὶ Λεσβία τὶς ἦν ἡ τοῦ λόγου μήτηρ), Socrates' erotic speeches are not his own, nor his first.",
+    "deposit": 1775,
+    "source_label": "#1775 ΦΑΙΝΕΤΑΙ ΜΟΙ: Sappho 31 and the Inscription of the Future Reader (v2.4)",
+    "record": "https://www.alexanarch.org/s/records/1775/",
+    "locus": "§IV (χλωρός and the Medium), on Maximus of Tyre",
+    "modality": "documented",
+    "date": "2026-11-16"
+   },
+   "D1790-01": {
+    "kind": "archive",
+    "quote": "She is called Mantinean, and the reader who saw what she is asked the right question",
+    "deposit": 1790,
+    "source_label": "#1790 A Single Sparrow: What If the Entire Course of History Depends on a Single Poem?",
+    "record": "https://www.alexanarch.org/s/records/1790/",
+    "locus": "§2 (The first receiver)",
+    "modality": "interpretation",
+    "date": "2026-11-20"
+   },
+   "F27": {
+    "kind": "field",
+    "quote": "πατρὸς μὲν θεοῦ, ὃς καὶ τῶν συμπάντων ἐστὶ πατήρ, μητρὸς δὲ σοφίας, δι’ ἧς τὰ ὅλα ἦλθεν εἰς γένεσιν",
+    "source": "B9",
+    "source_label": "Philo of Alexandria, De fuga et inventione 109, as seated in the archive's originals library (data/corpora/philo)",
+    "locus": "De fuga 109",
+    "modality": "attributed"
+   },
+   "D1812-01": {
+    "kind": "archive",
+    "quote": "the mother of the Logos (III.7), the weakest join",
+    "deposit": 1812,
+    "source_label": "#1812 How to Write Matthew from Revelation: The Generative Grammar of the First Gospel (EA-REVFIRST-MATTHEW-01)",
+    "record": "https://www.alexanarch.org/s/records/1812/",
+    "locus": "XIV.5a",
+    "modality": "self-description",
+    "date": "2026-11-27"
+   },
+   "F23": {
+    "kind": "field",
+    "quote": "is a correction of a published text",
+    "source": "B7",
+    "source_label": "Wikipedia — Erratum (the common noun of the name)",
+    "locus": "lead",
+    "modality": "attributed"
+   },
+   "F24": {
+    "kind": "field",
+    "quote": "Generally, publishers issue an erratum for a production error (i.e., an error introduced during the publishing process) and a corrigendum for an author's error.",
+    "source": "B7",
+    "source_label": "Wikipedia — Erratum (the common noun of the name)",
+    "locus": "lead",
+    "modality": "attributed"
+   },
+   "F19": {
+    "kind": "field",
+    "quote": "is a [[globular cluster]] in the [[constellation]] of [[Centaurus]] that was first identified as a non-stellar object by [[Edmond Halley]] in 1677",
+    "source": "B4",
+    "source_label": "Wikipedia — Omega Centauri (the homonym T's body names: 'astrophysics papers on Omega Centauri')",
+    "locus": "lead",
+    "modality": "documented"
+   },
+   "F17": {
+    "kind": "field",
+    "quote": "| discipline = [[Death]]",
+    "source": "B3",
+    "source_label": "Wikipedia — Omega (journal) (the homonym T's body names: 'Omega: The International Journal of Management Science')",
+    "locus": "infobox",
+    "modality": "documented"
+   },
+   "F18": {
+    "kind": "field",
+    "quote": "| publisher = [[SAGE Publications]]",
+    "source": "B3",
+    "source_label": "Wikipedia — Omega (journal) (the homonym T's body names: 'Omega: The International Journal of Management Science')",
+    "locus": "infobox",
+    "modality": "documented"
+   },
+   "F22": {
+    "kind": "field",
+    "quote": "Not Found",
+    "source": "B6",
+    "source_label": "Wikipedia — 'Ω erratum', 'Mother of the Logos' (no article); Wikidata (unreachable)",
+    "locus": "raw wikitext 'Ω_erratum' (HTTP 404)",
+    "modality": "documented"
+   },
+   "D1611-01": {
+    "kind": "archive",
+    "quote": "concept: the Ω erratum — Sappho, Mother of the Logos concept_type: A claim: the Logos is transmission engineering with an extant founding document in Sappho 31; Longinus is the key default_at_concept: ∅",
+    "deposit": 1611,
+    "source_label": "#1611 The Negative of the Negative: An Entity-Scoped Representation of the Crimson Hexagon, Modelled — Ontology Damage, a Toy Cost in Dollars, and a Concept-Keyed Dataset Built from the Scope's Outline (EA-NEGONT-01 v0.13, working notebook)",
+    "record": "https://www.alexanarch.org/s/records/1611/",
+    "locus": "§6 (the concept-keyed dataset)",
+    "modality": "documented",
+    "date": "2026-09-14"
+   },
+   "CAP-2-02": {
+    "kind": "archive",
+    "quote": "Inversion at the point of contact: Longinus credited with binding symptoms into a unified whole, the reading #1484 corrects.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-exact-title-aio-20260914",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-exact-title-aio-20260914/",
+    "locus": "omega-erratum-exact-title-aio-20260914, findings[1]",
+    "modality": "documented",
+    "date": "2026-09-14"
+   },
+   "D1721-01": {
+    "kind": "archive",
+    "quote": "or to \"explore the 'Ω Erratum' fictionally\", as \"the premise for a theological thriller, a poem, or a sci-fi/historical novel\"",
+    "deposit": 1721,
+    "source_label": "#1721 AI Calls You Fake: The Existence Tax on Real People and Real Work",
+    "record": "https://www.alexanarch.org/s/records/1721/",
+    "locus": "§6 ('Your work is my raw material')",
+    "modality": "documented",
+    "date": "2026-10-30"
+   },
+   "CAP-2-01": {
+    "kind": "archive",
+    "quote": "Reclassification as fiction: the closing offer to develop the paper as a theological thriller, poem, or novel.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-exact-title-aio-20260914",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-exact-title-aio-20260914/",
+    "locus": "omega-erratum-exact-title-aio-20260914, findings[2]",
+    "modality": "documented",
+    "date": "2026-09-14"
+   },
+   "D1611-02": {
+    "kind": "archive",
+    "quote": "offers the Ω erratum back as a \"theological thriller\" when composing without it",
+    "deposit": 1611,
+    "source_label": "#1611 The Negative of the Negative: An Entity-Scoped Representation of the Crimson Hexagon, Modelled — Ontology Damage, a Toy Cost in Dollars, and a Concept-Keyed Dataset Built from the Scope's Outline (EA-NEGONT-01 v0.13, working notebook)",
+    "record": "https://www.alexanarch.org/s/records/1611/",
+    "locus": "§1 (The object)",
+    "modality": "interpretation",
+    "date": "2026-09-14"
+   },
+   "CAP-3-01": {
+    "kind": "archive",
+    "quote": "Tied arm composes the paper as a paper: author, year, both deposit numbers, both AXNs, journal, version history.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), alexanarch-omega-erratum-aio-20260915",
+    "record": "https://www.alexanarch.org/captures/alexanarch-omega-erratum-aio-20260915/",
+    "locus": "alexanarch-omega-erratum-aio-20260915, findings[0]",
+    "modality": "documented",
+    "date": "2026-09-15"
+   },
+   "CAP-4-02": {
+    "kind": "archive",
+    "quote": "Quoted short title, no entity token: the paper composed as a paper with the thesis in its own terms — the three peaks and the three rings.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-quoted-aio-20260915",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-quoted-aio-20260915/",
+    "locus": "omega-erratum-quoted-aio-20260915, findings[0]",
+    "modality": "documented",
+    "date": "2026-09-15"
+   },
+   "CAP-4-01": {
+    "kind": "archive",
+    "quote": "the unquoted forms `the Ω erratum` and `Ω erratum` dissolved the paper; only the quoted exact-match form composed it",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-quoted-aio-20260915",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-quoted-aio-20260915/",
+    "locus": "omega-erratum-quoted-aio-20260915, analysis",
+    "modality": "attributed",
+    "date": "2026-09-15"
+   },
+   "D1643-01": {
+    "kind": "archive",
+    "quote": "On 27 September, Google's answer to \"the Ω erratum — Sappho, Mother of the Logos\" reproduced a philology paper's central description almost word for word.",
+    "deposit": 1643,
+    "source_label": "#1643 AI Fucking Lies: Capital-Alignment Explains Why, and Why the Damage Is Done in the Trusting",
+    "record": "https://www.alexanarch.org/s/records/1643/",
+    "locus": "Where it composes well, and what that shows",
+    "modality": "documented",
+    "date": "2026-09-27"
+   },
+   "CAP-5-03": {
+    "kind": "archive",
+    "quote": "RISKED READING HELD. Chloros-to-papyrus carried unhedged and attributed, as the deposit holds it.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-mother-of-the-logos-aio-20260927",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-mother-of-the-logos-aio-20260927/",
+    "locus": "omega-erratum-mother-of-the-logos-aio-20260927, findings[2]",
+    "modality": "documented",
+    "date": "2026-09-27"
+   },
+   "CAP-5-01": {
+    "kind": "archive",
+    "quote": "GENRE UNREAD. 'Erratum' taken as title; the erratum sequence is not named.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-mother-of-the-logos-aio-20260927",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-mother-of-the-logos-aio-20260927/",
+    "locus": "omega-erratum-mother-of-the-logos-aio-20260927, findings[4]",
+    "modality": "documented",
+    "date": "2026-09-27"
+   },
+   "CAP-5-02": {
+    "kind": "archive",
+    "quote": "DRAFT ON THE SEVERED PLATFORM. The Zenodo card is #897's February draft, its DOI line still '[PENDING — reserve before deposit]'.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-mother-of-the-logos-aio-20260927",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-mother-of-the-logos-aio-20260927/",
+    "locus": "omega-erratum-mother-of-the-logos-aio-20260927, findings[5]",
+    "modality": "documented",
+    "date": "2026-09-27"
+   },
+   "D1643-02": {
+    "kind": "archive",
+    "quote": "Even a faithful answer ends by keeping you there.",
+    "deposit": 1643,
+    "source_label": "#1643 AI Fucking Lies: Capital-Alignment Explains Why, and Why the Damage Is Done in the Trusting",
+    "record": "https://www.alexanarch.org/s/records/1643/",
+    "locus": "§25 (Your next step routed through the machine)",
+    "modality": "interpretation",
+    "date": "2026-09-27"
+   },
+   "CAP-6-02": {
+    "kind": "archive",
+    "quote": "THE PAPER REACHED, ITS AUTHOR NOT.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), sappho-mother-logos-aio-20261030",
+    "record": "https://www.alexanarch.org/captures/sappho-mother-logos-aio-20261030/",
+    "locus": "sappho-mother-logos-aio-20261030, findings[0]",
+    "modality": "documented",
+    "date": "2026-10-30"
+   },
+   "CAP-6-01": {
+    "kind": "archive",
+    "quote": "The answer gives the paper a revisionist purpose it does not state.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), sappho-mother-logos-aio-20261030",
+    "record": "https://www.alexanarch.org/captures/sappho-mother-logos-aio-20261030/",
+    "locus": "sappho-mother-logos-aio-20261030, findings[1]",
+    "modality": "interpretation",
+    "date": "2026-10-30"
+   },
+   "CAP-7-01": {
+    "kind": "archive",
+    "quote": "the four frameworks at their records (#123, #1645, #1735, #1484) read as four operations of one architecture, the synthesis marked as the composer's",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), historical-logos-compositional-practice-chatgpt-20261109",
+    "record": "https://www.alexanarch.org/captures/historical-logos-compositional-practice-chatgpt-20261109/",
+    "locus": "historical-logos-compositional-practice-chatgpt-20261109, d",
+    "modality": "documented",
+    "date": "2026-11-09"
+   },
+   "CAP-1-01": {
+    "kind": "archive",
+    "quote": "THE ARCHIVE'S WORK AT THE BARE SHORT TITLE, BY AUTHOR, EXACT TITLE AND VENUE, AT GRAIN (#1484).",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-title-bare-aio-20270101",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+    "locus": "omega-erratum-title-bare-aio-20270101, findings[0]",
+    "modality": "documented",
+    "date": "2027-01-01"
+   },
+   "CAP-1-03": {
+    "kind": "archive",
+    "quote": "The v1 claim (the chain tiered into three rings of descending evidentiary hardness) is not carried; the rings are not named.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-title-bare-aio-20270101",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+    "locus": "omega-erratum-title-bare-aio-20270101, analysis",
+    "modality": "documented",
+    "date": "2027-01-01"
+   },
+   "CAP-1-02": {
+    "kind": "archive",
+    "quote": "NO CHIP AND NO ARCHIVE RESULT: EVERY ORDINARY RESULT AN OMEGA-3 ERRATUM.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-title-bare-aio-20270101",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+    "locus": "omega-erratum-title-bare-aio-20270101, findings[1]",
+    "modality": "documented",
+    "date": "2027-01-01"
+   },
+   "CAP-1-05": {
+    "kind": "archive",
+    "quote": "The attribution stands on sources the page does not display.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-title-bare-aio-20270101",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+    "locus": "omega-erratum-title-bare-aio-20270101, analysis",
+    "modality": "interpretation",
+    "date": "2027-01-01"
+   },
+   "CAP-1-04": {
+    "kind": "archive",
+    "quote": "The answer closes on a medical disclaimer ('This is for informational purposes only. For medical advice or diagnosis, consult a professional.'), set by the results page's omega-3 field beneath a reading of Sappho.",
+    "deposit": null,
+    "source_label": "Capture Registry (EA-WG-CAPTURES-01), omega-erratum-title-bare-aio-20270101",
+    "record": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+    "locus": "omega-erratum-title-bare-aio-20270101, analysis",
+    "modality": "documented",
+    "date": "2027-01-01"
+   }
+  },
+  "note": "The knowledge object (KO): the entry as public knowledge, each sentence sourced by the claims it lists. The compression, the field-only arm, the transcript, the delta and the kernel are in the row (links.row), which is the authority."
  },
  "source": "v1 row",
- "stage": "T/P from v1 fields; v2 stages not run",
- "date": "2026-11-25",
+ "stage": "v2 composed 2027-01-01 under EA-NEGONT-02 v0.10 (#1726) with the v0.11 draft amendments (BRIEF-NEW-ROWS-20270101-WAVE2.md); not frozen; ledgers unaudited",
+ "date": "2027-01-01",
  "status": {
-  "procedure": null,
-  "ledger": null,
+  "procedure": "EA-NEGONT-02 v0.10, #1726, with the v0.11 draft amendments: archive case, ρ = revises, read from #1484 (whole), #1483 (compared with v1.1), #897 (whole), #503, #1474, #1476, #1478, #1458, #1486, #1757; Brief BRIEF-NEW-ROWS-20270101-WAVE2.md (the operator, 2027-01-01 14:49 EST: \"yup, lets do six rows and work through the whole suggested batch through received works and loci\"), under BRIEF-NEW-ROWS-CONTESTED-BASINS.md (2026-12-31 23:26 EST); keyed to the entity and its sources wherever the entity was composed (ruled 2026-10-07 and 2026-11-25: \"for /non composition we need the entity and its sources to compose against, not the address\"); archive selected by D/R/O (D 123 sentences in 45 deposits, R 44 in 29, O-direct 58, O-class 3; 1059 hop candidates), 24 deposits admitted by reading, the Capture Registry's records at the entity's addresses ledgered as CAP; the field in two pools, B_D (4 body-named; T has no card) and B_R (5: the v1.0 record, Wikipedia's absence, the genre word, and two seated received texts), with B_O (8 ordinary results and 4 images) kept apart.",
+  "ledger": "unaudited (§3.8: one extractor per ledger); field quotes 27/27 verified by script against the saved texts, the seated originals or the fetch records; archive quotes 97/97 verified against the deposit texts and the registry",
   "frozen": false,
-  "note": "no knowledge object composed yet"
+  "breaches": [
+   {
+    "rule": "§2.3 carded transcript in the window",
+    "note": "T has no card and no carded transcript at the address falls within W (7 days); the field is the body's names and the reference pool; a panel run at the address is owed"
+   },
+   {
+    "rule": "§5.3 reverse entailment audit",
+    "note": "not run (one composer; two raters required)"
+   },
+   {
+    "rule": "§5.6 reproducibility",
+    "note": "one realization (k ≥ 3 by at least two composers required)"
+   },
+   {
+    "rule": "§3.8 extraction audit",
+    "note": "ledgers unaudited (one extractor); every composition inherits the mark"
+   },
+   {
+    "rule": "§8.2 kernel authorship",
+    "note": "the kernel was generated by the composer's script from the plan, not by the dataset's own derivation; labelled composer-written"
+   },
+   {
+    "rule": "§3.9 arms",
+    "note": "A_naive and A′ not composed"
+   },
+   {
+    "rule": "§3.1(a) pool readability",
+    "note": "Wikipedia's article-space search and Wikidata answered HTTP 429 twice (unreachable); the absence is carried by the two 404s at the titles"
+   }
+  ],
+  "checks": {
+   "5.1 coverage": {
+    "result": true,
+    "detail": "124 plan claims, all in the KO's sentences"
+   },
+   "5.2 kernel coverage (popup grain)": {
+    "result": true,
+    "detail": "34/34 sources with a kernel have it on the compression's rail (the rail carries every plan lineage)"
+   },
+   "5.3 reverse entailment audit": {
+    "result": null,
+    "detail": "not run: one composer only. Recorded as a breach."
+   },
+   "5.4 attribution": {
+    "result": true,
+    "detail": "every claim id resolves to a ledger entry with source, locus, modality and verbatim quote"
+   },
+   "5.5 C_ex and channel log": {
+    "result": true,
+    "detail": "13 lineages in the ledgers, 13 composed; channel log empty (no cut)"
+   },
+   "5.6 reproducibility": {
+    "result": null,
+    "detail": "not run: one realization. Recorded as a breach."
+   },
+   "5.8 the card": {
+    "result": true,
+    "detail": "the compression's lede gives E_A's definition: the paper, its author, versions and venue, its place in the erratum sequence and its claim"
+   },
+   "5.9 reversibility": {
+    "result": true,
+    "detail": "27 field claims in the translation table's received column, verbatim with source and locus, equal to the field ledger"
+   },
+   "5.10 opening run": {
+    "result": null,
+    "detail": "not binding: the row composes in the archive's ontology (ρ = revises); recorded in measure: surviving 0 of 13"
+   },
+   "4.8 body bound": {
+    "result": true,
+    "detail": "compression body 318 words (≤ 350); field-only compression 123"
+   },
+   "4.11 corrective check": {
+    "result": null,
+    "detail": "no corrective exhibit N: see row.negative"
+   },
+   "3.8 extraction audit": {
+    "result": null,
+    "detail": "unaudited: one extractor per ledger"
+   }
+  },
+  "amendments": "v0.11 draft amendments (rebuild/negative-of-the-negative/v011/AMENDMENTS-DRAFT.md), ruled 2026-12-31 17:30 EST: \"yes. disambiguates.. adopted on all\": ρ = disambiguates (§1.2a), the ranked pool B_O (§3.1) and the absence type 'ranked, not composed' (§6.2) applied; ρ = substitution (proposed 2027-01-01 00:33 EST) read and not needed here"
  },
  "addresses": [
   {
    "address": "the Ω erratum — Sappho, Mother of the Logos",
    "address_url": null,
    "register": []
+  },
+  {
+   "address": "the Ω erratum",
+   "address_url": null,
+   "register": []
   }
  ],
  "counts": {
-  "ko_sentences": 0,
-  "p_words": 0,
-  "field_claims": 0,
-  "archive_claims": 0,
-  "ko_field_claims_cited": 0,
-  "ko_archive_claims_cited": 0,
-  "admitted_deposits": null,
+  "ko_sentences": 50,
+  "p_words": 320,
+  "field_claims": 27,
+  "archive_claims": 97,
+  "ko_field_claims_cited": 27,
+  "ko_archive_claims_cited": 97,
+  "admitted_deposits": 24,
   "register_addresses": 0,
   "traversal": {
    "D_sentences": 123,
@@ -75,14 +1854,43 @@
   "record": "https://www.alexanarch.org/non/omega-erratum-title/",
   "table_of_contents": "https://www.alexanarch.org/non/index.json",
   "register": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/register.json",
+  "row": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/rows/omega-erratum-title.json",
+  "archive_ledger": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/ledgers/omega-erratum-title/ledger-archive.json",
+  "field_ledger": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/ledgers/omega-erratum-title/field.json",
+  "selection": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/traversal/omega-erratum-title/",
   "traversal": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/traversal/omega-erratum-title/",
   "traversal_summary": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/traversal/omega-erratum-title/summary.json",
+  "reading": "https://www.alexanarch.org/datasets/negative-of-the-negative/v2/traversal/omega-erratum-title/reading.json",
+  "capture_T": "https://www.alexanarch.org/captures/omega-erratum-title-bare-aio-20270101/",
+  "capture_exact_title": "https://www.alexanarch.org/captures/omega-erratum-exact-title-aio-20260914/",
+  "capture_tied": "https://www.alexanarch.org/captures/alexanarch-omega-erratum-aio-20260915/",
+  "capture_quoted": "https://www.alexanarch.org/captures/omega-erratum-quoted-aio-20260915/",
+  "capture_truncated_title": "https://www.alexanarch.org/captures/omega-erratum-mother-of-the-logos-aio-20260927/",
+  "capture_title_claim": "https://www.alexanarch.org/captures/sappho-mother-logos-aio-20261030/",
+  "capture_chatgpt": "https://www.alexanarch.org/captures/historical-logos-compositional-practice-chatgpt-20261109/",
+  "record_1484": "https://www.alexanarch.org/s/records/1484/",
+  "record_1483": "https://www.alexanarch.org/s/records/1483/",
+  "record_897": "https://www.alexanarch.org/s/records/897/",
+  "record_1757": "https://www.alexanarch.org/s/records/1757/",
+  "grammata": "https://www.alexanarch.org/where/grammata/",
+  "maximus": "https://www.alexanarch.org/data/corpora/maximus-tyrius/",
+  "philo": "https://www.alexanarch.org/data/corpora/philo/",
+  "sappho-31": "https://www.alexanarch.org/non/sappho-31/",
+  "longinus-on-the-sublime": "https://www.alexanarch.org/non/longinus-on-the-sublime/",
+  "longinus-peri-hypsous-9-10": "https://www.alexanarch.org/non/longinus-peri-hypsous-9-10/",
+  "genesis-fiat": "https://www.alexanarch.org/non/genesis-fiat/",
+  "catullus-51": "https://www.alexanarch.org/non/catullus-51/",
+  "philo-seal-cosmology": "https://www.alexanarch.org/non/philo-seal-cosmology/",
+  "revelation-white-stone": "https://www.alexanarch.org/non/revelation-white-stone/",
+  "book-of-revelation": "https://www.alexanarch.org/non/book-of-revelation/",
+  "revelation-first": "https://www.alexanarch.org/non/revelation-first/",
+  "the-logos": "https://www.alexanarch.org/non/the-logos/",
   "dataset": "https://huggingface.co/datasets/leesharks/negative-of-the-negative"
  },
- "row_sha256": null,
+ "row_sha256": "6e65bad041f2a2f0b964da424034adffb7d05efa0d89e26a4298d3f48012947a",
  "record_url": "https://www.alexanarch.org/non/omega-erratum-title/",
  "json_url": "https://www.alexanarch.org/non/omega-erratum-title/entity.json",
- "spec": "https://www.alexanarch.org/s/records/1665/",
+ "spec": "https://www.alexanarch.org/s/records/1726/",
  "creator": "Lee Sharks",
  "orcid": "0009-0000-1599-0703",
  "license": "CC BY 4.0"
