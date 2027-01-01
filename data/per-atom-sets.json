@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 718,
- "with_atom_set": 714,
+ "count": 719,
+ "with_atom_set": 715,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -225886,6 +225886,266 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-31",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-31"
+  },
+  {
+   "id": "TGT-dep-1897-the-photo-realistic-dodecad",
+   "name": "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Essay; literary criticism with embedded images (New Human 2)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1897,
+     "title_quote": "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks"
+     ],
+     "reference": "Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Lee Sharks",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Photo-Realistic Dodecad",
+      "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Photo-Realistic Dodecad: Thirteen People Poems, Read Beside the Word-Portraits They Face — Lee Sharks — New Human 2",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2027-01-01",
+      "1 January 2027",
+      "January 1, 2027"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2027-01-01",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The reading of a pair fails if its quoted words are misread, or if the pair does not stand on its card as described. The claim that the transfers are read and not designed fails if the generation instructions placed the words into the rooms; the recorded instruction was to translate the reference images into real-life, informal headshots. The claim that the face is the people poem's variable fails if a further face of a position changes its room as well as its skin.",
+     "evidence": [
+      {
+       "record_quote": "The reading of a pair fails if its quoted words are misread, or if the pair does not stand on its card as described.",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "New Human 2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "New Human 2",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Essay; literary criticism with embedded images (New Human 2)",
+     "evidence": [
+      {
+       "record_quote": "Essay; literary criticism with embedded images (New Human 2)",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1897"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#215",
+      "MATERIAL SYMBOL",
+      "#504",
+      "VISUAL SCHEMA",
+      "#1409",
+      "EA-SPXI-ANALOG-01",
+      "#1443",
+      "The Photograph of the Handwritten Original",
+      "#1204",
+      "new human 2"
+     ],
+     "reference": "MATERIAL SYMBOL (#215), VISUAL SCHEMA (#504), EA-SPXI-ANALOG-01 (#1409), The Photograph of the Handwritten Original (#1443), new human 2 (#1204)",
+     "evidence": [
+      {
+       "record_quote": "#215",
+       "locus": "data/registry.json #1897"
+      },
+      {
+       "record_quote": "#504",
+       "locus": "data/registry.json #1897"
+      },
+      {
+       "record_quote": "#1409",
+       "locus": "data/registry.json #1897"
+      },
+      {
+       "record_quote": "#1443",
+       "locus": "data/registry.json #1897"
+      },
+      {
+       "record_quote": "#1204",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1897",
+      "AXN:0FD2",
+      "deposit 1897",
+      "0FD2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0FD2.COMPOSITIONAL.🗺️🌔👈🚨🤲🪞",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1897"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1897 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2027-01-01",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-01"
   }
  ],
  "entity_pass": {
@@ -226994,6 +227254,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1896-provenance-erasure-provenance-erasure"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2027-01-01",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1897-the-photo-realistic-dodecad"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
