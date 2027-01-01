@@ -85,7 +85,7 @@ P = {"open": "designated EA-LOGOS-REVFIRST-PLAN and archived as AXN:04D2", "auth
      "rob": "(such as J.A.T. Robinson and Kenneth Gentry)", "papy": "Papyrological Inversion.", "seventh": "It also monitors for the \"Seventh Mechanism\"",
      "wound": "Using the Provenance Erasure Rate (PER) and the Wound Gauge instrument", "imm": "Immanent Phenomenology of Opaque Systems.",
      "tang": "Total Axial Negation Graph (TANG)", "pessoa": "a JSON-LD knowledge graph linked to pessoagraph.org", "aff": "ethical \"affordance maps\"",
-     "jos": "produced under Roman capture by Flavius Josephus and a scribal workshop", "loc": "Redford Township, Detroit, MI - Based on your past activity"}
+     "jos": "produced under Roman capture by Flavius Josephus and a scribal workshop", "loc": ""}
 for k, v in P.items(): assert v in raw, k
 assert not C
 org = raw[raw.index("alexanarch.org\nhttps"):raw.index("In order to show you")].strip()

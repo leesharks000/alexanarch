@@ -18,7 +18,7 @@ P = {"open": "The Josephus Thesis proposes that the authorial diversity of the N
      "link": "you can read the The Josephus Thesis Catalog Entry",
      "mp": "The Josephus Thesis Is Not the Jesus Myth Thesis - The MPAI Catalog",
      "os": "The April 2026 Arks (#636, #639, #1101) argue that Josephus directed a scribal workshop that wrote the New Testament under heteronyms",
-     "loc": "48239, Detroit, MI - Based on your past activity"}
+     "loc": ""}
 for k, v in P.items(): assert v in raw, k
 for w in ("Lee Sharks", "Crimson", "Alexanarch", "#837", "#1759", "heteronym (pen"): assert w not in body, w
 T837 = text(837); T1759 = text(1759)

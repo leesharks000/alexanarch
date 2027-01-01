@@ -4230,11 +4230,11 @@
     "files": {
      "B1.html": {
       "path": "datasets/negative-of-the-negative/v2/intake/in2writing-20261101/B1.html",
-      "sha256": "50f8493bb947b12ec60f59f31fc955174337e4ea32f8acd1926abf12a95aadf2"
+      "sha256": "a1c5ce505d0044b921055c2d672027ed3a880516feaa0409e69a949255e98980"
      },
      "B1.txt": {
       "path": "datasets/negative-of-the-negative/v2/intake/in2writing-20261101/B1.txt",
-      "sha256": "a3057546adb774b36d4efd1e634f9a3cd1e22900a874b735ec2d81771176dae1"
+      "sha256": "43da6f4bb19326691458428c0aa8f81eb314e093bd5a9d337b4c20da46bf95d1"
      }
     },
     "fetched": {
@@ -4243,7 +4243,7 @@
      "url": "https://in2writing.github.io/",
      "agent": "Mozilla/5.0 (compatible; leesharks-authorship-census)",
      "raw": "datasets/negative-of-the-negative/v2/intake/in2writing-20261101/B1.html",
-     "raw_sha256": "50f8493bb947b12ec60f59f31fc955174337e4ea32f8acd1926abf12a95aadf2",
+     "raw_sha256": "a1c5ce505d0044b921055c2d672027ed3a880516feaa0409e69a949255e98980",
      "text": [
       "datasets/negative-of-the-negative/v2/intake/in2writing-20261101/B1.txt"
      ]
@@ -4692,5 +4692,13 @@
   "slug": "in2writing",
   "url": "https://www.leesharks.com/apparatus/aggregators/in2writing",
   "file": "/home/claude/fleet/leesharks.com/data/authorship-census/census.json"
- }
+ },
+ "revisions": [
+  {
+   "on": "2027-01-01",
+   "by": "hand, in session (rebuild/location-sweep-20270101)",
+   "what": "the operator's location lines removed from intake files this row hashes (standing rule: location lines in pasted captures are removed at intake); each recorded sha256 replaced by the file's new one, old -> new in rebuild/location-sweep-20270101/ledger.json. No claim, card or reading changed.",
+   "prior": "history/in2writing/2027-01-01-905c4cd1db6a/"
+  }
+ ]
 }

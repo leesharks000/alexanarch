@@ -35,7 +35,7 @@ d = {
         "(Parents: Melantas; Full name: Tyrtamus), People also ask (four questions, one 'What was Theophrastus' real name?'). Organic: "
         "Wikipedia, SEP (Ierodiakonou 2016), Books strip, University at Buffalo, Britannica, Loeb, three YouTube videos, Herbal Academy, "
         "Classical Liberal Arts Academy, NIH/PMC on Theophrastus Bombastus von Hohenheim (Paracelsus), California Academy of Sciences. "
-        "Location line 'Brightmoor, Detroit, MI - Based on your past activity'."),
+        "Location line ''."),
  "notes": {"seated_from": "paste-theophrastus-serp.txt, the operator's attachment of 2026-10-07 09:24 EDT",
            "pair": "the AI Mode composition for the same person is theopheastus-20261007 (issued misspelled, 09:08)",
            "facts_unsourced": "the quick facts (Parents: Melantas; Full name: Tyrtamus) carry no source on the panel",

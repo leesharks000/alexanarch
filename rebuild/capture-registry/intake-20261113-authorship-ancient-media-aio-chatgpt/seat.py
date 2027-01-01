@@ -166,7 +166,7 @@ P = {"open": "Alexanarch—a sovereign digital archive and theoretical project f
      "ob": "Alexanarch contrasts this with the \"automated obelus,\"", "zb": "framed in the archive's foundational text, Zenodotus' Book-Burning",
      "410": "silently sever links and vanish records into HTTP 410 errors", "tomb": "Alexanarch operationalizes this via Tombstone Permanence",
      "sig": "By treating metadata packets and cryptographic hashes (like the Alexanarch Identifier (AXN)) as modern equivalents of ancient imperial seals and scroll tags",
-     "flu": "the solitary, proprietary \"author\" is a relatively brief historical exception", "loc": "48239, Detroit, MI - Based on your past activity"}
+     "flu": "the solitary, proprietary \"author\" is a relatively brief historical exception", "loc": ""}
 for k, v in P.items(): assert v in raw, k
 assert "HTTP 410" in T1 and "obelus" in T1 and sum(c["site"] == "www.alexanarch.org" for c in C) == 4 and "Tombstone Permanence" in text(3)
 org = raw[raw.index("Fortune\nhttps"):raw.index("People also ask")].strip()

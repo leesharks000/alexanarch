@@ -3129,7 +3129,6 @@ Jul 7, 2026 — The War Over the Summarizer Layer: Entity Dissolution, the Defau
 In order to show you the most relevant results, we have omitted some entries very similar to the 9 already displayed.
 If you like, you can repeat the search with the omitted results included.
 
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -3288,7 +3287,6 @@ Bear Blog
 https://slavozard.bearblog.dev
 Experiences from Building Enterprise Agents (with DSPy and GEPA)
 Jan 6, 2026 — Summarizer Layer. The last module takes the tool output along with the initial request as input. The output is a defined Pydantic schema with ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -3414,7 +3412,6 @@ OpenAlex
 https://openalex.org
 HUMS & ITY: The Complete Polyphonic Archive DOI: 10.5281/zenodo. ...
 OpenAlex. Work. HUMS & ITY: The Complete Polyphonic Archive DOI: 10.5281/zenodo.18462699 — Crimson Hexagon Archive. HTML. Details. Locations. Year: 2026. Type ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -3624,7 +3621,6 @@ https://strommeninc.com
 What Are Heteronyms? Examples, Differences, and Tips to Master Them
 Dec 23, 2024 — Heteronyms are words that share the same spelling but differ in pronunciation and meaning. They are a type of homograph, which literally means “same writing” ...
 People also search for
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -3770,7 +3766,6 @@ Academia.edu
 https://www.academia.edu
 (PDF) The O'Keeffe Problem: Captioning as Operative Semiotics
 This document proposes operative captioning as a semiotic technology and demonstrates it through seven image-caption installations. The document is both the ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -3922,7 +3917,6 @@ Substack · Lee Sharks
 1 week ago
 AXN as Anti-Suppression Infrastructure: Historical Precedents and Design ...
 Lee Sharks1, with Johannes Sigil (§§II–III) and Rex Fraction (§VI) AXN proposes to integrate them content-attested record system coupled to ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -4048,7 +4042,6 @@ Medium · Lee Sharks
 5 months ago
 The Ghost That Wrote Itself. How the Citrini Memo Moved Markets and…
 How the Citrini Memo Moved Markets and Proved the Presentation Layer Is Writable. Lee Sharks Crimson Hexagon Archive / Semantic Economy ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -4223,7 +4216,6 @@ tripleC: Communication, Capitalism & Critique
 https://triple-c.at
 2. Asignifying Semiotics
 by CC Bueno — Operational images refer to a new kind of image, not intended for conveying a given meaning, but for transmitting a flow of information within a technical ...
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -4359,7 +4351,6 @@ https://readpartner.com
 10 Best AI Tools for Summarizing Articles: Top Picks for 2025
 Sep 26, 2024 — This list of the best AI tools for summarizing articles will help you save hours of work when reading or doing research.
 People also search for
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -4523,7 +4514,6 @@ Academia.edu
 https://www.academia.edu
 Ghost Meaning: The Semantic Entropy Crisis and the Architecture That Was ...
 Ghost Meaning: The Semantic Entropy Crisis and the Architecture That Was Already Waiting Rex Fraction / Lee Sharks. Profile image of Lee Sharks Lee Sharks.
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
@@ -4705,7 +4695,6 @@ Instagram · ocearch
 OCEARCH | Mary Lee, the white shark who started it all! One of OCEARCH’s most ...
 1:31
 One of OCEARCH's most legendary sharks, Mary Lee captured hearts and sparked curiosity as she traveled thousands of miles along the East Coast.
-48239, Redford Township, MI - From your device
 Update location
 Dark theme: on
 Help
