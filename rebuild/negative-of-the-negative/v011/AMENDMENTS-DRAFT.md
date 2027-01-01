@@ -6,6 +6,9 @@ Draft of 2026-12-31, not deposited. Recorded at the operator's ruling of 2026-12
 
 **ρ = disambiguates** (first read at the Provenance Erasure Rate, 2026-12-31): the archive reads E_F, or a sense the field holds under the entity's name, as a different object of the same name and form, and states the difference by locus (#1878 §1.4, §4, §8; #1892 §6a.4: "Same name, same form, different object"). Guard: ρ = disambiguates claims a difference of object and no more. It does not make either object wrong, and it assigns no priority beyond the dates each source carries (§4.4 T_lib). Both objects are composed, each in its own terms, and the distinction is stated where the field composes them as one. A row whose main relation is revises or extends may carry a homonym inside ρ = disambiguates, composed in the knowledge object, rather than leaving it on the rail.
 
+
+**ρ = substitution** (proposed; ruled for one relation, 2027-01-01 00:33 EST, at crystalline semiosis: "that's not disambiguation, that's substitution"): the composition at the entity's name sets a different, separately named object in the entity's place. The shared name is the composition's alone, so the relation is not two objects of one name (disambiguates). First recorded at the Secret Book of Walt as ρ (2026-10-19, from #740's Compositional Substitution, as a breach of v0.9's three); at crystalline semiosis as ρ_homonym for lithosemiotics. Proposed for adoption into §1.2a as a fifth value; until the operator adopts it, a row that reads it records the breach.
+
 ## §3.1 The pool (a third pool added to (a))
 
 **B_O, the ranked pool:** the ordinary search results the page lists beneath the composition, recorded by site, title and snippet as the page shows them, in order; those belonging to the archive or to the entity's own sites are fetched verbatim as B_D sources are. B_O is kept apart from B_D and B_R. It never stands as evidence of what the composition drew on: a ranked result shows that the page's retrieval admitted a source, not that the composer read it. A source in B_D is carried once, in B_D.
@@ -17,3 +20,5 @@ Draft of 2026-12-31, not deposited. Recorded at the operator's ruling of 2026-12
 ## §11 Rulings log (entry added)
 
 2026-12-31, 17:30 EST, on the open questions of the provenance-erasure and provenance-erasure-rate rows: "yes. disambiguates.. adopted on all". Adopted: ρ = disambiguates (§1.2a); the ranked pool B_O and the absence type "ranked, not composed" (§3.1, §6.2), on the operator's question earlier the same day: "wouldnt archive resources appearing in organic but not in the bare composition be more significant?"
+
+2027-01-01, 00:33 EST, at crystalline semiosis, on the composer's reading of lithosemiotics as disambiguation: "that's not disambiguation, that's substitution". ρ_homonym = substitution recorded for that relation; substitution proposed for §1.2a (above).
