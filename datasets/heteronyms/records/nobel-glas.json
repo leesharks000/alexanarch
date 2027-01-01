@@ -559,11 +559,26 @@
   "240": "portraits/2027-01/240/nobel-glas.webp",
   "120": "portraits/2027-01/120/nobel-glas.webp",
   "sha256_src": "7db7fc3ae044b3892e68f81dc8ef311ce1e8e95d111e8dafa10e5b7c45cdc2f2",
-  "received": "2027-01-01",
+  "received": "portraits/2027-01/received/nobel-glas.png",
   "from": "the operator, in session",
   "status": "held; its use not yet decided (the operator, 2027-01-01 02:07 EST: \"i don't know what to do with these. i know they're important, and part of a new phase. but not yet what to do with them. need to store them to heteronyms data at least\")",
   "placed": [
    "https://www.lagrangeobservatory.org/who/glas (facing the current portrait)"
-  ]
+  ],
+  "sha256_received": "df6a07cf737bdbc865afcaa199d4fc6cec2d04e3470dc7d44e9a731453a2239a",
+  "bytes": 2742470,
+  "c2pa": {
+   "claim_generator": "ChatGPT",
+   "model": "gpt-image",
+   "digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+   "created": "2027-01-01T07:12:49.213312157Z",
+   "actions": [
+    "c2pa.created",
+    "c2pa.converted",
+    "c2pa.watermarked (the manifest records a watermark action)"
+   ],
+   "signer": null
+  },
+  "note_derivatives": "src/ is a re-encoded PNG without metadata, made for the pages; received/ is the file as delivered, byte-identical, with its C2PA manifest (caBX chunk) intact"
  }
 }
