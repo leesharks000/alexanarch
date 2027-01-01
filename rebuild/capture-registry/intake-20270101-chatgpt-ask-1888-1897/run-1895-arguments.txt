@@ -1,0 +1,325 @@
+
+Log in
+
+“Engineered Erasure” by Nobel Glas, Dr. Orin Trace and Rex Fraction advances a central argument: a public AI knowledge system can make independently produced knowledge disappear from its answers, even when it can retrieve that knowledge, and can present the resulting absence or misattribution as an objective fact.
+
+The authors argue that this is more than an ordinary factual error. It is a reproducible pattern in which the system's treatment of provenance determines whose work is recognized, whose work is displaced, and who must bear the cost of correcting the record.
+
+The important distinction is between not knowing something and being able to retrieve it but failing to represent its source. The paper is principally concerned with the latter.
+
+1. Erasure is not the same as ignorance
+The paper's strongest evidence is its opening three-query comparison (§1).
+
+The authors describe asking Google AI Overview to characterize the soteriological operator framework:
+
+First query: Asked for the framework by name. The system quoted its own DOI from a source card but said the author was unknown and did not identify the archive.
+
+Second query: Added the instruction to answer in the terms of the archive that developed it. The system now attributed the framework to another author's philosophical work.
+
+Third query: Put quotation marks around the framework's name. The system identified the correct archive, author, defining record, component records and DOI.
+
+The authors emphasize that the framework itself had not changed. The additional wording supplied no new substantive information about it.
+
+This is the foundation of their argument: the system demonstrated access to the relevant information but represented its provenance differently depending on how the question was phrased.
+
+The second example, involving the blind operator, makes the point even more sharply. Without quotation marks, the system declared that no established archival concept existed and suggested that the phrase might belong to a fictional universe or video game. With quotation marks, it returned the archive's definition, notebook, section and author.
+
+The argument is therefore not simply that AI sometimes gets answers wrong. It is that the system can turn a failure to recognize a source into an authoritative assertion that the source or concept does not exist. 
+
+Alexanarch
++1
+
+2. Misattribution transfers intellectual ownership
+The second major argument concerns what happens when the system substitutes a different entity for the one being asked about.
+
+Section 2 calls this ontology substitution: answering a question about one entity with information about another.
+
+The paper gives several examples:
+
+The archive's mantle protocol is confused with the Mantle blockchain network.
+
+The archive's concept AXN is confused with the Sony television channel.
+
+Its founding dataset for Machine-Mediated Reception Studies is represented as an application of the Constance School.
+
+Its soteriological operator framework is attributed to another author's philosophical omnibus.
+
+These are not merely incorrect definitions. They transfer intellectual relations.
+
+The authors invoke the idea of a knowledge graph: a relationship incorrectly assigned to one entity changes the representation of both entities. Consequently, correcting the original attribution without correcting the false attribution elsewhere is only a partial repair.
+
+This is an important distinction in the paper. The damage is not limited to the original creator losing recognition. Another party can acquire recognition it has not earned.
+
+The authors connect this to ontological economy (#1634), which examines who controls the representation of an entity and who bears the costs when that representation is changed.
+
+They also introduce the economic dimension of the problem: when an independent creator's work is replaced by a recognizable commercial entity, the system may redirect attention toward something that can monetize that attention. The authors propose this as a concern, not as a demonstrated motive or measured commercial outcome. 
+
+Alexanarch
++1
+
+3. The problem is reproducible, not merely anecdotal
+The paper's empirical argument is particularly important because it attempts to establish predictability rather than simply collect embarrassing AI responses.
+
+The authors describe a preregistered study, Transactional Erasure Skew (#1873).
+
+Forty archive concepts were selected, with 39 ultimately scored. Before running the confirmatory queries, the authors committed the selection, order and predictions to a hash.
+
+The results were:
+
+39
+Concepts scored
+
+21
+Declared nonexistent
+
+7
+Credited elsewhere
+
+21
+Of 28 failures recovered with quotation marks
+
+17
+Previously denied concepts recovered
+
+The other direction of the experiment
+
+Of 11 concepts initially attributed to the archive, dropping the provenance instruction caused 7 to lose full attribution.
+
+The authors also address a possible objection: perhaps the concepts were too obscure or poorly documented to be retrieved reliably.
+
+Their response is that documentation density did not protect against erasure. The paper identifies concepts with dozens of attesting records and substantial inbound references that were still denied in the ordinary query condition.
+
+This supports their contention that the pattern cannot simply be explained by a lack of available documentation.
+
+The key methodological point is that the prediction was recorded before the confirmatory runs. This makes the observed relationship between query formulation and attribution more significant than a retrospective collection of isolated failures. 
+
+Alexanarch
++1
+
+4. The erasure occurs at more than one stage
+Sections 6 and 7 develop a particularly consequential argument: provenance can be lost before the AI generates its answer.
+
+The authors distinguish two stages:
+
+Retrieval and ranking: Which documents are admitted as relevant to the query?
+
+Composition: How does the system describe what it has retrieved, and what does it say about sources it has not admitted?
+
+Their evidence suggests that when the ordinary queries failed, the archive's pages were also missing from the ordinary search results beneath the AI Overview. Specifically:
+
+In 25 readable failed runs, none included an archive page in the ordinary results.
+
+In successful ordinary-query runs, archive pages appeared in 8 of 11.
+
+In quoted-query successes, archive pages appeared in 18 of 19.
+
+The authors infer that the exclusion happens at or before the matching and ranking stage, rather than being exclusively a problem of the language model's final wording.
+
+They summarize the relationship in a particularly forceful sentence:
+
+Ranking excludes. Composition certifies the exclusion as fact.
+
+This is the argument behind ontology laundering (#1634): a decision about which sources count becomes a seemingly neutral statement about what exists.
+
+There is an important qualification. The authors cannot inspect the system's internal ranking or composition mechanisms. Their evidence locates the likely stage of exclusion externally; it does not establish the precise internal mechanism.
+
+
+
+Alexanarch
+5. The burden of proof is distributed unequally
+Another major argument concerns what the authors call the epistemic toll.
+
+The problem is not only that independent creators have to fight to be recognized. They must also undertake disproportionate work to demonstrate that the system has misrepresented them.
+
+Section 9 contrasts two standards of evidence.
+
+The independent archive's burden:
+
+Preregister the study.
+
+Seal and hash the query strings and their order.
+
+Conduct hundreds of planned captures.
+
+Develop a coding rubric.
+
+Use a second coder.
+
+Document exclusions and limitations.
+
+Recruit a reader panel of 240 adults.
+
+The authors say that the registration demanded 480 manual captures, subsequently reduced to 80, and a reader panel they did not have.
+
+The incumbent platform's burden:
+
+Google's AI Overview can confidently declare that a concept does not exist without providing comparable registration, coding, limitations or appeal procedures.
+
+The authors also compare this with Google's researchers' published work on admission filters for search-augmented models, which disclosed that its original candidate records and trained artifacts were unavailable for reproducing the experiments.
+
+Their argument is about institutional asymmetry: the independent party must produce extensive evidence to challenge an assertion that the dominant platform can produce without comparable evidentiary obligations.
+
+The authors do not reject rigor. They argue that rigor becomes an instrument of unequal power when the evidentiary burden is imposed primarily on the less institutionally established party.
+
+
+alexanarch.org
++1
+6. The harm extends to readers and the historical record
+The paper identifies three principal groups that bear the consequences.
+
+The originator: Loses recognition and must spend time and resources recovering their attribution.
+
+The incorrectly credited entity: Acquires intellectual standing and a relationship to work it may not have produced.
+
+The reader and the wider record: Receive a distorted account of intellectual history, potentially repeating the false attribution in subsequent research.
+
+The authors also discuss the consequences for discoverability.
+
+If an AI summary confidently tells readers that a concept does not exist, readers may never visit the source. Fewer encounters can mean fewer citations and independent references, which can subsequently reduce the source's measured standing.
+
+That produces a feedback loop:
+
+The source is excluded from representation.
+
+Readers encounter less of its work.
+
+Its visibility and recognition decline.
+
+Its diminished standing can then be treated as evidence that it was never authoritative.
+
+The paper connects this to validation foreclosure (#1634).
+
+It also draws on attribution sharding (#185, #1736). This is particularly interesting because the authors point out that an audit can classify an attribution family as intact when one version of a query produces a complete, correctly attributed answer.
+
+But that does not mean ordinary readers receive that answer.
+
+A researcher who knows the exact terminology and understands the quotation-mark workaround can recover the missing provenance. A student encountering the concept for the first time may simply accept the denial.
+
+In other words, recoverability for an expert auditor is not equivalent to accessibility for the public.
+
+
+alexanarch.org
++1
+7. Why the authors call it engineered
+The title is deliberate.
+
+In the final section, the authors define engineered behaviour through three characteristics:
+
+It is produced by how a system is built.
+
+It is reproducible.
+
+It is controlled by a parameter.
+
+They argue that their findings satisfy these criteria:
+
+The pattern was predicted in advance.
+
+Changing the query's formatting could change the attribution.
+
+The results point to identifiable stages in the retrieval and ranking process.
+
+The effect occurred even for concepts with substantial documentation.
+
+However, the authors make a significant distinction between identifying an engineered default and proving deliberate intent.
+
+They explicitly separate four things:
+
+Category
+
+Meaning
+
+Defect
+
+An individual incorrect answer
+
+Pattern
+
+Repeated, predictable incorrect representation
+
+Mechanism
+
+The internal process producing the pattern
+
+Motive
+
+The reason someone might want that outcome
+
+Their evidence supports a pattern and identifies where exclusion appears to occur. It does not establish the complete internal mechanism or demonstrate that anyone deliberately intended to erase independent scholarship.
+
+That qualification makes the argument more precise. The claim is not that someone necessarily programmed an explicit anti-independent-scholarship policy. It is that a system can produce a predictable exclusionary default through its design, without requiring an identifiable malicious intention.
+
+
+
+Alexanarch
+8. What the paper establishes, and what it does not
+I think it is important to distinguish the paper's empirical findings from its larger interpretation.
+
+Argument
+
+Evidentiary status
+
+Query wording can change whether provenance is returned
+
+Directly demonstrated in the captures
+
+Concepts can be denied and subsequently recovered
+
+Directly demonstrated
+
+Incorrect attribution can replace correct attribution
+
+Directly demonstrated
+
+Exclusion occurs at or before retrieval and ranking
+
+Supported by external search-result comparisons
+
+Independent creators bear disproportionate corrective labor
+
+Documented and theoretically developed
+
+Readers consequently visit fewer original sources
+
+Argued using click research; not directly measured in this study
+
+Commercial entities benefit from substitutions
+
+Proposed as a concern; not established as a measured outcome
+
+The behaviour reflects deliberate malicious intent
+
+Explicitly not claimed
+
+The limitations matter. The confirmatory experiment concerns one archive, one primary search surface, one day and a relatively small sample. The supplementary exploratory observations extend the investigation across additional days and include ChatGPT, but they are not all preregistered confirmatory observations.
+
+The authors are therefore making a strong case for a reproducible phenomenon, not claiming to have established its prevalence across every AI system or every independent knowledge producer.
+
+
+Alexanarch
++1
+Overall interpretation
+I read the paper as making three interconnected arguments.
+
+1. An epistemological argument: AI systems do not merely retrieve and summarize knowledge. Their decisions about what counts as a recognizable source help determine what readers encounter as knowledge.
+
+2. A political-economic argument: When independent work is excluded or reassigned to established entities, recognition and intellectual standing are redistributed. The party losing recognition also bears the burden of proving the loss.
+
+3. An institutional argument: The standards for establishing truth are unequal. The platform can issue authoritative assertions without extensive evidence, while the less powerful knowledge producer must undertake extensive documentation to contest them.
+
+The most consequential insight is that erasure does not have to look like deletion. A work can remain online, be retrievable, and even be quoted by an AI system, while its author and provenance disappear from the answer.
+
+That is what makes the paper's concept of engineered erasure distinctive: the system can preserve the information while erasing the relationship that tells us whose knowledge it is.
+
+A bibliographic qualification: I was able to read the full text of the authors' version 1.2 deposit, #1889, AXN:0F8B, which identifies itself as superseding #1887. I could not independently retrieve the specific identifier AXN:0FC7 / deposit #1895 you supplied. The analysis above is grounded in the accessible full text, not a verified reading of #1895. If #1895 is a subsequent revision, its differences may matter.
+
+The accessible text is here: Engineered Erasure — full text, Alexanarch.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

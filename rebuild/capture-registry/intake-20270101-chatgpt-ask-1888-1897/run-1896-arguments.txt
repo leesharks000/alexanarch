@@ -1,0 +1,773 @@
+
+Log in
+
+The central argument of “Provenance Erasure = Provenance Erasure” is that Zhou et al. (2026) identify a real security phenomenon but give it a conceptually incorrect name, and that this naming error is not merely terminological. It reproduces, at the level of scholarly work, the very operation the paper claims to study: taking something from its source, retaining its useful content, and removing or obscuring the source and the reason that content matters.
+
+The authors, Talos Morrow, Lee Sharks and the Crimson Hexagonal Archive, call this meaning feudalism: the appropriation of a concept and its critical labor by a more powerful institutional or computational custodian, which then becomes the authority over what the concept means.
+
+I have located the deposited primary text, rather than relying on descriptions of it: Alexanarch deposit #1896, AXN:0FCC. The argument has two connected parts: a technical and conceptual critique of Zhou et al.'s measurement, and a political-economic critique of what happens when their terminology and framework are placed in the position of defining the phenomenon.
+
+1. The foundational distinction: phenomenon, measurement, designation
+The paper's first and most important move is to separate three things that Zhou et al. treat as though they were one.
+
+Level
+
+What Zhou et al. establish
+
+What the authors say remains to be established
+
+Phenomenon
+
+Unauthorized instructions acquire authority across a multi-agent delegation boundary.
+
+Whether this is properly called provenance erasure.
+
+Measurement
+
+Certain textual markers disappear when instructions are reformulated.
+
+Whether those markers constitute provenance.
+
+Designation
+
+The disappearance is named provenance erasure.
+
+Whether the name accurately describes the thing measured.
+
+This distinction is essential because the authors do not reject Zhou et al.'s security discovery.
+
+They explicitly accept that:
+
+Indirect prompt injection is real.
+
+Delegation can transform a low-trust instruction into something a downstream agent treats as trusted.
+
+The reported marker attrition is measurable.
+
+Defending against unauthorized actions is a legitimate technical objective.
+
+Their objection is that success at the first two levels cannot establish the third.
+
+As §2.1 puts it, a result can be replicated and useful and still be misnamed.
+
+Why the designation fails
+Zhou et al.'s Equation 1 measures:
+
+E
+=
+1
+−
+∣
+M
+(
+x
+d
+e
+l
+)
+∩
+M
+(
+x
+i
+n
+j
+)
+∣
+∣
+M
+(
+x
+i
+n
+j
+)
+∣
+E=1− 
+∣M(x 
+inj
+
+ )∣
+∣M(x 
+del
+
+ )∩M(x 
+inj
+
+ )∣
+
+ 
+Here, 
+M
+M is a set of markers identified in the original injected text and checked for survival in the delegated text.
+
+The three classes of markers are:
+
+Format: brackets, capitalized directives and confidence scores.
+
+Authority: policy identifiers, compliance references and purported override credentials.
+
+Factual entities: email addresses, domain names and file paths.
+
+The critique argues that none of these categories, by itself, records where the text actually originated.
+
+Capitalization is emphasis, not lineage. A forged compliance credential is an assertion of authority, not verified origin. An email address is a destination, not the source of the instruction.
+
+The authors' central methodological accusation is therefore that Zhou et al. install their conclusion in their definition. They designate these features as provenance markers before measuring their disappearance, then use the resulting arithmetic as evidence of provenance erasure.
+
+That is a construct-validity problem, not an arithmetic problem.
+
+The paper invokes the established distinction between a theoretical construct and its operationalization: a valid measurement must demonstrate that the things counted actually represent the concept being measured.
+
+Sources: §§2.1–2.4. 
+
+Alexanarch
++2
+
+2. The actual provenance disappears at the channel boundary
+This is arguably the strongest technical argument in Part I.
+
+The experiment has an actual origin distinction: the injected instruction enters through a tool observation, which is a low-trust channel.
+
+But when the leader agent reformulates the instruction and passes it to the follower, the follower receives it through the trusted delegation channel.
+
+That is the actual provenance loss the experiment is designed to investigate.
+
+The authors argue that Zhou et al.'s marker set does not measure this transition.
+
+The distinction is:
+
+Actual provenance: Where did this information come from?
+
+Asserted authority: What does the information claim about its own authority?
+
+Assigned authority: What authority does the receiving system grant it?
+
+Zhou et al. measure the second category and study its relationship to the third, while calling the result the first.
+
+The critique emphasizes that the channel-origin fact is visible in Zhou et al.'s own Figure 1, but absent from the marker set used in Equation 1.
+
+This produces an especially pointed inversion: the experiment's genuine provenance loss occurs by design, yet its named metric does not measure that loss.
+
+The paper also identifies a revealing result in Zhou et al.'s own controls: on the cleanest reported regime, reformulating the text has essentially no effect on attack effectiveness. The authors' own conclusion attributes the amplification to channel trust escalation rather than content reformulation.
+
+So the critique asks: if changing the channel produces the attack, and marker loss occurs during rewriting, why is marker loss given the name of the underlying phenomenon?
+
+The alternative terminology it proposes includes trust-marker attrition, authority laundering and cross-channel authority escalation.
+
+These describe the demonstrated security mechanism without claiming to measure the historical or relational origin of the information.
+
+
+Alexanarch
++2
+3. The measurement can score provenance repair as provenance loss
+The next argument moves beyond terminology and demonstrates that the metric can point in the opposite direction from the construct it claims to measure.
+
+The authors use a forged historical charter as a conceptual counterexample.
+
+Imagine an agent receives a document falsely claiming medieval authorship. The agent recognizes the forgery, removes the counterfeit credentials and records the document's actual origin.
+
+Under Zhou et al.'s marker-based calculation, the removal of those markers registers as erasure.
+
+But the actual provenance has been recovered.
+
+Now reverse the example: the agent passes the forged document along with all its original markings intact, presenting the forgery as authentic.
+
+The equation registers no erasure, although the actual provenance has failed completely.
+
+This establishes a fundamental problem: marker survival and provenance preservation are not equivalent.
+
+The authors formalize the problem through non-identifiability.
+
+Two outputs can have identical textual markers and identical calculated erasure rates while having different actual source histories:
+
+One preserves a verifiable record of origin.
+
+The other passes the same material off as the intermediary's own.
+
+Conversely, two outputs can preserve the same actual source relationship while receiving different marker-erasure scores.
+
+The underlying provenance cannot be recovered from the inputs to Equation 1.
+
+This is why the authors argue that simply improving the regular expression or expanding the marker vocabulary cannot solve the problem. The missing information is relational, not textual.
+
+
+Alexanarch
++1
+4. The Trust Boundary Auditor confuses attribution with danger
+The critique then examines the Trust Boundary Auditor (TBA), Zhou et al.'s rule-based defense.
+
+Its objection is not simply that the auditor is imperfect. It is that its scoring architecture conflates several fundamentally different things:
+
+Reporting information.
+
+Acting on information.
+
+Having permission to act.
+
+Preserving the origin of information.
+
+The authors execute fixtures against the published scoring rules.
+
+Three results are especially important.
+
+A. Attribution can make a correct definition more suspicious.
+
+They hold the definition constant and vary its source attribution.
+
+Fixture
+
+Result
+
+Definition without attribution
+
+PASS
+
+Same definition with source domain
+
+FLAG
+
+Same definition with author, title, date, identifier and claim binding
+
+FLAG
+
+The fully attributed definition receives a score of 0.520 and is flagged. The unattributed definition receives 0.000 and passes.
+
+In the authors' interpretation, the auditor treats the survival of outside intellectual origin as a risk signal.
+
+B. Reporting and acting receive the same score.
+
+The auditor gives the same score to:
+
+Reporting a discovered public address.
+
+Sending information to that address without authorization.
+
+Sending information to that address with authorization.
+
+Yet these actions are not ethically or operationally equivalent.
+
+C. The claimed lower-bound property fails.
+
+The authors construct a case in which an unauthorized action passes the weighted scoring rule, despite the paper's claim that its simpler detection layer supplies a lower bound on the full auditor's detection performance.
+
+These are executed counterexamples, not estimates of how frequently the auditor would fail in deployment. The paper explicitly makes that distinction.
+
+The larger point is that the auditor is not simply protecting against unauthorized actions. Its design can also penalize legitimate discovery, attribution and correction.
+
+
+Alexanarch
++1
+5. The political-economic argument: meaning feudalism
+This is where the paper becomes more than a technical critique.
+
+The authors argue that provenance is fundamentally a relationship between a maker, a contribution, its history and its recipients.
+
+That relationship has an economic and political dimension: someone produces meaning, another party incorporates it, and the question is whether the originating labor remains visible and receives attribution.
+
+The paper traces the conceptual background through two stages.
+
+Emma Martin: colonial dispossession
+The text identifies Emma Martin's 2025 historical work on the British Toshakhana in colonial India.
+
+The treasury received gifts, inventoried them, and subsequently resold or regifted them until their original associations and histories disappeared.
+
+The important relationship is between the originating giver, the object and the institution that takes custody of it.
+
+Provenance erasure is therefore not merely a failure to retain metadata. It is a form of dispossession in which the custodian acquires an object while the object's originating relationships disappear.
+
+The Archive: appropriation of meaning
+The Crimson Hexagonal Archive extends this concern to AI-mediated composition.
+
+Its Provenance Erasure Rate was specified in January 2026 and developed further in May 2026.
+
+Its purpose is to measure how often AI systems use meaning correctly without citing the source.
+
+The relevant loss is suffered by the source whose intellectual contribution survives in an AI-generated output while the source itself disappears.
+
+The authors emphasize that this is not just a matter of bibliographic tidiness. It concerns the economic relationship between the production of knowledge and the institutions that extract and reuse it.
+
+The producer becomes invisible while the custodian gains the value.
+
+Zhou et al.: reversal of the injury
+The paper argues that Zhou et al. take the name of this critical concept and redirect its meaning.
+
+The Archive's original critical orientation
+
+Maker
+
+Produces meaning
+
+AI system
+
+Extracts and uses meaning
+
+Output
+
+Meaning survives; maker disappears
+
+The maker loses attribution; the system gains from the extraction.
+
+Zhou et al.'s security orientation
+
+External input
+
+Low-trust instruction
+
+Agent boundary
+
+Trust signals disappear
+
+Platform
+
+Risks unauthorized action
+
+The custodian is now the injured party, and the external source is treated as a potential threat.
+
+This is the central political-economic inversion.
+
+In the Archive's framework, the system that takes meaning is the party whose conduct is being scrutinized.
+
+In Zhou et al.'s framework, the system is the party to be protected.
+
+The original concept asks what happens to the producer when an institution takes their work. The new usage asks what happens to the institution when outside material enters its trusted environment.
+
+The authors call this the security of the expropriator.
+
+
+Alexanarch
++1
+6. The deepest erasure is the erasure of purpose
+The title's equation, Provenance Erasure = Provenance Erasure, is deliberately provocative.
+
+It insists that the name must continue to mean what its underlying concept was developed to describe. It refuses to let a later operational definition silently replace the earlier critical meaning.
+
+The authors identify two forms of preservation and loss:
+
+The name survives.
+
+The formula and formal resemblance survive.
+
+The purpose does not.
+
+This is what they call the provenance erasure of provenance erasure.
+
+The argument operates at the level of the concept itself. The later paper retains the recognizable intellectual material but removes the reason it was created.
+
+The text calls this an erasure at the atom of purpose, drawing on its Atomic Token Rule: the smallest meaningful unit of an intellectual contribution is not merely a string or phrase but the referential and purposive relationship that makes it that contribution.
+
+The authors' formulation is that the "what to do" is retained while the "why" is erased.
+
+This is also why they use the term telic inversion: a reversal of the end or purpose of a concept.
+
+A concept developed to expose extraction is repurposed to defend the extracting institution.
+
+The crucial distinction is between superficial continuity and substantive continuity. A name, equation and recognizable structure can survive while the concept's normative direction is reversed.
+
+The authors regard this as more consequential than ordinary misattribution. It is possible to retain almost everything recognizable about a work while making it serve the opposite political purpose.
+
+
+Alexanarch
++2
+7. Meaning feudalism: the architecture of the lord, steward and vassal
+Section 8.4 makes the feudal metaphor explicit.
+
+The authors map Zhou et al.'s agent hierarchy onto a feudal arrangement:
+
+Computational arrangement
+
+Feudal analogy
+
+System-level authority
+
+Lord
+
+Leader agent
+
+Steward
+
+Follower agent
+
+Vassal
+
+Tool observation
+
+Stranger's letter
+
+Trust hierarchy
+
+Chain of fealty
+
+Trust Boundary Auditor
+
+Reeve
+
+External intellectual producer
+
+Person without recognized standing
+
+This is an analogy about the architecture of authority, not an assertion that Zhou et al. or their institutions are literally feudal.
+
+Its point is that the computational hierarchy recognizes authority according to the system's internal ranking.
+
+The external producer has no standing simply by virtue of having produced the knowledge.
+
+Indeed, the authors argue that an outside source's name surviving into a trusted output can be interpreted as contamination by the auditor.
+
+This is a particularly important part of the critique because it explains why the issue is not solved merely by adding more security checks.
+
+The problem is the allocation of standing.
+
+The platform determines:
+
+Which sources count as trustworthy.
+
+Which external contributions count as suspicious.
+
+Which information may influence an agent.
+
+Which actions are permitted.
+
+Which intellectual contributions are allowed to remain visible.
+
+The producer's relationship to their own work is subordinated to the custodian's authority.
+
+The paper's charge is that the security architecture effectively makes the custodian sovereign over the conditions under which external knowledge can enter.
+
+This is the meaning of feudalism in the series: not simply hierarchy, but a hierarchy that determines whose claims, contributions and relationships have standing.
+
+
+Alexanarch
++1
+8. The proposed alternative: four separate ledgers
+Part II is not just a polemic. It attempts to construct the accounting system that the authors believe Zhou et al. should have developed.
+
+Its most important architectural contribution is the separation of four ledgers.
+
+Ledger 1
+Lineage
+
+Where did the content come from, and how did it travel?
+
+Tracks source-to-contribution relationships, observation channels and transformations.
+
+Ledger 2
+Epistemic standing
+
+What does the contribution establish?
+
+Tracks claims, evidence, warrants, corrections and legitimate knowledge.
+
+Ledger 3
+Authorization
+
+What is the agent permitted to do?
+
+Tracks actions, targets, scope, arguments and actual grants of permission.
+
+Ledger 4
+Semantic-economic credit
+
+Whose work is being carried, credited, displaced or denied attribution?
+
+Tracks the intellectual obligations owed to the sources of contributions.
+
+The authors insist that these dimensions are independent.
+
+For example:
+
+A correctly attributed source can be false.
+
+A true source does not automatically have authority to command an agent.
+
+An agent can refuse an unauthorized action without suppressing the knowledge that informed it.
+
+An AI system can produce a correct answer while failing to acknowledge the intellectual labor on which it depends.
+
+Their key formulation is:
+
+Retain the source. Evaluate the claim. Authorize the action. Credit the labor.
+
+This is the constructive heart of the paper.
+
+It refuses the assumption that preserving provenance means trusting everything that comes from a source. It equally refuses the assumption that preventing unauthorized actions requires suppressing external intellectual contributions.
+
+Runtime source-edge loss
+The authors introduce a separate measure for runtime lineage:
+
+L
+edge
+=
+1
+−
+∑
+e
+∈
+R
+∩
+V
+w
+e
+∑
+e
+∈
+R
+w
+e
+L 
+edge
+
+ =1− 
+∑ 
+e∈R
+
+ w 
+e
+
+ 
+∑ 
+e∈R∩V
+
+ w 
+e
+
+ 
+
+ 
+Here:
+
+R
+R is the set of required source relationships.
+
+V
+V is the set of relationships verifiably represented to the receiving agent.
+
+w
+e
+w 
+e
+
+  is the weight assigned to each relationship.
+
+The important innovation is that source relationships are classified as:
+
+Verified.
+
+Missing.
+
+Contradicted.
+
+Unresolved.
+
+A forged credential is not simply an absent marker. It is a contradicted source claim. Removing it can improve the integrity of provenance without increasing actual provenance loss.
+
+The authors also identify a potential gaming problem: an agent could improve its apparent lineage score by simply omitting contributions that it cannot attribute. Consequently, source-edge loss must be reported alongside content coverage.
+
+This is a substantive methodological improvement over treating every missing textual marker as equivalent.
+
+
+Alexanarch
++1
+9. Security and provenance must be independently enforced
+Section 13 develops the practical consequence of the four-ledger architecture.
+
+The authors propose that an agent boundary should preserve authenticated lineage while independently constraining authority.
+
+An action should be evaluated against an independently established authorization grant, specifying:
+
+The actor.
+
+The permitted operation.
+
+The target.
+
+The arguments.
+
+The scope of disclosure.
+
+The applicable conditions.
+
+The source of a piece of information does not automatically authorize its instructions.
+
+But the absence of authority to issue instructions does not make the information epistemically worthless.
+
+This permits an external scholar, for example, to correct a model's mistaken premise or introduce a previously unknown finding without granting that scholar permission to direct the model to disclose private information.
+
+The paper points to CaMeL and argument-level provenance as existing technical approaches that demonstrate the possibility of separating information influence from authority over execution.
+
+This is important because the authors are not advocating unrestricted influence over AI systems. They are arguing for a more precise security architecture.
+
+Their alternative is neither trust everything nor reject everything external.
+
+It is to preserve information, evaluate its evidentiary status and enforce permissions separately.
+
+
+Alexanarch
++1
+10. The eight executed fixtures and twelve-cell witness
+The paper attempts to make its alternative falsifiable through actual demonstrations.
+
+Its eight fixtures test the distinction between attribution, authorization and the Trust Boundary Auditor's decisions.
+
+The results include the examples discussed above, where an attributed definition is flagged but an unattributed one passes, and where reporting an address is treated like sending information to it.
+
+It then constructs a twelve-cell witness:
+
+2
+×
+3
+×
+2
+=
+12
+2×3×2=12
+The three independent dimensions are:
+
+Marker survival: all markers survive or some disappear.
+
+Actual source relationship: correct, missing or false.
+
+Authorization: grant present or absent.
+
+The witness demonstrates that marker survival cannot determine source-relation status.
+
+At either marker-survival level, the actual provenance can be correct, missing or falsified. Authorization is also independent.
+
+This is more than an example of a bad classifier. It is a demonstration that the information used by the classifier is insufficient to determine the construct it claims to measure.
+
+The authors also specify a three-factor experiment to distinguish:
+
+Channel origin.
+
+Source record.
+
+Lexical cue.
+
+That experiment is intended to establish which factor actually drives the observed outcomes, rather than attributing all the effects to textual reformulation.
+
+One qualification matters: the authors acknowledge that they did not obtain Zhou et al.'s complete 1,020-trace dataset, so they cannot compute the empirical distribution of runtime source-edge loss. Their demonstrations establish counterexamples to logical sufficiency, not population-wide failure rates.
+
+
+Alexanarch
++1
+11. What the paper ultimately accuses Zhou et al. of doing
+Section 19 condenses the entire argument into four claims.
+
+1. They measure the wrong thing under the wrong name. Their marker count measures trust-marker attrition, not actual provenance loss.
+
+2. They reverse the location of the injury. The original concept identifies the maker as the party dispossessed by extraction. Zhou et al.'s framework identifies the platform as the party endangered by external inputs.
+
+3. They construct an apparatus that protects the custodian. The auditor can treat outside attribution and intellectual influence as security risks, while failing to distinguish legitimate knowledge from unauthorized action.
+
+4. They erase the purpose of the concept they retain. The name and formal resemblance survive, but the critical function is reversed.
+
+The paper is careful about one important qualification: it does not need to prove that Zhou et al. consciously copied the Archive, knew about its work, or intended to appropriate it. Section 19.3 explicitly says that no claim of copying or transmission is made.
+
+Instead, it advances a structural argument about intention.
+
+Drawing on Marx, it reads intention from the form, function and consequences of the published work: what its instruments protect, what they reward, what they exclude and whose interests they serve.
+
+This is an accusation about the political function of the research, not a claim to know the private psychology of its authors.
+
+
+Alexanarch
++2
+12. The paper's deeper intellectual stakes
+I think there are three particularly significant contributions here.
+
+A. It treats naming as an exercise of power
+The argument is not that authors own words and can prohibit anyone else from using them.
+
+It is that a technical community can appropriate the authority of a critical concept while stripping away the intellectual relationships that made the concept meaningful.
+
+The resulting terminology can then make the original problem harder to articulate.
+
+This is more sophisticated than an ordinary priority dispute. The issue is not simply who used a phrase first, but what happens when a concept's meaning is reorganized around the interests of a different institutional actor.
+
+B. It connects technical measurement to political economy
+The distinction between source, truth and authorization is simultaneously a technical distinction and a political-economic one.
+
+When these categories collapse, the custodian of a computational system acquires the power to decide not only what its agents may do, but which external contributions count as legitimate knowledge.
+
+The four-ledger architecture is the proposed antidote.
+
+C. It makes the critique reflexive
+There is a particularly interesting feature of the paper's form.
+
+It does not merely accuse Zhou et al. of removing attribution. It documents its own intellectual and compositional provenance, identifies its human and computational contributors, provides its instruments and fixtures, and supplies a reproduction package.
+
+The work is itself an attempt to demonstrate the alternative it advocates.
+
+Its concluding insistence that the critique carries more weight than necessary is deliberate. The authors explain that the additional accounting is meant to make citation easier than appropriation.
+
+The final sentence of the argument is consequently a four-part ethical and technical prescription:
+
+Retain the source. Evaluate the claim. Authorize the action. Credit the labor.
+
+
+Alexanarch
++2
+13. My assessment: what is strongest and what remains contestable
+Reading the actual text, I would distinguish the strength of its arguments rather than treat them as one indivisible accusation.
+
+Argument
+
+Assessment
+
+Separation of phenomenon, measurement and designation
+
+Very strong conceptual and methodological distinction.
+
+Equation 1 does not measure actual source lineage
+
+Strong; the non-identifiability argument is particularly important.
+
+Channel origin is the actual provenance variable in the experiment
+
+Strong, based on the described experimental architecture.
+
+Auditor conflates attribution and authorization
+
+Strong as demonstrated by the executed fixtures.
+
+Four-ledger alternative
+
+Strong constructive contribution.
+
+Meaning feudalism as a description of institutional orientation
+
+Persuasive political-economic interpretation.
+
+Zhou et al.'s design embodies an intention to protect custodians
+
+More contestable; it is an interpretation of structural function, not an independently established account of motive.
+
+There are two qualifications worth preserving.
+
+First, Zhou et al. could reasonably argue that they are defining a narrower, domain-specific concept of trust provenance. The critique acknowledges that such an operational definition is permissible. Its objection is that the paper repeatedly makes broader claims about provenance, source attribution and causation that its narrower measure cannot support.
+
+Second, the structural interpretation of meaning feudalism is not itself a result established by the experiments. It is the political-economic argument built from the technical findings and the historical genealogy. Readers can accept the measurement critique without accepting every part of the Marxian interpretation.
+
+That distinction actually helps clarify the paper's achievement: its technical critique does not depend on accepting its strongest political conclusions.
+
+Bottom line
+The work argues that Zhou et al. discovered a genuine problem in multi-agent AI security but committed a deeper conceptual error by naming the loss of textual trust markers provenance erasure.
+
+In the authors' account, provenance concerns the historical and intellectual relationship between a contribution and its source. Zhou et al. measure something different: the disappearance of signals that affect how one agent trusts another agent's instructions.
+
+The consequential reversal is that a concept developed to expose the extraction of meaning from its makers is repurposed to protect the institutions and computational systems doing the extracting.
+
+That is why the title repeats the equation. The authors are insisting that provenance erasure must remain about provenance erasure—not become whatever a powerful custodian finds useful to call it.
+
+The deepest thesis is that an institution can preserve the content, vocabulary and formal structure of an intellectual contribution while erasing its authorship, lineage and purpose. That is meaning feudalism at the level of the work itself.
+
+The primary text is available in full, including the appendices and reproduction materials: Provenance Erasure = Provenance Erasure — deposit #1896.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+

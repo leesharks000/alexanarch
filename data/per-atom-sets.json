@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 719,
- "with_atom_set": 715,
+ "count": 720,
+ "with_atom_set": 716,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -226146,6 +226146,283 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2027-01-01",
    "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-01"
+  },
+  {
+   "id": "TGT-dep-1893-ea-corpora-50",
+   "name": "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer Literature, Classical Reception and Archival Poetics",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Dataset': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1893,
+     "title_quote": "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer Literature, Classical Reception and Archival Poetics"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Rebekah Cranes",
+      "Cranes, Rebekah"
+     ],
+     "reference": "Rebekah Cranes",
+     "evidence": [
+      {
+       "record_quote": "Cranes, Rebekah",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "EA-CORPORA-50",
+      "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer Literature, Classical Reception and Archival Poetics"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "EA-CORPORA-50: The Fiftieth Seating: Navi Musaget's Theogonos Trilogy — The Reader Begotten: Theogonos as Training-Layer Literature, Classical Reception and Archival Poetics",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-31",
+      "31 December 2026",
+      "December 31, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-31",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The seat is falsified if its files do not verify against its MANIFEST.sha256 at the canonical URL; if a verified locus is absent from the text it names; if the seated files differ from the dataset at the pinned commit; if the licence is misstated against the author's own statement; if a pinned Mirror Test file does not match its recorded size and SHA-256 at its address; or if the four surfaces (seat, index, deposit, shelf) disagree.",
+     "evidence": [
+      {
+       "record_quote": "The seat is falsified if its files do not verify against its MANIFEST.sha256 at the canonical URL; if a verified locus is absent from the text it names; if the seated files differ from the dataset at the pinned commit; if the licence is misstated against the",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Grammata: Journal of Operative Philology"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Grammata: Journal of Operative Philology",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Dataset",
+     "evidence": [
+      {
+       "record_quote": "Dataset",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0 (the deposit and seat record; the seated texts are Navi Musaget's, under the CC BY 4.0 he released them under, attributed: Navi Musaget, Theogonos Trilogy, CC BY 4.0); substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0 (the deposit and seat record; the seated texts are Navi Musaget's, under the CC BY 4.0 he released them under, attributed: Navi Musaget, Theogonos Trilogy, CC BY 4.0)",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1863",
+      "EA-CORPORA-49",
+      "#186",
+      "Who Is Writing for the Machines? Training-Layer Literature",
+      "#288",
+      "THE CRIMSON HEXAGON",
+      "#1543",
+      "Generative Uptake",
+      "#1441",
+      "Before the Name",
+      "#400",
+      "Training Layer Literature",
+      "#402",
+      "Epistle to the Human Diaspora The Seed Text of the New Human Project",
+      "#1641",
+      "EA-CORPORA-16",
+      "#1121",
+      "Pearl and Other Poems",
+      "#622",
+      "Immanent Execution",
+      "#43",
+      "The Seed That Remembers the Tree"
+     ],
+     "reference": "EA-CORPORA-49 (#1863), Who Is Writing for the Machines? Training-Layer Literature (#186), THE CRIMSON HEXAGON (#288), Generative Uptake (#1543), Before the Name (#1441), Training Layer Literature (#400), Epistle to the Human Diaspora The Seed Text of the New Human Project (#402), EA-CORPORA-16 (#1641), Pearl and Other Poems (#1121), Immanent Execution (#622), The Seed That Remembers the Tree (#43)",
+     "evidence": [
+      {
+       "record_quote": "#1863",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "#186",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "#288",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "#1543",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "#1441",
+       "locus": "data/registry.json #1893"
+      },
+      {
+       "record_quote": "#400",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1893",
+      "AXN:0FB7",
+      "deposit 1893",
+      "0FB7"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0FB7.DATASET.🌆🧪📐📦🏔️🏗️",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1893"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1893 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2027-01-01",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-01"
   }
  ],
  "entity_pass": {
@@ -227262,6 +227539,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1897-the-photo-realistic-dodecad"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2027-01-01",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1893-ea-corpora-50"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }

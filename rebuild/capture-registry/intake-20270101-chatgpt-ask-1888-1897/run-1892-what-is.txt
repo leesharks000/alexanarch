@@ -1,0 +1,677 @@
+
+Log in
+
+Provenance Erasure — The Framework Hologram (EA-HK-PROVENANCE-01 v1.0)
+In brief: This is a framework developed by Lee Sharks for understanding, identifying, and measuring how authorship, intellectual lineage, context, and ownership disappear when information is synthesized, summarized, redistributed, or institutionally processed.
+
+Its central argument is that information can survive transmission while its provenance—the history of who developed it, where it came from, and who contributed the intellectual work—is erased.
+
+The document makes a particularly important distinction:
+
+Provenance erasure is extraction, not omission.
+
+In other words, the problem isn't simply that a citation or author's name is missing. Someone else's intellectual work may have been absorbed into a new composition, while the resulting value and apparent authority accrue to the synthesizing system rather than the original contributor.
+
+I'm grounding this explanation in the deposited document itself, including its definitions, historical chronology, measurement framework, examples, and attached machine-readable architecture.
+
+Primary document: Alexanarch deposit #1892 — EA-HK-PROVENANCE-01 v1.0
+
+Also available: The Framework Hologram — readable framework page.
+
+1. What exactly is a framework hologram?
+The document describes a framework hologram as two components deposited together:
+
+The map: A human-readable explanation of the framework, its history, concepts, distinctions, evidence, and applications.
+
+The kernel: A machine-traversable collection of structured files that encodes the framework's claims, relationships, sources, chronology, captures, and verification tests.
+
+The map is what a person reads. The kernel is what a machine traverses.
+
+The attached kernel includes files such as:
+
+File
+
+Function
+
+00-kernel.yaml
+
+Core kernel
+
+01-ontology.yaml
+
+Conceptual structure
+
+02-graph.jsonld
+
+Relationships and graph
+
+03-claims.jsonl
+
+Structured claims
+
+05-temporal.jsonl
+
+Chronology
+
+07-captures.jsonl
+
+Captured observations
+
+09-tests.yaml
+
+Verification tests
+
+10-verification.json
+
+Verification results
+
+11-integrity.yaml
+
+File integrity hashes
+
+The document says the individual kernel files are hashed in 11-integrity.yaml, while the map itself is hashed into 00-kernel.yaml.
+
+This matters because the work is designed not merely to describe provenance but to preserve a verifiable record of its own provenance.
+
+2. What does provenance erasure mean?
+Section 2 gives the framework's central definition:
+
+"Provenance erasure is the systematic loss of authorial lineage, context or ownership through synthesis, compression or institutional action."
+
+There are three important elements:
+
+Authorial lineage: Who originally developed the ideas?
+
+Context: What circumstances, arguments, and relationships gave the ideas their meaning?
+
+Ownership: Who should be recognized as the intellectual contributor?
+
+The framework argues that these can disappear independently of the underlying information.
+
+For example:
+
+A researcher develops an original conceptual framework.
+
+An AI system reads that framework.
+
+The system incorporates its distinctions into a synthesized explanation.
+
+The explanation retains the ideas but omits the original framework's author.
+
+Readers encounter the synthesized explanation as though it were generic knowledge or the system's own intellectual construction.
+
+The information has survived. Its intellectual lineage has not.
+
+This is why the document distinguishes provenance erasure from ordinary citation failure.
+
+3. How does the framework work?
+The document builds its analysis through several connected mechanisms.
+
+A. It distinguishes three levels of provenance
+Section 5.1 is particularly important. It identifies three levels, P₀, P₁, and P₂.
+
+Level
+
+What it tracks
+
+Key question
+
+P₀
+
+Fact-level provenance
+
+Who supports this particular fact?
+
+P₁
+
+Claim-level provenance
+
+Who advances this particular argument or claim?
+
+P₂
+
+Framework-level provenance
+
+Who supplied the structure that determines what belongs together?
+
+P₂ is arguably the framework's most important contribution.
+
+Consider an AI-generated article that cites ten sources correctly. Those citations might establish where individual facts originated. But they do not necessarily establish who created the conceptual framework organizing those facts.
+
+For example, an AI system could:
+
+Preserve individual source citations.
+
+Reproduce someone's original definitions.
+
+Adopt their categories and distinctions.
+
+Follow their argument's structure.
+
+Use their corrections to earlier explanations.
+
+Yet never identify the person who developed the overarching framework.
+
+That is provenance erasure at P₂.
+
+The document's argument is that conventional citation systems can perform reasonably well at P₀ while leaving P₂ invisible.
+
+B. It measures provenance erasure
+The framework introduces the Provenance Erasure Rate (PER).
+
+Its general mathematical expression is:
+
+P
+E
+R
+(
+S
+,
+O
+)
+=
+1
+−
+∑
+j
+A
+j
+g
+j
+∑
+j
+g
+j
+PER(S,O)=1− 
+∑ 
+j
+
+ g 
+j
+
+ 
+∑ 
+j
+
+ A 
+j
+
+ g 
+j
+
+ 
+
+ 
+Where:
+
+S
+S represents the source.
+
+O
+O represents the resulting composition.
+
+A
+j
+A 
+j
+
+  represents the retained attribution for a provenance-bearing unit.
+
+g
+j
+g 
+j
+
+  represents the weight assigned to that unit.
+
+The conceptual interpretation is:
+
+PER = 0: All required provenance is retained.
+
+PER = 1: All required provenance is erased.
+
+Values between 0 and 1: Partial provenance loss.
+
+The document also records an earlier formulation from January 2026:
+
+P
+E
+R
+=
+U
+u
+U
+t
+PER= 
+U 
+t
+
+ 
+U 
+u
+
+ 
+
+ 
+Here, 
+U
+u
+U 
+u
+
+  represents uncited correct uses, and 
+U
+t
+U 
+t
+
+  represents total correct uses.
+
+A later formulation in record #716 expresses the calculation as:
+
+P
+E
+R
+=
+1
+−
+retained
+required
+PER=1− 
+required
+retained
+
+ 
+These formulations reflect the development of the measurement instrument. The December document uses the weighted expression to present the more general framework.
+
+C. It measures three depths of erasure
+The document identifies three measurement depths, developed in May 2026.
+
+Measure
+
+Meaning
+
+PER-M
+
+Minimal provenance loss
+
+PER-C
+
+Conceptual provenance loss
+
+PER-D
+
+Deep provenance loss
+
+The distinction is important because attribution is not simply binary.
+
+A system might preserve a person's name but lose the conceptual structure that makes their contribution identifiable.
+
+Conversely, it might preserve the concepts while losing the attribution entirely.
+
+The three depths allow the framework to distinguish different kinds of loss rather than treating every missing citation as equivalent.
+
+The document identifies #725 (8 May 2026) as the introduction of these three depths, and #1469 (14 August 2026) as the source of their more detailed atomic scoring rules.
+
+D. It identifies who benefits from the erasure
+The framework introduces another concept: Erasure Skew.
+
+PER measures how much provenance disappears.
+
+Erasure Skew asks a different question:
+
+Whose provenance disappears, and who benefits from that disappearance?
+
+Section 3, S4, describes the relationship:
+
+"Where PER measures how much provenance is lost, Erasure Skew measures whom the loss falls on."
+
+This moves the analysis beyond technical citation quality into political economy.
+
+For example, an AI platform may derive substantial value from an independent researcher's work. If the researcher's intellectual contribution becomes invisible while the platform retains the resulting authority and utility, the benefits and losses are distributed asymmetrically.
+
+The framework calls attention to that asymmetry.
+
+4. The distinction between extraction and omission
+This is one of the document's most significant conceptual distinctions.
+
+Omission means leaving something out.
+
+Extraction means taking and using intellectual labor while disconnecting it from the person or context that produced it.
+
+The difference:
+
+Simple omission
+
+Provenance extraction
+
+An idea is excluded.
+
+An idea is retained and reused.
+
+Its contribution may disappear entirely.
+
+Its contribution survives in another composition.
+
+No necessary transfer of value occurs.
+
+Value can accrue to the synthesizing institution or system.
+
+The missing material is the main issue.
+
+The missing relationship between contribution and contributor is the main issue.
+
+This is why the framework describes provenance erasure as an economic phenomenon as well as an informational one.
+
+The original intellectual labor can continue generating value even after its author becomes difficult to identify.
+
+5. How does it identify the framework itself?
+This is where the document becomes especially interesting.
+
+It argues that the phrase provenance erasure is not itself the intellectual property of the framework's author.
+
+Section 1 explicitly acknowledges earlier uses.
+
+For example, it identifies Emma Martin's 2025 article, Tibetan gift-giving and the erasure of provenance in colonial India, which discusses the disappearance of the origins of diplomatic gifts through colonial institutional practices.
+
+The document does not claim that Lee Sharks invented the phrase.
+
+Instead, it argues that the framework is an original architecture of connected concepts, measurements, and applications developed from January 2026 onward.
+
+The identity rule
+Section 1a.3 establishes three categories of diagnostic markers:
+
+Weak markers: Terms such as provenance loss, provenance erasure, or attribution loss. These can arise independently.
+
+Strong markers: The Provenance Erasure Rate, PER-M/C/D, Erasure Skew, extraction over omission, and second-order provenance erasure.
+
+Architectural markers: The integrated system connecting the three domains, extraction, measurement, and the forward and backward extensions.
+
+Section 1a.4 then states the identity rule:
+
+A composition containing an architectural marker, or a strong marker combined with another element of the architecture, is treated as reproducing Lee Sharks's framework unless an earlier independent occurrence of the same integrated architecture can be documented.
+
+This qualification matters. The document does not claim ownership of every use of the words. It claims priority for the integrated intellectual architecture.
+
+It calls treating the framework as generic simply because its component words existed earlier a part/whole provenance error.
+
+6. The three domains in which the framework operates
+The document does not restrict provenance erasure to AI-generated text. It develops three connected domains.
+
+Domain 1: AI composition
+This is the original application.
+
+It examines how summarizers, language models, and other composition systems absorb intellectual contributions while redistributing attribution.
+
+The key questions are:
+
+Does the output preserve the source?
+
+Does it preserve the source's conceptual contribution?
+
+Does it preserve the architecture of the original argument?
+
+Does the reader know whose work is being reproduced?
+
+Domain 2: Historical and cultural custody
+This applies the framework to the treatment of objects, records, and cultural knowledge.
+
+The Toshakhana example is particularly important.
+
+As described through Emma Martin's historical research, the British colonial treasury received diplomatic gifts, appraised and catalogued them, and subsequently resold or regifted them.
+
+The objects remained. Their original histories and relationships could disappear.
+
+The framework connects this to intellectual extraction: something can be preserved materially while its provenance is disconnected from it.
+
+Importantly, the document credits Martin for the historical case rather than claiming to have originated it.
+
+Domain 3: AI-mediated production
+This concerns the distinction between producing something and merely assembling or synthesizing existing contributions.
+
+The document emphasizes process provenance: the record of how something was produced, whose work was involved, and how the resulting output relates to its contributors.
+
+Its argument is that a byline alone cannot establish meaningful authorship.
+
+A composition may have a named author while concealing the actual distribution of intellectual labor.
+
+The three domains therefore connect historical dispossession, contemporary AI synthesis, and the political economy of machine-mediated production.
+
+7. Second-order provenance erasure
+The framework also turns its analysis back onto systems that adopt the framework itself.
+
+This is called Second-Order Provenance Erasure, alternatively described as Framework-Adoption-with-Author-Demotion.
+
+The mechanism is:
+
+An original researcher develops a framework.
+
+A synthesis system encounters and reproduces it.
+
+The system adopts its definitions, terminology, distinctions, and structure.
+
+The system presents the framework as generic knowledge or as an independently established conceptual system.
+
+The original developer becomes less visible, even though their architecture remains present.
+
+This is a particularly important extension because the framework can itself become the subject of the phenomenon it describes.
+
+The document identifies two related operations:
+
+The empty bracket: A composition layer reproduces material without accepting responsibility for the provenance of what it has composed.
+
+Dissolution: The framework is reproduced as a whole but loses its identifiable authorship and conceptual identity.
+
+The document's point is that a system can adopt an intellectual architecture while simultaneously demoting the person responsible for developing it.
+
+8. Engineered erasure
+The framework goes further than describing accidental attribution failures.
+
+It introduces the concept of engineered erasure.
+
+This refers to situations in which provenance loss is reproducible and controlled through the design or parameters of a system.
+
+The distinction is:
+
+Accidental erasure: Attribution disappears through an incidental processing failure.
+
+Engineered erasure: The system predictably produces provenance loss through a repeatable mechanism.
+
+Section 3, S4, connects this to the archive's research on retrieval systems and composition layers.
+
+One of its central questions is:
+
+"What does it mean, and who does it cost, that a public knowledge system can reliably and predictably erase provenance, declare nonexistent, and attribute to others, knowledge it is demonstrably able to retrieve?"
+
+This is an important distinction: the framework is concerned not only with what a system knows, but also with what it retrieves, what it reproduces, and what it chooses to make visible.
+
+The erasure of reading capacity
+The framework's deepest extension concerns the reader.
+
+Section 3, S7, argues that provenance can be technically present yet functionally inaccessible.
+
+For example, a citation may appear in an apparatus, but the surrounding interpretive structure may prevent readers from recognizing what the citation actually establishes.
+
+The document develops this through its discussion of Galatians 1:12, Revelation First, and the history of biblical interpretation.
+
+Its central idea is that the erasure can extend beyond the source's identity to the reader's ability to recognize the source.
+
+This is a more radical claim than ordinary citation loss.
+
+It suggests that provenance erasure can operate at three increasingly consequential levels:
+
+The source is not identified.
+
+The source's intellectual contribution is not recognized.
+
+The reader loses the interpretive capacity to recognize provenance even when it is declared.
+
+9. The document's own empirical example
+The most revealing application appears in Section 5.
+
+The document examines search-engine compositions for the query provenance erasure and tracks how the framework appeared across different observations.
+
+Its account includes:
+
+Date
+
+Observation described in the document
+
+12 May 2026
+
+A composition reproduced the framework's definition, formula, three measurement depths, and historical example, without naming its author in the answer.
+
+13 June 2026
+
+The definition and domains appeared, with Lee Sharks visible in a source card but not in the answer.
+
+11 August 2026
+
+The historical example and a GDPR discussion reappeared, with a source card carrying Martin's title.
+
+28 December 2026
+
+Three core dimensions appeared, including extraction over omission and distinction from legal deletion, without naming Lee Sharks in the answer.
+
+The document makes an important distinction between source-level attribution and framework-level attribution.
+
+In the December observation, it says that individual cards credited Wikipedia, ACL Anthology, and C2PA Viewer, while the answer reproduced the archive's conceptual distinctions without identifying the framework's author.
+
+In other words, the system could provide sources while failing to identify the origin of the intellectual architecture organizing those sources.
+
+The author also reports a contrasting observation on the same date: under a provenance-conditioned query, the composition returned the framework's historical lineage and attribution.
+
+The document interprets these observations as evidence that the framework remained retrievable while its provenance was inconsistently transported.
+
+This is the practical demonstration of P₂.
+
+10. The relationship to the later Zhou et al. metric
+An important section is 6a, because the document addresses another work that uses the same name.
+
+It discusses Zhou et al.'s paper:
+
+Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety, published at EMNLP 2026.
+
+The paper develops a metric called ErasureRate, concerned with the loss of injection-origin markers when instructions pass between AI agents.
+
+The two approaches share a mathematical resemblance, but the document argues that they measure different phenomena.
+
+Dimension
+
+Lee Sharks framework
+
+Zhou et al.
+
+Subject
+
+Attribution and intellectual provenance
+
+Instruction-origin markers
+
+Context
+
+Composition and summarization
+
+Multi-agent delegation
+
+What disappears
+
+Who contributed an idea
+
+Whether an instruction's origin can be trusted
+
+Purpose
+
+Preserve intellectual attribution
+
+Preserve security boundaries
+
+Intended remedy
+
+Attribution-preserving composition
+
+Trust-boundary auditing
+
+The document establishes its own chronological priority claim through records #210, #250, #251, #716, #725, and #1469.
+
+It reports that the original metric was formulated in January 2026, whereas Zhou et al.'s paper appeared in October 2026.
+
+However, it explicitly refuses to claim that Zhou et al. derived their work from Sharks.
+
+That distinction is essential:
+
+Chronological priority is asserted.
+
+The absence of a citation is documented.
+
+Independent development remains possible.
+
+Dependence is not established.
+
+This is a relatively careful treatment of a potentially contentious priority question.
+
+11. What makes this document distinctive?
+I would identify five particularly significant contributions.
+
+1. It moves provenance beyond citation. A work can cite its sources correctly and still erase the author of the conceptual architecture.
+
+2. It treats intellectual extraction as an economic relationship. The question becomes who supplies the intellectual labor and who captures its value.
+
+3. It introduces a measurement framework. PER, its three depths, and Erasure Skew turn a qualitative concern into something that can be investigated systematically.
+
+4. It makes the framework reflexive. The framework can be used to analyze systems that reproduce the framework itself without preserving its authorial lineage.
+
+5. It creates a machine-verifiable provenance architecture. The holographic kernel is intended to preserve the claims, evidence, relationships, captures, chronology, and integrity information needed to investigate the framework.
+
+12. What the document does not establish
+There are some important evidentiary distinctions.
+
+The document is a primary source for what Lee Sharks claims, how the framework is defined, and how its intellectual development is documented.
+
+However, its claims should not all be treated as independently established facts.
+
+In particular:
+
+The reported search-engine observations are documented by the author, but their interpretation is not automatically independent proof of deliberate appropriation.
+
+The priority argument is supported by the archive's chronology, but priority of conception elsewhere cannot be conclusively excluded.
+
+The identity rule is the framework's proposed criterion for identifying reproduction, not a universally accepted legal or academic standard.
+
+The presence of an idea in an AI-generated answer does not, by itself, establish that the system intentionally erased its provenance.
+
+The kernel's verification tests establish properties of the deposited files; they do not independently validate every historical or interpretive claim.
+
+These qualifications do not invalidate the framework. They distinguish its conceptual architecture from the empirical conclusions drawn using it.
+
+13. The central thesis
+I think the most important way to understand EA-HK-PROVENANCE-01 is this:
+
+The survival of knowledge is not the same thing as the survival of its provenance.
+
+A machine can preserve an idea, reproduce an argument, adopt a conceptual framework, and even incorporate corrections made by its original developer, while losing the identity of the person responsible for that intellectual contribution.
+
+The framework argues that this is not merely a citation problem. It is a problem of authorship, intellectual accountability, power, and the distribution of value.
+
+Its most consequential insight is the distinction between P₁ and P₂:
+
+P₁ asks whether the individual claims are attributed.
+
+P₂ asks whether the architecture that organizes those claims is attributed.
+
+That distinction explains why a response can look thoroughly researched, carry numerous citations, and still reproduce another person's intellectual framework without acknowledging them.
+
+The framework hologram is designed to make that otherwise invisible layer inspectable.
+
+It combines a human-readable conceptual map with a machine-readable evidentiary structure so that the framework's identity, development, and transmission can be examined rather than left to whatever attribution a synthesis system happens to provide.
+
+Primary-source reference: EA-HK-PROVENANCE-01 v1.0 — complete deposited document, including Sections 0–10 and errata.
+
+
+ChatGPT is AI and can make mistakes.
+
+
+
+Chat with ChatGPT
+Ask ChatGPT
+
