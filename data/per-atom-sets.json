@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 717,
- "with_atom_set": 713,
+ "count": 718,
+ "with_atom_set": 714,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -225598,6 +225598,294 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2026-12-31",
    "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-31"
+  },
+  {
+   "id": "TGT-dep-1896-provenance-erasure-provenance-erasure",
+   "name": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Article; critical response and accounting with executed fixtures and reproduction package': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1896,
+     "title_quote": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Lee Sharks & the Crimson Hexagonal Archive Talos Morrow",
+      "Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive"
+     ],
+     "reference": "Lee Sharks & the Crimson Hexagonal Archive Talos Morrow",
+     "evidence": [
+      {
+       "record_quote": "Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Provenance Erasure = Provenance Erasure",
+      "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05)",
+      "EA-SEM-FEUDALISM-05"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done in the First Place (EA-SEM-FEUDALISM-05)",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2026-12-31",
+      "31 December 2026",
+      "December 31, 2026"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2026-12-31",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The critique of the designation fails if Equation 1 or any reported table is shown to measure a source relation (an origin or attribution edge) rather than marker presence. The auditor findings fail if the printed rules, run as printed on the stated inputs, do not give the decisions of §§5.4–5.6 and §15 (the attached code reproduces them). The non-identifiability finding fails if marker attrition is shown to determine source-edge status across the twelve cells of §16.",
+     "evidence": [
+      {
+       "record_quote": "The critique of the designation fails if Equation 1 or any reported table is shown to measure a source relation (an origin or attribution edge) rather than marker presence.",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Transactions of the Semantic Economy Institute (Trans. SEI)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Transactions of the Semantic Economy Institute (Trans. SEI)",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Article; critical response and accounting with executed fixtures and reproduction package",
+     "evidence": [
+      {
+       "record_quote": "Article; critical response and accounting with executed fixtures and reproduction package",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: Human–machine collaborative.",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "Human–machine collaborative.",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#87",
+      "The Constitution of the Semantic Economy",
+      "#157",
+      "Erasure Skew",
+      "#194",
+      "Adversarial by Origin How the Classification of External Influence on Machine Meaning Becomes Law Without Becoming Jurisprudence",
+      "#250",
+      "Semantic Economy",
+      "#643",
+      "MEANING FEUDALISM A Semantic Economic Analysis of \"AI Agent Traps\"",
+      "#716",
+      "Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs",
+      "#729",
+      "Provenance Is What Authorship Must Endure",
+      "#789",
+      "Provenance Erasure Rate Under the Atomic Token Rule",
+      "#791",
+      "Meaning Feudalism at the Guidance Layer",
+      "#1469",
+      "The Three Dimensions of Provenance Erasure",
+      "#1714",
+      "Meaning Feudalism at the Discovery Layer",
+      "#1849",
+      "The Country Club at the Retrieval Gate",
+      "#1878",
+      "Provenance Erasure Rate",
+      "#1892",
+      "Provenance Erasure",
+      "#1818",
+      "Inscriptions That Survive the Tokenizer",
+      "#755",
+      "SPXI Protocol v0.2"
+     ],
+     "reference": "The Constitution of the Semantic Economy (#87), Erasure Skew (#157), Adversarial by Origin How the Classification of External Influence on Machine Meaning Becomes Law Without Becoming Jurisprudence (#194), Semantic Economy (#250), MEANING FEUDALISM A Semantic Economic Analysis of \"AI Agent Traps\" (#643), Provenance Erasure Rate A Compression-Survival Metric for Attribution Loss in AI-Composed Search Outputs (#716), Provenance Is What Authorship Must Endure (#729), Provenance Erasure Rate Under the Atomic Token Rule (#789), Meaning Feudalism at the Guidance Layer (#791), The Three Dimensions of Provenance Erasure (#1469), Meaning Feudalism at the Discovery Layer (#1714), The Country Club at the Retrieval Gate (#1849), Provenance Erasure Rate (#1878), Provenance Erasure (#1892), Inscriptions That Survive the Tokenizer (#1818), SPXI Protocol v0.2 (#755)",
+     "evidence": [
+      {
+       "record_quote": "#87",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "#157",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "#194",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "#250",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "#643",
+       "locus": "data/registry.json #1896"
+      },
+      {
+       "record_quote": "#716",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1896",
+      "AXN:0FCC",
+      "deposit 1896",
+      "0FCC"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:0FCC.GOVERNANCE.🪞🎇🌻🎵👈↗️",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1896"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1896 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2026-12-31",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2026-12-31"
   }
  ],
  "entity_pass": {
@@ -226698,6 +226986,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1895-engineered-erasure"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2026-12-31",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1896-provenance-erasure-provenance-erasure"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
