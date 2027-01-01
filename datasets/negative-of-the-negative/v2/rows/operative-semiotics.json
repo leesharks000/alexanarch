@@ -1518,8 +1518,10 @@
      "sha256_of": "the registry's transcript string (data/EA-WG-CAPTURES-01.json, entries[slug=operative-semiotics-aio-20260823].observations[slug=operative-semiotics-aio-20261225].transcript), UTF-8, saved byte-identical as T1",
      "raw_paste": {
       "path": "datasets/negative-of-the-negative/v2/intake/operative-semiotics-20261231/T1-raw-operative-semiotics-aio-20261225.txt",
-      "sha256": "451dba7f1964dc44d6601336e2aa884f08d8eceff02c98bbbeb2e02cd04faf2e",
-      "copied_from": "rebuild/capture-registry/intake-20261225-aio-circuit-midst-lee-sharks/run-operative-semiotics.txt"
+      "sha256": "efc32cf2256b1f8fe18f1717d3176f2d377ff152fec5d66725e257f4aa9f4fdc",
+      "copied_from": "rebuild/capture-registry/intake-20261225-aio-circuit-midst-lee-sharks/run-operative-semiotics.txt",
+      "sha256_before_location_removal": "451dba7f1964dc44d6601336e2aa884f08d8eceff02c98bbbeb2e02cd04faf2e",
+      "note": "location lines removed at intake (standing rule: location lines in pasted captures are removed at intake), 2027-01-01; before removal the copy was byte-identical to its source"
      },
      "ranked_results": {
       "path": "datasets/negative-of-the-negative/v2/intake/operative-semiotics-20261231/O-ranked-results-20261225.txt",
@@ -6164,5 +6166,13 @@
   "§3.4 reading coverage at scale: 1,443 D sentences in 310 deposits read at sentence level by deposit; whether a coinage with hundreds of attestations needs a declared sampling rule for admission by reading (cf. §10.11)",
   "§3.1 (v0.11): whether the registry's cite_list, where it records ordinary results as cards, should be re-read at intake before a row types them (here B_O, by the raw paste)",
   "§3.9: the control arm A′ and A_naive not run (§10.9)"
+ ],
+ "revisions": [
+  {
+   "on": "2027-01-01",
+   "by": "hand, in session",
+   "what": "the raw paste of T1 had the operator's location lines removed (standing rule: location lines in pasted captures are removed at intake); its recorded hash updated and the prior hash kept beside it. No claim, card or reading changed.",
+   "prior": "history/operative-semiotics/2027-01-01-b609a4f19bd0/"
+  }
  ]
 }

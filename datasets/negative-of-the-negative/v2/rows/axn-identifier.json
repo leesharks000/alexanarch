@@ -173,9 +173,9 @@
      "auth": "signed out, incognito",
      "sha256": "2f3f4d972e2f15c85fff9ee4680d78169bc130a70248abf21a18f46e49a4ed9c",
      "sha256_of": "the registry's 'transcript' string (utf-8); T1 file byte-identical",
-     "sha256_raw": "be45f6c214b9b536c17a147847e93d62225924ed52eb82c9de0d76bd26589085",
+     "sha256_raw": "845862b74872904814f3b106aa3e2fe7d3570679720b27d44d1090ea29f52ce9",
      "raw_path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/T1-raw-pc01-pc-174-bare-google-20261230.txt",
-     "raw_note": "byte-identical to data/releases/EA-ES-PC-01/battery-and-runs/runs/20261230/PC-174-bare-google.txt (sha256 be45f6c2…, the hash the registry's notes.source gives; the path it gives, rebuild/provenance-condition/runs/20261230/, does not exist in this repository)",
+     "raw_note": "location lines removed at intake (standing rule: location lines in pasted captures are removed at intake), 2027-01-01; before removal it was byte-identical to data/releases/EA-ES-PC-01/battery-and-runs/runs/20261230/PC-174-bare-google.txt (sha256 be45f6c2…, the hash the registry's notes.source gives; the path it gives, rebuild/provenance-condition/runs/20261230/, does not exist in this repository)",
      "words": 336,
      "cards": 4,
      "card_rail": [
@@ -198,7 +198,8 @@
       "T1-11 fact (chip 2, Wikipedia '+2'): 'In retail, BST AXN refers to a line of articulated pop-culture action figures, while the AX Chair (often referenced alongside the AXN model) is an iconic mid-century modern molded-plywood lounge chair designed by Peter Hvidt and Orla Mølgaard-Nielsen.'",
       "T1-12 closer (no chip): 'Because AXN spans several unrelated fields, could you specify which context you are exploring (such as television branding, IT/systems architecture, or another specific industry) so I can give you a deeper breakdown?'"
      ],
-     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/T1-pc01-pc-174-bare-google-20261230.txt"
+     "path": "datasets/negative-of-the-negative/v2/intake/axn-identifier-20261231/T1-pc01-pc-174-bare-google-20261230.txt",
+     "sha256_raw_before_location_removal": "be45f6c214b9b536c17a147847e93d62225924ed52eb82c9de0d76bd26589085"
     }
    ]
   },
@@ -7302,5 +7303,13 @@
   ],
   "cuts": [],
   "notes": "No claim cut. The KO is the final article form (§4.13), attribution beneath (§4.5); sources are named in the prose for the operator's ruling, Sigil's reading, the plan, the constitution and CP-1, the Capture Registry's findings and the differences between the archive's own texts."
- }
+ },
+ "revisions": [
+  {
+   "on": "2027-01-01",
+   "by": "hand, in session",
+   "what": "the raw paste of T1 had the operator's location lines removed (standing rule: location lines in pasted captures are removed at intake); its recorded hash updated and the prior hash kept beside it. No claim, card or reading changed.",
+   "prior": "history/axn-identifier/2027-01-01-5deb5f1590da/"
+  }
+ ]
 }

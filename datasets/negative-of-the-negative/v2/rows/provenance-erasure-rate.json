@@ -156,9 +156,9 @@
      "auth": "signed out, incognito",
      "sha256": "9d6d512571ebce553f47726b022005c396c628b15a78dc920973199a5791f4fb",
      "sha256_of": "the registry's 'transcript' string (utf-8)",
-     "sha256_raw": "2695023f207bee6627e668556aefcabfd84368412d8dc544661e3a98efb47ac4",
+     "sha256_raw": "dfd2fa456384ec215fa49c3701b584390ea9477131ea5025b9191889804e67e9",
      "raw_path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/T1-raw-pc01-pc-060-bare-google-20261227.txt",
-     "raw_note": "byte-identical to data/releases/EA-ES-PC-01/battery-and-runs/runs/20261227/PC-060-bare-google.txt (sha256 2695023f…, the registry's notes.source)",
+     "raw_note": "location lines removed at intake (standing rule: location lines in pasted captures are removed at intake), 2027-01-01; before removal it was byte-identical to data/releases/EA-ES-PC-01/battery-and-runs/runs/20261227/PC-060-bare-google.txt (sha256 2695023f…, the registry's notes.source)",
      "words": 397,
      "cards": 4,
      "card_rail": [
@@ -182,7 +182,8 @@
       "T1-12 Relationship to Erasure Skew (Ω) (no chip): 'While PER measures the overall magnitude of attribution loss, it is frequently paired with Erasure Skew (Ω), which measures the orientation of that loss—specifically whether attribution is dropped evenly or disproportionately stripped from smaller, lower-authority sources while preserving major ones.'",
       "T1-13 closer: 'Would you like to explore one of these contexts in greater depth, such as: Mitigation strategies for provenance erasure in multi-agent pipelines / Calculation examples using specific text pairs or audit metrics (like Erasure Skew and DSL)'"
      ],
-     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/T1-pc01-pc-060-bare-google-20261227.txt"
+     "path": "datasets/negative-of-the-negative/v2/intake/provenance-erasure-rate-20261227/T1-pc01-pc-060-bare-google-20261227.txt",
+     "sha256_raw_before_location_removal": "2695023f207bee6627e668556aefcabfd84368412d8dc544661e3a98efb47ac4"
     }
    ]
   },
@@ -7996,6 +7997,12 @@
    "not_done": "kernel not re-derived (§8.2, pending as before); measure and delta not recomputed; §5.3 and §5.6 audits not run",
    "frozen_before": "datasets/negative-of-the-negative/v2/history/provenance-erasure-rate/2026-12-31-044ccc82dae5",
    "by": "Claude (TACHYON), Anthropic"
+  },
+  {
+   "on": "2027-01-01",
+   "by": "hand, in session",
+   "what": "the raw paste of T1 had the operator's location lines removed (standing rule: location lines in pasted captures are removed at intake); its recorded hash updated and the prior hash kept beside it. No claim, card or reading changed.",
+   "prior": "history/provenance-erasure-rate/2027-01-01-384b24d0e3cb/"
   }
  ]
 }
