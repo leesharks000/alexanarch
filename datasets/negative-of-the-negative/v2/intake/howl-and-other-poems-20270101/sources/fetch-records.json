@@ -8,24 +8,29 @@
   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
   "curl_err": null,
   "files": {
-   "B3.raw.html": "bb741188e9e86a36b9ed0ce09d14ee8d64e7920c006a9caf8c63f975616132f5",
-   "B3.txt": "623b9170eac3093530d2ba08f5bbe06787ff84bd74cf845c31f6fe96fdad0529"
+   "B3.raw.html": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
+   "B3.txt": "c74639f616694b684887fefe48df58c1e5da460fb167aa8b25d6b5999b80ba1e"
   },
   "kind": "one request with the brief's agent string, no retry by another route",
   "bytes": 125940,
   "raw_sha256": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
   "text_bytes": 14922,
-  "place_names_removed": {
-   "B3.raw.html": {
-    "replacements": 5,
-    "sha256_as_fetched": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+  "place_names_restored": {
+   "restored": "2027-01-01",
+   "was": {
+    "B3.raw.html": {
+     "replacements": 5,
+     "sha256_as_fetched": "b4687491707cd513f248e934c1773b6d59a4510278ffa2d76e49bbab5183fd3d",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    },
+    "B3.txt": {
+     "replacements": 1,
+     "sha256_as_fetched": "c74639f616694b684887fefe48df58c1e5da460fb167aa8b25d6b5999b80ba1e",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    }
    },
-   "B3.txt": {
-    "replacements": 1,
-    "sha256_as_fetched": "c74639f616694b684887fefe48df58c1e5da460fb167aa8b25d6b5999b80ba1e",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
-   }
+   "how": "each [place name removed] marker refilled from a refetch of the same URL (the Wikipedia raw wikitext on 2027-01-01, the rendered page aligned by context); the restored bytes match the as-fetched sha256 recorded at redaction, so the file is the response as first fetched",
+   "ruling": "operator, 2027-01-01 18:38 EST, 'lets tie up those loose ends', on the session's stated plan: ordinary citation places in the field's sources are restored word for word; they are not location personalization (the publisher's place in a citation)"
   }
  },
  "B3-raw": {
@@ -37,24 +42,29 @@
   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
   "curl_err": null,
   "files": {
-   "B3-raw.raw.html": "b1cfc47b28e34621114683a240c116e656e910ce274f008b1f5d7b228562b6c4",
-   "B3-raw.txt": "3d6a75b7a6186def10d5b6c2beadae175e5d42d4e44b285bc43095d6e657f78e"
+   "B3-raw.raw.html": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
+   "B3-raw.txt": "81fc63edfb9f25cb34fd9d745f7fe1bba3055bd1070e4889b44bab094f8f250e"
   },
   "kind": "one request with the brief's agent string, no retry by another route",
   "bytes": 12958,
   "raw_sha256": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
   "text_bytes": 12903,
-  "place_names_removed": {
-   "B3-raw.raw.html": {
-    "replacements": 1,
-    "sha256_as_fetched": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+  "place_names_restored": {
+   "restored": "2027-01-01",
+   "was": {
+    "B3-raw.raw.html": {
+     "replacements": 1,
+     "sha256_as_fetched": "6e98628d21985432aa196754299fa8d2bd953a80533f1fe39231cd130736929b",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    },
+    "B3-raw.txt": {
+     "replacements": 1,
+     "sha256_as_fetched": "81fc63edfb9f25cb34fd9d745f7fe1bba3055bd1070e4889b44bab094f8f250e",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    }
    },
-   "B3-raw.txt": {
-    "replacements": 1,
-    "sha256_as_fetched": "81fc63edfb9f25cb34fd9d745f7fe1bba3055bd1070e4889b44bab094f8f250e",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
-   }
+   "how": "each [place name removed] marker refilled from a refetch of the same URL (the Wikipedia raw wikitext on 2027-01-01, the rendered page aligned by context); the restored bytes match the as-fetched sha256 recorded at redaction, so the file is the response as first fetched",
+   "ruling": "operator, 2027-01-01 18:38 EST, 'lets tie up those loose ends', on the session's stated plan: ordinary citation places in the field's sources are restored word for word; they are not location personalization (the publisher's place in a citation)"
   }
  },
  "B1": {
@@ -90,24 +100,29 @@
   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
   "curl_err": null,
   "files": {
-   "R1.raw.html": "7a4055c34b5926dbdb0b838a72bdb8f9397a3abfaf76b794f874aa7db97286cc",
-   "R1.txt": "1b155cac9148b1d2a9eb2f075d2482bc90ec2725157e34e139362936b95c136a"
+   "R1.raw.html": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
+   "R1.txt": "a80809d7c6c758c4b77c029b42a3dbf574173e962851cf6c9dd0e89ac7a482be"
   },
   "kind": "one request with the brief's agent string, no retry by another route",
   "bytes": 421735,
   "raw_sha256": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
   "text_bytes": 51918,
-  "place_names_removed": {
-   "R1.raw.html": {
-    "replacements": 5,
-    "sha256_as_fetched": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+  "place_names_restored": {
+   "restored": "2027-01-01",
+   "was": {
+    "R1.raw.html": {
+     "replacements": 5,
+     "sha256_as_fetched": "2d890e8a55507bc3ac6d779d4031a968d9b202fc9b7abae7125205fa7aa61959",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    },
+    "R1.txt": {
+     "replacements": 3,
+     "sha256_as_fetched": "a80809d7c6c758c4b77c029b42a3dbf574173e962851cf6c9dd0e89ac7a482be",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    }
    },
-   "R1.txt": {
-    "replacements": 3,
-    "sha256_as_fetched": "a80809d7c6c758c4b77c029b42a3dbf574173e962851cf6c9dd0e89ac7a482be",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
-   }
+   "how": "each [place name removed] marker refilled from a refetch of the same URL (the Wikipedia raw wikitext on 2027-01-01, the rendered page aligned by context); the restored bytes match the as-fetched sha256 recorded at redaction, so the file is the response as first fetched",
+   "ruling": "operator, 2027-01-01 18:38 EST, 'lets tie up those loose ends', on the session's stated plan: ordinary citation places in the field's sources are restored word for word; they are not location personalization (the publisher's place in a citation)"
   }
  },
  "R1-raw": {
@@ -119,24 +134,29 @@
   "agent": "alexanarch-seating/1.0 (https://www.alexanarch.org)",
   "curl_err": null,
   "files": {
-   "R1-raw.raw.html": "647ab5ae134b87646834bfc7c500519d14436a5eaf56f8b422f6442d9a1c77cd",
-   "R1-raw.txt": "8f2104ed65fa10109e31ce5c8b9e86441c3f593118b3d4b879bb828235feeefb"
+   "R1-raw.raw.html": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
+   "R1-raw.txt": "11c56d29ef5db50b134b1d4f76b41054663187293bbdee7e3077964ba2542b08"
   },
   "kind": "one request with the brief's agent string, no retry by another route",
   "bytes": 61375,
   "raw_sha256": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
   "text_bytes": 61006,
-  "place_names_removed": {
-   "R1-raw.raw.html": {
-    "replacements": 3,
-    "sha256_as_fetched": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+  "place_names_restored": {
+   "restored": "2027-01-01",
+   "was": {
+    "R1-raw.raw.html": {
+     "replacements": 3,
+     "sha256_as_fetched": "f867fd961af45f7834ed0ffee8db71b7e1d70d7f3d9de132a5829aa6bcb7be6b",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    },
+    "R1-raw.txt": {
+     "replacements": 3,
+     "sha256_as_fetched": "11c56d29ef5db50b134b1d4f76b41054663187293bbdee7e3077964ba2542b08",
+     "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
+    }
    },
-   "R1-raw.txt": {
-    "replacements": 3,
-    "sha256_as_fetched": "11c56d29ef5db50b134b1d4f76b41054663187293bbdee7e3077964ba2542b08",
-    "rule": "the task's standing rule for this row (write no place name of the reader's region into any file), applied literally to the saved field texts: publisher-place strings in Wikipedia's citations (a university press and a publisher's city) replaced with [place name removed]; they are not location personalization and no extracted quote touches them; a refetch restores them"
-   }
+   "how": "each [place name removed] marker refilled from a refetch of the same URL (the Wikipedia raw wikitext on 2027-01-01, the rendered page aligned by context); the restored bytes match the as-fetched sha256 recorded at redaction, so the file is the response as first fetched",
+   "ruling": "operator, 2027-01-01 18:38 EST, 'lets tie up those loose ends', on the session's stated plan: ordinary citation places in the field's sources are restored word for word; they are not location personalization (the publisher's place in a citation)"
   }
  },
  "WD": {
