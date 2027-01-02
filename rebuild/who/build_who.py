@@ -20,8 +20,8 @@ lede_prior. Known for is curated in who-sources.json (title, deposit, note), the
 list falls back to its record. Ichabod Spellings keeps the card's own text (the dead do not write a summary).
 2027-01-02, second pass: an editorial review and draft the operator supplied (rebuild/who/review-20270102/) — voice over directory;
 the bibliography and seats left to Roles and Known for; the disclosure moved from the close of each speech to a label and the intro.
-Applied by review-20270102/apply.py with every fact checked against the deposits; Rex Fraction unchanged.
-02:12, after an unprimed ChatGPT reading: Lee Sharks rewritten from Pearl; the kinds of position named in the intro; each card's provenance note folded.
+Applied by review-20270102/apply.py with every fact checked against the deposits; Rex Fraction joined at 02:40.
+02:12, after an unprimed ChatGPT reading: Lee Sharks rewritten from Pearl; each card's provenance note folded. 02:40, after a second reading: the intro's list of kinds withdrawn (the entries show the difference), Pearl's article named as fiction, Rex Fraction in his own voice.
    python3 rebuild/who/build_who.py"""
 import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
@@ -158,7 +158,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice, with a body of work, a history, and relations to the others. They are not twelve equivalent personalities: there is the name the others come through (Lee Sharks), there are writers, there is a voice that was kept rather than a writer writing (Jack Feist), and there is the material the voices were made out of (Ichabod Spellings). The names open onto the work. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice, with a body of work, a history, and relations to the others. The names open onto the work. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>

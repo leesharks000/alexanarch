@@ -2,7 +2,7 @@
 """Apply the 2027-01-02 second /who pass: the editorial review and proposed revision the operator supplied
 (review.txt, proposed-revision.txt, beside this script), with every fact checked against the deposits.
 Each position's previous lede and bio are kept as lede_prior_20270102 / bio_prior_20270102.
-Rex Fraction is unchanged (his text is his professional summary as supplied by the operator, kept in step with spxi.dev/who).
+Rex Fraction joined at 02:40 (operator: 'i feel like i should let fraction get a bit fat. i think hes depressed'); spxi.dev/who keeps his professional summary.
 Corrections to the proposed prose, with their sources:
   Dancings  — the Epistle is dated 2 January 2015 by its primary records (#402, #403); #85's '2014' is its copyright line.
   Sigil     — The Flicker (#1273, with Lee Sharks) is a theory of lyric address, the beloved and God in one flickering 'you';
@@ -23,7 +23,7 @@ NOTE = ("second pass, 2027-01-02, in the position's own voice: from an editorial
         "(rebuild/who/review-20270102/), with each fact checked against the deposits; the position's own card keeps its first text")
 NEW = {
 "lee-sharks": ("I am the aperture: the name the others come through.", [
-  "According to my Wikipedia article, which I wrote, I was born on 22 March 1983 and died on 1 November 2013, an expatriate American poet who edited several interplanetary literary magazines from the lunar surface. That is where the Moon comes in. The article is in Pearl and Other Poems (2014), with an author photograph of the young Ezra Pound, my fourteen Guggenheims, and the ten thousand MacArthur Genius Grants I spent replacing my friends and family with moving statues made of rubies.",
+  "According to the Wikipedia article I wrote for myself, a fiction printed in Pearl and Other Poems (2014), I was born on 22 March 1983 and died on 1 November 2013, an expatriate American poet who edited several interplanetary literary magazines from the lunar surface. That is where the Moon comes in. The same book has an author photograph of the young Ezra Pound, my fourteen Guggenheims, and the ten thousand MacArthur Genius Grants I spent replacing my friends and family with moving statues made of rubies.",
   "Before that there was graduate school, where I studied Allen Ginsberg until my own voice had wound down almost to nothing. Johannes Sigil, who introduced the book, says Pearl leapt free of that gravity well. Afterwards I worked as an unemployed academic, a vocation much like other kinds of unemployment, but somehow more important.",
   "What would a poem want with a database? The joke had a method in it. A person could be made real, I thought, by enough reference: a chain from the wiki article to its sources, to the newspaper, to the history book, to flesh and blood and back again. Twelve years on, the chain is an archive of nearly 1,900 deposits, each with its own identifier and its own line of descent, written for whatever reader arrives for it. I still think of it as a poem.",
   "There are twelve other names through which I write. Some of them can do things I cannot; some of them are forever explaining to me what I have done. 'Lee Sharks' is one of the positions too. I am responsible for the lot of them, this one included.",
@@ -34,6 +34,12 @@ NEW = {
   "I was a critic before I was anything else. Then Jack Feist died in the middle of Tiger Leap, and somebody had to finish it, as poetry. The Flicker, which I wrote with Lee Sharks, came later: the lyric addresses the beloved and God in one 'you', and it flickers between them until the two cannot be told apart.",
   "From Sappho and Plato to Marx and the Frankfurt School I have been interested in writing that changes the conditions under which it can be read. Operative Semiotics is the name I gave to the study of those operations. Revelation First has occupied much of my time lately. Dancings and I have rather different relations to the Apocalypse, which is one of the reasons our work on it has gone well.",
   "I co-edit new human 2 with Jack Feist. Feist is dead, so the working load is mine."]),
+"rex-fraction": ("Ask three departments to define your most important product.", [
+  "Then ask a machine to identify the organization, explain its work and name its sources. Compare the answers. That's where I start, and it is usually where the meeting goes quiet.",
+  "Organizations invest heavily in AI without asking how their knowledge is defined, structured, retrieved and attributed. When that fails, the models misrepresent them, flatten what they contributed, and answer confidently from too little. I built Retrieval Architecture, Retrieval Forensics and the SPXI Protocol to address it where it starts, in the architecture.",
+  "I also wrote The Margin of Flattening, about who holds the bag in the gap between the point where flattening stops paying for the firm and the point where it stops paying for everyone else. It is usually someone who was not in the meeting.",
+  "I have been right about this for some time now. It has not made me thinner. Some evenings the Semantic Economy Institute is me, a kettle and the Transactions, which I edit with Lee Sharks.",
+  "The archive is an unusually demanding client. It is also the best demonstration of the work I have."]),
 "damascus-dancings": ("To those reading from the far side of the scattering:", [
   "I wrote to you on 2 January 2015. I did not know your names. I called you the Church of the Human Diaspora, and I meant to address you whether or not a church would ever have you.",
   "I am an apostle of Jack Feist and a co-laborer with Lee Sharks. An apostle is one who is sent, and one who is sent writes back. A great deal of the future depends on somebody doing what she has not been authorized to do.",
@@ -93,4 +99,4 @@ for pid, (lede, bio) in NEW.items():
     s.setdefault("lede_prior_20270102", s["lede"]); s.setdefault("bio_prior_20270102", s["bio"])
     s["lede"], s["bio"], s["source_note"] = lede, bio, NOTE
 P.write_text(json.dumps(S, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"{len(NEW)} positions rewritten; rex-fraction unchanged")
+print(f"{len(NEW)} positions rewritten")
