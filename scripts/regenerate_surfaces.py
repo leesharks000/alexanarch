@@ -1369,6 +1369,23 @@ def regenerate_state(reg, dry_run=False):
     _gs.main()
 
 
+_BYLINE = None
+def _byline_stack(d, cap=4):
+    """The held icons of a card's contributors (registry byline_icons; data/byline-icons.json), as a small overlapping stack."""
+    global _BYLINE
+    if _BYLINE is None:
+        try:
+            _BYLINE = {x["id"]: x for x in json.loads((REPO_ROOT / "data/byline-icons.json").read_text(encoding="utf-8"))["icons"]}
+        except Exception:
+            _BYLINE = {}
+    ids = [i for i in (d.get("byline_icons") or []) if i in _BYLINE]
+    if not ids: return ""
+    imgs = "".join(f'<img src="{_BYLINE[i]["icon"]}" alt="{esc_html(_BYLINE[i]["name"])}" title="{esc_html(_BYLINE[i]["name"])}" width="22" height="22" loading="lazy" '
+                   f'style="width:22px;height:22px;border-radius:50%;border:2px solid #fff;object-fit:cover;vertical-align:middle;margin-left:{0 if k == 0 else -7}px">'
+                   for k, i in enumerate(ids[:cap]))
+    more = f'<span style="font-size:.85em;margin-left:3px">+{len(ids) - cap}</span>' if len(ids) > cap else ""
+    return f'<span class="byline-icons" style="display:inline-block;margin-right:6px;vertical-align:middle">{imgs}{more}</span>'
+
 def regenerate_homepage_noscript(reg, dry_run=False):
     """Server-render the latest deposits INTO #recent-deposits in index.html.
 
@@ -1455,7 +1472,7 @@ def regenerate_homepage_noscript(reg, dry_run=False):
             f'<div style="font-family:monospace;font-size:0.88em;color:#0a7c6a;font-weight:500">{axn}</div>'
             f'{status_banner}'
             f'<div style="font-weight:500;font-size:0.95em;margin:4px 0">{title}{version_chip}</div>'
-            f'<div style="font-size:0.82em;color:#777">{creator} · {date} · {content_type}</div>'
+            f'<div style="font-size:0.82em;color:#777">{_byline_stack(d)}{creator} · {date} · {content_type}</div>'
             f'<div style="font-size:0.82em;color:#999;margin-top:6px;line-height:1.5">{desc}</div>'
             f'</a>'
         )

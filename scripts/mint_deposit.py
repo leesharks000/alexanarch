@@ -1247,6 +1247,17 @@ def mint_from_issue_body(body: str, issue_number: int, *, dry_run: bool = False)
     deposits_md_path.parent.mkdir(parents=True, exist_ok=True)
     deposits_md_path.write_bytes(canonical_bytes)
 
+    # 2b. Byline icons (operator 2027-01-01 21:08 EST: "the cards (and their source records) can automatically add held
+    # icons on intake"): the held icons of the contributors the creator line names, from data/byline-icons.json.
+    try:
+        import importlib.util as _ilu2
+        _sp2 = _ilu2.spec_from_file_location("_byline_icons", str(REPO_ROOT / "scripts" / "byline_icons.py"))
+        _bi = _ilu2.module_from_spec(_sp2); _sp2.loader.exec_module(_bi)
+        _ids = _bi.icons_for(entry.get("creator"))
+        if _ids: entry["byline_icons"] = _ids
+    except Exception as _e:
+        print(f"  (byline icons not derived: {_e})", file=sys.stderr)
+
     # 3. Insert into registry. Append + bump total_deposits.
     registry["deposits"].append(entry)
     registry["total_deposits"] = len(registry["deposits"])

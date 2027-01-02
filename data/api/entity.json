@@ -476,6 +476,12 @@
   },
   {
    "cluster": "Governance",
+   "label": "Who",
+   "path": "/who/",
+   "functions": "UNMAPPED"
+  },
+  {
+   "cluster": "Governance",
    "label": "How",
    "path": "/how/",
    "functions": [
@@ -1014,9 +1020,9 @@
     },
     "fanout": {
      "value": {
-      "gh_releases": 1893,
-      "indexnow": 1893,
-      "wayback": 1640
+      "gh_releases": 1897,
+      "indexnow": 1897,
+      "wayback": 1641
      },
      "source": "/data/fanout-state.json"
     },
@@ -1140,25 +1146,25 @@
    "scale_at_snapshot": "633 addresses, 813 observations, 2026-06-07 to 2026-10-12 (`/data/EA-WG-CAPTURES-01.json` v12.167; deposit #1676, whose title says 811 captures); 2,388 semantic addresses (1,743 subjunctive, 628 observed, 17 verified non-address). Surfaces include Google AI Overview, Google AI Mode, ChatGPT, Grok, Bing Copilot, Claude and Perplexity.",
    "measured": {
     "addresses": {
-     "value": 1786,
+     "value": 1826,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "observations": {
-     "value": 2042,
+     "value": 2083,
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "registry_version": {
-     "value": "12.1433",
+     "value": "12.1476",
      "source": "/data/EA-WG-CAPTURES-01.json"
     },
     "semantic_addresses": {
-     "value": 3452,
+     "value": 3477,
      "source": "/data/semantic-addresses.json"
     },
     "semantic_address_classes": {
      "value": {
-      "subjunctive": 1735,
-      "observed_address": 1700,
+      "subjunctive": 1731,
+      "observed_address": 1729,
       "verified_non_address": 17
      },
      "source": "/data/semantic-addresses.json observation_class"
@@ -1207,12 +1213,12 @@
     },
     "counts": {
      "value": {
-      "panel_entities": 193,
-      "entity_pages": 160,
-      "composed": 159,
+      "panel_entities": 194,
+      "entity_pages": 188,
+      "composed": 188,
       "register_addresses": 36,
       "observations": 36,
-      "traversals": 160
+      "traversals": 188
      },
      "source": "/non/index.json"
     }
@@ -1387,7 +1393,7 @@
      "source": "/data/registry.json principles"
     },
     "records_with_errata_sidecar_entries": {
-     "value": 123,
+     "value": 125,
      "source": "/data/errata/index.json"
     },
     "federation_peers": {
@@ -1439,7 +1445,7 @@
   {
    "surface": "#1676 title",
    "header": 811,
-   "data": 2042,
+   "data": 2083,
    "note": "deposited title vs live observation_count"
   },
   {
