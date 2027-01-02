@@ -98,6 +98,9 @@ def roles(pid, r):
     return out
 def card(pos, pid, r, s):
     bio = "".join(f"<p>{e(p)}</p>" for p in s["bio"])
+    # 2027-01-02: each bio is in its position's own voice; the disclosure stands apart from the voice, on every heteronym's card.
+    if pid != "lee-sharks" and "heteronymic practice" not in " ".join(s["bio"]):
+        bio += f'<p class="who-disc">{e(s["name"])} is a distinct, disclosed authorial position within Lee Sharks\'s heteronymic practice.</p>'
     return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"></figure></div>'
             f'<div><div class="who-fn">{e(s["function"])}</div><h2 class="who-name">{e(s["name"])}</h2>'
             f'<p class="who-lede">{e(s["lede"])}</p>{bio}'
@@ -140,6 +143,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 .who-roles li strong{{display:block;font-weight:500}}.who-roles li span{{color:var(--dim);font-size:.92em}}
 .who-works li{{padding:3px 0}}.who-note{{color:var(--dim);font-size:.9em}}.who-dep{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .who-links{{font-family:var(--mono);font-size:12px}}
+.who-disc{{font-size:.88em;color:var(--dim);font-style:italic}}
 .who-src{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .footer{{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}}
 @media (max-width:640px){{.who-card{{grid-template-columns:1fr}}.who-faces{{flex-direction:row}}.who-card img,.who-noportrait{{width:130px;height:130px}}}}
