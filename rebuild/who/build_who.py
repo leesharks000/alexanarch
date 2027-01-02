@@ -21,6 +21,7 @@ list falls back to its record. Ichabod Spellings keeps the card's own text (the 
 2027-01-02, second pass: an editorial review and draft the operator supplied (rebuild/who/review-20270102/) — voice over directory;
 the bibliography and seats left to Roles and Known for; the disclosure moved from the close of each speech to a label and the intro.
 Applied by review-20270102/apply.py with every fact checked against the deposits; Rex Fraction unchanged.
+02:12, after an unprimed ChatGPT reading: Lee Sharks rewritten from Pearl; the kinds of position named in the intro; each card's provenance note folded.
    python3 rebuild/who/build_who.py"""
 import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
@@ -109,7 +110,7 @@ def card(pos, pid, r, s):
             + (('<h3 class="who-h">Roles</h3><ul class="who-roles">' + "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in roles(pid, r)) + '</ul>') if roles(pid, r) else '')
             + (('<h3 class="who-h">Known for</h3><ul class="who-works">' + "".join(f'<li><a href="/s/records/{n}/">{e(w)}</a>' + (f' <span class="who-note">{e(note)}</span>' if note else '') + f' <span class="who-dep">#{n}</span></li>' for w, n, note in known_for(r, s)) + '</ul>') if known_for(r, s) else '')
             + f'<p class="who-links"><a href="{e(s["card"])}">{e(s["card_label"])}</a> · <a href="/datasets/heteronyms/records/{pid}.json">record</a></p>'
-            f'<p class="who-src">Text: {e(s["source_note"])}. Roles: <a href="/datasets/heteronyms/records/{pid}.json">its heteronym record</a>.</p></div></section>')
+            f'<details class="who-prov"><summary>How this text was made</summary><p class="who-src">Text: {e(s["source_note"])}. Roles: <a href="/datasets/heteronyms/records/{pid}.json">its heteronym record</a>.</p></details></div></section>')
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://www.alexanarch.org/who/", "name": "Who — the authorial positions of the Crimson Hexagonal Archive",
       "hasPart": [{"@type": "Person", "name": s["name"], "description": s["lede"], "image": f"https://www.alexanarch.org/assets/who/{pid}.webp", "url": s["card"],
                    "additionalType": "heteronym (a distinct, disclosed authorial position within Lee Sharks's heteronymic practice)" if pid != "lee-sharks" else "orthonym"} for _, pid, r, s in rows]}
@@ -147,6 +148,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 .who-links{{font-family:var(--mono);font-size:12px}}
 .who-disc{{color:var(--dim);letter-spacing:.04em;text-transform:none}}
 .who-src{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
+.who-prov{{margin-top:.4rem}}.who-prov summary{{font-family:var(--mono);font-size:11px;color:var(--dim);cursor:pointer}}
 .footer{{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}}
 @media (max-width:640px){{.who-card{{grid-template-columns:1fr}}.who-faces{{flex-direction:row}}.who-card img,.who-noportrait{{width:130px;height:130px}}}}
 </style>
@@ -156,7 +158,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice, with a body of work, a history, and relations to the others; the names open onto the work. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice, with a body of work, a history, and relations to the others. They are not twelve equivalent personalities: there is the name the others come through (Lee Sharks), there are writers, there is a voice that was kept rather than a writer writing (Jack Feist), and there is the material the voices were made out of (Ichabod Spellings). The names open onto the work. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>

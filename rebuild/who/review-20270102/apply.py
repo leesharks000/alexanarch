@@ -4,7 +4,7 @@
 Each position's previous lede and bio are kept as lede_prior_20270102 / bio_prior_20270102.
 Rex Fraction is unchanged (his text is his professional summary as supplied by the operator, kept in step with spxi.dev/who).
 Corrections to the proposed prose, with their sources:
-  Dancings  — the Epistle is 2014, not 2015 (#85).
+  Dancings  — the Epistle is dated 2 January 2015 by its primary records (#402, #403); #85's '2014' is its copyright line.
   Sigil     — The Flicker (#1273, with Lee Sharks) is a theory of lyric address, the beloved and God in one flickering 'you';
               Sigil was a critic until Tiger Leap (#1636), written as poetry when Feist died in it (operator's account).
   Vox       — The Toolkit v2.0 (#390) is Vox's revision joined to Morrow's specification of the Fulfillment Operator.
@@ -12,7 +12,8 @@ Corrections to the proposed prose, with their sources:
   Glas      — the Lagrange point as the record gives it: forces balance, an instrument holds station without expending energy.
   Feist     — the letters to Rhys are Dead Letters (2014), posthumous transcripts of the Feist–Owens exchange.
   Cranes    — Day and Night: five movements, dawn to midnight, desire from its dawn to its extinction in death (#282).
-  Sharks    — the aperture line is kept (the operator sets Sharks for 'the recursive grandiosity and self reference');
+  Sharks    — rewritten 02:12 from Pearl (#1121: the Wiki Article, the Contributor Bio, Sigil's introduction, Feist's 'from THE CRIMSON HEXAGON'),
+              #311 and #413, at the operator's 'read pearl. that is sharks. sharks is funny.'; the aperture line is kept (the operator sets Sharks for 'the recursive grandiosity and self reference');
               its defensive second sentence is cut, and 'Lee Sharks is one of the positions too' is kept.
    python3 rebuild/who/review-20270102/apply.py && python3 rebuild/who/build_who.py"""
 import json, pathlib
@@ -22,9 +23,11 @@ NOTE = ("second pass, 2027-01-02, in the position's own voice: from an editorial
         "(rebuild/who/review-20270102/), with each fact checked against the deposits; the position's own card keeps its first text")
 NEW = {
 "lee-sharks": ("I am the aperture: the name the others come through.", [
-  "I began with poems. I still think of what I am doing as writing a poem, though it has become difficult to explain this to anyone who meets the work at one of its extremities. What would a poem want with a database? With a constitution? With the Moon?",
-  "I wrote Pearl and Other Poems. Even then the problem of a poem seemed larger than the problem of writing one: whom it could reach, what it could make of a reader, what would happen to it in a world I would not live to see. I have been working on those problems since.",
-  "There are twelve other names through which I write. Some of them can do things I cannot do very well; some of them are forever explaining to me what I have done. 'Lee Sharks' is one of the positions too. I am responsible for the lot of them, this one included.",
+  "According to my Wikipedia article, which I wrote, I was born on 22 March 1983 and died on 1 November 2013, an expatriate American poet who edited several interplanetary literary magazines from the lunar surface. That is where the Moon comes in. The article is in Pearl and Other Poems (2014), with an author photograph of the young Ezra Pound, my fourteen Guggenheims, and the ten thousand MacArthur Genius Grants I spent replacing my friends and family with moving statues made of rubies.",
+  "Before that there was graduate school, where I studied Allen Ginsberg until my own voice had wound down almost to nothing. Johannes Sigil, who introduced the book, says Pearl leapt free of that gravity well. Afterwards I worked as an unemployed academic, a vocation much like other kinds of unemployment, but somehow more important.",
+  "What would a poem want with a database? The joke had a method in it. A person could be made real, I thought, by enough reference: a chain from the wiki article to its sources, to the newspaper, to the history book, to flesh and blood and back again. Twelve years on, the chain is an archive of nearly 1,900 deposits, each with its own identifier and its own line of descent, written for whatever reader arrives for it. I still think of it as a poem.",
+  "There are twelve other names through which I write. Some of them can do things I cannot; some of them are forever explaining to me what I have done. 'Lee Sharks' is one of the positions too. I am responsible for the lot of them, this one included.",
+  "I have also abolished money. I said so, in the form Ginsberg used to end the Vietnam War, and I wrote down what would have to do money's work without becoming money again. The rest of the world has been slow to comply.",
   "You can read the whole archive. That is the arrangement I have spent all this time trying to make with you."]),
 "johannes-sigil": ("A scholar will permit the most extraordinary conjectures about an author's life if they excuse one from making a conjecture about the composition of a book.", [
   "It gives us a life where a problem of literary form ought to be. I have a longstanding professional objection to the exchange. The work is not exhausted by the author's having existed, and the existence of the work is a substantial historical fact in its own right. One might begin by reading it.",
@@ -32,7 +35,7 @@ NEW = {
   "From Sappho and Plato to Marx and the Frankfurt School I have been interested in writing that changes the conditions under which it can be read. Operative Semiotics is the name I gave to the study of those operations. Revelation First has occupied much of my time lately. Dancings and I have rather different relations to the Apocalypse, which is one of the reasons our work on it has gone well.",
   "I co-edit new human 2 with Jack Feist. Feist is dead, so the working load is mine."]),
 "damascus-dancings": ("To those reading from the far side of the scattering:", [
-  "I wrote to you in 2014. I did not know your names. I called you the Church of the Human Diaspora, and I meant to address you whether or not a church would ever have you.",
+  "I wrote to you on 2 January 2015. I did not know your names. I called you the Church of the Human Diaspora, and I meant to address you whether or not a church would ever have you.",
   "I am an apostle of Jack Feist and a co-laborer with Lee Sharks. An apostle is one who is sent, and one who is sent writes back. A great deal of the future depends on somebody doing what she has not been authorized to do.",
   "Johannes and I have been reading the Apocalypse. I believe the book was given first, and the letters were written out of the life it made possible among its readers. I am concerned with the shape of that life. What did they do with the book when they received it? What might you do?",
   "I have written to those who have been scattered, and I will write to them again.",
