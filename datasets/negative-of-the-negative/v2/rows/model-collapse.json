@@ -177,6 +177,13 @@
      "n": 1,
      "claims": [
       "F1"
+     ],
+     "links": [
+      {
+       "text": "a degenerative process in generative models",
+       "href": "https://www.nature.com/articles/s41586-024-07566-y",
+       "title": "Shumailov et al., AI models collapse when trained on recursively generated data, Nature 631 (2024)"
+      }
      ]
     },
     {
@@ -195,6 +202,18 @@
      "claims": [
       "F2",
       "F4"
+     ],
+     "links": [
+      {
+       "text": "variational autoencoders",
+       "href": "https://en.wikipedia.org/wiki/Variational_autoencoder",
+       "title": "Wikipedia, Variational autoencoder"
+      },
+      {
+       "text": "Gaussian mixture models",
+       "href": "https://en.wikipedia.org/wiki/Mixture_model",
+       "title": "Wikipedia, Mixture model"
+      }
      ]
     },
     {
@@ -212,6 +231,23 @@
      "claims": [
       "F11",
       "F15"
+     ],
+     "links": [
+      {
+       "text": "catastrophic forgetting",
+       "href": "https://en.wikipedia.org/wiki/Catastrophic_interference",
+       "title": "Wikipedia, Catastrophic interference"
+      },
+      {
+       "text": "mode collapse",
+       "href": "https://en.wikipedia.org/wiki/Mode_collapse",
+       "title": "Wikipedia, Mode collapse"
+      },
+      {
+       "text": "model drift",
+       "href": "https://en.wikipedia.org/wiki/Concept_drift",
+       "title": "Wikipedia, Concept drift"
+      }
      ]
     },
     {
@@ -240,6 +276,13 @@
       "F8",
       "F14",
       "F17"
+     ],
+     "links": [
+      {
+       "text": "low-probability events are often those relevant to marginalized groups",
+       "href": "https://www.ibm.com/think/topics/model-collapse",
+       "title": "IBM, What Is Model Collapse? (Gomstyn & Jonker, 2024)"
+      }
      ]
     },
     {
@@ -268,6 +311,13 @@
      "claims": [
       "F5",
       "F16"
+     ],
+     "links": [
+      {
+       "text": "Preserving original data keeps degradation minor",
+       "href": "https://www.nature.com/articles/s41586-024-07566-y",
+       "title": "Shumailov et al., Nature 631 (2024)"
+      }
      ]
     },
     {
@@ -392,7 +442,48 @@
    "field_sources": {
     "B1": "Shumailov et al., \"AI models collapse when trained on recursively generated data\", Nature 631 (2024)",
     "B2": "IBM, \"What Is Model Collapse?\" (Gomstyn & Jonker, 14 Oct 2024)"
-   }
+   },
+   "sections": [
+    {
+     "para": 0,
+     "head": "What model collapse is",
+     "form": "prose"
+    },
+    {
+     "para": 1,
+     "head": "Tail loss and its detection",
+     "form": "prose"
+    },
+    {
+     "para": 2,
+     "head": "A property of language",
+     "form": "prose"
+    },
+    {
+     "para": 3,
+     "head": "Prevention and provenance",
+     "form": "prose"
+    },
+    {
+     "para": 4,
+     "head": "Recursive narrowing outside generative training",
+     "form": "prose"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Model_Collapse_in_Generative_Models_Can_Be_Avoided_By_Accumulating_Data.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Model_Collapse_in_Generative_Models_Can_Be_Avoided_By_Accumulating_Data.png",
+     "title": "Model Collapse in Generative Models Can Be Avoided By Accumulating Data",
+     "author": "RylanSchaeffer (User:RylanSchaeffer, Wikimedia Commons)",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "caption": "A schematic of recursive training: when each generation's data replace the last, test error grows; when data accumulate across generations, it does not",
+     "after_para": 3,
+     "read": "the file page's own wikitext (commons.wikimedia.org/w/index.php?title=File:…&action=raw), fetched 2027-01-01 by curl with the row's agent string on the third try after two HTTP 429s; author and licence as that page states them; saved as intake/model-collapse-wiki-20270101/sources/IMG-Model_Collapse_in_Generative_Models_Can_Be_Avoided_By_Accumulating_Data.png.wikitext.txt",
+     "added": "by the wiki-layer pass, 2027-01-01 (operator 19:16 EST: 'lets do the pass'); presentation only (§4.14), no claim"
+    }
+   ]
   },
   "P": {
    "title": "Model collapse",

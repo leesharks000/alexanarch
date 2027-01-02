@@ -97,6 +97,18 @@
       "PE-04",
       "PE-01",
       "PE-16"
+     ],
+     "links": [
+      {
+       "text": "arXiv:2402.15089",
+       "href": "https://arxiv.org/abs/2402.15089",
+       "title": "arXiv:2402.15089, AttributionBench: How Hard Is Automatic Attribution Evaluation?"
+      },
+      {
+       "text": "ACL Anthology",
+       "href": "https://aclanthology.org/2024.findings-acl.886/",
+       "title": "ACL Anthology, 2024.findings-acl.886"
+      }
      ]
     },
     {
@@ -110,6 +122,13 @@
       "F5",
       "PE-05",
       "PE-06"
+     ],
+     "links": [
+      {
+       "text": "whether every claim within the generated responses is fully supported by its cited evidence",
+       "href": "https://arxiv.org/abs/2402.15089",
+       "title": "arXiv:2402.15089"
+      }
      ]
     },
     {
@@ -131,6 +150,13 @@
       "F32",
       "F31",
       "PE-07"
+     ],
+     "links": [
+      {
+       "text": "GitHub README",
+       "href": "https://github.com/OSU-NLP-Group/AttributionBench",
+       "title": "GitHub, OSU-NLP-Group/AttributionBench"
+      }
      ]
     },
     {
@@ -152,6 +178,13 @@
       "F42",
       "F43",
       "PE-17"
+     ],
+     "links": [
+      {
+       "text": "dataset card",
+       "href": "https://huggingface.co/datasets/osunlp/AttributionBench/raw/main/README.md",
+       "title": "Hugging Face, AttributionBench dataset card (README.md)"
+      }
      ]
     },
     {
@@ -164,6 +197,13 @@
       "F16",
       "F17",
       "F40"
+     ],
+     "links": [
+      {
+       "text": "project page",
+       "href": "https://osu-nlp-group.github.io/AttributionBench/",
+       "title": "AttributionBench project page"
+      }
      ]
     },
     {
@@ -189,6 +229,13 @@
       "F36",
       "F37",
       "F38"
+     ],
+     "links": [
+      {
+       "text": "On Hugging Face",
+       "href": "https://huggingface.co/datasets/osunlp/AttributionBench",
+       "title": "Hugging Face, osunlp/AttributionBench"
+      }
      ]
     },
     {
@@ -202,6 +249,18 @@
       "F13",
       "F29",
       "F10"
+     ],
+     "links": [
+      {
+       "text": "The Ohio State University",
+       "href": "https://osu-nlp-group.github.io/AttributionBench/",
+       "title": "AttributionBench project page"
+      },
+      {
+       "text": "2024.findings-acl.886, pages 14919–14935",
+       "href": "https://aclanthology.org/2024.findings-acl.886/",
+       "title": "ACL Anthology, 2024.findings-acl.886"
+      }
      ]
     },
     {
@@ -224,6 +283,13 @@
       "F7",
       "F6",
       "PE-09"
+     ],
+     "links": [
+      {
+       "text": "even a fine-tuned GPT-3.5 only achieves around 80% macro-F1 under a binary classification formulation",
+       "href": "https://arxiv.org/abs/2402.15089",
+       "title": "arXiv:2402.15089"
+      }
      ]
     },
     {
@@ -236,6 +302,13 @@
       "F18",
       "F20",
       "F21"
+     ],
+     "links": [
+      {
+       "text": "Simply switching stronger models cannot significantly improve the performance",
+       "href": "https://osu-nlp-group.github.io/AttributionBench/",
+       "title": "AttributionBench project page"
+      }
      ]
     },
     {
@@ -258,6 +331,13 @@
       "F25",
       "F26",
       "F27"
+     ],
+     "links": [
+      {
+       "text": "over 66% from fine-grained information insensitivity",
+       "href": "https://osu-nlp-group.github.io/AttributionBench/",
+       "title": "AttributionBench project page"
+      }
      ]
     },
     {
@@ -268,6 +348,13 @@
      "claims": [
       "F14",
       "F22"
+     ],
+     "links": [
+      {
+       "text": "The references are usually manually extracted from webpages by human annotators based on what they think is useful",
+       "href": "https://osu-nlp-group.github.io/AttributionBench/",
+       "title": "AttributionBench project page"
+      }
      ]
     },
     {
@@ -395,6 +482,18 @@
      "text": "Wikipedia has no article: the title returns \"Wikipedia does not have an article with this exact name,\" and a search of article space for the name reports \"There were no results matching the query.\" (Wikipedia, 2026-10-29).",
      "claims": [
       "F44"
+     ],
+     "links": [
+      {
+       "text": "Wikipedia does not have an article with this exact name",
+       "href": "https://en.wikipedia.org/wiki/AttributionBench",
+       "title": "Wikipedia, AttributionBench (no article)"
+      },
+      {
+       "text": "There were no results matching the query.",
+       "href": "https://en.wikipedia.org/w/index.php?search=%22AttributionBench%22&title=Special:Search&profile=advanced&fulltext=1&ns0=1",
+       "title": "Wikipedia search, \"AttributionBench\""
+      }
      ]
     },
     {
@@ -689,7 +788,60 @@
       "result": "senses composed ⊇ senses in the ledgers: 12 senses, every ledger lineage cited in the KO"
      }
     ]
-   }
+   },
+   "sections": [
+    {
+     "para": 0,
+     "head": "What AttributionBench is",
+     "form": "prose"
+    },
+    {
+     "para": 1,
+     "head": "The data and its sources",
+     "form": "prose"
+    },
+    {
+     "para": 2,
+     "head": "Makers and publication",
+     "form": "prose"
+    },
+    {
+     "para": 3,
+     "head": "Findings",
+     "form": "prose"
+    },
+    {
+     "para": 4,
+     "head": "Error analysis and stated limits",
+     "form": "prose"
+    },
+    {
+     "para": 5,
+     "head": "Support and lineage in the archive",
+     "form": "prose"
+    },
+    {
+     "para": 6,
+     "head": "What support leaves open",
+     "form": "prose"
+    },
+    {
+     "para": 7,
+     "head": "Not to be confused with AttriBench",
+     "form": "prose"
+    },
+    {
+     "para": 8,
+     "head": "The census and Wikipedia",
+     "form": "prose"
+    },
+    {
+     "para": 9,
+     "head": "Compositions at the entity's address",
+     "form": "prose"
+    }
+   ],
+   "images_note": "No image: AttributionBench is a benchmark dataset and its software, with no openly licensed historical or material object on Wikimedia Commons to show, and its marks are not pictured."
   },
   "P": {
    "title": "AttributionBench",

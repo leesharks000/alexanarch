@@ -1634,5 +1634,35 @@
   "B7": "Space — Interstellar comet 3I/ATLAS is not an alien spacecraft: SETI hunt for 'technosignatures' comes up empty | Space",
   "B8": "arXiv — A Search for Radio Technosignatures from Interstellar Object 3I/ATLAS with the Allen Telescope Array (v2 full text, HTML and PDF)",
   "B9": "Wikipedia — 3I/ATLAS (the article; no section on the radio searches)"
- }
+ },
+ "images_attempted": [
+  {
+   "file": "File:3I-ATLAS noirlab2532b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3I-ATLAS_noirlab2532b.jpg",
+   "use": "Wikipedia '3I/ATLAS' (B9), its infobox image",
+   "tried": "the file page's wikitext by curl (index.php?action=raw) with the agent string alexanarch-seating/1.0, 2027-01-01, saved under intake/ata-3i-atlas-search-wiki-20270101/sources/",
+   "result": "left out: the file page names as author (or artist) a person whose legal name is not on the row, and the brief bars writing any such name (CC BY 4.0 by the {{NOIRLab}} template, the credit line naming individual observers and image processors)"
+  },
+  {
+   "file": "File:ATA-gregorian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ATA-gregorian.jpg",
+   "use": "Wikipedia 'Allen Telescope Array', its image",
+   "tried": "the file page's wikitext by curl (index.php?action=raw) with the agent string alexanarch-seating/1.0, 2027-01-01, saved under intake/ata-3i-atlas-search-wiki-20270101/sources/",
+   "result": "left out: an artist's rendering, not the instrument, its artwork credited by name to a person not on the row (GFDL)"
+  },
+  {
+   "file": "File:C G-K - DSC 0421.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C_G-K_-_DSC_0421.jpg",
+   "use": "Wikipedia 'Allen Telescope Array', a photograph of one antenna",
+   "tried": "the file page's wikitext by curl (index.php?action=raw) with the agent string alexanarch-seating/1.0, 2027-01-01, saved under intake/ata-3i-atlas-search-wiki-20270101/sources/",
+   "result": "left out: the file page names as author (or artist) a person whose legal name is not on the row, and the brief bars writing any such name (CC BY 3.0)"
+  },
+  {
+   "file": "File:ESA’s Mars and Jupiter missions observe comet 3I-ATLAS ESA512908.png",
+   "page": "https://commons.wikimedia.org/wiki/File:ESA%E2%80%99s_Mars_and_Jupiter_missions_observe_comet_3I-ATLAS_ESA512908.png",
+   "use": "Wikipedia '3I/ATLAS' (B9)",
+   "tried": "the file page's wikitext by curl (index.php?action=raw) with the agent string alexanarch-seating/1.0, 2027-01-01, saved under intake/ata-3i-atlas-search-wiki-20270101/sources/; the {{ESA}} template's wikitext beside it",
+   "result": "used: author European Space Agency, CC BY-SA 3.0 IGO"
+  }
+ ]
 }
