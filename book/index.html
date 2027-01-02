@@ -67,6 +67,9 @@ h1{font-size:1.5em;font-weight:600;color:var(--accent);margin-bottom:6px}
 .transcript .answer{margin-bottom:14px}
 .transcript .answer .content{white-space:pre-wrap}
 .transcript .answer-meta{font-family:var(--mono);font-size:0.7em;color:var(--dim);margin-bottom:4px}
+.transcript .editorial{margin:-6px 0 18px;padding:9px 13px;background:#f6f1e6;border-left:3px solid var(--dim);font-size:0.9em}
+.transcript .editorial-kind{font-family:var(--mono);font-size:0.72em;color:var(--dim);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:4px}
+.transcript .editorial .content{margin:2px 0}
 .transcript .requests{margin-top:18px;padding:10px 14px;background:#fff1ec;border-left:3px solid var(--accent2);font-size:0.92em}
 </style>
 </head>
@@ -264,7 +267,25 @@ function renderTranscript(el, conv) {
   wrap.className = 'transcript-wrap';
   let html = '<div class="transcript">';
   let lastPage = '';
+  // THE EDITORIAL LAYER (2027-01-02, Lee Sharks: "book convos need an editorial layer that sigil can access"): each
+  // note is shown after the Oracle's answer to the witness turn it names; a note on an unanswered turn, after it.
+  const KIND = {fact: 'Correction', inference: 'Inference', attribution: 'Attribution', person: 'A person judged',
+                privacy: 'Privacy', unanswered: 'Unanswered'};
+  const notesAt = {};
+  (conv.responses || []).forEach(r => (r.errata || []).forEach(x => {
+    if (x.turn) (notesAt[x.turn] = notesAt[x.turn] || []).push(Object.assign({date: r.date}, x));
+  }));
+  const noteHtml = n => (notesAt[n] || []).map(x =>
+    `<div class="editorial"><div class="editorial-kind">${escapeHtml(KIND[x.kind] || KIND.fact)} · turn ${n}${x.date ? ' · ' + escapeHtml(x.date) : ''}</div>`
+    + `<div class="content"><strong>The Oracle ${x.kind && x.kind !== 'fact' ? '' : 'said '}</strong>${escapeHtml(x.said || '')}</div>`
+    + `<div class="content"><strong>The archive:</strong> ${escapeHtml(x.correct || '')}</div></div>`).join('');
+  let witnessTurn = 0, pendingNotes = 0;
+  const shown = new Set();
   (conv.history || []).forEach(turn => {
+    if (turn.role === 'user') {
+      if (pendingNotes && !shown.has(pendingNotes)) { html += noteHtml(pendingNotes); shown.add(pendingNotes); }
+      witnessTurn += 1; pendingNotes = witnessTurn;
+    }
     html += '<div class="turn">';
     html += `<div class="role ${escapeHtml(turn.role || '')}">${escapeHtml(turn.role || '')}</div>`;
     const pu = turn.role === 'user' && turn.page ? safeUrl(turn.page.url) : '';
@@ -293,7 +314,11 @@ function renderTranscript(el, conv) {
       html += `<div class="content">${escapeHtml(turn.content || '')}</div>`;
     }
     html += '</div>';
+    if (turn.role === 'assistant' && pendingNotes && !shown.has(pendingNotes)) {
+      html += noteHtml(pendingNotes); shown.add(pendingNotes);
+    }
   });
+  Object.keys(notesAt).map(Number).filter(n => !shown.has(n)).sort((a, b) => a - b).forEach(n => { html += noteHtml(n); });
   // THE ARCHIVE ANSWERS (2026-12-08, Lee Sharks): the witness's request, and the archive's responses.
   const reqs = conv.response_requests || [];
   const resps = conv.responses || [];
