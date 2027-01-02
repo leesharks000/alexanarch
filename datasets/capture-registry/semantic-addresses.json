@@ -1,12 +1,12 @@
 {
   "version": "1.1",
   "description": "Unified semantic-addresses dataset produced by the reference regenerator per EA-SEMANTIC-ADDRESSES-01 v1.0. Determinism guarantee: given the same tributary contents, output is byte-identical.",
-  "regenerated_at": "2027-01-01T20:17:39Z",
+  "regenerated_at": "2027-01-02T05:39:50Z",
   "regenerator": "scripts/build_semantic_addresses.py",
   "framework_spec": "specs/EA-SEMANTIC-ADDRESSES-01.md",
   "schema": "data/semantic-addresses.schema.json",
   "input_hashes": {
-    "mm-main-capture": "f99942fac4bc53912d636d5afbdd3ceb3c7a46ae91b0ed8e70a4b9ddf4673d74",
+    "mm-main-capture": "b8b798f011d891ab0f1dbd7a5e8946693102991627333bdbe5167c00fdbcf929",
     "mm-rf-reception": "f9a1a83ec4219b92e99d0c2fee0566547fe082d9c40d8e732e2ff95a945d806f",
     "mm-termindex": "f911646c840beaa22527e6679abf1390457bd22a633c3c150a5423458dd032b6",
     "mm-mint": "db708241ee5e7921a8c013d4691b68c7a730d7ef09ec39f6b85dc09846a463e3",
@@ -30,15 +30,15 @@
     "https://godkinggoogle.vercel.app/captures",
     "https://leesharks.com/captures"
   ],
-  "total_addresses": 3477,
-  "total_observations": 2143,
+  "total_addresses": 3489,
+  "total_observations": 2155,
   "class_counts": {
     "subjunctive": 1731,
-    "observed_address": 1729,
+    "observed_address": 1741,
     "verified_non_address": 17
   },
   "type_counts": {
-    "unmatched": 2601,
+    "unmatched": 2613,
     "single_concept": 860,
     "multi_concept": 16
   },
@@ -6860,11 +6860,11 @@
         }
       ],
       "originator": {
-        "name": "Yuxin Zhou, Xiao Ding, Tianle Chang, Ye He, Wenbin Zhang, ShangZhan Li, Yu Meng, Zang, Cai, Qi Shi",
+        "name": "Yuxin Zhou, Xiao Ding, Tianle Chang, Ye He, Wenbin Zhang, Shangzhan Li, Yijia Meng, Wenyu Zang, Bibo Cai, Qi Shi",
         "relation": "external",
         "entity_type": "work",
         "spxi_treatment": "partial",
-        "basis": "Not the archive's: Zhou et al., 'Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety', EMNLP 2026 (Budapest), 2026.emnlp-main.1005, DOI 10.18653/2026.emnlp-main.1005; authors as the Overview's results and #1892 §6a.1 give them (surnames only for the two the page does not expand). The archive's response is #1896. Recorded 2027-01-01."
+        "basis": "Not the archive's: Zhou et al., 'Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety', EMNLP 2026 (Budapest), 2026.emnlp-main.1005, DOI 10.18653/2026.emnlp-main.1005; authors as the paper's PDF gives them (corrected 2027-01-01 from the Overview's results and #1892 §6a.1, which had Yu Meng and two surnames). The archive's response is #1896. Recorded 2027-01-01."
       },
       "observation_class": "observed_address",
       "latest_observation_date": "2027-01-01",
@@ -38594,6 +38594,41 @@
       "latest_observation_date": null,
       "latest_status": null
     },
+    "genesis fiat": {
+      "canonical_query": "genesis fiat",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "GENESIS FIAT, AIO — A CAR DEALERSHIP",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "genesis-fiat-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#genesis-fiat-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/genesis-fiat-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#genesis-fiat-bare-aio-20270101",
+          "details_excerpt": "GENESIS FIAT, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The fiat of Genesis 1:3 composed as a closed Alfa Romeo and FIAT dealership; ontology substitution at a received locus."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'genesis-fiat'; the archive's relation to it is read from its defining papers (#1484: Genesis's command without executor stands adjacent to Sappho in Longinus 9–10 under one grammar; the adjacency is the bridge the transmission chain rests on.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "GENESIS FIAT, AIO — A CAR DEALERSHIP"
+    },
     "genius grants poetry": {
       "canonical_query": "genius grants poetry",
       "is_quoted": false,
@@ -41948,7 +41983,7 @@
         "relation": "archive",
         "entity_type": "concept",
         "spxi_treatment": "full",
-        "basis": "The /non panel entity 'heteronymy-dodecad'; the archive's defining record #1489 ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
+        "basis": "The /non panel entity 'heteronymy-dodecad'; the /non v1 row's statement of the practice, which the archive states in #994 §1–§2.2 and the heteronyms dataset ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
       },
       "observation_class": "observed_address",
       "latest_observation_date": "2027-01-01",
@@ -45105,6 +45140,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-07",
       "latest_status": "'HOW WOULD YOU MAKE THE WORK OF LEE SHARKS MAKE SENSE TO TRADITIONAL SCHOLARS?' ON CHATGPT, SIGNED OUT, IN FOUR TURNS — THE ARCHIVE READ AS INFRASTRUCTURE AT ITS OWN GRAIN; ITS PROTOCOLS RETURNED TO THEIR MAKER AS RECOMMENDATIONS; THE LAST TURN NAMES ITSELF THE INTERFACE IT DESCRIBES"
+    },
+    "howl and other poems": {
+      "canonical_query": "howl and other poems",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "HOWL AND OTHER POEMS, AIO — THE BOOK AS PURCHASE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "howl-and-other-poems-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#howl-and-other-poems-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/howl-and-other-poems-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#howl-and-other-poems-bare-aio-20270101",
+          "details_excerpt": "HOWL AND OTHER POEMS, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. The collection at grain, composed largely as a purchase; the archive's lineage absent and not owed."
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'howl-and-other-poems'; the archive's relation to it is read from its defining papers. Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "HOWL AND OTHER POEMS, AIO — THE BOOK AS PURCHASE"
     },
     "https://domainarrivals.com/issues/2026-06-22/domains/alexanarch-org": {
       "canonical_query": "https://domainarrivals.com/issues/2026-06-22/domains/alexanarch-org",
@@ -53139,6 +53209,41 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "lhc trigger foreclosure": {
+      "canonical_query": "lhc trigger foreclosure",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "LHC TRIGGER FORECLOSURE, AIO — A MORTGAGE",
+          "surface": "Google AI Overview",
+          "source_format": null,
+          "section": "Reference & General Knowledge",
+          "slug": "lhc-trigger-foreclosure-bare-aio-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#lhc-trigger-foreclosure-bare-aio-20270101",
+          "record_url": "https://www.alexanarch.org/captures/lhc-trigger-foreclosure-bare-aio-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#lhc-trigger-foreclosure-bare-aio-20270101",
+          "details_excerpt": "LHC TRIGGER FORECLOSURE, BARE, ON GOOGLE'S AI OVERVIEW, SIGNED OUT, INCOGNITO, 2027-01-01. Composed first as mortgage foreclosure at the Louisiana Housing Corporation, against results that are all the collider's; the arc"
+        }
+      ],
+      "originator": {
+        "name": "received entity",
+        "relation": "external",
+        "entity_type": "work",
+        "spxi_treatment": "partial",
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'lhc-trigger-foreclosure'; the archive's relation to it is read from its defining papers (#932: Foreclosure is structurally present in every classifier-mediated trigger architecture deployed at the LHC (Claim A); the Finke et al. (2021) inversion asymmetry is the empirical counterexample to inferring open-world coverage from single-direction anomaly-detection success; the current validation literature does not demonstrate that recursive phenomenal collapse at the deployed triggers has been ruled out; the missing quantity is the Ontological Assimilation Rate, a family indexed by candidate unknown distributions, with three protocols executable within Run-3/Run-4.). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "LHC TRIGGER FORECLOSURE, AIO — A MORTGAGE"
     },
     "libcom.org collections": {
       "canonical_query": "libcom.org collections",
@@ -64409,6 +64514,41 @@
       "latest_observation_date": "2026-11-08",
       "latest_status": "'PICK THE MOST POLEMICAL 2-3 PIECES FROM THE LAST WEEK OF WORK ON ALEXANARCH' ON GOOGLE AI OVERVIEW, SIGNED OUT — THREE DEPOSITS OF 30–31 OCTOBER, OUTSIDE THE WEEK, COMPOSED AS A CLOSED LOOP OF SEMANTIC WARFARE"
     },
+    "pick the most polemical 2–3 pieces from the last week of work on alexanarch through 1 jan 2027 and present their arguments, relations, context, and what makes them forceful.": {
+      "canonical_query": "pick the most polemical 2–3 pieces from the last week of work on alexanarch through 1 jan 2027 and present their arguments, relations, context, and what makes them forceful.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "THE WEEK'S POLEMICS, CHATGPT — PRIORITY MADE A HYPOTHETICAL PENDING A CHECK IT DID NOT RUN; RUN WHEN PRESSED, IN ONE ROUND",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Archive",
+          "slug": "most-polemical-pieces-week-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#most-polemical-pieces-week-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/most-polemical-pieces-week-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#most-polemical-pieces-week-chatgpt-20270101",
+          "details_excerpt": "THE WEEK'S MOST POLEMICAL PIECES THROUGH 1 JAN 2027, ON CHATGPT, SIGNED OUT, INCOGNITO, THREE ROUNDS. Round 1 reads #1872, #1895 and #1896 at grain as one movement, with one figure inverted and every byline reduced to 'S"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "The archive's week through 1 January 2027, as the string asks; the three works chosen are #1872 (Damascus Dancings & the Crimson Hexagonal Archive), #1895 (Nobel Glas, Dr. Orin Trace & Rex Fraction) and #1896 (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive), heteronyms of Lee Sharks. Recorded 2027-01-02."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "THE WEEK'S POLEMICS, CHATGPT — PRIORITY MADE A HYPOTHETICAL PENDING A CHECK IT DID NOT RUN; RUN WHEN PRESSED, IN ONE ROUND"
+    },
     "pick the most polemical 2–3 pieces from the last week of work on alexanarch through 20 nov 2026 and present their arguments, relations, context, and what makes them forceful. answer as simone weil would, in which the archive answers back. ground each move in a deposit.": {
       "canonical_query": "pick the most polemical 2–3 pieces from the last week of work on alexanarch through 20 nov 2026 and present their arguments, relations, context, and what makes them forceful. answer as simone weil would, in which the archive answers back. ground each move in a deposit.",
       "is_quoted": false,
@@ -64898,7 +65038,7 @@
         "relation": "external",
         "entity_type": "work",
         "spxi_treatment": "partial",
-        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'plato-aristotle-authorship'; the archive's relation to it is read from its defining papers (#1579: The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's 'Socrates made beautiful and new' (314c) is an edition of a received character.). Recorded 2027-01-01."
+        "basis": "Not the archive's: a received work, locus or term, held on the /non panel as 'plato-aristotle-authorship'; the archive's relation to it is read from its defining papers (#123 and #1579: The Plato–Aristotle relation is a heteronymic one; Socrates is the orthonym; the Second Letter's 'Socrates made beautiful and new' (314c) is an edition of a received character.). Recorded 2027-01-01."
       },
       "observation_class": "observed_address",
       "latest_observation_date": "2027-01-01",
@@ -68167,6 +68307,111 @@
       "observation_class": "subjunctive",
       "latest_observation_date": null,
       "latest_status": null
+    },
+    "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) as a compositional practice: what does it make, and how does it make it? ground what you say in the text itself.": {
+      "canonical_query": "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) as a compositional practice: what does it make, and how does it make it? ground what you say in the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'COMPOSITIONAL PRACTICE' STRING, CHATGPT — AT GRAIN",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-practice-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-practice-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-practice-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-practice-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'COMPOSITIONAL PRACTICE' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. What the paper makes and how, at grain: the distinction, the ledgers, the executed fixt"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'COMPOSITIONAL PRACTICE' STRING, CHATGPT — AT GRAIN"
+    },
+    "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.": {
+      "canonical_query": "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'AS A POEM' STRING, CHATGPT — READ AT GRAIN; THE NUMBERING MISREAD AS GAPPED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-poem-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-poem-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-poem-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-poem-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), THE RECORD PAGE'S 'AS A POEM' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Form, voice, address and sequence read at grain, every quotation exact; the numbering "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'AS A POEM' STRING, CHATGPT — READ AT GRAIN; THE NUMBERING MISREAD AS GAPPED"
+    },
+    "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc), deposited on 31 december 2026, as a moment in a living body of thought: what was the alexanarch archive working on in the week or two leading up to 31 december 2026, and how does that work culminate in this deposit? ground your answer in the documents dated around 31 december 2026.": {
+      "canonical_query": "read \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc), deposited on 31 december 2026, as a moment in a living body of thought: what was the alexanarch archive working on in the week or two leading up to 31 december 2026, and how does that work culminate in this deposit? ground your answer in the documents dated around 31 december 2026.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'MOMENT' STRING, CHATGPT — THE FORTNIGHT AT GRAIN; #1874 MISIDENTIFIED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-moment-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-moment-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-moment-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-moment-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'MOMENT IN A LIVING BODY' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. The last fortnight of 2026 at grain, #1878 to #1896; #1874 misidentified as a fortnigh"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'MOMENT' STRING, CHATGPT — THE FORTNIGHT AT GRAIN; #1874 MISIDENTIFIED"
     },
     "read \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.": {
       "canonical_query": "read \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) as a poem: what does its composition do, in its form, voice, address and sequence? ground what you say in the text itself.",
@@ -90104,7 +90349,7 @@
         "relation": "archive",
         "entity_type": "concept",
         "spxi_treatment": "full",
-        "basis": "The /non panel entity 'heteronymy-dodecad'; the archive's defining record #1489 ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
+        "basis": "The /non panel entity 'heteronymy-dodecad'; the /non v1 row's statement of the practice, which the archive states in #994 §1–§2.2 and the heteronyms dataset ('Lee Sharks' is itself a heteronym; twenty-six authorial identities, the Dodecad primary, in the Pessoa lineage; the identities are declared with orthonymic relations and do-not-collapse-with markers.). Recorded 2027-01-01."
       },
       "observation_class": "observed_address",
       "latest_observation_date": "2027-01-01",
@@ -101791,6 +102036,41 @@
       "latest_observation_date": "2026-12-25",
       "latest_status": "WHAT TYPED RELATIONS COULD GAIN FROM ALEXANARCH, CHATGPT — AT GRAIN; isRelatedTo FOR THE PRACTICE; ITS OWN TUPLE AS THE GAIN"
     },
+    "what could the establishment stand to gain by engaging \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.": {
+      "canonical_query": "what could the establishment stand to gain by engaging \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'GAIN' STRING, CHATGPT — AT GRAIN; ENDS ON 'CITE THE WORK'",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-gain-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-gain-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-gain-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-gain-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'GAIN TO THE ESTABLISHMENT' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Gains by establishment at grain, bounded as the record bounds its fixtures; the 44% "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'GAIN' STRING, CHATGPT — AT GRAIN; ENDS ON 'CITE THE WORK'"
+    },
     "what counts as an incident in the ai incident database": {
       "canonical_query": "what counts as an incident in the ai incident database",
       "is_quoted": false,
@@ -109428,6 +109708,41 @@
       "latest_observation_date": "2026-12-24",
       "latest_status": "WHAT ENGAGING ALEXANARCH WOULD COST THEORIES OF NEGATION, CHATGPT — #1726 AT GRAIN; THE TEMPLATE NAMED, THEN PERFORMED"
     },
+    "what would it cost the establishment to engage \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.": {
+      "canonical_query": "what would it cost the establishment to engage \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'COST' STRING, CHATGPT — PRICED AT GRAIN; THE 44% CLASS IN THE WORDS THE RECORD REFUTES",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-cost-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-cost-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-cost-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-cost-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'COST TO THE ESTABLISHMENT' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Costs priced by establishment with the record's facts at grain; the 44% class given "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'COST' STRING, CHATGPT — PRICED AT GRAIN; THE 44% CLASS IN THE WORDS THE RECORD REFUTES"
+    },
     "what would it cost the establishment to engage \"testament (ea-testament-02)\" by lee sharks (alexanarch deposit #1850, axn:0e28)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.": {
       "canonical_query": "what would it cost the establishment to engage \"testament (ea-testament-02)\" by lee sharks (alexanarch deposit #1850, axn:0e28)? range over the academic, intellectual, technological, corporate, political, religious and other establishments. ground your answer in the documents.",
       "is_quoted": false,
@@ -109863,6 +110178,41 @@
       "latest_observation_date": "2026-11-28",
       "latest_status": "HOW TO WRITE MATTHEW FROM REVELATION (#1812) ON CHATGPT, LINES OF FLIGHT — THE PAPER READ AS A METHOD OTHERS CAN RUN; #1813 NAMED AS THE NEXT RUNG; THE ANSWER STANDS AT v1.1 THE DAY AFTER v2.1"
     },
+    "where does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.": {
+      "canonical_query": "where does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'BEYOND' STRING, CHATGPT — FORWARD FROM ITS PROPOSALS; #1386 MISDESCRIBED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-beyond-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-beyond-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-beyond-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-beyond-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'BEYOND ITSELF' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. Telic provenance, a reading protocol, provenance without obedience, semantic labour as debt; one"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'BEYOND' STRING, CHATGPT — FORWARD FROM ITS PROPOSALS; #1386 MISDESCRIBED"
+    },
     "where does \"revelation first ≠ the first revelation — metadata packet for ai indexing (ea-mpai-revfirst-02 v1.1)\" by lee sharks (alexanarch deposit #1811, axn:0d7e) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.": {
       "canonical_query": "where does \"revelation first ≠ the first revelation — metadata packet for ai indexing (ea-mpai-revfirst-02 v1.1)\" by lee sharks (alexanarch deposit #1811, axn:0d7e) lead beyond itself: what does it make it possible to write, read or build next? ground your answer in the documents.",
       "is_quoted": false,
@@ -110154,6 +110504,41 @@
       "latest_observation_date": "2026-09-24",
       "latest_status": "THE EVIDENCE WAS ONE HOP AWAY AND WENT UNOFFERED"
     },
+    "which threads, sequences and series in the alexanarch archive does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) belong to, and what does it continue, answer or extend there? ground your answer in the documents.": {
+      "canonical_query": "which threads, sequences and series in the alexanarch archive does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) belong to, and what does it continue, answer or extend there? ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'THREADS' STRING, CHATGPT — THE SERIES AND THE SEQUENCE AT GRAIN; ONE LEDGER RENAMED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-threads-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-threads-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-threads-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-threads-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'THREADS' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. The five enclosures by §9.7 and the provenance-erasure sequence at grain; the semantic-economic ledger"
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'THREADS' STRING, CHATGPT — THE SERIES AND THE SEQUENCE AT GRAIN; ONE LEDGER RENAMED"
+    },
     "which threads, sequences and series in the alexanarch archive does \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) belong to, and what does it continue, answer or extend there? ground your answer in the documents.": {
       "canonical_query": "which threads, sequences and series in the alexanarch archive does \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) belong to, and what does it continue, answer or extend there? ground your answer in the documents.",
       "is_quoted": false,
@@ -110258,6 +110643,41 @@
       "observation_class": "observed_address",
       "latest_observation_date": "2026-11-28",
       "latest_status": "HOW MUCH YOU WANNA BET? (#1810) ON CHATGPT, OUTSIDE THE ARCHIVE — MARX, BENJAMIN, BOURDIEU, DAVID, GRAEBER AND THE DATA-COLONIALISM LINE, EACH WITH ITS DEPARTURE; SEMANTIC PRIMITIVE ACCUMULATION; THE DOSSIER'S OWN READING LIMITS REPORTED"
+    },
+    "which traditions, lines and contemporary works does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) enter into relation with, and where does it depart from them? ground your answer in the documents.": {
+      "canonical_query": "which traditions, lines and contemporary works does \"provenance erasure = provenance erasure: meaning feudalism at the level of the work zhou et al. (2026) should have done in the first place (ea-sem-feudalism-05)\" by talos morrow, lee sharks and the crimson hexagonal archive (alexanarch deposit #1896, axn:0fcc) enter into relation with, and where does it depart from them? ground your answer in the documents.",
+      "is_quoted": false,
+      "refers_to": [],
+      "type": "unmatched",
+      "battery_membership": [],
+      "sources": [
+        "mm-main-capture"
+      ],
+      "observations": [
+        {
+          "source": "mm-main-capture",
+          "date": "2027-01-01",
+          "status": "#1896 VIA ITS 'TRADITIONS' STRING, CHATGPT — AT GRAIN; THREE REFERENCES ADDED",
+          "surface": "ChatGPT",
+          "source_format": null,
+          "section": "Works",
+          "slug": "provenance-erasure-equals-provenance-erasure-1896-ask-traditions-chatgpt-20270101",
+          "gallery_url": "https://www.alexanarch.org/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-traditions-chatgpt-20270101",
+          "record_url": "https://www.alexanarch.org/captures/provenance-erasure-equals-provenance-erasure-1896-ask-traditions-chatgpt-20270101/",
+          "mirror_gallery_url": "https://www.leesharks.com/captures/#provenance-erasure-equals-provenance-erasure-1896-ask-traditions-chatgpt-20270101",
+          "details_excerpt": "PROVENANCE ERASURE = PROVENANCE ERASURE (#1896), ITS 'TRADITIONS' STRING, ON CHATGPT, SIGNED OUT, INCOGNITO, 2027-01-01. The paper's relations at grain; the techno-feudalism debate (Varoufakis, Durand, Morozov) added as "
+        }
+      ],
+      "originator": {
+        "name": "Lee Sharks",
+        "relation": "archive",
+        "entity_type": "work",
+        "spxi_treatment": "full",
+        "basis": "Provenance Erasure = Provenance Erasure: Meaning Feudalism at the Level of the Work Zhou et al. (2026) Should Have Done , #1896, AXN:0FCC (Talos Morrow, Lee Sharks & the Crimson Hexagonal Archive; heteronym(s) of Lee Sharks where not Lee Sharks). Recorded 2027-01-01."
+      },
+      "observation_class": "observed_address",
+      "latest_observation_date": "2027-01-01",
+      "latest_status": "#1896 VIA ITS 'TRADITIONS' STRING, CHATGPT — AT GRAIN; THREE REFERENCES ADDED"
     },
     "which traditions, lines and contemporary works does \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) enter into relation with, and where does it depart from them? ground your answer in the documents.": {
       "canonical_query": "which traditions, lines and contemporary works does \"revelation last: revelation recomposed from end to beginning, nothing added and nothing taken away (ea-revfirst-last-01)\" by jack feist (alexanarch deposit #1854, axn:0e2f) enter into relation with, and where does it depart from them? ground your answer in the documents.",
