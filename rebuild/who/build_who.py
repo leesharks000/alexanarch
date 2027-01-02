@@ -101,7 +101,9 @@ def roles(pid, r):
         if names: out.append(("Rooms", ", ".join(names)))
     return out
 def card(pos, pid, r, s):
-    bio = "".join(f"<p>{e(p)}</p>" for p in s["bio"])
+    # 2027-01-02 03:51: **bold** in a bio renders as <strong> (titles, awards, publications, phrases)
+    bold = lambda x: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(x))
+    bio = "".join(f"<p>{bold(p)}</p>" for p in s["bio"])
     # 2027-01-02 (second pass): the disclosure is a small label on each heteronym's card and in the intro, not the close of its speech.
     disc = ' <span class="who-disc">· disclosed heteronym</span>' if pid != "lee-sharks" else ''
     return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"></figure></div>'
