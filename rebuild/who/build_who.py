@@ -12,6 +12,12 @@ the titles are the records', linked to their deposits; nothing is added that a r
 palette (data/navigation.json's 2026-08-17 note: pages in the nav keep the site's sans/#fafafa/#1a3a5c, not the heteronym-site serif).
 Operator, 2027-01-01 17:53 EST: the calligram beside the photo-realistic face belongs on each position's own /who card across
 the fleet; "just the photorealistic on alexanarch's cumulative /who". The two-face stack of 17:06 is withdrawn here.
+Operator, 2027-01-01 20:44 EST: "lets modernize the alexanarch who descriptions and update references and things ... fraction's bio is
+a good model. and a lot of the known for has abvanced substantially since the last checkpoint - lets put some of their most polished
+work there". Each position's lede and bio are now written on the model of Rex Fraction's summary (first person: the problem, the work,
+what the position developed, its seats, and the disclosure line), from its record, card and deposits; the earlier lede is kept as
+lede_prior. Known for is curated in who-sources.json (title, deposit, note), the latest version of each line; a position without that
+list falls back to its record. Ichabod Spellings keeps the card's own text (the dead do not write a summary).
    python3 rebuild/who/build_who.py"""
 import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
@@ -45,7 +51,9 @@ def _page_title(n):
 def _clean(title):
     title = re.split(r"\s+(?:Dr\.|Document \d|\(Recovered|— Complete|Critical Edition)", title)[0]
     return title.strip(" —:")
-def known_for(r):
+def known_for(r, s=None):
+    if s and s.get("known_for"):
+        return [(t, n, note) for t, n, note in s["known_for"]]
     seen, out = set(), []
     for k in ("major_work", "book", "major_paper", "primary_work", "main_paper", "creative_work", "main_sequence", "works"):
         v = r.get(k)
@@ -56,7 +64,7 @@ def known_for(r):
         elif docs: item = (_clean(_page_title(docs[0][1]) or docs[0][0]), docs[0][1])
         else: continue
         if item[0].lower() in seen: continue
-        seen.add(item[0].lower()); out.append(item)
+        seen.add(item[0].lower()); out.append(item + (None,))
         if len(out) == 3: break
     return out
 def roles(pid, r):
@@ -94,9 +102,9 @@ def card(pos, pid, r, s):
             f'<div><div class="who-fn">{e(s["function"])}</div><h2 class="who-name">{e(s["name"])}</h2>'
             f'<p class="who-lede">{e(s["lede"])}</p>{bio}'
             + (('<h3 class="who-h">Roles</h3><ul class="who-roles">' + "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in roles(pid, r)) + '</ul>') if roles(pid, r) else '')
-            + (('<h3 class="who-h">Known for</h3><ul class="who-works">' + "".join(f'<li><a href="/s/records/{n}/">{e(w)}</a> <span class="who-dep">#{n}</span></li>' for w, n in known_for(r)) + '</ul>') if known_for(r) else '')
+            + (('<h3 class="who-h">Known for</h3><ul class="who-works">' + "".join(f'<li><a href="/s/records/{n}/">{e(w)}</a>' + (f' <span class="who-note">{e(note)}</span>' if note else '') + f' <span class="who-dep">#{n}</span></li>' for w, n, note in known_for(r, s)) + '</ul>') if known_for(r, s) else '')
             + f'<p class="who-links"><a href="{e(s["card"])}">{e(s["card_label"])}</a> · <a href="/datasets/heteronyms/records/{pid}.json">record</a></p>'
-            f'<p class="who-src">Text: {e(s["source_note"])}. Roles and works: <a href="/datasets/heteronyms/records/{pid}.json">its heteronym record</a>.</p></div></section>')
+            f'<p class="who-src">Text: {e(s["source_note"])}. Roles: <a href="/datasets/heteronyms/records/{pid}.json">its heteronym record</a>.</p></div></section>')
 ld = {"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://www.alexanarch.org/who/", "name": "Who — the authorial positions of the Crimson Hexagonal Archive",
       "hasPart": [{"@type": "Person", "name": s["name"], "description": s["lede"], "image": f"https://www.alexanarch.org/assets/who/{pid}.webp", "url": s["card"],
                    "additionalType": "heteronym (a distinct, disclosed authorial position within Lee Sharks's heteronymic practice)" if pid != "lee-sharks" else "orthonym"} for _, pid, r, s in rows]}
@@ -130,7 +138,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 .who-roles,.who-works{{list-style:none;padding:0;margin:0 0 .6rem}}
 .who-roles li{{padding:5px 0;border-bottom:1px dotted var(--border)}}
 .who-roles li strong{{display:block;font-weight:500}}.who-roles li span{{color:var(--dim);font-size:.92em}}
-.who-works li{{padding:3px 0}}.who-dep{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
+.who-works li{{padding:3px 0}}.who-note{{color:var(--dim);font-size:.9em}}.who-dep{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .who-links{{font-family:var(--mono);font-size:12px}}
 .who-src{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .footer{{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}}
