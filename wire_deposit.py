@@ -1531,6 +1531,17 @@ def _work_series_html(d, registry, esc):
                       + "".join(groups))
     return "".join(blocks)
 
+def _byline_block(d):
+    """Contributor strip with held icons (scripts/byline_icons.py; operator 2027-01-01 21:23 EST)."""
+    try:
+        import importlib.util as _u
+        import pathlib as _pl2
+        _s = _u.spec_from_file_location("_bi", str(_pl2.Path(__file__).resolve().parent / "scripts" / "byline_icons.py"))
+        _m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+        return _m.record_block(d)
+    except Exception:
+        return ""
+
 def regenerate_static_page(d, eidx, registry=None):
     _kernel_html = ''
     """Regenerate the static HTML page for a deposit with full enrichment.
@@ -2814,7 +2825,7 @@ def regenerate_static_page(d, eidx, registry=None):
 </head><body><div class="wrap">
 {render_navbar()}
 <h1>{esc(d["title"])}</h1>
-<div style="font-size:.85em;color:#777;margin-bottom:10px">{esc(d["creator"])} · {esc(d["date"])} · {esc(d.get("content_type",""))}{f' · <span style="color:var(--accent);font-weight:500">{esc(version)}</span>' if (version and (version != 'v1.0' or series_id)) else ''}</div>
+{_byline_block(d)}<div style="font-size:.85em;color:#777;margin-bottom:10px">{esc(d["creator"])} · {esc(d["date"])} · {esc(d.get("content_type",""))}{f' · <span style="color:var(--accent);font-weight:500">{esc(version)}</span>' if (version and (version != 'v1.0' or series_id)) else ''}</div>
 {playback_html(d, registry)}
 {_author_html}
 <div role="text" aria-label="{esc(_axn_aria(d["axn"]))}" style="font-family:var(--mono);font-size:1.1em;color:var(--teal);background:var(--surface);padding:12px;border-radius:6px;border-left:4px solid var(--teal);margin:12px 0"><a href="/s/axn/{esc(str(d.get("hex","")))}/" style="color:inherit;border:none;text-decoration:none" title="the identifier's resolver">{esc(d["axn"])}</a>{"".join(f'<div style="font-size:.62em;color:#888;margin-top:4px">prior form: {esc(x.get("axn",""))}</div>' for x in (d.get("axn_prior") or []))}</div>

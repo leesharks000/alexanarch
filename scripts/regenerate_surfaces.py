@@ -1380,8 +1380,8 @@ def _byline_stack(d, cap=4):
             _BYLINE = {}
     ids = [i for i in (d.get("byline_icons") or []) if i in _BYLINE]
     if not ids: return ""
-    imgs = "".join(f'<img src="{_BYLINE[i]["icon"]}" alt="{esc_html(_BYLINE[i]["name"])}" title="{esc_html(_BYLINE[i]["name"])}" width="22" height="22" loading="lazy" '
-                   f'style="width:22px;height:22px;border-radius:50%;border:2px solid #fff;object-fit:cover;vertical-align:middle;margin-left:{0 if k == 0 else -7}px">'
+    imgs = "".join(f'<img src="{_BYLINE[i]["icon"]}" alt="{esc_html(_BYLINE[i]["name"])}" title="{esc_html(_BYLINE[i]["name"])}" width="28" height="28" loading="lazy" '
+                   f'style="width:28px;height:28px;border-radius:50%;border:2px solid #fff;object-fit:cover;vertical-align:middle;margin-left:{0 if k == 0 else -8}px">'
                    for k, i in enumerate(ids[:cap]))
     more = f'<span style="font-size:.85em;margin-left:3px">+{len(ids) - cap}</span>' if len(ids) > cap else ""
     return f'<span class="byline-icons" style="display:inline-block;margin-right:6px;vertical-align:middle">{imgs}{more}</span>'
