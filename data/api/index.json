@@ -4,7 +4,7 @@
   "title": "Alexanarch Protocol Index",
   "purpose": "Central machine-readable catalog of all Alexanarch protocols, schemas, and data registries. Single source of truth — every other document (AGENTS.md, DEPOSIT-FLOW.md, scripts, workflows) MUST pull from this index, not duplicate it. If this file disagrees with any other surface, this file wins and the other surface is wrong.",
   "index_version": "v1.1",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "operator_directive": {
     "for_new_instances": [
       "STOP before any action.",
@@ -42,7 +42,7 @@
       "current_version": "alexanarch-deposit-protocol/v1",
       "schema_version": "2026-06-22-axn-v2",
       "canonical_path": "/api/deposit-protocol.json",
-      "content_sha256": "fcafbafad0d1c95b560ba5e0cfd0503c76182bdf1feb7b419caedf41ae1296bf",
+      "content_sha256": "d2cc2760096e054f5bfd551d1f57b828ab576e18cd22910ee3caef544dfcdf12",
       "governs": "What a deposit is, what fields it requires, how it's submitted (Path A auto-mint, Path B canonical rich), how it's validated, what enrichment runs.",
       "depends_on": [
         "axn",
@@ -60,7 +60,7 @@
         ".github/workflows/validate-registry.yml",
         "scripts/validate_deposit.py"
       ],
-      "last_updated": "2026-10-13"
+      "last_updated": "2027-01-02"
     },
     "axn": {
       "name": "AXN Identifier Protocol",
@@ -622,6 +622,13 @@
       "date": "2026-12-25",
       "changes": [
         "derived_surfaces.captures.shows and derived_surfaces.addresses.shows: counts brought to the data (they gave August's 176 captures and 1,964 queries, carried by a composer as current on 2026-12-25); the rest of each description unchanged"
+      ]
+    },
+    {
+      "index_version": "v1.1",
+      "date": "2027-01-02",
+      "changes": [
+        "Updated protocol 'deposit': Contribution terms at intake (2027-01-01): rules PV-003..006 (rights, basis, withdrawal, terms for contributions) and LIC-001 (open licences only); contribution_terms block; assent recorded in mint_source.assent"
       ]
     }
   ],

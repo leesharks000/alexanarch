@@ -87,7 +87,6 @@ body:
         - CC-BY-4.0
         - CC-BY-SA-4.0
         - CC0-1.0
-        - Other (specify in description)
     validations:
       required: true
 
@@ -152,6 +151,14 @@ body:
         - label: I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json
           required: true
         - label: I confirm this work is deposited under the stated license
+          required: true
+        - label: "I hold the rights necessary to publish this deposit and to grant its stated license. Third-party material in it is appropriately licensed, included with sufficient authorization, in the public domain, or used under an applicable legal exception; any exclusion from the license is identified."
+          required: true
+        - label: "Any claim in it of collaboration, formal participation or endorsement rests on an appropriate basis; where such a claim depends on a person's authorization, that authorization is held (it need not be published)."
+          required: true
+        - label: "I have read the withdrawal terms (AXN Constitution §VI, https://www.alexanarch.org/axn/constitution/#vi): a withdrawal ends current serving; the tombstone keeps the identifiers and title; the history is not rewritten."
+          required: true
+        - label: "I have read the terms for contributions (https://www.alexanarch.org/terms/): a deposit is published, and no contribution governs the archive's own works, identifiers or records."
           required: true
         - label: I confirm the substrate disclosure is accurate
           required: true

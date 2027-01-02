@@ -52,6 +52,27 @@ module.exports = async (req, res) => {
     return res.status(413).json({ error: "sidecar too large (60KB cap)" });
   if (store && (typeof store.content_b64 !== "string" || store.content_b64.length > 4200000))
     return res.status(413).json({ error: "stored file too large for this transport (~3 MB cap) — use the deposit transport for larger works" });
+  // Constitution §VI (CP-1, ratified 2026-12-23; enforced at the server 2027-01-01, operator: "lets address all eight"):
+  // storage is publication, so no file is stored without the depositor's recorded assent to the current terms —
+  // an open licence from the three allowed, the rights declaration, and the assent bound to the kernel of the bytes.
+  // Identity-only witnessing (no store) needs no assent, as before.
+  if (store) {
+    const a = seed.custody_assent;
+    const LIC = ["CC-BY-4.0", "CC-BY-SA-4.0", "CC0-1.0"];
+    const TERMS_SHA = "afbedfa154efd78a002acb25672d15282c6d2ae0034aeadda271962d310ac8cc";
+    const why = !a || typeof a !== "object" ? "no custody_assent"
+      : a.terms_sha256 !== TERMS_SHA ? "custody_assent.terms_sha256 is not the current §VI"
+      : a.storage_elected !== true ? "custody_assent.storage_elected must be true"
+      : !LIC.includes(a.licence_spdx) ? "custody_assent.licence_spdx must be CC-BY-4.0, CC-BY-SA-4.0 or CC0-1.0"
+      : typeof a.rights_declaration !== "string" || a.rights_declaration.length < 40 ? "custody_assent.rights_declaration is missing"
+      : a.core_sha256 !== (seed?.axn0?.sha256) ? "custody_assent.core_sha256 must equal axn0.sha256"
+      : isNaN(Date.parse(a.accepted_at || "")) ? "custody_assent.accepted_at must be a timestamp" : null;
+    if (why) return res.status(428).json({
+      error: `not stored: storing a file publishes it, and publication needs the depositor's assent to the terms (${why})`,
+      terms: "https://www.alexanarch.org/axn/constitution/#vi",
+      note: "the identity can still be witnessed without storage: send the sidecar without a store block",
+    });
+  }
 
   const h0 = seed?.axn0?.sha256, g0 = seed?.axn0?.glyphs;
   const h1 = seed?.axn1?.sha256, g1 = seed?.axn1?.glyphs;

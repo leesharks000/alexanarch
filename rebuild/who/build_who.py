@@ -150,7 +150,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad he writes through. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>

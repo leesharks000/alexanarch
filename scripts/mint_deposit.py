@@ -1070,6 +1070,23 @@ def build_registry_entry(
             "minted_by_script": "scripts/mint_deposit.py",
             "minted_via": "self_serve_validated_pr",
         }
+        # The depositor's assent, as submitted (operator 2027-01-01 23:00 EST: "lets address all eight"): the Terms section
+        # checked on the issue, hashed, with the version and hash of the terms it refers to. The issue itself (number above)
+        # names the account that submitted it.
+        try:
+            import hashlib as _hl
+            _tp = REPO_ROOT / "terms" / "contributors.txt"
+            _ts = (fields.get("terms") or "").strip()
+            entry["mint_source"]["assent"] = {
+                "terms_uri": "https://www.alexanarch.org/terms/",
+                "terms_sha256": _hl.sha256(_tp.read_bytes()).hexdigest() if _tp.exists() else None,
+                "withdrawal_terms_uri": "https://www.alexanarch.org/axn/constitution/#vi",
+                "terms_as_checked_sha256": _hl.sha256(_ts.encode("utf-8")).hexdigest(),
+                "checked": [l.strip() for l in _ts.splitlines() if l.strip().lower().startswith("- [x]")],
+                "license": fields.get("license"),
+            }
+        except Exception as _e:
+            print(f"  (assent not recorded: {_e})", file=sys.stderr)
 
     return entry
 

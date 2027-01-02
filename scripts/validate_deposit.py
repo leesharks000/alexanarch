@@ -168,7 +168,26 @@ def validate_issue_body(body, protocol):
                          "Terms section must include the checked confirmation: "
                          "'- [x] I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json'"))
 
+    # Terms for contributions (AXN Constitution §VI / CP-1, 2026-12-23; enforced at intake 2027-01-01, operator: "lets
+    # address all eight"): the rights declaration, the basis for any claim of collaboration or endorsement, the withdrawal
+    # terms and the terms for contributions must each be present and checked; the licence must be one of the three open ones.
+    for rid, needle, what in TERMS_REQUIRED:
+        if not re.search(r"-\s*\[[xX]\]\s*" + re.escape(needle), terms_section or ""):
+            failures.append((rid, f"Terms section must include the checked {what}: '- [x] {needle}…' (https://www.alexanarch.org/terms/)"))
+    lic = (extract_field_from_issue_body(body, "License") or "").strip()
+    if lic and lic not in OPEN_LICENCES:
+        failures.append(("LIC-001", f"License '{lic}' is not accepted for new deposits; choose CC-BY-4.0, CC-BY-SA-4.0 or CC0-1.0 (https://www.alexanarch.org/terms/#2)."))
+
     return failures
+
+
+TERMS_REQUIRED = [
+    ("PV-003", "I hold the rights necessary to publish this deposit", "rights declaration"),
+    ("PV-004", "Any claim in it of collaboration, formal participation or endorsement rests on an appropriate basis", "basis declaration"),
+    ("PV-005", "I have read the withdrawal terms", "withdrawal terms"),
+    ("PV-006", "I have read the terms for contributions", "terms for contributions"),
+]
+OPEN_LICENCES = ("CC-BY-4.0", "CC-BY-SA-4.0", "CC0-1.0")
 
 
 # ─────────────────────────────────────────────────────────────────────────────

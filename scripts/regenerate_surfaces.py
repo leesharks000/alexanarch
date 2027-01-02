@@ -958,6 +958,7 @@ def regenerate_wiki(reg, dry_run=False):
             "creator": d.get("creator") or d.get("author") or "",
             "date": d.get("date", ""),
             "wiki": (d.get("wiki_article") or "").strip(),
+            "wiki_standing": (d.get("enrichment_provenance") or {}).get("standing", ""),
             "defines": defines,
             "refby_total": refby_total,
         })

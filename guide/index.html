@@ -44,6 +44,7 @@ pre code{background:none;color:inherit;padding:0}
 <h2>What You Need</h2>
 <p>A GitHub account (free at github.com), your work (a file, dataset, or text), and basic metadata: title, your name, description, license, and substrate disclosure.</p>
 
+<p><strong>Before you deposit.</strong> A deposit is published: public, mirrored, and kept in a history that is not rewritten. It carries an open licence you choose (CC BY 4.0, CC BY-SA 4.0 or CC0 1.0), and you declare that you hold the rights to publish and license it. A withdrawal ends current serving and leaves a tombstone. No contribution governs the archive's own works, identifiers or records. Read the <a href="/terms/">terms for contributions</a> and <a href="/axn/constitution/#vi">Constitution §VI</a>.</p>
 <h2>Path 1: Web Deposit</h2>
 
 <div class="step">
@@ -61,7 +62,7 @@ pre code{background:none;color:inherit;padding:0}
 <tr><td><code>Date</code></td><td>Date of creation (YYYY-MM-DD)</td></tr>
 <tr><td><code>Description</code></td><td>Abstract or description</td></tr>
 <tr><td><code>Content Type</code></td><td>Dataset, paper, critical edition, creative work, specification</td></tr>
-<tr><td><code>License</code></td><td>CC-BY-4.0, CC-BY-SA-4.0, CC0, or other open license</td></tr>
+<tr><td><code>License</code></td><td>CC-BY-4.0, CC-BY-SA-4.0 or CC0-1.0</td></tr>
 <tr><td><code>Substrate</code></td><td>How AI was involved (see below)</td></tr>
 <tr><td><code>Keywords</code></td><td>Descriptive terms for discovery</td></tr>
 <tr><td><code>Methodology</code></td><td>How the work was produced</td></tr>
@@ -95,7 +96,7 @@ pre code{background:none;color:inherit;padding:0}
   -H "Content-Type: application/json" \
   -d '{
     "title": "[DEPOSIT] Your Work Title",
-    "body": "### Title\n\nYour Work Title\n\n### Creator\n\nYour Name\n\n### Description\n\nDescription here.\n\n### Content Type\n\nTheoretical paper\n\n### License\n\nCC-BY-4.0\n\n### Substrate Disclosure\n\nHuman-only\n\n### Keywords\n\nyour, keywords\n\n### Files\n\nhttps://example.com/file.pdf\n\n### Terms\n\n- [x] I confirm this work is deposited under the stated license\n- [x] I confirm the substrate disclosure is accurate\n- [x] I understand that deposited content will NOT be used to train enforcement classifiers"
+    "body": "### Title\n\nYour Work Title\n\n### Creator\n\nYour Name\n\n### Description\n\nDescription here.\n\n### Content Type\n\nTheoretical paper\n\n### License\n\nCC-BY-4.0\n\n### Substrate Disclosure\n\nHuman-only\n\n### Keywords\n\nyour, keywords\n\n### Files\n\nhttps://example.com/file.pdf\n\n### Terms\n\n- [x] I read the deposit protocol at https://alexanarch.org/api/deposit-protocol.json\n- [x] I confirm this work is deposited under the stated license\n- [x] I hold the rights necessary to publish this deposit and to grant its stated license. …\n- [x] Any claim in it of collaboration, formal participation or endorsement rests on an appropriate basis; …\n- [x] I have read the withdrawal terms (AXN Constitution §VI, https://www.alexanarch.org/axn/constitution/#vi): …\n- [x] I have read the terms for contributions (https://www.alexanarch.org/terms/): …\n- [x] I confirm the substrate disclosure is accurate\n- [x] I understand that deposited content will NOT be used to train enforcement classifiers"
   }'</code></pre>
 
 <p>The minting Action fires automatically. Your AXN appears as a comment on the issue.</p>

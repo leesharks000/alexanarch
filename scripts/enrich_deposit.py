@@ -1300,6 +1300,13 @@ def enrich(
 
     # step 7: apply to deposit
     if not dry_run:
+        # Provenance of the enrichment itself (operator 2027-01-01 23:00 EST: "lets address all eight"): what this step
+        # writes about a deposit is machine-generated metadata, not the archive's assertion and not the depositor's.
+        deposit["enrichment_provenance"] = {
+            "generated_by": f"scripts/enrich_deposit.py ({CLAUDE_MODEL})" if os.environ.get("ANTHROPIC_API_KEY") else "scripts/enrich_deposit.py (non-LLM path)",
+            "fields": ["wiki_article", "entities", "defines_concepts", "references_concepts", "citations", "cha_cross_references"],
+            "standing": "machine-generated metadata about the deposit; not an assertion of the archive or of the depositor",
+        }
         deposit["wiki_article"] = wiki_article
         deposit["entities"] = entities
         deposit["defines_concepts"] = defines_concepts
