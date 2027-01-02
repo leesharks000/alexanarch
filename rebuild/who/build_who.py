@@ -18,6 +18,9 @@ work there". Each position's lede and bio are now written on the model of Rex Fr
 what the position developed, its seats, and the disclosure line), from its record, card and deposits; the earlier lede is kept as
 lede_prior. Known for is curated in who-sources.json (title, deposit, note), the latest version of each line; a position without that
 list falls back to its record. Ichabod Spellings keeps the card's own text (the dead do not write a summary).
+2027-01-02, second pass: an editorial review and draft the operator supplied (rebuild/who/review-20270102/) — voice over directory;
+the bibliography and seats left to Roles and Known for; the disclosure moved from the close of each speech to a label and the intro.
+Applied by review-20270102/apply.py with every fact checked against the deposits; Rex Fraction unchanged.
    python3 rebuild/who/build_who.py"""
 import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT))
@@ -98,11 +101,10 @@ def roles(pid, r):
     return out
 def card(pos, pid, r, s):
     bio = "".join(f"<p>{e(p)}</p>" for p in s["bio"])
-    # 2027-01-02: each bio is in its position's own voice; the disclosure stands apart from the voice, on every heteronym's card.
-    if pid != "lee-sharks" and "heteronymic practice" not in " ".join(s["bio"]):
-        bio += f'<p class="who-disc">{e(s["name"])} is a distinct, disclosed authorial position within Lee Sharks\'s heteronymic practice.</p>'
+    # 2027-01-02 (second pass): the disclosure is a small label on each heteronym's card and in the intro, not the close of its speech.
+    disc = ' <span class="who-disc">· disclosed heteronym</span>' if pid != "lee-sharks" else ''
     return (f'<section class="who-card" id="{pid}"><div class="who-faces"><figure><img src="/assets/who/{pid}.webp" alt="{e(s["name"])} — photo-realistic portrait (January 2027)" width="160" height="160" loading="lazy"></figure></div>'
-            f'<div><div class="who-fn">{e(s["function"])}</div><h2 class="who-name">{e(s["name"])}</h2>'
+            f'<div><div class="who-fn">{e(s["function"])}{disc}</div><h2 class="who-name">{e(s["name"])}</h2>'
             f'<p class="who-lede">{e(s["lede"])}</p>{bio}'
             + (('<h3 class="who-h">Roles</h3><ul class="who-roles">' + "".join(f'<li><strong>{e(a)}</strong><span>{e(b)}</span></li>' for a, b in roles(pid, r)) + '</ul>') if roles(pid, r) else '')
             + (('<h3 class="who-h">Known for</h3><ul class="who-works">' + "".join(f'<li><a href="/s/records/{n}/">{e(w)}</a>' + (f' <span class="who-note">{e(note)}</span>' if note else '') + f' <span class="who-dep">#{n}</span></li>' for w, n, note in known_for(r, s)) + '</ul>') if known_for(r, s) else '')
@@ -143,7 +145,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 .who-roles li strong{{display:block;font-weight:500}}.who-roles li span{{color:var(--dim);font-size:.92em}}
 .who-works li{{padding:3px 0}}.who-note{{color:var(--dim);font-size:.9em}}.who-dep{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .who-links{{font-family:var(--mono);font-size:12px}}
-.who-disc{{font-size:.88em;color:var(--dim);font-style:italic}}
+.who-disc{{color:var(--dim);letter-spacing:.04em;text-transform:none}}
 .who-src{{font-family:var(--mono);font-size:11px;color:var(--dim)}}
 .footer{{margin-top:60px;padding-top:20px;border-top:1px solid var(--border);font-size:0.78em;color:var(--dim)}}
 @media (max-width:640px){{.who-card{{grid-template-columns:1fr}}.who-faces{{flex-direction:row}}.who-card img,.who-noportrait{{width:130px;height:130px}}}}
@@ -154,7 +156,7 @@ h1{{font-size:2.2em;font-weight:600;color:var(--accent);letter-spacing:-0.02em;m
 <!-- NAV-START -->
 {render_navbar(active="/who/")}
 <!-- NAV-END -->
-<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
+<p class="intro">The declared authorial positions of the Crimson Hexagonal Archive: Lee Sharks, and the Dodecad written through that name. Each is a distinct, disclosed position within one heteronymic practice, with a body of work, a history, and relations to the others; the names open onto the work. The account of each is the one given on its own card, linked below it; the portraits are the January 2027 photo-realistic series, held in <a href="/datasets/heteronyms/portraits/2027-01/README.md">the heteronyms dataset</a>.</p>
 {"".join(card(*x) for x in rows)}
 <p>Elsewhere: <a href="/datasets/heteronyms/">the heteronyms dataset</a> · <a href="/where/">where they publish</a> · <a href="https://www.spxi.dev/who">Rex Fraction at spxi.dev</a>.</p>
 <div class="footer"><strong>Alexanarch</strong> · Self-governing static archive<div style="color:var(--accent)">∮ = 1</div></div>
