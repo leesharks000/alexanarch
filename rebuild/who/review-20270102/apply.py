@@ -70,7 +70,7 @@ NEW = {
   "He is not a voice the archive uses. He is the material an authorial voice was made out of."]),
 "nobel-glas": ("I prefer an argument that tells me how to destroy it.", [
   "I set up the instrument, state what it can measure, and take the reading. A result that is inconvenient to whoever commissioned the instrument is sometimes the most valuable result. Especially if that was me.",
-  "In one exercise, Trace, Fraction and I asked machine readers about thirty-nine of the archive's concepts. Twenty-one were declared nonexistent when asked plainly; quoted, seventeen of those twenty-one came back. That is a result for a stated set of concepts under stated conditions. It is not a measurement of the world.",
+  "In one exercise, Trace, Fraction and I asked machine readers about thirty-nine of the archive's concepts. Asked in plain words, with a clause pointing the answer to the archive that developed them, twenty-one were declared nonexistent; with the name in quotation marks, seventeen of those twenty-one came back. That is a result for a stated set of concepts under stated conditions. It is not a measurement of the world.",
   "A Lagrange point is where forces balance: an instrument can hold station there without spending itself. That is where I keep the Lagrange Observatory!, including for the work of the people I co-edit with. A good measurement should stay useful to a reader who disagrees with my interpretation of it.",
   "The exclamation mark is part of the institution's name, incidentally."]),
 "orin-trace": ("The case rarely arrives in the form in which it can be analyzed.", [
