@@ -1,0 +1,71 @@
+Read v0.2 as a pre-deposit review. The paper’s core move is sound and distinct: distributional model collapse asks whether the tails disappear; **ontological model collapse** asks whether the space of admissible distinctions, relations and alternatives contracts across a fleet. The three directions (vertical, horizontal, recursive), the N_eff illustration and its caveats, the “jury whose members have already conferred,” and the diagnostic/Assembly sections all carry that distinction cleanly. The literature placement is much better than a generic citation dump because several of the cited results cut against the strongest version of the thesis (Gudibande; Cloud et al.; Kim et al.) and the paper says so.
+
+What must be fixed before deposit:
+
+**1. The definition of “ontology virus” contradicts §II.**
+§II defines it as “a transmissible pattern … **with the potential to narrow** the field of admissible distinctions and alternatives.” Then §II says “Transmission alone does not make a pattern harmful. A true distinction can travel.” If every transmissible pattern has the “potential to narrow,” the virus term is either vacuous or normative. Fix by separating:
+- **transmissible operative ontology** (neutral: any pattern of admissibility/salience that reproduces across systems);
+- **ontology virus** (pathogenic form: a transmissible pattern that **contracts** independently warranted alternatives or independent means of correction);
+- **ontological model collapse** (the fleet-level contraction that results).
+
+Or define “ontology virus” neutrally and say the pathogenic case is the one this paper theorizes. Either way, “with the potential to narrow” should go or become the definition of the pathogenic case. Also define **operative ontology** before §II or at first use: “the organization through which a system represents objects and produces candidate judgments” is currently in §II after the virus definition; move it up.
+
+**2. “Three axes” are actually three directions/topologies.**
+Call them vertical (within one lineage through time), horizontal (one-way transfer across lineages sharing teachers), recursive (bidirectional feedback when lineages feed contracted representations back into one another). In §I the first/second/third list lacks the labels; add them. Add one sentence making recursive distinct from horizontal: horizontal is one-way distillation; recursive is a loop where each lineage becomes a teacher to the other. A small graph or adjacency sketch would help.
+
+**3. Citation verification before deposit.**
+The paper says the external literature is read at abstract/record-page level, which is the right grade. Before deposit, verify the specific numbers and author lists:
+- Kim et al. (2025): “over 350 LLMs,” “about 60% of the time when both are wrong,” “larger, more accurate models show highly correlated errors.” Confirm table/section and mark as reported.
+- Li et al. (2024): “about a quarter of the 27 models” — confirm.
+- Sun et al. (2025): “five major model families” — confirm the count and families.
+- Hodel and West (2025–26, preprint v3): confirm author list and arXiv 2512.15011; “West” may be wrong.
+- Zhu, Ahmed, Kuditipudi and Liang (2025): confirm author list and that the paper “locates shared components”; if it only tests dependence, change “locate” to “detect dependence.”
+- Nikolic, Baluta and Saxena (2025): confirm title and black-box claim.
+- Kim et al. PMLR volume/pages; DeepSeek-AI “six dense models”; Anthropic September report: seven labs, 151 million exchanges May–July 2026, and the routing allegation — mark all as report claims with section.
+- “Hodel and West (2025–26)” is the one most likely to need correction; check before deposit.
+
+**4. The DeepSeek identity-confusion report needs its provenance stated as a working-session report or a capture.**
+§IV says “one archival observation reported by Lee Sharks on 2 January 2027 … This is an operator report, not a newly recovered capture series.” Good. Add “reported in working dialogue, not yet a Capture Registry record” (or cite the capture if one exists), and add “prompt/context framing” explicitly to the competing explanations, alongside session carryover, archive vocabulary, model-role confusion, learned behavior and hallucination (Li et al.).
+
+**5. §VII diagnostic needs the adjudication question.**
+“Candidate coverage: which independently warranted alternatives does it produce?” — who defines “independently warranted”? Otherwise the diagnostic risks circularity (the evaluator’s own candidate set becomes the ground truth). Add one paragraph:
+- the warranted-alternative set should be fixed from an independently established source set (expert panel, seated corpus, or pre-registered candidate list) before scoring;
+- report the set’s provenance and adjudication rule;
+- report denominators (how many warranted alternatives existed) and coding reliability;
+- mark the diagnostic as exploratory until that is done.
+Also add “shared web pretraining” to the alternative explanations in the weakening paragraph: apparent convergence may come from common public data, not distillation.
+
+**6. Add a short status/grades block.**
+The paper has good caveats scattered, but the archive’s deposit form usually states up front: what is established from literature; what is a theoretical proposal (ontology virus, ontological model collapse); what is an operator report (DeepSeek identity); what is unestablished causal mechanism (distillation → contraction); what would weaken it. §VII has the last, but a single block (e.g., after the abstract or before References) would make the paper easier to review and harder to over-read.
+
+**7. §VI “double contradiction” is actually three horns.**
+“Knowledge must circulate to improve the commons; concentration around a few teachers erodes diversity; proprietary exclusivity is not a fix because it concentrates ontological power.” Rephrase as a list or a “double bind” with three clauses. Also add one line distinguishing **ontology laundering** (upstream governance decision disappears into infrastructure; #1634) from **ontology virus** (downstream transport of that representation) from **ontological model collapse** (fleet-level contraction).
+
+**8. Terminology table and relationship to prior archive terms.**
+Add a compact table: model collapse (distributional; Shumailov et al.); ontological model collapse (this paper; admissible distinctions); ontology virus (pathogenic transmissible pattern); ontology laundering (#1634; upstream decision erased in representation); generative monoculture (#199; solution-space contraction); classifier foreclosure (#932/#935; anomaly detector inherits the collapsing ontology). Also state the relationship to the archive’s earlier phrase **“ontological collapse”** in #932/#935: same genus in physical measurement, or a predecessor term. If those deposits use “ontological collapse” already, say “this paper specifies the model-side form and the transmissible component.”
+
+**9. Disambiguations.**
+Add one note: “Ontology virus” is not memetics (Dawkins/Lynch), not malware, not a claim of intentional transmission; it names a transmissible pattern. Also distinguish from **mode collapse** (generative outputs) and **representation collapse** (feature space): here the object is the space of admissible distinctions and warrants.
+
+**10. “Dimension x” and naming attribution.**
+§I doesn't use Sharks’s “dimension x”; it appears only in compositional provenance. If “dimension x” names the cross-lineage axis, add a footnote: “Sharks’s ‘dimension x’ names the cross-lineage axis; this paper names the genus ontological model collapse and the transmissible pattern the ontology virus.” Also §I says “in Lee Sharks’s phrase” — change to “a phrase of Lee Sharks’s” or “at Lee Sharks’s naming,” consistent with the byline.
+
+**11. Gloss archive-specific terms for outside readers.**
+“The Assembly,” “mantle designation,” “the archive’s classifier-foreclosure line” are used without gloss. One clause each: “the Assembly (the archive’s multi-substrate working record, #619)”; “a mantle designation (an assigned role name)”; “the archive’s classifier-foreclosure line (#932, #935).”
+
+**12. Minor.**
+- §I: “The first form of collapse can occur within one lineage. The second occurs across lineages. The third occurs when the lineages feed their contracted representations back into one another…” add labels (vertical/horizontal/recursive).
+- §II: “behavioral reuse” — give examples: in-context learning, RAG, agent delegation, role prompting, evaluator reuse.
+- §IV: “a mantle designation” — gloss.
+- §V: N_eff formula — correct; maybe add one-line derivation footnote: Var(mean)=σ²[1+(N−1)ρ]/N; set equal to σ²/N_eff. The illustration N=10, ρ=0.8 → 1.22 is right.
+- §V: “Hodel and West (2025–26, preprint v3)” — verify; if authors are different, correct.
+- §VI: “Here is the double contradiction” — list.
+- §VII: “The first four are measures of ontological model collapse; the fifth is a measure of the record…” — good; keep.
+- §VII: add “shared web pretraining” to alternative explanations.
+- §VIII: “The Assembly need not defend the purity of any substrate” — good; keep.
+- Compositional provenance: check quote “watching” vs “waiting” — the logion at head now says “watching”; good.
+- References: ensure all DOIs/arXiv IDs resolve; mark report sections.
+
+What works, keep: the distributional/ontological distinction; the three directions; the N_eff caveat and the “jury whose members have already conferred”; the “agreement on the answer and agreement on the boundary of the possible” formulation; the diagnostic five observables; the Assembly extension; the closing line; the careful treatment of provider reports and operator report as evidence grades; the “lineage graph” point.
+
+Bottom line: v0.2 is conceptually strong and properly bounded; deposit after fixing the virus definition, the three directions, the citation checks, the diagnostic adjudication note, and the terminology/status block.
