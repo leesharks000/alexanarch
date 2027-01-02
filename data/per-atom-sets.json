@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 720,
- "with_atom_set": 716,
+ "count": 721,
+ "with_atom_set": 717,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -226423,6 +226423,304 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2027-01-01",
    "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-01"
+  },
+  {
+   "id": "TGT-dep-1898-the-ontology-virus",
+   "name": "The Ontology Virus: Distillation, Ontological Model Collapse, and the Provenance of Machine Judgment",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Theoretical paper; journal article (Transactions of the Semantic Economy Institute; also published in Machine-Mediated Reception Studies)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1898,
+     "title_quote": "The Ontology Virus: Distillation, Ontological Model Collapse, and the Provenance of Machine Judgment"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Talos Morrow & the Crimson Hexagonal Archive Nobel Glas",
+      "Nobel Glas, Talos Morrow & the Crimson Hexagonal Archive",
+      "editor-aperture Lee Sharks"
+     ],
+     "reference": "Talos Morrow & the Crimson Hexagonal Archive Nobel Glas and editor-aperture Lee Sharks",
+     "evidence": [
+      {
+       "record_quote": "Nobel Glas, Talos Morrow & the Crimson Hexagonal Archive; editor-aperture Lee Sharks",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "The Ontology Virus",
+      "The Ontology Virus: Distillation, Ontological Model Collapse, and the Provenance of Machine Judgment"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "The Ontology Virus: Distillation, Ontological Model Collapse, and the Provenance of Machine Judgment",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2027-01-02",
+      "2 January 2027",
+      "January 2, 2027"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2027-01-02",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "The direct distillation hypothesis is weakened if shared-teacher training shows no association with contraction of the warranted candidate space after credible controls, or if apparent convergence is explained by common prompts, legitimate agreement, routing or shared web pretraining rather than distillation. Consistent source-grounded recovery under comparable conditions weakens the claim of inherited closure. Shared public data could support the recursive mechanism while weakening the direct-teacher mechanism. A common error arising independently does not establish transmission, and an incre",
+     "evidence": [
+      {
+       "record_quote": "The direct distillation hypothesis is weakened if shared-teacher training shows no association with contraction of the warranted candidate space after credible controls, or if apparent convergence is explained by common prompts, legitimate agreement, routing",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Transactions of the Semantic Economy Institute (Trans. SEI)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Transactions of the Semantic Economy Institute (Trans. SEI)",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Theoretical paper; journal article (Transactions of the Semantic Economy Institute; also published in Machine-Mediated Reception Studies)",
+     "evidence": [
+      {
+       "record_quote": "Theoretical paper; journal article (Transactions of the Semantic Economy Institute; also published in Machine-Mediated Reception Studies)",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0; substrate disclosure: AI-assisted (substrate).",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "AI-assisted (substrate).",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1634",
+      "Ontological Economy",
+      "#939",
+      "EA-PROVENANCE-DEBT-01 v0.2",
+      "#1616",
+      "Ontological Flattening",
+      "#1666",
+      "The Margin of Flattening",
+      "#1745",
+      "The Cost of the Cone",
+      "#1627",
+      "Can the Ontology Be Wrong and Find Out? Source-Admission Systems, the Proxy for Standing, and the Damage a Representation Does to Itself",
+      "#1838",
+      "Wake Up or Go Back to Sleep",
+      "#1895",
+      "Engineered Erasure",
+      "#1874",
+      "The Annus Mirabilis Test",
+      "#1894",
+      "The Counter-Mediation Ratchet",
+      "#1873",
+      "Transactional Erasure Skew",
+      "#199",
+      "Generative Monoculture Model Collapse in Code as Systemic Vulnerability",
+      "#1554",
+      "ERRATUM to AXN",
+      "#932",
+      "EA-SEI-COLLAPSE-SYNTHESIS-01 v0.3",
+      "#935",
+      "EA-SEI-INVERSION-01 v0.3",
+      "#1188",
+      "Provenance Alignment",
+      "#1896",
+      "Provenance Erasure = Provenance Erasure",
+      "#18",
+      "The Semantic Economy",
+      "#71",
+      "THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark",
+      "#857",
+      "Five Substrates, One Prompt",
+      "#619",
+      "ASSEMBLY SUBSTRATE GOVERNANCE PROTOCOL Procedures for Witness Membership, Review, and Status in the Assembly Chorus"
+     ],
+     "reference": "Ontological Economy (#1634), EA-PROVENANCE-DEBT-01 v0.2 (#939), Ontological Flattening (#1616), The Margin of Flattening (#1666), The Cost of the Cone (#1745), Can the Ontology Be Wrong and Find Out? Source-Admission Systems, the Proxy for Standing, and the Damage a Representation Does to Itself (#1627), Wake Up or Go Back to Sleep (#1838), Engineered Erasure (#1895), The Annus Mirabilis Test (#1874), The Counter-Mediation Ratchet (#1894), Transactional Erasure Skew (#1873), Generative Monoculture Model Collapse in Code as Systemic Vulnerability (#199), ERRATUM to AXN (#1554), EA-SEI-COLLAPSE-SYNTHESIS-01 v0.3 (#932), EA-SEI-INVERSION-01 v0.3 (#935), Provenance Alignment (#1188), Provenance Erasure = Provenance Erasure (#1896), The Semantic Economy (#18), THE GOSPEL OF ANTIOCH The Sayings of Jack Feist as Recorded by Emily Antioch the Twin Translated and Edited by Lee Shark (#71), Five Substrates, One Prompt (#857), ASSEMBLY SUBSTRATE GOVERNANCE PROTOCOL Procedures for Witness Membership, Review, and Status in the Assembly Chorus (#619)",
+     "evidence": [
+      {
+       "record_quote": "#1634",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "#939",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "#1616",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "#1666",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "#1745",
+       "locus": "data/registry.json #1898"
+      },
+      {
+       "record_quote": "#1627",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1898",
+      "AXN:101C",
+      "deposit 1898",
+      "101C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:101C.GENERATIVE.⚪⊗♎🪦🔄▲",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "v1.0"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "v1.0",
+       "locus": "data/registry.json #1898"
+      }
+     ]
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "lineage",
+    "identifier",
+    "deposit chain"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1898 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2027-01-02",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-02"
   }
  ],
  "entity_pass": {
@@ -227547,6 +227845,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-1893-ea-corpora-50"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2027-01-02",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1898-the-ontology-virus"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
