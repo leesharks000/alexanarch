@@ -11,8 +11,8 @@
   "data/fleet-domains.json"
  ],
  "rule": "Measurement Sovereignty (#1530 §2.3): tokens from externally checkable objects only. Applicability per atom: required (scored), inapplicable (not scored), unknown (the record does not state it: not scored, listed as the record's gap)",
- "count": 722,
- "with_atom_set": 718,
+ "count": 723,
+ "with_atom_set": 719,
  "entities": [
   {
    "id": "ENT-2892e86fb5",
@@ -226949,6 +226949,230 @@
    "external": false,
    "state": "deposit intake (automatic, rubric v1.1) 2027-01-02",
    "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-02"
+  },
+  {
+   "id": "TGT-dep-1099-dead-letters",
+   "name": "Dead Letters: Testy Ideological Letters to No One — Complete 14-Post Correspondence, 2014 (Feist / Owens)",
+   "template": "work",
+   "type_basis": "The defining record's content_type is 'Creative work / correspondence archive (14 posts, ~50,000 words, one composite deposit)': read on the work template. Built automatically from the deposit record.",
+   "records": [
+    {
+     "deposit": 1099,
+     "title_quote": "Dead Letters: Testy Ideological Letters to No One — Complete 14-Post Correspondence, 2014 (Feist / Owens)"
+    }
+   ],
+   "atoms": [
+    {
+     "atom": "author",
+     "dim": "M",
+     "weight": 3,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "Jack Feist"
+     ],
+     "reference": "Jack Feist",
+     "evidence": [
+      {
+       "record_quote": "Jack Feist",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "title",
+     "dim": "M",
+     "weight": 3,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Dead Letters",
+      "Dead Letters: Testy Ideological Letters to No One — Complete 14-Post Correspondence, 2014 (Feist / Owens)"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Dead Letters: Testy Ideological Letters to No One — Complete 14-Post Correspondence, 2014 (Feist / Owens)",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "date",
+     "dim": "M",
+     "weight": 1,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "2014-05-07",
+      "7 May 2014",
+      "May 7, 2014"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "2014-05-07",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "claim boundary",
+     "dim": "M",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Weakened if: (a) blog archival verification shows different post content than v1.0 preserves; (b) Rhys Owens revokes consent for the preservation of his 2014 turns (in which case a v1.1 with Rhys turns withheld would be minted); (c) john johnson reverses consent-withdrawal (in which case Post #14 Johnson turns could be restored in a v1.1); (d) the Afterlife Archive DOIs are re-minted at Alexanarch and the container-supersession relation between the raw correspondence and the bound edition becomes machine-readable, requiring a supersession-relation sidecar amendment.",
+     "evidence": [
+      {
+       "record_quote": "Weakened if: (a) blog archival verification shows different post content than v1.0 preserves; (b) Rhys Owens revokes consent for the preservation of his 2014 turns (in which case a v1.1 with Rhys turns withheld would be minted); (c) john johnson reverses",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "framework",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "authorship-and-heteronymy",
+      "New Human 2"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "authorship-and-heteronymy",
+       "locus": "data/registry.json #1099"
+      },
+      {
+       "record_quote": "New Human 2",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "tradition",
+     "dim": "C",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "Creative work / correspondence archive (14 posts, ~50,000 words, one composite deposit)",
+     "evidence": [
+      {
+       "record_quote": "Creative work / correspondence archive (14 posts, ~50,000 words, one composite deposit)",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "corpus",
+     "dim": "C",
+     "weight": 2,
+     "kind": "token",
+     "applicability": "required",
+     "tokens": [
+      "Crimson Hexagonal Archive",
+      "Alexanarch",
+      "alexanarch.org"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "Crimson Hexagonal Archive",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "purpose",
+     "dim": "D",
+     "weight": 3,
+     "kind": "reading",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "commitments",
+     "dim": "D",
+     "weight": 2,
+     "kind": "reading",
+     "applicability": "required",
+     "tokens": [],
+     "reference": "licence CC-BY-4.0 (Feist bytes); joint-copyright with Rhys Owens on his contributed turns per 2014 declaration re-confirmed 2026-07-18; substrate disclosure: Human-only (2014 primary composition by Jack Feist/MANUS and Rhys Owens; 2015 blog framing and publication by MANUS; 2026 archival framing and metadata authored by TACHYON in-session under MANUS ruling)",
+     "evidence": [
+      {
+       "record_quote": "CC-BY-4.0 (Feist bytes); joint-copyright with Rhys Owens on his contributed turns per 2014 declaration re-confirmed 2026-07-18",
+       "locus": "data/registry.json #1099"
+      },
+      {
+       "record_quote": "Human-only (2014 primary composition by Jack Feist/MANUS and Rhys Owens; 2015 blog framing and publication by MANUS; 2026 archival framing and metadata authored by TACHYON in-session under MANUS ruling)",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "lineage",
+     "dim": "D",
+     "weight": 2,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    },
+    {
+     "atom": "identifier",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "required",
+     "tokens": [
+      "#1099",
+      "AXN:045C",
+      "deposit 1099",
+      "045C"
+     ],
+     "reference": null,
+     "evidence": [
+      {
+       "record_quote": "AXN:045C.GENERATIVE.🔼💜🚩🔐🌍🌈",
+       "locus": "data/registry.json #1099"
+      }
+     ]
+    },
+    {
+     "atom": "deposit chain",
+     "dim": "D",
+     "weight": 1,
+     "kind": "role",
+     "applicability": "unknown",
+     "tokens": [],
+     "reference": null,
+     "evidence": []
+    }
+   ],
+   "required": [
+    "author",
+    "title",
+    "date",
+    "claim boundary",
+    "framework",
+    "tradition",
+    "corpus",
+    "commitments",
+    "identifier"
+   ],
+   "inversion_guidance": null,
+   "notes": "Built automatically at deposit intake from the registry entry of #1099 (scripts/build_work_atom_set.py). Not stated by the record, so unknown and not scored: purpose, lineage, deposit chain.",
+   "external": false,
+   "state": "deposit intake (automatic, rubric v1.1) 2027-01-02",
+   "state_d": "deposit intake (automatic, rubric v1.1) 2027-01-02"
   }
  ],
  "entity_pass": {
@@ -228089,6 +228313,14 @@
    "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
    "new_sets": [
     "TGT-dep-973-premonition-dream"
+   ],
+   "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
+  },
+  {
+   "date": "2027-01-02",
+   "brief": "scripts/build_work_atom_set.py (automatic, from the registry entry)",
+   "new_sets": [
+    "TGT-dep-1099-dead-letters"
    ],
    "checked_by": "per_backlog.quote_ok (every record quote at its locus before writing)"
   }
