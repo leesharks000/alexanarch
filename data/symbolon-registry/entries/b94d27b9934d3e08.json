@@ -9,10 +9,15 @@
  "verification_method": null,
  "core_stored": false,
  "custody": {
-  "terms": "Stored cores live in this archive's public version-controlled repository and are served without account, login, or expiry. Any change or removal appears as a dated commit; nothing is silently deleted.",
+  "terms": "Stored cores are published in this archive's public version-controlled repository and served without account, login, or expiry. A stored core is public: anyone may copy it and mirrors may hold it. The repository's history is kept as an append-only record and is not rewritten in the ordinary course of withdrawal or correction; where the law requires an exception, the intervention is documented (Constitution §VI).",
   "single_point_of_failure": "One administrator, one code host, one serving platform. Durable against link rot, accidental overwrite and quiet editing; NOT durable against a platform decision — this archive was itself terminated elsewhere in June 2026. A registry entry is a record, not a promise of perpetual hosting.",
   "mirror_freely": "Listed with hash and length in /resourcesync/resourcelist.xml and /data/symbolon-registry/MANIFEST.json, and checksummed in /SHA256SUMS.txt. Fetch, hash, compare — copying requires no permission and verification requires no trust in this archive. Independent custody means a copy held by someone who is not this archive's administrator, on a platform it does not use.",
-  "depositor_holds": "The depositor's own original plus the Seed A sidecar can prove the work anywhere, with or without this archive. That is the point of splitting the identifier in two."
+  "depositor_holds": "The depositor's own original plus the Seed A sidecar can prove the work anywhere, with or without this archive. That is the point of splitting the identifier in two.",
+  "terms_version": "CP-1",
+  "terms_uri": "https://www.alexanarch.org/axn/constitution/cp-1/section-vi.txt",
+  "terms_sha256": "afbedfa154efd78a002acb25672d15282c6d2ae0034aeadda271962d310ac8cc",
+  "withdrawal": "On request from the depositor or another rights holder, the archive stops serving the stored core in the current record and records the removal as a dated commit. The tombstone remains: identifier, position, witnessed tuple, title, dates, lineage and hashes. Copies in history or held by others are not recalled, and a licence already granted is not retracted (Constitution §VI.3–4).",
+  "licence": "The stored copy is published under CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), chosen by the depositor, with the declaration recorded in seed_a.custody_assent at 2027-01-02T04:02:27.258Z."
  },
  "retrieval": null,
  "note": "The registry witnesses the tuple and its internal consistency (glyphs recomputed from hashes at ingest). Seed B was not seen; verification against bytes is a separate act per SPEC §9.",
